@@ -1,0 +1,35 @@
+{
+ "id": "dunning",
+ "topic": "payments",
+ "name": "Dunning",
+ "aka": [
+  "Failed payment recovery"
+ ],
+ "when": "later",
+ "say": "Chase people when their card stops working",
+ "what": "When a renewal fails, the system tries the card again and emails the person to fix it. Without it you lose subscribers who never meant to leave.",
+ "tell": "Turn on the provider's payment retries and failed-payment emails (Stripe: Smart Retries). Link to a page to update the card, keep access for a short grace period, then pause or cancel.",
+ "words": "failed payment retry declined expired card email recovery past due reminder",
+ "image": "pictures/dunning.svg",
+ "try": {
+  "off": "pictures/dunning-off.svg",
+  "on": "pictures/dunning-on.svg",
+  "see": "A card is declined. Off, the subscriber is lost. On, retries and an email save them."
+ },
+ "ready": [
+  {
+   "name": "Kill Bill",
+   "by": "Kill Bill",
+   "url": "https://github.com/killbill/killbill",
+   "code": "https://github.com/killbill/killbill",
+   "licence": "Apache-2.0",
+   "note": "Java. Has retries and overdue rules."
+  }
+ ],
+ "links": [
+  "subscription",
+  "customer-portal"
+ ],
+ "url": "https://docs.stripe.com/billing/revenue-recovery",
+ "colour": "#78cc8f"
+}

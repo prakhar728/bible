@@ -1,0 +1,20 @@
+{
+ "id": "abandoned-cart",
+ "topic": "payments",
+ "name": "Abandoned cart email",
+ "aka": [
+  "Cart recovery"
+ ],
+ "when": "later",
+ "say": "Nudge people who left before paying",
+ "what": "A reminder to someone who started checkout and didn't finish, with a way back. You need their email and, for marketing mail, their agreement.",
+ "tell": "When a checkout expires unpaid (Stripe: checkout.session.expired, with after_expiration.recovery on), email a recovery link. Send few, include unsubscribe, and stop once they buy. Check your country's and the buyer's rules on consent for such email.",
+ "words": "recovery email left checkout reminder lost sales come back basket",
+ "image": "pictures/abandoned-cart.svg",
+ "links": [
+  "shopping-cart",
+  "coupon-code"
+ ],
+ "url": "https://docs.stripe.com/payments/checkout/abandoned-carts",
+ "colour": "#78cc8f"
+}

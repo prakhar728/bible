@@ -1,0 +1,39 @@
+{
+ "id": "subscription",
+ "topic": "payments",
+ "name": "Subscription billing",
+ "aka": [
+  "Recurring billing"
+ ],
+ "when": "either",
+ "say": "Charge them every month automatically",
+ "what": "The payment company charges a saved card every week, month or year until someone cancels. The hard part is what follows: failed cards, plan changes and cancellations.",
+ "tell": "Use the provider's subscription billing, not your own timer. Store the status from webhooks, give access while it is active or trialing (plus any grace period you choose for failed payments), and let people cancel online. Check your country's auto-renewal rules.",
+ "words": "recurring payment monthly plan membership saas billing renew auto charge mrr",
+ "image": "pictures/subscription.svg",
+ "ready": [
+  {
+   "name": "Stripe subscription sample",
+   "by": "Stripe",
+   "url": "https://github.com/stripe-samples/checkout-single-subscription",
+   "code": "https://github.com/stripe-samples/checkout-single-subscription",
+   "licence": "MIT",
+   "note": "Subscribing through a hosted checkout."
+  },
+  {
+   "name": "Kill Bill",
+   "by": "Kill Bill",
+   "url": "https://github.com/killbill/killbill",
+   "code": "https://github.com/killbill/killbill",
+   "licence": "Apache-2.0",
+   "note": "Java billing server you host yourself."
+  }
+ ],
+ "links": [
+  "free-trial",
+  "dunning",
+  "customer-portal"
+ ],
+ "url": "https://docs.stripe.com/billing/subscriptions/overview",
+ "colour": "#78cc8f"
+}

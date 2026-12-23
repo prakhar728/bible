@@ -1,0 +1,22 @@
+{
+ "id": "authorization-hold",
+ "topic": "payments",
+ "name": "Authorization hold",
+ "aka": [
+  "Manual capture",
+  "Pre-authorization"
+ ],
+ "when": "later",
+ "say": "Block the money now, charge it later",
+ "what": "Reserves an amount on a card without taking it, so you can charge the final sum later. Holds run out, often within about a week, and not every payment method allows them.",
+ "seen": "Hotels hold the money first and charge when you check out.",
+ "tell": "Authorize first and capture later. Capture before the hold expires, release it if unused, and tell the buyer it is a hold. How long it lasts depends on provider, card network and method (Stripe: capture_method manual; online cards often about 5 to 7 days).",
+ "words": "deposit preauthorization reserve funds pending charge booking rental no show",
+ "image": "pictures/authorization-hold.svg",
+ "links": [
+  "refund",
+  "hosted-checkout"
+ ],
+ "url": "https://docs.stripe.com/payments/place-a-hold-on-a-payment-method",
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "paywall",
+ "topic": "payments",
+ "name": "Paywall",
+ "when": "either",
+ "say": "Only let paying people read it",
+ "what": "Blocks some content until someone buys or subscribes, sometimes after a few free items. Hiding it only in the browser is easy to get around, and search engines need to be told about it.",
+ "seen": "News sites that give you a few free articles, then ask you to pay.",
+ "tell": "Check payment on the server and don't send locked content to people who haven't paid. Show a preview and the price. If locked pages should be in Google, mark them with isAccessibleForFree structured data.",
+ "words": "locked content members only premium subscribe to read metered gated unlock pro",
+ "image": "pictures/paywall.svg",
+ "try": {
+  "off": "pictures/paywall-off.svg",
+  "on": "pictures/paywall-on.svg",
+  "see": "The same article. On, the rest is locked behind a Subscribe button."
+ },
+ "ready": [
+  {
+   "name": "Ghost",
+   "by": "Ghost Foundation",
+   "url": "https://ghost.org",
+   "code": "https://github.com/TryGhost/Ghost",
+   "licence": "MIT",
+   "note": "Publishing site with paid memberships."
+  }
+ ],
+ "links": [
+  "subscription",
+  "free-trial"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Paywall",
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "sales-tax",
+ "topic": "payments",
+ "name": "Sales tax calculation",
+ "aka": [
+  "Tax calculation"
+ ],
+ "when": "later",
+ "say": "Add the right tax for where they live",
+ "what": "Works out VAT, GST or sales tax from where the buyer is and what you sell. Software can calculate it, but you may still have to register and file it yourself.",
+ "tell": "Collect the buyer's billing location and use a tax service (Stripe: Stripe Tax) rather than a hard-coded rate. Say whether prices include tax. Check the rules in your country and your buyers' on where to register, what to charge and how to file.",
+ "words": "vat gst tax rate country state compliance duty automatic tax",
+ "image": "pictures/sales-tax.svg",
+ "try": {
+  "off": "pictures/sales-tax-off.svg",
+  "on": "pictures/sales-tax-on.svg",
+  "see": "One $10 item, three places. Off, all pay the same. On, tax depends on where."
+ },
+ "ready": [
+  {
+   "name": "ibericode/vat",
+   "by": "ibericode",
+   "url": "https://github.com/ibericode/vat",
+   "code": "https://github.com/ibericode/vat",
+   "licence": "MIT",
+   "note": "PHP. Community-kept EU rates, VAT numbers."
+  }
+ ],
+ "links": [
+  "merchant-of-record",
+  "invoice"
+ ],
+ "url": "https://docs.stripe.com/tax",
+ "colour": "#78cc8f"
+}

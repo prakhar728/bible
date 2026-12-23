@@ -1,0 +1,44 @@
+{
+ "id": "coupon-code",
+ "topic": "payments",
+ "name": "Coupon code",
+ "aka": [
+  "Promo code",
+  "Discount code"
+ ],
+ "when": "later",
+ "say": "Let them type a code and pay less",
+ "what": "A word or string of letters that takes money off at checkout. Codes get shared widely, so give each one an end date or a use limit.",
+ "tell": "Use the provider's coupons or promotion codes (Stripe: allow_promotion_codes on Checkout). Calculate the discount on the server, and set an expiry, a redemption limit and who may use it.",
+ "words": "discount promo voucher sale percent off deal gift code black friday",
+ "image": "pictures/coupon-code.svg",
+ "try": {
+  "off": "pictures/coupon-code-off.svg",
+  "on": "pictures/coupon-code-on.svg",
+  "see": "The same order. On, the code takes $10 off the total."
+ },
+ "ready": [
+  {
+   "name": "Saleor",
+   "by": "Saleor",
+   "url": "https://saleor.io",
+   "code": "https://github.com/saleor/saleor",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Has vouchers and cart discounts."
+  },
+  {
+   "name": "Lago",
+   "by": "Lago",
+   "url": "https://getlago.com",
+   "code": "https://github.com/getlago/lago",
+   "licence": "AGPL-3.0",
+   "note": "Subscription coupons. AGPL, sends analytics."
+  }
+ ],
+ "links": [
+  "hosted-checkout",
+  "abandoned-cart"
+ ],
+ "url": "https://docs.stripe.com/billing/subscriptions/coupons",
+ "colour": "#78cc8f"
+}

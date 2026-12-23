@@ -1,0 +1,32 @@
+{
+ "id": "inventory-reservation",
+ "topic": "payments",
+ "name": "Inventory reservation",
+ "when": "later",
+ "say": "Don't sell more than I actually have",
+ "what": "Holds an item while someone pays, so two buyers can't both get the last one. Unpaid holds must expire, or the shelf looks empty when it isn't.",
+ "tell": "Reduce stock in one atomic database step that fails at zero. Reserve it when checkout starts and release it when the session expires (Stripe: expires_at, from 30 minutes to 24 hours).",
+ "words": "stock sold out oversell last one quantity tickets hold item warehouse",
+ "image": "pictures/inventory-reservation.svg",
+ "try": {
+  "off": "pictures/inventory-reservation-off.svg",
+  "on": "pictures/inventory-reservation-on.svg",
+  "see": "Two people buy the last one. Off, both succeed. On, one is told it is sold out."
+ },
+ "ready": [
+  {
+   "name": "Saleor",
+   "by": "Saleor",
+   "url": "https://docs.saleor.io/developer/stock/stock-reservation",
+   "code": "https://github.com/saleor/saleor",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Optional timed stock holds."
+  }
+ ],
+ "links": [
+  "shopping-cart",
+  "payment-webhook"
+ ],
+ "url": "https://docs.stripe.com/payments/checkout/managing-limited-inventory",
+ "colour": "#78cc8f"
+}

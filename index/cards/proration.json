@@ -1,0 +1,22 @@
+{
+ "id": "proration",
+ "topic": "payments",
+ "name": "Proration",
+ "when": "later",
+ "say": "Only charge the difference when they upgrade",
+ "what": "When someone changes plan mid-month, they get credit for the unused part and pay only for the rest of the period. The total can look odd, so show it before they confirm.",
+ "tell": "On a plan change, use the provider's proration: preview the amount, show it, then apply it. Decide whether upgrades are billed now or on the next invoice, and whether downgrades give credit or wait for renewal.",
+ "words": "upgrade downgrade mid month partial charge switch plan credit unused time pro rata",
+ "image": "pictures/proration.svg",
+ "try": {
+  "off": "pictures/proration-off.svg",
+  "on": "pictures/proration-on.svg",
+  "see": "Halfway from $10 to $20. Off, a fresh $20 charge. On, $5 after credit."
+ },
+ "links": [
+  "subscription",
+  "customer-portal"
+ ],
+ "url": "https://docs.stripe.com/billing/subscriptions/prorations",
+ "colour": "#78cc8f"
+}

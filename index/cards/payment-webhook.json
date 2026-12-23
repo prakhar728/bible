@@ -1,0 +1,33 @@
+{
+ "id": "payment-webhook",
+ "topic": "payments",
+ "name": "Payment webhook",
+ "when": "now",
+ "say": "Know for sure that they actually paid",
+ "what": "The payment company sends your server a message when money arrives, even if the buyer has closed the tab. Messages can repeat or arrive out of order, and anyone can fake an unchecked one.",
+ "tell": "Add a webhook endpoint for payment events. Verify its signature using the raw request body, reply with a 2xx quickly, and record event IDs so a repeat never delivers twice. Don't rely on the success page.",
+ "words": "paid confirmation callback notify server order fulfilment ipn event success page",
+ "image": "pictures/payment-webhook.svg",
+ "try": {
+  "off": "pictures/payment-webhook-off.svg",
+  "on": "pictures/payment-webhook-on.svg",
+  "see": "The buyer shuts the tab. Off, the order stays unpaid. On, a message marks it paid."
+ },
+ "ready": [
+  {
+   "name": "Stripe CLI",
+   "by": "Stripe",
+   "url": "https://docs.stripe.com/stripe-cli",
+   "code": "https://github.com/stripe/stripe-cli",
+   "licence": "Apache-2.0",
+   "note": "Sends test events to you. Tracks use."
+  }
+ ],
+ "links": [
+  "hosted-checkout",
+  "test-mode",
+  "subscription"
+ ],
+ "url": "https://docs.stripe.com/webhooks",
+ "colour": "#78cc8f"
+}

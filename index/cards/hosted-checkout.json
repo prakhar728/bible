@@ -1,0 +1,28 @@
+{
+ "id": "hosted-checkout",
+ "topic": "payments",
+ "name": "Hosted checkout page",
+ "when": "now",
+ "say": "Take card payments without building a form",
+ "what": "The buyer pays on a ready-made page run by a payment company, then comes back to you. Card numbers never touch your server. The catch: you can change less of how it looks.",
+ "tell": "Take payments with the provider's hosted checkout page (Stripe: Checkout Sessions). Set prices on the server, never from the browser, and mark orders paid from the webhook, not from the success page.",
+ "words": "stripe checkout buy button card form accept money pay page redirect gateway",
+ "image": "pictures/hosted-checkout.svg",
+ "ready": [
+  {
+   "name": "Stripe Checkout sample",
+   "by": "Stripe",
+   "url": "https://github.com/stripe-samples/checkout-one-time-payments",
+   "code": "https://github.com/stripe-samples/checkout-one-time-payments",
+   "licence": "MIT",
+   "note": "One-off payments, several server languages."
+  }
+ ],
+ "links": [
+  "payment-webhook",
+  "payment-link",
+  "test-mode"
+ ],
+ "url": "https://docs.stripe.com/payments/checkout",
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "usage-based-billing",
+ "topic": "payments",
+ "name": "Usage-based billing",
+ "aka": [
+  "Metered billing",
+  "Pay-as-you-go"
+ ],
+ "when": "either",
+ "say": "Charge them for what they actually use",
+ "what": "The bill follows how much someone uses, such as messages sent or minutes processed. Fair for small users, but bills can surprise people, so show the running total.",
+ "tell": "Record each billable event once, with a unique ID, and send it to the provider's meter. Show current usage and estimated cost in the app, and add alerts or a spending cap.",
+ "words": "pay as you go metered per api call credits consumption tokens",
+ "image": "pictures/usage-based-billing.svg",
+ "ready": [
+  {
+   "name": "OpenMeter",
+   "by": "OpenMeter",
+   "url": "https://openmeter.io",
+   "code": "https://github.com/openmeterio/openmeter",
+   "licence": "Apache-2.0",
+   "note": "Counts usage and bills it. Still beta."
+  },
+  {
+   "name": "Lago",
+   "by": "Lago",
+   "url": "https://getlago.com",
+   "code": "https://github.com/getlago/lago",
+   "licence": "AGPL-3.0",
+   "note": "Self-host. AGPL, sends analytics by default."
+  }
+ ],
+ "links": [
+  "subscription",
+  "invoice"
+ ],
+ "url": "https://docs.stripe.com/billing/subscriptions/usage-based",
+ "colour": "#78cc8f"
+}
