@@ -1,0 +1,39 @@
+{
+ "id": "rich-text-editor",
+ "topic": "forms",
+ "name": "Rich text editor",
+ "aka": [
+  "WYSIWYG editor"
+ ],
+ "when": "either",
+ "say": "Let people make words bold, like in Word",
+ "what": "A writing box with buttons for bold, headings, lists and links, showing the result as you type. Pasted text brings messy styling, and the saved HTML can carry attacks if you don't clean it.",
+ "tell": "Use an established editor library rather than building on contenteditable. Offer only the formatting you need, strip styling from pasted text, and sanitise the content on the server before showing it to anyone.",
+ "words": "wysiwyg bold italic toolbar formatting write post word processor",
+ "image": "pictures/rich-text-editor.svg",
+ "url": "https://en.wikipedia.org/wiki/Online_rich-text_editor",
+ "ready": [
+  {
+   "name": "Tiptap",
+   "by": "Tiptap",
+   "url": "https://tiptap.dev",
+   "code": "https://github.com/ueberdosis/tiptap",
+   "licence": "MIT",
+   "note": "Unstyled. Some extras and cloud are paid."
+  },
+  {
+   "name": "Lexical",
+   "by": "Meta",
+   "url": "https://lexical.dev",
+   "code": "https://github.com/meta/lexical",
+   "licence": "MIT",
+   "note": "Light and fast. You build the toolbar."
+  }
+ ],
+ "links": [
+  "markdown-editor",
+  "character-counter",
+  "autosave"
+ ],
+ "colour": "#a793f5"
+}
