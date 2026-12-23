@@ -1,0 +1,32 @@
+{
+ "id": "heatmap",
+ "topic": "charts",
+ "name": "Heatmap",
+ "when": "either",
+ "say": "Colour the table so hot spots jump out",
+ "what": "Each cell is shaded by its value, so busy hours and weak spots show at a glance. Colour is only rough, and a bad colour scale can invent edges that aren't there.",
+ "tell": "Colour each cell with one colour that gets steadily stronger as the value rises, and show a key. Don't rely on red against green. Keep the number in the cell, or on hover, when exact values matter.",
+ "words": "heat map color grid matrix hot cold conditional formatting busiest times",
+ "image": "pictures/heatmap.svg",
+ "try": {
+  "off": "pictures/heatmap-off.svg",
+  "on": "pictures/heatmap-on.svg",
+  "see": "The same numbers. On, the busy time jumps out before you read them."
+ },
+ "url": "https://en.wikipedia.org/wiki/Heat_map",
+ "ready": [
+  {
+   "name": "Observable Plot",
+   "by": "Observable",
+   "url": "https://observablehq.github.io/plot/marks/cell",
+   "code": "https://github.com/observablehq/plot",
+   "licence": "ISC",
+   "note": "Draws a shaded grid from your rows."
+  }
+ ],
+ "links": [
+  "calendar-heatmap",
+  "treemap"
+ ],
+ "colour": "#74a9f7"
+}
