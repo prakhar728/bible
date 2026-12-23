@@ -2,15 +2,25 @@
  "id": "sticky-header",
  "topic": "layout",
  "name": "Sticky header",
+ "aka": [
+  "Persistent header"
+ ],
  "when": "later",
  "say": "The menu follows me down the page",
- "what": "The menu stays at the top while everything else scrolls under it.",
- "tell": "Make the header sticky.",
- "pic": "sticky",
+ "what": "The top bar stays in place while the page scrolls under it. Handy for long pages, but it eats screen space, so keep it thin.",
+ "tell": "Make the header sticky (CSS: position: sticky; top: 0). Keep it short, give it a solid background that contrasts with the page, and add scroll-margin-top to anchor targets so headings don’t hide behind it.",
+ "words": "fixed menu stays at top scroll follows floating bar persistent frozen",
+ "image": "pictures/sticky-header.svg",
+ "try": {
+  "off": "pictures/sticky-header-off.svg",
+  "on": "pictures/sticky-header-on.svg",
+  "see": "Scroll the page. Off, the menu leaves with it. On, it stays put."
+ },
+ "url": "https://www.nngroup.com/articles/sticky-headers/",
  "links": [
-  "hero"
+  "sticky-footer",
+  "z-index",
+  "holy-grail-layout"
  ],
- "words": "menu stays scroll follows top bar navigation",
- "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/position",
  "colour": "#56c7c0"
 }

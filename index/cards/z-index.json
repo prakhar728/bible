@@ -1,0 +1,26 @@
+{
+ "id": "z-index",
+ "topic": "layout",
+ "name": "z-index",
+ "aka": [
+  "Stacking order"
+ ],
+ "when": "now",
+ "say": "My popup is hiding behind the other stuff",
+ "what": "The number that decides which overlapping thing is on top. A huge number won’t help if the item is trapped inside a parent’s own layer, called a stacking context.",
+ "tell": "Fix the stacking order with a small z-index scale (such as dropdown, header, modal, toast) on positioned elements. If a higher number does nothing, look for a parent that creates a stacking context, or render the popup at the top level of the page.",
+ "words": "behind hidden on top layer order stacking context dropdown covered front back",
+ "image": "pictures/z-index.svg",
+ "try": {
+  "off": "pictures/z-index-off.svg",
+  "on": "pictures/z-index-on.svg",
+  "see": "Open the menu. Off, the card covers it. On, the menu is in front."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/z-index",
+ "links": [
+  "overlap",
+  "sticky-header",
+  "modal"
+ ],
+ "colour": "#56c7c0"
+}
