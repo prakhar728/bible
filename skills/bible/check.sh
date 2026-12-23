@@ -35,7 +35,7 @@ for w in W:
     for o in L:
         for l in o.get('links',[]):
             if l not in ids:e.append(f"{o['id']}: links to missing {l}")
-    if len(L)>32:e.append(f'{len(L)} entries is too many')
+    if len(L)>30:e.append(f'{len(L)} entries is too many')
     for g in w.get('guide',[]):
         if g not in ids:e.append(f'guide: missing {g}')
 print('\n'.join(e) or 'Cards: fine');sys.exit(bool(e))
