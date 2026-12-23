@@ -1,0 +1,32 @@
+{
+ "id": "bounce-handling",
+ "topic": "notifications",
+ "name": "Bounce handling",
+ "when": "later",
+ "say": "Stop emailing addresses that don't exist",
+ "what": "Notices when an email comes back undelivered. Dead addresses get removed; a full mailbox is only temporary. Keep sending to dead ones and your reputation suffers.",
+ "tell": "Receive bounce and complaint notices from the email service. On a hard bounce (no such mailbox) or a spam complaint, stop sending to that address. Retry soft bounces a limited number of times, and keep a suppression list.",
+ "words": "undelivered returned mail hard soft bounce invalid address suppression list cleaning",
+ "image": "pictures/bounce-handling.svg",
+ "url": "https://en.wikipedia.org/wiki/Bounce_message",
+ "links": [
+  "email-authentication",
+  "double-opt-in"
+ ],
+ "ready": [
+  {
+   "name": "listmonk",
+   "by": "Kailash Nadh",
+   "url": "https://listmonk.app/",
+   "code": "https://github.com/knadh/listmonk",
+   "licence": "AGPL-3.0",
+   "note": "Self-hosted mailing lists. AGPL."
+  }
+ ],
+ "try": {
+  "off": "pictures/bounce-handling-off.svg",
+  "on": "pictures/bounce-handling-on.svg",
+  "see": "The address is dead. On, you stop after the first return."
+ },
+ "colour": "#f98b74"
+}

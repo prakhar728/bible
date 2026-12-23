@@ -1,0 +1,27 @@
+{
+ "id": "chat-alert",
+ "topic": "notifications",
+ "name": "Incoming webhook",
+ "when": "either",
+ "say": "Post in our Slack when someone signs up",
+ "what": "A secret web address from a chat app such as Slack. Your app sends a short message to it and it appears in a channel. Anyone who has the address can post there.",
+ "tell": "Create an incoming webhook for the channel and have the server POST a short JSON message to it when the event happens. Keep the URL in an environment variable, never in the browser or code repository. Don't include private data, and batch noisy events.",
+ "words": "slack discord teams chat bot alert team channel message signup notify us",
+ "image": "pictures/chat-alert.svg",
+ "url": "https://docs.slack.dev/messaging/sending-messages-using-incoming-webhooks/",
+ "links": [
+  "escalation-policy",
+  "notification-grouping"
+ ],
+ "ready": [
+  {
+   "name": "Apprise",
+   "by": "Chris Caron",
+   "url": "https://appriseit.com/",
+   "code": "https://github.com/caronc/apprise",
+   "licence": "BSD-2-Clause",
+   "note": "Python. One call to Slack, Discord and more."
+  }
+ ],
+ "colour": "#f98b74"
+}

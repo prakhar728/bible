@@ -1,0 +1,32 @@
+{
+ "id": "escalation-policy",
+ "topic": "notifications",
+ "name": "Escalation policy",
+ "when": "later",
+ "say": "If nobody answers, wake up someone else",
+ "what": "Rules for an urgent alert: ring one person, and if they don't confirm in time, ring the next. It only works if someone is really on call.",
+ "tell": "For critical alerts, notify the on-call person and require an acknowledgement. With none after a few minutes (start with about 5), alert the next person, then a wider group. Stop once someone acknowledges, log each step, and test it.",
+ "words": "on call pager alert incident backup acknowledge nobody responded wake up",
+ "image": "pictures/escalation-policy.svg",
+ "url": "https://docs.pagerduty.com/incident-management/schedules/escalation-policies",
+ "links": [
+  "sms-alert",
+  "chat-alert"
+ ],
+ "ready": [
+  {
+   "name": "GoAlert",
+   "by": "Target",
+   "url": "https://goalert.me/",
+   "code": "https://github.com/target/goalert",
+   "licence": "Apache-2.0",
+   "note": "Self-hosted on-call and escalations."
+  }
+ ],
+ "try": {
+  "off": "pictures/escalation-policy-off.svg",
+  "on": "pictures/escalation-policy-on.svg",
+  "see": "Ana sleeps through it. On, Ben gets the call next."
+ },
+ "colour": "#f98b74"
+}

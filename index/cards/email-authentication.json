@@ -1,0 +1,36 @@
+{
+ "id": "email-authentication",
+ "topic": "notifications",
+ "name": "SPF, DKIM and DMARC",
+ "when": "now",
+ "say": "My emails keep landing in spam",
+ "what": "Three DNS records that prove an email really comes from your domain. Big inbox providers expect them. They help delivery, but can't rescue mail people don't want.",
+ "tell": "Set up SPF, DKIM and DMARC DNS records for the sending domain, as your email service shows. Start DMARC at p=none and read its reports before tightening. Make the From: domain match, and keep Gmail's reported spam rate below 0.3%.",
+ "words": "email deliverability spam folder junk domain verification records spoofing inbox",
+ "image": "pictures/email-authentication.svg",
+ "url": "https://en.wikipedia.org/wiki/Email_authentication",
+ "links": [
+  "bounce-handling",
+  "unsubscribe-link",
+  "transactional-email"
+ ],
+ "aka": [
+  "Email authentication"
+ ],
+ "ready": [
+  {
+   "name": "parsedmarc",
+   "by": "domainaware",
+   "url": "https://domainaware.github.io/parsedmarc/",
+   "code": "https://github.com/domainaware/parsedmarc",
+   "licence": "Apache-2.0",
+   "note": "Python. Makes DMARC reports readable."
+  }
+ ],
+ "try": {
+  "off": "pictures/email-authentication-off.svg",
+  "on": "pictures/email-authentication-on.svg",
+  "see": "The same email. On, it can prove who sent it, so it isn't treated as a stranger."
+ },
+ "colour": "#f98b74"
+}
