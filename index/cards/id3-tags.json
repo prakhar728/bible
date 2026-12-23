@@ -1,0 +1,41 @@
+{
+ "id": "id3-tags",
+ "topic": "audio-publishing",
+ "name": "ID3 tags",
+ "when": "later",
+ "say": "Show my show’s name when the file plays",
+ "what": "Labels stored inside an MP3: title, show, episode number, picture, even chapters. Players can show them instead of a file name. Some apps prefer what the feed says.",
+ "tell": "When exporting MP3, write ID3v2 tags: title, artist (show or host), album (show name), track number and a cover picture. Re-write them after any re-encode and check in a player. FFmpeg: -metadata title=… and -id3v2_version 3 or 4 to pick the tag version.",
+ "words": "mp3 metadata title artist album artwork file name unknown tag editor",
+ "image": "pictures/id3-tags.svg",
+ "try": {
+  "off": "pictures/id3-tags-off.svg",
+  "on": "pictures/id3-tags-on.svg",
+  "see": "The same file in a player. On, it knows its name, show and picture."
+ },
+ "links": [
+  "cover-art",
+  "chapter-markers",
+  "rss"
+ ],
+ "url": "https://en.wikipedia.org/wiki/ID3",
+ "ready": [
+  {
+   "name": "music-metadata",
+   "by": "Borewit",
+   "url": "https://github.com/Borewit/music-metadata",
+   "code": "https://github.com/Borewit/music-metadata",
+   "licence": "MIT",
+   "note": "JavaScript. Reads and writes tags."
+  },
+  {
+   "name": "Mutagen",
+   "by": "Quod Libet",
+   "url": "https://mutagen.readthedocs.io",
+   "code": "https://github.com/quodlibet/mutagen",
+   "licence": "GPL-2.0",
+   "note": "Python. GPL."
+  }
+ ],
+ "colour": "#f5a25d"
+}

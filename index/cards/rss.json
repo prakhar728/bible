@@ -2,26 +2,20 @@
  "id": "rss",
  "topic": "audio-publishing",
  "name": "Podcast RSS feed",
- "when": "later",
+ "when": "now",
  "say": "Get it onto Apple and Spotify",
- "what": "A small public file that lists your episodes. Podcast apps read it to find new ones. A podcast host can make it for you, so you may never build this.",
- "tell": "Export an MP3 with title and description, ready to upload to a podcast host. Do not build an RSS feed yet.",
- "links": [
-  "ffmpeg",
-  "loudness"
- ],
- "words": "publish upload share spotify apple listeners distribute",
- "url": "https://podcasters.apple.com/support/823-podcast-requirements",
- "ready": [
-  {
-   "name": "feedgen",
-   "by": "Lars Kiesow",
-   "url": "https://feedgen.kiesow.be/",
-   "code": "https://github.com/lkiesow/python-feedgen",
-   "licence": "BSD-2-Clause",
-   "note": "For Python. Has podcast support."
-  }
- ],
+ "what": "A public file listing your show and episodes. Podcast apps read it to find new ones, so you submit it once to each app. A podcast host usually writes it for you.",
+ "tell": "Use the host’s feed if there is one. If you generate it: RSS 2.0 with Apple’s itunes tags, and for each episode an enclosure (file URL, length, type), a permanent guid and a publish date. Serve files over a server that answers HEAD and byte-range requests, then validate.",
+ "words": "publish upload spotify apple listeners podcast xml submit directories subscribe",
  "image": "pictures/rss.svg",
+ "links": [
+  "podcast-host",
+  "episode-guid",
+  "cover-art"
+ ],
+ "url": "https://podcasters.apple.com/support/823-podcast-requirements",
+ "aka": [
+  "RSS feed"
+ ],
  "colour": "#f5a25d"
 }

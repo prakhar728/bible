@@ -1,0 +1,30 @@
+{
+ "id": "podcast-host",
+ "topic": "audio-publishing",
+ "name": "Podcast host",
+ "when": "now",
+ "say": "Where do my audio files actually live?",
+ "what": "A service that stores your episodes, writes the feed, serves downloads and counts them. You can self-host, but then traffic, uptime and the feed are your job.",
+ "tell": "Don’t serve episodes from the app server. Use a podcast host, or object storage plus a CDN that supports HEAD and byte-range requests. Keep a domain or redirect you control, so the feed can move without losing followers.",
+ "words": "hosting service upload storage mp3 server publish platform",
+ "image": "pictures/podcast-host.svg",
+ "links": [
+  "rss",
+  "download-stats",
+  "dynamic-ad-insertion"
+ ],
+ "aka": [
+  "Podcast hosting"
+ ],
+ "ready": [
+  {
+   "name": "Castopod",
+   "by": "Ad Aures",
+   "url": "https://castopod.org",
+   "code": "https://github.com/ad-aures/castopod",
+   "licence": "AGPL-3.0",
+   "note": "Self-hosted. Feed, stats, fans. AGPL."
+  }
+ ],
+ "colour": "#f5a25d"
+}

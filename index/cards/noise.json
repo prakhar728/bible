@@ -4,13 +4,19 @@
  "name": "RNNoise",
  "when": "later",
  "say": "Remove the fan noise behind me",
- "what": "A free tool that lowers steady background noise and keeps the voice. Pushed too far, voices sound watery. A quiet room and a close microphone help more.",
- "tell": "Offer optional noise reduction with RNNoise before export, with a before and after preview.",
+ "what": "A small neural network that turns down background noise and keeps the voice. It can make voices sound thin or watery, and a quiet room with a close microphone still helps more.",
+ "tell": "Offer noise reduction with RNNoise as an optional step before export, with a before and after preview, and keep the original file. RNNoise’s example tool expects raw 16-bit mono audio at 48 kHz, so convert first.",
+ "words": "background noise hum hiss suppression reduction denoise clean voice",
+ "image": "pictures/noise.svg",
+ "try": {
+  "off": "pictures/noise-off.svg",
+  "on": "pictures/noise-on.svg",
+  "see": "The fan is running both times. On, the gaps between words go quiet."
+ },
  "links": [
   "loudness",
   "recorder"
  ],
- "words": "background hum hiss noise suppression clean echo",
  "url": "https://github.com/xiph/rnnoise",
  "ready": [
   {
@@ -19,17 +25,8 @@
    "url": "https://github.com/xiph/rnnoise",
    "code": "https://github.com/xiph/rnnoise",
    "licence": "BSD-3-Clause",
-   "note": "The original, in C. No updates since 2025."
-  },
-  {
-   "name": "rnnoise-wasm",
-   "by": "Jitsi",
-   "url": "https://github.com/jitsi/rnnoise-wasm",
-   "code": "https://github.com/jitsi/rnnoise-wasm",
-   "licence": "Apache-2.0",
-   "note": "For web pages."
+   "note": "The original, in C. Quiet since early 2025."
   }
  ],
- "image": "pictures/noise.svg",
  "colour": "#f5a25d"
 }

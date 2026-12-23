@@ -2,17 +2,36 @@
  "id": "loudness",
  "topic": "audio-publishing",
  "name": "Loudness normalization",
- "when": "later",
- "say": "One of us is too quiet",
- "what": "It brings the whole episode to a standard volume, so listeners don't reach for the dial. To even out two people, treat each voice separately. Worth adding before you publish.",
- "tell": "Normalize the export to -16 LUFS with FFmpeg's loudnorm filter. If there are separate tracks, level each one first.",
+ "when": "now",
+ "say": "Make my show as loud as the others",
+ "what": "Sets the whole episode to one agreed level, measured in LUFS, so listeners don’t reach for the volume. It won’t fix one quiet guest beside a loud host: level each voice first.",
+ "tell": "If voices are on separate tracks, level each first. Normalize the finished mix before encoding. For podcasts aim for about -16 LUFS (within 1) with true peak no higher than -1 dBFS, as Apple recommends. FFmpeg: run the loudnorm filter twice (measure, then apply) with I=-16:TP=-1, and set the output sample rate.",
+ "words": "lufs volume level balance too quiet loud even lkfs r128 true peak",
+ "image": "pictures/loudness.svg",
+ "try": {
+  "off": "pictures/loudness-off.svg",
+  "on": "pictures/loudness-on.svg",
+  "see": "A quiet half, then a loud half. On, both sit at the same level."
+ },
  "links": [
-  "ffmpeg",
+  "mastering",
   "multitrack",
   "noise"
  ],
- "words": "volume level louder quiet even lufs balance",
- "url": "https://ffmpeg.org/ffmpeg-filters.html#loudnorm",
- "image": "pictures/loudness.svg",
+ "url": "https://podcasters.apple.com/support/893-audio-requirements",
+ "aka": [
+  "LUFS target"
+ ],
+ "seen": "Spotify plays music at -14 LUFS by default.",
+ "ready": [
+  {
+   "name": "ffmpeg-normalize",
+   "by": "Werner Robitza",
+   "url": "https://slhck.info/ffmpeg-normalize/",
+   "code": "https://github.com/slhck/ffmpeg-normalize",
+   "licence": "MIT",
+   "note": "Command line. Add --preset podcast for -16."
+  }
+ ],
  "colour": "#f5a25d"
 }

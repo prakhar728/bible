@@ -1,0 +1,41 @@
+{
+ "id": "waveform-thumbnail",
+ "topic": "audio-publishing",
+ "name": "Waveform thumbnail",
+ "when": "either",
+ "say": "A little picture of the sound in my list",
+ "what": "A small drawing of the loud and quiet parts beside each recording. It makes clips easier to tell apart and to seek in. Working it out in the browser is slow for long files.",
+ "tell": "Compute the peaks once on the server when a file is uploaded (start with about a few hundred values for a thumbnail), store them, and draw from that data instead of decoding the audio in the browser. Make it a seek control with keyboard support.",
+ "words": "sound wave preview peaks soundwave mini graph audio list scrubber",
+ "image": "pictures/waveform-thumbnail.svg",
+ "try": {
+  "off": "pictures/waveform-thumbnail-off.svg",
+  "on": "pictures/waveform-thumbnail-on.svg",
+  "see": "Three clips. Off, the rows look alike. On, each has its own shape."
+ },
+ "links": [
+  "audiogram",
+  "audio-embed",
+  "waveform"
+ ],
+ "url": "https://codeberg.org/chrisn/audiowaveform",
+ "ready": [
+  {
+   "name": "audiowaveform",
+   "by": "BBC",
+   "url": "https://codeberg.org/chrisn/audiowaveform",
+   "code": "https://codeberg.org/chrisn/audiowaveform",
+   "licence": "GPL-3.0",
+   "note": "GPL. Server tool. Live on Codeberg."
+  },
+  {
+   "name": "Peaks.js",
+   "by": "BBC",
+   "url": "https://codeberg.org/chrisn/peaks.js",
+   "code": "https://codeberg.org/chrisn/peaks.js",
+   "licence": "LGPL-3.0",
+   "note": "LGPL. Zoomable, in browser. Live on Codeberg."
+  }
+ ],
+ "colour": "#f5a25d"
+}

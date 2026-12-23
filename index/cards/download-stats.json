@@ -1,0 +1,28 @@
+{
+ "id": "download-stats",
+ "topic": "audio-publishing",
+ "name": "Download stats",
+ "when": "later",
+ "say": "Is anyone actually listening?",
+ "what": "Counts of how often episodes were fetched. It is not the same as listens: a download may never be played. Raw server logs overcount, because of bots and repeat requests.",
+ "tell": "Count from server or CDN logs using the IAB Tech Lab podcast rules (v2.3): drop known bots, require at least one minute of audio to be sent, and count each episode once per IP address and user agent in 24 hours. Label it “downloads”, not “listeners”, and don’t keep raw IPs longer than needed.",
+ "words": "analytics listeners plays numbers audience count iab metrics popularity",
+ "image": "pictures/download-stats.svg",
+ "links": [
+  "podcast-host",
+  "dynamic-ad-insertion",
+  "private-feed"
+ ],
+ "url": "https://github.com/IABTechLab/Podcast-Technical-Measurement/blob/main/PTM-Guidelines_v2.3.md",
+ "ready": [
+  {
+   "name": "Castopod",
+   "by": "Ad Aures",
+   "url": "https://castopod.org",
+   "code": "https://github.com/ad-aures/castopod",
+   "licence": "AGPL-3.0",
+   "note": "Self-hosted podcast host with stats. AGPL."
+  }
+ ],
+ "colour": "#f5a25d"
+}
