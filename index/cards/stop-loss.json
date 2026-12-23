@@ -1,0 +1,26 @@
+{
+ "id": "stop-loss",
+ "topic": "trading",
+ "name": "Stop-loss order",
+ "aka": [
+  "Stop order"
+ ],
+ "when": "later",
+ "say": "Sell it for me if it drops too far",
+ "what": "An order that wakes up when the price reaches a level you chose, then sells. It usually becomes a market order, so in a fast fall or an overnight jump it can sell well below that level. A stop can also buy, when the price rises to it.",
+ "tell": "Hold stop orders until the trigger price is reached, then send a market order, or a limit order for a stop-limit. Say which price triggers it (last trade, bid or ask) and warn that the fill is not guaranteed. Test price jumps on paper first.",
+ "words": "stop order auto sell cut losses trigger price protect stop-limit trailing",
+ "image": "pictures/stop-loss.svg",
+ "try": {
+  "off": "pictures/stop-loss-off.svg",
+  "on": "pictures/stop-loss-on.svg",
+  "see": "The same fall, with a stop. Off, you still hold it. On, it sells near the line."
+ },
+ "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/stop-order",
+ "links": [
+  "market",
+  "limit",
+  "price-alert"
+ ],
+ "colour": "#78cc8f"
+}

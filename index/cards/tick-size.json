@@ -1,0 +1,25 @@
+{
+ "id": "tick-size",
+ "topic": "trading",
+ "name": "Tick size",
+ "aka": [
+  "Minimum price increment"
+ ],
+ "when": "now",
+ "say": "Prices should move in small fixed steps",
+ "what": "The smallest step a price can move, such as one cent. Orders must land on a step. Too coarse a step widens the gap between buyers and sellers, too fine lets people jump the queue for almost nothing.",
+ "tell": "Give each instrument a tick size and a smallest quantity. Store prices as whole numbers of the smallest unit, never floating point, and reject off-tick orders with a clear message. Some markets change the tick with the price, so keep it configurable.",
+ "words": "price increment minimum step decimals rounding pip cents precision",
+ "image": "pictures/tick-size.svg",
+ "try": {
+  "off": "pictures/tick-size-off.svg",
+  "on": "pictures/tick-size-on.svg",
+  "see": "Off, every order invents its own price. On, they line up on shared steps."
+ },
+ "url": "https://en.wikipedia.org/wiki/Tick_size",
+ "links": [
+  "limit",
+  "spread"
+ ],
+ "colour": "#78cc8f"
+}

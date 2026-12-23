@@ -1,0 +1,31 @@
+{
+ "id": "order-book",
+ "topic": "trading",
+ "name": "Order book",
+ "aka": [
+  "Limit order book"
+ ],
+ "when": "now",
+ "say": "Show every buy and sell that is waiting",
+ "what": "The list of orders that have not traded yet, buyers on one side and sellers on the other, sorted by price. It changes constantly, so a screen that misses one update can show the wrong thing.",
+ "tell": "Keep a bid side and an ask side, grouped into price levels with a queue of orders at each. Show best prices in the middle. Send screens a full snapshot and then numbered changes, and reload the snapshot if a number is skipped.",
+ "words": "ladder bids asks level 2 l2 dom queue of orders price levels",
+ "image": "pictures/order-book.svg",
+ "url": "https://en.wikipedia.org/wiki/Order_book",
+ "ready": [
+  {
+   "name": "OrderBook-rs",
+   "by": "Joaquín Béjar",
+   "url": "https://docs.rs/orderbook-rs",
+   "code": "https://github.com/joaquinbejar/OrderBook-rs",
+   "licence": "MIT",
+   "note": "Rust. Includes iceberg and more order types."
+  }
+ ],
+ "links": [
+  "depth",
+  "spread",
+  "engine"
+ ],
+ "colour": "#78cc8f"
+}

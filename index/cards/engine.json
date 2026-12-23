@@ -2,17 +2,39 @@
  "id": "engine",
  "topic": "trading",
  "name": "Matching engine",
+ "aka": [
+  "Order matching system"
+ ],
  "when": "now",
- "say": "The part that pairs buyers with sellers",
- "what": "It takes every new order, looks for someone on the other side at an acceptable price, and makes the trade. It is the heart of the project.",
- "tell": "Build a matching engine that processes orders one at a time.",
- "pic": "book",
+ "say": "Something to pair buyers with sellers",
+ "what": "It takes each new order, looks for someone on the other side at an acceptable price and records the trade. It is the heart of an exchange, and a bug in it gives people the wrong money or the wrong shares.",
+ "tell": "Build a matching engine that handles one instrument’s orders one at a time, in a fixed order, so replaying the same input gives the same trades. Use whole numbers for price and quantity, and test partial fills and cancels.",
+ "words": "exchange core order matching crossing pairing buyers sellers trade execution",
+ "image": "pictures/engine.svg",
+ "url": "https://en.wikipedia.org/wiki/Order_matching_system",
+ "ready": [
+  {
+   "name": "exchange-core",
+   "by": "exchange-core",
+   "url": "https://github.com/exchange-core/exchange-core",
+   "code": "https://github.com/exchange-core/exchange-core",
+   "licence": "Apache-2.0",
+   "note": "Java. Matching, risk checks and journaling."
+  },
+  {
+   "name": "Liquibook",
+   "by": "Object Computing",
+   "url": "https://github.com/objectcomputing/liquibook",
+   "code": "https://github.com/objectcomputing/liquibook",
+   "licence": "BSD-3-Clause",
+   "note": "C++ matching engine library."
+  }
+ ],
  "links": [
   "ptime",
-  "single",
-  "limit"
+  "order-book",
+  "single"
  ],
- "url": "https://en.wikipedia.org/wiki/Order_matching_system",
  "kinds": [
   "ptime",
   "prorata"

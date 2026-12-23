@@ -2,15 +2,20 @@
  "id": "ptime",
  "topic": "trading",
  "name": "Price-time priority",
+ "aka": [
+  "FIFO matching"
+ ],
  "when": "now",
- "say": "Best price first, then whoever came first",
- "what": "The most common fairness rule. Better prices trade first. At the same price, the earliest order wins.",
- "tell": "Match orders using price-time priority.",
- "pic": "line",
+ "say": "Who gets to trade first?",
+ "what": "A common fairness rule: the better price trades first, and at the same price the earlier order wins. Changing an order can send it to the back of the line, so say when it does.",
+ "tell": "Match by price, then by arrival time, using a sequence number the engine assigns, not the sender’s clock. State which changes to a waiting order lose its place (start with: a price change or a larger size).",
+ "words": "fifo first come first served queue position fairness rule line",
+ "image": "pictures/ptime.svg",
+ "url": "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457218479/Supported+Matching+Algorithms",
  "links": [
   "prorata",
+  "engine",
   "sorted"
  ],
- "url": "https://en.wikipedia.org/wiki/Order_matching_system",
  "colour": "#78cc8f"
 }

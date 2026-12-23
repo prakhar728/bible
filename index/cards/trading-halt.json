@@ -1,0 +1,27 @@
+{
+ "id": "trading-halt",
+ "topic": "trading",
+ "name": "Trading halt",
+ "aka": [
+  "Market circuit breaker",
+  "Trading curb"
+ ],
+ "when": "later",
+ "say": "Pause trading when prices go wild",
+ "what": "A market, or one stock, stops trading for a while after a sharp move or big news, so people can catch up. Price-based halts are often called circuit breakers, which is not the software pattern of that name.",
+ "seen": "US markets pause 15 minutes on a 7% S&P 500 fall before 3:25 pm.",
+ "tell": "Set price bands around a recent reference price. When an order would trade outside them, pause matching for that instrument, still accept cancels, show why and when it resumes, and reopen with an auction. Make the thresholds settings.",
+ "words": "market circuit breaker pause limit up limit down luld crash protection freeze",
+ "image": "pictures/trading-halt.svg",
+ "try": {
+  "off": "pictures/trading-halt-off.svg",
+  "on": "pictures/trading-halt-on.svg",
+  "see": "The same crash. Off, it keeps falling. On, trading stops for a breather."
+ },
+ "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/stock-market-circuit-breakers",
+ "links": [
+  "call-auction",
+  "stop-loss"
+ ],
+ "colour": "#78cc8f"
+}

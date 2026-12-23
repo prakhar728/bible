@@ -1,0 +1,37 @@
+{
+ "id": "iceberg-order",
+ "topic": "trading",
+ "name": "Iceberg order",
+ "aka": [
+  "Reserve order",
+  "Hidden quantity order"
+ ],
+ "when": "later",
+ "say": "Hide how big my order really is",
+ "what": "A large order that shows only a small slice in the book, refilling it as each slice trades. Others see less and react less. The catch: each new slice usually goes to the back of the line.",
+ "tell": "Let an order carry a total size and a smaller display size. Publish only the displayed part, refill it from the rest when it fills, and give each new slice a new place in the queue. Never leak the hidden amount through market data.",
+ "words": "hidden order display quantity peak size show only part big whale",
+ "image": "pictures/iceberg-order.svg",
+ "try": {
+  "off": "pictures/iceberg-order-off.svg",
+  "on": "pictures/iceberg-order-on.svg",
+  "see": "One order of 1000. Off, all of it shows. On, others see only the tip."
+ },
+ "url": "https://tsx.com/en/trading/tsx-alpha-exchange/order-types-and-features/icebergs",
+ "ready": [
+  {
+   "name": "OrderBook-rs",
+   "by": "Joaquín Béjar",
+   "url": "https://docs.rs/orderbook-rs",
+   "code": "https://github.com/joaquinbejar/OrderBook-rs",
+   "licence": "MIT",
+   "note": "Rust. Includes iceberg and more order types."
+  }
+ ],
+ "links": [
+  "order-book",
+  "ptime",
+  "depth"
+ ],
+ "colour": "#78cc8f"
+}

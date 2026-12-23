@@ -3,13 +3,21 @@
  "topic": "trading",
  "name": "Pro-rata matching",
  "when": "later",
- "say": "Everyone at that price gets a share",
- "what": "Orders at the same price split the trade by size, instead of first come, first served. Some futures markets use it.",
- "tell": "Match orders at the same price pro-rata, by size.",
- "pic": "share",
+ "say": "Split it between everyone at that price",
+ "what": "Orders waiting at the same price share an incoming trade in proportion to their size, instead of first come, first served. Real markets often mix both. It rewards size, so people may post bigger orders just to get a bigger share.",
+ "seen": "Some CME futures markets use a version of it.",
+ "tell": "Within one price level, split the incoming quantity in proportion to each order’s remaining size. Round down to whole units and hand out what is left by one stated rule, such as oldest first. Test that the fills add up exactly.",
+ "words": "proportional allocation share by size split fill futures options",
+ "image": "pictures/prorata.svg",
+ "try": {
+  "off": "pictures/prorata-off.svg",
+  "on": "pictures/prorata-on.svg",
+  "see": "Six arrive for two waiting buyers. Off, first in line wins. On, split by size."
+ },
+ "url": "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457218479/Supported+Matching+Algorithms",
  "links": [
-  "ptime"
+  "ptime",
+  "engine"
  ],
- "url": "https://en.wikipedia.org/wiki/Order_matching_system",
  "colour": "#78cc8f"
 }

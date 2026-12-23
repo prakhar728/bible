@@ -3,14 +3,16 @@
  "topic": "trading",
  "name": "Market depth",
  "when": "later",
- "say": "How much is waiting at each price",
- "what": "The total size of orders at every price. This is the wall-shaped chart you see on trading sites.",
- "tell": "Expose market depth, grouped by price level.",
- "pic": "depth",
+ "say": "Draw how much is waiting at each price",
+ "what": "How much is wanted and offered at each price, often drawn as two facing hills. It shows what a big order would run into, but orders can be cancelled before anyone reaches them.",
+ "tell": "Add up waiting quantity by price level and draw running totals outward from the best bid and ask: buys on one side, sells on the other. Show a sensible range around the middle and start with a few updates a second, not on every change.",
+ "words": "depth chart wall buy wall sell wall cumulative volume",
+ "image": "pictures/depth.svg",
+ "url": "https://en.wikipedia.org/wiki/Market_depth",
  "links": [
-  "spread",
+  "order-book",
+  "liquidity",
   "ws"
  ],
- "url": "https://en.wikipedia.org/wiki/Market_depth",
  "colour": "#78cc8f"
 }

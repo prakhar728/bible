@@ -1,0 +1,35 @@
+{
+ "id": "backtest",
+ "topic": "trading",
+ "name": "Backtest",
+ "when": "later",
+ "say": "Would my rule have worked last year?",
+ "what": "Replays past prices through your trading rule to see what it would have done. It is easy to fool yourself: tune a rule until it fits the past and it may fail on anything new. Past results promise nothing.",
+ "tell": "Replay history in time order, showing the rule only what was known at that moment. Include fees, the spread and slippage, keep some recent data unseen until the end, and report losses and the largest drop too. Then paper trade it: a good backtest can still lose real money.",
+ "words": "test strategy on historical data replay past simulation hindsight overfitting",
+ "image": "pictures/backtest.svg",
+ "url": "https://en.wikipedia.org/wiki/Backtesting",
+ "ready": [
+  {
+   "name": "LEAN",
+   "by": "QuantConnect",
+   "url": "https://www.lean.io",
+   "code": "https://github.com/QuantConnect/Lean",
+   "licence": "Apache-2.0",
+   "note": "C# or Python. Backtests and live trading."
+  },
+  {
+   "name": "NautilusTrader",
+   "by": "Nautech Systems",
+   "url": "https://nautilustrader.io",
+   "code": "https://github.com/nautechsystems/nautilus_trader",
+   "licence": "LGPL-3.0",
+   "note": "Rust and Python. LGPL."
+  }
+ ],
+ "links": [
+  "paper-trading",
+  "slippage"
+ ],
+ "colour": "#78cc8f"
+}

@@ -3,14 +3,21 @@
  "topic": "trading",
  "name": "Limit order",
  "when": "now",
- "say": "Only buy if it is this cheap",
- "what": "An order with a price limit. If nobody matches it, it waits in the book.",
- "tell": "Support limit orders that rest in the book until matched or cancelled.",
- "pic": "book",
+ "say": "Only buy it if it gets down to my price",
+ "what": "An order with a worst price you will accept: it trades at that price or better, otherwise it waits. The catch is that it may never trade, or only partly.",
+ "tell": "Support limit orders: a buy fills at its limit or lower, a sell at its limit or higher. Fill what you can at once, rest the remainder in the book until cancelled or expired, and show how much has filled.",
+ "words": "target price or better resting order buy at my price wait",
+ "image": "pictures/limit.svg",
+ "try": {
+  "off": "pictures/limit-off.svg",
+  "on": "pictures/limit-on.svg",
+  "see": "The same falling price. Off, it buys straight away. On, it waits for your price."
+ },
+ "url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders",
  "links": [
   "market",
-  "spread"
+  "time-in-force",
+  "order-book"
  ],
- "url": "https://en.wikipedia.org/wiki/Order_(exchange)",
  "colour": "#78cc8f"
 }

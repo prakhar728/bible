@@ -1,0 +1,23 @@
+{
+ "id": "price-alert",
+ "topic": "trading",
+ "name": "Price alert",
+ "when": "either",
+ "say": "Tell me when it hits my price",
+ "what": "A message sent when a price crosses a level you chose. It only tells you, it does not trade. A short spike can be missed if you check too rarely, and messages can arrive late.",
+ "tell": "Store each alert with symbol, level and direction. Check it on the server against every price update, fire once on crossing, then switch it off unless set to repeat. Include the price and time in the message, and ignore stale data.",
+ "words": "notify me price target ping crosses level push",
+ "image": "pictures/price-alert.svg",
+ "try": {
+  "off": "pictures/price-alert-off.svg",
+  "on": "pictures/price-alert-on.svg",
+  "see": "The price crosses $50. Off, you miss it. On, your phone tells you."
+ },
+ "url": "https://www.tradingview.com/support/solutions/43000520149-introduction-to-tradingview-alerts/",
+ "links": [
+  "watchlist",
+  "stop-loss",
+  "ws"
+ ],
+ "colour": "#78cc8f"
+}

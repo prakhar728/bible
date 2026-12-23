@@ -1,0 +1,36 @@
+{
+ "id": "market-maker",
+ "topic": "trading",
+ "name": "Market maker",
+ "aka": [
+  "Liquidity provider"
+ ],
+ "when": "later",
+ "say": "A bot that always offers to buy and sell",
+ "what": "Someone who keeps both a buy and a sell price posted, so others can trade without waiting. They aim to earn the gap, but can lose badly when the price runs one way and they pile up the wrong side.",
+ "tell": "For a simulator, add a bot that posts a buy just below and a sell just above a reference price, replaces them as it moves, and leans its prices to reduce what it has piled up. Cap its position and add a stop switch. Start with practice money: real money can be lost.",
+ "words": "quoting bot both sides mm two sided quotes",
+ "image": "pictures/market-maker.svg",
+ "try": {
+  "off": "pictures/market-maker-off.svg",
+  "on": "pictures/market-maker-on.svg",
+  "see": "A buyer turns up. Off, nobody is close. On, the bot’s offer is right there."
+ },
+ "url": "https://en.wikipedia.org/wiki/Market_maker",
+ "ready": [
+  {
+   "name": "Hummingbot",
+   "by": "Hummingbot Foundation",
+   "url": "https://hummingbot.org",
+   "code": "https://github.com/hummingbot/hummingbot",
+   "licence": "Apache-2.0",
+   "note": "Python. Paper trading. Sends usage stats."
+  }
+ ],
+ "links": [
+  "spread",
+  "liquidity",
+  "automated-market-maker"
+ ],
+ "colour": "#78cc8f"
+}
