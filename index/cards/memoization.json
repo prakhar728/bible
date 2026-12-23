@@ -1,0 +1,27 @@
+{
+ "id": "memoization",
+ "topic": "speed",
+ "name": "Memoization",
+ "when": "later",
+ "say": "Don’t work out the same sum twice",
+ "what": "Remembers the answer for each input and hands it back next time without redoing the work. Only safe when the same input always gives the same answer, and it uses memory.",
+ "tell": "Memoize slow, pure functions that are called again with the same inputs. Include every input in the key and cap how many results are kept. Measure first: cheap work isn’t worth it. React: useMemo, or the React Compiler.",
+ "words": "memoize memo usememo remember results repeat calculation recompute expensive function",
+ "image": "pictures/memoization.svg",
+ "url": "https://en.wikipedia.org/wiki/Memoization",
+ "ready": [
+  {
+   "name": "es-toolkit",
+   "by": "Toss",
+   "url": "https://es-toolkit.dev/reference/function/memoize.html",
+   "code": "https://github.com/toss/es-toolkit",
+   "licence": "MIT",
+   "note": "For JavaScript functions with one input."
+  }
+ ],
+ "links": [
+  "cache",
+  "profiler"
+ ],
+ "colour": "#f5a25d"
+}

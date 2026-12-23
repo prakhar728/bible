@@ -1,0 +1,35 @@
+{
+ "id": "performance-budget",
+ "topic": "speed",
+ "name": "Performance budget",
+ "when": "later",
+ "say": "Warn me before the site gets bloated",
+ "what": "A limit you set on size or speed, checked automatically, so the site can’t slowly get heavier without anyone noticing. Someone still has to act when it fails.",
+ "tell": "Pick a few limits (JavaScript size, total page weight, LCP) based on today’s numbers or a target device, and fail the build or flag the pull request when one is crossed.",
+ "words": "size limit bundle too big bloat ci check page weight guardrail regression",
+ "image": "pictures/performance-budget.svg",
+ "url": "https://web.dev/articles/performance-budgets-101",
+ "ready": [
+  {
+   "name": "Size Limit",
+   "by": "Andrey Sitnik",
+   "url": "https://github.com/ai/size-limit",
+   "code": "https://github.com/ai/size-limit",
+   "licence": "MIT",
+   "note": "Fails CI when JavaScript grows too big."
+  },
+  {
+   "name": "Lighthouse CI",
+   "by": "Google Chrome",
+   "url": "https://github.com/GoogleChrome/lighthouse-ci",
+   "code": "https://github.com/GoogleChrome/lighthouse-ci",
+   "licence": "Apache-2.0",
+   "note": "Checks speed scores on every change."
+  }
+ ],
+ "links": [
+  "core-web-vitals",
+  "code-splitting"
+ ],
+ "colour": "#f5a25d"
+}

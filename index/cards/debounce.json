@@ -1,0 +1,34 @@
+{
+ "id": "debounce",
+ "topic": "speed",
+ "name": "Debounce",
+ "aka": [
+  "Debouncing"
+ ],
+ "when": "now",
+ "say": "Wait until I stop typing, then search",
+ "what": "Holds back an action until the activity pauses, so five quick keystrokes make one search instead of five. Too long a wait feels sluggish.",
+ "tell": "Debounce work triggered by typing or resizing, such as search requests (start with about 300 milliseconds). Also ignore or cancel older replies so a slow one can’t overwrite a newer one.",
+ "words": "wait pause typing search box too many requests delay keystrokes rapid firing",
+ "image": "pictures/debounce.svg",
+ "try": {
+  "off": "pictures/debounce-off.svg",
+  "on": "pictures/debounce-on.svg",
+  "see": "They type “pizza”. Off, five searches. On, one, after they pause."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Glossary/Debounce",
+ "ready": [
+  {
+   "name": "es-toolkit",
+   "by": "Toss",
+   "url": "https://es-toolkit.dev/reference/function/debounce.html",
+   "code": "https://github.com/toss/es-toolkit",
+   "licence": "MIT",
+   "note": "Small JavaScript helper. Has cancel."
+  }
+ ],
+ "links": [
+  "throttle"
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "web-worker",
+ "topic": "speed",
+ "name": "Web worker",
+ "when": "later",
+ "say": "The page freezes while it’s crunching",
+ "what": "Runs heavy work on a separate thread, so buttons and animations stay alive meanwhile. A worker can’t touch the page itself: the two sides pass messages.",
+ "tell": "Move long calculations (parsing big files, image work, search indexing) into a Web Worker and send back only results. Show progress and allow cancel. Keep all page updates on the main thread.",
+ "words": "background thread frozen unresponsive heavy calculation main thread multithreading javascript",
+ "image": "pictures/web-worker.svg",
+ "try": {
+  "off": "pictures/web-worker-off.svg",
+  "on": "pictures/web-worker-on.svg",
+  "see": "Watch the ball and button while the gear works. On, they never freeze."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers",
+ "ready": [
+  {
+   "name": "Comlink",
+   "by": "Google Chrome Labs",
+   "url": "https://github.com/GoogleChromeLabs/comlink",
+   "code": "https://github.com/GoogleChromeLabs/comlink",
+   "licence": "Apache-2.0",
+   "note": "Call a worker like a normal function."
+  }
+ ],
+ "links": [
+  "profiler"
+ ],
+ "colour": "#f5a25d"
+}

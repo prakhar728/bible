@@ -1,0 +1,31 @@
+{
+ "id": "text-compression",
+ "topic": "speed",
+ "name": "Brotli and gzip",
+ "aka": [
+  "HTTP compression",
+  "Text compression"
+ ],
+ "when": "now",
+ "say": "Zip my files on the way to the browser",
+ "what": "The server squeezes text files before sending them and the browser unpacks them. Great for code and pages; pointless for photos and video, which are already squeezed.",
+ "tell": "Turn on Brotli (br), with gzip as a fallback, for HTML, CSS, JavaScript, JSON and SVG on the server or CDN. Many hosts already do: check the Content-Encoding response header. Skip images, audio and video.",
+ "words": "compression http content-encoding br zip server response smaller transfer",
+ "image": "pictures/text-compression.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Compression",
+ "ready": [
+  {
+   "name": "Brotli",
+   "by": "Google",
+   "url": "https://github.com/google/brotli",
+   "code": "https://github.com/google/brotli",
+   "licence": "MIT",
+   "note": "The compressor itself, for build scripts."
+  }
+ ],
+ "links": [
+  "minification",
+  "cdn"
+ ],
+ "colour": "#f5a25d"
+}

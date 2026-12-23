@@ -1,0 +1,24 @@
+{
+ "id": "optimistic-ui",
+ "topic": "speed",
+ "name": "Optimistic UI",
+ "aka": [
+  "Optimistic updates"
+ ],
+ "when": "later",
+ "say": "Make the like button react instantly",
+ "what": "Shows the result right away and confirms with the server behind the scenes. If the server says no, you must undo it and say so. Avoid it for payments.",
+ "tell": "Update the screen immediately for small actions that rarely fail (likes, ticks, renames), then send the request. On failure restore the old value and tell the person. React: useOptimistic.",
+ "words": "optimistic update instant like button feels fast without waiting snappy",
+ "image": "pictures/optimistic-ui.svg",
+ "try": {
+  "off": "pictures/optimistic-ui-off.svg",
+  "on": "pictures/optimistic-ui-on.svg",
+  "see": "Same slow server. On, the heart fills the moment they click."
+ },
+ "url": "https://react.dev/reference/react/useOptimistic",
+ "links": [
+  "toast"
+ ],
+ "colour": "#f5a25d"
+}

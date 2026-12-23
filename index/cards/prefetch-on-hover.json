@@ -1,0 +1,35 @@
+{
+ "id": "prefetch-on-hover",
+ "topic": "speed",
+ "name": "Prefetch on hover",
+ "aka": [
+  "Hover prefetching"
+ ],
+ "when": "later",
+ "say": "Load the next page before they click",
+ "what": "When the pointer rests on a link, the browser starts fetching that page, so the click feels instant. Some fetches are wasted, and phones have no hover.",
+ "tell": "Start fetching a same-site page when someone hovers or touches its link, using your framework’s link prefetch or speculation rules with \"eagerness\": \"moderate\". Never prefetch links that change something, such as log out.",
+ "words": "preload next page instant navigation speculation rules hover intent link click faster",
+ "image": "pictures/prefetch-on-hover.svg",
+ "try": {
+  "off": "pictures/prefetch-on-hover-off.svg",
+  "on": "pictures/prefetch-on-hover-on.svg",
+  "see": "On, the next page starts loading when the pointer rests on the link."
+ },
+ "url": "https://developer.chrome.com/docs/web-platform/prerender-pages",
+ "ready": [
+  {
+   "name": "instant.page",
+   "by": "Alexandre Dieulot",
+   "url": "https://instant.page",
+   "code": "https://github.com/instantpage/instant.page",
+   "licence": "MIT",
+   "note": "One script tag. For ordinary sites."
+  }
+ ],
+ "links": [
+  "preloading",
+  "code-splitting"
+ ],
+ "colour": "#f5a25d"
+}

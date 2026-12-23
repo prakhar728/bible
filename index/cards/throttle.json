@@ -1,0 +1,35 @@
+{
+ "id": "throttle",
+ "topic": "speed",
+ "name": "Throttle",
+ "aka": [
+  "Throttling"
+ ],
+ "when": "later",
+ "say": "Don’t run it a hundred times a second",
+ "what": "Lets an action run at most once every so often, however fast the events pour in. Unlike debounce, it keeps running while you’re still scrolling or dragging.",
+ "tell": "Throttle handlers for scroll, pointer move and similar streams (start with about 100 milliseconds). For anything that draws on screen, run it once per frame with requestAnimationFrame instead.",
+ "words": "scroll events mousemove limit how often spam jank drag resize steady",
+ "image": "pictures/throttle.svg",
+ "try": {
+  "off": "pictures/throttle-off.svg",
+  "on": "pictures/throttle-on.svg",
+  "see": "Same scrolling. Off, the code runs on every tick. On, at a steady, slower pace."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Glossary/Throttle",
+ "ready": [
+  {
+   "name": "es-toolkit",
+   "by": "Toss",
+   "url": "https://es-toolkit.dev/reference/function/throttle.html",
+   "code": "https://github.com/toss/es-toolkit",
+   "licence": "MIT",
+   "note": "Small JavaScript helper. Has cancel."
+  }
+ ],
+ "links": [
+  "debounce",
+  "rate"
+ ],
+ "colour": "#f5a25d"
+}

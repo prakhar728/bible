@@ -1,0 +1,30 @@
+{
+ "id": "tree-shaking",
+ "topic": "speed",
+ "name": "Tree shaking",
+ "aka": [
+  "Dead code elimination"
+ ],
+ "when": "later",
+ "say": "Throw out the code I never use",
+ "what": "The build tool notices which parts of your libraries nothing uses and leaves them out. It relies on import and export, and code it isn’t sure about stays in.",
+ "tell": "Use import/export (ES modules) and import only the functions you need. Prefer libraries that publish ES modules and mark themselves side-effect free. Check the built bundle to confirm unused code is gone.",
+ "words": "dead code elimination unused library bundle bloat remove smaller imports sideeffects",
+ "image": "pictures/tree-shaking.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Glossary/Tree_shaking",
+ "ready": [
+  {
+   "name": "esbuild",
+   "by": "Evan Wallace",
+   "url": "https://esbuild.github.io",
+   "code": "https://github.com/evanw/esbuild",
+   "licence": "MIT",
+   "note": "A bundler with tree shaking built in."
+  }
+ ],
+ "links": [
+  "code-splitting",
+  "minification"
+ ],
+ "colour": "#f5a25d"
+}

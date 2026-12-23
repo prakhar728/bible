@@ -1,0 +1,44 @@
+{
+ "id": "blur-up",
+ "topic": "speed",
+ "name": "Blur-up placeholder",
+ "aka": [
+  "LQIP"
+ ],
+ "when": "later",
+ "say": "Show a blurry preview while it loads",
+ "what": "A tiny, soft version of the photo fills its space until the real one arrives. It makes waiting feel shorter; it doesn’t make the download any faster.",
+ "seen": "Facebook has used it for cover photos.",
+ "tell": "Store a very small preview for each large photo (a few dozen pixels wide, or a BlurHash or ThumbHash string), show it blurred in a box of the final size, then fade to the full image.",
+ "words": "lqip low quality image placeholder blurry preview blurhash thumbhash progressive fade",
+ "image": "pictures/blur-up.svg",
+ "try": {
+  "off": "pictures/blur-up-off.svg",
+  "on": "pictures/blur-up-on.svg",
+  "see": "Off, nothing until the photo lands. On, a soft preview holds the spot."
+ },
+ "url": "https://css-tricks.com/the-blur-up-technique-for-loading-background-images/",
+ "ready": [
+  {
+   "name": "ThumbHash",
+   "by": "Evan Wallace",
+   "url": "https://evanw.github.io/thumbhash/",
+   "code": "https://github.com/evanw/thumbhash",
+   "licence": "MIT",
+   "note": "Keeps shape and transparency."
+  },
+  {
+   "name": "BlurHash",
+   "by": "Wolt",
+   "url": "https://blurha.sh",
+   "code": "https://github.com/woltapp/blurhash",
+   "licence": "MIT",
+   "note": "A preview in 20 to 30 characters."
+  }
+ ],
+ "links": [
+  "lazy-loading",
+  "skel"
+ ],
+ "colour": "#f5a25d"
+}

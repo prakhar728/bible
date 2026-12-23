@@ -1,0 +1,20 @@
+{
+ "id": "browser-cache",
+ "topic": "speed",
+ "name": "Browser cache",
+ "aka": [
+  "HTTP caching"
+ ],
+ "when": "now",
+ "say": "Don’t download it again on the next visit",
+ "what": "The browser keeps copies of files and reuses them on later visits, following rules your server sends. Set them badly and people keep seeing the old version.",
+ "tell": "Put a content hash in the names of scripts, styles and images and serve them with Cache-Control: max-age=31536000, immutable. Serve HTML with Cache-Control: no-cache so it is checked each time. Mark personal responses private.",
+ "words": "http caching cache-control headers repeat visit old version stale hard refresh etag",
+ "image": "pictures/browser-cache.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+ "links": [
+  "cdn",
+  "cache"
+ ],
+ "colour": "#f5a25d"
+}
