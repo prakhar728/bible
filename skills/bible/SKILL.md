@@ -68,7 +68,7 @@ Make a new folder outside the project's source, copy `canvas.html` into it as `i
  "id": "short-slug", "label": "Two words",
  "idea": "Their sentence, with *key* *words* starred one word at a time.",
  "guide": ["ids", "of", "the", "5", "to", "8", "most", "useful", "entries"],
- "topics": [{ "id": "t1", "name": "Plain topic name", "kinds": [{
+ "topics": [{ "id": "t1", "name": "Plain topic name", "colour": "#f98b74", "kinds": [{
    "id": "lb", "name": "Load balancer", "when": "later",
    "say": "Some way to spread out all the requests",
    "what": "It stands in front of several servers and shares requests between them, so no single one gets swamped.",
@@ -87,6 +87,7 @@ Make a new folder outside the project's source, copy `canvas.html` into it as `i
 - `url`: official docs or a well-known reference. Leave it out rather than guess.
 - `aka` and `seen` (both optional): a list of other real names, and one short line on where people have already met it. Only what you've checked.
 - `idea`: each star goes at the very start of its word, like `*order* *book.*`
+- `colour`: one per group, each different, from the seven listed under Pictures. Give a group the colour most of its index cards already have, and leave `colour` on those cards as it is.
 - Ids are unique across the whole file, use only letters, digits and hyphens, and `links` point at ids on this canvas. Drop links to entries you left out.
 
 ### Already built
@@ -106,7 +107,7 @@ Where a polished, tested version of the thing exists, add it. People can open it
 
 Every entry gets exactly one of these:
 
-- `image`: `pictures/<id>.svg`, a small picture of the thing **doing its job**. It comes with cards from the index. For new entries, draw one and save it there. Start with `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 162" width="372" height="162">`. Flat shapes, `font-family="sans-serif"`, and only these colours (opacity is fine): `#c9c6bc` light, `#d3c48c` yellow for the one thing that matters, `#8f8354` dark yellow, `#3b3a34` grey, `#161613` for text on yellow and dark cut-outs. Leave the background empty; it sits on near-black. Small cards shrink it to about half, so make text 18px or larger, and never rely on text to explain the picture. Animate with `<animate>` or `<animateTransform>`, slow and looping, `repeatCount="indefinite"`. The first frame must make sense alone, because small cards show only that. Scripts and outside files don't run.
+- `image`: `pictures/<id>.svg`, a small picture of the thing **doing its job**. It comes with cards from the index. For new entries, draw one and save it there. Start with `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 162" width="372" height="162">`. Flat shapes, `font-family="sans-serif"`, and only these colours (opacity is fine): `#dde0e8` light, `#383c48` grey, `#14161c` for text on colour and dark cut-outs, plus coral `#f98b74`, blue `#74a9f7`, green `#78cc8f`, violet `#a793f5`, teal `#56c7c0`, pink `#ee8db6`, orange `#f5a25d`. The group's own colour marks the one thing that matters, and one other colour is its partner. Leave the background empty; it sits on near-black. Small cards shrink it to about half, so make text 18px or larger, and never rely on text to explain the picture. Animate with `<animate>` or `<animateTransform>`, slow and looping, `repeatCount="indefinite"`. The first frame must make sense alone, because small cards show only that. Scripts and outside files don't run.
 - `try` (optional, beside the picture): an Off / On switch, `{"off": "pictures/<id>-off.svg", "on": "pictures/<id>-on.svg", "see": "What to look at, in one line."}`. Draw the same scene twice with the same timing, so only the thing itself changes. Worth adding to new entries where the difference is easy to see.
 - `svg`: the same drawing written straight into `world.json`. Use this only if you can publish just one file.
 - `pic`: a ready-made animation, only when it truly shows this entry: `lb0` `lb1` `lb2` load balancing, `queue`, `pub` broadcast, `ws` live updates, `press` backpressure, `rate` limiting, `gate` one front door, `scale`, `log` event history, `snap` save point, `cache`, `repl` copies, `race`, `single` one at a time, `idem` no duplicates, `fail` failover, `aio` juggling tasks, `sort`, `dec` exact decimals, `hero`, `bento`, `sticky`, `ease`, `spring`, `stagger`, `para` parallax, `toast`, `modal`, `acc` accordion, `skel` loading. (`book`, `line`, `share`, `eat`, `gap` and `depth` are drawn for trading only.)

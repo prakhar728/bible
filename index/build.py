@@ -16,7 +16,7 @@ for p in sorted(glob.glob(f'{root}/cards/*.json')):
     i = o.get('id'); cards[i] = o
     if os.path.basename(p) != f'{i}.json': E.append(f'{p}: file name and id differ')
     if o.get('topic') not in T: E.append(f"{i}: unknown topic {o.get('topic')}")
-    if new and i in have: E.append(f'{i}: this id is already in the index')
+    if new and i in have and json.load(open(have[i])).get('topic') != o.get('topic'): E.append(f'{i}: this id is already used by another topic')
     a, b = card_problems(o, root, T.get(o.get('topic'), {}).get('any_colour', False)); E += a; W += b
 names = {}
 for i, o in {**({k: json.load(open(p)) for k, p in have.items()} if new else {}), **cards}.items():
@@ -61,6 +61,11 @@ if '--online' in sys.argv:
 if W: print(f'Could be better ({len(W)}):\n  ' + '\n  '.join(W))
 print('\n'.join(E) or f'{len(cards)} cards, fine')
 if not new and not E:
+    HEX = dict(coral='#f98b74', orange='#f5a25d', pink='#ee8db6', violet='#a793f5', blue='#74a9f7', teal='#56c7c0', green='#78cc8f')
+    for i, o in cards.items():
+        c = HEX[T[o['topic']]['colours'][0]]
+        if o.get('colour') != c:
+            o['colour'] = c; open(f'{here}/cards/{i}.json', 'w').write(json.dumps(o, ensure_ascii=False, indent=1) + '\n')
     clean = lambda s: re.sub(r'\s*[|\n]\s*', ' ', str(s or ''))
     with open(f'{here}/find.txt', 'w') as f:
         for i, o in sorted(cards.items(), key=lambda x: (x[1]['topic'], x[0])):

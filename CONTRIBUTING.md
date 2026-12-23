@@ -47,8 +47,16 @@ Up to 3 polished, working, open-source versions, best first. Many cards need non
 ## Pictures
 Draw the thing **doing its job**, so someone gets it without reading. Never copy anyone's art or logo.
 - `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 162" width="372" height="162">`, under 12 KB, one main idea, big simple shapes, filling most of the space.
-- Leave the background empty. It sits on near-black (`#141413`), so dark shapes need a lighter one behind them.
-- Colours: `#c9c6bc` light, `#d3c48c` yellow for the one thing that matters, `#8f8354` dark yellow, `#3b3a34` grey, `#161613` on yellow and for cut-outs. Opacity is fine. Topics marked `any_colour` may use any colours the subject needs, a little muted.
+- Leave the background empty. It sits on near-black (`#12141a`), so dark shapes need a lighter one behind them.
+- Colours: neutrals `#dde0e8` light, `#383c48` grey, `#14161c` for text on colour and cut-outs. Then your topic's three colours from `index/topics.json`: the first marks **the one thing that matters**, the second is for its opposite or partner, the third for small touches. Use at least two of them in most pictures, so it looks lively. Opacity is fine.
+
+  | | coral | orange | pink | violet | blue | teal | green |
+  |---|---|---|---|---|---|---|---|
+  | normal | `#f98b74` | `#f5a25d` | `#ee8db6` | `#a793f5` | `#74a9f7` | `#56c7c0` | `#78cc8f` |
+  | deep | `#c95f4d` | `#c7783a` | `#b9608a` | `#7566c9` | `#4878c4` | `#368f8d` | `#4b9963` |
+
+  Another colour from this table is fine when it means something, like green for yes and coral for no.
+- Topics marked `any_colour` may use any colours the subject needs, a little muted.
 - Text only if it is needed: 18px or larger, `font-family="sans-serif"`, a few words, inside its shape.
 - Animate with `<animate>` or `<animateTransform>`: slow, calm loops of 2 to 5 seconds, `repeatCount="indefinite"`. No fast flashing. **The first frame must make sense alone**, because small cards show only that. So start the loop at its key moment, not at the beginning.
 - Gradients, clips and filters are fine. Start every `id` inside the picture with the card's id, so pictures never clash on one page.

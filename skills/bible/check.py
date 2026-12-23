@@ -2,7 +2,7 @@
 import json, os, re, sys
 import xml.dom.minidom as dom
 PICS = set('lb0 lb1 lb2 queue pub ws press rate gate scale log snap cache repl race single idem fail aio sort dec hero bento sticky ease spring stagger para toast modal acc skel book line share eat gap depth'.split())
-COLOURS = {'#c9c6bc', '#d3c48c', '#8f8354', '#3b3a34', '#161613'}
+COLOURS = set('#dde0e8 #383c48 #14161c #f98b74 #f5a25d #ee8db6 #a793f5 #74a9f7 #56c7c0 #78cc8f #c95f4d #c7783a #b9608a #7566c9 #4878c4 #368f8d #4b9963'.split())
 
 def svg_problems(s, any_colour=False):
     """Returns (errors, warnings)."""
