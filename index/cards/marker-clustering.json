@@ -1,0 +1,41 @@
+{
+ "id": "marker-clustering",
+ "topic": "maps",
+ "name": "Marker clustering",
+ "when": "later",
+ "say": "My pins are all piled on top of each other",
+ "what": "Pins that sit close together merge into one bubble with a count, which splits apart as you zoom in. It hides exactly where things are until you get closer.",
+ "tell": "Cluster nearby markers into a circle showing how many it holds, and split it on zoom or click. Stop clustering at street-level zooms. In MapLibre GL JS set cluster: true on a GeoJSON source; its clusterRadius starts at 50.",
+ "words": "too many pins group bubbles count overlapping crowded thousands of markers",
+ "image": "pictures/marker-clustering.svg",
+ "try": {
+  "off": "pictures/marker-clustering-off.svg",
+  "on": "pictures/marker-clustering-on.svg",
+  "see": "Same pins. On, far out they become counted bubbles that split as you zoom in."
+ },
+ "url": "https://developers.google.com/maps/documentation/javascript/marker-clustering",
+ "ready": [
+  {
+   "name": "Supercluster",
+   "by": "Mapbox",
+   "url": "https://github.com/mapbox/supercluster",
+   "code": "https://github.com/mapbox/supercluster",
+   "licence": "ISC",
+   "note": "Fast grouping for any map library."
+  },
+  {
+   "name": "Leaflet.markercluster",
+   "by": "Leaflet",
+   "url": "https://github.com/Leaflet/Leaflet.markercluster",
+   "code": "https://github.com/Leaflet/Leaflet.markercluster",
+   "licence": "MIT",
+   "note": "Drop-in clusters for Leaflet maps."
+  }
+ ],
+ "links": [
+  "map-marker",
+  "heatmap-layer",
+  "spatial-index"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "vector-tiles",
+ "topic": "maps",
+ "name": "Vector tiles",
+ "when": "either",
+ "say": "Let me restyle the map and keep it sharp",
+ "what": "The map arrives as shapes and names instead of finished pictures, and your app draws it. You can change the colours and it stays crisp. It asks more of the phone or computer.",
+ "tell": "Use vector tiles with a renderer that draws them in the browser (for example MapLibre GL JS), and keep colours and labels in a style file. Check that the tile source allows your use and show its credit. Test on a low-end phone.",
+ "words": "custom map style night theme sharp crisp mvt recolour maplibre mapbox",
+ "image": "pictures/vector-tiles.svg",
+ "try": {
+  "off": "pictures/vector-tiles-off.svg",
+  "on": "pictures/vector-tiles-on.svg",
+  "see": "Both zoom the same. Off, the picture of the map smears. On, lines and names stay sharp."
+ },
+ "url": "https://en.wikipedia.org/wiki/Vector_tiles",
+ "ready": [
+  {
+   "name": "MapLibre GL JS",
+   "by": "MapLibre",
+   "url": "https://maplibre.org/maplibre-gl-js/docs/",
+   "code": "https://github.com/maplibre/maplibre-gl-js",
+   "licence": "BSD-3-Clause",
+   "note": "Draws them in browsers. Use 6.4.1 or newer."
+  },
+  {
+   "name": "Planetiler",
+   "by": "onthegomap",
+   "url": "https://onthegomap.github.io/planetiler-demo/",
+   "code": "https://github.com/onthegomap/planetiler",
+   "licence": "Apache-2.0",
+   "note": "Makes tiles. Credit OSM and OpenMapTiles."
+  },
+  {
+   "name": "Martin",
+   "by": "MapLibre",
+   "url": "https://maplibre.org/martin/",
+   "code": "https://github.com/maplibre/martin",
+   "licence": "Apache-2.0",
+   "note": "Serves vector tiles from your own data."
+  }
+ ],
+ "links": [
+  "map-tiles",
+  "offline-maps"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "geojson",
+ "topic": "maps",
+ "name": "GeoJSON",
+ "when": "either",
+ "say": "A file to save my shapes and places in",
+ "what": "A plain text format for points, lines and areas, with any details attached. Most map tools read it. Coordinates go longitude first, which catches people out.",
+ "tell": "Store and exchange map shapes as GeoJSON: WGS 84 coordinates, longitude then latitude, with extra fields in properties. Validate uploaded files. For very large data, simplify the shapes or serve them as vector tiles instead.",
+ "words": "map data file format points lines polygons coordinates export import kml",
+ "image": "pictures/geojson.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc7946",
+ "ready": [
+  {
+   "name": "geojson.io",
+   "by": "Mapbox",
+   "url": "https://geojson.io",
+   "code": "https://github.com/mapbox/geojson.io",
+   "licence": "ISC",
+   "note": "Draw shapes and copy the GeoJSON."
+  },
+  {
+   "name": "Turf",
+   "by": "Turf team",
+   "url": "https://turfjs.org",
+   "code": "https://github.com/Turfjs/turf",
+   "licence": "MIT",
+   "note": "JavaScript maths on GeoJSON shapes."
+  }
+ ],
+ "links": [
+  "choropleth-map",
+  "bounding-box",
+  "vector-tiles"
+ ],
+ "colour": "#78cc8f"
+}

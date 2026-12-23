@@ -1,0 +1,26 @@
+{
+ "id": "bounding-box",
+ "topic": "maps",
+ "name": "Bounding box",
+ "aka": [
+  "bbox"
+ ],
+ "when": "now",
+ "say": "Zoom the map so every pin fits",
+ "what": "The smallest rectangle, set by two longitudes and two latitudes, that holds all your points. Used to frame the map or search an area. Shapes crossing the date line need care.",
+ "tell": "Work out the west, south, east and north limits of the points and fit the map to them with some padding (Leaflet: fitBounds). Set a maximum zoom so a single point is not shown far too close, and handle an empty list.",
+ "words": "fit bounds bbox show all markers auto zoom extent viewport area",
+ "image": "pictures/bounding-box.svg",
+ "try": {
+  "off": "pictures/bounding-box-off.svg",
+  "on": "pictures/bounding-box-on.svg",
+  "see": "Five pins. On, the view zooms out until the dashed box around them all fits."
+ },
+ "url": "https://wiki.openstreetmap.org/wiki/Bounding_box",
+ "links": [
+  "map-marker",
+  "spatial-index",
+  "geojson"
+ ],
+ "colour": "#78cc8f"
+}

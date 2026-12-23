@@ -1,0 +1,40 @@
+{
+ "id": "geofence",
+ "topic": "maps",
+ "name": "Geofence",
+ "when": "later",
+ "say": "Buzz me when I get near the shop",
+ "what": "An invisible boundary around a place that triggers something when a phone enters or leaves it. Alerts can arrive late, and small circles misfire because location is rough.",
+ "tell": "Define a circle or polygon and act on entering or leaving it. Use the phone's own geofencing so it works with the app closed; a web page cannot track in the background. Android: use a radius of at least 100 to 150 metres, and there is a limit of 100 per app.",
+ "words": "geofencing nearby alert arrive leave area proximity trigger enter zone",
+ "image": "pictures/geofence.svg",
+ "try": {
+  "off": "pictures/geofence-off.svg",
+  "on": "pictures/geofence-on.svg",
+  "see": "The same walk past the shop. On, crossing the dashed circle sends an alert."
+ },
+ "url": "https://developer.android.com/develop/sensors-and-location/location/geofencing",
+ "ready": [
+  {
+   "name": "Tile38",
+   "by": "Josh Baker",
+   "url": "https://tile38.com/topics/geofencing",
+   "code": "https://github.com/tidwall/tile38",
+   "licence": "MIT",
+   "note": "Server that fires webhooks on enter or exit."
+  },
+  {
+   "name": "Traccar",
+   "by": "Traccar",
+   "url": "https://www.traccar.org",
+   "code": "https://github.com/traccar/traccar",
+   "licence": "Apache-2.0",
+   "note": "GPS tracking server with geofence alerts."
+  }
+ ],
+ "links": [
+  "geolocation",
+  "live-location-tracking"
+ ],
+ "colour": "#78cc8f"
+}

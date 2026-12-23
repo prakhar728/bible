@@ -1,0 +1,33 @@
+{
+ "id": "live-location-tracking",
+ "topic": "maps",
+ "name": "Live location tracking",
+ "when": "later",
+ "say": "Watch my driver move on the map",
+ "what": "The phone being followed keeps sending its position, and the map moves the icon along. It drains battery, updates stop on a hidden web page, and it needs clear consent.",
+ "tell": "Send position updates from the tracked device every few seconds or after it moves some distance, push them to viewers, and animate the icon between points. Show when it last updated, let sharing be stopped, and end it automatically. Use a native app for background tracking.",
+ "words": "real time gps follow delivery driver moving car share my ride",
+ "image": "pictures/live-location-tracking.svg",
+ "try": {
+  "off": "pictures/live-location-tracking-off.svg",
+  "on": "pictures/live-location-tracking-on.svg",
+  "see": "Same trip. Off, the car only jumps when reloaded. On, it glides along."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Geolocation/watchPosition",
+ "ready": [
+  {
+   "name": "Traccar",
+   "by": "Traccar",
+   "url": "https://www.traccar.org",
+   "code": "https://github.com/traccar/traccar",
+   "licence": "Apache-2.0",
+   "note": "Ready-made GPS tracking server."
+  }
+ ],
+ "links": [
+  "geolocation",
+  "geofence",
+  "routing"
+ ],
+ "colour": "#78cc8f"
+}

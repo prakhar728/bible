@@ -1,0 +1,41 @@
+{
+ "id": "spatial-index",
+ "topic": "maps",
+ "name": "Spatial index",
+ "when": "later",
+ "say": "Find nearby places without checking all",
+ "what": "A way of filing places by where they are, so a “near me” search only looks at the neighbourhood. Without it, every search measures every place and slows as the list grows.",
+ "tell": "Put a spatial index on the location column and search by area first, then sort by exact distance (PostgreSQL: PostGIS with a GiST index, querying with ST_DWithin). For points held in memory use a library such as RBush.",
+ "words": "near me nearby search fast geohash r-tree quadtree postgis h3",
+ "image": "pictures/spatial-index.svg",
+ "try": {
+  "off": "pictures/spatial-index-off.svg",
+  "on": "pictures/spatial-index-on.svg",
+  "see": "Same search around the blue dot. On, only places in nearby squares are checked."
+ },
+ "url": "https://en.wikipedia.org/wiki/Spatial_database#Spatial_index",
+ "ready": [
+  {
+   "name": "RBush",
+   "by": "Volodymyr Agafonkin",
+   "url": "https://mourner.github.io/rbush/viz/viz-cluster.html",
+   "code": "https://github.com/mourner/rbush",
+   "licence": "MIT",
+   "note": "In-memory index for points and boxes."
+  },
+  {
+   "name": "H3",
+   "by": "Uber",
+   "url": "https://h3geo.org",
+   "code": "https://github.com/uber/h3",
+   "licence": "Apache-2.0",
+   "note": "Splits the world into hexagon cells."
+  }
+ ],
+ "links": [
+  "bounding-box",
+  "haversine-distance",
+  "marker-clustering"
+ ],
+ "colour": "#78cc8f"
+}

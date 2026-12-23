@@ -1,0 +1,35 @@
+{
+ "id": "reverse-geocoding",
+ "topic": "maps",
+ "name": "Reverse geocoding",
+ "when": "later",
+ "say": "What’s the address where I dropped the pin?",
+ "what": "Turns map coordinates back into a readable address or place name. The answer is the nearest known one, so it can name the house next door or the wrong side of the street.",
+ "tell": "When the pin is dropped, look up the address once it stops moving, show it as editable text and keep the exact coordinates. Handle no address. Read the provider's usage policy first; do not use OpenStreetMap's public Nominatim server for an app.",
+ "words": "coordinates to address what is here dropped pin street name gps",
+ "image": "pictures/reverse-geocoding.svg",
+ "url": "https://en.wikipedia.org/wiki/Reverse_geocoding",
+ "ready": [
+  {
+   "name": "Photon",
+   "by": "komoot",
+   "url": "https://photon.komoot.io",
+   "code": "https://github.com/komoot/photon",
+   "licence": "Apache-2.0",
+   "note": "Address from coordinates. Self-host it."
+  },
+  {
+   "name": "Nominatim",
+   "by": "OpenStreetMap community",
+   "url": "https://operations.osmfoundation.org/policies/nominatim/",
+   "code": "https://github.com/osm-search/Nominatim",
+   "licence": "GPL-3.0",
+   "note": "GPL. Host it yourself; read the policy."
+  }
+ ],
+ "links": [
+  "geocoding",
+  "geolocation"
+ ],
+ "colour": "#78cc8f"
+}

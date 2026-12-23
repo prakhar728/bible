@@ -1,0 +1,41 @@
+{
+ "id": "heatmap-layer",
+ "topic": "maps",
+ "name": "Heatmap layer",
+ "when": "either",
+ "say": "Show where it’s busiest as glowing blobs",
+ "what": "Turns thousands of points into soft colour that glows where they bunch up. Good for spotting hot areas, but you lose individual points and the look shifts with the radius.",
+ "tell": "Draw the points as a density layer on the map, with a radius that suits each zoom level, and switch to single markers when zoomed in close. In MapLibre GL JS use a layer of type heatmap; weight points by a value if some count more.",
+ "words": "density hotspots glow point concentration busy areas crowd activity",
+ "image": "pictures/heatmap-layer.svg",
+ "try": {
+  "off": "pictures/heatmap-layer-off.svg",
+  "on": "pictures/heatmap-layer-on.svg",
+  "see": "The same visits. On, the two busy areas glow instead of being a mess of dots."
+ },
+ "url": "https://maplibre.org/maplibre-gl-js/docs/examples/create-a-heatmap-layer/",
+ "ready": [
+  {
+   "name": "Leaflet.heat",
+   "by": "Leaflet",
+   "url": "https://leaflet.github.io/Leaflet.heat/demo/",
+   "code": "https://github.com/Leaflet/Leaflet.heat",
+   "licence": "BSD-2-Clause",
+   "note": "Tiny add-on for Leaflet maps."
+  },
+  {
+   "name": "deck.gl",
+   "by": "vis.gl",
+   "url": "https://deck.gl/docs/api-reference/aggregation-layers/heatmap-layer",
+   "code": "https://github.com/visgl/deck.gl",
+   "licence": "MIT",
+   "note": "For very large sets of points."
+  }
+ ],
+ "links": [
+  "marker-clustering",
+  "choropleth-map",
+  "heatmap"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "routing",
+ "topic": "maps",
+ "name": "Routing",
+ "when": "later",
+ "say": "Show the way from here to there",
+ "what": "Finds a path along real roads and paths, with distance and time. It is only as good as its map data, and live traffic usually needs a paid service.",
+ "tell": "Get the route from a routing service for the right travel mode (car, bike or walking), draw the line, and show distance and time. Handle no route found. Do not build path finding over road data yourself, and do not rely on a public demo server.",
+ "words": "directions navigation path finding turn by turn drive walk eta",
+ "image": "pictures/routing.svg",
+ "url": "https://wiki.openstreetmap.org/wiki/Routing",
+ "ready": [
+  {
+   "name": "OSRM",
+   "by": "Project OSRM",
+   "url": "https://map.project-osrm.org",
+   "code": "https://github.com/Project-OSRM/osrm-backend",
+   "licence": "BSD-2-Clause",
+   "note": "Very fast routing you host yourself."
+  },
+  {
+   "name": "GraphHopper",
+   "by": "GraphHopper",
+   "url": "https://graphhopper.com/maps/",
+   "code": "https://github.com/graphhopper/graphhopper",
+   "licence": "Apache-2.0",
+   "note": "Java. Car, bike, foot, turn by turn."
+  }
+ ],
+ "links": [
+  "isochrone",
+  "haversine-distance",
+  "live-location-tracking"
+ ],
+ "colour": "#78cc8f"
+}

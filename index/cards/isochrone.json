@@ -1,0 +1,30 @@
+{
+ "id": "isochrone",
+ "topic": "maps",
+ "name": "Isochrone",
+ "aka": [
+  "Travel time map"
+ ],
+ "when": "either",
+ "say": "Where can I get to in 15 minutes?",
+ "what": "A shape showing everywhere reachable from a point within a set travel time, following real roads. It is an estimate: traffic and waiting times can change it a lot.",
+ "tell": "Ask a routing service for the reachable area for a given travel mode and time limit, and draw it as a see-through polygon under the labels. Say which mode and time it assumes. Do not fake it with a plain circle.",
+ "words": "travel time reachable area drive time walking distance commute catchment",
+ "image": "pictures/isochrone.svg",
+ "url": "https://en.wikipedia.org/wiki/Isochrone_map",
+ "ready": [
+  {
+   "name": "GraphHopper",
+   "by": "GraphHopper",
+   "url": "https://github.com/graphhopper/graphhopper/blob/master/docs/web/api-doc.md#isochrone",
+   "code": "https://github.com/graphhopper/graphhopper",
+   "licence": "Apache-2.0",
+   "note": "Self-hosted routing with isochrones."
+  }
+ ],
+ "links": [
+  "routing",
+  "geofence"
+ ],
+ "colour": "#78cc8f"
+}

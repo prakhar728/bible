@@ -1,0 +1,36 @@
+{
+ "id": "geocoding",
+ "topic": "maps",
+ "name": "Geocoding",
+ "when": "now",
+ "say": "Turn an address into a spot on the map",
+ "what": "Looks up a written address or place name and returns its latitude and longitude. It can land in the wrong town or only near the building, so let people check the pin.",
+ "tell": "Geocode the address once, save the coordinates, and show the pin so the user can correct it. Handle no match and several matches. Read the provider's usage policy first and follow its limits. Do not use OpenStreetMap's public Nominatim server for an app.",
+ "words": "address to coordinates latitude longitude lat lng lookup place name",
+ "image": "pictures/geocoding.svg",
+ "url": "https://en.wikipedia.org/wiki/Address_geocoding",
+ "ready": [
+  {
+   "name": "Photon",
+   "by": "komoot",
+   "url": "https://photon.komoot.io",
+   "code": "https://github.com/komoot/photon",
+   "licence": "Apache-2.0",
+   "note": "Self-host it. Demo server: light use only."
+  },
+  {
+   "name": "Nominatim",
+   "by": "OpenStreetMap community",
+   "url": "https://operations.osmfoundation.org/policies/nominatim/",
+   "code": "https://github.com/osm-search/Nominatim",
+   "licence": "GPL-3.0",
+   "note": "GPL. Host it yourself; read the policy."
+  }
+ ],
+ "links": [
+  "reverse-geocoding",
+  "map-marker",
+  "address-autocomplete"
+ ],
+ "colour": "#78cc8f"
+}

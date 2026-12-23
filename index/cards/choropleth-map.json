@@ -1,0 +1,33 @@
+{
+ "id": "choropleth-map",
+ "topic": "maps",
+ "name": "Choropleth map",
+ "when": "either",
+ "say": "Colour each country by its number",
+ "what": "Regions are shaded by a value, such as votes or income per person. Big areas look more important than they are, and raw totals mostly show where people live.",
+ "tell": "Join the numbers to region shapes by a stable code, not by name. Map rates or per-person figures rather than raw totals, use one colour from light to dark with a key, and show “no data” differently from zero.",
+ "words": "shaded regions thematic map states counties election colored countries",
+ "image": "pictures/choropleth-map.svg",
+ "try": {
+  "off": "pictures/choropleth-map-off.svg",
+  "on": "pictures/choropleth-map-on.svg",
+  "see": "The same numbers. On, high and low regions stand out before you read them."
+ },
+ "url": "https://en.wikipedia.org/wiki/Choropleth_map",
+ "ready": [
+  {
+   "name": "Observable Plot",
+   "by": "Observable",
+   "url": "https://observablehq.github.io/plot/marks/geo",
+   "code": "https://github.com/observablehq/plot",
+   "licence": "ISC",
+   "note": "Draws one from GeoJSON and your data."
+  }
+ ],
+ "links": [
+  "heatmap-layer",
+  "geojson",
+  "heatmap"
+ ],
+ "colour": "#78cc8f"
+}

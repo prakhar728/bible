@@ -1,0 +1,33 @@
+{
+ "id": "offline-maps",
+ "topic": "maps",
+ "name": "Offline maps",
+ "when": "later",
+ "say": "Keep the map working with no signal",
+ "what": "Map data for an area is saved on the device beforehand. Downloads can be large and go out of date, and many tile providers, including openstreetmap.org, forbid downloading areas ahead of time.",
+ "tell": "Let users download a chosen area, show its size first, and allow updating and deleting it. Use self-hosted tiles or a provider whose terms allow offline use; tile.openstreetmap.org does not. Search and directions need their own offline data.",
+ "words": "download area no internet hiking travel stored saved region dead zone",
+ "image": "pictures/offline-maps.svg",
+ "try": {
+  "off": "pictures/offline-maps-off.svg",
+  "on": "pictures/offline-maps-on.svg",
+  "see": "Signal is gone. On, the saved map is still there ahead of you."
+ },
+ "url": "https://wiki.openstreetmap.org/wiki/Using_OpenStreetMap_offline",
+ "links": [
+  "map-tiles",
+  "vector-tiles",
+  "openstreetmap"
+ ],
+ "ready": [
+  {
+   "name": "Organic Maps",
+   "by": "Organic Maps contributors",
+   "url": "https://organicmaps.app/",
+   "code": "https://github.com/organicmaps/organicmaps",
+   "licence": "Apache-2.0",
+   "note": "Phone app, not a library. Reuse needs credit."
+  }
+ ],
+ "colour": "#78cc8f"
+}

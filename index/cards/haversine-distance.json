@@ -1,0 +1,38 @@
+{
+ "id": "haversine-distance",
+ "topic": "maps",
+ "name": "Haversine distance",
+ "aka": [
+  "Great-circle distance"
+ ],
+ "when": "either",
+ "say": "How far is it between these two places?",
+ "what": "A formula for the straight-line distance between two points over the round Earth. It ignores roads and hills, and treating Earth as a perfect ball can be about 0.5% off.",
+ "tell": "For straight-line distance between two latitude and longitude points, use the haversine formula with angles in radians (or a geo library). Label it “as the crow flies”. For travel distance use routing instead.",
+ "words": "distance between coordinates crow flies great circle calculate km miles radius",
+ "image": "pictures/haversine-distance.svg",
+ "url": "https://en.wikipedia.org/wiki/Haversine_formula",
+ "ready": [
+  {
+   "name": "Geodesy",
+   "by": "Chris Veness",
+   "url": "https://www.movable-type.co.uk/scripts/latlong.html",
+   "code": "https://github.com/chrisveness/geodesy",
+   "licence": "MIT",
+   "note": "JavaScript, with the formulas explained."
+  },
+  {
+   "name": "Turf",
+   "by": "Turf team",
+   "url": "https://turfjs.org/docs/api/distance",
+   "code": "https://github.com/Turfjs/turf",
+   "licence": "MIT",
+   "note": "distance() between two points."
+  }
+ ],
+ "links": [
+  "routing",
+  "spatial-index"
+ ],
+ "colour": "#78cc8f"
+}
