@@ -2,15 +2,18 @@
  "id": "spring",
  "topic": "motion",
  "name": "Spring",
- "when": "later",
- "say": "A bit bouncy",
- "what": "It moves like a real spring: goes slightly too far, then settles. Playful and alive.",
- "tell": "Use a light spring animation on taps and drags.",
- "pic": "spring",
- "links": [
-  "easeout"
- ],
- "words": "bouncy bounce playful jelly animation overshoot",
+ "when": "either",
+ "say": "Make it move like it is on a real spring",
+ "what": "Movement worked out like a real spring: it rushes in, goes a bit past, wobbles and settles. It copes well with being grabbed halfway. Too much bounce gets tiring on things used all day.",
+ "tell": "Drive the movement with a spring instead of a fixed curve, especially for dragging and things that can be interrupted. Keep the bounce small (Motion: bounce 0 is none, 1 is extreme, default 0.25) and use none for serious screens.",
+ "words": "bouncy bounce elastic jelly wobble physics springy",
+ "image": "pictures/spring.svg",
+ "try": {
+  "off": "pictures/spring-off.svg",
+  "on": "pictures/spring-on.svg",
+  "see": "On, the box flies past the dashed line and wobbles back. Off, it just stops."
+ },
+ "url": "https://motion.dev/docs/spring",
  "ready": [
   {
    "name": "Motion",
@@ -18,8 +21,13 @@
    "url": "https://motion.dev/docs/spring",
    "code": "https://github.com/motiondivision/motion",
    "licence": "MIT",
-   "note": "For React and plain web pages."
+   "note": "React or plain web. Springs built in."
   }
+ ],
+ "links": [
+  "overshoot",
+  "easeout",
+  "follow-through"
  ],
  "colour": "#f5a25d"
 }

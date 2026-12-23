@@ -1,0 +1,28 @@
+{
+ "id": "morphing",
+ "topic": "motion",
+ "name": "Morphing",
+ "when": "later",
+ "say": "Turn one shape smoothly into another",
+ "what": "One outline bends and flows into a different one, like a play button becoming pause. It links two states. Very different shapes can twist into a mess halfway.",
+ "tell": "Animate the SVG path from the first shape to the second. Without a library, both paths need the same commands in the same order (SVG <animate>; Safari ignores CSS d). Otherwise use a morphing library, and check the halfway frames.",
+ "words": "shape change transform blob icon turns into svg path tween",
+ "image": "pictures/morphing.svg",
+ "url": "https://gsap.com/docs/v3/Plugins/MorphSVGPlugin/",
+ "ready": [
+  {
+   "name": "KUTE.js",
+   "by": "thednp",
+   "url": "https://thednp.github.io/kute.js/svgMorph.html",
+   "code": "https://github.com/thednp/kute.js",
+   "licence": "MIT",
+   "note": "Plain JavaScript. Morphs SVG paths."
+  }
+ ],
+ "links": [
+  "shared-element-transition",
+  "keyframe-animation",
+  "micro-interaction"
+ ],
+ "colour": "#f5a25d"
+}

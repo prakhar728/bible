@@ -1,0 +1,33 @@
+{
+ "id": "scroll-triggered-animation",
+ "topic": "motion",
+ "name": "Scroll-triggered animation",
+ "when": "later",
+ "say": "Make things appear as I scroll down",
+ "what": "An animation starts when its element scrolls into view. It can pace a long page. If it is slow or repeats every time, readers wait for content, and some never see it.",
+ "tell": "When an element enters the viewport, play its animation once (IntersectionObserver, or Motion whileInView). Keep content readable if scripts fail, and show it without movement for reduced motion.",
+ "words": "scroll reveal fade in on scroll appear into view aos entrance",
+ "image": "pictures/scroll-triggered-animation.svg",
+ "try": {
+  "off": "pictures/scroll-triggered-animation-off.svg",
+  "on": "pictures/scroll-triggered-animation-on.svg",
+  "see": "On, each box pops up as it crosses the dashed line. Off, it is just there."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API",
+ "ready": [
+  {
+   "name": "Motion",
+   "by": "Motion",
+   "url": "https://motion.dev/docs/react-scroll-animations",
+   "code": "https://github.com/motiondivision/motion",
+   "licence": "MIT",
+   "note": "React (whileInView) or plain JS (inView)."
+  }
+ ],
+ "links": [
+  "stagger",
+  "parallax",
+  "scroll-snapping"
+ ],
+ "colour": "#f5a25d"
+}

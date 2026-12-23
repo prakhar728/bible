@@ -3,15 +3,17 @@
  "topic": "motion",
  "name": "Stagger",
  "when": "later",
- "say": "They come in one after another",
- "what": "Items appear with a tiny delay between them, like a wave.",
- "tell": "Stagger list items by about 40 ms.",
- "pic": "stagger",
- "links": [
-  "easeout",
-  "skel"
- ],
- "words": "one by one after another wave list appear animation",
+ "say": "Bring them in one after another",
+ "what": "Each item in a group starts a beat after the one before, so they arrive like a wave. It guides the eye. With a long list the last items keep people waiting.",
+ "tell": "Animate list items with a small delay between each (start with about 0.05 seconds) and cap the total so long lists do not crawl. Run it when the group first appears, not on every update.",
+ "words": "one by one cascade wave delay sequence list appear",
+ "image": "pictures/stagger.svg",
+ "try": {
+  "off": "pictures/stagger-off.svg",
+  "on": "pictures/stagger-on.svg",
+  "see": "On, the rows slide in as a wave. Off, they all land at once."
+ },
+ "url": "https://motion.dev/docs/stagger",
  "ready": [
   {
    "name": "Motion",
@@ -19,8 +21,13 @@
    "url": "https://motion.dev/docs/stagger",
    "code": "https://github.com/motiondivision/motion",
    "licence": "MIT",
-   "note": "For React and plain web pages."
+   "note": "React or plain web. One-line delays."
   }
+ ],
+ "links": [
+  "easeout",
+  "scroll-triggered-animation",
+  "skel"
  ],
  "colour": "#f5a25d"
 }

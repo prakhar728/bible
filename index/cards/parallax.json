@@ -3,23 +3,22 @@
  "topic": "motion",
  "name": "Parallax",
  "when": "later",
- "say": "The background moves slower",
- "what": "Near things move faster than far things as you scroll, so the page feels deep. Too much can make people dizzy.",
- "tell": "Add subtle parallax to the hero, and turn it off for reduced motion.",
- "pic": "para",
+ "say": "Make the background move slower",
+ "what": "Far layers move more slowly than near ones, so a flat page or game seems to have depth. Too much of it can make people dizzy, and it can stutter on phones.",
+ "seen": "Moon Patrol (1982) is often credited with making it popular.",
+ "tell": "Move background layers more slowly than the foreground as the view scrolls, using transform only. Keep it subtle, and turn it off when the person has asked for reduced motion.",
+ "words": "depth 3d background slower scroll layers moving scenery",
+ "image": "pictures/parallax.svg",
+ "try": {
+  "off": "pictures/parallax-off.svg",
+  "on": "pictures/parallax-on.svg",
+  "see": "On, mountains crawl while trees rush by. Off, everything slides as one flat sheet."
+ },
+ "url": "https://en.wikipedia.org/wiki/Parallax_scrolling",
  "links": [
-  "hero"
- ],
- "words": "depth 3d background slower scroll layers",
- "ready": [
-  {
-   "name": "Lenis",
-   "by": "darkroom.engineering",
-   "url": "https://lenis.darkroom.engineering",
-   "code": "https://github.com/darkroomengineering/lenis",
-   "licence": "MIT",
-   "note": "Smooth scrolling to build parallax on."
-  }
+  "scroll-triggered-animation",
+  "reduced-motion",
+  "camera-look-ahead"
  ],
  "colour": "#f5a25d"
 }

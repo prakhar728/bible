@@ -1,0 +1,41 @@
+{
+ "id": "page-transition",
+ "topic": "motion",
+ "name": "Page transition",
+ "when": "later",
+ "say": "Don’t just jump to the next page",
+ "what": "A short animation between one page and the next, such as a fade or a slide, so people see where they went. A slow one makes the whole site feel slow.",
+ "tell": "Animate between pages briefly (start with about 0.3 seconds). Web: the View Transition API, using @view-transition { navigation: auto; } between same-origin pages. Skip it for reduced motion, and where unsupported just switch pages.",
+ "words": "slide between pages fade to next screen change route animation smooth navigation",
+ "image": "pictures/page-transition.svg",
+ "try": {
+  "off": "pictures/page-transition-off.svg",
+  "on": "pictures/page-transition-on.svg",
+  "see": "On, the new page slides over the old one. Off, it blinks into place."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API",
+ "ready": [
+  {
+   "name": "swup",
+   "by": "gmrchk and daun",
+   "url": "https://swup.js.org",
+   "code": "https://github.com/swup/swup",
+   "licence": "MIT",
+   "note": "For server pages. Seeking new maintainers."
+  },
+  {
+   "name": "barba.js",
+   "by": "barba.js team",
+   "url": "https://barba.js.org",
+   "code": "https://github.com/barbajs/barba",
+   "licence": "MIT",
+   "note": "Full control of the animation, any site."
+  }
+ ],
+ "links": [
+  "shared-element-transition",
+  "duration",
+  "reduced-motion"
+ ],
+ "colour": "#f5a25d"
+}
