@@ -1,0 +1,27 @@
+{
+ "id": "ai-spend-limit",
+ "topic": "builders",
+ "name": "AI spending limit",
+ "aka": [
+  "Spend cap",
+  "Budget cap"
+ ],
+ "when": "now",
+ "say": "Don't let the AI run up a huge bill",
+ "what": "A cap on how much your AI calls may cost in a month. A leaked key or a runaway loop can spend fast. A hard cap stops requests, so your feature goes down with it; an alert only tells you.",
+ "tell": "Before launch set a monthly spend limit in the AI provider's console (switch on the hard stop if it is separate), plus an alert well below it. Also limit requests per user and cap the output length of each call. When the limit is hit, show a clear message instead of retrying.",
+ "words": "budget cap bill cost control api charges token usage runaway expensive llm",
+ "image": "pictures/ai-spend-limit.svg",
+ "try": {
+  "off": "pictures/ai-spend-limit-off.svg",
+  "on": "pictures/ai-spend-limit-on.svg",
+  "see": "The same rising usage. Off, the cost climbs past the line. On, requests stop there."
+ },
+ "url": "https://developers.openai.com/api/docs/guides/spend-limits",
+ "links": [
+  "rate",
+  "usage-based-billing",
+  "secret-scanning"
+ ],
+ "colour": "#a793f5"
+}

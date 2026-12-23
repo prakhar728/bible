@@ -1,0 +1,28 @@
+{
+ "id": "supabase",
+ "topic": "builders",
+ "name": "Supabase",
+ "when": "either",
+ "say": "A database and logins, but with real SQL",
+ "what": "A hosted backend built on the Postgres database, with logins, files and live updates. It is open source. Without row-level security, exposed tables can be open to anyone; free projects pause after a quiet week.",
+ "tell": "Use Supabase for data and login. Enable row-level security on every table in an exposed schema and write policies per role. Keep the secret key (or the older service_role key) on the server only, since it skips those rules. Do not rely on a free project for anything that must stay up.",
+ "words": "postgres backend open source sql rls hosted auth as a service",
+ "image": "pictures/supabase.svg",
+ "url": "https://supabase.com/docs/guides/getting-started/architecture",
+ "ready": [
+  {
+   "name": "Supabase",
+   "by": "Supabase",
+   "url": "https://supabase.com",
+   "code": "https://github.com/supabase/supabase",
+   "licence": "Apache-2.0",
+   "note": "Built on Postgres. Hosted or self-run."
+  }
+ ],
+ "links": [
+  "row-level-security",
+  "postgresql",
+  "backend-as-a-service"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "admin-panel",
+ "topic": "builders",
+ "name": "Admin panel",
+ "aka": [
+  "Admin dashboard",
+  "Back office"
+ ],
+ "when": "later",
+ "say": "Give me a page to edit what's in my app",
+ "what": "A private set of screens to list, search, add and fix the records in your app. Tools can generate it from your data. It is for trusted staff: it can change anything, so it needs a locked door.",
+ "tell": "Generate an admin panel from the data model instead of hand-building tables. Require login with a staff role, check permissions on the server, ask before deleting and log who changed what. Django: use the built-in admin; it is meant for internal management, not as your users' interface.",
+ "words": "back office dashboard crud manage users data editor moderate backoffice",
+ "image": "pictures/admin-panel.svg",
+ "url": "https://docs.djangoproject.com/en/stable/ref/contrib/admin/",
+ "ready": [
+  {
+   "name": "react-admin",
+   "by": "Marmelab",
+   "url": "https://marmelab.com/react-admin/",
+   "code": "https://github.com/marmelab/react-admin",
+   "licence": "MIT",
+   "note": "React, any API. Paid extras exist."
+  },
+  {
+   "name": "Filament",
+   "by": "Filament",
+   "url": "https://filamentphp.com",
+   "code": "https://github.com/filamentphp/filament",
+   "licence": "MIT",
+   "note": "For Laravel (PHP)."
+  }
+ ],
+ "links": [
+  "internal-tool-builder",
+  "roles-and-permissions",
+  "data-table"
+ ],
+ "colour": "#a793f5"
+}

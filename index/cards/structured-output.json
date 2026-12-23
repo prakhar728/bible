@@ -1,0 +1,44 @@
+{
+ "id": "structured-output",
+ "topic": "builders",
+ "name": "Structured output (JSON)",
+ "aka": [
+  "Structured outputs"
+ ],
+ "when": "now",
+ "say": "Make the AI answer in boxes I can read",
+ "what": "You give the AI a form to fill, as a JSON schema, and the answer comes back in that shape, so your code can use it. The right shape does not mean right facts, and a refusal or cut-off answer may not match.",
+ "tell": "When code reads the answer, use the provider's structured output feature with a JSON schema instead of asking for JSON in the prompt. Keep the schema small, check for refusals and cut-off answers, and validate values such as dates, ids and ranges before using them.",
+ "words": "mode ai reply format parse fields extract data llm predictable",
+ "image": "pictures/structured-output.svg",
+ "try": {
+  "off": "pictures/structured-output-off.svg",
+  "on": "pictures/structured-output-on.svg",
+  "see": "The same AI reply. Off, the app cannot read the text. On, named fields fill the form."
+ },
+ "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+ "ready": [
+  {
+   "name": "Instructor",
+   "by": "Jason Liu",
+   "url": "https://python.useinstructor.com",
+   "code": "https://github.com/567-labs/instructor",
+   "licence": "MIT",
+   "note": "Python. Validates and retries."
+  },
+  {
+   "name": "Outlines",
+   "by": "dottxt",
+   "url": "https://github.com/dottxt-ai/outlines",
+   "code": "https://github.com/dottxt-ai/outlines",
+   "licence": "Apache-2.0",
+   "note": "Python. Shapes output as it generates."
+  }
+ ],
+ "links": [
+  "tool-calling",
+  "input-validation",
+  "json"
+ ],
+ "colour": "#a793f5"
+}
