@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 People can describe what they want ("some way to spread out all the requests") without knowing its name (load balancer). Show them the names, with pictures, and let them choose. Assume they don't code.
 
-Files beside this one: `canvas.html` (the page, never edit it), `get.sh`, `check.sh` with `check.py`, `look.py`, and `examples/` (three finished canvases; read `podcast.json` before writing your own, it was made with this skill).
+Files beside this one: `canvas.html` (the page, never edit it), `get.sh`, `check.sh` with `check.py`, `look.py`, `pack.py`, and `examples/` (three finished canvases; read `podcast.json` before writing your own, it was made with this skill).
 
 ## 1. Get the idea
 
@@ -124,7 +124,7 @@ Then look at it. `python3 <this skill's folder>/look.py <folder>` draws every pi
 
 ## 6. Show it
 
-Create a private Claude artifact from the folder: `index.html`, `world.json` and everything in `pictures/`. If your artifact tool takes only one file, move each picture into its entry's `svg` field (and into `try`'s `off` and `on`) and put the JSON inside `<script id="data">` in your copy of `index.html`, writing `</` as `<\/`. Give the page the `db` capability, writable by its owner, so the cart can save. If you can't create artifacts, embed the JSON the same way and give them the file to open in a browser.
+Create a private Claude artifact from the folder: `index.html`, `world.json` and everything in `pictures/`. If your artifact tool takes only one file, `python3 <this skill's folder>/pack.py <folder> <out.html>` puts everything into one page. Give the page the `db` capability, writable by its owner, so the cart can save. If you can't create artifacts, pack it the same way and give them that file to open in a browser.
 
 Then name the one to three assumptions that would change the most if you're wrong, in plain words, so they can correct you. Then say: the link, and "Click a box to see what it is. Press **Add to cart** on the ones you want, then **Cart**, then **Check out**. Come back here and type done."
 
