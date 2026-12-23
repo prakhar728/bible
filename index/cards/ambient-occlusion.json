@@ -2,12 +2,22 @@
  "id": "ambient-occlusion",
  "topic": "graphics-3d",
  "name": "Ambient occlusion",
+ "aka": [
+  "AO",
+  "SSAO"
+ ],
  "when": "later",
  "say": "Darken the corners so it feels solid",
  "what": "Adds soft shade in creases and where things touch, where less light would get in. Objects stop looking like they float. The live versions cost speed and can leave grainy halos.",
+ "seen": "Crysis, in 2007, was the first to do it live.",
  "tell": "For still scenes, bake ambient occlusion into a texture (three.js: aoMap, which needs UVs). For moving scenes add a screen-space pass (GTAO or N8AO). Start with a small radius and modest strength, and allow turning it off on slow devices.",
  "words": "ao ssao gtao hbao contact shading crevice corner shadow",
  "image": "pictures/ambient-occlusion.svg",
+ "try": {
+  "off": "pictures/ambient-occlusion-off.svg",
+  "on": "pictures/ambient-occlusion-on.svg",
+  "see": "The same room. On, corners get soft shade and the box sits on the floor."
+ },
  "links": [
   "shadow-mapping",
   "post-processing"

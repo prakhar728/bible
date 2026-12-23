@@ -38,6 +38,19 @@ def card_problems(o, folder='.', any_colour=False):
         elif o['image'].endswith('.svg'): s = open(os.path.join(folder, o['image'])).read()
     if s is not None:
         a, b = svg_problems(s, any_colour); e += a; w += b
+    t = o.get('try')
+    if t is not None:
+        for k in ('off', 'on'):
+            v = str(t.get(k, ''))
+            if not v.startswith('<svg'):
+                f = os.path.join(folder, v)
+                if not re.fullmatch(r'pictures/[\w-]+\.svg', v) or not os.path.isfile(f): e.append(f'try: no picture for {k}'); continue
+                v = open(f).read()
+            a, b = svg_problems(v, any_colour); e += [f'try {k}: {x}' for x in a]; w += [f'try {k}: {x}' for x in b]
+        if not t.get('see'): e.append('try is missing see')
+        if len(t.get('see', '')) > 90: w.append('try: see is over 90 characters')
+    if not isinstance(o.get('aka', []), list) or len(o.get('aka', [])) > 3: e.append('aka must be a list of up to 3 names')
+    if len(o.get('seen', '')) > 70: w.append('seen is over 70 characters')
     r = o.get('ready', [])
     if len(r) > 3: e.append('at most 3 ready items')
     for q in r:

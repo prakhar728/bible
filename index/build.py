@@ -32,7 +32,7 @@ for i, o in cards.items():
         for l in o.get(k, []):
             if not isinstance(l, str): E.append(f'{i}: {k} must be a list of ids')
             elif l not in cards and l not in have: E.append(f'{i}: {k} names missing card {l}')
-used = {o['image'] for o in cards.values() if 'image' in o}
+used = {o['image'] for o in cards.values() if 'image' in o} | {o['try'][k] for o in cards.values() if 'try' in o for k in ('off', 'on') if k in o['try']}
 E += [f'pictures/{os.path.basename(p)} is not used' for p in glob.glob(f'{root}/pictures/*') if 'pictures/' + os.path.basename(p) not in used]
 if '--online' in sys.argv:
     urls, repos = {}, {}
@@ -64,7 +64,7 @@ if not new and not E:
     clean = lambda s: re.sub(r'\s*[|\n]\s*', ' ', str(s or ''))
     with open(f'{here}/find.txt', 'w') as f:
         for i, o in sorted(cards.items(), key=lambda x: (x[1]['topic'], x[0])):
-            f.write(' | '.join(map(clean, (i, o['topic'], o['name'], o['say'], o.get('words'), o['what']))) + '\n')
+            f.write(' | '.join(map(clean, (i, o['topic'], o['name'], o['say'], ' '.join([o.get('words', ''), *o.get('aka', [])]), o['what']))) + '\n')
     for t in topics: t['cards'] = sum(o['topic'] == t['id'] for o in cards.values())
     open(f'{here}/topics.json', 'w').write('[\n' + ',\n'.join(json.dumps(t, ensure_ascii=False) for t in topics) + '\n]\n')
 sys.exit(bool(E))

@@ -30,6 +30,11 @@ A card helps someone who knows what they want but not what it's called. One card
 - `links`: up to 3 closely related cards. `kinds`: ids of 2 to 4 cards that are types of this one.
 - `url`: the best page to learn more. Open it and read it first. Leave it out rather than guess. Link to where a redirect lands, and check that page is still about this exact thing, not a formula or class with a similar name, a real-world version of a game term, or a page that mentions it once.
 
+- `aka`: up to 3 other real names for the same thing, each one seen in a source. Leave out if there are none.
+- `seen`: where people have already met it, 70 characters at most, such as “Celeste gives you a tenth of a second.” Check it in a source. Leave it out rather than guess.
+
+Look at other dictionaries and docs to learn, but write every word and draw every picture yourself. Never copy text, pictures or animations. Don't collect content from sites whose terms forbid it, such as hypercho.com.
+
 ## Already built (`ready`)
 Up to 3 polished, working, open-source versions, best first. Many cards need none: don't force it.
 - `url` shows it working if such a page exists, otherwise its docs. `code` is the repository.
@@ -48,6 +53,18 @@ Draw the thing **doing its job**, so someone gets it without reading. Never copy
 - Animate with `<animate>` or `<animateTransform>`: slow, calm loops of 2 to 5 seconds, `repeatCount="indefinite"`. No fast flashing. **The first frame must make sense alone**, because small cards show only that. So start the loop at its key moment, not at the beginning.
 - Gradients, clips and filters are fine. Start every `id` inside the picture with the card's id, so pictures never clash on one page.
 - No scripts, no outside files, no `<image>`, no `<foreignObject>`.
+
+## Off and On (`try`)
+The best way to explain a thing is to switch it off. Add this whenever the card makes a difference people can see or feel. Skip it for tools, file types, and anything where “off” means nothing.
+
+```json
+"try": { "off": "pictures/bloom-off.svg", "on": "pictures/bloom-on.svg", "see": "The same neon sign. On, its light spills into the air around it." }
+```
+- Draw one scene twice. **Only the thing itself changes**: same objects, same places, same timing, same `dur`, so people can switch in the middle and compare.
+- Off must be fair: what really happens without it, not a broken version.
+- Don't write “off” or “on” in the pictures. The buttons say it.
+- `see`: one or two short sentences saying what to look at, 90 characters at most.
+- The card's own `image` stays, for the small view.
 
 ## Check
 ```sh

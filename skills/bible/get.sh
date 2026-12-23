@@ -29,6 +29,5 @@ find) all=$(file find.txt) || lost
 cards) dir=$1; shift; mkdir -p "$dir/pictures" || exit 1; bad=0
   for id in "$@"; do ok "$id" || { bad=1; continue; }
     c=$(file "cards/$id.json") && [ -n "$c" ] || { echo "No card: $id" >&2; bad=1; continue; }
-    printf '%s\n' "$c"; p=$(printf '%s' "$c" | sed -n 's/.*"image": *"pictures\/\([A-Za-z0-9_-]*\.[a-z]*\)".*/\1/p' | head -1)
-    [ -n "$p" ] && { file "pictures/$p" > "$dir/pictures/$p" || bad=1; }; done; exit $bad;;
+    printf '%s\n' "$c"; for p in $(printf '%s' "$c" | grep -o '"pictures/[A-Za-z0-9_-]*\.[a-z]*"' | tr -d '"'); do file "$p" > "$dir/$p" || bad=1; done; done; exit $bad;;
 *) sed -n '2,8p' "$0" | sed 's/^# *//'; exit 2;; esac

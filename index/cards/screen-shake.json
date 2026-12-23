@@ -2,12 +2,21 @@
  "id": "screen-shake",
  "topic": "game-feel",
  "name": "Screen shake",
+ "aka": [
+  "Camera shake"
+ ],
  "when": "later",
  "say": "Make the screen rumble when I hit",
  "what": "The camera jolts for a moment on a big hit or blast, so you feel the force. Too much of it tires the eyes and can make people feel sick, so let them turn it off.",
+ "seen": "Celeste shakes the screen when you dash.",
  "tell": "Keep a trauma value from 0 to 1. Add 0.2 for small hits and 0.5 for big ones, let it fall steadily, and set shake strength to trauma squared. Drive it with smooth noise: move and tilt a 2D camera, only rotate a 3D one. Add an off switch.",
  "words": "camera shake rumble quake impact jolt explosion vibrate trauma",
  "image": "pictures/screen-shake.svg",
+ "try": {
+  "off": "pictures/screen-shake-off.svg",
+  "on": "pictures/screen-shake-on.svg",
+  "see": "The same landing twice. On, the whole screen jolts with it."
+ },
  "url": "https://www.gdcvault.com/play/1023146/Math-for-Game-Programmers-Juicing",
  "ready": [
   {

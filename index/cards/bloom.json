@@ -2,12 +2,21 @@
  "id": "bloom",
  "topic": "graphics-3d",
  "name": "Bloom",
+ "aka": [
+  "Glow"
+ ],
  "when": "later",
  "say": "Make the bright bits glow",
  "what": "Bright parts spill soft light around them, like neon at night. It makes simple shapes look rich. Too much turns everything to fog, and it costs some speed.",
+ "seen": "Ico, and Tron 2.0 made it popular.",
  "tell": "Add bloom as a post-processing pass, with tone mapping on (three.js: UnrealBloomPass in an EffectComposer, then OutputPass). As a starting point try strength 0.6, radius 0.4, threshold 0.85, then tune by eye so only bright things glow.",
  "words": "glow neon light shine halo glare lightsaber",
  "image": "pictures/bloom.svg",
+ "try": {
+  "off": "pictures/bloom-off.svg",
+  "on": "pictures/bloom-on.svg",
+  "see": "The same neon sign. On, its light spills into the air around it."
+ },
  "links": [
   "post-processing",
   "fresnel"
