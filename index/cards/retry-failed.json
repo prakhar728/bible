@@ -1,0 +1,27 @@
+{
+ "id": "retry-failed",
+ "topic": "review",
+ "name": "Retry failed items",
+ "aka": [
+  "Re-run failed jobs"
+ ],
+ "when": "later",
+ "say": "Just redo the ones that didn’t work",
+ "what": "When part of a big job fails, run only the failed pieces again and leave the good ones alone. A piece that half worked the first time may happen twice.",
+ "seen": "GitHub Actions has a “Re-run failed jobs” button.",
+ "tell": "Record success or failure and the error for each item. Offer “Retry failed” that reruns only those, safely repeatable so nothing is sent or charged twice, and show which will fail again until something is fixed.",
+ "words": "rerun re-run failed jobs try again only errors partial failure resume",
+ "image": "pictures/retry-failed.svg",
+ "try": {
+  "off": "pictures/retry-failed-off.svg",
+  "on": "pictures/retry-failed-on.svg",
+  "see": "Two of eight failed. On, only those two run again."
+ },
+ "url": "https://docs.github.com/en/actions/how-tos/manage-workflow-runs/re-run-workflows-and-jobs",
+ "links": [
+  "retry-with-backoff",
+  "result-page",
+  "job-queue"
+ ],
+ "colour": "#78cc8f"
+}

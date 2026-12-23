@@ -1,0 +1,26 @@
+{
+ "id": "cancel-job",
+ "topic": "review",
+ "name": "Cancel button",
+ "aka": [
+  "Abort"
+ ],
+ "when": "now",
+ "say": "Let me stop it halfway",
+ "what": "A way to call off a slow job without closing the whole app. Say what happens to the part already done: emails already sent can’t come back.",
+ "tell": "Give any job over about 10 seconds a visible Cancel button. Actually stop the work, on the server too, not just the progress display (in a browser, AbortController stops the request but the server may carry on). Check for the cancel between items, clean up half-made files and report how much was done.",
+ "words": "stop abort interrupt kill halt long task upload export running",
+ "image": "pictures/cancel-job.svg",
+ "try": {
+  "off": "pictures/cancel-job-off.svg",
+  "on": "pictures/cancel-job-on.svg",
+  "see": "Sending 500 emails, then second thoughts. On, it stops partway."
+ },
+ "url": "https://learn.microsoft.com/en-us/windows/win32/uxguide/progress-bars",
+ "links": [
+  "time-left",
+  "job-queue",
+  "retry-failed"
+ ],
+ "colour": "#78cc8f"
+}

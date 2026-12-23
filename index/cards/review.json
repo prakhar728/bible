@@ -2,17 +2,30 @@
  "id": "review",
  "topic": "review",
  "name": "Human in the loop",
- "when": "now",
- "say": "Ask me before anything gets cut",
- "what": "The app suggests and you decide. AI will sometimes pick your best joke. It takes a few minutes per episode, but saves you from bad cuts.",
- "tell": "Show every suggested cut with its reason, a play button, and Keep and Cut choices. Export only the cuts the user approved.",
- "links": [
-  "ai-cuts",
-  "waveform",
-  "edl"
+ "aka": [
+  "HITL"
  ],
- "words": "approve confirm review check mistakes preview human-in-the-loop",
- "url": "https://en.wikipedia.org/wiki/Human-in-the-loop",
+ "when": "now",
+ "say": "Let AI suggest, but I get the final say",
+ "what": "The computer proposes and a person decides before anything happens. It catches the AI’s bad calls, but it takes time, and people tend to stop looking closely if it is usually right.",
+ "tell": "Show each AI suggestion with its reason and enough context to judge it (for a cut in a recording, a play button), and accept, edit and reject choices. Act only on what the person approved, keep the original and record what they changed.",
+ "words": "approve confirm ai check mistakes hitl oversight keep or cut decide",
  "image": "pictures/review.svg",
+ "url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+ "ready": [
+  {
+   "name": "LangGraph",
+   "by": "LangChain",
+   "url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+   "code": "https://github.com/langchain-ai/langgraph",
+   "licence": "MIT",
+   "note": "Python. Pauses until a person answers."
+  }
+ ],
+ "links": [
+  "confidence-threshold",
+  "ai-cuts",
+  "waveform"
+ ],
  "colour": "#78cc8f"
 }
