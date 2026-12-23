@@ -1,0 +1,27 @@
+{
+ "id": "write-ahead-log",
+ "topic": "data-safety",
+ "name": "Write-ahead log",
+ "aka": [
+  "WAL"
+ ],
+ "when": "later",
+ "say": "Don’t lose a save if the power cuts out",
+ "what": "The database first notes each change in a log on disk, then updates the real tables. After a crash it replays the log. Settings that skip the flush to disk can still lose the latest saves.",
+ "seen": "PostgreSQL always uses one; SQLite can.",
+ "tell": "Keep the database’s write-ahead log on and never trade it away for speed. SQLite: PRAGMA journal_mode=WAL, plus synchronous=FULL if every save must survive a power cut; not over network drives. PostgreSQL: leave fsync on.",
+ "words": "wal journal crash power cut half saved corrupt database durable",
+ "image": "pictures/write-ahead-log.svg",
+ "try": {
+  "off": "pictures/write-ahead-log-off.svg",
+  "on": "pictures/write-ahead-log-on.svg",
+  "see": "Power fails mid-save. Off, the row is half written. On, the log finishes it."
+ },
+ "url": "https://www.postgresql.org/docs/current/wal-intro.html",
+ "links": [
+  "point-in-time-recovery",
+  "append-only-log",
+  "transaction"
+ ],
+ "colour": "#a793f5"
+}

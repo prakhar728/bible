@@ -1,0 +1,41 @@
+{
+ "id": "backup",
+ "topic": "data-safety",
+ "name": "Backup",
+ "when": "now",
+ "say": "Save a spare copy in case I lose it all",
+ "what": "A separate copy of your data that you can restore after a mistake, crash or theft. A copy on the same machine, or a live mirror that repeats every delete, isn’t a real backup.",
+ "tell": "Back up the database and uploaded files automatically (start with about daily, more often if losing a day is too much), keep the copies on a different machine or service, encrypt them, keep several older versions, and alert someone when a run fails. Practise restoring.",
+ "words": "spare copy lost my data restore save database files disk died crash",
+ "image": "pictures/backup.svg",
+ "try": {
+  "off": "pictures/backup-off.svg",
+  "on": "pictures/backup-on.svg",
+  "see": "The disk breaks. Off, everything is gone. On, it comes back from the spare copy."
+ },
+ "url": "https://en.wikipedia.org/wiki/Backup",
+ "ready": [
+  {
+   "name": "restic",
+   "by": "restic team",
+   "url": "https://restic.net/",
+   "code": "https://github.com/restic/restic",
+   "licence": "BSD-2-Clause",
+   "note": "Command line. Encrypted backups to clouds."
+  },
+  {
+   "name": "Kopia",
+   "by": "Kopia",
+   "url": "https://kopia.io/",
+   "code": "https://github.com/kopia/kopia",
+   "licence": "Apache-2.0",
+   "note": "Has a desktop app as well as commands."
+  }
+ ],
+ "links": [
+  "3-2-1-backup-rule",
+  "restore-test",
+  "incremental-backup"
+ ],
+ "colour": "#a793f5"
+}

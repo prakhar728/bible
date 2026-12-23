@@ -1,0 +1,31 @@
+{
+ "id": "change-data-capture",
+ "topic": "data-safety",
+ "name": "Change data capture",
+ "aka": [
+  "CDC"
+ ],
+ "when": "later",
+ "say": "Tell my other systems when a row changes",
+ "what": "Watches the database for new, changed and deleted rows and passes each change on, so search, caches and reports stay in step. It is one more moving part to watch.",
+ "tell": "Stream changes from the database’s own transaction log rather than polling or writing to two places. Make consumers safe to run twice, handle deletes, and monitor lag. Debezium does this for common databases.",
+ "words": "cdc sync databases stream updates trigger keep search results in step listen changes",
+ "image": "pictures/change-data-capture.svg",
+ "url": "https://en.wikipedia.org/wiki/Change_data_capture",
+ "ready": [
+  {
+   "name": "Debezium",
+   "by": "Debezium community",
+   "url": "https://debezium.io/",
+   "code": "https://github.com/debezium/debezium",
+   "licence": "Apache-2.0",
+   "note": "Reads database logs. Often used with Kafka."
+  }
+ ],
+ "links": [
+  "append-only-log",
+  "cache-invalidation",
+  "pubsub"
+ ],
+ "colour": "#a793f5"
+}

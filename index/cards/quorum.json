@@ -1,0 +1,31 @@
+{
+ "id": "quorum",
+ "topic": "data-safety",
+ "name": "Quorum",
+ "aka": [
+  "Majority quorum"
+ ],
+ "when": "later",
+ "say": "Only count it when most servers agree",
+ "what": "A change counts once a majority of servers confirm it, so a few can fail and nothing agreed is lost. With too many down, the system stops accepting changes.",
+ "tell": "Run an odd number of voting servers (3 or 5) and require a majority to confirm each write: 3 of 5 tolerates 2 failures. Use a proven system such as etcd rather than writing your own voting.",
+ "words": "majority vote cluster consensus servers agree split brain raft nodes",
+ "image": "pictures/quorum.svg",
+ "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/majority-quorum.html",
+ "ready": [
+  {
+   "name": "etcd",
+   "by": "etcd project",
+   "url": "https://etcd.io/docs/v3.6/faq/",
+   "code": "https://github.com/etcd-io/etcd",
+   "licence": "Apache-2.0",
+   "note": "A small store that writes by majority."
+  }
+ ],
+ "links": [
+  "repl",
+  "eventual-consistency",
+  "fail"
+ ],
+ "colour": "#a793f5"
+}

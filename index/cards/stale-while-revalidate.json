@@ -1,0 +1,36 @@
+{
+ "id": "stale-while-revalidate",
+ "topic": "data-safety",
+ "name": "Stale-while-revalidate",
+ "aka": [
+  "SWR"
+ ],
+ "when": "either",
+ "say": "Show the old one while you fetch the new",
+ "what": "Shows the saved copy at once, then quietly fetches a newer one for next time or swaps it in. It feels fast, but people can briefly see old information.",
+ "tell": "Serve cached data immediately and refresh it in the background. HTTP: Cache-Control: max-age=600, stale-while-revalidate=30, with numbers to suit you. In React, SWR does this. Don’t use it for balances or permissions.",
+ "words": "instant loading show cached first refresh in background swr feels fast",
+ "image": "pictures/stale-while-revalidate.svg",
+ "try": {
+  "off": "pictures/stale-while-revalidate-off.svg",
+  "on": "pictures/stale-while-revalidate-on.svg",
+  "see": "Open the page again. Off, you wait. On, the last one shows while it updates."
+ },
+ "url": "https://web.dev/articles/stale-while-revalidate",
+ "ready": [
+  {
+   "name": "SWR",
+   "by": "Vercel",
+   "url": "https://vercel.com/oss/swr",
+   "code": "https://github.com/vercel/swr",
+   "licence": "MIT",
+   "note": "For React. Named after this pattern."
+  }
+ ],
+ "links": [
+  "cache",
+  "browser-cache",
+  "time-to-live"
+ ],
+ "colour": "#a793f5"
+}

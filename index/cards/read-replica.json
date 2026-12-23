@@ -1,0 +1,23 @@
+{
+ "id": "read-replica",
+ "topic": "data-safety",
+ "name": "Read replica",
+ "when": "later",
+ "say": "Stop big reports slowing the whole app",
+ "what": "A read-only copy of the database that takes some of the reading, leaving the main one for saving. It runs a little behind, so a fresh change may not show there yet.",
+ "tell": "Send heavy reports and read-only pages to a read replica and all writes to the primary. Right after a person saves, read their data from the primary. Monitor replication lag, and try indexes and caching first.",
+ "words": "slow database reporting queries scale reads second database copy standby lag",
+ "image": "pictures/read-replica.svg",
+ "try": {
+  "off": "pictures/read-replica-off.svg",
+  "on": "pictures/read-replica-on.svg",
+  "see": "A big report runs. Off, everyone waits behind it. On, it reads from the copy."
+ },
+ "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ReadRepl.html",
+ "links": [
+  "repl",
+  "eventual-consistency",
+  "materialized-view"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "time-to-live",
+ "topic": "data-safety",
+ "name": "Time to live",
+ "aka": [
+  "TTL"
+ ],
+ "when": "either",
+ "say": "Make this expire by itself after a while",
+ "what": "A timer on a saved item. When it runs out, the item is dropped or fetched again. Too long and people see old data; too short and you lose the benefit of saving it.",
+ "seen": "Every DNS record has one.",
+ "tell": "Give temporary data such as caches, sessions and one-time codes a time to live: short for data that changes often, longer for data that rarely does. Redis or Valkey: EXPIRE, or SET with EX. Overwriting a key with SET clears its timer.",
+ "words": "ttl expiry expire automatically timeout lifetime temporary auto delete max age",
+ "image": "pictures/time-to-live.svg",
+ "url": "https://redis.io/docs/latest/commands/expire/",
+ "links": [
+  "cache",
+  "cache-invalidation",
+  "data-retention"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "immutable-data",
+ "topic": "data-safety",
+ "name": "Immutable data",
+ "aka": [
+  "Immutability"
+ ],
+ "when": "either",
+ "say": "Never change it, make a new copy instead",
+ "what": "Once made, a value or record is never edited. A change creates a new version and the old one stays as it was. It makes surprises rarer, but copies take memory or storage.",
+ "tell": "Treat shared data as read-only: return a new object with the change instead of editing in place, and add a new version of important records instead of overwriting. JavaScript: Object.freeze is shallow; Immer helps.",
+ "words": "immutability read only unchangeable new version dont overwrite frozen mutate",
+ "image": "pictures/immutable-data.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Glossary/Immutable",
+ "ready": [
+  {
+   "name": "Immer",
+   "by": "immerjs",
+   "url": "https://immerjs.github.io/immer/",
+   "code": "https://github.com/immerjs/immer",
+   "licence": "MIT",
+   "note": "JavaScript. Write edits, get a new copy."
+  }
+ ],
+ "links": [
+  "append-only-log",
+  "elog"
+ ],
+ "colour": "#a793f5"
+}

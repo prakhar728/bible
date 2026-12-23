@@ -1,0 +1,21 @@
+{
+ "id": "write-through-cache",
+ "topic": "data-safety",
+ "name": "Write-through cache",
+ "aka": [
+  "Write-through"
+ ],
+ "when": "later",
+ "say": "Update the quick copy whenever I save",
+ "what": "Every save goes to the database and the cache together, so what is cached stays current. Saving takes a bit longer, and the cache fills with things nobody may ever read.",
+ "tell": "On each save, write the database first, then the cache, and treat a failed cache write by deleting that key. Give entries an expiry time too, and load on a miss so a new or emptied cache refills.",
+ "words": "keep quick copy up to date on save update both write policy fresh",
+ "image": "pictures/write-through-cache.svg",
+ "url": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/Strategies.html",
+ "links": [
+  "cache",
+  "cache-invalidation",
+  "time-to-live"
+ ],
+ "colour": "#a793f5"
+}

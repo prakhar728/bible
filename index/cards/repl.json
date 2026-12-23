@@ -3,15 +3,26 @@
  "topic": "data-safety",
  "name": "Replication",
  "when": "later",
- "say": "Keep a second copy somewhere else",
- "what": "Data is copied to other machines, so losing one doesn’t mean losing everything.",
- "tell": "Replicate the data to a second machine.",
- "pic": "repl",
- "links": [
-  "fail",
-  "cache"
- ],
- "words": "backup copy lose data duplicate",
+ "say": "Keep a second server that stays in step",
+ "what": "Every change is copied to another machine, so one can take over if the other dies. It isn’t a backup: a mistaken delete is copied across too.",
+ "tell": "Replicate to a second machine in another location, monitor how far behind it is, and practise switching to it. Keep separate backups with history, because replication also copies mistakes and corruption.",
+ "words": "mirror duplicate second server copy standby high availability lose data",
+ "image": "pictures/repl.svg",
  "url": "https://en.wikipedia.org/wiki/Replication_(computing)",
+ "ready": [
+  {
+   "name": "Litestream",
+   "by": "Ben Johnson",
+   "url": "https://litestream.io/",
+   "code": "https://github.com/benbjohnson/litestream",
+   "licence": "Apache-2.0",
+   "note": "SQLite. Restore from it; no standby. Beta."
+  }
+ ],
+ "links": [
+  "read-replica",
+  "fail",
+  "backup"
+ ],
  "colour": "#a793f5"
 }

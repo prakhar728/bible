@@ -1,0 +1,22 @@
+{
+ "id": "checksum",
+ "topic": "data-safety",
+ "name": "Checksum",
+ "when": "either",
+ "say": "Did the file arrive without damage?",
+ "what": "A short code worked out from a file. If the file changes, the code almost certainly changes too. It catches accidents; on its own it doesn’t prove who made the file.",
+ "tell": "Store a checksum with each important file and backup, and compare after uploading, downloading and restoring. Use SHA-256 if someone might tamper with the file, and get the expected value from a source they can’t change.",
+ "words": "corrupted file integrity verify hash sha256 md5 download damaged same file",
+ "image": "pictures/checksum.svg",
+ "try": {
+  "off": "pictures/checksum-off.svg",
+  "on": "pictures/checksum-on.svg",
+  "see": "One square flips on the way. Off, nobody notices. On, the codes don’t match."
+ },
+ "url": "https://en.wikipedia.org/wiki/Checksum",
+ "links": [
+  "restore-test",
+  "backup"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "cache-invalidation",
+ "topic": "data-safety",
+ "name": "Cache invalidation",
+ "when": "later",
+ "say": "I changed it but it still shows the old one",
+ "what": "Removing or replacing saved copies once the real data has changed. It is easy to forget one copy, in the browser, a CDN or the server, and keep showing old information.",
+ "tell": "When data changes, delete or update every cached copy that depends on it, in the same code path, and also give copies an expiry time as a safety net. TanStack Query: call invalidateQueries after a change.",
+ "words": "stale old data not updating refresh clear purge bust outdated",
+ "image": "pictures/cache-invalidation.svg",
+ "try": {
+  "off": "pictures/cache-invalidation-off.svg",
+  "on": "pictures/cache-invalidation-on.svg",
+  "see": "The price changes to $9. Off, the screen still says $8."
+ },
+ "url": "https://en.wikipedia.org/wiki/Cache_invalidation",
+ "ready": [
+  {
+   "name": "TanStack Query",
+   "by": "TanStack",
+   "url": "https://tanstack.com/query/latest/docs/framework/react/guides/query-invalidation",
+   "code": "https://github.com/TanStack/query",
+   "licence": "MIT",
+   "note": "For web apps. Marks old data to refetch."
+  }
+ ],
+ "links": [
+  "cache",
+  "time-to-live",
+  "write-through-cache"
+ ],
+ "colour": "#a793f5"
+}

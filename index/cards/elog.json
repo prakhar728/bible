@@ -2,26 +2,27 @@
  "id": "elog",
  "topic": "data-safety",
  "name": "Event sourcing",
- "when": "now",
+ "when": "later",
  "say": "Save everything that ever happened",
- "what": "You store each change in order, not just the final result. After a crash, you replay the list and get the exact same result back.",
- "tell": "Record every change in an append-only log and rebuild the state by replaying it.",
- "pic": "log",
- "links": [
-  "snap",
-  "single"
- ],
- "words": "history undo replay crash recover record",
+ "what": "You store each change as an event, in order, and work out the current state by replaying them. You get full history, but changing the shape of old events later is awkward.",
+ "tell": "Store each change as an immutable, named event with a time, and build current state and views by applying events in order. Snapshot long histories. Don’t send emails or charges again when replaying. Use it only where history matters.",
+ "words": "history replay events undo rebuild record every change ledger crash recover",
+ "image": "pictures/elog.svg",
  "url": "https://martinfowler.com/eaaDev/EventSourcing.html",
  "ready": [
   {
    "name": "eventsourcing",
    "by": "pyeventsourcing",
-   "url": "https://eventsourcing.readthedocs.io/",
+   "url": "https://eventsourcing.readthedocs.io/en/stable/",
    "code": "https://github.com/pyeventsourcing/eventsourcing",
    "licence": "BSD-3-Clause",
    "note": "For Python."
   }
+ ],
+ "links": [
+  "append-only-log",
+  "snap",
+  "audit-log"
  ],
  "colour": "#a793f5"
 }

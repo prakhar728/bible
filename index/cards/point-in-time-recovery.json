@@ -1,0 +1,44 @@
+{
+ "id": "point-in-time-recovery",
+ "topic": "data-safety",
+ "name": "Point-in-time recovery",
+ "aka": [
+  "PITR"
+ ],
+ "when": "later",
+ "say": "Rewind it to just before I broke it",
+ "what": "Restores a database to any chosen moment, using a full backup plus a saved log of every change since. You can only go back as far as the backup and log you kept.",
+ "tell": "Turn on point-in-time recovery: take regular full backups and continuously archive the change log off the server. Decide how far back to keep, and practise restoring to a chosen time into a new database. PostgreSQL: WAL archiving.",
+ "words": "undo bad query dropped table restore to a certain time go back rewind database pitr",
+ "image": "pictures/point-in-time-recovery.svg",
+ "try": {
+  "off": "pictures/point-in-time-recovery-off.svg",
+  "on": "pictures/point-in-time-recovery-on.svg",
+  "see": "A bad change at “oops”. Off, you go back to midnight. On, to just before it."
+ },
+ "url": "https://www.postgresql.org/docs/current/continuous-archiving.html",
+ "ready": [
+  {
+   "name": "pgBackRest",
+   "by": "David Steele and others",
+   "url": "https://pgbackrest.org/",
+   "code": "https://github.com/pgbackrest/pgbackrest",
+   "licence": "MIT",
+   "note": "For PostgreSQL. Full and partial backups."
+  },
+  {
+   "name": "Barman",
+   "by": "EnterpriseDB",
+   "url": "https://pgbarman.org/",
+   "code": "https://github.com/EnterpriseDB/barman",
+   "licence": "GPL-3.0",
+   "note": "For PostgreSQL servers. GPL, Python."
+  }
+ ],
+ "links": [
+  "write-ahead-log",
+  "backup",
+  "disaster-recovery"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "incremental-backup",
+ "topic": "data-safety",
+ "name": "Incremental backup",
+ "when": "later",
+ "say": "Only back up what changed since last time",
+ "what": "After one full copy, each run saves only what is new or changed, which is quicker and smaller. Restoring needs the pieces it builds on, so one broken link can matter.",
+ "tell": "Back up incrementally with a tool that handles the chain for you, take or verify a full copy regularly, check integrity, and test restoring before relying on it.",
+ "words": "only new changes faster smaller copies differential full",
+ "image": "pictures/incremental-backup.svg",
+ "url": "https://en.wikipedia.org/wiki/Incremental_backup",
+ "ready": [
+  {
+   "name": "restic",
+   "by": "restic team",
+   "url": "https://restic.net/",
+   "code": "https://github.com/restic/restic",
+   "licence": "BSD-2-Clause",
+   "note": "Command line. Stores only new data."
+  }
+ ],
+ "links": [
+  "backup",
+  "restore-test"
+ ],
+ "colour": "#a793f5"
+}

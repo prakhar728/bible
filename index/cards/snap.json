@@ -4,13 +4,15 @@
  "name": "Snapshot",
  "when": "later",
  "say": "A save point, like in a game",
- "what": "A saved copy of everything at one moment. After a crash you load it, then replay only what came later.",
- "tell": "Take regular snapshots so recovery doesn’t replay the full log.",
- "pic": "snap",
+ "what": "A picture of the data exactly as it was at one moment, to return to or start from. One kept on the same disk is lost if the disk is, so it doesn’t replace a backup.",
+ "tell": "Take a snapshot before risky changes such as upgrades and migrations, and on a schedule. When rebuilding from a log, load the latest snapshot and replay only what came after it. Keep real backups elsewhere too.",
+ "words": "save point restore copy moment before upgrade roll back faster rebuild",
+ "image": "pictures/snap.svg",
+ "url": "https://en.wikipedia.org/wiki/Snapshot_(computer_storage)",
  "links": [
-  "elog"
+  "elog",
+  "backup",
+  "rollback"
  ],
- "words": "save backup restore faster",
- "url": "https://martinfowler.com/eaaDev/EventSourcing.html",
  "colour": "#a793f5"
 }

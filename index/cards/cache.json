@@ -4,23 +4,30 @@
  "name": "Cache",
  "when": "later",
  "say": "Remember it so we don’t ask again",
- "what": "A small, fast copy of things people ask for often. The hard part is knowing when the copy is out of date.",
- "tell": "Cache reads that repeat often, and set when each copy expires.",
- "pic": "cache",
- "links": [
-  "repl"
- ],
- "words": "faster slow loading memory remember",
+ "what": "A small, fast copy of things that are asked for often, so you don’t fetch or work them out again. The hard part is knowing when the copy is out of date.",
+ "tell": "Cache reads that are slow and repeat often. Set when each copy expires, clear it when the data changes, include the user in the key for private data, and make sure the app still works if the cache is empty.",
+ "words": "faster slow loading memory remember speed up redis memcached",
+ "image": "pictures/cache.svg",
+ "try": {
+  "off": "pictures/cache-off.svg",
+  "on": "pictures/cache-on.svg",
+  "see": "Same question again. Off, a long trip each time. On, a nearby copy answers."
+ },
  "url": "https://en.wikipedia.org/wiki/Cache_(computing)",
  "ready": [
   {
    "name": "Valkey",
    "by": "Valkey",
-   "url": "https://valkey.io",
+   "url": "https://valkey.io/",
    "code": "https://github.com/valkey-io/valkey",
    "licence": "BSD-3-Clause",
    "note": "A fast, shared memory store."
   }
+ ],
+ "links": [
+  "cache-invalidation",
+  "time-to-live",
+  "browser-cache"
  ],
  "colour": "#a793f5"
 }

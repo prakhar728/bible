@@ -1,0 +1,18 @@
+{
+ "id": "append-only-log",
+ "topic": "data-safety",
+ "name": "Append-only log",
+ "when": "later",
+ "say": "Only ever add lines, never edit old ones",
+ "what": "A record where new entries go on the end and old ones are left alone, so history stays intact. Fix a mistake by adding a correction. It keeps growing, so plan how to trim or archive it.",
+ "tell": "Write entries only at the end with a time and sequence number, and block updates and deletes with database permissions. Correct mistakes with a new entry. Plan archiving, and keep personal data out where you can.",
+ "words": "ledger journal history only add never edit tamper records events",
+ "image": "pictures/append-only-log.svg",
+ "url": "https://en.wikipedia.org/wiki/Append-only",
+ "links": [
+  "elog",
+  "write-ahead-log",
+  "audit-log"
+ ],
+ "colour": "#a793f5"
+}
