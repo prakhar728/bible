@@ -1,0 +1,28 @@
+{
+ "id": "speech-translation",
+ "topic": "speech",
+ "name": "Speech translation",
+ "when": "later",
+ "say": "They speak Spanish, show it in English",
+ "what": "Turns speech in one language into text or speech in another. Errors stack up: a misheard word gets translated too. Don't rely on it alone for medical or legal matters.",
+ "tell": "Translate the speech and keep the original text alongside so people can check it. Whisper's translate task only goes into English, and its turbo model can't. Meta's SeamlessM4T and NLLB models are not for business use (CC BY-NC).",
+ "words": "translate other language dubbing interpret foreign english",
+ "image": "pictures/speech-translation.svg",
+ "url": "https://en.wikipedia.org/wiki/Speech_translation",
+ "ready": [
+  {
+   "name": "Whisper",
+   "by": "OpenAI",
+   "url": "https://github.com/openai/whisper",
+   "code": "https://github.com/openai/whisper",
+   "licence": "MIT",
+   "note": "Into English only. Not the turbo model."
+  }
+ ],
+ "links": [
+  "language-detection",
+  "live-captions",
+  "text-to-speech"
+ ],
+ "colour": "#a793f5"
+}

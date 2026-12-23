@@ -4,22 +4,27 @@
  "name": "Whisper",
  "when": "either",
  "say": "Do it free, on my own computer",
- "what": "A free model that runs on your machine, so recordings stay private. Long episodes are slow without a good graphics card. It often leaves out ums and uhs.",
- "tell": "Transcribe locally with OpenAI's open-source Whisper, with word_timestamps turned on.",
- "links": [
-  "deepgram",
-  "job-queue"
- ],
- "words": "openai private offline free local model",
+ "what": "OpenAI's free speech model that runs on your own machine, so recordings stay private. Big versions are slow without a good graphics card. It often drops ums and uhs, and can write things nobody said.",
+ "tell": "Transcribe locally with OpenAI Whisper (code and model weights are MIT), with word_timestamps on. Pick the model size by testing speed and accuracy on your own audio. Check long quiet stretches for invented text.",
+ "words": "openai private offline free local model on device",
+ "image": "pictures/whisper.svg",
  "url": "https://github.com/openai/whisper",
  "ready": [
   {
    "name": "whisper.cpp",
-   "by": "ggml",
+   "by": "ggml-org",
    "url": "https://github.com/ggml-org/whisper.cpp",
    "code": "https://github.com/ggml-org/whisper.cpp",
    "licence": "MIT",
-   "note": "Runs fast on a normal laptop."
+   "note": "Runs on your own machine, many platforms."
+  },
+  {
+   "name": "faster-whisper",
+   "by": "SYSTRAN",
+   "url": "https://github.com/SYSTRAN/faster-whisper",
+   "code": "https://github.com/SYSTRAN/faster-whisper",
+   "licence": "MIT",
+   "note": "Python. Faster Whisper, with word times."
   },
   {
    "name": "Whisper",
@@ -30,6 +35,10 @@
    "note": "The original, for Python."
   }
  ],
- "image": "pictures/whisper.svg",
+ "links": [
+  "deepgram",
+  "word-timestamps",
+  "job-queue"
+ ],
  "colour": "#a793f5"
 }

@@ -1,0 +1,44 @@
+{
+ "id": "word-timestamps",
+ "topic": "speech",
+ "name": "Word timestamps",
+ "aka": [
+  "Word-level timestamps"
+ ],
+ "when": "now",
+ "say": "Light up each word as it’s spoken",
+ "what": "The transcript records when every single word starts and ends. That lets you highlight along, jump to a word, or cut it out. The times can be slightly off, so leave a little room.",
+ "tell": "Request a start and end time for every word, not just every sentence (Whisper and faster-whisper: word_timestamps=True). Use them to highlight during playback and to seek when a word is clicked. Pad cuts slightly.",
+ "words": "karaoke highlight follow along timing click word jump sync timecodes",
+ "image": "pictures/word-timestamps.svg",
+ "try": {
+  "off": "pictures/word-timestamps-off.svg",
+  "on": "pictures/word-timestamps-on.svg",
+  "see": "On, each word has its own time and lights up in turn."
+ },
+ "url": "https://github.com/SYSTRAN/faster-whisper#word-level-timestamps",
+ "ready": [
+  {
+   "name": "faster-whisper",
+   "by": "SYSTRAN",
+   "url": "https://github.com/SYSTRAN/faster-whisper",
+   "code": "https://github.com/SYSTRAN/faster-whisper",
+   "licence": "MIT",
+   "note": "Python. Faster Whisper, with word times."
+  },
+  {
+   "name": "WhisperX",
+   "by": "m-bain",
+   "url": "https://github.com/m-bain/whisperX",
+   "code": "https://github.com/m-bain/whisperX",
+   "licence": "BSD-2-Clause",
+   "note": "Some language models: not for business use."
+  }
+ ],
+ "links": [
+  "forced-alignment",
+  "text-edit",
+  "transcript"
+ ],
+ "colour": "#a793f5"
+}

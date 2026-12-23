@@ -1,0 +1,44 @@
+{
+ "id": "barge-in",
+ "topic": "speech",
+ "name": "Barge-in",
+ "aka": [
+  "Interruption handling"
+ ],
+ "when": "later",
+ "say": "Let me interrupt while it’s talking",
+ "what": "When you start speaking, the voice assistant stops talking and listens. Without it you wait for the whole answer. A cough, an “mm-hm” or its own echo can stop it by mistake.",
+ "tell": "Keep listening while the app speaks. When the user starts talking, stop playback at once, drop the queued audio and remember only what was actually heard. Turn on echo cancellation and try to ignore short “mm-hm” sounds. For LiveKit in JavaScript, install @livekit/agents: the npm package livekit-agents is a flagged fake.",
+ "words": "interrupt cut in talk over stop talking voice assistant bot",
+ "image": "pictures/barge-in.svg",
+ "try": {
+  "off": "pictures/barge-in-off.svg",
+  "on": "pictures/barge-in-on.svg",
+  "see": "You say “Stop!”. Off, it talks on over you. On, it goes quiet."
+ },
+ "url": "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-barge-in.html",
+ "ready": [
+  {
+   "name": "Pipecat",
+   "by": "Pipecat",
+   "url": "https://docs.pipecat.ai/pipecat/fundamentals/interruptions",
+   "code": "https://github.com/pipecat-ai/pipecat",
+   "licence": "BSD-2-Clause",
+   "note": "Python. Has interruptions built in."
+  },
+  {
+   "name": "LiveKit Agents",
+   "by": "LiveKit",
+   "url": "https://docs.livekit.io/agents/logic/turns/",
+   "code": "https://github.com/livekit/agents",
+   "licence": "Apache-2.0",
+   "note": "Its turn model only works inside LiveKit."
+  }
+ ],
+ "links": [
+  "turn-detection",
+  "text-to-speech",
+  "voice-activity-detection"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "voice-activity-detection",
+ "topic": "speech",
+ "name": "Voice activity detection",
+ "aka": [
+  "VAD",
+  "Speech activity detection"
+ ],
+ "when": "now",
+ "say": "Can it tell talking from noise?",
+ "what": "Decides moment by moment whether someone is speaking, so typing or a slammed door isn't treated as talk. It can clip very quiet starts of words, and a TV counts as speech too.",
+ "tell": "Run a voice activity detector on the audio and only transcribe or send the parts with speech. Keep a little audio before and after each part so words are not clipped. Silero VAD takes 8,000 or 16,000 Hz audio.",
+ "words": "is someone talking speech or noise detect voice vad listening indicator",
+ "image": "pictures/voice-activity-detection.svg",
+ "try": {
+  "off": "pictures/voice-activity-detection-off.svg",
+  "on": "pictures/voice-activity-detection-on.svg",
+  "see": "Off reacts to anything loud. On lights up only for talking."
+ },
+ "url": "https://en.wikipedia.org/wiki/Voice_activity_detection",
+ "ready": [
+  {
+   "name": "Silero VAD",
+   "by": "Silero",
+   "url": "https://github.com/snakers4/silero-vad",
+   "code": "https://github.com/snakers4/silero-vad",
+   "licence": "MIT",
+   "note": "Small model, code and weights both MIT."
+  },
+  {
+   "name": "vad-web",
+   "by": "ricky0123",
+   "url": "https://www.vad.ricky0123.com",
+   "code": "https://github.com/ricky0123/vad",
+   "licence": "ISC",
+   "note": "In the browser. Runs Silero."
+  }
+ ],
+ "links": [
+  "silence",
+  "turn-detection",
+  "noise"
+ ],
+ "colour": "#a793f5"
+}

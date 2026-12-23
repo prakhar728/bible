@@ -1,0 +1,37 @@
+{
+ "id": "turn-detection",
+ "topic": "speech",
+ "name": "Turn detection",
+ "aka": [
+  "Endpointing",
+  "End-of-turn detection"
+ ],
+ "when": "later",
+ "say": "Stop it cutting me off when I pause",
+ "what": "Lets a voice assistant judge whether you have finished, not just gone quiet, using your words and tone. It still guesses wrong: too eager interrupts, too patient feels slow.",
+ "tell": "Don't end the user's turn on silence alone. Use a turn detection model or your speech service's semantic endpointing on top of voice activity detection, and make the patience adjustable. Test with slow, hesitant speakers.",
+ "words": "interrupts me too early waits finished talking pause voice agent end of speech",
+ "image": "pictures/turn-detection.svg",
+ "try": {
+  "off": "pictures/turn-detection-off.svg",
+  "on": "pictures/turn-detection-on.svg",
+  "see": "Off answers during the pause. On waits for the whole sentence."
+ },
+ "url": "https://docs.livekit.io/agents/logic/turns/",
+ "ready": [
+  {
+   "name": "Smart Turn",
+   "by": "Pipecat",
+   "url": "https://github.com/pipecat-ai/smart-turn",
+   "code": "https://github.com/pipecat-ai/smart-turn",
+   "licence": "BSD-2-Clause",
+   "note": "Open model that listens for a finished turn."
+  }
+ ],
+ "links": [
+  "voice-activity-detection",
+  "barge-in",
+  "push-to-talk"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "speaker-diarization",
+ "topic": "speech",
+ "name": "Speaker diarization",
+ "aka": [
+  "Speaker diarisation"
+ ],
+ "when": "later",
+ "say": "Show who said what",
+ "what": "Splits a recording by voice: speaker 1, speaker 2 and so on. It doesn't know their names unless you tell it, and people talking over each other confuse it.",
+ "tell": "Label each part of the transcript with a speaker, then let people rename “Speaker 1” to a real name. If each person has a separate track, use the tracks instead of guessing. Check the model's licence, not just the code's.",
+ "words": "who is speaking separate voices speakers labels meeting notes two people",
+ "image": "pictures/speaker-diarization.svg",
+ "try": {
+  "off": "pictures/speaker-diarization-off.svg",
+  "on": "pictures/speaker-diarization-on.svg",
+  "see": "The same words. On, each line gets a voice and a colour."
+ },
+ "url": "https://en.wikipedia.org/wiki/Speaker_diarisation",
+ "ready": [
+  {
+   "name": "pyannote.audio",
+   "by": "pyannote",
+   "url": "https://github.com/pyannote/pyannote-audio",
+   "code": "https://github.com/pyannote/pyannote-audio",
+   "licence": "MIT",
+   "note": "Model CC-BY-4.0. Usage stats on by default."
+  },
+  {
+   "name": "WhisperX",
+   "by": "m-bain",
+   "url": "https://github.com/m-bain/whisperX",
+   "code": "https://github.com/m-bain/whisperX",
+   "licence": "BSD-2-Clause",
+   "note": "Some language models: not for business use."
+  }
+ ],
+ "links": [
+  "transcript",
+  "multitrack",
+  "word-timestamps"
+ ],
+ "colour": "#a793f5"
+}

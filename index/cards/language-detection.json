@@ -1,0 +1,31 @@
+{
+ "id": "language-detection",
+ "topic": "speech",
+ "name": "Language detection",
+ "aka": [
+  "Language identification"
+ ],
+ "when": "later",
+ "say": "Work out what language they’re speaking",
+ "what": "The computer listens to a few seconds and names the language. Short clips, accents and mixed languages fool it, and some services must pick from your list even when none fits.",
+ "tell": "Detect the spoken language before transcribing, give the service a short list of likely languages if it accepts one, and always let the user override it. Check the reported probability and ask when it is low.",
+ "words": "which language auto detect multilingual identify spoken accent",
+ "image": "pictures/language-detection.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-identification",
+ "ready": [
+  {
+   "name": "SpeechBrain",
+   "by": "SpeechBrain",
+   "url": "https://huggingface.co/speechbrain/lang-id-voxlingua107-ecapa",
+   "code": "https://github.com/speechbrain/speechbrain",
+   "licence": "Apache-2.0",
+   "note": "Its VoxLingua107 model is Apache too."
+  }
+ ],
+ "links": [
+  "speech-translation",
+  "whisper",
+  "transcript"
+ ],
+ "colour": "#a793f5"
+}

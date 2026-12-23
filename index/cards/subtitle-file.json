@@ -1,0 +1,40 @@
+{
+ "id": "subtitle-file",
+ "topic": "speech",
+ "name": "Subtitle file (SRT/VTT)",
+ "aka": [
+  "SubRip",
+  "WebVTT"
+ ],
+ "when": "now",
+ "say": "I need a file for the video’s subtitles",
+ "what": "A plain text file listing each line with when to show and hide it. SRT works in most video tools; WebVTT is the web standard. Timings break if you trim the video afterwards.",
+ "tell": "Offer the timed lines as a download: WebVTT for the web and SRT for other video tools. SRT numbers cues from 1 and writes times as 00:00:01,000 with a comma; VTT starts with WEBVTT and uses a dot.",
+ "words": "srt vtt export subtitles youtube upload timed text",
+ "image": "pictures/subtitle-file.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebVTT_API/Web_Video_Text_Tracks_Format",
+ "ready": [
+  {
+   "name": "Subtitle Edit",
+   "by": "Subtitle Edit",
+   "url": "https://github.com/SubtitleEdit/subtitleedit",
+   "code": "https://github.com/SubtitleEdit/subtitleedit",
+   "licence": "MIT",
+   "note": "Desktop editor to fix and convert files."
+  },
+  {
+   "name": "pysubs2",
+   "by": "tkarabela",
+   "url": "https://github.com/tkarabela/pysubs2",
+   "code": "https://github.com/tkarabela/pysubs2",
+   "licence": "MIT",
+   "note": "Python. Reads, shifts and converts them."
+  }
+ ],
+ "links": [
+  "captions",
+  "word-timestamps",
+  "forced-alignment"
+ ],
+ "colour": "#a793f5"
+}
