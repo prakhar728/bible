@@ -2,16 +2,27 @@
  "id": "fastapi",
  "topic": "python",
  "name": "FastAPI",
- "when": "now",
- "say": "A way for apps to talk to my code",
- "what": "A popular Python tool for building APIs. It checks incoming data and writes its own docs page. It supports WebSockets too.",
- "tell": "Use FastAPI for the HTTP and WebSocket API.",
- "pic": "gate",
- "links": [
-  "ws",
-  "aio"
+ "when": "either",
+ "say": "Let other apps talk to my code",
+ "what": "A popular Python framework for building APIs. It checks incoming data against your type hints and makes a try-it-out docs page by itself. WebSockets work too. Logins and a database are yours to wire up.",
+ "tell": "Build the API with FastAPI: typed path and query values, Pydantic models for bodies and responses, and the generated /docs page to try it. Do not run blocking calls inside async def routes.",
+ "words": "api website server backend rest endpoint swagger uvicorn",
+ "image": "pictures/fastapi.svg",
+ "url": "https://fastapi.tiangolo.com/features/",
+ "ready": [
+  {
+   "name": "FastAPI",
+   "by": "Sebastián Ramírez",
+   "url": "https://fastapi.tiangolo.com/",
+   "code": "https://github.com/fastapi/fastapi",
+   "licence": "MIT",
+   "note": "API framework with automatic docs."
+  }
  ],
- "words": "api website server backend",
- "url": "https://fastapi.tiangolo.com/",
+ "links": [
+  "pydantic",
+  "aio",
+  "ws"
+ ],
  "colour": "#74a9f7"
 }

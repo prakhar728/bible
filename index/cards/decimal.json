@@ -4,13 +4,19 @@
  "name": "Decimal",
  "when": "now",
  "say": "Why does 0.1 + 0.2 look wrong?",
- "what": "Built into Python. Normal decimals in code have tiny rounding errors. Decimal stores money values exactly.",
- "tell": "Use Decimal or whole-number ticks for prices, never float.",
- "pic": "dec",
- "links": [
-  "sorted"
- ],
- "words": "money rounding wrong number cents price",
+ "what": "Ordinary decimal numbers (floats) are stored in binary and are slightly off. The built-in Decimal type keeps decimal digits exactly, which suits money. It is slower, and division still rounds.",
+ "tell": "For money use Decimal built from strings (Decimal(\"0.10\"), never Decimal(0.1)) or whole numbers of the smallest unit such as cents, not float. Round with quantize and a chosen rounding rule.",
+ "words": "money rounding wrong number cents price float precision 0.30000000000000004 currency",
+ "image": "pictures/decimal.svg",
+ "try": {
+  "off": "pictures/decimal-off.svg",
+  "on": "pictures/decimal-on.svg",
+  "see": "The same sum. Off, a tiny error appears. On, the answer is exact."
+ },
  "url": "https://docs.python.org/3/library/decimal.html",
+ "links": [
+  "sorted",
+  "pydantic"
+ ],
  "colour": "#74a9f7"
 }

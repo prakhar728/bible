@@ -2,16 +2,22 @@
  "id": "aio",
  "topic": "python",
  "name": "asyncio",
- "when": "now",
+ "when": "either",
  "say": "Do other things while waiting",
- "what": "Built into Python. One worker handles many waiting tasks by switching between them.",
- "tell": "Use asyncio for network work, and keep heavy calculation outside it.",
- "pic": "aio",
+ "what": "Built into Python. While one task waits for a reply, another gets a turn, so many waits overlap. It doesn't make calculations faster, and one blocking call stalls everything.",
+ "tell": "Use async and await for network-heavy work, running independent waits together (asyncio.TaskGroup or gather). Never call blocking code directly in a coroutine; use asyncio.to_thread, or processes for heavy calculation.",
+ "words": "async await concurrent coroutine event loop non-blocking many calls parallel",
+ "image": "pictures/aio.svg",
+ "try": {
+  "off": "pictures/aio-off.svg",
+  "on": "pictures/aio-on.svg",
+  "see": "Three waits. Off, one after another. On, all at once, so it ends much sooner."
+ },
+ "url": "https://docs.python.org/3/library/asyncio.html",
  "links": [
   "fastapi",
-  "single"
+  "multiprocessing",
+  "python-requests"
  ],
- "words": "wait many things at once concurrent parallel",
- "url": "https://docs.python.org/3/library/asyncio.html",
  "colour": "#74a9f7"
 }

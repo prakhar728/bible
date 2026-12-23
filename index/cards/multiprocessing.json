@@ -1,0 +1,31 @@
+{
+ "id": "multiprocessing",
+ "topic": "python",
+ "name": "Multiprocessing",
+ "when": "later",
+ "say": "Use all my computer's cores",
+ "what": "Runs work in several Python processes at once, so heavy calculations use more than one core. Data must be copied between them, so tiny jobs can end up slower.",
+ "tell": "For CPU-heavy work, use multiprocessing.Pool or concurrent.futures.ProcessPoolExecutor. Put the starting code under if __name__ == \"__main__\":, pass picklable data, and send big chunks rather than tiny tasks.",
+ "words": "parallel cpu cores processes pool gil speed up heavy calculation",
+ "image": "pictures/multiprocessing.svg",
+ "try": {
+  "off": "pictures/multiprocessing-off.svg",
+  "on": "pictures/multiprocessing-on.svg",
+  "see": "Four equal jobs. Off, one core does them in turn. On, four cores share them."
+ },
+ "url": "https://docs.python.org/3/library/multiprocessing.html",
+ "ready": [
+  {
+   "name": "Joblib",
+   "by": "Joblib team",
+   "url": "https://joblib.readthedocs.io",
+   "code": "https://github.com/joblib/joblib",
+   "licence": "BSD-3-Clause",
+   "note": "Runs a loop in parallel in one line."
+  }
+ ],
+ "links": [
+  "aio"
+ ],
+ "colour": "#74a9f7"
+}

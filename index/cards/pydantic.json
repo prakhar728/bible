@@ -1,0 +1,33 @@
+{
+ "id": "pydantic",
+ "topic": "python",
+ "name": "Pydantic",
+ "when": "now",
+ "say": "Reject junk data before it gets in",
+ "what": "You describe the data with type hints, and Pydantic checks it and hands back tidy objects, or an error saying what is wrong. By default it converts where it can: the text “123” becomes the number 123.",
+ "tell": "Define a Pydantic BaseModel for every piece of outside data (requests, files, replies from other services) and validate at the edge. Use strict mode where text must not silently become a number.",
+ "words": "validate data model basemodel check types parse bad input settings",
+ "image": "pictures/pydantic.svg",
+ "try": {
+  "off": "pictures/pydantic-off.svg",
+  "on": "pictures/pydantic-on.svg",
+  "see": "The same bad value arrives. Off, it gets in and breaks the app. On, it bounces."
+ },
+ "url": "https://pydantic.dev/docs/validation/latest/get-started/",
+ "ready": [
+  {
+   "name": "Pydantic",
+   "by": "Pydantic team",
+   "url": "https://pydantic.dev/docs/validation",
+   "code": "https://github.com/pydantic/pydantic",
+   "licence": "MIT",
+   "note": "Used by FastAPI and many other tools."
+  }
+ ],
+ "links": [
+  "type-hints",
+  "dataclass",
+  "fastapi"
+ ],
+ "colour": "#74a9f7"
+}

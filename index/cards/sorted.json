@@ -2,16 +2,31 @@
  "id": "sorted",
  "topic": "python",
  "name": "SortedDict",
- "when": "now",
- "say": "A list that keeps itself in order",
- "what": "From the sortedcontainers package. It keeps its keys in order as they change, so the lowest and highest are always easy to reach.",
- "tell": "Keep ordered data in a SortedDict from sortedcontainers.",
- "pic": "sort",
- "links": [
-  "ptime",
-  "decimal"
- ],
- "words": "sort order prices list",
+ "when": "later",
+ "say": "A list that stays in order by itself",
+ "what": "A dictionary from the sortedcontainers package that keeps its keys in order as you add and remove, so the lowest and highest are always easy to reach. Sorting a list once is enough if it rarely changes.",
+ "tell": "When data changes often and must stay ordered, use sortedcontainers: SortedDict (ends: peekitem(0), peekitem(-1)) or SortedList (ends: [0], [-1]). If it is built once and only read, use sorted() instead.",
+ "words": "sort order ordered sortedlist lowest highest keys",
+ "image": "pictures/sorted.svg",
+ "try": {
+  "off": "pictures/sorted-off.svg",
+  "on": "pictures/sorted-on.svg",
+  "see": "A new price arrives. Off, it lands at the bottom. On, it slots into place."
+ },
  "url": "https://grantjenks.com/docs/sortedcontainers/sorteddict.html",
+ "ready": [
+  {
+   "name": "Sorted Containers",
+   "by": "Grant Jenks",
+   "url": "https://grantjenks.com/docs/sortedcontainers/",
+   "code": "https://github.com/grantjenks/python-sortedcontainers",
+   "licence": "Apache-2.0",
+   "note": "Pure Python. Last changed in 2024."
+  }
+ ],
+ "links": [
+  "decimal",
+  "ptime"
+ ],
  "colour": "#74a9f7"
 }

@@ -1,0 +1,36 @@
+{
+ "id": "python-requests",
+ "topic": "python",
+ "name": "Requests",
+ "when": "either",
+ "say": "Fetch data from the internet in my code",
+ "what": "The well-known library for calling websites and APIs from Python. It doesn't give up on a silent server unless you set a timeout. For async, use HTTPX2, a maintained fork of HTTPX.",
+ "tell": "Use Requests (or HTTPX2 for async). Set a timeout on every Requests call (start with about 10 seconds; HTTPX2 defaults to 5), call raise_for_status(), and reuse a Session or Client for repeated calls.",
+ "words": "httpx httpx2 http client api call get post url download web request",
+ "image": "pictures/python-requests.svg",
+ "url": "https://requests.readthedocs.io/en/latest/user/quickstart/",
+ "ready": [
+  {
+   "name": "Requests",
+   "by": "Kenneth Reitz, now under the PSF",
+   "url": "https://requests.readthedocs.io",
+   "code": "https://github.com/psf/requests",
+   "licence": "Apache-2.0",
+   "note": "Simple and everywhere. No async."
+  },
+  {
+   "name": "HTTPX2",
+   "by": "Pydantic team",
+   "url": "https://pydantic.dev/docs/httpx2/get-started/",
+   "code": "https://github.com/pydantic/httpx2",
+   "licence": "BSD-3-Clause",
+   "note": "Sync and async. Pydantic's fork of HTTPX."
+  }
+ ],
+ "links": [
+  "beautiful-soup",
+  "aio",
+  "fastapi"
+ ],
+ "colour": "#74a9f7"
+}

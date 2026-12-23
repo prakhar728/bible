@@ -1,0 +1,25 @@
+{
+ "id": "context-manager",
+ "topic": "python",
+ "name": "Context manager",
+ "aka": [
+  "with statement"
+ ],
+ "when": "now",
+ "say": "Close the file even if something crashes",
+ "what": "The with block: it sets something up and always cleans it up afterwards, even after an error. Used for files, locks and database connections.",
+ "tell": "Open files, locks and connections in a with block instead of closing them by hand. For your own setup and cleanup, use contextlib.contextmanager with try/finally around the yield.",
+ "words": "with statement as open close cleanup resource leak enter exit finally",
+ "image": "pictures/context-manager.svg",
+ "try": {
+  "off": "pictures/context-manager-off.svg",
+  "on": "pictures/context-manager-on.svg",
+  "see": "The same crash. Off, the file is left open. On, it still gets closed."
+ },
+ "url": "https://docs.python.org/3/reference/datamodel.html#context-managers",
+ "links": [
+  "generator",
+  "decorator"
+ ],
+ "colour": "#74a9f7"
+}

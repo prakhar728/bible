@@ -1,0 +1,43 @@
+{
+ "id": "type-hints",
+ "topic": "python",
+ "name": "Type hints",
+ "aka": [
+  "Type annotations"
+ ],
+ "when": "now",
+ "say": "Warn me if I pass the wrong kind of thing",
+ "what": "Small labels in your code that say what goes in and out, like count: int. Your editor or a type checker can flag mistakes before you run it. Python itself doesn't enforce them.",
+ "tell": "Add type hints to function inputs and return values, and run a type checker (mypy or pyright) in the editor and in CI. To check data coming from outside while the program runs, use a validator such as Pydantic.",
+ "words": "typing annotations mypy pyright static types int str editor errors",
+ "image": "pictures/type-hints.svg",
+ "try": {
+  "off": "pictures/type-hints-off.svg",
+  "on": "pictures/type-hints-on.svg",
+  "see": "The same wrong value. Off, you find out when it crashes. On, it is underlined first."
+ },
+ "url": "https://docs.python.org/3/library/typing.html",
+ "ready": [
+  {
+   "name": "mypy",
+   "by": "mypy team",
+   "url": "https://www.mypy-lang.org/",
+   "code": "https://github.com/python/mypy",
+   "licence": "MIT",
+   "note": "Long-standing. Bundled stubs are Apache."
+  },
+  {
+   "name": "Pyright",
+   "by": "Microsoft",
+   "url": "https://microsoft.github.io/pyright/",
+   "code": "https://github.com/microsoft/pyright",
+   "licence": "MIT",
+   "note": "Fast. Its pip package is community-made."
+  }
+ ],
+ "links": [
+  "pydantic",
+  "dataclass"
+ ],
+ "colour": "#74a9f7"
+}

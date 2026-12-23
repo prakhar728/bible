@@ -1,0 +1,24 @@
+{
+ "id": "virtual-environment",
+ "topic": "python",
+ "name": "Virtual environment",
+ "aka": [
+  "venv"
+ ],
+ "when": "now",
+ "say": "Stop one project breaking another",
+ "what": "A private folder of packages for one project, so two projects can use different versions of the same thing. It's disposable: if you move or break it, delete it and make it again.",
+ "tell": "Give each project its own virtual environment (python -m venv .venv, or let uv make it). List the dependencies in a file in the repository, and keep the .venv folder itself out of Git.",
+ "words": "venv virtualenv .venv pip packages versions conflict isolated dependencies activate",
+ "image": "pictures/virtual-environment.svg",
+ "try": {
+  "off": "pictures/virtual-environment-off.svg",
+  "on": "pictures/virtual-environment-on.svg",
+  "see": "Two apps need different versions. Off, they share one copy and one app breaks."
+ },
+ "url": "https://docs.python.org/3/library/venv.html",
+ "links": [
+  "uv"
+ ],
+ "colour": "#74a9f7"
+}

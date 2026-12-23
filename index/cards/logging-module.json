@@ -1,0 +1,40 @@
+{
+ "id": "logging-module",
+ "topic": "python",
+ "name": "logging module",
+ "when": "now",
+ "say": "Print messages I can switch off later",
+ "what": "Python's built-in way to write messages with a level such as info or error, sent to the screen or a file. By default only warnings and worse show up, which surprises many people.",
+ "tell": "Use logging, not print, for anything a program reports about itself: logger = logging.getLogger(__name__) in each module, and set level and format once where the program starts. Never log passwords or tokens.",
+ "words": "print debug info warning error log file getlogger levels loguru structlog",
+ "image": "pictures/logging-module.svg",
+ "try": {
+  "off": "pictures/logging-module-off.svg",
+  "on": "pictures/logging-module-on.svg",
+  "see": "The same crash. Off, you are left guessing. On, the lines say what led to it."
+ },
+ "url": "https://docs.python.org/3/howto/logging.html",
+ "ready": [
+  {
+   "name": "Loguru",
+   "by": "Delgan",
+   "url": "https://loguru.readthedocs.io",
+   "code": "https://github.com/Delgan/loguru",
+   "licence": "MIT",
+   "note": "Less setup than the built-in one."
+  },
+  {
+   "name": "structlog",
+   "by": "Hynek Schlawack",
+   "url": "https://www.structlog.org/",
+   "code": "https://github.com/hynek/structlog",
+   "licence": "Apache-2.0",
+   "note": "Structured logs. Apache or MIT."
+  }
+ ],
+ "links": [
+  "logging",
+  "context-manager"
+ ],
+ "colour": "#74a9f7"
+}
