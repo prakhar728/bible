@@ -1,0 +1,22 @@
+{
+ "id": "materialized-view",
+ "topic": "databases",
+ "name": "Materialized view",
+ "when": "later",
+ "say": "Work out the slow report once and keep it",
+ "what": "The saved result of a query, stored like a table so reading it is quick. It goes stale until it is refreshed.",
+ "tell": "For a slow summary that may be a little out of date, create a materialized view and refresh it on a schedule (PostgreSQL: REFRESH MATERIALIZED VIEW). Show when it was last updated. Where unsupported, fill a summary table with a job.",
+ "words": "precomputed cached query summary table report dashboard rollup aggregate slow",
+ "image": "pictures/materialized-view.svg",
+ "try": {
+  "off": "pictures/materialized-view-off.svg",
+  "on": "pictures/materialized-view-on.svg",
+  "see": "Someone opens the report. Off, it’s added up again. On, it’s ready."
+ },
+ "url": "https://www.postgresql.org/docs/current/rules-materializedviews.html",
+ "links": [
+  "index",
+  "normalization"
+ ],
+ "colour": "#56c7c0"
+}

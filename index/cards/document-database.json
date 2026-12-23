@@ -1,0 +1,39 @@
+{
+ "id": "document-database",
+ "topic": "databases",
+ "name": "Document database",
+ "aka": [
+  "Document store"
+ ],
+ "when": "either",
+ "say": "Save each thing as one whole bundle",
+ "what": "Each record is a self-contained document, much like JSON, and two records need not have the same fields. Handy for varied data. Linking records and keeping copies in step is more your job.",
+ "tell": "Use a document database when each record is read and written as a whole and its shape varies. Put data that is read together in one document, validate its shape in code or with database rules, and keep a version field so old documents can be upgraded.",
+ "words": "nosql json mongo mongodb couchdb collections flexible schemaless firestore nested",
+ "image": "pictures/document-database.svg",
+ "url": "https://en.wikipedia.org/wiki/Document-oriented_database",
+ "ready": [
+  {
+   "name": "CouchDB",
+   "by": "Apache",
+   "url": "https://couchdb.apache.org/",
+   "code": "https://github.com/apache/couchdb",
+   "licence": "Apache-2.0",
+   "note": "A server you run. Stores JSON."
+  },
+  {
+   "name": "FerretDB",
+   "by": "FerretDB",
+   "url": "https://github.com/FerretDB/FerretDB",
+   "code": "https://github.com/FerretDB/FerretDB",
+   "licence": "Apache-2.0",
+   "note": "MongoDB drivers, stored in Postgres."
+  }
+ ],
+ "links": [
+  "relational-database",
+  "key-value-store",
+  "schema"
+ ],
+ "colour": "#56c7c0"
+}

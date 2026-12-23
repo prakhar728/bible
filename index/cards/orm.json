@@ -1,0 +1,47 @@
+{
+ "id": "orm",
+ "topic": "databases",
+ "name": "ORM",
+ "aka": [
+  "Object-relational mapping"
+ ],
+ "when": "either",
+ "say": "Use the database without writing SQL",
+ "what": "A library that lets you work with rows as ordinary objects in your code and writes the SQL for you. It is quicker to start with, but can hide slow queries.",
+ "tell": "Use an ORM that suits the project’s language, and the one already there if any. Log the SQL it runs during development, watch for repeated queries in loops, and drop to plain SQL for complex reports.",
+ "words": "object relational mapper prisma drizzle sqlalchemy activerecord models sequelize typeorm",
+ "image": "pictures/orm.svg",
+ "url": "https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping",
+ "ready": [
+  {
+   "name": "Prisma",
+   "by": "Prisma",
+   "url": "https://www.prisma.io/orm",
+   "code": "https://github.com/prisma/orm",
+   "licence": "Apache-2.0",
+   "note": "TypeScript. v8 is stable only on Postgres."
+  },
+  {
+   "name": "Drizzle",
+   "by": "Drizzle Team",
+   "url": "https://orm.drizzle.team/",
+   "code": "https://github.com/drizzle-team/drizzle-orm",
+   "licence": "Apache-2.0",
+   "note": "TypeScript, close to plain SQL."
+  },
+  {
+   "name": "SQLAlchemy",
+   "by": "SQLAlchemy",
+   "url": "https://www.sqlalchemy.org/",
+   "code": "https://github.com/sqlalchemy/sqlalchemy",
+   "licence": "MIT",
+   "note": "The long-standing choice for Python."
+  }
+ ],
+ "links": [
+  "n-plus-1-query",
+  "migration",
+  "relational-database"
+ ],
+ "colour": "#56c7c0"
+}

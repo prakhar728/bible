@@ -1,0 +1,23 @@
+{
+ "id": "index",
+ "topic": "databases",
+ "name": "Index",
+ "when": "now",
+ "say": "Finding one row takes forever",
+ "what": "Like the index at the back of a book: the database can jump to matching rows instead of reading them all. Each one takes space and makes saving a little slower.",
+ "tell": "Add indexes for the columns that slow queries filter, join or sort on. Check the query plan before and after (EXPLAIN) with a realistic amount of data, and don’t index everything.",
+ "words": "slow query speed up search lookup database indexing b-tree explain scan",
+ "image": "pictures/index.svg",
+ "try": {
+  "off": "pictures/index-off.svg",
+  "on": "pictures/index-on.svg",
+  "see": "Off, it checks row after row. On, it jumps straight to the one."
+ },
+ "url": "https://www.postgresql.org/docs/current/indexes-intro.html",
+ "links": [
+  "primary-key",
+  "n-plus-1-query",
+  "materialized-view"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "uuid",
+ "topic": "databases",
+ "name": "UUID",
+ "aka": [
+  "GUID"
+ ],
+ "when": "either",
+ "say": "IDs I can make anywhere without clashes",
+ "what": "A long 128-bit ID that any device can create on its own, with practically no chance of a repeat. Longer than a plain number. Don’t treat it as a secret password.",
+ "seen": "Windows uses them, under the name GUID.",
+ "tell": "Use UUIDs where IDs are made outside the database or shouldn’t be counted. Prefer time-ordered version 7 for database keys, store them in a native UUID type if there is one, and still check permissions on every request.",
+ "words": "guid unique id random identifier uuidv4 uuidv7 long string",
+ "image": "pictures/uuid.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc9562.html",
+ "ready": [
+  {
+   "name": "uuid",
+   "by": "uuidjs",
+   "url": "https://github.com/uuidjs/uuid",
+   "code": "https://github.com/uuidjs/uuid",
+   "licence": "MIT",
+   "note": "For JavaScript. Makes v4 and v7."
+  }
+ ],
+ "links": [
+  "primary-key"
+ ],
+ "colour": "#56c7c0"
+}

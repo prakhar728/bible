@@ -1,0 +1,30 @@
+{
+ "id": "time-series-database",
+ "topic": "databases",
+ "name": "Time-series database",
+ "aka": [
+  "TSDB"
+ ],
+ "when": "later",
+ "say": "Readings every second, for months",
+ "what": "A database built for measurements stamped with the time, such as sensors, prices or server stats. It handles floods of new points and trims old ones. It is not for your users table.",
+ "tell": "For high-volume timestamped measurements, use a time-series database or a time-series extension of the current one. Store times in UTC, decide how long raw points are kept, and roll old ones up into averages.",
+ "words": "metrics sensor iot logs over time monitoring tsdb telemetry influx prometheus",
+ "image": "pictures/time-series-database.svg",
+ "url": "https://en.wikipedia.org/wiki/Time_series_database",
+ "ready": [
+  {
+   "name": "QuestDB",
+   "by": "QuestDB",
+   "url": "https://questdb.com/",
+   "code": "https://github.com/questdb/questdb",
+   "licence": "Apache-2.0",
+   "note": "Query with SQL. Some extras are paid."
+  }
+ ],
+ "links": [
+  "relational-database",
+  "materialized-view"
+ ],
+ "colour": "#56c7c0"
+}

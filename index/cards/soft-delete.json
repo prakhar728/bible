@@ -1,0 +1,35 @@
+{
+ "id": "soft-delete",
+ "topic": "databases",
+ "name": "Soft delete",
+ "aka": [
+  "Soft deletion"
+ ],
+ "when": "either",
+ "say": "Hide it instead of erasing it",
+ "what": "The row stays and is only marked as deleted, so you can bring it back. Every query must then remember to skip it, and it is still there if someone asked you to erase it.",
+ "tell": "Soft delete by setting a deleted_at time instead of removing the row. Filter those rows out in one shared place, decide what happens to related rows and unique values, and truly erase them after a set period or on a privacy request.",
+ "words": "deleted_at archive restore undelete trash recycle bin flag is_deleted recover",
+ "image": "pictures/soft-delete.svg",
+ "try": {
+  "off": "pictures/soft-delete-off.svg",
+  "on": "pictures/soft-delete-on.svg",
+  "see": "Delete, then undo. Off, it’s gone for good. On, it was only hidden."
+ },
+ "url": "https://brandur.org/soft-deletion",
+ "ready": [
+  {
+   "name": "Discard",
+   "by": "John Hawthorn",
+   "url": "https://github.com/jhawthorn/discard",
+   "code": "https://github.com/jhawthorn/discard",
+   "licence": "MIT",
+   "note": "For Ruby on Rails models."
+  }
+ ],
+ "links": [
+  "cascade-delete",
+  "unique-constraint"
+ ],
+ "colour": "#56c7c0"
+}

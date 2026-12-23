@@ -1,0 +1,32 @@
+{
+ "id": "connection-pool",
+ "topic": "databases",
+ "name": "Connection pool",
+ "when": "later",
+ "say": "The database says too many connections",
+ "what": "Keeps a few database connections open and lends them out, instead of opening a new one for every request. Code that forgets to hand one back will slowly use them all up.",
+ "tell": "Open one shared connection pool when the app starts and return each connection after use. Start with about 10 connections, and keep the total across all app copies under the database’s limit (PostgreSQL: usually 100 by default).",
+ "words": "pooling pooler pgbouncer max clients exhausted reuse serverless timeout",
+ "image": "pictures/connection-pool.svg",
+ "try": {
+  "off": "pictures/connection-pool-off.svg",
+  "on": "pictures/connection-pool-on.svg",
+  "see": "Off, everyone opens their own line and some are refused. On, they share."
+ },
+ "url": "https://node-postgres.com/features/pooling",
+ "ready": [
+  {
+   "name": "HikariCP",
+   "by": "Brett Wooldridge",
+   "url": "https://github.com/brettwooldridge/HikariCP",
+   "code": "https://github.com/brettwooldridge/HikariCP",
+   "licence": "Apache-2.0",
+   "note": "The pool for Java apps."
+  }
+ ],
+ "links": [
+  "postgresql",
+  "transaction"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "migration",
+ "topic": "databases",
+ "name": "Migration",
+ "aka": [
+  "Schema migration",
+  "Database migration"
+ ],
+ "when": "now",
+ "say": "Change my tables without losing data",
+ "what": "A small saved script for each change to the database’s structure, run in order, so every copy of the app ends up the same. A careless one can still destroy data.",
+ "tell": "Make every change to database structure as a numbered migration file kept in version control. Never edit one that has already run; add a new one. Back up first, and try it on a copy of real data.",
+ "words": "alter table add column change database version upgrade evolve ddl",
+ "image": "pictures/migration.svg",
+ "url": "https://en.wikipedia.org/wiki/Schema_migration",
+ "ready": [
+  {
+   "name": "Flyway",
+   "by": "Redgate",
+   "url": "https://documentation.red-gate.com/flyway/reference/usage/flyway-open-source",
+   "code": "https://github.com/flyway/flyway",
+   "licence": "Apache-2.0",
+   "note": "Plain SQL files. Runs on Java."
+  },
+  {
+   "name": "Alembic",
+   "by": "SQLAlchemy",
+   "url": "https://alembic.sqlalchemy.org/en/latest/",
+   "code": "https://github.com/sqlalchemy/alembic",
+   "licence": "MIT",
+   "note": "For Python with SQLAlchemy."
+  }
+ ],
+ "links": [
+  "schema",
+  "seed-data",
+  "orm"
+ ],
+ "colour": "#56c7c0"
+}

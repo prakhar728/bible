@@ -1,0 +1,41 @@
+{
+ "id": "n-plus-1-query",
+ "topic": "databases",
+ "name": "N+1 query",
+ "when": "later",
+ "say": "My page asks the database 101 times",
+ "what": "One query gets a list, then another runs for every item in it. It feels fine with five rows and crawls with a thousand. ORMs make it easy to do by accident.",
+ "tell": "Don’t query inside a loop. Load the list and its related rows together with a join or one batched “where id in (…)” query (ORMs call this eager loading). Log queries in development and check the count per page.",
+ "words": "slow page loop too many queries eager loading lazy loading batching dataloader",
+ "image": "pictures/n-plus-1-query.svg",
+ "try": {
+  "off": "pictures/n-plus-1-query-off.svg",
+  "on": "pictures/n-plus-1-query-on.svg",
+  "see": "Same page. Off, a trip for every item. On, two trips in all."
+ },
+ "url": "https://docs.sentry.io/product/issues/issue-details/performance-issues/n-one-queries/",
+ "ready": [
+  {
+   "name": "Bullet",
+   "by": "Richard Huang",
+   "url": "https://github.com/flyerhzm/bullet",
+   "code": "https://github.com/flyerhzm/bullet",
+   "licence": "MIT",
+   "note": "For Rails. Warns you when it happens."
+  },
+  {
+   "name": "DataLoader",
+   "by": "GraphQL",
+   "url": "https://github.com/graphql/dataloader",
+   "code": "https://github.com/graphql/dataloader",
+   "licence": "MIT",
+   "note": "For JavaScript. Batches lookups."
+  }
+ ],
+ "links": [
+  "join",
+  "orm",
+  "index"
+ ],
+ "colour": "#56c7c0"
+}

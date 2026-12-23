@@ -1,0 +1,23 @@
+{
+ "id": "unique-constraint",
+ "topic": "databases",
+ "name": "Unique constraint",
+ "when": "now",
+ "say": "No two people with the same email",
+ "what": "A rule in the database that a value can appear only once. It still holds when two sign-ups arrive at the same moment, which a check in your code can miss.",
+ "tell": "Add a unique constraint in the database for anything that must not repeat, such as email or username. Decide how letter case counts and store values that way. Catch the error and show a friendly message.",
+ "words": "duplicate email username taken already exists unique column twice",
+ "image": "pictures/unique-constraint.svg",
+ "try": {
+  "off": "pictures/unique-constraint-off.svg",
+  "on": "pictures/unique-constraint-on.svg",
+  "see": "The same email signs up again. On, the database says no."
+ },
+ "url": "https://www.postgresql.org/docs/current/ddl-constraints.html#DDL-CONSTRAINTS-UNIQUE-CONSTRAINTS",
+ "links": [
+  "primary-key",
+  "upsert",
+  "index"
+ ],
+ "colour": "#56c7c0"
+}

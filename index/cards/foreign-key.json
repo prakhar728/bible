@@ -1,0 +1,23 @@
+{
+ "id": "foreign-key",
+ "topic": "databases",
+ "name": "Foreign key",
+ "when": "now",
+ "say": "Link each order to a real customer",
+ "what": "A column that holds the ID of a row in another table. The database then refuses links to rows that don’t exist. It doesn’t always index that column for you.",
+ "tell": "Declare a foreign key for every column that refers to another table, choose what happens when the target is deleted, and index the column. SQLite: turn checking on with PRAGMA foreign_keys = ON.",
+ "words": "relation reference relationship link tables belongs to customer_id orphan",
+ "image": "pictures/foreign-key.svg",
+ "try": {
+  "off": "pictures/foreign-key-off.svg",
+  "on": "pictures/foreign-key-on.svg",
+  "see": "An order arrives for customer 9, who doesn’t exist. On, it’s turned away."
+ },
+ "url": "https://www.postgresql.org/docs/current/ddl-constraints.html#DDL-CONSTRAINTS-FK",
+ "links": [
+  "primary-key",
+  "cascade-delete",
+  "join"
+ ],
+ "colour": "#56c7c0"
+}

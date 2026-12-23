@@ -1,0 +1,22 @@
+{
+ "id": "upsert",
+ "topic": "databases",
+ "name": "Upsert",
+ "when": "either",
+ "say": "Add it, or update it if it’s there",
+ "what": "One command that inserts a row, or changes the existing one if that key is already taken. It needs a unique rule to know what “already there” means.",
+ "tell": "Use the database’s upsert (INSERT … ON CONFLICT DO UPDATE in PostgreSQL and SQLite) on a column with a unique constraint, instead of checking first and then writing. Name exactly which fields an update may overwrite.",
+ "words": "insert or update on conflict merge create or replace duplicate key save",
+ "image": "pictures/upsert.svg",
+ "try": {
+  "off": "pictures/upsert-off.svg",
+  "on": "pictures/upsert-on.svg",
+  "see": "A new score arrives. Off, one player is listed twice. On, it’s updated."
+ },
+ "url": "https://sqlite.org/lang_upsert.html",
+ "links": [
+  "unique-constraint",
+  "transaction"
+ ],
+ "colour": "#56c7c0"
+}

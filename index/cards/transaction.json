@@ -1,0 +1,23 @@
+{
+ "id": "transaction",
+ "topic": "databases",
+ "name": "Transaction",
+ "when": "now",
+ "say": "All of it saves, or none of it",
+ "what": "Groups several changes so they succeed or fail together. If something breaks halfway, the database undoes the lot. Emails or payments sent outside the database are not undone.",
+ "seen": "A bank transfer: money leaves one account and reaches the other.",
+ "tell": "Wrap changes that must happen together in one database transaction and roll back on any error. Keep it short, with no network calls inside, and retry if the database reports a conflict or deadlock.",
+ "words": "atomic rollback commit half saved money transfer acid all or nothing",
+ "image": "pictures/transaction.svg",
+ "try": {
+  "off": "pictures/transaction-off.svg",
+  "on": "pictures/transaction-on.svg",
+  "see": "The power cuts mid-payment. Off, the money vanishes. On, it comes back."
+ },
+ "url": "https://www.postgresql.org/docs/current/tutorial-transactions.html",
+ "links": [
+  "foreign-key",
+  "upsert"
+ ],
+ "colour": "#56c7c0"
+}

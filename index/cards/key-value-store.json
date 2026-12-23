@@ -1,0 +1,30 @@
+{
+ "id": "key-value-store",
+ "topic": "databases",
+ "name": "Key-value store",
+ "aka": [
+  "Key-value database"
+ ],
+ "when": "later",
+ "say": "Just look it up by its name",
+ "what": "You save a value under a name and get it back by that exact name, very fast. Good for logins, carts and counters. It is poor at questions like “everyone who spent over $50”.",
+ "tell": "Use a key-value store only for data looked up by an exact key. Name keys consistently (cart:42), set an expiry on anything temporary, and keep the lasting copy of important data in the main database.",
+ "words": "redis caching sessions dictionary hash map lookup nosql in memory memcached",
+ "image": "pictures/key-value-store.svg",
+ "url": "https://en.wikipedia.org/wiki/Key%E2%80%93value_database",
+ "ready": [
+  {
+   "name": "Valkey",
+   "by": "Valkey",
+   "url": "https://valkey.io/",
+   "code": "https://github.com/valkey-io/valkey",
+   "licence": "BSD-3-Clause",
+   "note": "Open fork of Redis. Lives in memory."
+  }
+ ],
+ "links": [
+  "document-database",
+  "relational-database"
+ ],
+ "colour": "#56c7c0"
+}

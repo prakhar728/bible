@@ -1,0 +1,36 @@
+{
+ "id": "sqlite",
+ "topic": "databases",
+ "name": "SQLite",
+ "when": "now",
+ "say": "A database with no server to set up",
+ "what": "A whole database in one ordinary file, running inside your app. Great for phone apps, desktop tools and many websites. Only one write can happen at a time, and apps on other machines shouldn’t share the file.",
+ "seen": "Every iPhone and Android phone carries it.",
+ "tell": "Store data in a SQLite file kept on the same machine as the app. Turn on foreign key checks on every connection (PRAGMA foreign_keys = ON) and keep write transactions short. Move to a server database if many machines must write to it.",
+ "words": "local file embedded serverless offline lightweight small app.db sqlite3",
+ "image": "pictures/sqlite.svg",
+ "url": "https://sqlite.org/whentouse.html",
+ "ready": [
+  {
+   "name": "better-sqlite3",
+   "by": "WiseLibs",
+   "url": "https://github.com/WiseLibs/better-sqlite3",
+   "code": "https://github.com/WiseLibs/better-sqlite3",
+   "licence": "MIT",
+   "note": "For Node.js. Simple and fast."
+  },
+  {
+   "name": "Litestream",
+   "by": "Ben Johnson",
+   "url": "https://litestream.io/",
+   "code": "https://github.com/benbjohnson/litestream",
+   "licence": "Apache-2.0",
+   "note": "Backs up your file as you go. Marked beta."
+  }
+ ],
+ "links": [
+  "relational-database",
+  "postgresql"
+ ],
+ "colour": "#56c7c0"
+}

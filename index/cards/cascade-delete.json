@@ -1,0 +1,22 @@
+{
+ "id": "cascade-delete",
+ "topic": "databases",
+ "name": "Cascading delete",
+ "when": "either",
+ "say": "Delete the post and its comments too",
+ "what": "A rule that deleting one row also deletes the rows that belong to it. Without a rule the database refuses, or leaves strays if no link was declared. It can wipe far more than you meant.",
+ "tell": "On each foreign key, choose what deleting the parent does: cascade only for rows that are meaningless without it (ON DELETE CASCADE), otherwise block it or set the link to empty. Ask the user to confirm large deletes.",
+ "words": "on delete cascade orphan orphaned records children dependent remove related",
+ "image": "pictures/cascade-delete.svg",
+ "try": {
+  "off": "pictures/cascade-delete-off.svg",
+  "on": "pictures/cascade-delete-on.svg",
+  "see": "Delete the post. On, its comments go too. Off, with no link set up, they stay."
+ },
+ "url": "https://sqlite.org/foreignkeys.html#fk_actions",
+ "links": [
+  "foreign-key",
+  "soft-delete"
+ ],
+ "colour": "#56c7c0"
+}
