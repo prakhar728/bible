@@ -1,0 +1,32 @@
+{
+ "id": "infinite-scroll",
+ "topic": "navigation",
+ "name": "Infinite scroll",
+ "when": "either",
+ "say": "More just keeps loading as I scroll",
+ "what": "New items load on their own as you near the bottom, good for feeds you browse for fun. It hides the footer and makes it hard to find something again.",
+ "tell": "Load the next batch shortly before the reader reaches the end (IntersectionObserver), show a loading state and a retry on failure, and say when there is no more. Keep scroll position on Back. Don't use it if the footer matters or people hunt for items.",
+ "words": "endless feed auto load social timeline scroll forever more",
+ "image": "pictures/infinite-scroll.svg",
+ "try": {
+  "off": "pictures/infinite-scroll-off.svg",
+  "on": "pictures/infinite-scroll-on.svg",
+  "see": "Same list, same swipe. Off, it runs out. On, more keeps arriving."
+ },
+ "url": "https://www.nngroup.com/articles/infinite-scrolling-tips/",
+ "ready": [
+  {
+   "name": "react-infinite-scroll-component",
+   "by": "Ankeet Maini",
+   "url": "https://react-infinite-scroll-component.vercel.app/",
+   "code": "https://github.com/ankeetmaini/react-infinite-scroll-component",
+   "licence": "MIT",
+   "note": "For React. Also handles chat-style lists."
+  }
+ ],
+ "links": [
+  "load-more-button",
+  "back-to-top"
+ ],
+ "colour": "#56c7c0"
+}
