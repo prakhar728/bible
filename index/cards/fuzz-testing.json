@@ -1,0 +1,38 @@
+{
+ "id": "fuzz-testing",
+ "topic": "testing",
+ "name": "Fuzz testing",
+ "aka": [
+  "Fuzzing"
+ ],
+ "when": "later",
+ "say": "Throw random junk at it, see what breaks",
+ "what": "A program feeds your code huge amounts of strange, broken input and records what makes it crash or misbehave. It finds odd holes, not wrong answers that look normal.",
+ "tell": "Fuzz anything that reads input from outside, such as file parsers and APIs. Run it against a local or staging copy you are allowed to test, save every input that causes a failure, and turn it into a normal test.",
+ "words": "random garbage input crash weird data security break it chaos",
+ "image": "pictures/fuzz-testing.svg",
+ "url": "https://community.owasp.org/Fuzzing",
+ "ready": [
+  {
+   "name": "Schemathesis",
+   "by": "Schemathesis",
+   "url": "https://schemathesis.readthedocs.io/en/stable/",
+   "code": "https://github.com/schemathesis/schemathesis",
+   "licence": "MIT",
+   "note": "Tests APIs. Changes data: never use live."
+  },
+  {
+   "name": "AFL++",
+   "by": "AFLplusplus team",
+   "url": "https://aflplus.plus",
+   "code": "https://github.com/AFLplusplus/AFLplusplus",
+   "licence": "AGPL-3.0",
+   "note": "For compiled programs. AGPL."
+  }
+ ],
+ "links": [
+  "unit-test",
+  "regression-test"
+ ],
+ "colour": "#78cc8f"
+}

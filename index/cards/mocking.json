@@ -1,0 +1,44 @@
+{
+ "id": "mocking",
+ "topic": "testing",
+ "name": "Mocking",
+ "aka": [
+  "Test double"
+ ],
+ "when": "now",
+ "say": "Test it without really charging the card",
+ "what": "Swaps a real service for a pretend one that answers the way you tell it, so tests are fast, safe and repeatable. If the real service changes, your pretend one won’t notice.",
+ "tell": "In tests, replace payments, email and other outside services with stand-ins at the network or interface edge. Cover errors and timeouts too, keep your own logic real, and check the stand-in now and then against the real service’s test mode.",
+ "words": "fake stub pretend dummy stand-in test double simulate api without calling",
+ "image": "pictures/mocking.svg",
+ "try": {
+  "off": "pictures/mocking-off.svg",
+  "on": "pictures/mocking-on.svg",
+  "see": "The test pays $50. On, a stand-in answers and your real money stays put."
+ },
+ "url": "https://martinfowler.com/bliki/TestDouble.html",
+ "ready": [
+  {
+   "name": "MSW",
+   "by": "Artem Zakharchenko",
+   "url": "https://mswjs.io",
+   "code": "https://github.com/mswjs/msw",
+   "licence": "MIT",
+   "note": "For JavaScript. Fakes network replies."
+  },
+  {
+   "name": "WireMock",
+   "by": "WireMock",
+   "url": "https://wiremock.org/docs/",
+   "code": "https://github.com/wiremock/wiremock",
+   "licence": "Apache-2.0",
+   "note": "A fake web API server for any language."
+  }
+ ],
+ "links": [
+  "unit-test",
+  "integration-test",
+  "flaky-test"
+ ],
+ "colour": "#78cc8f"
+}

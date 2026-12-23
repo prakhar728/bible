@@ -1,0 +1,36 @@
+{
+ "id": "load-testing",
+ "topic": "testing",
+ "name": "Load testing",
+ "when": "later",
+ "say": "Will it survive a crowd showing up?",
+ "what": "Sends your app lots of pretend visitors at once and watches speed and errors. Only do it to systems you own or may test, and expect real hosting costs.",
+ "tell": "Against a staging copy, first run a few virtual users to check the script, then the traffic you expect, then more until it slows. Record response time and error rate. Stub paid outside services and agree it with your host if they require it.",
+ "words": "stress traffic spike many users at once performance crash slow server",
+ "image": "pictures/load-testing.svg",
+ "url": "https://grafana.com/docs/k6/latest/testing-guides/test-types/",
+ "ready": [
+  {
+   "name": "k6",
+   "by": "Grafana Labs",
+   "url": "https://grafana.com/oss/k6/",
+   "code": "https://github.com/grafana/k6",
+   "licence": "AGPL-3.0",
+   "note": "JavaScript scripts. AGPL; usage reports on."
+  },
+  {
+   "name": "Locust",
+   "by": "Locust",
+   "url": "https://locust.io",
+   "code": "https://github.com/locustio/locust",
+   "licence": "MIT",
+   "note": "Write visitors in Python. Has a web page."
+  }
+ ],
+ "links": [
+  "smoke-test",
+  "end-to-end-test",
+  "mocking"
+ ],
+ "colour": "#78cc8f"
+}

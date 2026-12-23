@@ -1,0 +1,41 @@
+{
+ "id": "visual-regression-test",
+ "topic": "testing",
+ "name": "Visual regression test",
+ "when": "later",
+ "say": "Did my style change break how it looks?",
+ "what": "Takes screenshots of your pages and compares them with approved ones, marking what moved or changed colour. Different computers draw fonts differently, which can cause false alarms.",
+ "tell": "Screenshot key pages and components at a phone and a desktop width, compare with approved images, and show the difference for a person to accept or reject. Make and compare images on the same system, and freeze animations, dates and random data.",
+ "words": "screenshot diff css pixels layout broke looks different compare images",
+ "image": "pictures/visual-regression-test.svg",
+ "try": {
+  "off": "pictures/visual-regression-test-off.svg",
+  "on": "pictures/visual-regression-test-on.svg",
+  "see": "One change pushed the button over the text. On, the screenshot check circles it."
+ },
+ "url": "https://playwright.dev/docs/test-snapshots",
+ "ready": [
+  {
+   "name": "Playwright",
+   "by": "Microsoft",
+   "url": "https://playwright.dev/docs/test-snapshots",
+   "code": "https://github.com/microsoft/playwright",
+   "licence": "Apache-2.0",
+   "note": "Screenshot checks built into its tests."
+  },
+  {
+   "name": "reg-suit",
+   "by": "reg-viz",
+   "url": "https://reg-viz.github.io/reg-suit",
+   "code": "https://github.com/reg-viz/reg-suit",
+   "licence": "MIT",
+   "note": "Compares screenshots you supply."
+  }
+ ],
+ "links": [
+  "snapshot-test",
+  "regression-test",
+  "continuous-integration"
+ ],
+ "colour": "#78cc8f"
+}

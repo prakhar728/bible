@@ -1,0 +1,36 @@
+{
+ "id": "continuous-integration",
+ "topic": "testing",
+ "name": "Continuous integration",
+ "aka": [
+  "CI"
+ ],
+ "when": "now",
+ "say": "Run the tests every time I push code",
+ "what": "Everyone merges small changes often, and each one is built and tested automatically, so breakage shows up fast. It is only as good as the tests it runs.",
+ "tell": "On every push and pull request, install from a clean checkout, then run type check, lint, tests and build. Block merging when any step fails, fix a broken main branch first, and aim to keep the run under about ten minutes.",
+ "words": "ci pipeline automatic build github actions push merge green tick checks",
+ "image": "pictures/continuous-integration.svg",
+ "try": {
+  "off": "pictures/continuous-integration-off.svg",
+  "on": "pictures/continuous-integration-on.svg",
+  "see": "The same bad change. Off, it reaches your app. On, it is stopped at the check."
+ },
+ "url": "https://martinfowler.com/articles/continuousIntegration.html",
+ "ready": [
+  {
+   "name": "Jenkins",
+   "by": "Jenkins project",
+   "url": "https://www.jenkins.io",
+   "code": "https://github.com/jenkinsci/jenkins",
+   "licence": "MIT",
+   "note": "Run your own server. Many plugins."
+  }
+ ],
+ "links": [
+  "linter",
+  "unit-test",
+  "code-review"
+ ],
+ "colour": "#78cc8f"
+}

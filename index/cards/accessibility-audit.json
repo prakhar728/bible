@@ -1,0 +1,35 @@
+{
+ "id": "accessibility-audit",
+ "topic": "testing",
+ "name": "Accessibility audit",
+ "when": "now",
+ "say": "Can people with poor sight use my app?",
+ "what": "A check that people with disabilities can use your app: readable contrast, keyboard use, labels for screen readers and more. Automatic tools help but can’t find everything.",
+ "tell": "Run an automatic checker, then try by hand: use only the keyboard, zoom in, and listen with a screen reader. Give images alt text, show where focus is, and keep normal-size text at a contrast of at least 4.5:1.",
+ "words": "a11y screen reader blind contrast wcag keyboard disabled inclusive check",
+ "image": "pictures/accessibility-audit.svg",
+ "url": "https://www.w3.org/WAI/test-evaluate/",
+ "ready": [
+  {
+   "name": "axe-core",
+   "by": "Deque",
+   "url": "https://www.deque.com/axe/",
+   "code": "https://github.com/dequelabs/axe-core",
+   "licence": "MPL-2.0",
+   "note": "Add checks to the tests you have."
+  },
+  {
+   "name": "Pa11y",
+   "by": "Pa11y team",
+   "url": "https://pa11y.org",
+   "code": "https://github.com/pa11y/pa11y",
+   "licence": "LGPL-3.0",
+   "note": "Checks a web address from the terminal."
+  }
+ ],
+ "links": [
+  "visual-regression-test",
+  "continuous-integration"
+ ],
+ "colour": "#78cc8f"
+}

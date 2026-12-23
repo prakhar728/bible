@@ -1,0 +1,28 @@
+{
+ "id": "integration-test",
+ "topic": "testing",
+ "name": "Integration test",
+ "when": "later",
+ "say": "Do these two parts work together?",
+ "what": "Runs two or more real parts together, such as your code and its database, to catch mismatches between them. Slower to set up and run than checking one part alone.",
+ "tell": "Test each important join, such as app to database or app to another service. Use a throwaway copy of the database where you can, stand in for services you don’t control, and reset the data between tests.",
+ "words": "connect together database api combined parts talk link services",
+ "image": "pictures/integration-test.svg",
+ "url": "https://martinfowler.com/bliki/IntegrationTest.html",
+ "ready": [
+  {
+   "name": "Testcontainers",
+   "by": "Testcontainers",
+   "url": "https://node.testcontainers.org",
+   "code": "https://github.com/testcontainers/testcontainers-node",
+   "licence": "MIT",
+   "note": "For Node. Real databases, needs Docker."
+  }
+ ],
+ "links": [
+  "unit-test",
+  "end-to-end-test",
+  "mocking"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "flaky-test",
+ "topic": "testing",
+ "name": "Flaky test",
+ "aka": [
+  "Non-deterministic test"
+ ],
+ "when": "later",
+ "say": "It fails, then passes when I run it again",
+ "what": "A test that passes or fails without the code changing, often because of timing, shared data or an outside service. Ignore it and people start ignoring real failures.",
+ "seen": "Playwright labels a test flaky when a retry passes.",
+ "tell": "Don’t just re-run it. Move it out of the blocking set, then fix the cause: give each test its own data, wait for a condition instead of a fixed sleep, control the clock and random values, and stand in for outside services. Then bring it back.",
+ "words": "random failure sometimes intermittent unreliable rerun non-deterministic ci red",
+ "image": "pictures/flaky-test.svg",
+ "url": "https://martinfowler.com/articles/nonDeterminism.html",
+ "links": [
+  "end-to-end-test",
+  "mocking",
+  "continuous-integration"
+ ],
+ "colour": "#78cc8f"
+}

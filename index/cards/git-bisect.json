@@ -1,0 +1,19 @@
+{
+ "id": "git-bisect",
+ "topic": "testing",
+ "name": "Git bisect",
+ "when": "later",
+ "say": "Which change broke it?",
+ "what": "A Git command that searches your history by halves: it checks out a middle version, you say good or bad, and it repeats until it finds the culprit. Needs one known good version.",
+ "seen": "Git’s docs: 675 commits take roughly 10 checks.",
+ "tell": "Run git bisect start, mark the broken version with git bisect bad and an older working one with git bisect good, then test each version it offers. With a script that exits 0 for good and 1 for bad, use git bisect run. Finish with git bisect reset.",
+ "words": "find culprit commit history binary search when did it stop working",
+ "image": "pictures/git-bisect.svg",
+ "url": "https://git-scm.com/docs/git-bisect",
+ "links": [
+  "regression-test",
+  "debugger-breakpoint",
+  "continuous-integration"
+ ],
+ "colour": "#78cc8f"
+}
