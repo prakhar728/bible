@@ -38,7 +38,7 @@ Look at other dictionaries and docs to learn, but write every word and draw ever
 ## Already built (`ready`)
 Up to 3 polished, working, open-source versions, best first. Many cards need none: don't force it.
 - `url` shows it working if such a page exists, otherwise its docs. `code` is the repository.
-- `licence` is exactly what GitHub reports: `gh api repos/OWNER/NAME -q '.license.spdx_id, .archived, .pushed_at'`. Skip `NOASSERTION`, missing, archived, or untouched since before 2024.
+- `licence` is exactly what GitHub reports: `gh api repos/OWNER/NAME -q '.license.spdx_id, .archived, .pushed_at'`. Skip anything archived or untouched since before 2024. If GitHub says `NOASSERTION` or nothing, open the licence file: if it's clearly one known licence, write that (`MIT`, `Apache-2.0`, `BSD-3-Clause`…) and mention parts under other terms in `note`. If it isn't clear, leave the project out.
 - `by`: the person or team who made it. `note` (45 characters at most): what it works with and why pick it. Say so if it is GPL or AGPL.
 - Read the README, not just the licence. Look for: a change of direction, "no longer maintained", parts under another licence, a different licence on AI models it downloads, cloud features in a "local" tool, and safety or tracking warnings. Put what matters in `note` or `tell`.
 - It must be used by many people (a few hundred stars at least), and its own page must name or plainly show what the card is about. A general engine isn't a ready-made version of one technique. Look at the last real change to the code too, since `pushed_at` can be newer. No entry is better than a weak one.

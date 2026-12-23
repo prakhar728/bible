@@ -54,6 +54,10 @@ if '--online' in sys.argv:
         if arch == 'true': out.append(f'{repos[r][0][0]}: {r} is archived')
         if int(stars) < 300: W.append(f'{repos[r][0][0]}: {r} has only {stars} stars')
         if int(year) < 2024: out.append(f'{repos[r][0][0]}: {r} has not changed since {year}')
+        if l in ('', 'NOASSERTION'):  # GitHub can't name it: does the licence file itself match what the card says?
+            t = ' '.join(subprocess.run(['gh', 'api', '-H', 'Accept: application/vnd.github.raw', f'repos/{r}/license'], capture_output=True, text=True).stdout.split()).lower()
+            say = {'MIT': 'permission is hereby granted, free of charge', 'Apache-2.0': 'apache license', 'BSD-3-Clause': 'neither the name of', 'BSD-2-Clause': 'redistribution and use in source and binary forms', 'ISC': 'permission to use, copy, modify, and/or distribute', 'MPL-2.0': 'mozilla public license', 'GPL-3.0': 'gnu general public license', 'AGPL-3.0': 'gnu affero general public license'}
+            return out + [f'{i}: {r} licence file does not read as {c}' for i, c in repos[r] if c not in say or say[c] not in t]
         return out + [f'{i}: {r} licence is {l or "missing"}, card says {c}' for i, c in repos[r] if c != l]
     with cf.ThreadPoolExecutor(12) as ex:
         E += [x for x in ex.map(web, urls) if x]; [E.extend(x) for x in ex.map(repo, repos)]
