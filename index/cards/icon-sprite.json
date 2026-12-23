@@ -1,0 +1,30 @@
+{
+ "id": "icon-sprite",
+ "topic": "icons",
+ "name": "Icon sprite",
+ "aka": [
+  "SVG sprite"
+ ],
+ "when": "later",
+ "say": "Put all my icons in one file",
+ "what": "One SVG file holds every icon as a named symbol, and each place on the page borrows one by name. The browser fetches it once. Icons you never use still travel along unless you trim the file.",
+ "tell": "Build one SVG sprite of <symbol> elements with ids, containing only the icons used, and draw each with <svg><use href=\"sprite.svg#name\"/></svg> from the same origin. Use currentColor so each copy can be coloured.",
+ "words": "symbol use sheet one request bundle spritemap",
+ "image": "pictures/icon-sprite.svg",
+ "ready": [
+  {
+   "name": "svg-sprite",
+   "by": "Joschi Kuphal and team",
+   "url": "https://svg-sprite.github.io/svg-sprite/",
+   "code": "https://github.com/svg-sprite/svg-sprite",
+   "licence": "MIT",
+   "note": "Node tool: folder of SVGs to one sprite."
+  }
+ ],
+ "links": [
+  "icon-font-vs-svg",
+  "current-color"
+ ],
+ "url": "https://css-tricks.com/svg-sprites-use-better-icon-fonts/",
+ "colour": "#ee8db6"
+}
