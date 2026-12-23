@@ -2,16 +2,21 @@
  "id": "toast",
  "topic": "ui-parts",
  "name": "Toast",
+ "aka": [
+  "Snackbar"
+ ],
  "when": "now",
  "say": "The little message that pops up",
- "what": "A small note that appears for a moment, such as “Saved”, then leaves by itself.",
- "tell": "Use Sonner for toast messages.",
- "pic": "toast",
- "links": [
-  "modal"
- ],
- "words": "popup message notification saved corner alert",
- "url": "https://sonner.emilkowal.ski",
+ "what": "A small note, such as “Saved”, that appears for a moment and leaves by itself. Don't use it for anything people must read or act on later.",
+ "tell": "Confirm finished actions with a short toast near the edge of the screen that leaves by itself (start with about 4 seconds). Keep errors that need action in the page. Sonner (React): put one <Toaster /> in the app and call toast('Saved').",
+ "words": "popup message notification saved corner notice flash confirmation",
+ "image": "pictures/toast.svg",
+ "try": {
+  "off": "pictures/toast-off.svg",
+  "on": "pictures/toast-on.svg",
+  "see": "Click Save. Off, nothing answers. On, a note pops up, then leaves."
+ },
+ "url": "https://mui.com/material-ui/react-snackbar/",
  "ready": [
   {
    "name": "Sonner",
@@ -21,6 +26,10 @@
    "licence": "MIT",
    "note": "For React. Stacks and swipes away."
   }
+ ],
+ "links": [
+  "banner",
+  "confirmation-dialog"
  ],
  "colour": "#74a9f7"
 }

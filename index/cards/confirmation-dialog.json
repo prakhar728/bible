@@ -1,0 +1,44 @@
+{
+ "id": "confirmation-dialog",
+ "topic": "ui-parts",
+ "name": "Confirmation dialog",
+ "aka": [
+  "Alert dialog"
+ ],
+ "when": "now",
+ "say": "Ask me “are you sure?” before deleting",
+ "what": "A small box that repeats what's about to happen and asks you to agree. Ask too often and people click yes without reading. Undo is often better.",
+ "seen": "Windows asks before emptying the Recycle Bin.",
+ "tell": "Before an action that cannot be undone, ask in a dialog that names the thing (“Delete Trip.jpg?”) and labels buttons with the outcome (“Delete”, “Keep”), with no dangerous default. Skip it for routine actions and offer Undo where you can.",
+ "words": "are you sure confirm delete warning popup yes no prevent mistake",
+ "image": "pictures/confirmation-dialog.svg",
+ "try": {
+  "off": "pictures/confirmation-dialog-off.svg",
+  "on": "pictures/confirmation-dialog-on.svg",
+  "see": "Off, one slip deletes it. On, you get a second chance."
+ },
+ "url": "https://www.nngroup.com/articles/confirmation-dialog/",
+ "ready": [
+  {
+   "name": "Radix Alert Dialog",
+   "by": "Radix UI",
+   "url": "https://www.radix-ui.com/primitives/docs/components/alert-dialog",
+   "code": "https://github.com/radix-ui/primitives",
+   "licence": "MIT",
+   "note": "For React. You style it yourself."
+  },
+  {
+   "name": "shadcn Alert Dialog",
+   "by": "shadcn",
+   "url": "https://ui.shadcn.com/docs/components/base/alert-dialog",
+   "code": "https://github.com/shadcn-ui/ui",
+   "licence": "MIT",
+   "note": "For React. Already styled."
+  }
+ ],
+ "links": [
+  "modal",
+  "toast"
+ ],
+ "colour": "#74a9f7"
+}

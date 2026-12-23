@@ -4,14 +4,16 @@
  "name": "Accordion",
  "when": "later",
  "say": "Click the question, the answer opens",
- "what": "A stack of headings that open one at a time. Common for lists of questions.",
- "tell": "Put the FAQ in an accordion.",
- "pic": "acc",
- "links": [
-  "modal"
- ],
- "words": "faq open close expand collapse question dropdown",
- "url": "https://ui.shadcn.com/docs/components/accordion",
+ "what": "A stack of headings that open and close to show what is under them. It keeps a long page short, but hidden text is easy to miss.",
+ "tell": "Make each heading a real button that shows and hides its own section, with a chevron that turns when open. Say in the button's state whether it is open (aria-expanded). Allow several open at once unless space is tight.",
+ "words": "faq open close expand collapse question folding list show more",
+ "image": "pictures/acc.svg",
+ "try": {
+  "off": "pictures/acc-off.svg",
+  "on": "pictures/acc-on.svg",
+  "see": "Off, every answer is spread out. On, only the one you ask for opens."
+ },
+ "url": "https://www.w3.org/WAI/ARIA/apg/patterns/accordion/",
  "ready": [
   {
    "name": "Radix Accordion",
@@ -24,11 +26,14 @@
   {
    "name": "shadcn Accordion",
    "by": "shadcn",
-   "url": "https://ui.shadcn.com/docs/components/accordion",
+   "url": "https://ui.shadcn.com/docs/components/base/accordion",
    "code": "https://github.com/shadcn-ui/ui",
    "licence": "MIT",
    "note": "For React. Already styled."
   }
+ ],
+ "links": [
+  "card"
  ],
  "colour": "#74a9f7"
 }

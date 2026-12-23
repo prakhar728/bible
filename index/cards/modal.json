@@ -3,15 +3,12 @@
  "topic": "ui-parts",
  "name": "Modal dialog",
  "when": "later",
- "say": "A box that blocks everything else",
- "what": "A window on top of the page that you must answer first. Save it for important moments.",
- "tell": "Use a modal dialog only to confirm deleting something.",
- "pic": "modal",
- "links": [
-  "toast"
- ],
- "words": "popup window box confirm overlay",
- "url": "https://ui.shadcn.com/docs/components/dialog",
+ "say": "Stop everything until they answer this",
+ "what": "A window on top of the page. The rest can't be used until it's closed. Good for something that must be dealt with now, annoying for anything else.",
+ "tell": "Use a modal dialog only when the person must finish or dismiss it before going on. Move focus into it, keep Tab inside it, close it with Escape and a visible button, then return focus to what opened it. In HTML, <dialog> with showModal() is a starting point.",
+ "words": "popup window box overlay blocking form dim background",
+ "image": "pictures/modal.svg",
+ "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/",
  "ready": [
   {
    "name": "Radix Dialog",
@@ -24,11 +21,15 @@
   {
    "name": "shadcn Dialog",
    "by": "shadcn",
-   "url": "https://ui.shadcn.com/docs/components/dialog",
+   "url": "https://ui.shadcn.com/docs/components/base/dialog",
    "code": "https://github.com/shadcn-ui/ui",
    "licence": "MIT",
    "note": "For React. Already styled."
   }
+ ],
+ "links": [
+  "confirmation-dialog",
+  "popover"
  ],
  "colour": "#74a9f7"
 }

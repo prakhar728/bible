@@ -2,21 +2,26 @@
  "id": "skel",
  "topic": "ui-parts",
  "name": "Skeleton loader",
- "when": "later",
- "say": "Grey boxes while it loads",
- "what": "Grey shapes show where content will appear, so the wait feels shorter than with a blank page.",
- "tell": "Show skeleton loaders while content loads.",
- "pic": "skel",
- "links": [
-  "stagger"
+ "aka": [
+  "Skeleton screen"
  ],
- "words": "loading grey boxes shimmer wait spinner",
- "url": "https://ui.shadcn.com/docs/components/skeleton",
+ "when": "later",
+ "say": "Grey shapes where the page will appear",
+ "what": "Grey blocks in the layout of the coming page, shown while it loads. People see what's on the way. Shapes that don't match the real layout just make things jump.",
+ "tell": "While content loads, show grey placeholders that match the real layout in size and position. Use them for waits of about 2 to 10 seconds; under 1 second show nothing, and past 10 show a progress bar.",
+ "words": "loading grey boxes shimmer wait placeholder ghost screen blank",
+ "image": "pictures/skel.svg",
+ "try": {
+  "off": "pictures/skel-off.svg",
+  "on": "pictures/skel-on.svg",
+  "see": "Off, a blank wait. On, the shape of the page shows before it arrives."
+ },
+ "url": "https://www.nngroup.com/articles/skeleton-screens/",
  "ready": [
   {
    "name": "shadcn Skeleton",
    "by": "shadcn",
-   "url": "https://ui.shadcn.com/docs/components/skeleton",
+   "url": "https://ui.shadcn.com/docs/components/base/skeleton",
    "code": "https://github.com/shadcn-ui/ui",
    "licence": "MIT",
    "note": "For React. Very small."
@@ -29,6 +34,10 @@
    "licence": "MIT",
    "note": "For React. Sizes itself to your text."
   }
+ ],
+ "links": [
+  "spinner",
+  "progress-ring"
  ],
  "colour": "#74a9f7"
 }
