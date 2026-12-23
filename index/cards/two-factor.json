@@ -1,0 +1,45 @@
+{
+ "id": "two-factor",
+ "topic": "accounts",
+ "name": "Two-factor authentication",
+ "aka": [
+  "2FA",
+  "Two-step verification"
+ ],
+ "when": "later",
+ "say": "Ask for a code from my phone too",
+ "what": "After the password, you prove it's you a second way, usually with a code from an app. A stolen password alone is no longer enough. People lose phones, so give them backup codes.",
+ "seen": "GitHub requires it from people who contribute code.",
+ "tell": "Add two-factor sign-in with authenticator-app codes (TOTP) or passkeys, not SMS alone. Ask on every way of signing in, encrypt TOTP secrets, give single-use recovery codes, limit wrong guesses, re-check identity before changes, and require it for admins.",
+ "words": "2fa mfa multi factor verification code authenticator totp sms two step",
+ "image": "pictures/two-factor.svg",
+ "try": {
+  "off": "pictures/two-factor-off.svg",
+  "on": "pictures/two-factor-on.svg",
+  "see": "Someone stole the password. On, they're stopped at the code."
+ },
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html",
+ "ready": [
+  {
+   "name": "otplib",
+   "by": "yeojz",
+   "url": "https://otplib.yeojz.dev/",
+   "code": "https://github.com/yeojz/otplib",
+   "licence": "MIT",
+   "note": "JavaScript. Makes and checks app codes."
+  },
+  {
+   "name": "Better Auth",
+   "by": "Better Auth team",
+   "url": "https://better-auth.com/docs/plugins/2fa",
+   "code": "https://github.com/better-auth/better-auth",
+   "licence": "MIT",
+   "note": "Only password logins ask for it by default."
+  }
+ ],
+ "links": [
+  "passkey",
+  "password-reset"
+ ],
+ "colour": "#a793f5"
+}

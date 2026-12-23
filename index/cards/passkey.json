@@ -1,0 +1,36 @@
+{
+ "id": "passkey",
+ "topic": "accounts",
+ "name": "Passkey",
+ "when": "either",
+ "say": "Sign in with my fingerprint, no password",
+ "what": "The phone or computer keeps a secret key and unlocks it with a face, fingerprint or PIN. There is nothing to type or steal by fake websites. Always keep another way in for a lost device.",
+ "seen": "Google Password Manager and iCloud Keychain can save them.",
+ "tell": "Add passkeys (WebAuthn) with a maintained library. Let signed-in people create one after re-checking who they are, require a PIN or biometric check, store only the public key, allow several per account, and keep a recovery method that is just as safe.",
+ "words": "face id touch id biometric webauthn fido passwordless fingerprint login",
+ "image": "pictures/passkey.svg",
+ "url": "https://passkeys.dev/docs/intro/what-are-passkeys/",
+ "ready": [
+  {
+   "name": "SimpleWebAuthn",
+   "by": "Matthew Miller",
+   "url": "https://simplewebauthn.dev/",
+   "code": "https://github.com/MasterKale/SimpleWebAuthn",
+   "licence": "MIT",
+   "note": "TypeScript, browser and server halves."
+  },
+  {
+   "name": "Better Auth",
+   "by": "Better Auth team",
+   "url": "https://better-auth.com/docs/plugins/passkey",
+   "code": "https://github.com/better-auth/better-auth",
+   "licence": "MIT",
+   "note": "Passkey plugin if you use Better Auth."
+  }
+ ],
+ "links": [
+  "magic-link",
+  "two-factor"
+ ],
+ "colour": "#a793f5"
+}

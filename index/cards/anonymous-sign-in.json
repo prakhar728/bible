@@ -1,0 +1,35 @@
+{
+ "id": "anonymous-sign-in",
+ "topic": "accounts",
+ "name": "Anonymous sign-in",
+ "aka": [
+  "Guest account"
+ ],
+ "when": "later",
+ "say": "Let people try it before signing up",
+ "what": "Gives a visitor a temporary account without asking for anything, which they can turn into a real one later. If they sign out or clear their browser first, their work is gone.",
+ "tell": "Let people start as guests: create an anonymous account on first real action, let them link an email or social login later without losing data, limit what guests can do, rate-limit creation and clean up old guests.",
+ "words": "guest mode no signup try first temporary account lazy registration",
+ "image": "pictures/anonymous-sign-in.svg",
+ "try": {
+  "off": "pictures/anonymous-sign-in-off.svg",
+  "on": "pictures/anonymous-sign-in-on.svg",
+  "see": "A first visit. On, you can start drawing straight away."
+ },
+ "url": "https://supabase.com/docs/guides/auth/auth-anonymous",
+ "ready": [
+  {
+   "name": "Better Auth",
+   "by": "Better Auth team",
+   "url": "https://better-auth.com/docs/plugins/anonymous",
+   "code": "https://github.com/better-auth/better-auth",
+   "licence": "MIT",
+   "note": "Move guest data over in onLinkAccount."
+  }
+ ],
+ "links": [
+  "social-login",
+  "magic-link"
+ ],
+ "colour": "#a793f5"
+}

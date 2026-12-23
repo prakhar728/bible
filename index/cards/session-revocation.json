@@ -1,0 +1,36 @@
+{
+ "id": "session-revocation",
+ "topic": "accounts",
+ "name": "Session revocation",
+ "aka": [
+  "Sign out everywhere"
+ ],
+ "when": "later",
+ "say": "Log me out on all my other devices",
+ "what": "Ends logins that are still open elsewhere, for a lost phone or a changed password. It only works if the server can cancel a login, which plain signed tokens can't do on their own.",
+ "tell": "Let people see their active sessions and end one or all others. Revoke them on password change or reset, keep sessions (or a token version) on the server so this takes effect, and notify the account owner.",
+ "words": "sign out everywhere logout all devices active sessions lost phone kick out",
+ "image": "pictures/session-revocation.svg",
+ "try": {
+  "off": "pictures/session-revocation-off.svg",
+  "on": "pictures/session-revocation-on.svg",
+  "see": "Your phone is stolen and you press the button. On, it's logged out."
+ },
+ "url": "https://better-auth.com/docs/concepts/session-management",
+ "ready": [
+  {
+   "name": "Better Auth",
+   "by": "Better Auth team",
+   "url": "https://better-auth.com/docs/concepts/session-management",
+   "code": "https://github.com/better-auth/better-auth",
+   "licence": "MIT",
+   "note": "Ends one or all. Cookie cache delays it."
+  }
+ ],
+ "links": [
+  "session-cookie",
+  "password-reset",
+  "refresh-token"
+ ],
+ "colour": "#a793f5"
+}

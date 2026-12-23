@@ -1,0 +1,44 @@
+{
+ "id": "audit-log",
+ "topic": "accounts",
+ "name": "Audit log",
+ "aka": [
+  "Audit trail"
+ ],
+ "when": "later",
+ "say": "Show who changed what, and when",
+ "what": "A running history of important actions: who did it, what changed, and when. Vital when something goes wrong. It can only tell you what you chose to record from the start.",
+ "seen": "GitHub organisations have one, showing who did what.",
+ "tell": "Keep an append-only audit log of sign-ins, permission changes, deletions and edits to important data: who, what, which record, old and new value, when. Never put passwords or tokens in it, and let admins search it.",
+ "words": "history activity trail who did it change log record tracking admin",
+ "image": "pictures/audit-log.svg",
+ "try": {
+  "off": "pictures/audit-log-off.svg",
+  "on": "pictures/audit-log-on.svg",
+  "see": "The price changed. On, you can see who did it and when."
+ },
+ "url": "https://en.wikipedia.org/wiki/Audit_trail",
+ "ready": [
+  {
+   "name": "PaperTrail",
+   "by": "paper-trail-gem",
+   "url": "https://github.com/paper-trail-gem/paper_trail",
+   "code": "https://github.com/paper-trail-gem/paper_trail",
+   "licence": "MIT",
+   "note": "Rails. Records data changes, not sign-ins."
+  },
+  {
+   "name": "django-auditlog",
+   "by": "Django Commons",
+   "url": "https://django-auditlog.readthedocs.io/en/latest/",
+   "code": "https://github.com/django-commons/django-auditlog",
+   "licence": "MIT",
+   "note": "Django. Records data changes, not sign-ins."
+  }
+ ],
+ "links": [
+  "impersonation",
+  "roles-and-permissions"
+ ],
+ "colour": "#a793f5"
+}

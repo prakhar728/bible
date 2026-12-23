@@ -1,0 +1,46 @@
+{
+ "id": "roles-and-permissions",
+ "topic": "accounts",
+ "name": "Roles and permissions",
+ "aka": [
+  "RBAC",
+  "Role-based access control"
+ ],
+ "when": "later",
+ "say": "Admins can do more than normal users",
+ "what": "Give each person a role, such as admin or member, and decide what each role may do. Hiding a button isn't enough: the server has to refuse too.",
+ "seen": "WordPress has Administrator, Editor, Author and more.",
+ "tell": "Add role-based access control: give users roles, give roles permissions, and check the permission on the server for every request. Deny by default. Keep the list of roles short.",
+ "words": "rbac admin member editor access control authorization who can do what",
+ "image": "pictures/roles-and-permissions.svg",
+ "try": {
+  "off": "pictures/roles-and-permissions-off.svg",
+  "on": "pictures/roles-and-permissions-on.svg",
+  "see": "Both press Delete. On, only the admin's button works."
+ },
+ "url": "https://en.wikipedia.org/wiki/Role-based_access_control",
+ "ready": [
+  {
+   "name": "CASL",
+   "by": "stalniy",
+   "url": "https://casl.js.org/",
+   "code": "https://github.com/stalniy/casl",
+   "licence": "MIT",
+   "note": "JavaScript, on both server and page."
+  },
+  {
+   "name": "Casbin",
+   "by": "Apache Casbin",
+   "url": "https://casbin.apache.org/",
+   "code": "https://github.com/apache/casbin",
+   "licence": "Apache-2.0",
+   "note": "Go and other languages. Rules in files."
+  }
+ ],
+ "links": [
+  "row-level-security",
+  "protected-route",
+  "audit-log"
+ ],
+ "colour": "#a793f5"
+}

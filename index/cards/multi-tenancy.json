@@ -1,0 +1,40 @@
+{
+ "id": "multi-tenancy",
+ "topic": "accounts",
+ "name": "Multi-tenancy",
+ "aka": [
+  "Workspaces",
+  "Organizations"
+ ],
+ "when": "later",
+ "say": "Each company gets its own private space",
+ "what": "One app serves many separate teams, each seeing only its own people and data. Hard to add later, and one missed filter can show a company someone else's files.",
+ "tell": "Make the app multi-tenant from the start: a workspace table, memberships linking users to workspaces with a role, and a workspace id on every row. Check it on every query (row-level security helps) and test that one workspace can't reach another.",
+ "words": "workspaces organisations teams tenants saas b2b separate company accounts",
+ "image": "pictures/multi-tenancy.svg",
+ "url": "https://en.wikipedia.org/wiki/Multitenancy",
+ "ready": [
+  {
+   "name": "Better Auth",
+   "by": "Better Auth team",
+   "url": "https://better-auth.com/docs/plugins/organization",
+   "code": "https://github.com/better-auth/better-auth",
+   "licence": "MIT",
+   "note": "Members, roles, invites. You filter data."
+  },
+  {
+   "name": "Tenancy for Laravel",
+   "by": "Samuel Štancl",
+   "url": "https://tenancyforlaravel.com/",
+   "code": "https://github.com/archtechx/tenancy",
+   "licence": "MIT",
+   "note": "Laravel. Has a single-database mode."
+  }
+ ],
+ "links": [
+  "row-level-security",
+  "invite-link",
+  "single-sign-on"
+ ],
+ "colour": "#a793f5"
+}

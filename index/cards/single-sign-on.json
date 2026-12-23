@@ -1,0 +1,38 @@
+{
+ "id": "single-sign-on",
+ "topic": "accounts",
+ "name": "Single sign-on",
+ "aka": [
+  "SSO"
+ ],
+ "when": "later",
+ "say": "One work login for all our tools",
+ "what": "People sign in once, at their company's login page, and get into many separate apps. Big customers often ask for it. If that one login is stolen or down, everything is affected.",
+ "tell": "Add single sign-on with OpenID Connect or SAML through a maintained library or identity server, one connection per company, so one company's login can never reach another's accounts. Decide how new people get accounts and how leavers lose access.",
+ "words": "sso saml okta enterprise login company account openid connect one login",
+ "image": "pictures/single-sign-on.svg",
+ "url": "https://en.wikipedia.org/wiki/Single_sign-on",
+ "ready": [
+  {
+   "name": "Keycloak",
+   "by": "Keycloak project",
+   "url": "https://www.keycloak.org/",
+   "code": "https://github.com/keycloak/keycloak",
+   "licence": "Apache-2.0",
+   "note": "Login server you run. SAML and OpenID."
+  },
+  {
+   "name": "Logto",
+   "by": "Logto",
+   "url": "https://github.com/logto-io/logto",
+   "code": "https://github.com/logto-io/logto",
+   "licence": "MPL-2.0",
+   "note": "Self-host or paid cloud. Enterprise SSO."
+  }
+ ],
+ "links": [
+  "social-login",
+  "multi-tenancy"
+ ],
+ "colour": "#a793f5"
+}

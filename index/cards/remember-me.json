@@ -1,0 +1,35 @@
+{
+ "id": "remember-me",
+ "topic": "accounts",
+ "name": "Remember me",
+ "aka": [
+  "Persistent login"
+ ],
+ "when": "either",
+ "say": "Still logged in when I come back tomorrow",
+ "what": "A tick box that keeps you signed in after the browser closes. Handy on your own phone, risky on a shared computer, where the next person walks straight in.",
+ "tell": "Add “Remember me”: when ticked, set a longer-lived random token in an HttpOnly, Secure cookie (start with about 30 days), checked on the server, removed on logout and cancelled on password change. Ask for the password again before sensitive changes.",
+ "words": "keep me signed in stay logged in checkbox persistent login don't log out",
+ "image": "pictures/remember-me.svg",
+ "try": {
+  "off": "pictures/remember-me-off.svg",
+  "on": "pictures/remember-me-on.svg",
+  "see": "Close the browser, come back next day. On, you are still in."
+ },
+ "url": "https://docs.spring.io/spring-security/reference/servlet/authentication/rememberme.html",
+ "ready": [
+  {
+   "name": "Devise",
+   "by": "Heartcombo",
+   "url": "https://github.com/heartcombo/devise",
+   "code": "https://github.com/heartcombo/devise",
+   "licence": "MIT",
+   "note": "Rails. Turn on “rememberable”."
+  }
+ ],
+ "links": [
+  "session-cookie",
+  "refresh-token"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "row-level-security",
+ "topic": "accounts",
+ "name": "Row-level security",
+ "aka": [
+  "RLS",
+  "Row security policies"
+ ],
+ "when": "later",
+ "say": "Nobody should see other people's stuff",
+ "what": "Rules inside the database decide which rows each user can read or change, so a forgotten filter in your code doesn't leak everyone's data. Admin keys and table owners can skip the rules.",
+ "tell": "Turn on row-level security for every table holding user data and write policies per action, such as owner id equals current user. Connect as a role that can't bypass them, keep admin keys on the server, and test as two different users.",
+ "words": "rls postgres supabase policies data leak private data per user filter",
+ "image": "pictures/row-level-security.svg",
+ "try": {
+  "off": "pictures/row-level-security-off.svg",
+  "on": "pictures/row-level-security-on.svg",
+  "see": "Ana asks for the list. On, the database hands back only Ana's rows."
+ },
+ "url": "https://www.postgresql.org/docs/current/ddl-rowsecurity.html",
+ "ready": [
+  {
+   "name": "Supabase",
+   "by": "Supabase",
+   "url": "https://supabase.com/docs/guides/database/postgres/row-level-security",
+   "code": "https://github.com/supabase/supabase",
+   "licence": "Apache-2.0",
+   "note": "Postgres. Check RLS is on for every table."
+  }
+ ],
+ "links": [
+  "multi-tenancy",
+  "roles-and-permissions"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "protected-route",
+ "topic": "accounts",
+ "name": "Protected route",
+ "aka": [
+  "Auth guard"
+ ],
+ "when": "now",
+ "say": "Only let signed-in people see this page",
+ "what": "A page that checks who you are first and sends strangers to the login screen. Guarding the page alone isn't enough: the data behind it needs the same check.",
+ "tell": "Protect private pages: check the session on the server and redirect signed-out people to login, then back afterwards. Check again wherever data is read or changed. Next.js: proxy redirects are only a first filter.",
+ "words": "private page auth guard login required middleware members only redirect",
+ "image": "pictures/protected-route.svg",
+ "try": {
+  "off": "pictures/protected-route-off.svg",
+  "on": "pictures/protected-route-on.svg",
+  "see": "A stranger types the address. On, they land at the login screen."
+ },
+ "url": "https://nextjs.org/docs/app/guides/authentication",
+ "links": [
+  "roles-and-permissions",
+  "session-cookie",
+  "row-level-security"
+ ],
+ "colour": "#a793f5"
+}

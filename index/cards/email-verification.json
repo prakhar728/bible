@@ -1,0 +1,43 @@
+{
+ "id": "email-verification",
+ "topic": "accounts",
+ "name": "Email verification",
+ "aka": [
+  "Email confirmation"
+ ],
+ "when": "now",
+ "say": "Make sure that email is really theirs",
+ "what": "Sends a link or code to the address and waits for it to come back. It catches typos and stops people signing up as someone else. Some people never click, so allow resending.",
+ "tell": "Verify the email before the account can do anything that matters: a single-use, expiring link or code, with rate-limited resend. Verify changes too. If the owner arrives another way while sign-up is unverified, discard its password and sessions.",
+ "words": "confirm email activate account verify signup typo fake accounts",
+ "image": "pictures/email-verification.svg",
+ "try": {
+  "off": "pictures/email-verification-off.svg",
+  "on": "pictures/email-verification-on.svg",
+  "see": "Someone signs up with your email. On, it stays locked until you click."
+ },
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Email_Validation_and_Verification_Cheat_Sheet.html",
+ "ready": [
+  {
+   "name": "django-allauth",
+   "by": "Raymond Penners",
+   "url": "https://allauth.org/",
+   "code": "https://github.com/pennersr/django-allauth",
+   "licence": "MIT",
+   "note": "Django. Can make verification mandatory."
+  },
+  {
+   "name": "Devise",
+   "by": "Heartcombo",
+   "url": "https://github.com/heartcombo/devise",
+   "code": "https://github.com/heartcombo/devise",
+   "licence": "MIT",
+   "note": "Rails. “confirmable” plus confirm_within."
+  }
+ ],
+ "links": [
+  "magic-link",
+  "password-reset"
+ ],
+ "colour": "#a793f5"
+}

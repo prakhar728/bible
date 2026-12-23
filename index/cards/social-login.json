@@ -1,0 +1,39 @@
+{
+ "id": "social-login",
+ "topic": "accounts",
+ "name": "Social login",
+ "aka": [
+  "Social sign-in",
+  "OAuth login"
+ ],
+ "when": "either",
+ "say": "Let people sign in with their Google",
+ "what": "A button such as “Continue with Google”. Google checks who they are and tells your app, so you never see their Google password. Someone who loses that account can lose yours too.",
+ "tell": "Add social login with OpenID Connect or OAuth 2.0 (code flow with PKCE) using a maintained library. Check the state value, identify people by provider plus user id (iss + sub), never link accounts just because emails match, and keep a second way to sign in.",
+ "words": "oauth google apple github continue with button sso openid third party",
+ "image": "pictures/social-login.svg",
+ "url": "https://en.wikipedia.org/wiki/Social_login",
+ "ready": [
+  {
+   "name": "Better Auth",
+   "by": "Better Auth team",
+   "url": "https://better-auth.com/",
+   "code": "https://github.com/better-auth/better-auth",
+   "licence": "MIT",
+   "note": "TypeScript. Set disableImplicitLinking."
+  },
+  {
+   "name": "django-allauth",
+   "by": "Raymond Penners",
+   "url": "https://allauth.org/",
+   "code": "https://github.com/pennersr/django-allauth",
+   "licence": "MIT",
+   "note": "Django. Social and email accounts together."
+  }
+ ],
+ "links": [
+  "single-sign-on",
+  "auth-library"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "impersonation",
+ "topic": "accounts",
+ "name": "Impersonation",
+ "aka": [
+  "Log in as user"
+ ],
+ "when": "later",
+ "say": "Let me see the app as that user sees it",
+ "what": "Support staff can open the app as a particular user to find out what's wrong, without their password. It is very powerful: limit who can, and keep a record every time.",
+ "tell": "Add “log in as user” for chosen admins only, never to become another admin: show a clear banner with an exit button, end it after a limited time (start with about 1 hour), block sensitive actions, and record who did what as whom.",
+ "words": "log in as user view as customer support admin act as ghost mode",
+ "image": "pictures/impersonation.svg",
+ "url": "https://django-hijack.readthedocs.io/en/latest/",
+ "ready": [
+  {
+   "name": "django-hijack",
+   "by": "django-hijack team",
+   "url": "https://django-hijack.readthedocs.io/en/latest/",
+   "code": "https://github.com/django-hijack/django-hijack",
+   "licence": "MIT",
+   "note": "Django. Add your own log and limits."
+  },
+  {
+   "name": "Better Auth",
+   "by": "Better Auth team",
+   "url": "https://better-auth.com/docs/plugins/admin",
+   "code": "https://github.com/better-auth/better-auth",
+   "licence": "MIT",
+   "note": "Admin plugin with impersonation."
+  }
+ ],
+ "links": [
+  "audit-log",
+  "roles-and-permissions"
+ ],
+ "colour": "#a793f5"
+}

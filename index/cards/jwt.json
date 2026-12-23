@@ -1,0 +1,30 @@
+{
+ "id": "jwt",
+ "topic": "accounts",
+ "name": "JWT",
+ "aka": [
+  "JSON Web Token"
+ ],
+ "when": "either",
+ "say": "A login pass my servers can just check",
+ "what": "A JSON Web Token is a small signed pass saying who you are. A server can check it without looking anything up. Anyone holding it can read it, and it is hard to cancel before it expires.",
+ "tell": "If you use JWTs, keep them short-lived (start with about 15 minutes), check signature, expiry, issuer and audience with a maintained library, fix the allowed algorithm, put no secrets inside, keep them out of localStorage. For a plain web app, prefer server sessions.",
+ "words": "bearer signed token stateless auth jot api login claims",
+ "image": "pictures/jwt.svg",
+ "url": "https://www.jwt.io/introduction",
+ "ready": [
+  {
+   "name": "jose",
+   "by": "Filip Skokan",
+   "url": "https://github.com/panva/jose",
+   "code": "https://github.com/panva/jose",
+   "licence": "MIT",
+   "note": "JavaScript. Signs and verifies tokens."
+  }
+ ],
+ "links": [
+  "refresh-token",
+  "session-cookie"
+ ],
+ "colour": "#a793f5"
+}

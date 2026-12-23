@@ -1,0 +1,31 @@
+{
+ "id": "magic-link",
+ "topic": "accounts",
+ "name": "Magic link",
+ "aka": [
+  "Email link sign-in"
+ ],
+ "when": "either",
+ "say": "Email me a link to log in, no password",
+ "what": "You type your email, get a link and click it, and you're in. No password to forget. It only works if the email arrives quickly, and whoever can read that inbox can get in.",
+ "tell": "Offer a magic link: email a long random link that works once and expires soon (start with about 10 minutes). Store only a hash of its token, limit requests, reply the same whether or not the account exists, and sign in on a button press, as mail scanners open links.",
+ "words": "passwordless login email link sign in no password one click otp",
+ "image": "pictures/magic-link.svg",
+ "url": "https://supabase.com/docs/guides/auth/auth-email-passwordless",
+ "ready": [
+  {
+   "name": "Better Auth",
+   "by": "Better Auth team",
+   "url": "https://better-auth.com/docs/plugins/magic-link",
+   "code": "https://github.com/better-auth/better-auth",
+   "licence": "MIT",
+   "note": "TypeScript. Set storeToken to \"hashed\"."
+  }
+ ],
+ "links": [
+  "email-verification",
+  "passkey",
+  "password-reset"
+ ],
+ "colour": "#a793f5"
+}

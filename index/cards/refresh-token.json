@@ -1,0 +1,23 @@
+{
+ "id": "refresh-token",
+ "topic": "accounts",
+ "name": "Refresh token",
+ "when": "later",
+ "say": "Renew my login quietly when it runs out",
+ "what": "Apps get a short-lived pass, plus a longer-lived token used only to fetch new passes. People stay signed in while a stolen pass soon stops working. Guard the long one carefully.",
+ "tell": "Use short-lived access tokens with refresh tokens: replace the refresh token on every use, revoke the whole chain if an old one reappears, expire it, cancel it on logout and password change, and keep it in secure storage or an HttpOnly cookie, never localStorage.",
+ "words": "access token expired session expired renew token rotation oauth stay signed in",
+ "image": "pictures/refresh-token.svg",
+ "try": {
+  "off": "pictures/refresh-token-off.svg",
+  "on": "pictures/refresh-token-on.svg",
+  "see": "The short pass runs out. On, a new one arrives and you don't notice."
+ },
+ "url": "https://oauth.net/2/refresh-tokens/",
+ "links": [
+  "jwt",
+  "session-revocation",
+  "remember-me"
+ ],
+ "colour": "#a793f5"
+}

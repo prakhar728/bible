@@ -1,0 +1,26 @@
+{
+ "id": "session-cookie",
+ "topic": "accounts",
+ "name": "Session cookie",
+ "aka": [
+  "Server-side session"
+ ],
+ "when": "now",
+ "say": "Keep me logged in as I click around",
+ "what": "After login the server gives the browser a random ID in a cookie, sent back with every request, so it knows it's still you. Anyone who steals that ID gets in as you.",
+ "tell": "Use server-side sessions: after login set a new random session ID in an HttpOnly, Secure, SameSite=Lax cookie, and add CSRF protection. Expire it on the server after idle time and after a maximum age, and delete it there on logout.",
+ "words": "stay logged in session id login state httponly samesite cookies",
+ "image": "pictures/session-cookie.svg",
+ "try": {
+  "off": "pictures/session-cookie-off.svg",
+  "on": "pictures/session-cookie-on.svg",
+  "see": "Visit three pages. Off, each one asks you to log in again."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies",
+ "links": [
+  "jwt",
+  "remember-me",
+  "session-revocation"
+ ],
+ "colour": "#a793f5"
+}
