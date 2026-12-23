@@ -97,9 +97,10 @@ const nice=x=>x.replace(/^(brands|solid|regular) fa-/,'').replace(/^brand-/,'').
 const css={},need=u=>{if(!u||css[u]||!/^https:\/\/(cdn\.jsdelivr\.net\/npm|cdnjs\.cloudflare\.com|unpkg\.com|fonts\.googleapis\.com)\//.test(u))return;css[u]=1;const l=document.createElement('link');l.rel='stylesheet';l.href=u;document.head.append(l)};
 const fontOf=o=>{need('https://fonts.googleapis.com/css2?family='+encodeURIComponent(o.font).replace(/%20/g,'+')+'&display=swap');return `font-family:'${o.font.replace(/[^\w ]/g,'')}',sans-serif`};
 const svgURL=s=>'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(s);
+const src=o=>o.svg?svgURL(o.svg):/^pictures\/[\w-]+\.(svg|png|jpg|webp)$/.test(o.image||'')?o.image:'';
 /* svg pictures are shown as images, so nothing inside them can run */
 const picture=(o,big)=>{if(o.icons){need(o.icons.css);return big?`<div class="icons">${o.icons.names.map((x,i)=>`<button data-ic="${i}" aria-label="${E(nice(x))}" aria-pressed="${mine().includes(o.id+'|'+i)}"><i class="${E(o.icons.prefix+x)}"></i></button>`).join('')}</div>`:`<span class="pic ic">${o.icons.names.slice(0,3).map(x=>`<i class="${E(o.icons.prefix+x)}"></i>`).join('')}</span>`}
- if(o.font)return`<span class="pic ft" style="${fontOf(o)}">${big?'Make it feel like you':'Aa'}</span>`;if(o.svg)return big?`<img class="pic" alt="" src="${E(svgURL(o.svg))}">`:'<canvas class="pic" data-svg></canvas>';return PIC[o.pic]?'<canvas class="pic" data-pic></canvas>':''};
+ if(o.font)return`<span class="pic ft" style="${fontOf(o)}">${big?'Make it feel like you':'Aa'}</span>`;if(src(o))return big?`<img class="pic" alt="" src="${E(src(o))}">`:'<canvas class="pic" data-svg></canvas>';return PIC[o.pic]?'<canvas class="pic" data-pic></canvas>':''};
 
 /* ---------- cards ---------- */
 let nodes=new Map(),focusKeys=[];
@@ -110,7 +111,7 @@ const html={
 const built=o=>(o.ready||[]).filter(r=>/^https:\/\//.test(r.url||'')).slice(0,3);
 const ready=o=>built(o).length?`<div class="ready"><small>Already built</small>${built(o).map((r,i)=>`<div><p style="margin:0"><a href="${E(r.url)}" target="_blank" rel="noopener">${E(r.name)}</a><span>${E(r.note)} By ${E(r.by)}, ${E(r.licence)}</span></p><button data-rd="${i}" aria-label="Use ${E(r.name)}" aria-pressed="${mine().includes(o.id+'|~'+i)}">${mine().includes(o.id+'|~'+i)?'Added':'Use it'}</button></div>`).join('')}</div>`:'';
 const chips=o=>[...new Set([...(wide()?[]:(o.kinds||[]).map(k=>k.id)),...(o.links||[]).filter(i=>ID[i])])].slice(0,Math.max(wide()?0:(o.kinds||[]).length,built(o).length?2:wide()?3:4));
-const paint=n=>{n.el.innerHTML=html[n.type](n.o);const c=n.el.querySelector('canvas');n.c=c;if(c&&n.o.svg){const im=new Image();im.onload=()=>{c.width=640;c.height=280;const s=Math.min(640/372,280/162);c.getContext('2d').drawImage(im,(640-372*s)/2,(280-162*s)/2,372*s,162*s)};im.src=svgURL(n.o.svg)}n.drawn=0};
+const paint=n=>{n.el.innerHTML=html[n.type](n.o);const c=n.el.querySelector('canvas');n.c=c;if(c&&src(n.o)){const im=new Image();im.onload=()=>{c.width=640;c.height=280;const s=Math.min(640/372,280/162);c.getContext('2d').drawImage(im,(640-372*s)/2,(280-162*s)/2,372*s,162*s)};im.src=src(n.o)}n.drawn=0};
 const SZ={topic:[210,62],term:[210,170],more:[110,46]};
 const kidsOf=o=>{const k=[...o.kinds].sort((a,b)=>(a.when=='later')-(b.when=='later'));return k.length<=4||more.has(o.id)?[k,0]:[k.slice(0,3),k.length-3]};
 const layout=()=>{const L=[],put=(key,type,o,x,y,par,ex={})=>{L.push({key,type,o,x,y,par,...ex})};
@@ -191,7 +192,7 @@ const frame=()=>{const c=now();let dt=Math.min(.04,c-last);last=c;
   spring(n,'s','vs',n.held?1.05:1,d,230,19);n.a=Math.min(1,n.a+d*6)}
  g.lineWidth=1.5*Math.max(.7,cam.z);for(const n of nodes.values()){const p=nodes.get(n.par);if(!p||n.a<=0||c<n.at)continue;const S=(x,y)=>[(x-x0)*cam.z,(y-y0)*cam.z],A=S(p.x+p.w/2*p.s,p.y),B=S(n.x-n.w/2*n.s,n.y),far=n.bend!=null&&n.bx-n.w/2>n.bend+30,m=far?S(n.bend-14+n.x-n.bx,n.y):B,k=(m[0]-A[0])*.5;g.globalAlpha=n.a*(n.dim?.35:1);g.strokeStyle=n.el.classList.contains('on')||n.type=='detail'?'#a89b69':'#48473f';g.beginPath();g.moveTo(...A);g.bezierCurveTo(A[0]+k,A[1],m[0]-k,m[1],...m);if(far)g.lineTo(...B);g.stroke()}g.globalAlpha=1;
  for(const[k,n]of nodes){if(n.dead&&n.a<=0){n.el.remove();nodes.delete(k);continue}const tilt=still?0:cl((n.held?(n.x-(n.px??n.x))*.5:n.vx*.0035),-7,7);n.r+=(tilt-n.r)*.2;n.px=n.x;n.da=(n.da??1)+((n.dim?.38:1)-(n.da??1))*.14;n.el.style.opacity=(cl(n.a)*n.da).toFixed(3);n.el.style.zIndex=n.held?5:n.type=='detail'?3:1;n.el.style.transform=`translate(${(n.x-n.w/2).toFixed(2)}px,${(n.y-n.h/2).toFixed(2)}px) rotate(${n.r.toFixed(2)}deg) scale(${Math.max(.01,n.s).toFixed(4)})`;n.el.style.pointerEvents=n.dead?'none':'';
-  if(n.c&&n.o.pic&&!n.o.svg){const live=!still&&(n.type=='detail'||n.el.matches(':hover'));if(live||!n.drawn){n.t0=live?(n.t0??c-1.7):null;PIC.run(n.c,n.o.pic,live?c-n.t0:1.7);n.drawn=!live}}}
+  if(n.c&&n.o.pic&&!src(n.o)){const live=!still&&(n.type=='detail'||n.el.matches(':hover'));if(live||!n.drawn){n.t0=live?(n.t0??c-1.7):null;PIC.run(n.c,n.o.pic,live?c-n.t0:1.7);n.drawn=!live}}}
  world.style.transform=`translate(${(w/2-cam.x*cam.z).toFixed(2)}px,${(h/2-cam.y*cam.z).toFixed(2)}px) scale(${cam.z.toFixed(4)})`;requestAnimationFrame(frame)};
 
 /* ---------- start ---------- */

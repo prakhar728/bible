@@ -1,0 +1,35 @@
+{
+ "id": "pbr",
+ "topic": "graphics-3d",
+ "name": "Physically based rendering",
+ "when": "now",
+ "say": "Make metal look like metal",
+ "what": "Materials described the way real ones behave, mostly how rough and how metallic. They look right under any lighting. Shiny metal looks black if there is nothing around to reflect.",
+ "tell": "Use a PBR material (three.js: MeshStandardMaterial, or MeshPhysicalMaterial for glass and car paint). Set metalness to 0 or 1, pick roughness to suit the surface, add an environment map, and use a tone mapper such as ACES Filmic or AgX.",
+ "words": "pbr realistic material metalness roughness plastic chrome shiny",
+ "image": "pictures/pbr.svg",
+ "links": [
+  "environment-map",
+  "texture",
+  "normal-map"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Physically_based_rendering",
+ "ready": [
+  {
+   "name": "model-viewer",
+   "by": "Google",
+   "url": "https://modelviewer.dev",
+   "code": "https://github.com/google/model-viewer",
+   "licence": "Apache-2.0",
+   "note": "One HTML tag shows a realistic model."
+  },
+  {
+   "name": "three-gpu-pathtracer",
+   "by": "gkjohnson",
+   "url": "https://gkjohnson.github.io/three-gpu-pathtracer/index.html",
+   "code": "https://github.com/gkjohnson/three-gpu-pathtracer",
+   "licence": "MIT",
+   "note": "three.js WebGPU. Slow, photo-like stills."
+  }
+ ]
+}

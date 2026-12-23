@@ -1,0 +1,35 @@
+{
+ "id": "ai-agent",
+ "topic": "ai-features",
+ "name": "AI agent",
+ "when": "later",
+ "say": "Let it keep going until the job is done",
+ "what": "An AI that uses tools in a loop: act, look at what happened, decide what to do next. It can handle longer jobs, but costs more and can wander off or repeat its mistakes.",
+ "tell": "Run the model in a loop with tools until it reports the goal met. Set a maximum number of steps and a spending limit, log every step, let the user stop it, and ask approval before anything hard to undo.",
+ "words": "autonomous agentic loop multi-step assistant do it for me bot",
+ "links": [
+  "tool-calling",
+  "review",
+  "evals"
+ ],
+ "url": "https://simonwillison.net/2025/Sep/18/agents/",
+ "image": "pictures/ai-agent.svg",
+ "ready": [
+  {
+   "name": "LangGraph",
+   "by": "LangChain",
+   "url": "https://docs.langchain.com/oss/python/langgraph/",
+   "code": "https://github.com/langchain-ai/langgraph",
+   "licence": "MIT",
+   "note": "Saves progress so long runs can resume."
+  },
+  {
+   "name": "smolagents",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/docs/smolagents",
+   "code": "https://github.com/huggingface/smolagents",
+   "licence": "Apache-2.0",
+   "note": "Agents write Python. Run it in a sandbox."
+  }
+ ]
+}

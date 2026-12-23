@@ -1,0 +1,34 @@
+{
+ "id": "orbit-controls",
+ "topic": "graphics-3d",
+ "name": "Orbit controls",
+ "when": "later",
+ "say": "Let me drag to spin it around",
+ "what": "Drag to circle round the object, scroll or pinch to move closer. Great for showing off one model. It is the wrong thing for walking or flying through a world.",
+ "tell": "Use orbit controls (three.js: OrbitControls) with damping on, calling update() every frame, and panning off unless needed. Limit zoom distance so the camera cannot enter or lose the model, and limit the tilt so it stays above the floor.",
+ "words": "drag rotate spin camera zoom turntable 360 viewer mouse",
+ "image": "pictures/orbit-controls.svg",
+ "links": [
+  "threejs",
+  "raycasting"
+ ],
+ "url": "https://threejs.org/docs/pages/OrbitControls.html",
+ "ready": [
+  {
+   "name": "three.js orbit demo",
+   "by": "three.js",
+   "url": "https://threejs.org/examples/misc_controls_orbit.html",
+   "code": "https://github.com/mrdoob/three.js",
+   "licence": "MIT",
+   "note": "Drag it and see."
+  },
+  {
+   "name": "camera-controls",
+   "by": "yomotsu",
+   "url": "https://yomotsu.github.io/camera-controls/examples/basic.html",
+   "code": "https://github.com/yomotsu/camera-controls",
+   "licence": "MIT",
+   "note": "three.js. Smooth fly-to moves too."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "rag",
+ "topic": "ai-features",
+ "name": "RAG",
+ "when": "either",
+ "say": "Let it answer from my own documents",
+ "what": "Retrieval-augmented generation: the app first looks up the relevant bits of your files, then the AI answers from those. If the lookup misses, the answer can still be wrong.",
+ "tell": "For each question, search the documents, put only the best-matching passages into the prompt, and ask for an answer from those passages alone. Say \"not found\" when they do not cover it, and show which passages were used.",
+ "words": "chat with pdf docs knowledge base ask files retrieval augmented generation",
+ "links": [
+  "chunking",
+  "semantic-search",
+  "citations"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+ "image": "pictures/rag.svg",
+ "ready": [
+  {
+   "name": "Haystack",
+   "by": "deepset",
+   "url": "https://haystack.deepset.ai",
+   "code": "https://github.com/deepset-ai/haystack",
+   "licence": "Apache-2.0",
+   "note": "Python. Build the lookup step by step."
+  }
+ ]
+}

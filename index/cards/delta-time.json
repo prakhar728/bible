@@ -1,0 +1,15 @@
+{
+ "id": "delta-time",
+ "topic": "game-feel",
+ "name": "Delta time",
+ "when": "now",
+ "say": "It runs faster on a better computer",
+ "what": "The time since the last frame. Multiply movement by it and speed no longer depends on how fast frames are drawn. Physics can still behave differently unless it runs in fixed steps.",
+ "tell": "Scale movement and timers by delta time, using units per second. Run physics on a fixed step such as 1/60 of a second, and cap a huge delta after a pause so things don't jump through walls.",
+ "words": "frame rate fps independent too fast speed timestep dt 144hz",
+ "image": "pictures/delta-time.svg",
+ "url": "https://gafferongames.com/post/fix_your_timestep/",
+ "links": [
+  "client-side-prediction"
+ ]
+}

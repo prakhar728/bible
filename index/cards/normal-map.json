@@ -1,0 +1,35 @@
+{
+ "id": "normal-map",
+ "topic": "graphics-3d",
+ "name": "Normal map",
+ "when": "later",
+ "say": "Make a flat wall look bumpy",
+ "what": "A special bluish picture that tells the light which way each spot faces, so a flat surface looks dented or bumpy. The shape stays flat, which shows at the edges.",
+ "tell": "Put fine detail such as bricks, pores or rivets in a normal map, not extra triangles. Load it as plain data, not as an sRGB colour image, and tune its strength. If bumps look inside out, flip the green channel (three.js: negate normalScale.y).",
+ "words": "bump fake detail surface relief bricks scratches blue",
+ "image": "pictures/normal-map.svg",
+ "links": [
+  "displacement-map",
+  "texture",
+  "pbr"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Normal_mapping",
+ "ready": [
+  {
+   "name": "NormalMap-Online",
+   "by": "cpetry",
+   "url": "https://cpetry.github.io/NormalMap-Online/",
+   "code": "https://github.com/cpetry/NormalMap-Online",
+   "licence": "MIT",
+   "note": "Makes one from a height picture."
+  },
+  {
+   "name": "three.js normal map demo",
+   "by": "three.js",
+   "url": "https://threejs.org/examples/webgl_materials_normalmap.html",
+   "code": "https://github.com/mrdoob/three.js",
+   "licence": "MIT",
+   "note": "Toggle the detail on a 3D face."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "perlin-noise",
+ "topic": "graphics-3d",
+ "name": "Perlin noise",
+ "when": "later",
+ "say": "Random hills that look natural",
+ "what": "Randomness that changes smoothly, so neighbouring points stay close. Good for terrain, clouds and flames. On its own it looks bland until you layer several sizes of it.",
+ "tell": "Use a Perlin or simplex noise library with a fixed seed, so the world can be rebuilt. For terrain, start by adding 4 to 6 layers, each at double the frequency and half the height of the one before.",
+ "words": "simplex procedural terrain random generate clouds landscape seed",
+ "image": "pictures/perlin-noise.svg",
+ "links": [
+  "displacement-map",
+  "shader"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Perlin_noise",
+ "ready": [
+  {
+   "name": "FastNoiseLite",
+   "by": "Auburn",
+   "url": "https://auburn.github.io/FastNoiseLite/",
+   "code": "https://github.com/Auburn/FastNoiseLite",
+   "licence": "MIT",
+   "note": "Many languages, with a live preview."
+  },
+  {
+   "name": "simplex-noise.js",
+   "by": "jwagner",
+   "url": "https://github.com/jwagner/simplex-noise.js",
+   "code": "https://github.com/jwagner/simplex-noise.js",
+   "licence": "MIT",
+   "note": "Tiny and fast, for JavaScript."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "lb",
+ "topic": "traffic",
+ "name": "Load balancer",
+ "when": "later",
+ "say": "Some way to spread out all the requests",
+ "what": "It stands in front of several servers and shares requests between them, so no single one gets swamped. You need it once one server isn’t enough.",
+ "tell": "Put a load balancer in front of the app servers.",
+ "pic": "lb0",
+ "links": [
+  "scale",
+  "fail",
+  "rate"
+ ],
+ "words": "balance balancing too many users overloaded split traffic servers crash",
+ "url": "https://en.wikipedia.org/wiki/Load_balancing_(computing)",
+ "ready": [
+  {
+   "name": "nginx",
+   "by": "nginx",
+   "url": "https://nginx.org/en/docs/http/load_balancing.html",
+   "code": "https://github.com/nginx/nginx",
+   "licence": "BSD-2-Clause",
+   "note": "The classic choice."
+  },
+  {
+   "name": "Caddy",
+   "by": "Caddy",
+   "url": "https://caddyserver.com",
+   "code": "https://github.com/caddyserver/caddy",
+   "licence": "Apache-2.0",
+   "note": "Easier to set up."
+  }
+ ],
+ "kinds": [
+  "rr",
+  "least",
+  "ip-hash"
+ ]
+}

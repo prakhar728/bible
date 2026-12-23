@@ -1,0 +1,26 @@
+{
+ "id": "elog",
+ "topic": "data-safety",
+ "name": "Event sourcing",
+ "when": "now",
+ "say": "Save everything that ever happened",
+ "what": "You store each change in order, not just the final result. After a crash, you replay the list and get the exact same result back.",
+ "tell": "Record every change in an append-only log and rebuild the state by replaying it.",
+ "pic": "log",
+ "links": [
+  "snap",
+  "single"
+ ],
+ "words": "history undo replay crash recover record",
+ "url": "https://martinfowler.com/eaaDev/EventSourcing.html",
+ "ready": [
+  {
+   "name": "eventsourcing",
+   "by": "pyeventsourcing",
+   "url": "https://eventsourcing.readthedocs.io/",
+   "code": "https://github.com/pyeventsourcing/eventsourcing",
+   "licence": "BSD-3-Clause",
+   "note": "For Python."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "depth-of-field",
+ "topic": "graphics-3d",
+ "name": "Depth of field",
+ "when": "later",
+ "say": "Blur the background like a camera",
+ "what": "Keeps one distance sharp and blurs what is nearer or farther, so eyes go to the subject. It costs speed, and in a game it can hide things players need to see.",
+ "tell": "Add a depth of field pass (three.js: BokehPass), set focus to the distance from camera to subject and update it when either moves. Keep the blur gentle, and offer to turn it off on slow devices.",
+ "words": "bokeh blur focus portrait mode lens cinematic dof",
+ "image": "pictures/depth-of-field.svg",
+ "links": [
+  "post-processing",
+  "bloom"
+ ],
+ "url": "https://threejs.org/docs/pages/BokehPass.html",
+ "ready": [
+  {
+   "name": "three.js depth of field demo",
+   "by": "three.js",
+   "url": "https://threejs.org/examples/webgl_postprocessing_dof.html",
+   "code": "https://github.com/mrdoob/three.js",
+   "licence": "MIT",
+   "note": "Change focus and blur live."
+  },
+  {
+   "name": "postprocessing",
+   "by": "pmndrs",
+   "url": "https://pmndrs.github.io/postprocessing/public/demo/",
+   "code": "https://github.com/pmndrs/postprocessing",
+   "licence": "Zlib",
+   "note": "three.js. Has depth of field built in."
+  }
+ ]
+}

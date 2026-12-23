@@ -1,0 +1,26 @@
+{
+ "id": "input-buffering",
+ "topic": "game-feel",
+ "name": "Input buffering",
+ "when": "now",
+ "say": "It ignored my jump, I pressed early",
+ "what": "The game remembers a button pressed slightly too soon and uses it the moment it can, such as on landing. Hold it too long and moves happen that nobody wanted.",
+ "tell": "Buffer the jump press: if it comes just before landing (start with about 0.1 seconds), jump on the landing frame. Use up the stored press once so it can't fire twice. Do the same for attacks if they queue.",
+ "words": "jump buffer pressed too early unresponsive controls dropped input queue eaten",
+ "image": "pictures/input-buffering.svg",
+ "url": "https://maddymakesgames.com/articles/celeste_and_forgiveness/index.html",
+ "ready": [
+  {
+   "name": "SuperTux",
+   "by": "SuperTux team",
+   "url": "https://www.supertux.org/",
+   "code": "https://github.com/SuperTux/supertux",
+   "licence": "GPL-3.0",
+   "note": "Full game to play and read. GPL, C++."
+  }
+ ],
+ "links": [
+  "coyote-time",
+  "variable-jump-height"
+ ]
+}

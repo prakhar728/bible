@@ -1,0 +1,35 @@
+{
+ "id": "image-generation",
+ "topic": "ai-features",
+ "name": "Image generation",
+ "when": "either",
+ "say": "Make a picture from what I type",
+ "what": "A model draws a new image from your description. Words in the picture, counts and exact details can still come out wrong, and what you may do with images depends on the model’s terms.",
+ "tell": "Take a text prompt, generate in a background job with a progress state, let the user retry and keep earlier results. Filter unsafe requests, label images as AI-made, and check the model licence.",
+ "words": "text to image ai art draw illustration diffusion generate photo",
+ "links": [
+  "vision-input",
+  "guardrails",
+  "job-queue"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Text-to-image_model",
+ "image": "pictures/image-generation.svg",
+ "ready": [
+  {
+   "name": "Diffusers",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/docs/diffusers",
+   "code": "https://github.com/huggingface/diffusers",
+   "licence": "Apache-2.0",
+   "note": "Python. Check each image model's licence."
+  },
+  {
+   "name": "ComfyUI",
+   "by": "Comfy Org",
+   "url": "https://www.comfy.org/",
+   "code": "https://github.com/Comfy-Org/ComfyUI",
+   "licence": "GPL-3.0",
+   "note": "GPL. Node graph. Model licences vary."
+  }
+ ]
+}

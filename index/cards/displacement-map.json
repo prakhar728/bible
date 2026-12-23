@@ -1,0 +1,27 @@
+{
+ "id": "displacement-map",
+ "topic": "graphics-3d",
+ "name": "Displacement mapping",
+ "when": "either",
+ "say": "Make the bumps actually stick out",
+ "what": "A grey picture pushes the surface out where it is light, so the shape itself changes, outline and shadows included. It only works well if the model has lots of small triangles.",
+ "tell": "Use a greyscale displacement map on a finely divided mesh (for a flat plane, start around 128 by 128 segments) and tune its strength and offset (three.js: displacementScale, displacementBias). Use a normal map if the outline need not change.",
+ "words": "heightmap height emboss extrude relief bumpy push vertices",
+ "image": "pictures/displacement-map.svg",
+ "links": [
+  "normal-map",
+  "mesh",
+  "perlin-noise"
+ ],
+ "url": "https://threejs.org/docs/pages/MeshStandardMaterial.html#displacementMap",
+ "ready": [
+  {
+   "name": "three.js displacement demo",
+   "by": "three.js",
+   "url": "https://threejs.org/examples/webgl_materials_displacementmap.html",
+   "code": "https://github.com/mrdoob/three.js",
+   "licence": "MIT",
+   "note": "Has a slider for the depth."
+  }
+ ]
+}

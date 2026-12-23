@@ -1,0 +1,17 @@
+{
+ "id": "fresnel",
+ "topic": "graphics-3d",
+ "name": "Fresnel effect",
+ "when": "either",
+ "say": "A glowing rim around the edges",
+ "what": "Surfaces reflect more when you see them at a slant, as with water. Games exaggerate it to outline shields, ghosts and selected things. On flat faces it does very little.",
+ "tell": "In the shader, add a rim colour times pow(1.0 - max(dot(normal, viewDir), 0.0), 3.0), with both vectors normalised and in the same space; a higher power gives a thinner rim. For a shield, use it as opacity too (transparent, additive, no depth write).",
+ "words": "rim light lighting edge glow shield forcefield hologram ghost",
+ "image": "pictures/fresnel.svg",
+ "links": [
+  "shader",
+  "bloom",
+  "toon-shading"
+ ],
+ "url": "https://docs.unity3d.com/Packages/com.unity.shadergraph@17.0/manual/Fresnel-Effect-Node.html"
+}

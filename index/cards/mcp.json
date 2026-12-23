@@ -1,0 +1,35 @@
+{
+ "id": "mcp",
+ "topic": "ai-features",
+ "name": "Model Context Protocol",
+ "when": "later",
+ "say": "Plug my app into any AI assistant",
+ "what": "An open standard, MCP, for connecting AI apps to tools and data. Build one server and any assistant that supports it can use it. Only connect servers you trust.",
+ "tell": "Expose the app as an MCP server with a few well-described tools. Require sign-in for anything private, give each tool only the access it needs, and make destructive actions ask for confirmation.",
+ "words": "mcp server connector integration plugin standard connect assistant",
+ "links": [
+  "tool-calling",
+  "prompt-injection",
+  "ai-agent"
+ ],
+ "url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+ "image": "pictures/mcp.svg",
+ "ready": [
+  {
+   "name": "FastMCP",
+   "by": "Prefect",
+   "url": "https://gofastmcp.com",
+   "code": "https://github.com/PrefectHQ/fastmcp",
+   "licence": "Apache-2.0",
+   "note": "Python. A server in a few lines."
+  },
+  {
+   "name": "MCP Python SDK",
+   "by": "Model Context Protocol",
+   "url": "https://py.sdk.modelcontextprotocol.io/",
+   "code": "https://github.com/modelcontextprotocol/python-sdk",
+   "licence": "MIT",
+   "note": "The official kit for servers and clients."
+  }
+ ]
+}

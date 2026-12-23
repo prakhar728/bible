@@ -1,0 +1,43 @@
+{
+ "id": "evals",
+ "topic": "ai-features",
+ "name": "Evals",
+ "when": "now",
+ "say": "Did my change make the answers worse?",
+ "what": "A set of example questions with checks, run again whenever you change the prompt or model. They only catch what you test, so keep adding real failures.",
+ "tell": "Start with 20 to 50 examples taken from real use and failures, each with a pass or fail check: plain code where possible, a model grader only where needed. Run them before every prompt or model change and compare with the last run.",
+ "words": "test testing evaluation benchmark quality score regression measure",
+ "links": [
+  "ai-agent",
+  "system-prompt",
+  "hallucination"
+ ],
+ "url": "https://hamel.dev/blog/posts/evals/",
+ "image": "pictures/evals.svg",
+ "ready": [
+  {
+   "name": "promptfoo",
+   "by": "promptfoo",
+   "url": "https://promptfoo.dev",
+   "code": "https://github.com/promptfoo/promptfoo",
+   "licence": "MIT",
+   "note": "Compare prompts and models side by side."
+  },
+  {
+   "name": "DeepEval",
+   "by": "Confident AI",
+   "url": "https://deepeval.com",
+   "code": "https://github.com/confident-ai/deepeval",
+   "licence": "Apache-2.0",
+   "note": "Python. Write checks like unit tests."
+  },
+  {
+   "name": "Inspect",
+   "by": "UK AI Security Institute",
+   "url": "https://inspect.aisi.org.uk/",
+   "code": "https://github.com/UKGovernmentBEIS/inspect_ai",
+   "licence": "MIT",
+   "note": "For bigger test suites, with agents."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "object-pooling",
+ "topic": "game-feel",
+ "name": "Object pooling",
+ "when": "later",
+ "say": "Lots of bullets make my game stutter",
+ "what": "Make a batch of bullets or sparks once and reuse them, instead of creating and destroying them all the time. A reused one must be fully reset, or old state leaks in.",
+ "tell": "Pool anything spawned often, such as bullets, particles and damage numbers. Create them up front, switch them off and on instead of destroying them, and reset every property on reuse.",
+ "words": "reuse bullets lag spike garbage collection recycle spawn performance",
+ "image": "pictures/object-pooling.svg",
+ "url": "https://gameprogrammingpatterns.com/object-pool.html",
+ "ready": [
+  {
+   "name": "Phaser",
+   "by": "Phaser Studio",
+   "url": "https://phaser.io/oss/docs/phaser/concepts/gameobjects/group",
+   "code": "https://github.com/phaserjs/phaser",
+   "licence": "MIT",
+   "note": "Web games. Groups work as pools."
+  }
+ ],
+ "links": [
+  "delta-time"
+ ]
+}

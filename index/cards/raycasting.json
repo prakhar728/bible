@@ -1,0 +1,26 @@
+{
+ "id": "raycasting",
+ "topic": "graphics-3d",
+ "name": "Raycasting",
+ "when": "now",
+ "say": "Which 3D thing did I click on?",
+ "what": "Shoots an invisible line from the camera through the pointer and reports what it hits. Used for clicking, hovering and aiming. It gets slow against very detailed models.",
+ "tell": "On pointer events, convert the position to -1 to 1 across the canvas, with up as positive, cast a ray from the camera and take the nearest hit (three.js: Raycaster setFromCamera, intersectObjects). Test only clickable things; for dense models use three-mesh-bvh.",
+ "words": "picking click select hover mouse 3d object pointer aim",
+ "image": "pictures/raycasting.svg",
+ "links": [
+  "mesh",
+  "orbit-controls"
+ ],
+ "url": "https://threejs.org/docs/pages/Raycaster.html",
+ "ready": [
+  {
+   "name": "three-mesh-bvh",
+   "by": "gkjohnson",
+   "url": "https://gkjohnson.github.io/three-mesh-bvh/raycast.html",
+   "code": "https://github.com/gkjohnson/three-mesh-bvh",
+   "licence": "MIT",
+   "note": "Makes hits on detailed models fast."
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "particle-system",
+ "topic": "graphics-3d",
+ "name": "Particle system",
+ "when": "either",
+ "say": "Snow, sparks, stars, lots of tiny bits",
+ "what": "Many small dots or sprites that each move by simple rules and together look like smoke, fire, rain or magic. Big see-through particles stacked up are what slow phones down.",
+ "tell": "Draw all particles in one draw call (three.js: Points or InstancedMesh) and move them in a shader, not one object each. Give each a random start, speed and lifetime, fade and reuse it. Try about 10,000 on desktop and 2,000 on phones, then measure.",
+ "words": "sparks smoke fire snow rain confetti dust stars magic vfx",
+ "image": "pictures/particle-system.svg",
+ "links": [
+  "shader",
+  "instancing",
+  "bloom"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Particle_system",
+ "ready": [
+  {
+   "name": "three.quarks",
+   "by": "Alchemist0823",
+   "url": "https://quarks.art",
+   "code": "https://github.com/Alchemist0823/three.quarks",
+   "licence": "MIT",
+   "note": "three.js effects with a visual editor."
+  },
+  {
+   "name": "three.js GPU particles",
+   "by": "three.js",
+   "url": "https://threejs.org/examples/webgpu_compute_particles.html",
+   "code": "https://github.com/mrdoob/three.js",
+   "licence": "MIT",
+   "note": "WebGPU. The graphics chip moves them."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "tool-calling",
+ "topic": "ai-features",
+ "name": "Tool calling",
+ "when": "either",
+ "say": "Let the AI actually do things in my app",
+ "what": "You describe your functions, the model asks to use one, and your code runs it and sends back the result. The model can pick the wrong one or bad values, so check them.",
+ "tell": "Define each tool with a clear name, description and typed parameters. Validate the arguments, check the user is allowed, ask before anything that deletes, sends or pays, and return errors to the model as text.",
+ "words": "function calling actions api do stuff book send control my app",
+ "links": [
+  "ai-agent",
+  "mcp",
+  "ai-cuts"
+ ],
+ "url": "https://martinfowler.com/articles/function-call-LLM.html",
+ "image": "pictures/tool-calling.svg",
+ "ready": [
+  {
+   "name": "Pydantic AI",
+   "by": "Pydantic",
+   "url": "https://pydantic.dev/pydantic-ai",
+   "code": "https://github.com/pydantic/pydantic-ai",
+   "licence": "MIT",
+   "note": "Python. Typed tools for many model makers."
+  }
+ ]
+}

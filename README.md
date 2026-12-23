@@ -17,13 +17,11 @@ It needs Claude Code and a Claude account. Your canvas is a private Claude page,
 
 ## The index
 
-`index/` holds the shared cards. The skill downloads only the topics an idea needs.
+`index/` holds the shared cards. The skill searches it on your own computer and downloads only the cards an idea needs.
 
-- `topics.json` lists the topics. Each topic has its own file.
-- Every card is a real thing with a picture and a plain explanation. Most also have a link.
+- `cards/`: one small file per card. Every card is a real thing, explained in plain words.
+- `pictures/`: the drawings.
+- `find.txt` and `topics.json`: made by `build.py`, so the skill can search quickly.
 - Many cards list polished, open-source versions under `ready`, with the author, code link and licence.
-- The card format is described in [`SKILL.md`](skills/bible/SKILL.md).
 
-To add cards, edit a topic file or add a new one, update `topics.json`, run `sh index/check.sh`, and open a pull request.
-
-Coding agents follow the `tell` line on each card, so every card is read by a person before it's merged. Pictures must be your own or free to reuse, with credit.
+Want to add one? See [CONTRIBUTING.md](CONTRIBUTING.md). Coding agents follow the `tell` line on each card, so a person reads every card before it's merged.

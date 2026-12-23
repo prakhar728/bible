@@ -1,0 +1,35 @@
+{
+ "id": "silence",
+ "topic": "speech",
+ "name": "Silence detection",
+ "when": "now",
+ "say": "Find the bits where nobody talks",
+ "what": "It marks every stretch that stays quiet for long enough. It is the easiest win and needs no AI. It can't tell a dull story from a good one.",
+ "tell": "Find pauses longer than 1.5 seconds with FFmpeg's silencedetect filter. Make the volume threshold and pause length adjustable, and keep a short pause at each cut.",
+ "links": [
+  "ffmpeg",
+  "transcript",
+  "crossfade"
+ ],
+ "words": "quiet gaps pauses dead air awkward empty boring",
+ "url": "https://ffmpeg.org/ffmpeg-filters.html#silencedetect",
+ "ready": [
+  {
+   "name": "Silero VAD",
+   "by": "Silero",
+   "url": "https://github.com/snakers4/silero-vad",
+   "code": "https://github.com/snakers4/silero-vad",
+   "licence": "MIT",
+   "note": "Tells speech from noise."
+  },
+  {
+   "name": "auto-editor",
+   "by": "WyattBlue",
+   "url": "https://auto-editor.com",
+   "code": "https://github.com/WyattBlue/auto-editor",
+   "licence": "Unlicense",
+   "note": "Finds and cuts silence for you."
+  }
+ ],
+ "image": "pictures/silence.svg"
+}

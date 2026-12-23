@@ -1,0 +1,34 @@
+{
+ "id": "reranking",
+ "topic": "ai-features",
+ "name": "Reranking",
+ "when": "later",
+ "say": "Put the best match at the very top",
+ "what": "A second, more careful model re-reads the top search results against the question and reorders them. It adds a little waiting, and cannot rescue what the first search missed.",
+ "tell": "Fetch about 100 results with the fast search, score each against the question with a reranker (cross-encoder), and keep the best 5 to 20. Check on real questions that it is worth the wait.",
+ "words": "sort results relevance wrong order better search cross-encoder rerank",
+ "links": [
+  "semantic-search",
+  "rag"
+ ],
+ "url": "https://sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html",
+ "image": "pictures/reranking.svg",
+ "ready": [
+  {
+   "name": "FlagEmbedding",
+   "by": "BAAI",
+   "url": "https://www.bge-model.com/",
+   "code": "https://github.com/FlagOpen/FlagEmbedding",
+   "licence": "MIT",
+   "note": "MIT code; models have their own licences."
+  },
+  {
+   "name": "rerankers",
+   "by": "Answer.AI",
+   "url": "https://github.com/AnswerDotAI/rerankers",
+   "code": "https://github.com/AnswerDotAI/rerankers",
+   "licence": "Apache-2.0",
+   "note": "One Python API. Some models ban business use."
+  }
+ ]
+}

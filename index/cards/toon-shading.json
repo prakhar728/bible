@@ -1,0 +1,26 @@
+{
+ "id": "toon-shading",
+ "topic": "graphics-3d",
+ "name": "Toon shading",
+ "when": "either",
+ "say": "Make it look like a cartoon",
+ "what": "Light falls in a few flat bands instead of a smooth fade, often with a dark outline. It is cheap and forgives simple models. Realistic textures look odd under it.",
+ "tell": "Light surfaces in about 3 flat bands, with an optional dark outline. In three.js use MeshToonMaterial with a small gradientMap whose minFilter and magFilter are NearestFilter; outline with OutlineEffect or a slightly larger back-facing dark copy.",
+ "words": "cel shading anime comic cartoon outline flat cell borderlands",
+ "image": "pictures/toon-shading.svg",
+ "links": [
+  "fresnel",
+  "post-processing"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Cel_shading",
+ "ready": [
+  {
+   "name": "three.js toon demo",
+   "by": "three.js",
+   "url": "https://threejs.org/examples/webgl_materials_toon.html",
+   "code": "https://github.com/mrdoob/three.js",
+   "licence": "MIT",
+   "note": "Banded materials with outlines."
+  }
+ ]
+}

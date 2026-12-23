@@ -1,0 +1,34 @@
+{
+ "id": "level-of-detail",
+ "topic": "graphics-3d",
+ "name": "Level of detail",
+ "when": "later",
+ "say": "Use simpler models when they’re far away",
+ "what": "Keeps several versions of a model and shows the rough one at a distance, where nobody can tell. It saves a lot of drawing. You must make the versions, and swaps can visibly pop.",
+ "tell": "Make about three versions of the model and switch by distance, as a start: full detail, about 25% of the triangles, then under 10%. Add a small buffer so they do not flicker at the boundary (three.js: THREE.LOD, addLevel with hysteresis).",
+ "words": "lod distance optimise performance simplify far lag popping",
+ "image": "pictures/level-of-detail.svg",
+ "links": [
+  "mesh",
+  "instancing"
+ ],
+ "url": "https://threejs.org/docs/pages/LOD.html",
+ "ready": [
+  {
+   "name": "meshoptimizer",
+   "by": "zeux",
+   "url": "https://meshoptimizer.org/",
+   "code": "https://github.com/zeux/meshoptimizer",
+   "licence": "MIT",
+   "note": "Makes the simpler versions for you."
+  },
+  {
+   "name": "three.js LOD demo",
+   "by": "three.js",
+   "url": "https://threejs.org/examples/webgl_lod.html",
+   "code": "https://github.com/mrdoob/three.js",
+   "licence": "MIT",
+   "note": "Fly around and watch the models swap."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "ray-marching",
+ "topic": "graphics-3d",
+ "name": "Ray marching",
+ "when": "either",
+ "say": "Blobs that melt into each other",
+ "what": "Draws shapes from maths instead of triangles, by stepping along a ray from each pixel until it hits something. Shapes can melt together and repeat forever. It is heavy on phones.",
+ "tell": "Draw one full-screen triangle with a fragment shader that ray marches a signed distance field, joining shapes with a smooth minimum. Start with a cap of 64 to 128 steps, stop when very close or very far, and lower the resolution on slow devices.",
+ "words": "raymarching sdf metaballs gooey liquid fractal shadertoy",
+ "image": "pictures/ray-marching.svg",
+ "links": [
+  "shader",
+  "fresnel"
+ ],
+ "url": "https://iquilezles.org/articles/raymarchingdf/",
+ "ready": [
+  {
+   "name": "Shader Park",
+   "by": "shader-park",
+   "url": "https://shaderpark.com",
+   "code": "https://github.com/shader-park/shader-park-core",
+   "licence": "MIT",
+   "note": "Write melting shapes in JavaScript."
+  }
+ ]
+}

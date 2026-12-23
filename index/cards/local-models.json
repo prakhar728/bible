@@ -1,0 +1,34 @@
+{
+ "id": "local-models",
+ "topic": "ai-features",
+ "name": "Local models",
+ "when": "either",
+ "say": "Keep my data off other people’s servers",
+ "what": "Open models that run on your own machine, so text stays with you and works offline. They need decent hardware, and small ones are noticeably weaker.",
+ "tell": "Run an open model through a local server and keep its address in settings, so it can be swapped. Make sure no request goes to a cloud model, check the model licence, show download size before fetching, and test on your own examples.",
+ "words": "offline private self-hosted open weights on device llm free no api",
+ "links": [
+  "whisper",
+  "fine-tuning"
+ ],
+ "url": "https://huggingface.co/docs/hub/local-apps",
+ "image": "pictures/local-models.svg",
+ "ready": [
+  {
+   "name": "Ollama",
+   "by": "Ollama",
+   "url": "https://ollama.com",
+   "code": "https://github.com/ollama/ollama",
+   "licence": "MIT",
+   "note": "Easy to use. Its cloud models aren't local."
+  },
+  {
+   "name": "llama.cpp",
+   "by": "ggml",
+   "url": "https://llama.app",
+   "code": "https://github.com/ggml-org/llama.cpp",
+   "licence": "MIT",
+   "note": "No GPU needed. Each model has own terms."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "client-side-prediction",
+ "topic": "game-feel",
+ "name": "Client-side prediction",
+ "when": "later",
+ "say": "Online, my character moves late",
+ "what": "Your screen moves you straight away without waiting for the server, then corrects itself if the server disagrees. It is fiddly, and bad corrections look like teleporting.",
+ "tell": "Apply the player's own input at once, number each input, and keep the unconfirmed ones. When the server replies, reset to its position and replay the inputs it hasn't seen. The server decides what is true.",
+ "words": "multiplayer lag netcode input delay server reconciliation online latency",
+ "image": "pictures/client-side-prediction.svg",
+ "url": "https://www.gabrielgambetta.com/client-side-prediction-server-reconciliation.html",
+ "ready": [
+  {
+   "name": "Colyseus",
+   "by": "Colyseus",
+   "url": "https://docs.colyseus.io/",
+   "code": "https://github.com/colyseus/colyseus",
+   "licence": "MIT",
+   "note": "Node.js game server with prediction tools."
+  }
+ ],
+ "links": [
+  "delta-time"
+ ]
+}

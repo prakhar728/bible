@@ -1,0 +1,26 @@
+{
+ "id": "environment-map",
+ "topic": "graphics-3d",
+ "name": "Environment map (HDRI)",
+ "when": "now",
+ "say": "Give shiny things something to reflect",
+ "what": "A 360 degree photo around the scene that lights objects and shows up in their reflections. HDRI ones also store how bright the lamps and sun really are. Large ones are slow to download.",
+ "tell": "Light the scene with an HDRI environment map, starting at 1k size; Poly Haven has free CC0 ones. In three.js, load it with HDRLoader, set EquirectangularReflectionMapping and assign scene.environment. Set it as background only if it should be seen.",
+ "words": "hdri hdr reflection lighting studio envmap ibl 360 photo",
+ "image": "pictures/environment-map.svg",
+ "links": [
+  "pbr",
+  "skybox"
+ ],
+ "url": "https://threejs.org/docs/pages/HDRLoader.html",
+ "ready": [
+  {
+   "name": "three.js HDR reflections",
+   "by": "three.js",
+   "url": "https://threejs.org/examples/webgl_materials_envmaps_hdr.html",
+   "code": "https://github.com/mrdoob/three.js",
+   "licence": "MIT",
+   "note": "Slide from mirror-like to matte."
+  }
+ ]
+}

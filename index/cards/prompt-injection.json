@@ -1,0 +1,35 @@
+{
+ "id": "prompt-injection",
+ "topic": "ai-features",
+ "name": "Prompt injection",
+ "when": "now",
+ "say": "Can a file trick my AI into obeying it?",
+ "what": "Yes. Text in a web page, email or file can pose as an instruction, and the model may follow it. No prompt fully prevents this, so limit what the AI is able to do.",
+ "tell": "Treat all fetched and uploaded text as untrusted data. Give the model the fewest tools and permissions possible, never let one request both read private data and send it out unchecked, and ask approval for risky actions.",
+ "words": "hack attack security jailbreak hidden instructions trick malicious leak",
+ "links": [
+  "guardrails",
+  "tool-calling",
+  "review"
+ ],
+ "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+ "image": "pictures/prompt-injection.svg",
+ "ready": [
+  {
+   "name": "garak",
+   "by": "NVIDIA",
+   "url": "https://docs.garak.ai",
+   "code": "https://github.com/NVIDIA/garak",
+   "licence": "Apache-2.0",
+   "note": "Attacks a model or app to find weak spots."
+  },
+  {
+   "name": "promptfoo",
+   "by": "promptfoo",
+   "url": "https://promptfoo.dev",
+   "code": "https://github.com/promptfoo/promptfoo",
+   "licence": "MIT",
+   "note": "Red-team tests you can rerun."
+  }
+ ]
+}

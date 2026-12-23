@@ -1,0 +1,26 @@
+{
+ "id": "streaming",
+ "topic": "ai-features",
+ "name": "Streaming responses",
+ "when": "now",
+ "say": "Show the answer while it is still typing",
+ "what": "The words appear as the model produces them, instead of all at the end. It feels much faster. You have to handle a reply that stops halfway.",
+ "tell": "Stream the model reply to the page as it arrives, for example with server-sent events. Add a Stop button, keep the partial text if the connection drops, and only auto-scroll while the reader is at the bottom.",
+ "words": "typing effect word by word live tokens slow spinner waiting sse",
+ "links": [
+  "context-window",
+  "tool-calling"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events",
+ "image": "pictures/streaming.svg",
+ "ready": [
+  {
+   "name": "assistant-ui",
+   "by": "assistant-ui",
+   "url": "https://www.assistant-ui.com",
+   "code": "https://github.com/assistant-ui/assistant-ui",
+   "licence": "MIT",
+   "note": "React chat screen with streaming built in."
+  }
+ ]
+}

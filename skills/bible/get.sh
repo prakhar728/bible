@@ -1,9 +1,34 @@
 #!/bin/sh
-# Prints one file of the shared index: "topics", or a topic id from that list.
+# Reads the shared index. Needs only curl.
+#   get.sh find "spread out requests" "live updates"   cards that match, best first
+#   get.sh topics                                      the list of topics
+#   get.sh topic <topic-id>                            every card in one topic, one line each
+#   get.sh cards <folder> <id> <id> ...                prints those cards, saves their pictures in <folder>/pictures
+# Searching happens on this computer: what you search for is never sent anywhere.
 # Set BIBLE_INDEX to a local index folder to use that instead.
-case $1 in ''|*[!a-z0-9-]*) echo "Use: get.sh topics | get.sh <topic-id>" >&2; exit 2;; esac
-[ -n "$BIBLE_INDEX" ] && exec cat "$BIBLE_INDEX/$1.json"
-curl -fsL -m 15 "https://raw.githubusercontent.com/prakhar728/bible/main/index/$1.json" 2>/dev/null && exit 0
-# While the repository is private, a GitHub login that can read it works too.
-command -v gh >/dev/null 2>&1 && gh api -H "Accept: application/vnd.github.raw" "repos/prakhar728/bible/contents/index/$1.json" 2>/dev/null && exit 0
-echo "Could not reach the shared index for: $1" >&2; exit 1
+ok() { case $1 in ''|*[!A-Za-z0-9-]*) echo "Not a valid id: $1" >&2; return 1;; esac; }
+file() {
+  if [ -n "$BIBLE_INDEX" ]; then cat "$BIBLE_INDEX/$1"; return; fi
+  curl -fsL -m 20 "https://raw.githubusercontent.com/prakhar728/bible/main/index/$1" 2>/dev/null && return
+  # While the repository is private, a GitHub login that can read it works too.
+  command -v gh >/dev/null 2>&1 && gh api -H "Accept: application/vnd.github.raw" "repos/prakhar728/bible/contents/index/$1" 2>/dev/null
+}
+lost() { echo "Could not reach the shared index." >&2; exit 1; }
+cmd=$1; [ $# -gt 0 ] && shift
+case $cmd in
+topics) file topics.json || lost;;
+topic) ok "$1" || exit 2; all=$(file find.txt) || lost; printf '%s\n' "$all" | awk -F' [|] ' -v t="$1" '$2==t';;
+find) all=$(file find.txt) || lost
+  for q in "$@"; do echo "# $q"; printf '%s\n' "$all" | awk -F' [|] ' -v q="$q" '
+    function stem(w){sub(/(ings?|ed|es|s|y)$/,"",w);if(length(w)>3&&substr(w,length(w))==substr(w,length(w)-1,1))w=substr(w,1,length(w)-1);return substr(w,1,7)}
+    BEGIN{n=split("a an the to of in on it is i we want need some way so that for and or my me us with when all are be do have from this them they can how like thing something make get just not no if by at what",x," ");for(i=1;i<=n;i++)stop[x[i]]=1
+      q=tolower(q);gsub(/[^a-z0-9]+/," ",q);n=split(q,x," ");for(i=1;i<=n;i++)if(!(x[i] in stop))want[stem(x[i])]=1}
+    # Rare words count for more than common ones, so "blurry" beats "background".
+    {split("",hit);for(f=3;f<=6;f++){v=tolower($f);gsub(/[^a-z0-9]+/," ",v);m=split(v,y," ");for(i=1;i<=m;i++){k=stem(y[i]);if((k in want)&&!((k,f) in hit)){hit[k,f]=1;if(!((k,0) in hit)){hit[k,0]=1;df[k]++};pts[NR,k]+=(f==3?4:f==6?1:3)}}};line[NR]=$1" | "$2" | "$3" | "$4}
+    END{for(r=1;r<=NR;r++){s=0;for(k in want)if((r,k) in pts)s+=pts[r,k]*log(1+NR/df[k]);if(s>3)printf "%06.2f %s\n",s,line[r]}}' | sort -r | head -8 | cut -c8-; done;;
+cards) dir=$1; shift; mkdir -p "$dir/pictures" || exit 1; bad=0
+  for id in "$@"; do ok "$id" || { bad=1; continue; }
+    c=$(file "cards/$id.json") && [ -n "$c" ] || { echo "No card: $id" >&2; bad=1; continue; }
+    printf '%s\n' "$c"; p=$(printf '%s' "$c" | sed -n 's/.*"image": *"pictures\/\([A-Za-z0-9_-]*\.[a-z]*\)".*/\1/p' | head -1)
+    [ -n "$p" ] && { file "pictures/$p" > "$dir/pictures/$p" || bad=1; }; done; exit $bad;;
+*) sed -n '2,8p' "$0" | sed 's/^# *//'; exit 2;; esac

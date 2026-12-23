@@ -1,0 +1,35 @@
+{
+ "id": "post-processing",
+ "topic": "graphics-3d",
+ "name": "Post-processing",
+ "when": "later",
+ "say": "Put a filter over the whole screen",
+ "what": "The scene is drawn first, then changed as a picture: blur, colour grading, grain, pixels. It can change the whole mood with little code, but extra full-screen passes cost speed.",
+ "tell": "Draw the scene to an image, then apply effects one at a time, checking frame rate on a phone, with a way to switch heavy ones off. In three.js: EffectComposer with RenderPass, effects, then OutputPass (FXAA, if used, goes after it).",
+ "words": "filter screen effects composer vignette grain pixelate crt grade",
+ "image": "pictures/post-processing.svg",
+ "links": [
+  "bloom",
+  "depth-of-field",
+  "gradient-map"
+ ],
+ "url": "https://threejs.org/docs/pages/EffectComposer.html",
+ "ready": [
+  {
+   "name": "postprocessing",
+   "by": "pmndrs",
+   "url": "https://pmndrs.github.io/postprocessing/public/demo/",
+   "code": "https://github.com/pmndrs/postprocessing",
+   "licence": "Zlib",
+   "note": "three.js. Merges effects to stay fast."
+  },
+  {
+   "name": "React Postprocessing",
+   "by": "pmndrs",
+   "url": "https://react-postprocessing.docs.pmnd.rs",
+   "code": "https://github.com/pmndrs/react-postprocessing",
+   "licence": "MIT",
+   "note": "For React Three Fiber."
+  }
+ ]
+}

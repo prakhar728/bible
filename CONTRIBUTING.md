@@ -1,0 +1,59 @@
+# Making cards
+
+A card helps someone who knows what they want but not what it's called. One card is one file, `index/cards/<id>.json`, usually with a picture, `index/pictures/<id>.svg`.
+
+```json
+{
+ "id": "toast",
+ "topic": "ui-parts",
+ "name": "Toast",
+ "when": "now",
+ "say": "The little message that pops up",
+ "what": "A small note that appears for a moment, such as “Saved”, then leaves by itself. Don't use it for anything people must read.",
+ "tell": "Show short confirmations as toasts that leave after about 4 seconds. Put errors that need action in the page instead.",
+ "words": "popup message notification saved corner alert snackbar",
+ "image": "pictures/toast.svg",
+ "ready": [{ "name": "Sonner", "by": "Emil Kowalski", "url": "https://sonner.emilkowal.ski",
+   "code": "https://github.com/emilkowalski/sonner", "licence": "MIT", "note": "For React. Stacks and swipes away." }],
+ "links": ["modal"],
+ "url": "https://…"
+}
+```
+
+## Words
+- `say` (45 characters at most) is the heart of the card: how someone who has never heard the word would ask for it out loud. Not a definition. "Let me jump just after the edge", not "Grace period for jumping".
+- `name`: the real term people in the field use, 26 characters at most. Never invent one. Check for popular mix-ups: neon grids and striped sunsets are Synthwave, though many people say Vaporwave. Put the wrong name in `words`.
+- `what`: one to three short, plain sentences, 260 characters at most. Say what it does, then the main catch. No jargon, or explain it in the same breath.
+- `tell`: the instruction a coding agent follows if someone picks this. Specific, with real numbers where they help. It must make sense in any project. Every number needs a source you have read; otherwise write “start with about…”. Give the general instruction first, then details for one library, marked with its name (“three.js: …”).
+- `words`: 6 to 12 other words people might search with, including slang and wrong names. They must not name a different card or a neighbouring technique (“drop shadow” doesn't belong on Shadow mapping).
+- `when`: `now` if most first versions need it, `later` if it can wait, `either` if it is one of several options to pick from.
+- `links`: up to 3 closely related cards. `kinds`: ids of 2 to 4 cards that are types of this one.
+- `url`: the best page to learn more. Open it and read it first. Leave it out rather than guess. Link to where a redirect lands, and check that page is still about this exact thing, not a formula or class with a similar name, a real-world version of a game term, or a page that mentions it once.
+
+## Already built (`ready`)
+Up to 3 polished, working, open-source versions, best first. Many cards need none: don't force it.
+- `url` shows it working if such a page exists, otherwise its docs. `code` is the repository.
+- `licence` is exactly what GitHub reports: `gh api repos/OWNER/NAME -q '.license.spdx_id, .archived, .pushed_at'`. Skip `NOASSERTION`, missing, archived, or untouched since before 2024.
+- `by`: the person or team who made it. `note` (45 characters at most): what it works with and why pick it. Say so if it is GPL or AGPL.
+- Read the README, not just the licence. Look for: a change of direction, "no longer maintained", parts under another licence, a different licence on AI models it downloads, cloud features in a "local" tool, and safety or tracking warnings. Put what matters in `note` or `tell`.
+- It must be used by many people (a few hundred stars at least), and its own page must name or plainly show what the card is about. A general engine isn't a ready-made version of one technique. Look at the last real change to the code too, since `pushed_at` can be newer. No entry is better than a weak one.
+- It must agree with `tell`. Don't ask for version 3 and offer version 2.
+
+## Pictures
+Draw the thing **doing its job**, so someone gets it without reading. Never copy anyone's art or logo.
+- `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 162" width="372" height="162">`, under 12 KB, one main idea, big simple shapes, filling most of the space.
+- Leave the background empty. It sits on near-black (`#141413`), so dark shapes need a lighter one behind them.
+- Colours: `#c9c6bc` light, `#d3c48c` yellow for the one thing that matters, `#8f8354` dark yellow, `#3b3a34` grey, `#161613` on yellow and for cut-outs. Opacity is fine. Topics marked `any_colour` may use any colours the subject needs, a little muted.
+- Text only if it is needed: 18px or larger, `font-family="sans-serif"`, a few words, inside its shape.
+- Animate with `<animate>` or `<animateTransform>`: slow, calm loops of 2 to 5 seconds, `repeatCount="indefinite"`. No fast flashing. **The first frame must make sense alone**, because small cards show only that. So start the loop at its key moment, not at the beginning.
+- Gradients, clips and filters are fine. Start every `id` inside the picture with the card's id, so pictures never clash on one page.
+- No scripts, no outside files, no `<image>`, no `<foreignObject>`.
+
+## Check
+```sh
+python3 index/build.py --folder DIR --online   # new cards in DIR/cards and DIR/pictures
+python3 index/sheet.py DIR sheet.png           # see every picture, still, big and small (needs Chrome)
+python3 index/sheet.py DIR sheet2.png 2        # again at 2 seconds: moving parts must stay inside
+python3 index/build.py                         # after adding them: rebuilds find.txt and topics.json
+```
+Fix everything under "Could be better" too.

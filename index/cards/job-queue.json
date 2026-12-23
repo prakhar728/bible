@@ -1,0 +1,26 @@
+{
+ "id": "job-queue",
+ "topic": "review",
+ "name": "Job queue",
+ "when": "later",
+ "say": "Don't freeze while it is working",
+ "what": "Slow work waits in line and runs in the background, so you can close the page. For just you, a progress bar is enough. Add this when others use the app.",
+ "tell": "Run transcription and export as background jobs, with progress shown and failed jobs retried.",
+ "links": [
+  "whisper",
+  "ffmpeg"
+ ],
+ "words": "background slow stuck loading progress wait long",
+ "url": "https://en.wikipedia.org/wiki/Job_queue",
+ "ready": [
+  {
+   "name": "BullMQ",
+   "by": "Taskforce.sh",
+   "url": "https://docs.bullmq.io",
+   "code": "https://github.com/taskforcesh/bullmq",
+   "licence": "MIT",
+   "note": "For JavaScript. Needs a Redis-style store."
+  }
+ ],
+ "image": "pictures/job-queue.svg"
+}

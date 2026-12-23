@@ -1,0 +1,42 @@
+{
+ "id": "screen-shake",
+ "topic": "game-feel",
+ "name": "Screen shake",
+ "when": "later",
+ "say": "Make the screen rumble when I hit",
+ "what": "The camera jolts for a moment on a big hit or blast, so you feel the force. Too much of it tires the eyes and can make people feel sick, so let them turn it off.",
+ "tell": "Keep a trauma value from 0 to 1. Add 0.2 for small hits and 0.5 for big ones, let it fall steadily, and set shake strength to trauma squared. Drive it with smooth noise: move and tilt a 2D camera, only rotate a 3D one. Add an off switch.",
+ "words": "camera shake rumble quake impact jolt explosion vibrate trauma",
+ "image": "pictures/screen-shake.svg",
+ "url": "https://www.gdcvault.com/play/1023146/Math-for-Game-Programmers-Juicing",
+ "ready": [
+  {
+   "name": "Phaser",
+   "by": "Phaser Studio",
+   "url": "https://phaser.io/oss/docs/phaser/concepts/cameras",
+   "code": "https://github.com/phaserjs/phaser",
+   "licence": "MIT",
+   "note": "Web games. One line: camera.shake()."
+  },
+  {
+   "name": "Phantom Camera",
+   "by": "ramokz",
+   "url": "https://phantom-camera.dev/",
+   "code": "https://github.com/ramokz/phantom-camera",
+   "licence": "MIT",
+   "note": "Godot 4. Noise-based shake."
+  },
+  {
+   "name": "KAPLAY",
+   "by": "KAPLAY team",
+   "url": "https://kaplayjs.com/",
+   "code": "https://github.com/kaplayjs/kaplay",
+   "licence": "MIT",
+   "note": "Web games. Has shake() built in."
+  }
+ ],
+ "links": [
+  "hit-stop",
+  "game-juice"
+ ]
+}

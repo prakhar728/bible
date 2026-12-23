@@ -1,0 +1,35 @@
+{
+ "id": "shader",
+ "topic": "graphics-3d",
+ "name": "Shader",
+ "when": "later",
+ "say": "Make my own effect, like rippling water",
+ "what": "A small program on the graphics chip that runs for every pixel or corner point at once. It makes water, fire and odd materials very fast. It has its own language and is fiddly to debug.",
+ "tell": "Use built-in materials first. For a custom look, write a small fragment shader, pass in time and resolution as uniforms, and test on a real phone. In three.js, GLSL goes in ShaderMaterial with WebGLRenderer; WebGPURenderer uses TSL instead.",
+ "words": "glsl wgsl gpu fragment vertex pixel program effect",
+ "image": "pictures/shader.svg",
+ "links": [
+  "ray-marching",
+  "post-processing",
+  "fresnel"
+ ],
+ "url": "https://thebookofshaders.com/01/",
+ "ready": [
+  {
+   "name": "CustomShaderMaterial",
+   "by": "FarazzShaikh",
+   "url": "https://farazzshaikh.github.io/THREE-CustomShaderMaterial/",
+   "code": "https://github.com/FarazzShaikh/THREE-CustomShaderMaterial",
+   "licence": "MIT",
+   "note": "Add your code onto three.js materials."
+  },
+  {
+   "name": "Shader Park",
+   "by": "shader-park",
+   "url": "https://shaderpark.com",
+   "code": "https://github.com/shader-park/shader-park-core",
+   "licence": "MIT",
+   "note": "Make shaders with JavaScript."
+  }
+ ]
+}

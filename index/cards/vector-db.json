@@ -1,0 +1,35 @@
+{
+ "id": "vector-db",
+ "topic": "ai-features",
+ "name": "Vector database",
+ "when": "later",
+ "say": "Search a huge pile by meaning, fast",
+ "what": "A database that keeps embeddings and quickly finds the closest ones. The speed usually comes from being approximate, so it can miss some. A small app can manage without a separate one.",
+ "tell": "Store each passage with its embedding and source. Use the vector support of the database already in the project if it has one, and add a dedicated vector database only when search gets too slow.",
+ "words": "vector store index nearest neighbor neighbour similarity search database ann",
+ "links": [
+  "embeddings",
+  "rag",
+  "semantic-search"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Vector_database",
+ "image": "pictures/vector-db.svg",
+ "ready": [
+  {
+   "name": "Qdrant",
+   "by": "Qdrant",
+   "url": "https://qdrant.tech",
+   "code": "https://github.com/qdrant/qdrant",
+   "licence": "Apache-2.0",
+   "note": "A server you run, with filtering."
+  },
+  {
+   "name": "Chroma",
+   "by": "Chroma",
+   "url": "https://www.trychroma.com/",
+   "code": "https://github.com/chroma-core/chroma",
+   "licence": "Apache-2.0",
+   "note": "Easy start for Python and JavaScript."
+  }
+ ]
+}

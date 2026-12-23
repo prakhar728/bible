@@ -1,0 +1,42 @@
+{
+ "id": "gltf",
+ "topic": "graphics-3d",
+ "name": "glTF",
+ "when": "now",
+ "say": "What file should my 3D model be?",
+ "what": "The open, web-friendly format for 3D models, with shapes, materials and animation. A .glb is the same thing packed into one file. Export to it from tools such as Blender.",
+ "tell": "Ship models as .glb and load them with your engine's glTF loader (three.js: GLTFLoader). Compress big meshes with Draco or Meshopt, which need a matching decoder, and shrink their textures. Check scale and facing direction after loading.",
+ "words": "glb 3d model file format import export blender asset obj fbx",
+ "image": "pictures/gltf.svg",
+ "links": [
+  "mesh",
+  "threejs"
+ ],
+ "url": "https://www.khronos.org/gltf/",
+ "ready": [
+  {
+   "name": "model-viewer",
+   "by": "Google",
+   "url": "https://modelviewer.dev",
+   "code": "https://github.com/google/model-viewer",
+   "licence": "Apache-2.0",
+   "note": "Show a .glb with one HTML tag."
+  },
+  {
+   "name": "glTF Transform",
+   "by": "Don McCurdy",
+   "url": "https://gltf-transform.dev",
+   "code": "https://github.com/donmccurdy/glTF-Transform",
+   "licence": "MIT",
+   "note": "Shrinks and cleans up models."
+  },
+  {
+   "name": "gltfjsx",
+   "by": "pmndrs",
+   "url": "https://gltf.pmnd.rs",
+   "code": "https://github.com/pmndrs/gltfjsx",
+   "licence": "MIT",
+   "note": "Turns a model into React code."
+  }
+ ]
+}
