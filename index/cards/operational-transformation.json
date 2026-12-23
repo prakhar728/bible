@@ -1,0 +1,37 @@
+{
+ "id": "operational-transformation",
+ "topic": "collaboration",
+ "name": "Operational transformation",
+ "aka": [
+  "OT"
+ ],
+ "when": "later",
+ "say": "Two people typing in one sentence",
+ "what": "A way for several people to edit one text: before applying someone else’s edit, it shifts its position to allow for yours, so words don’t get scrambled. It usually needs a central server and is hard to get right yourself.",
+ "seen": "Google Docs adopted it for live editing.",
+ "tell": "For live shared text with a central server, use a tested operational transformation library or editor, not your own transform rules. Send edits as operations with the document version they were made on, let the server put them in one order, and transform late ones against those already applied.",
+ "words": "collaborative editing google docs style simultaneous text sync multiplayer editor",
+ "image": "pictures/operational-transformation.svg",
+ "try": {
+  "off": "pictures/operational-transformation-off.svg",
+  "on": "pictures/operational-transformation-on.svg",
+  "see": "Mia adds “do”, Leo adds “hot”. Off, “hot” lands in the middle of a word."
+ },
+ "url": "https://en.wikipedia.org/wiki/Operational_transformation",
+ "links": [
+  "crdt",
+  "conflict-resolution",
+  "live-cursors"
+ ],
+ "ready": [
+  {
+   "name": "ShareDB",
+   "by": "Nate Smith and Joseph Gentle",
+   "url": "https://share.github.io/sharedb/",
+   "code": "https://github.com/share/sharedb",
+   "licence": "MIT",
+   "note": "Node.js server. Live shared JSON with OT."
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "crdt",
+ "topic": "collaboration",
+ "name": "CRDT",
+ "aka": [
+  "Conflict-free replicated data type"
+ ],
+ "when": "later",
+ "say": "Edit offline on two devices, lose nothing",
+ "what": "A special kind of shared data that every device can change on its own and still merge to the same result, with no referee. It stores extra bookkeeping, and merged isn't always what people meant.",
+ "tell": "For data edited offline or by several people at once, use an existing CRDT library (Automerge or Yjs) instead of writing your own. Sync changes when devices reconnect and save the CRDT state, not just the plain result. Check your rules (limits, unique names) after merging: a CRDT won't enforce them.",
+ "words": "sync merge offline collaborative multiplayer data yjs automerge replicas",
+ "image": "pictures/crdt.svg",
+ "try": {
+  "off": "pictures/crdt-off.svg",
+  "on": "pictures/crdt-on.svg",
+  "see": "Each adds an item while offline. Off, “eggs” is lost. On, both lists keep it."
+ },
+ "url": "https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+ "ready": [
+  {
+   "name": "Yjs",
+   "by": "Kevin Jahns",
+   "url": "https://demos.yjs.dev",
+   "code": "https://github.com/yjs/yjs",
+   "licence": "MIT",
+   "note": "JavaScript. Plugs into many text editors."
+  },
+  {
+   "name": "Automerge",
+   "by": "Automerge team",
+   "url": "https://automerge.org",
+   "code": "https://github.com/automerge/automerge",
+   "licence": "MIT",
+   "note": "JavaScript and Rust. Merges offline edits."
+  }
+ ],
+ "links": [
+  "operational-transformation",
+  "local-first",
+  "conflict-resolution"
+ ],
+ "colour": "#ee8db6"
+}

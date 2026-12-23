@@ -1,0 +1,38 @@
+{
+ "id": "webrtc",
+ "topic": "collaboration",
+ "name": "WebRTC",
+ "aka": [
+  "Web Real-Time Communication"
+ ],
+ "when": "later",
+ "say": "Add video calls right inside my app",
+ "what": "The browser's built-in way to send live camera and sound between people. You still have to introduce them to each other, and some networks need a relay server that costs money.",
+ "tell": "For calls, use WebRTC, ideally through an existing kit. You need your own signaling to connect people, plus STUN and a TURN relay for networks that block direct links. For groups, use a media server instead of everyone sending to everyone. Ask for camera and mic only on joining, and add mute and leave.",
+ "words": "video call voice chat calling camera meeting zoom facetime peer to peer",
+ "image": "pictures/webrtc.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API",
+ "ready": [
+  {
+   "name": "Jitsi Meet",
+   "by": "Jitsi",
+   "url": "https://meet.jit.si",
+   "code": "https://github.com/jitsi/jitsi-meet",
+   "licence": "Apache-2.0",
+   "note": "App or SDK. Starting a call needs sign-in."
+  },
+  {
+   "name": "LiveKit Meet",
+   "by": "LiveKit",
+   "url": "https://meet.livekit.io",
+   "code": "https://github.com/livekit-examples/meet",
+   "licence": "Apache-2.0",
+   "note": "Next.js app. Needs a LiveKit server."
+  }
+ ],
+ "links": [
+  "screen-sharing",
+  "presence"
+ ],
+ "colour": "#ee8db6"
+}
