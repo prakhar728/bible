@@ -1,5 +1,7 @@
 # Bible
 
+![A wall of small pictures from the index](wall.png)
+
 Know what you want to build, but not what the parts are called?
 
 Type `/bible` and your idea in Claude Code. You get a calm canvas of the real terms, tools and references your idea needs. Each has a picture and a plain explanation. Put what you want in the cart, check out, and Claude builds from it.
@@ -21,7 +23,11 @@ It needs Claude Code and a Claude account. Your canvas is a private Claude page,
 
 - `cards/`: one small file per card. Every card is a real thing, explained in plain words.
 - `pictures/`: the drawings.
-- `find.txt` and `topics.json`: made by `build.py`, so the skill can search quickly.
+- `find.txt`: made by `build.py`, so the skill can search quickly. `topics.json` lists the topics.
 - Many cards list polished, open-source versions under `ready`, with the author, code link and licence.
 
-Want to add one? See [CONTRIBUTING.md](CONTRIBUTING.md). Coding agents follow the `tell` line on each card, so a person reads every card before it's merged.
+Want to add one? See [CONTRIBUTING.md](CONTRIBUTING.md). Coding agents follow the `tell` line on each card, so every new card is read by a person before it's merged.
+
+### Who wrote these cards?
+
+Claude did. For each topic one agent wrote and drew the cards, and a second one tried to prove them wrong, opened the links and read the sources. Every picture was looked at. No person has read every card yet, so check anything important, and open an issue if you find a mistake.
