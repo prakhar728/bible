@@ -1,0 +1,40 @@
+{
+ "id": "fallback-font",
+ "topic": "fonts",
+ "name": "Fallback font",
+ "when": "now",
+ "say": "What if my font doesn’t load?",
+ "what": "The next font in your list, used while yours is loading, if it fails, or for letters it lacks. With no list, the browser picks its own default, which may look nothing like your design.",
+ "tell": "Give every font-family a list: your font, then a similar installed one, then a generic such as sans-serif or serif. To limit jumps on swap, match the fallback’s metrics in CSS (size-adjust, ascent-override).",
+ "words": "backup font stack default times new roman missing failed substitute",
+ "image": "pictures/fallback-font.svg",
+ "try": {
+  "off": "pictures/fallback-font-off.svg",
+  "on": "pictures/fallback-font-on.svg",
+  "see": "Your font failed. On, a similar backup steps in instead of the default."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-family",
+ "ready": [
+  {
+   "name": "Fontaine",
+   "by": "UnJS",
+   "url": "https://github.com/made-in-common/fontaine",
+   "code": "https://github.com/made-in-common/fontaine",
+   "licence": "MIT",
+   "note": "Vite, Nuxt and more. Makes matched backups."
+  },
+  {
+   "name": "Capsize",
+   "by": "SEEK",
+   "url": "https://seek-oss.github.io/capsize/",
+   "code": "https://github.com/seek-oss/capsize",
+   "licence": "MIT",
+   "note": "Builds font stacks from real font metrics."
+  }
+ ],
+ "links": [
+  "font-loading-flash",
+  "system-font"
+ ],
+ "colour": "#a793f5"
+}
