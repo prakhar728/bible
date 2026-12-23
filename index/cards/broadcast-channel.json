@@ -1,0 +1,35 @@
+{
+ "id": "broadcast-channel",
+ "topic": "messages",
+ "name": "Broadcast channel",
+ "aka": [
+  "BroadcastChannel"
+ ],
+ "when": "later",
+ "say": "Log me out in all my tabs at once",
+ "what": "Lets tabs and windows of the same site, in the same browser, send each other messages. It doesn't reach other devices or other browsers, and tabs opened later miss earlier messages.",
+ "tell": "Use the browser's BroadcastChannel API to tell other tabs about logout, theme or cart changes. Treat the message as a hint and re-read the real state from storage or the server. Close the channel when done. To reach other devices you need a server.",
+ "words": "sync between windows logout everywhere same browser cross tab several open",
+ "image": "pictures/broadcast-channel.svg",
+ "try": {
+  "off": "pictures/broadcast-channel-off.svg",
+  "on": "pictures/broadcast-channel-on.svg",
+  "see": "Log out in one tab. On, the other tabs hear about it."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Broadcast_Channel_API",
+ "ready": [
+  {
+   "name": "broadcast-channel",
+   "by": "Daniel Meyer (pubkey)",
+   "url": "https://github.com/pubkey/broadcast-channel",
+   "code": "https://github.com/pubkey/broadcast-channel",
+   "licence": "MIT",
+   "note": "JavaScript. Adds leader election."
+  }
+ ],
+ "links": [
+  "ws",
+  "pubsub"
+ ],
+ "colour": "#56c7c0"
+}

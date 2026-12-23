@@ -1,0 +1,28 @@
+{
+ "id": "event-replay",
+ "topic": "messages",
+ "name": "Event replay",
+ "when": "later",
+ "say": "Play the past messages through again",
+ "what": "Events are kept after they are read, so you can run them again to rebuild data or recover from a bug. Replaying can repeat side effects, such as sending every email a second time.",
+ "tell": "Store events for a set period and let a consumer restart from a chosen time or position. During a replay switch off outside effects such as emails and payments, make handlers safe to repeat, and keep old event formats readable.",
+ "words": "rewind reprocess history log redo again archive offset backfill recover",
+ "image": "pictures/event-replay.svg",
+ "url": "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-archive.html",
+ "ready": [
+  {
+   "name": "Apache Kafka",
+   "by": "Apache Software Foundation",
+   "url": "https://kafka.apache.org/",
+   "code": "https://github.com/apache/kafka",
+   "licence": "Apache-2.0",
+   "note": "Can rewind events. Heavy for a beginner."
+  }
+ ],
+ "links": [
+  "topic",
+  "exactly-once-processing",
+  "dead-letter-queue"
+ ],
+ "colour": "#56c7c0"
+}

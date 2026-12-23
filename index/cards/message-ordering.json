@@ -1,0 +1,23 @@
+{
+ "id": "message-ordering",
+ "topic": "messages",
+ "name": "Message ordering",
+ "when": "later",
+ "say": "Keep my messages in the right order",
+ "what": "Makes messages arrive and be handled in the order they were sent. Retries and parallel workers easily shuffle them. Strict order for everything is slow, so keep it per chat or per account.",
+ "tell": "Decide what really needs order (one user, one order) and use that as the key, so those messages go to the same partition or group and are handled one at a time. Add a sequence number and ignore stale updates. Don't rely on device clocks.",
+ "words": "order fifo sequence shuffled out of order first in first out",
+ "image": "pictures/message-ordering.svg",
+ "try": {
+  "off": "pictures/message-ordering-off.svg",
+  "on": "pictures/message-ordering-on.svg",
+  "see": "Sent 1, 2, 3. Off, they land shuffled. On, they land in order."
+ },
+ "url": "https://kafka.apache.org/intro/",
+ "links": [
+  "consumer-group",
+  "topic",
+  "dead-letter-queue"
+ ],
+ "colour": "#56c7c0"
+}

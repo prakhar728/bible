@@ -1,0 +1,23 @@
+{
+ "id": "consumer-group",
+ "topic": "messages",
+ "name": "Consumer group",
+ "when": "later",
+ "say": "Add more workers to get through the pile",
+ "what": "Several workers share one stream of messages, each message going to only one of them. More workers clear it faster. In Kafka, workers beyond the number of partitions sit idle.",
+ "tell": "Run identical workers in one consumer group so each message is handled by one of them. Make handling safe to repeat, reclaim messages from workers that died, and track how far behind the group is. Kafka: create at least as many partitions as workers.",
+ "words": "competing consumers scale workers share the load parallel partitions backlog lag",
+ "image": "pictures/consumer-group.svg",
+ "try": {
+  "off": "pictures/consumer-group-off.svg",
+  "on": "pictures/consumer-group-on.svg",
+  "see": "Jobs keep coming. Off, one worker falls behind. On, three take turns."
+ },
+ "url": "https://redis.io/docs/latest/develop/data-types/streams/",
+ "links": [
+  "queue",
+  "message-ordering",
+  "message-acknowledgement"
+ ],
+ "colour": "#56c7c0"
+}

@@ -2,27 +2,51 @@
  "id": "ws",
  "topic": "messages",
  "name": "WebSocket",
+ "aka": [
+  "WebSockets"
+ ],
  "when": "now",
  "say": "Update live, without refreshing",
- "what": "A connection that stays open, so the server can send updates the moment something changes.",
- "tell": "Stream live updates to the browser over WebSocket.",
- "pic": "ws",
- "links": [
-  "pubsub",
-  "depth",
-  "fastapi"
- ],
- "words": "real time realtime live updates refresh instantly",
- "url": "https://en.wikipedia.org/wiki/WebSocket",
+ "what": "A connection that stays open so the server and the browser can both send at any moment. It does drop, so you need to reconnect and fetch whatever was missed.",
+ "tell": "Use one WebSocket (wss://) for live two-way updates. Check who the user is when it opens, send a keep-alive ping, reconnect with growing delays, and after reconnecting reload the current state, since messages sent meanwhile are gone. If only the server talks, consider server-sent events.",
+ "words": "real time realtime socket two way instant push chat multiplayer stream",
+ "image": "pictures/ws.svg",
+ "try": {
+  "off": "pictures/ws-off.svg",
+  "on": "pictures/ws-on.svg",
+  "see": "The score changes on the server. On, the page changes with it."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API",
  "ready": [
   {
    "name": "Socket.IO",
-   "by": "Socket.IO",
+   "by": "Socket.IO team",
    "url": "https://github.com/socketio/socket.io",
    "code": "https://github.com/socketio/socket.io",
    "licence": "MIT",
-   "note": "For JavaScript. Reconnects by itself."
+   "note": "JavaScript. Reconnects by itself."
+  },
+  {
+   "name": "ws",
+   "by": "websockets team",
+   "url": "https://github.com/websockets/ws",
+   "code": "https://github.com/websockets/ws",
+   "licence": "MIT",
+   "note": "Node.js. Plain WebSocket, widely used."
+  },
+  {
+   "name": "websockets",
+   "by": "Aymeric Augustin and contributors",
+   "url": "https://websockets.readthedocs.io/en/stable/",
+   "code": "https://github.com/python-websockets/websockets",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Keepalive and reconnect built in."
   }
+ ],
+ "links": [
+  "server-sent-events",
+  "heartbeat",
+  "auto-reconnect"
  ],
  "colour": "#56c7c0"
 }

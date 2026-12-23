@@ -1,0 +1,21 @@
+{
+ "id": "fan-out",
+ "topic": "messages",
+ "name": "Fan-out",
+ "aka": [
+  "Fanout"
+ ],
+ "when": "later",
+ "say": "One post, copied to all my followers",
+ "what": "One message is copied to many places, so each can handle it separately. A post to a million followers means a million deliveries, which can get slow and costly.",
+ "tell": "Publish once and let the broker copy it to a separate queue per destination, so one slow or broken receiver doesn't hold back the others. For very large audiences do the copying in background batches, or build each feed when it is read.",
+ "words": "broadcast one to many copy to everyone followers notify all multicast",
+ "image": "pictures/fan-out.svg",
+ "url": "https://docs.aws.amazon.com/sns/latest/dg/sns-sqs-as-subscriber.html",
+ "links": [
+  "pubsub",
+  "queue",
+  "press"
+ ],
+ "colour": "#56c7c0"
+}

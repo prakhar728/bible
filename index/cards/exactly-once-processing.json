@@ -1,0 +1,26 @@
+{
+ "id": "exactly-once-processing",
+ "topic": "messages",
+ "name": "Exactly-once processing",
+ "aka": [
+  "Exactly-once semantics"
+ ],
+ "when": "later",
+ "say": "Even if it arrives twice, only do it once",
+ "what": "Each message takes effect a single time, usually by remembering which ones were handled. A broker's promise covers only its own system, not the emails or card charges you trigger outside it.",
+ "tell": "Assume messages can repeat. Give each a unique id and, in the same database transaction as the change, record that id under a unique constraint; skip it if already there. For outside services, pass an idempotency key.",
+ "words": "dedupe duplicates processed once charged twice idempotent consumer effectively once",
+ "image": "pictures/exactly-once-processing.svg",
+ "try": {
+  "off": "pictures/exactly-once-processing-off.svg",
+  "on": "pictures/exactly-once-processing-on.svg",
+  "see": "Message #7 arrives twice. On, the second copy is recognised and skipped."
+ },
+ "url": "https://microservices.io/patterns/communication-style/idempotent-consumer.html",
+ "links": [
+  "at-least-once-delivery",
+  "idem",
+  "transactional-outbox"
+ ],
+ "colour": "#56c7c0"
+}

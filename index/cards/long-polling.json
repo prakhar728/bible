@@ -1,0 +1,18 @@
+{
+ "id": "long-polling",
+ "topic": "messages",
+ "name": "Long polling",
+ "when": "either",
+ "say": "Ask once, and wait until there is news",
+ "what": "The app asks the server, and the server holds the question open until it has an answer. Then the app asks again. It works almost everywhere, but every waiting user ties up a connection.",
+ "tell": "Hold each request open until there is data or a time limit passes (start with about 30 seconds), then have the client ask again at once. Send a cursor so nothing is missed between requests, wait before retrying after errors, and check your server can hold many open requests.",
+ "words": "comet hanging request held open wait for reply fallback live updates",
+ "image": "pictures/long-polling.svg",
+ "url": "https://javascript.info/long-polling",
+ "links": [
+  "server-sent-events",
+  "ws",
+  "polling"
+ ],
+ "colour": "#56c7c0"
+}

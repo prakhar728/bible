@@ -1,0 +1,36 @@
+{
+ "id": "message-broker",
+ "topic": "messages",
+ "name": "Message broker",
+ "when": "later",
+ "say": "A go-between so my apps don’t talk directly",
+ "what": "A server that sits in the middle, takes messages from senders and gets them to the right receivers. Apps no longer need to know each other. It is one more thing to run, and it must not go down.",
+ "tell": "Don't add a broker until two or more services need it; a job table in your database is often enough. When you do, choose a managed or well-known one, make messages durable, require authentication, and monitor backlog and disk space.",
+ "words": "middleman hub rabbitmq nats kafka mom middleware decouple services router",
+ "image": "pictures/message-broker.svg",
+ "url": "https://en.wikipedia.org/wiki/Message_broker",
+ "ready": [
+  {
+   "name": "RabbitMQ",
+   "by": "Broadcom and contributors",
+   "url": "https://www.rabbitmq.com/tutorials",
+   "code": "https://github.com/rabbitmq/rabbitmq-server",
+   "licence": "MPL-2.0",
+   "note": "Well known. You run it as its own server."
+  },
+  {
+   "name": "NATS",
+   "by": "NATS team",
+   "url": "https://nats.io/",
+   "code": "https://github.com/nats-io/nats-server",
+   "licence": "Apache-2.0",
+   "note": "Small, fast server. Many languages."
+  }
+ ],
+ "links": [
+  "queue",
+  "pubsub",
+  "topic"
+ ],
+ "colour": "#56c7c0"
+}

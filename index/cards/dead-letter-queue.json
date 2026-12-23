@@ -1,0 +1,36 @@
+{
+ "id": "dead-letter-queue",
+ "topic": "messages",
+ "name": "Dead letter queue",
+ "aka": [
+  "DLQ"
+ ],
+ "when": "later",
+ "say": "Set aside the job that keeps failing",
+ "what": "After too many failed tries a message is moved to a separate queue, so it stops blocking or looping. It is only useful if someone looks there and fixes or replays what piles up.",
+ "tell": "After a few failed attempts (start with about 5), move the message to a dead letter queue with the error and attempt count. Alert when anything lands there, keep it longer than the main queue does, and provide a way to replay after a fix.",
+ "words": "dlq poison message stuck failed jobs bin quarantine retry forever parking",
+ "image": "pictures/dead-letter-queue.svg",
+ "try": {
+  "off": "pictures/dead-letter-queue-off.svg",
+  "on": "pictures/dead-letter-queue-on.svg",
+  "see": "One job always fails. Off, it blocks the line. On, it is moved out of the way."
+ },
+ "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html",
+ "ready": [
+  {
+   "name": "pg-boss",
+   "by": "Tim Jones",
+   "url": "https://pgboss.io/",
+   "code": "https://github.com/timgit/pg-boss",
+   "licence": "MIT",
+   "note": "Node.js and Postgres. Has this built in."
+  }
+ ],
+ "links": [
+  "queue",
+  "message-acknowledgement",
+  "retry-with-backoff"
+ ],
+ "colour": "#56c7c0"
+}

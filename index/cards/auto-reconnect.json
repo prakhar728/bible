@@ -1,0 +1,41 @@
+{
+ "id": "auto-reconnect",
+ "topic": "messages",
+ "name": "Automatic reconnection",
+ "when": "now",
+ "say": "Get back online by itself",
+ "what": "When the connection drops, the app keeps trying to get it back, waiting longer after each failure. Reconnecting alone doesn't bring back what was sent while you were away.",
+ "tell": "On disconnect, retry after about 1 second, double the wait each time up to a cap (start with about 30 seconds), and add random jitter so everyone doesn't return at once. Show that it is reconnecting, then log in, resubscribe and fetch what was missed.",
+ "words": "reconnect with backoff dropped connection lost wifi retry resume offline again",
+ "image": "pictures/auto-reconnect.svg",
+ "try": {
+  "off": "pictures/auto-reconnect-off.svg",
+  "on": "pictures/auto-reconnect-on.svg",
+  "see": "The cable drops. Off, it stays dead. On, it keeps trying, with longer gaps."
+ },
+ "url": "https://learn.microsoft.com/en-us/aspnet/core/signalr/javascript-client",
+ "ready": [
+  {
+   "name": "Socket.IO",
+   "by": "Socket.IO team",
+   "url": "https://github.com/socketio/socket.io",
+   "code": "https://github.com/socketio/socket.io",
+   "licence": "MIT",
+   "note": "JavaScript. Reconnects by itself."
+  },
+  {
+   "name": "websockets",
+   "by": "Aymeric Augustin and contributors",
+   "url": "https://websockets.readthedocs.io/en/stable/reference/asyncio/client.html",
+   "code": "https://github.com/python-websockets/websockets",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Retries with growing delays."
+  }
+ ],
+ "links": [
+  "heartbeat",
+  "retry-with-backoff",
+  "offline-queue"
+ ],
+ "colour": "#56c7c0"
+}

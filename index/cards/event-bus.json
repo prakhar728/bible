@@ -1,0 +1,27 @@
+{
+ "id": "event-bus",
+ "topic": "messages",
+ "name": "Event bus",
+ "when": "later",
+ "say": "Let parts of my app talk without wiring",
+ "what": "A shared line that parts put events on and others listen to, so they don't call each other directly. Handy, but it gets hard to follow what causes what.",
+ "tell": "Use one event bus with typed, past-tense event names (“userSignedUp”). Unsubscribe when a part is removed, keep a failing listener from breaking the others, and log events. Use a direct function call when there is only one listener and you need its answer.",
+ "words": "emitter events signals decouple components listeners mediator hub in app",
+ "image": "pictures/event-bus.svg",
+ "url": "https://learn.microsoft.com/en-us/dotnet/architecture/microservices/multi-container-microservice-net-applications/integration-event-based-microservice-communications",
+ "ready": [
+  {
+   "name": "Emittery",
+   "by": "Sindre Sorhus",
+   "url": "https://github.com/sindresorhus/emittery",
+   "code": "https://github.com/sindresorhus/emittery",
+   "licence": "MIT",
+   "note": "JavaScript, inside one app. Runs async."
+  }
+ ],
+ "links": [
+  "pubsub",
+  "message-broker"
+ ],
+ "colour": "#56c7c0"
+}

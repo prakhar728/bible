@@ -2,16 +2,38 @@
  "id": "pubsub",
  "topic": "messages",
  "name": "Pub/sub",
- "when": "later",
- "say": "Tell everyone at once",
- "what": "One part announces something, and everyone who subscribed hears it. Useful when several parts need the same news.",
- "tell": "Publish shared events over pub/sub.",
- "pic": "pub",
- "links": [
-  "queue",
-  "ws"
+ "aka": [
+  "Publish-subscribe"
  ],
- "words": "broadcast announce notify everybody",
+ "when": "later",
+ "say": "Announce it, and whoever cares hears it",
+ "what": "The sender publishes news without knowing who is listening, and each subscriber gets it. Easy to add listeners, harder to see who depends on what. In simple setups, absent listeners miss it.",
+ "tell": "Publish events named for what happened (“order placed”) and let each part subscribe to what it needs. Keep the message format versioned. Decide whether a subscriber that was offline must still get it; if so use a durable subscription or stored stream.",
+ "words": "publish subscribe announce broadcast everybody notify listeners observers subscribers events",
+ "image": "pictures/pubsub.svg",
  "url": "https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern",
+ "ready": [
+  {
+   "name": "Centrifugo",
+   "by": "Centrifugal Labs",
+   "url": "https://centrifugal.dev/",
+   "code": "https://github.com/centrifugal/centrifugo",
+   "licence": "Apache-2.0",
+   "note": "Pushes live channels to browsers."
+  },
+  {
+   "name": "NATS",
+   "by": "NATS team",
+   "url": "https://nats.io/",
+   "code": "https://github.com/nats-io/nats-server",
+   "licence": "Apache-2.0",
+   "note": "Between services. Many languages."
+  }
+ ],
+ "links": [
+  "topic",
+  "fan-out",
+  "event-bus"
+ ],
  "colour": "#56c7c0"
 }

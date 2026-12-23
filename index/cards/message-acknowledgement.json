@@ -1,0 +1,26 @@
+{
+ "id": "message-acknowledgement",
+ "topic": "messages",
+ "name": "Acknowledgement",
+ "aka": [
+  "Ack"
+ ],
+ "when": "now",
+ "say": "Don’t delete it until the job is done",
+ "what": "The worker replies “done” only after finishing, and only then is the message removed. If the worker crashes, someone else gets it. That also means a job can run twice.",
+ "tell": "Acknowledge after the work has succeeded, never on receipt. If no acknowledgement arrives, redeliver. Make the work safe to repeat, set the time limit longer than the slowest job or keep extending it, and limit how many unfinished messages each worker holds.",
+ "words": "ack nack confirm receipt done visibility timeout redeliver crash lost job",
+ "image": "pictures/message-acknowledgement.svg",
+ "try": {
+  "off": "pictures/message-acknowledgement-off.svg",
+  "on": "pictures/message-acknowledgement-on.svg",
+  "see": "The worker crashes mid-job. Off, the job is gone. On, another one finishes it."
+ },
+ "url": "https://www.rabbitmq.com/docs/confirms",
+ "links": [
+  "queue",
+  "at-least-once-delivery",
+  "dead-letter-queue"
+ ],
+ "colour": "#56c7c0"
+}

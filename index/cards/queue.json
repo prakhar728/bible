@@ -4,25 +4,46 @@
  "name": "Message queue",
  "when": "later",
  "say": "A waiting line, so nothing gets lost",
- "what": "Jobs wait in line and get handled at a steady pace, even when lots arrive at once.",
- "tell": "Put a message queue between the part that receives work and the part that does it.",
- "pic": "queue",
- "links": [
-  "press",
-  "pubsub",
-  "single"
- ],
- "words": "wait line buffer burst busy",
+ "what": "Jobs are kept in a line between the sender and the workers, so they wait there while workers are busy or restarting. The sender gets no result straight away, and if work arrives faster than it leaves, the line just grows.",
+ "tell": "Put a queue between the part that receives work and the part that does it. Store it on disk, not only in memory, remove a job only after it succeeds, cap retries, and watch queue length and the age of the oldest job. Make jobs safe to run twice.",
+ "words": "wait line buffer burst spike busy background tasks worker async mq",
+ "image": "pictures/queue.svg",
+ "try": {
+  "off": "pictures/queue-off.svg",
+  "on": "pictures/queue-on.svg",
+  "see": "The worker restarts. Off, jobs sent meanwhile are lost. On, they wait for it."
+ },
  "url": "https://en.wikipedia.org/wiki/Message_queue",
  "ready": [
   {
    "name": "BullMQ",
    "by": "Taskforce.sh",
-   "url": "https://docs.bullmq.io",
+   "url": "https://docs.bullmq.io/",
    "code": "https://github.com/taskforcesh/bullmq",
    "licence": "MIT",
-   "note": "For JavaScript. Needs a Redis-style store."
+   "note": "JavaScript. Needs a Redis-style store."
+  },
+  {
+   "name": "pg-boss",
+   "by": "Tim Jones",
+   "url": "https://pgboss.io/",
+   "code": "https://github.com/timgit/pg-boss",
+   "licence": "MIT",
+   "note": "Node.js. Uses your Postgres."
+  },
+  {
+   "name": "Celery",
+   "by": "Celery team",
+   "url": "https://docs.celeryq.dev/en/stable/",
+   "code": "https://github.com/celery/celery",
+   "licence": "BSD-3-Clause",
+   "note": "Python. The long-standing choice."
   }
+ ],
+ "links": [
+  "message-acknowledgement",
+  "dead-letter-queue",
+  "consumer-group"
  ],
  "colour": "#56c7c0"
 }

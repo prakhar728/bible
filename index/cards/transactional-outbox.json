@@ -1,0 +1,28 @@
+{
+ "id": "transactional-outbox",
+ "topic": "messages",
+ "name": "Transactional outbox",
+ "when": "later",
+ "say": "Never save it without telling the others",
+ "what": "The app writes the message into its own database in the same step as the change, and a helper sends it afterwards. Neither can happen without the other, though the message may be sent twice.",
+ "tell": "In one database transaction, save the change and insert the event into an outbox table. A separate relay reads the table, publishes to the broker, and marks rows sent. Receivers must ignore repeats by event id. Clean up old rows.",
+ "words": "outbox pattern dual write saved but not sent consistency relay cdc events",
+ "image": "pictures/transactional-outbox.svg",
+ "url": "https://microservices.io/patterns/data/transactional-outbox.html",
+ "ready": [
+  {
+   "name": "Debezium",
+   "by": "Debezium community",
+   "url": "https://debezium.io/documentation/reference/stable/transformations/outbox-event-router.html",
+   "code": "https://github.com/debezium/debezium",
+   "licence": "Apache-2.0",
+   "note": "Publishes your outbox table. Heavy to run."
+  }
+ ],
+ "links": [
+  "at-least-once-delivery",
+  "exactly-once-processing",
+  "transaction"
+ ],
+ "colour": "#56c7c0"
+}

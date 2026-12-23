@@ -1,0 +1,40 @@
+{
+ "id": "server-sent-events",
+ "topic": "messages",
+ "name": "Server-sent events",
+ "aka": [
+  "SSE",
+  "EventSource"
+ ],
+ "when": "either",
+ "say": "Let the server keep sending me updates",
+ "what": "The browser opens one ordinary web request and the server keeps writing news down it. It reconnects by itself, but it is one way: to send something back you make a normal request.",
+ "tell": "Serve text/event-stream and read it with EventSource. Give events ids and resume from the Last-Event-ID header after a reconnect. Send a comment line about every 15 seconds so proxies don't cut it. Use HTTP/2: without it browsers allow only 6 such connections per site.",
+ "words": "sse eventsource one way live feed stream push ticker progress",
+ "image": "pictures/server-sent-events.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events",
+ "ready": [
+  {
+   "name": "better-sse",
+   "by": "Matt W.",
+   "url": "https://github.com/MatthewWid/better-sse",
+   "code": "https://github.com/MatthewWid/better-sse",
+   "licence": "MIT",
+   "note": "TypeScript. Sessions and channels."
+  },
+  {
+   "name": "sse-starlette",
+   "by": "sysid",
+   "url": "https://github.com/sysid/sse-starlette",
+   "code": "https://github.com/sysid/sse-starlette",
+   "licence": "BSD-3-Clause",
+   "note": "Python. For FastAPI and Starlette."
+  }
+ ],
+ "links": [
+  "ws",
+  "long-polling",
+  "heartbeat"
+ ],
+ "colour": "#56c7c0"
+}

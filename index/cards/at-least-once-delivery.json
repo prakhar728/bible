@@ -1,0 +1,18 @@
+{
+ "id": "at-least-once-delivery",
+ "topic": "messages",
+ "name": "At-least-once delivery",
+ "when": "now",
+ "say": "Send it again until it really arrives",
+ "what": "The sender repeats a message until it is confirmed, so it is not silently lost. The price: the same message can arrive twice, for example when only the confirmation got lost.",
+ "tell": "Retry until the receiver confirms, with growing delays, and move messages that keep failing aside. Give every message a unique id and make receivers ignore ids already handled. Use at-most-once (send and forget) only for data you can afford to lose.",
+ "words": "delivery guarantees at most once resend duplicate reliable never lose messages",
+ "image": "pictures/at-least-once-delivery.svg",
+ "url": "https://docs.confluent.io/kafka/design/delivery-semantics.html",
+ "links": [
+  "exactly-once-processing",
+  "message-acknowledgement",
+  "idem"
+ ],
+ "colour": "#56c7c0"
+}

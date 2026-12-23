@@ -1,0 +1,33 @@
+{
+ "id": "offline-queue",
+ "topic": "messages",
+ "name": "Offline queue",
+ "when": "later",
+ "say": "Don’t lose what I do without signal",
+ "what": "Actions made with no connection are saved on the device and sent when it comes back. The hard part comes later: the same record may have changed on the server in the meantime.",
+ "tell": "Save each outgoing change to local storage such as IndexedDB before sending, with a unique id, and delete it only after the server confirms. Send in order when back online, show it as pending, and decide what happens if the server rejects it or it conflicts.",
+ "words": "pending unsent no internet tunnel sync later retry when online airplane mode",
+ "image": "pictures/offline-queue.svg",
+ "try": {
+  "off": "pictures/offline-queue-off.svg",
+  "on": "pictures/offline-queue-on.svg",
+  "see": "No signal. Off, the messages are lost. On, they wait and then send."
+ },
+ "url": "https://developer.chrome.com/docs/workbox/modules/workbox-background-sync",
+ "ready": [
+  {
+   "name": "Workbox",
+   "by": "Google Chrome team",
+   "url": "https://developer.chrome.com/docs/workbox/modules/workbox-background-sync",
+   "code": "https://github.com/GoogleChrome/workbox",
+   "licence": "MIT",
+   "note": "Web apps. Resends failed requests."
+  }
+ ],
+ "links": [
+  "auto-reconnect",
+  "idem",
+  "message-ordering"
+ ],
+ "colour": "#56c7c0"
+}

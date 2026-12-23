@@ -2,15 +2,25 @@
  "id": "press",
  "topic": "messages",
  "name": "Backpressure",
+ "aka": [
+  "Flow control"
+ ],
  "when": "later",
  "say": "Tell the sender to slow down",
- "what": "When one part can’t keep up, it signals the part before it to slow down, instead of falling over.",
- "tell": "Apply backpressure when the work queue is full.",
- "pic": "press",
+ "what": "When the receiving side can't keep up, it signals the sender to pause or slow, instead of piling up data until it runs out of memory. If the sender can't slow down, you must drop or refuse some.",
+ "tell": "Bound every buffer and queue. When one is full, pause the producer, or reject with a clear “busy” answer, or drop the least important data. Node.js: use pipeline(), and stop writing when write() returns false until the drain event.",
+ "words": "overflow full too fast cannot keep up slow the producer memory buffer drain",
+ "image": "pictures/press.svg",
+ "try": {
+  "off": "pictures/press-off.svg",
+  "on": "pictures/press-on.svg",
+  "see": "Data pours in faster than it drains. On, the tank tells the sender to ease off."
+ },
+ "url": "https://nodejs.org/learn/modules/backpressuring-in-streams",
  "links": [
   "queue",
+  "consumer-group",
   "rate"
  ],
- "words": "overflow full too fast cannot keep up",
  "colour": "#56c7c0"
 }

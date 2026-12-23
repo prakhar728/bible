@@ -1,0 +1,40 @@
+{
+ "id": "heartbeat",
+ "topic": "messages",
+ "name": "Heartbeat",
+ "when": "now",
+ "say": "Notice when the line has gone dead",
+ "what": "A tiny “still there?” sent every few seconds. A connection can die silently and still look open, and missing replies are how you find out. Too short a limit drops people on slow networks.",
+ "tell": "Ping on a fixed interval and close the connection if no reply arrives in time (start with about 20 seconds for each), then reconnect. Browser WebSocket code can't send protocol pings, so send your own small message and expect an answer.",
+ "words": "ping pong keepalive still alive disconnected dead connection stale timeout silent",
+ "image": "pictures/heartbeat.svg",
+ "try": {
+  "off": "pictures/heartbeat-off.svg",
+  "on": "pictures/heartbeat-on.svg",
+  "see": "The line is cut. Off, it still says online. On, the missing reply gives it away."
+ },
+ "url": "https://websockets.readthedocs.io/en/stable/topics/keepalive.html",
+ "ready": [
+  {
+   "name": "websockets",
+   "by": "Aymeric Augustin and contributors",
+   "url": "https://websockets.readthedocs.io/en/stable/topics/keepalive.html",
+   "code": "https://github.com/python-websockets/websockets",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Sends pings by itself."
+  },
+  {
+   "name": "ws",
+   "by": "websockets team",
+   "url": "https://github.com/websockets/ws#how-to-detect-and-close-broken-connections",
+   "code": "https://github.com/websockets/ws",
+   "licence": "MIT",
+   "note": "Node.js. README shows how to do it."
+  }
+ ],
+ "links": [
+  "auto-reconnect",
+  "ws"
+ ],
+ "colour": "#56c7c0"
+}

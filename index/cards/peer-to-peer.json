@@ -1,0 +1,38 @@
+{
+ "id": "peer-to-peer",
+ "topic": "messages",
+ "name": "Peer-to-peer",
+ "aka": [
+  "P2P"
+ ],
+ "when": "either",
+ "say": "Send it straight to my friend’s device",
+ "what": "Devices talk directly to each other instead of passing everything through your server. You still need a server to introduce them, and some networks force the traffic through a relay.",
+ "seen": "BitTorrent shares files this way.",
+ "tell": "In browsers use WebRTC data channels. Run a small signalling server to swap connection details, configure STUN, and provide a TURN relay for networks that block direct links. Never trust what a peer sends, and remember peers can see each other's IP address.",
+ "words": "p2p direct device to device file transfer data channel no middleman",
+ "image": "pictures/peer-to-peer.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API/Protocols",
+ "ready": [
+  {
+   "name": "PeerJS",
+   "by": "PeerJS team",
+   "url": "https://peerjs.com/",
+   "code": "https://github.com/peers/peerjs",
+   "licence": "MIT",
+   "note": "Browser. Simple data and video links."
+  },
+  {
+   "name": "Trystero",
+   "by": "Dan Motzenbecker",
+   "url": "https://trystero.dev/",
+   "code": "https://github.com/dmotz/trystero",
+   "licence": "MIT",
+   "note": "Browser. Finds peers without your server."
+  }
+ ],
+ "links": [
+  "ws"
+ ],
+ "colour": "#56c7c0"
+}
