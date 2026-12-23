@@ -1,0 +1,40 @@
+{
+ "id": "sandboxing",
+ "topic": "security",
+ "name": "Sandboxing",
+ "when": "either",
+ "say": "Run a stranger's code without getting hurt",
+ "what": "Code or files you don't trust run in a sealed box with no access to your files, secrets or network unless you allow it. Boxes differ in strength, and escapes do happen.",
+ "tell": "Run untrusted code in an isolated, throwaway environment such as a microVM or gVisor, never in your app's own process. Give it no secrets, no network by default, and limits on time, memory and disk. Keep the sandbox updated.",
+ "words": "isolate untrusted code user scripts container jail microvm ai generated run safely",
+ "image": "pictures/sandboxing.svg",
+ "try": {
+  "off": "pictures/sandboxing-off.svg",
+  "on": "pictures/sandboxing-on.svg",
+  "see": "The same bad script. On, it hits the walls of its box and your files are fine."
+ },
+ "url": "https://en.wikipedia.org/wiki/Sandbox_(computer_security)",
+ "ready": [
+  {
+   "name": "gVisor",
+   "by": "Google",
+   "url": "https://gvisor.dev",
+   "code": "https://github.com/gvisor/gvisor",
+   "licence": "Apache-2.0",
+   "note": "Sandbox for containers on Linux."
+  },
+  {
+   "name": "Firecracker",
+   "by": "AWS",
+   "url": "https://firecracker-microvm.github.io",
+   "code": "https://github.com/firecracker-microvm/firecracker",
+   "licence": "Apache-2.0",
+   "note": "Tiny VMs. Needs Linux with KVM."
+  }
+ ],
+ "links": [
+  "least-privilege",
+  "file-upload-scanning"
+ ],
+ "colour": "#f98b74"
+}

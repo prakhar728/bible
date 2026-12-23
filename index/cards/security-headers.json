@@ -1,0 +1,27 @@
+{
+ "id": "security-headers",
+ "topic": "security",
+ "name": "Security headers",
+ "when": "now",
+ "say": "A scan says my site is missing headers",
+ "what": "Short instructions your server sends with each page that switch on browser protections: always use HTTPS, don't guess file types, don't let other sites frame me. Quick to add, but no substitute for safe code.",
+ "tell": "Send Strict-Transport-Security (try a short max-age first; raise it to about 63072000, two years, once all of the site works on HTTPS), X-Content-Type-Options: nosniff, Referrer-Policy: strict-origin-when-cross-origin, and CSP with frame-ancestors. Test with MDN's HTTP Observatory.",
+ "words": "hsts nosniff clickjacking x-frame-options referrer observatory scan grade",
+ "image": "pictures/security-headers.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+ "ready": [
+  {
+   "name": "Helmet",
+   "by": "Evan Hahn and Adam Baldwin",
+   "url": "https://helmetjs.github.io",
+   "code": "https://github.com/helmetjs/helmet",
+   "licence": "MIT",
+   "note": "Express. One line. Check its HSTS default."
+  }
+ ],
+ "links": [
+  "content-security-policy",
+  "csrf"
+ ],
+ "colour": "#f98b74"
+}

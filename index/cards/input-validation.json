@@ -1,0 +1,36 @@
+{
+ "id": "input-validation",
+ "topic": "security",
+ "name": "Input validation",
+ "when": "now",
+ "say": "Don't trust what people type in",
+ "what": "The server checks that everything coming in has the right type, size and format, and refuses the rest. Checks in the browser only help honest users, because anyone can skip them. It doesn't replace other defences.",
+ "tell": "Validate every request on the server against a schema: type, length, range and allowed values, plus business rules such as end date after start date. Reject what fails instead of silently fixing it. Keep browser checks for quick feedback only.",
+ "words": "sanitize check data server side bad junk values negative whitelist allowlist",
+ "image": "pictures/input-validation.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html",
+ "ready": [
+  {
+   "name": "Zod",
+   "by": "Colin McDonnell",
+   "url": "https://zod.dev",
+   "code": "https://github.com/colinhacks/zod",
+   "licence": "MIT",
+   "note": "TypeScript. One schema gives types too."
+  },
+  {
+   "name": "Pydantic",
+   "by": "Pydantic",
+   "url": "https://pydantic.dev/docs/validation/latest/",
+   "code": "https://github.com/pydantic/pydantic",
+   "licence": "MIT",
+   "note": "Python. Checks data against type hints."
+  }
+ ],
+ "links": [
+  "sql-injection",
+  "xss",
+  "file-upload-scanning"
+ ],
+ "colour": "#f98b74"
+}

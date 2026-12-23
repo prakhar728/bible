@@ -1,0 +1,33 @@
+{
+ "id": "honeypot-field",
+ "topic": "security",
+ "name": "Honeypot field",
+ "when": "now",
+ "say": "Catch form spam without bugging anyone",
+ "what": "A hidden form field that people never see, but simple bots fill in. If it comes back with something in it, throw the message away. Cheap and invisible, though smarter bots walk past it.",
+ "tell": "Add an extra field that is hidden with CSS, skipped by the Tab key and hidden from screen readers, with a name autofill will ignore. On the server, quietly drop submissions where it is filled. Keep other limits as well.",
+ "words": "spam bot trap hidden input contact form invisible junk messages anti-spam",
+ "image": "pictures/honeypot-field.svg",
+ "try": {
+  "off": "pictures/honeypot-field-off.svg",
+  "on": "pictures/honeypot-field-on.svg",
+  "see": "A bot fills every box, even the hidden one. On, that gives it away and it's binned."
+ },
+ "url": "https://www.w3.org/TR/turingtest/#honeypots",
+ "ready": [
+  {
+   "name": "laravel-honeypot",
+   "by": "Spatie",
+   "url": "https://github.com/spatie/laravel-honeypot",
+   "code": "https://github.com/spatie/laravel-honeypot",
+   "licence": "MIT",
+   "note": "For Laravel. Also rejects too-fast forms."
+  }
+ ],
+ "links": [
+  "captcha",
+  "input-validation",
+  "rate"
+ ],
+ "colour": "#f98b74"
+}

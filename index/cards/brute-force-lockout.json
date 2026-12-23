@@ -1,0 +1,45 @@
+{
+ "id": "brute-force-lockout",
+ "topic": "security",
+ "name": "Brute-force lockout",
+ "aka": [
+  "Login throttling",
+  "Account lockout"
+ ],
+ "when": "now",
+ "say": "Stop someone guessing passwords all night",
+ "what": "After several wrong tries, logging in to that account is paused or slowed down. It blunts mass guessing. Careless rules let a troublemaker lock real people out on purpose.",
+ "tell": "Count failed logins per account, not only per IP address. After a few, add a growing delay (for example 1 second, then doubling) or a temporary lock, keep password reset usable, show the same error whether the account exists or not, and offer two-factor login.",
+ "words": "too many attempts login throttle wrong password lock account guess credential stuffing",
+ "image": "pictures/brute-force-lockout.svg",
+ "try": {
+  "off": "pictures/brute-force-lockout-off.svg",
+  "on": "pictures/brute-force-lockout-on.svg",
+  "see": "A robot tries password after password. On, a few misses and it has to wait."
+ },
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+ "ready": [
+  {
+   "name": "rate-limiter-flexible",
+   "by": "animir",
+   "url": "https://github.com/animir/node-rate-limiter-flexible",
+   "code": "https://github.com/animir/node-rate-limiter-flexible",
+   "licence": "ISC",
+   "note": "Node.js. Has login guessing examples."
+  },
+  {
+   "name": "django-axes",
+   "by": "Django Commons",
+   "url": "https://github.com/django-commons/django-axes",
+   "code": "https://github.com/django-commons/django-axes",
+   "licence": "MIT",
+   "note": "For Django logins. Logs and locks out."
+  }
+ ],
+ "links": [
+  "captcha",
+  "rate",
+  "phishing"
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "sql-injection",
+ "topic": "security",
+ "name": "SQL injection",
+ "when": "now",
+ "say": "Stop a search box from dumping our database",
+ "what": "Typed text gets glued into a database command and runs as part of it, so a stranger can read or wipe data. Parameterized queries send the text separately, so it stays text.",
+ "seen": "The xkcd comic about “Little Bobby Tables”.",
+ "tell": "Never build SQL by joining strings with user input. Use parameterized queries or your ORM's safe methods, including in raw queries. For table names, column names and sort order, pick from a fixed allow-list. Give the app's database account only the rights it needs.",
+ "words": "sqli hack query attack drop table prepared statement parameterized bobby tables",
+ "image": "pictures/sql-injection.svg",
+ "try": {
+  "off": "pictures/sql-injection-off.svg",
+  "on": "pictures/sql-injection-on.svg",
+  "see": "Someone types database code into search. On, it is only odd text that matches nothing."
+ },
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+ "links": [
+  "input-validation",
+  "least-privilege",
+  "idor"
+ ],
+ "colour": "#f98b74"
+}

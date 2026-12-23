@@ -1,0 +1,37 @@
+{
+ "id": "captcha",
+ "topic": "security",
+ "name": "CAPTCHA",
+ "when": "either",
+ "say": "Make them prove they're not a robot",
+ "what": "A test meant to let people through and stop bots, from picture puzzles to silent background checks. Bots and paid solvers can get past many, and puzzles shut out some disabled people.",
+ "seen": "The “I'm not a robot” tick box.",
+ "tell": "Try rate limits and a honeypot first. If bots still get in, add a CAPTCHA that needs no puzzle, only on the forms being abused, and verify its token on the server. Make sure keyboard and screen reader users can get through.",
+ "words": "robot bot check i'm not a robot spam signup recaptcha puzzle verify human",
+ "image": "pictures/captcha.svg",
+ "url": "https://www.w3.org/TR/turingtest/",
+ "ready": [
+  {
+   "name": "ALTCHA",
+   "by": "ALTCHA",
+   "url": "https://altcha.org",
+   "code": "https://github.com/altcha-org/altcha",
+   "licence": "MIT",
+   "note": "Self-hosted. Image codes need extra server."
+  },
+  {
+   "name": "Cap",
+   "by": "tiagozip",
+   "url": "https://trycap.dev",
+   "code": "https://github.com/tiagozip/cap",
+   "licence": "Apache-2.0",
+   "note": "Self-hosted proof of work, no tracking."
+  }
+ ],
+ "links": [
+  "honeypot-field",
+  "brute-force-lockout",
+  "rate"
+ ],
+ "colour": "#f98b74"
+}

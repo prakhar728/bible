@@ -1,0 +1,26 @@
+{
+ "id": "csrf",
+ "topic": "security",
+ "name": "CSRF",
+ "aka": [
+  "Cross-site request forgery",
+  "XSRF"
+ ],
+ "when": "now",
+ "say": "Can another site click buttons as my user?",
+ "what": "Yes, it can. Browsers may send your login cookie with requests that another site triggers, so a hidden form there can change things here. Stop it with your framework's CSRF protection.",
+ "tell": "Turn on your framework's built-in CSRF protection. Without one, require a CSRF token on every request that changes something, or reject cross-site ones by checking the Sec-Fetch-Site header, falling back to Origin when it is missing. Never change data on GET. SameSite cookies are a useful extra layer.",
+ "words": "cross site request forgery fake form token samesite hidden submit other website",
+ "image": "pictures/csrf.svg",
+ "try": {
+  "off": "pictures/csrf-off.svg",
+  "on": "pictures/csrf-on.svg",
+  "see": "A trap page sends “delete” in your user's name. On, your app turns it away."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/CSRF",
+ "links": [
+  "xss",
+  "security-headers"
+ ],
+ "colour": "#f98b74"
+}

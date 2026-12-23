@@ -1,0 +1,27 @@
+{
+ "id": "file-upload-scanning",
+ "topic": "security",
+ "name": "File upload scanning",
+ "when": "later",
+ "say": "What if someone uploads a virus?",
+ "what": "Uploaded files are checked for malware before anyone else can open them. A scanner misses new or disguised threats, so it is one layer: also limit types and size, and never run what people upload.",
+ "tell": "Allow only the file types you need, check the content and not just the name or Content-Type, cap the size, rename the file, and store it outside the web root or on separate storage. Hold it in quarantine until an antivirus scan passes.",
+ "words": "virus malware upload antivirus infected attachment quarantine dangerous file",
+ "image": "pictures/file-upload-scanning.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html",
+ "ready": [
+  {
+   "name": "ClamAV",
+   "by": "Cisco Talos",
+   "url": "https://github.com/Cisco-Talos/clamav",
+   "code": "https://github.com/Cisco-Talos/clamav",
+   "licence": "GPL-2.0",
+   "note": "GPL antivirus engine you can run yourself."
+  }
+ ],
+ "links": [
+  "sandboxing",
+  "input-validation"
+ ],
+ "colour": "#f98b74"
+}

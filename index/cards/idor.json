@@ -1,0 +1,26 @@
+{
+ "id": "idor",
+ "topic": "security",
+ "name": "IDOR",
+ "aka": [
+  "Insecure direct object reference",
+  "BOLA"
+ ],
+ "when": "now",
+ "say": "I changed the URL and saw someone's order",
+ "what": "The server checks that someone is logged in but not that the thing they asked for is theirs. Changing an ID in the address or request then opens other people's data. Hiding IDs isn't enough.",
+ "tell": "On every request, check on the server that this user may read or change this exact record; better, search only within their own records. Deny by default. Random IDs help but don't replace the check. Test by logging in as two users and swapping IDs.",
+ "words": "access control authorization other users data change id number url leak permission check",
+ "image": "pictures/idor.svg",
+ "try": {
+  "off": "pictures/idor-off.svg",
+  "on": "pictures/idor-on.svg",
+  "see": "User 42's link, with 42 changed to 43. On, the server says no."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/IDOR",
+ "links": [
+  "least-privilege",
+  "sql-injection"
+ ],
+ "colour": "#f98b74"
+}

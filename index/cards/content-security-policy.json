@@ -1,0 +1,35 @@
+{
+ "id": "content-security-policy",
+ "topic": "security",
+ "name": "Content Security Policy",
+ "aka": [
+  "CSP"
+ ],
+ "when": "later",
+ "say": "Only let scripts I chose run on my page",
+ "what": "A rule your server sends telling the browser where scripts and other files may come from. If an attacker slips code in, the browser refuses it. It's a safety net, not a fix for the hole.",
+ "tell": "Send a Content-Security-Policy header. Prefer a strict one that allows scripts by a fresh nonce per response or a hash, with object-src and base-uri set to 'none'. Start in Report-Only mode, fix what it flags, then enforce.",
+ "words": "csp header block third party scripts nonce allowlist browser policy",
+ "image": "pictures/content-security-policy.svg",
+ "try": {
+  "off": "pictures/content-security-policy-off.svg",
+  "on": "pictures/content-security-policy-on.svg",
+  "see": "A stranger's script sneaks onto the page. On, the browser won't run it."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP",
+ "ready": [
+  {
+   "name": "Helmet",
+   "by": "Evan Hahn and Adam Baldwin",
+   "url": "https://helmetjs.github.io",
+   "code": "https://github.com/helmetjs/helmet",
+   "licence": "MIT",
+   "note": "Express. Sends a default policy to adjust."
+  }
+ ],
+ "links": [
+  "xss",
+  "security-headers"
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "encryption-at-rest",
+ "topic": "security",
+ "name": "Encryption at rest",
+ "when": "now",
+ "say": "If they steal the disk, can they read it?",
+ "what": "Stored files, databases and backups are scrambled and need a key to read. It protects a stolen disk or copied backup, but not data your hacked app can still ask for in the normal way.",
+ "tell": "Turn on your host's encryption for database, file storage and backups. Encrypt very sensitive fields in the app too, with AES-GCM from a trusted library, keeping the key apart from the data. Don't store what you don't need.",
+ "words": "encrypted database disk backup stolen laptop scramble stored data aes",
+ "image": "pictures/encryption-at-rest.svg",
+ "try": {
+  "off": "pictures/encryption-at-rest-off.svg",
+  "on": "pictures/encryption-at-rest-on.svg",
+  "see": "A stolen drive is opened. On, all the thief gets is scrambled text."
+ },
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html",
+ "links": [
+  "end-to-end-encryption",
+  "key-rotation",
+  "secrets-manager"
+ ],
+ "colour": "#f98b74"
+}

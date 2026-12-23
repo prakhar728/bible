@@ -1,0 +1,29 @@
+{
+ "id": "dependency-scanning",
+ "topic": "security",
+ "name": "Dependency scanning",
+ "aka": [
+  "Software composition analysis"
+ ],
+ "when": "now",
+ "say": "Is a package I installed unsafe?",
+ "what": "A tool compares the libraries you use, including the ones they pull in, with lists of known holes and tells you which to update. It can't spot a hole nobody has reported yet.",
+ "tell": "Commit your lockfile and scan it in CI and on a schedule. Update what has a known vulnerability, run your tests, then ship. Look at a package before adding it, and remove ones you no longer use.",
+ "words": "vulnerable library npm audit cve outdated package supply chain update dependabot",
+ "image": "pictures/dependency-scanning.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.html",
+ "ready": [
+  {
+   "name": "OSV-Scanner",
+   "by": "Google",
+   "url": "https://google.github.io/osv-scanner/",
+   "code": "https://github.com/google/osv-scanner",
+   "licence": "Apache-2.0",
+   "note": "Checks lockfiles in many languages."
+  }
+ ],
+ "links": [
+  "secret-scanning"
+ ],
+ "colour": "#f98b74"
+}

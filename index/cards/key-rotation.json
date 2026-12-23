@@ -1,0 +1,20 @@
+{
+ "id": "key-rotation",
+ "topic": "security",
+ "name": "Key rotation",
+ "aka": [
+  "Secret rotation"
+ ],
+ "when": "later",
+ "say": "A key leaked. How do I swap it safely?",
+ "what": "Replacing a secret key with a new one and switching the old one off, on a schedule or right after a leak. Done carelessly, it breaks everything still using the old key.",
+ "tell": "Where the service allows two keys at once: create the new one, move every app to it, check the old one is unused, then revoke it. For a leak, revoke as fast as you can. Keep old encryption keys only to read old data until it is re-encrypted.",
+ "words": "replace change secret token leaked revoke expire renew credentials",
+ "image": "pictures/key-rotation.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+ "links": [
+  "secrets-manager",
+  "secret-scanning"
+ ],
+ "colour": "#f98b74"
+}

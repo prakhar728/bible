@@ -1,0 +1,34 @@
+{
+ "id": "xss",
+ "topic": "security",
+ "name": "Cross-site scripting (XSS)",
+ "when": "now",
+ "say": "Someone's comment ran code on my page",
+ "what": "A stranger's text is shown as part of your page's code, so their script runs in other visitors' browsers and can act as them. Frameworks escape text by default; raw HTML switches that off.",
+ "seen": "The 2005 “Samy” worm spread across MySpace this way.",
+ "tell": "Show user content as text, through your framework's normal templating or textContent. Avoid innerHTML and React's dangerouslySetInnerHTML; if users must write HTML, clean it with a maintained sanitizer. Check links they supply, and add a Content Security Policy as a backup.",
+ "words": "script injection html comment hack sanitize escape innerhtml javascript stored reflected",
+ "image": "pictures/xss.svg",
+ "try": {
+  "off": "pictures/xss-off.svg",
+  "on": "pictures/xss-on.svg",
+  "see": "The same comment. Off, it runs as code. On, it just shows up as words."
+ },
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+ "ready": [
+  {
+   "name": "DOMPurify",
+   "by": "Cure53",
+   "url": "https://cure53.de/purify",
+   "code": "https://github.com/cure53/DOMPurify",
+   "licence": "Apache-2.0",
+   "note": "Cleans HTML that users wrote. JavaScript."
+  }
+ ],
+ "links": [
+  "content-security-policy",
+  "input-validation",
+  "csrf"
+ ],
+ "colour": "#f98b74"
+}

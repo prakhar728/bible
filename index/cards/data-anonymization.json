@@ -1,0 +1,31 @@
+{
+ "id": "data-anonymization",
+ "topic": "security",
+ "name": "Data anonymization",
+ "when": "later",
+ "say": "Use real data without knowing who's who",
+ "what": "Removing or blurring whatever points to a person, so data can be studied or used for testing. Harder than it looks: a few leftover details combined with other data can name someone again.",
+ "tell": "Before copying live data to tests or analysis, remove names, emails and other direct identifiers, coarsen details like birth date and place, and check free text. If you can link records back with a key, treat it as still personal data.",
+ "words": "remove personal info pii mask redact fake names pseudonymize privacy test data",
+ "image": "pictures/data-anonymization.svg",
+ "try": {
+  "off": "pictures/data-anonymization-off.svg",
+  "on": "pictures/data-anonymization-on.svg",
+  "see": "The same table of people. On, names are gone and ages are only ranges."
+ },
+ "url": "https://en.wikipedia.org/wiki/Data_anonymization",
+ "ready": [
+  {
+   "name": "Presidio",
+   "by": "Data Privacy Stack",
+   "url": "https://data-privacy-stack.github.io/presidio/",
+   "code": "https://github.com/data-privacy-stack/presidio",
+   "licence": "MIT",
+   "note": "Finds and masks personal data. Can miss some."
+  }
+ ],
+ "links": [
+  "right-to-be-forgotten"
+ ],
+ "colour": "#f98b74"
+}
