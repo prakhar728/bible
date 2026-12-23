@@ -1,0 +1,37 @@
+{
+ "id": "https-certificate",
+ "topic": "hosting",
+ "name": "HTTPS certificate",
+ "aka": [
+  "TLS certificate",
+  "SSL certificate"
+ ],
+ "when": "now",
+ "say": "The browser says my site isn’t secure",
+ "what": "Proof that lets browsers trust your site and scramble everything sent between it and visitors. Most hosts add one free. Certificates expire, so renewal must be automatic.",
+ "seen": "Let’s Encrypt gives them away free.",
+ "tell": "Serve everything over HTTPS and redirect HTTP to it. Use the host's automatic certificate, or Let's Encrypt with a client that renews by itself; never renew by hand, as lifetimes are getting shorter. Load no pictures or scripts over plain http.",
+ "words": "ssl tls padlock not secure warning certificate expired lets encrypt",
+ "image": "pictures/https-certificate.svg",
+ "try": {
+  "off": "pictures/https-certificate-off.svg",
+  "on": "pictures/https-certificate-on.svg",
+  "see": "Someone watching the wire. Without it they read the password; with it, gibberish."
+ },
+ "url": "https://letsencrypt.org/docs/faq/",
+ "ready": [
+  {
+   "name": "Caddy",
+   "by": "Caddy team",
+   "url": "https://caddyserver.com",
+   "code": "https://github.com/caddyserver/caddy",
+   "licence": "Apache-2.0",
+   "note": "Web server that gets and renews them itself."
+  }
+ ],
+ "links": [
+  "custom-domain",
+  "dns"
+ ],
+ "colour": "#74a9f7"
+}

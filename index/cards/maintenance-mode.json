@@ -1,0 +1,32 @@
+{
+ "id": "maintenance-mode",
+ "topic": "hosting",
+ "name": "Maintenance mode",
+ "when": "later",
+ "say": "Show “back soon” while I fix things",
+ "what": "A switch that shows every visitor a friendly holding page while you work, instead of errors or half-saved data. It's still downtime, so keep it short and say when you'll be back.",
+ "tell": "Add a maintenance switch that works without a new release. While on, answer with status 503 and a Retry-After header, show a simple page that needs no database, block writes, and let yourself through to test.",
+ "words": "back soon page under construction downtime 503 holding page site paused",
+ "image": "pictures/maintenance-mode.svg",
+ "try": {
+  "off": "pictures/maintenance-mode-off.svg",
+  "on": "pictures/maintenance-mode-on.svg",
+  "see": "The same repair time. On, visitors get a friendly note instead of an error."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/503",
+ "ready": [
+  {
+   "name": "Kamal",
+   "by": "37signals (Basecamp)",
+   "url": "https://kamal-deploy.org/docs/commands/app/",
+   "code": "https://github.com/basecamp/kamal",
+   "licence": "MIT",
+   "note": "For apps deployed with Kamal. One command."
+  }
+ ],
+ "links": [
+  "status-page",
+  "rollback"
+ ],
+ "colour": "#74a9f7"
+}

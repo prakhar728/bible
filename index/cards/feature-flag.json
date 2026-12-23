@@ -1,0 +1,39 @@
+{
+ "id": "feature-flag",
+ "topic": "hosting",
+ "name": "Feature flag",
+ "aka": [
+  "Feature toggle",
+  "Feature switch"
+ ],
+ "when": "later",
+ "say": "Hide a new feature with one switch",
+ "what": "A switch in your app's settings that turns a feature on or off without releasing new code, for everyone or just some people. Old flags pile up and confuse things, so delete them.",
+ "tell": "Wrap the new feature in a flag that is off by default and read from settings you can change while the app runs. Check it on the server for anything that must stay private. Remove the flag and the old path once the feature is settled.",
+ "words": "feature toggle turn off kill switch enable for some users hide",
+ "image": "pictures/feature-flag.svg",
+ "url": "https://martinfowler.com/articles/feature-toggles.html",
+ "ready": [
+  {
+   "name": "Flagsmith",
+   "by": "Flagsmith",
+   "url": "https://www.flagsmith.com",
+   "code": "https://github.com/Flagsmith/flagsmith",
+   "licence": "BSD-3-Clause",
+   "note": "Free core; SSO and audit logs are paid."
+  },
+  {
+   "name": "Unleash",
+   "by": "Unleash",
+   "url": "https://www.getunleash.io",
+   "code": "https://github.com/Unleash/unleash",
+   "licence": "AGPL-3.0",
+   "note": "AGPL. Extra projects, SSO and roles are paid."
+  }
+ ],
+ "links": [
+  "canary-release",
+  "rollback"
+ ],
+ "colour": "#74a9f7"
+}

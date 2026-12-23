@@ -1,0 +1,33 @@
+{
+ "id": "rollback",
+ "topic": "hosting",
+ "name": "Rollback",
+ "when": "now",
+ "say": "I broke the site, put the old one back",
+ "what": "Switches the live app back to an earlier version that worked, much faster than fixing the bug in a panic. It restores code, not your data: a changed database can stop the old version working.",
+ "tell": "Keep earlier releases ready to redeploy with one command or click, and write that step down. Make database changes work with both the old and new code, so going back is safe. After rolling back, fix the bug before deploying again.",
+ "words": "undo deploy revert previous version restore broke production go back",
+ "image": "pictures/rollback.svg",
+ "try": {
+  "off": "pictures/rollback-off.svg",
+  "on": "pictures/rollback-on.svg",
+  "see": "Version 3 breaks the page. On, the site jumps back to version 2."
+ },
+ "url": "https://vercel.com/docs/instant-rollback",
+ "ready": [
+  {
+   "name": "Kamal",
+   "by": "37signals (Basecamp)",
+   "url": "https://kamal-deploy.org/docs/commands/rollback/",
+   "code": "https://github.com/basecamp/kamal",
+   "licence": "MIT",
+   "note": "For Docker apps on your own servers."
+  }
+ ],
+ "links": [
+  "continuous-deployment",
+  "blue-green-deployment",
+  "feature-flag"
+ ],
+ "colour": "#74a9f7"
+}

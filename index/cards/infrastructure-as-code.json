@@ -1,0 +1,39 @@
+{
+ "id": "infrastructure-as-code",
+ "topic": "hosting",
+ "name": "Infrastructure as code",
+ "aka": [
+  "IaC"
+ ],
+ "when": "later",
+ "say": "Set up my servers again from a file",
+ "what": "You describe servers, databases and networks in text files, and a tool builds them to match, the same way every time. A careless change can also delete things, so read the plan first.",
+ "tell": "Define cloud resources in files kept in version control instead of clicking in dashboards. Preview the changes before applying them, keep the tool's state file safe and shared, and keep secrets out of the files.",
+ "words": "iac terraform config files provision cloud setup reproducible servers script",
+ "image": "pictures/infrastructure-as-code.svg",
+ "url": "https://learn.microsoft.com/en-us/devops/deliver/what-is-infrastructure-as-code",
+ "ready": [
+  {
+   "name": "OpenTofu",
+   "by": "OpenTofu project",
+   "url": "https://opentofu.org",
+   "code": "https://github.com/opentofu/opentofu",
+   "licence": "MPL-2.0",
+   "note": "Open fork of Terraform."
+  },
+  {
+   "name": "Pulumi",
+   "by": "Pulumi",
+   "url": "https://www.pulumi.com",
+   "code": "https://github.com/pulumi/pulumi",
+   "licence": "Apache-2.0",
+   "note": "TS, Python, Go. Cloud state by default."
+  }
+ ],
+ "links": [
+  "staging-environment",
+  "container",
+  "kubernetes"
+ ],
+ "colour": "#74a9f7"
+}

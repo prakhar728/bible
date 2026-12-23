@@ -1,0 +1,41 @@
+{
+ "id": "container",
+ "topic": "hosting",
+ "name": "Container (Docker)",
+ "when": "either",
+ "say": "It works on my laptop but not on the server",
+ "what": "Packs your app with what it needs into one box that runs the same wherever containers run. The catch: a box built for one kind of processor may not run on another, and files saved inside are lost when it is removed.",
+ "tell": "Package the app as a container: write a Dockerfile with a fixed base image version, add a .dockerignore, and keep secrets out of the image. Store data in a volume or an outside service, never only inside the container. Build the image for the server's processor type: one built on an ARM laptop may not run on an x86 server.",
+ "words": "docker image dockerfile same everywhere packaging works on my machine compose",
+ "image": "pictures/container.svg",
+ "try": {
+  "off": "pictures/container-off.svg",
+  "on": "pictures/container-on.svg",
+  "see": "The same app moves across. In its own box, it fits on the server too."
+ },
+ "url": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/",
+ "ready": [
+  {
+   "name": "Moby",
+   "by": "Docker and contributors",
+   "url": "https://mobyproject.org",
+   "code": "https://github.com/moby/moby",
+   "licence": "Apache-2.0",
+   "note": "The open engine Docker is built on."
+  },
+  {
+   "name": "Podman",
+   "by": "Podman team",
+   "url": "https://podman.io",
+   "code": "https://github.com/podman-container-tools/podman",
+   "licence": "Apache-2.0",
+   "note": "Runs containers without a background daemon."
+  }
+ ],
+ "links": [
+  "kubernetes",
+  "virtual-private-server",
+  "infrastructure-as-code"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "dns",
+ "topic": "hosting",
+ "name": "DNS",
+ "aka": [
+  "Domain Name System"
+ ],
+ "when": "later",
+ "say": "Point my .com at my app",
+ "what": "The internet's address book: it turns a name like cat.com into the number of a server. You edit your entries, called records, to say where your name goes. Changes can take hours to reach everyone.",
+ "tell": "Set only the records the host asks for: usually A or AAAA records for the bare domain and a CNAME for a subdomain. Don't delete records you don't recognise, such as email ones. Allow up to 24 hours before deciding a change failed.",
+ "words": "domain name system records cname a record nameserver propagation point ip address",
+ "image": "pictures/dns.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Glossary/DNS",
+ "ready": [
+  {
+   "name": "DNSControl",
+   "by": "Stack Exchange and contributors",
+   "url": "https://dnscontrol.org",
+   "code": "https://github.com/DNSControl/dnscontrol",
+   "licence": "MIT",
+   "note": "Keep DNS records in a file you can review."
+  }
+ ],
+ "links": [
+  "custom-domain",
+  "https-certificate"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "continuous-deployment",
+ "topic": "hosting",
+ "name": "Continuous deployment",
+ "when": "later",
+ "say": "Update the live site when I push code",
+ "what": "Each change you save to the main branch is checked and put online by itself, with nobody pressing a button. Without good automatic tests, it ships your mistakes just as fast.",
+ "tell": "Set up a pipeline that runs on every push to the main branch: install, test, build, then deploy. Stop if any step fails. Keep secrets in the pipeline's secret store, and make sure there is a quick way to roll back.",
+ "words": "auto deploy on push cd pipeline github actions release automatically git",
+ "image": "pictures/continuous-deployment.svg",
+ "try": {
+  "off": "pictures/continuous-deployment-off.svg",
+  "on": "pictures/continuous-deployment-on.svg",
+  "see": "Same push. On, checks pass and the site updates itself. Off, it waits for a person."
+ },
+ "url": "https://en.wikipedia.org/wiki/Continuous_deployment",
+ "ready": [
+  {
+   "name": "Coolify",
+   "by": "coollabsio",
+   "url": "https://coolify.io",
+   "code": "https://github.com/coollabsio/coolify",
+   "licence": "Apache-2.0",
+   "note": "Deploys from Git to your own server."
+  },
+  {
+   "name": "Argo CD",
+   "by": "Argo Project",
+   "url": "https://argo-cd.readthedocs.io/en/stable/",
+   "code": "https://github.com/argoproj/argo-cd",
+   "licence": "Apache-2.0",
+   "note": "For Kubernetes. Git says what runs."
+  }
+ ],
+ "links": [
+  "preview-deployment",
+  "rollback",
+  "staging-environment"
+ ],
+ "colour": "#74a9f7"
+}

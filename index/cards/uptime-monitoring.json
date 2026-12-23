@@ -1,0 +1,43 @@
+{
+ "id": "uptime-monitoring",
+ "topic": "hosting",
+ "name": "Uptime monitoring",
+ "aka": [
+  "Website monitoring"
+ ],
+ "when": "now",
+ "say": "Text me when my site goes down",
+ "what": "An outside service visits your site every few minutes and alerts you when it doesn't answer. It tells you that it's down, not why. Run it somewhere other than the server it watches.",
+ "tell": "Set up an outside monitor on the home page and one page that touches the database, checking every few minutes. Alert by a channel you will actually see, after a couple of failures in a row (start with two), and alert again on recovery.",
+ "words": "is my website down ping alert offline check outage availability",
+ "image": "pictures/uptime-monitoring.svg",
+ "try": {
+  "off": "pictures/uptime-monitoring-off.svg",
+  "on": "pictures/uptime-monitoring-on.svg",
+  "see": "The server dies. On, your phone tells you. Off, you sleep through it."
+ },
+ "url": "https://en.wikipedia.org/wiki/Website_monitoring",
+ "ready": [
+  {
+   "name": "Uptime Kuma",
+   "by": "Louis Lam",
+   "url": "https://uptime.kuma.pet",
+   "code": "https://github.com/louislam/uptime-kuma",
+   "licence": "MIT",
+   "note": "Self-hosted, with alerts and status pages."
+  },
+  {
+   "name": "Upptime",
+   "by": "Anand Chowdhary",
+   "url": "https://upptime.js.org",
+   "code": "https://github.com/upptime/upptime",
+   "licence": "MIT",
+   "note": "Runs on GitHub Actions, no server."
+  }
+ ],
+ "links": [
+  "status-page",
+  "error-tracking"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "serverless-function",
+ "topic": "hosting",
+ "name": "Serverless function",
+ "aka": [
+  "Function as a Service"
+ ],
+ "when": "either",
+ "say": "Run my code without looking after a server",
+ "what": "You upload a small piece of code and the host runs it only when something asks. Good for forms, payments and keeping keys secret. Each run has a time limit, and you can't count on it remembering anything next time.",
+ "seen": "AWS Lambda is a well-known one.",
+ "tell": "Put server-side work in short serverless functions, one job each. Keep secrets in the host's settings, not in browser code. Store anything that must last in a database or file storage, and check the host's time limit before giving a function a long job.",
+ "words": "backend without server lambda cloud function faas on demand api route",
+ "image": "pictures/serverless-function.svg",
+ "url": "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html",
+ "links": [
+  "edge-function",
+  "static-hosting",
+  "cron-job"
+ ],
+ "colour": "#74a9f7"
+}

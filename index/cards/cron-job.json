@@ -1,0 +1,29 @@
+{
+ "id": "cron-job",
+ "topic": "hosting",
+ "name": "Cron job",
+ "when": "later",
+ "say": "Do this every night while I sleep",
+ "what": "A task the server runs on a timetable, such as backups or reminder emails. The timetable is five small fields for minute, hour, day, month and weekday. A failed run can easily go unnoticed unless you watch for it.",
+ "seen": "“0 3 * * *” means 3am every day.",
+ "tell": "Run repeating work as a cron job and say which time zone the timetable uses. Make the task safe to run twice, stop a new run while the last is still going, log each run, and alert if it fails or doesn't happen.",
+ "words": "every night daily repeat timer crontab schedule automatic nightly task",
+ "image": "pictures/cron-job.svg",
+ "url": "https://en.wikipedia.org/wiki/Cron",
+ "ready": [
+  {
+   "name": "Supercronic",
+   "by": "Aptible",
+   "url": "https://github.com/aptible/supercronic",
+   "code": "https://github.com/aptible/supercronic",
+   "licence": "MIT",
+   "note": "Cron made for containers."
+  }
+ ],
+ "links": [
+  "serverless-function",
+  "logging",
+  "uptime-monitoring"
+ ],
+ "colour": "#74a9f7"
+}

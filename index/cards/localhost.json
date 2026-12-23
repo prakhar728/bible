@@ -1,0 +1,35 @@
+{
+ "id": "localhost",
+ "topic": "hosting",
+ "name": "Localhost",
+ "when": "now",
+ "say": "My friend can’t open the link I sent",
+ "what": "An address that means “this same computer”. A localhost link shows the app running on your machine; on anyone else's it points at theirs. To share, put it online or open a temporary tunnel.",
+ "tell": "Explain that a localhost or 127.0.0.1 address only works on the computer running the app. For a lasting link, deploy it. For a quick demo, use a tunnel tool that gives a temporary public address, and close it afterwards, since anyone with the link can get in.",
+ "words": "127.0.0.1 only works on my computer local server port share tunnel dev",
+ "image": "pictures/localhost.svg",
+ "url": "https://en.wikipedia.org/wiki/Localhost",
+ "ready": [
+  {
+   "name": "cloudflared",
+   "by": "Cloudflare",
+   "url": "https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/",
+   "code": "https://github.com/cloudflare/cloudflared",
+   "licence": "Apache-2.0",
+   "note": "Quick test link, no account needed."
+  },
+  {
+   "name": "frp",
+   "by": "fatedier",
+   "url": "https://github.com/fatedier/frp",
+   "code": "https://github.com/fatedier/frp",
+   "licence": "Apache-2.0",
+   "note": "Your own tunnel; needs a public server."
+  }
+ ],
+ "links": [
+  "static-hosting",
+  "preview-deployment"
+ ],
+ "colour": "#74a9f7"
+}

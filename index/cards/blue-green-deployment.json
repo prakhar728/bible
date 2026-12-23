@@ -1,0 +1,32 @@
+{
+ "id": "blue-green-deployment",
+ "topic": "hosting",
+ "name": "Blue-green deployment",
+ "when": "later",
+ "say": "Update without the site going down",
+ "what": "Run two copies of your live setup. Put the new version on the idle one, test it, then send all visitors over at once, and back again if it fails. The catch: two copies to pay for, and usually one database to share.",
+ "tell": "Deploy to the idle environment, run health checks and a quick test there, then switch traffic in one step. Keep the old one running for a while so you can switch back. Make database changes work with both versions.",
+ "words": "zero downtime deploy two environments swap switch traffic no outage release",
+ "image": "pictures/blue-green-deployment.svg",
+ "try": {
+  "off": "pictures/blue-green-deployment-off.svg",
+  "on": "pictures/blue-green-deployment-on.svg",
+  "see": "One server must stop to update. With two, visitors move over when the new one is ready."
+ },
+ "url": "https://martinfowler.com/bliki/BlueGreenDeployment.html",
+ "ready": [
+  {
+   "name": "Argo Rollouts",
+   "by": "Argo Project",
+   "url": "https://argo-rollouts.readthedocs.io/en/stable/features/bluegreen/",
+   "code": "https://github.com/argoproj/argo-rollouts",
+   "licence": "Apache-2.0",
+   "note": "For Kubernetes. Has a blue-green mode."
+  }
+ ],
+ "links": [
+  "canary-release",
+  "rollback"
+ ],
+ "colour": "#74a9f7"
+}

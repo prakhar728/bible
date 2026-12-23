@@ -1,0 +1,39 @@
+{
+ "id": "kubernetes",
+ "topic": "hosting",
+ "name": "Kubernetes",
+ "aka": [
+  "K8s"
+ ],
+ "when": "later",
+ "say": "Keep lots of copies of my app running",
+ "what": "A system that runs containers across many machines: it restarts broken ones, adds more when busy and rolls out updates. Powerful and complicated; most small projects don't need it.",
+ "tell": "Use Kubernetes only if the app truly needs many containers across several machines; otherwise use a simpler host. If used, prefer a managed service, set resource requests and limits, add readiness and liveness checks, and keep all settings in version control.",
+ "words": "k8s cluster orchestration pods many containers self healing helm scale",
+ "image": "pictures/kubernetes.svg",
+ "url": "https://kubernetes.io/docs/concepts/overview/",
+ "ready": [
+  {
+   "name": "Kubernetes",
+   "by": "CNCF community",
+   "url": "https://kubernetes.io",
+   "code": "https://github.com/kubernetes/kubernetes",
+   "licence": "Apache-2.0",
+   "note": "The real thing, for clusters."
+  },
+  {
+   "name": "K3s",
+   "by": "K3s project",
+   "url": "https://k3s.io",
+   "code": "https://github.com/k3s-io/k3s",
+   "licence": "Apache-2.0",
+   "note": "Lightweight Kubernetes in one small file."
+  }
+ ],
+ "links": [
+  "container",
+  "infrastructure-as-code",
+  "canary-release"
+ ],
+ "colour": "#74a9f7"
+}

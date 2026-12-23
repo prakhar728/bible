@@ -1,0 +1,45 @@
+{
+ "id": "canary-release",
+ "topic": "hosting",
+ "name": "Canary release",
+ "aka": [
+  "Phased rollout",
+  "Incremental rollout"
+ ],
+ "when": "later",
+ "say": "Try the update on a few people first",
+ "what": "The new version goes to a small share of users first. If errors stay low you widen it; if not, only those few were hit. It needs good monitoring and enough visitors to notice trouble.",
+ "tell": "Send a small share of traffic to the new version (start with about 5%), compare its error rate and speed with the old one, then raise the share in steps. Send it back to the old version automatically if it does worse, and keep each user on one version.",
+ "words": "gradual rollout percentage staged release some users first test in production",
+ "image": "pictures/canary-release.svg",
+ "try": {
+  "off": "pictures/canary-release-off.svg",
+  "on": "pictures/canary-release-on.svg",
+  "see": "The update has a bug. Sent to everyone it hits all; sent to a few, only two."
+ },
+ "url": "https://martinfowler.com/bliki/CanaryRelease.html",
+ "ready": [
+  {
+   "name": "Flagger",
+   "by": "Flux project",
+   "url": "https://flagger.app",
+   "code": "https://github.com/fluxcd/flagger",
+   "licence": "Apache-2.0",
+   "note": "Kubernetes. Shifts traffic by the numbers."
+  },
+  {
+   "name": "Argo Rollouts",
+   "by": "Argo Project",
+   "url": "https://argoproj.github.io/rollouts/",
+   "code": "https://github.com/argoproj/argo-rollouts",
+   "licence": "Apache-2.0",
+   "note": "For Kubernetes. Step-by-step canaries."
+  }
+ ],
+ "links": [
+  "blue-green-deployment",
+  "feature-flag",
+  "error-tracking"
+ ],
+ "colour": "#74a9f7"
+}

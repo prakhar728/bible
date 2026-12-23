@@ -1,0 +1,38 @@
+{
+ "id": "logging",
+ "topic": "hosting",
+ "name": "Logging",
+ "aka": [
+  "Logs"
+ ],
+ "when": "now",
+ "say": "What happened at 2am last night?",
+ "what": "The app writes down what it does, line by line with the time, so you can read back after something goes wrong. Too much is noise, and secrets written there can leak.",
+ "tell": "Log important events and every error with the time, a level and a request ID, preferably as structured data such as JSON. Write to standard output and let the host collect it. Never log passwords, tokens or card numbers, and set how long logs are kept.",
+ "words": "logs server history console output debug record what happened trace",
+ "image": "pictures/logging.svg",
+ "url": "https://12factor.net/logs",
+ "ready": [
+  {
+   "name": "Pino",
+   "by": "Pino team",
+   "url": "https://getpino.io",
+   "code": "https://github.com/pinojs/pino",
+   "licence": "MIT",
+   "note": "Fast JSON logger for Node.js."
+  },
+  {
+   "name": "Grafana Loki",
+   "by": "Grafana Labs",
+   "url": "https://grafana.com/oss/loki/",
+   "code": "https://github.com/grafana/loki",
+   "licence": "AGPL-3.0",
+   "note": "Collects and searches logs. AGPL."
+  }
+ ],
+ "links": [
+  "error-tracking",
+  "cron-job"
+ ],
+ "colour": "#74a9f7"
+}
