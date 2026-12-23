@@ -1,0 +1,36 @@
+{
+ "id": "bank-reconciliation",
+ "topic": "money",
+ "name": "Bank reconciliation",
+ "aka": [
+  "Reconciliation"
+ ],
+ "when": "later",
+ "say": "Does my record match the bank?",
+ "what": "You tick your records off against the bank statement, line by line, until the balances agree. Whatever is left over is missing, doubled or wrong. Skip months and it gets painful.",
+ "tell": "Show your entries beside the statement lines, match on amount and nearby date, let the user confirm, and list what has no partner. Finish only when the cleared balance equals the statement balance, then lock those lines.",
+ "words": "match statement tally check balance missing payment cleared tick off",
+ "image": "pictures/bank-reconciliation.svg",
+ "try": {
+  "off": "pictures/bank-reconciliation-off.svg",
+  "on": "pictures/bank-reconciliation-on.svg",
+  "see": "Same two lists. On, pairs are matched and the odd one stands out."
+ },
+ "url": "https://actualbudget.org/docs/accounts/reconciliation/",
+ "ready": [
+  {
+   "name": "Actual Budget",
+   "by": "Actual Budget community",
+   "url": "https://actualbudget.org",
+   "code": "https://github.com/actualbudget/actual",
+   "licence": "MIT",
+   "note": "Has a reconcile tool for each account."
+  }
+ ],
+ "links": [
+  "bank-feed",
+  "ledger",
+  "double-entry-bookkeeping"
+ ],
+ "colour": "#78cc8f"
+}

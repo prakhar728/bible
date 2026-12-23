@@ -1,0 +1,35 @@
+{
+ "id": "multi-currency",
+ "topic": "money",
+ "name": "Multi-currency",
+ "aka": [
+  "Currency conversion"
+ ],
+ "when": "later",
+ "say": "I paid in euros but I count in dollars",
+ "what": "Keeps each amount in the currency it was paid in and converts it to your main one for totals. Rates change daily, and banks and cards often use a different rate from the published one.",
+ "tell": "Store the original amount and currency, plus the exchange rate, its date and source, and the converted amount. Don't recalculate past records with today's rate. Let users type the rate their bank really used. Never add different currencies together.",
+ "words": "exchange rate foreign money convert fx travel abroad currency conversion base",
+ "image": "pictures/multi-currency.svg",
+ "try": {
+  "off": "pictures/multi-currency-off.svg",
+  "on": "pictures/multi-currency-on.svg",
+  "see": "Same two receipts. Off, euros and dollars are added as if equal."
+ },
+ "url": "https://en.wikipedia.org/wiki/Exchange_rate",
+ "ready": [
+  {
+   "name": "Frankfurter",
+   "by": "Hakan Ensari",
+   "url": "https://frankfurter.dev",
+   "code": "https://github.com/lineofflight/frankfurter",
+   "licence": "MIT",
+   "note": "Free daily rates API, or host it."
+  }
+ ],
+ "links": [
+  "minor-units",
+  "expense-splitting"
+ ],
+ "colour": "#78cc8f"
+}

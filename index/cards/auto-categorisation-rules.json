@@ -1,0 +1,43 @@
+{
+ "id": "auto-categorisation-rules",
+ "topic": "money",
+ "name": "Auto-categorisation rules",
+ "aka": [
+  "Transaction rules"
+ ],
+ "when": "later",
+ "say": "Stop making me sort the same shop twice",
+ "what": "Rules such as “if the shop name contains Metro Cafe, file it under Food”, run on each new payment. A rule that is too broad files things wrongly without anyone noticing.",
+ "tell": "Let users make rules: when the payee or description matches, set the category. Offer to create one after the user sorts a payee by hand. Run rules in a visible order on import, never overwrite a manual choice, and show which rule applied.",
+ "words": "auto sort tag payee merchant matching automatic labelling bank lines",
+ "image": "pictures/auto-categorisation-rules.svg",
+ "try": {
+  "off": "pictures/auto-categorisation-rules-off.svg",
+  "on": "pictures/auto-categorisation-rules-on.svg",
+  "see": "The same three bank lines. On, one rule files them all."
+ },
+ "url": "https://actualbudget.org/docs/budgeting/rules/",
+ "ready": [
+  {
+   "name": "Actual Budget",
+   "by": "Actual Budget community",
+   "url": "https://actualbudget.org",
+   "code": "https://github.com/actualbudget/actual",
+   "licence": "MIT",
+   "note": "Learns rules from how you sort."
+  },
+  {
+   "name": "Firefly III",
+   "by": "James Cole",
+   "url": "https://github.com/firefly-iii/firefly-iii",
+   "code": "https://github.com/firefly-iii/firefly-iii",
+   "licence": "AGPL-3.0",
+   "note": "Self-hosted, you write rules. AGPL."
+  }
+ ],
+ "links": [
+  "expense-categories",
+  "bank-feed"
+ ],
+ "colour": "#78cc8f"
+}

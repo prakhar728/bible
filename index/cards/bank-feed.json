@@ -1,0 +1,32 @@
+{
+ "id": "bank-feed",
+ "topic": "money",
+ "name": "Bank feed",
+ "aka": [
+  "Bank sync",
+  "Open banking"
+ ],
+ "when": "later",
+ "say": "Pull my bank payments in by itself",
+ "what": "New payments flow from the bank into your app, with the account holder's permission, so nobody types them. It needs a supported bank, usually a paid or approved provider, and reconnecting now and then.",
+ "tell": "Use an open banking or data provider that covers the user's country; never ask for or store bank passwords yourself. Import read-only, skip lines already seen (by bank ID, or date, amount and text if there is none), handle expired consent with a reconnect prompt, and offer file import as a fallback.",
+ "words": "open banking sync import transactions automatically connect account plaid statement",
+ "image": "pictures/bank-feed.svg",
+ "url": "https://en.wikipedia.org/wiki/Open_banking",
+ "ready": [
+  {
+   "name": "Actual Budget",
+   "by": "Actual Budget community",
+   "url": "https://actualbudget.org",
+   "code": "https://github.com/actualbudget/actual",
+   "licence": "MIT",
+   "note": "Optional sync; bring your own provider key."
+  }
+ ],
+ "links": [
+  "bank-reconciliation",
+  "auto-categorisation-rules",
+  "csv-import"
+ ],
+ "colour": "#78cc8f"
+}

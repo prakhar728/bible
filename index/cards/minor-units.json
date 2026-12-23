@@ -1,0 +1,36 @@
+{
+ "id": "minor-units",
+ "topic": "money",
+ "name": "Minor units",
+ "aka": [
+  "Smallest currency unit"
+ ],
+ "when": "now",
+ "say": "Why is my total off by one cent?",
+ "what": "Store money as whole numbers of the smallest unit, such as 1999 cents, not 19.99. Ordinary computer decimals (floating point) can’t hold most such amounts exactly. Not every currency has 2 decimals: the yen has none, the Bahraini dinar 3.",
+ "tell": "Store money as an integer in the currency’s minor unit plus its ISO 4217 code, taking the number of decimals from the currency, not a fixed 100. Never use floating point for money. Pick one rounding rule and share out leftovers. Payment providers can differ from ISO: check theirs.",
+ "words": "cents paise pence integer money rounding error float decimals penny wrong total",
+ "image": "pictures/minor-units.svg",
+ "try": {
+  "off": "pictures/minor-units-off.svg",
+  "on": "pictures/minor-units-on.svg",
+  "see": "Ten 10-cent payments. Off, they add up to just under 1.00."
+ },
+ "url": "https://en.wikipedia.org/wiki/ISO_4217",
+ "ready": [
+  {
+   "name": "Dinero.js",
+   "by": "Sarah Dayan",
+   "url": "https://github.com/dinerojs/dinero.js",
+   "code": "https://github.com/dinerojs/dinero.js",
+   "licence": "MIT",
+   "note": "JavaScript money maths in minor units."
+  }
+ ],
+ "links": [
+  "multi-currency",
+  "decimal",
+  "expense-splitting"
+ ],
+ "colour": "#78cc8f"
+}
