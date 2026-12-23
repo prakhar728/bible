@@ -1,0 +1,45 @@
+{
+ "id": "adaptive-streaming",
+ "topic": "video",
+ "name": "Adaptive streaming (HLS)",
+ "when": "later",
+ "say": "Stop my video buffering on slow wifi",
+ "what": "The video is cut into short chunks in several qualities, and the player picks one to suit the connection. Slow links get a blurrier picture instead of a long wait. Every quality costs processing and storage.",
+ "tell": "Serve longer videos as HLS with several quality levels and let the player switch by bandwidth. Apple’s guidance: segments of about 6 seconds with a keyframe every 2 seconds. Safari and recent Chrome play HLS themselves; for other browsers use a player library (hls.js or Shaka Player).",
+ "words": "buffering quality auto m3u8 bitrate dash stream slow internet netflix",
+ "image": "pictures/adaptive-streaming.svg",
+ "url": "https://en.wikipedia.org/wiki/HTTP_Live_Streaming",
+ "aka": [
+  "Adaptive bitrate streaming",
+  "HTTP Live Streaming"
+ ],
+ "try": {
+  "off": "pictures/adaptive-streaming-off.svg",
+  "on": "pictures/adaptive-streaming-on.svg",
+  "see": "The signal drops. Off, the video stops. On, it turns blocky but keeps going."
+ },
+ "links": [
+  "transcoding",
+  "video-player",
+  "video-keyframe"
+ ],
+ "ready": [
+  {
+   "name": "hls.js",
+   "by": "video-dev",
+   "url": "https://hlsjs.video-dev.org/demo/",
+   "code": "https://github.com/video-dev/hls.js",
+   "licence": "Apache-2.0",
+   "note": "Plays HLS in browsers. Use stable releases."
+  },
+  {
+   "name": "Shaka Player",
+   "by": "Google and others",
+   "url": "https://shaka-project.github.io/shaka-player/",
+   "code": "https://github.com/shaka-project/shaka-player",
+   "licence": "Apache-2.0",
+   "note": "JavaScript. Plays HLS and DASH."
+  }
+ ],
+ "colour": "#f98b74"
+}

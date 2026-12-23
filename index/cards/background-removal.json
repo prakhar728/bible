@@ -1,0 +1,28 @@
+{
+ "id": "background-removal",
+ "topic": "video",
+ "name": "Background removal",
+ "when": "either",
+ "say": "Cut the person out of the photo",
+ "what": "A model finds the subject and makes everything else see-through. Hair, glass and busy edges often come out ragged, so people need a way to fix them.",
+ "tell": "Run a segmentation model, return a PNG or WebP with transparency, and show before and after with a brush to erase or restore. Check the licence of the model itself, which can differ from the tool’s.",
+ "words": "remove bg cutout transparent person subject segmentation erase magic",
+ "image": "pictures/background-removal.svg",
+ "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/image_segmenter",
+ "links": [
+  "alpha-channel",
+  "chroma-key",
+  "image-upscaling"
+ ],
+ "ready": [
+  {
+   "name": "rembg",
+   "by": "Daniel Gatis",
+   "url": "https://github.com/danielgatis/rembg",
+   "code": "https://github.com/danielgatis/rembg",
+   "licence": "MIT",
+   "note": "Python. Default model: paid for business."
+  }
+ ],
+ "colour": "#f98b74"
+}

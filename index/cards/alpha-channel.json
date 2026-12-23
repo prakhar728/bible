@@ -1,0 +1,26 @@
+{
+ "id": "alpha-channel",
+ "topic": "video",
+ "name": "Alpha channel",
+ "when": "either",
+ "say": "Keep the background see-through",
+ "what": "An extra value on every pixel saying how see-through it is. PNG, WebP and AVIF can keep it; JPEG cannot, so see-through areas turn solid.",
+ "tell": "Keep transparency through the whole pipeline: never convert such images to JPEG. For video, WebM with alpha does not work in Safari, so supply HEVC with alpha there. Preview on a checkerboard, light and dark.",
+ "words": "transparency transparent background png white box see through opacity rgba",
+ "image": "pictures/alpha-channel.svg",
+ "url": "https://en.wikipedia.org/wiki/Alpha_compositing",
+ "aka": [
+  "Transparency"
+ ],
+ "try": {
+  "off": "pictures/alpha-channel-off.svg",
+  "on": "pictures/alpha-channel-on.svg",
+  "see": "On, the white box is gone and you can see the scene around the star."
+ },
+ "links": [
+  "background-removal",
+  "svg",
+  "chroma-key"
+ ],
+ "colour": "#f98b74"
+}

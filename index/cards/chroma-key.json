@@ -1,0 +1,37 @@
+{
+ "id": "chroma-key",
+ "topic": "video",
+ "name": "Chroma key (green screen)",
+ "when": "either",
+ "say": "Swap the green wall behind me for a beach",
+ "what": "Makes one colour see-through so another picture shows behind. It needs a plain, evenly lit backdrop, and anything you wear in that colour vanishes too.",
+ "tell": "Let the user pick the key colour from the video, with sliders for similarity and edge smoothing, and reduce green spill around hair. Preview live. For rooms without a backdrop, use person segmentation instead.",
+ "words": "green screen virtual background replace backdrop blue screen keying compositing",
+ "image": "pictures/chroma-key.svg",
+ "url": "https://en.wikipedia.org/wiki/Chroma_key",
+ "aka": [
+  "Green screen",
+  "Colour keying"
+ ],
+ "try": {
+  "off": "pictures/chroma-key-off.svg",
+  "on": "pictures/chroma-key-on.svg",
+  "see": "Same person, same pose. On, the green wall is swapped for a beach."
+ },
+ "links": [
+  "background-removal",
+  "alpha-channel",
+  "colour-grading"
+ ],
+ "ready": [
+  {
+   "name": "OBS Studio",
+   "by": "OBS Project",
+   "url": "https://obsproject.com/kb/chroma-key-filter",
+   "code": "https://github.com/obsproject/obs-studio",
+   "licence": "GPL-2.0",
+   "note": "GPL desktop app. Keys live camera video."
+  }
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "transcoding",
+ "topic": "video",
+ "name": "Video transcoding",
+ "when": "later",
+ "say": "Make any uploaded video play everywhere",
+ "what": "Converting a video into other formats and sizes. Phones upload big files that some browsers can’t play. It is slow, costs computing power, and each lossy conversion loses a little quality.",
+ "tell": "After upload, convert in a background job: H.264 video in MP4 as the safe default, plus smaller sizes such as 720p and 480p. Show “processing” until done, keep the original, and always convert from it rather than from an earlier copy. Uploads are untrusted: keep the converter updated and limit its time and memory.",
+ "words": "convert encode mov mp4 format compress upload codec h264",
+ "image": "pictures/transcoding.svg",
+ "url": "https://en.wikipedia.org/wiki/Transcoding",
+ "aka": [
+  "Encoding"
+ ],
+ "links": [
+  "adaptive-streaming",
+  "gif-vs-video",
+  "video-keyframe"
+ ],
+ "ready": [
+  {
+   "name": "FFmpeg",
+   "by": "FFmpeg team",
+   "url": "https://ffmpeg.org",
+   "code": "https://github.com/FFmpeg/FFmpeg",
+   "licence": "LGPL-2.1",
+   "note": "Command line. LGPL; optional parts are GPL."
+  },
+  {
+   "name": "HandBrake",
+   "by": "HandBrake team",
+   "url": "https://handbrake.fr",
+   "code": "https://github.com/HandBrake/HandBrake",
+   "licence": "GPL-2.0",
+   "note": "GPL desktop app. Converts videos by hand."
+  }
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "focal-point",
+ "topic": "video",
+ "name": "Cropping and focal point",
+ "when": "now",
+ "say": "Stop my photo cropping their head off",
+ "what": "Marking the important spot in a picture so every crop, wide or square, keeps it in view. Automatic guesses are often right but not always, so allow a manual override.",
+ "tell": "Store a focal point per image as x and y percentages and use it in CSS (object-fit: cover; object-position: x% y%) and in server crops. Default to the centre or an automatic guess, and let the user click to move it.",
+ "words": "smart crop head cut off object-position center thumbnail face framing",
+ "image": "pictures/focal-point.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-position",
+ "aka": [
+  "Smart cropping"
+ ],
+ "try": {
+  "off": "pictures/focal-point-off.svg",
+  "on": "pictures/focal-point-on.svg",
+  "see": "The square crop moves to the marked face, so the head stays in."
+ },
+ "links": [
+  "aspect-ratio",
+  "ken-burns",
+  "face-blur"
+ ],
+ "ready": [
+  {
+   "name": "sharp",
+   "by": "Lovell Fuller",
+   "url": "https://sharp.pixelplumbing.com/api-resize/",
+   "code": "https://github.com/lovell/sharp",
+   "licence": "Apache-2.0",
+   "note": "Node.js. Has automatic crop strategies."
+  }
+ ],
+ "colour": "#f98b74"
+}

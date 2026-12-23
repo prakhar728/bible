@@ -1,0 +1,22 @@
+{
+ "id": "video-keyframe",
+ "topic": "video",
+ "name": "Keyframe (I-frame)",
+ "when": "later",
+ "say": "Why does my cut jump to the wrong spot?",
+ "what": "Video stores a full picture only now and then; the frames between mostly record changes. Cutting without re-encoding can only start cleanly at a full one, so a cut may land early.",
+ "tell": "For exact cuts, re-encode the clip; for instant lossless cuts, snap the start to the previous keyframe and show that in the interface. When encoding for streaming, start with a keyframe every 2 seconds (Apple’s HLS guidance).",
+ "words": "i-frame gop seek inaccurate cut off early compression full picture",
+ "image": "pictures/video-keyframe.svg",
+ "url": "https://en.wikipedia.org/wiki/Video_compression_picture_types",
+ "aka": [
+  "I-frame",
+  "Intra-coded frame"
+ ],
+ "links": [
+  "video-trimming",
+  "adaptive-streaming",
+  "transcoding"
+ ],
+ "colour": "#f98b74"
+}
