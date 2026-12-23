@@ -1,0 +1,42 @@
+{
+ "id": "environment-variables",
+ "topic": "apis",
+ "name": "Environment variables",
+ "when": "now",
+ "say": "Keep my passwords out of the code",
+ "what": "Settings and secrets given to the app from outside the code, so each computer or server has its own. A .env file is a common way, but one committed by mistake leaks everything in it.",
+ "tell": "Read secrets and per-environment settings from environment variables. Keep a .env file for local work, add it to .gitignore, and commit a .env.example with names only. Fail at start if one is missing. Anything bundled into browser code is public, whatever its name.",
+ "words": "env vars dotenv .env secrets config settings gitignore hide",
+ "image": "pictures/environment-variables.svg",
+ "url": "https://12factor.net/config",
+ "links": [
+  "api-key"
+ ],
+ "aka": [
+  "Env vars"
+ ],
+ "ready": [
+  {
+   "name": "dotenv",
+   "by": "motdotla",
+   "url": "https://github.com/motdotla/dotenv",
+   "code": "https://github.com/motdotla/dotenv",
+   "licence": "BSD-2-Clause",
+   "note": "Node.js. Loads a .env file."
+  },
+  {
+   "name": "dotenvx",
+   "by": "dotenvx",
+   "url": "https://dotenvx.com/",
+   "code": "https://github.com/dotenvx/dotenvx",
+   "licence": "BSD-3-Clause",
+   "note": "Any language. Can encrypt the .env file."
+  }
+ ],
+ "try": {
+  "off": "pictures/environment-variables-off.svg",
+  "on": "pictures/environment-variables-on.svg",
+  "see": "Off, the key sits in the code and travels with it. On, only its name does."
+ },
+ "colour": "#f5a25d"
+}

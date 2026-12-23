@@ -1,0 +1,33 @@
+{
+ "id": "webhook",
+ "topic": "apis",
+ "name": "Webhook",
+ "when": "now",
+ "say": "Tell my app the moment something happens",
+ "what": "Another service sends a request to your web address when an event happens, such as a payment. You don't have to keep asking. Messages can be repeated, late or out of order.",
+ "tell": "Receive webhooks on a POST endpoint: check the signature, save the event, answer with a 2xx status at once and do slow work afterwards. Store event IDs and skip ones already handled, since the same event can arrive twice. To send your own, sign each one and retry failures.",
+ "words": "callback notify event push payment alert listener incoming hook",
+ "image": "pictures/webhook.svg",
+ "url": "https://docs.github.com/en/webhooks/about-webhooks",
+ "links": [
+  "webhook-signature",
+  "polling",
+  "idem"
+ ],
+ "ready": [
+  {
+   "name": "Svix",
+   "by": "Svix",
+   "url": "https://www.svix.com/",
+   "code": "https://github.com/svix/svix-webhooks",
+   "licence": "MIT",
+   "note": "For sending webhooks to your own users."
+  }
+ ],
+ "try": {
+  "off": "pictures/webhook-off.svg",
+  "on": "pictures/webhook-on.svg",
+  "see": "An order is paid. Off, your app sits waiting. On, the shop tells it at once."
+ },
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "pagination",
+ "topic": "apis",
+ "name": "Pagination",
+ "when": "now",
+ "say": "Don't load all 10,000 at once",
+ "what": "Send a long list in small pages, with a way to ask for the next one. Pages stay quick. Numbered pages can skip or repeat items when the list changes while someone reads.",
+ "tell": "Paginate every list endpoint: give a sensible default page size and a maximum (start with about 20 to 50 and 100), use a stable sort order, and return how to get the next page. Prefer a cursor over page numbers for lists that change often.",
+ "words": "pages next previous limit offset cursor long list chunks per page slow",
+ "image": "pictures/pagination.svg",
+ "url": "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api",
+ "links": [
+  "rest-api",
+  "batch-endpoint"
+ ],
+ "seen": "GitHub's API gives 30 issues at a time by default.",
+ "try": {
+  "off": "pictures/pagination-off.svg",
+  "on": "pictures/pagination-on.svg",
+  "see": "The same list. Off, everything loads at once. On, one page and buttons for more."
+ },
+ "colour": "#f5a25d"
+}

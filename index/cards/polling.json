@@ -1,0 +1,28 @@
+{
+ "id": "polling",
+ "topic": "apis",
+ "name": "Polling",
+ "when": "either",
+ "say": "Keep asking: is it done yet?",
+ "what": "Your app asks the server again every few seconds until there is news. Simple and works nearly everywhere, but most asks get nothing and news arrives a little late.",
+ "tell": "Poll for status at a fixed interval (start with about 10 seconds; shorter only while someone is watching a short job). Stop when done, pause in hidden tabs, back off after errors, and give up after a limit. For constant updates use WebSockets or server-sent events.",
+ "words": "check again refresh repeat interval status waiting setinterval",
+ "image": "pictures/polling.svg",
+ "url": "https://javascript.info/long-polling#regular-polling",
+ "links": [
+  "webhook",
+  "ws",
+  "retry-with-backoff"
+ ],
+ "ready": [
+  {
+   "name": "TanStack Query",
+   "by": "TanStack",
+   "url": "https://tanstack.com/query/latest/docs/framework/react/guides/polling",
+   "code": "https://github.com/TanStack/query",
+   "licence": "MIT",
+   "note": "React and more. One setting turns it on."
+  }
+ ],
+ "colour": "#f5a25d"
+}

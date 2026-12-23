@@ -1,0 +1,36 @@
+{
+ "id": "csv-import",
+ "topic": "apis",
+ "name": "CSV import",
+ "when": "later",
+ "say": "Let people bring in their spreadsheet",
+ "what": "People upload a CSV file, a plain table of comma-separated text, and your app turns its rows into records. Real files arrive with odd column names, encodings, separators and missing values.",
+ "tell": "Build CSV import with a proper parser, never by splitting on commas. Let people match their columns to your fields, preview rows, and show errors by row number before saving. Set a size limit and process big files in the background.",
+ "words": "excel spreadsheet upload bulk add migrate rows columns mapping parse",
+ "image": "pictures/csv-import.svg",
+ "url": "https://www.papaparse.com/docs",
+ "links": [
+  "csv-export",
+  "file-upload",
+  "job-queue"
+ ],
+ "ready": [
+  {
+   "name": "Papa Parse",
+   "by": "Matt Holt",
+   "url": "https://www.papaparse.com/",
+   "code": "https://github.com/mholt/PapaParse",
+   "licence": "MIT",
+   "note": "Browser JavaScript. Reads and writes CSV."
+  },
+  {
+   "name": "React Spreadsheet Import",
+   "by": "Ugnis",
+   "url": "https://ugnissoftware.github.io/react-spreadsheet-import/iframe.html?id=react-spreadsheet-import--basic&args=&viewMode=story",
+   "code": "https://github.com/UgnisSoftware/react-spreadsheet-import",
+   "licence": "MIT",
+   "note": "React, Chakra UI 2. No release since 2024."
+  }
+ ],
+ "colour": "#f5a25d"
+}

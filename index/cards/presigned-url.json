@@ -1,0 +1,36 @@
+{
+ "id": "presigned-url",
+ "topic": "apis",
+ "name": "Presigned URL",
+ "when": "later",
+ "say": "Upload straight to storage, safely",
+ "what": "A temporary link your server makes that lets someone upload or download one file directly to storage, without your storage password. Anyone holding the link can use it until it expires.",
+ "tell": "Upload directly to object storage with presigned URLs: the server checks the user, then signs a URL for one object key and method with a short expiry (start with about 5 minutes). Choose the key on the server and check the file after it lands.",
+ "words": "signed url s3 direct upload temporary link expiring bucket download",
+ "image": "pictures/presigned-url.svg",
+ "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html",
+ "links": [
+  "file-upload",
+  "api-key"
+ ],
+ "aka": [
+  "Signed URL"
+ ],
+ "seen": "Amazon S3 links can last at most 7 days.",
+ "ready": [
+  {
+   "name": "Uppy",
+   "by": "Transloadit",
+   "url": "https://uppy.io/docs/aws-s3/",
+   "code": "https://github.com/transloadit/uppy",
+   "licence": "MIT",
+   "note": "Sends files from the browser to S3 storage."
+  }
+ ],
+ "try": {
+  "off": "pictures/presigned-url-off.svg",
+  "on": "pictures/presigned-url-on.svg",
+  "see": "Off, the file goes through your server. On, a short-lived link sends it straight."
+ },
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "retry-with-backoff",
+ "topic": "apis",
+ "name": "Exponential backoff",
+ "when": "now",
+ "say": "If it fails, try again, but wait longer",
+ "what": "After a failed call, wait, try again, and roughly double the wait each time, with a little randomness. It gives a struggling service room. Retrying something like a payment can do it twice.",
+ "tell": "Retry only temporary failures (timeouts, 429, 5xx), and only calls that are safe to repeat or carry an idempotency key. Start with about 1 second, double each time, add random jitter, cap the wait and stop after a few tries. Obey a Retry-After header.",
+ "words": "retry again failed flaky jitter wait longer reconnect error transient",
+ "image": "pictures/retry-with-backoff.svg",
+ "url": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter",
+ "links": [
+  "request-timeout",
+  "idem",
+  "status-codes"
+ ],
+ "aka": [
+  "Retry with backoff"
+ ],
+ "seen": "Stripe retries webhooks this way for up to three days.",
+ "ready": [
+  {
+   "name": "Tenacity",
+   "by": "Julien Danjou",
+   "url": "https://tenacity.readthedocs.io/en/latest/",
+   "code": "https://github.com/jd/tenacity",
+   "licence": "Apache-2.0",
+   "note": "Python. Add retries to any function."
+  },
+  {
+   "name": "p-retry",
+   "by": "Sindre Sorhus",
+   "url": "https://github.com/sindresorhus/p-retry",
+   "code": "https://github.com/sindresorhus/p-retry",
+   "licence": "MIT",
+   "note": "JavaScript. Wraps any async function."
+  }
+ ],
+ "try": {
+  "off": "pictures/retry-with-backoff-off.svg",
+  "on": "pictures/retry-with-backoff-on.svg",
+  "see": "Off, it hammers a busy server and keeps failing. On, longer gaps let it recover."
+ },
+ "colour": "#f5a25d"
+}

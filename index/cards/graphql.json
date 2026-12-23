@@ -1,0 +1,27 @@
+{
+ "id": "graphql",
+ "topic": "apis",
+ "name": "GraphQL",
+ "when": "either",
+ "say": "Let me ask for just the bits I need",
+ "what": "A way to build an API where the caller lists the exact fields it wants and gets only those, often from one address. The catch: more setup, and one greedy query can make your server work very hard.",
+ "tell": "Offer a GraphQL API with a typed schema and resolvers. Check permissions on every field that needs it, not just at the front door. Limit query depth or cost, and load related records in batches so a list doesn't cause one database call per item.",
+ "words": "graph ql query language schema fields overfetching apollo single endpoint",
+ "image": "pictures/graphql.svg",
+ "url": "https://graphql.org/learn/",
+ "links": [
+  "rest-api",
+  "openapi"
+ ],
+ "ready": [
+  {
+   "name": "GraphQL Yoga",
+   "by": "The Guild",
+   "url": "https://the-guild.dev/graphql/yoga-server",
+   "code": "https://github.com/graphql-hive/graphql-yoga",
+   "licence": "MIT",
+   "note": "JavaScript GraphQL server, quick to set up."
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "resumable-upload",
+ "topic": "apis",
+ "name": "Resumable upload",
+ "when": "later",
+ "say": "If the upload drops, don't start over",
+ "what": "The file goes up in a way that remembers how much arrived, so after a lost signal it carries on from there. It needs support on both the app and the server.",
+ "tell": "For large files or phone users, use resumable uploads (the open tus protocol, or your storage's multipart upload): keep the upload ID, ask how much has arrived after a failure, continue from there, and clean up unfinished uploads.",
+ "words": "tus chunked multipart big video pause continue lost connection large file",
+ "image": "pictures/resumable-upload.svg",
+ "url": "https://tus.io/",
+ "links": [
+  "file-upload",
+  "retry-with-backoff"
+ ],
+ "ready": [
+  {
+   "name": "tus-js-client",
+   "by": "tus",
+   "url": "https://tus.io/demo",
+   "code": "https://github.com/tus/tus-js-client",
+   "licence": "MIT",
+   "note": "JavaScript. Needs a tus server."
+  },
+  {
+   "name": "tusd",
+   "by": "tus",
+   "url": "https://github.com/tus/tusd",
+   "code": "https://github.com/tus/tusd",
+   "licence": "MIT",
+   "note": "The matching server, ready to run."
+  }
+ ],
+ "try": {
+  "off": "pictures/resumable-upload-off.svg",
+  "on": "pictures/resumable-upload-on.svg",
+  "see": "The signal drops at 70%. Off, it starts from zero. On, it carries on."
+ },
+ "colour": "#f5a25d"
+}

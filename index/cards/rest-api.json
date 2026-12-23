@@ -1,0 +1,31 @@
+{
+ "id": "rest-api",
+ "topic": "apis",
+ "name": "REST API",
+ "when": "either",
+ "say": "Let other programs ask my app for things",
+ "what": "A set of web addresses other programs call to read or change your data, usually answering in JSON. Each address is a thing, such as /dogs. Many APIs called REST don't follow every rule of the style.",
+ "tell": "Expose a REST-style HTTP API: a plural noun path per resource (/dogs, /dogs/7), GET to read, POST to create, PATCH or PUT to change, DELETE to remove, JSON in and out, and fitting status codes. Check who is calling on every request. PostgREST: one item is /dogs?id=eq.7, and database roles control access.",
+ "words": "endpoint http routes web service backend get post crud restful interface",
+ "image": "pictures/rest-api.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Glossary/REST",
+ "links": [
+  "json",
+  "status-codes",
+  "openapi"
+ ],
+ "aka": [
+  "RESTful API"
+ ],
+ "ready": [
+  {
+   "name": "PostgREST",
+   "by": "PostgREST team",
+   "url": "https://docs.postgrest.org/en/stable/",
+   "code": "https://github.com/PostgREST/postgrest",
+   "licence": "MIT",
+   "note": "Turns a PostgreSQL database into an API."
+  }
+ ],
+ "colour": "#f5a25d"
+}

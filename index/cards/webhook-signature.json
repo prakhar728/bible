@@ -1,0 +1,36 @@
+{
+ "id": "webhook-signature",
+ "topic": "apis",
+ "name": "Webhook signature check",
+ "when": "now",
+ "say": "Make sure that message is really from them",
+ "what": "The sender stamps each webhook using a secret only you two know, and your app checks the stamp. Without it, anyone who finds the address can send a fake “payment received”.",
+ "tell": "Verify every incoming webhook before acting on it: compute an HMAC (usually SHA-256) of the raw request body with the shared secret, compare it in constant time, and reject mismatches. Use the sender's library if there is one, and reject old timestamps where the sender provides them.",
+ "words": "hmac verify fake forged spoof secret authentic stamp sha256 tamper",
+ "image": "pictures/webhook-signature.svg",
+ "url": "https://docs.github.com/en/webhooks/using-webhooks/validating-webhook-deliveries",
+ "links": [
+  "webhook",
+  "api-key"
+ ],
+ "aka": [
+  "Webhook verification"
+ ],
+ "seen": "Stripe's libraries allow a signature to be 5 minutes old.",
+ "ready": [
+  {
+   "name": "Standard Webhooks",
+   "by": "Standard Webhooks group",
+   "url": "https://www.standardwebhooks.com/",
+   "code": "https://github.com/standard-webhooks/standard-webhooks",
+   "licence": "Apache-2.0",
+   "note": "Signing rules and code for many languages."
+  }
+ ],
+ "try": {
+  "off": "pictures/webhook-signature-off.svg",
+  "on": "pictures/webhook-signature-on.svg",
+  "see": "A stranger sends a fake “paid”. Off, it is accepted. On, only the stamped one is."
+ },
+ "colour": "#f5a25d"
+}

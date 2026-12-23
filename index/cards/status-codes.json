@@ -1,0 +1,20 @@
+{
+ "id": "status-codes",
+ "topic": "apis",
+ "name": "HTTP status codes",
+ "when": "now",
+ "say": "What does error 404 actually mean?",
+ "what": "A three-digit number on every web reply saying how it went: 200s worked, 400s mean the request was wrong, 500s mean the server failed. 404 means nothing was found at that address.",
+ "tell": "Return honest status codes: 200 OK, 201 created, 400 bad input, 401 not signed in, 403 not allowed, 404 not found, 429 too many requests, 500 your fault. Never send 200 with an error inside, and include a short readable message in the body.",
+ "words": "404 500 403 401 429 error number response not found server error",
+ "image": "pictures/status-codes.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status",
+ "links": [
+  "rest-api",
+  "retry-with-backoff"
+ ],
+ "aka": [
+  "Response status codes"
+ ],
+ "colour": "#f5a25d"
+}

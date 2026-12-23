@@ -1,0 +1,35 @@
+{
+ "id": "cors",
+ "topic": "apis",
+ "name": "CORS",
+ "when": "now",
+ "say": "Why is the browser blocking my request?",
+ "what": "Browsers stop a page from reading replies from another site unless that site's server says it may. The fix belongs on the server. It doesn't protect the server from other programs.",
+ "tell": "Fix CORS on the server that is being called: send Access-Control-Allow-Origin naming the exact sites you trust, allow only the methods and headers needed, and answer the OPTIONS preflight. Don't use * with cookies or other credentials.",
+ "words": "cross origin blocked browser error access-control-allow-origin preflight",
+ "image": "pictures/cors.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS",
+ "links": [
+  "rest-api",
+  "status-codes"
+ ],
+ "aka": [
+  "Cross-Origin Resource Sharing"
+ ],
+ "ready": [
+  {
+   "name": "cors",
+   "by": "Express team",
+   "url": "https://github.com/expressjs/cors",
+   "code": "https://github.com/expressjs/cors",
+   "licence": "MIT",
+   "note": "Sets the headers for Express and Connect."
+  }
+ ],
+ "try": {
+  "off": "pictures/cors-off.svg",
+  "on": "pictures/cors-on.svg",
+  "see": "Off, the browser holds the reply back. On, api.com says myshop.com may read it."
+ },
+ "colour": "#f5a25d"
+}

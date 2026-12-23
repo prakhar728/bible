@@ -1,0 +1,27 @@
+{
+ "id": "csv-export",
+ "topic": "apis",
+ "name": "CSV export",
+ "when": "later",
+ "say": "Let me download it into Excel",
+ "what": "A button that saves your data as a CSV file that spreadsheet apps open. It carries plain values only, no formatting. Text starting with = can run as a formula when opened.",
+ "tell": "Export CSV with a proper library: quote fields holding commas, quotes or line breaks. Neutralise cells starting with =, +, -, @, tab or return to stop formula injection. Include a header row and check accented text opens correctly in Excel.",
+ "words": "download spreadsheet excel save data report table file",
+ "image": "pictures/csv-export.svg",
+ "url": "https://www.rfc-editor.org/info/rfc4180/",
+ "links": [
+  "csv-import",
+  "json"
+ ],
+ "ready": [
+  {
+   "name": "Papa Parse",
+   "by": "Matt Holt",
+   "url": "https://www.papaparse.com/",
+   "code": "https://github.com/mholt/PapaParse",
+   "licence": "MIT",
+   "note": "Browser JavaScript. Reads and writes CSV."
+  }
+ ],
+ "colour": "#f5a25d"
+}

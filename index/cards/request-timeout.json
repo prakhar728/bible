@@ -1,0 +1,32 @@
+{
+ "id": "request-timeout",
+ "topic": "apis",
+ "name": "Request timeout",
+ "when": "now",
+ "say": "Stop waiting if it never answers",
+ "what": "A limit on how long your app waits for a reply before giving up. Without one, one silent service can freeze a screen or tie up your server. Giving up doesn't prove the action never happened.",
+ "tell": "Put a timeout on every outside call (start with about 10 seconds, longer for big uploads or AI replies). When it fires, show a clear message and a way to try again, and check whether the action happened before repeating it. JavaScript: AbortSignal.timeout.",
+ "words": "hang stuck forever spinner give up abort cancel slow never loads",
+ "image": "pictures/request-timeout.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal/timeout_static",
+ "links": [
+  "retry-with-backoff",
+  "status-codes"
+ ],
+ "ready": [
+  {
+   "name": "Ky",
+   "by": "Sindre Sorhus",
+   "url": "https://github.com/sindresorhus/ky",
+   "code": "https://github.com/sindresorhus/ky",
+   "licence": "MIT",
+   "note": "JavaScript fetch with timeout and retries."
+  }
+ ],
+ "try": {
+  "off": "pictures/request-timeout-off.svg",
+  "on": "pictures/request-timeout-on.svg",
+  "see": "The server never answers. Off, it spins forever. On, it gives up and offers a retry."
+ },
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "api-versioning",
+ "topic": "apis",
+ "name": "API versioning",
+ "when": "later",
+ "say": "Change my API without breaking old apps",
+ "what": "Label versions of your API, so apps built on the old one keep working while new ones use the new shape. Every old version you keep is extra code to look after.",
+ "tell": "Version the API before others depend on it (a /v1 path or a version header). Add fields freely, but put removals, renames and type changes in a new version. Announce when an old version will stop, and give people time to move.",
+ "words": "v1 v2 breaking change backwards compatible old clients deprecate sunset",
+ "image": "pictures/api-versioning.svg",
+ "url": "https://docs.github.com/en/rest/about-the-rest-api/api-versions",
+ "links": [
+  "rest-api",
+  "openapi"
+ ],
+ "seen": "GitHub names its API versions by release date.",
+ "ready": [
+  {
+   "name": "Cadwyn",
+   "by": "Stanislav Zmiev",
+   "url": "https://docs.cadwyn.dev/latest/",
+   "code": "https://github.com/zmievsa/cadwyn",
+   "licence": "MIT",
+   "note": "For FastAPI. Keeps old versions working."
+  }
+ ],
+ "try": {
+  "off": "pictures/api-versioning-off.svg",
+  "on": "pictures/api-versioning-on.svg",
+  "see": "Off, the server changes shape and the old app breaks. On, /v1 still answers it."
+ },
+ "colour": "#f5a25d"
+}

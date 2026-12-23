@@ -1,0 +1,27 @@
+{
+ "id": "grpc",
+ "topic": "apis",
+ "name": "gRPC",
+ "when": "either",
+ "say": "Fast chatter between my own servers",
+ "what": "Programs call functions on other machines, with messages packed into compact binary from a shared contract file. Great between services. Browsers can't use it directly without a helper.",
+ "tell": "Use gRPC for service-to-service calls: define services and messages in .proto files, generate client and server code, set a deadline on every call, and never reuse a removed field number. For browsers, use gRPC-Web or Connect.",
+ "words": "protobuf protocol buffers rpc remote procedure call microservices binary",
+ "image": "pictures/grpc.svg",
+ "url": "https://grpc.io/docs/what-is-grpc/introduction/",
+ "links": [
+  "rest-api",
+  "graphql"
+ ],
+ "ready": [
+  {
+   "name": "Connect for ECMAScript",
+   "by": "Connect team",
+   "url": "https://connectrpc.com/",
+   "code": "https://github.com/connectrpc/connect-es",
+   "licence": "Apache-2.0",
+   "note": "TypeScript. Works in browsers and Node."
+  }
+ ],
+ "colour": "#f5a25d"
+}
