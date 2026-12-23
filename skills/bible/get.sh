@@ -21,11 +21,11 @@ topic) ok "$1" || exit 2; all=$(file find.txt) || lost; printf '%s\n' "$all" | a
 find) all=$(file find.txt) || lost
   for q in "$@"; do echo "# $q"; printf '%s\n' "$all" | awk -F' [|] ' -v q="$q" '
     function stem(w){sub(/(ings?|ed|es|s|y)$/,"",w);if(length(w)>3&&substr(w,length(w))==substr(w,length(w)-1,1))w=substr(w,1,length(w)-1);return substr(w,1,7)}
-    BEGIN{n=split("a an the to of in on it is i we want need some way so that for and or my me us with when all are be do have from this them they can how like thing something make get just not no if by at what",x," ");for(i=1;i<=n;i++)stop[x[i]]=1
+    BEGIN{n=split("a an the to of in on it is i we want need some way so that for and or my me us with when all are be do have from this them they can how like thing something make get just not no if by at what who where why does go goes going up out off one two people person users user own after before while keep keeps then their your you let s t m",x," ");for(i=1;i<=n;i++)stop[x[i]]=1
       q=tolower(q);gsub(/[^a-z0-9]+/," ",q);n=split(q,x," ");for(i=1;i<=n;i++)if(!(x[i] in stop))want[stem(x[i])]=1}
     # Rare words count for more than common ones, so "blurry" beats "background".
     {split("",hit);for(f=3;f<=6;f++){v=tolower($f);gsub(/[^a-z0-9]+/," ",v);m=split(v,y," ");for(i=1;i<=m;i++){k=stem(y[i]);if((k in want)&&!((k,f) in hit)){hit[k,f]=1;if(!((k,0) in hit)){hit[k,0]=1;df[k]++};pts[NR,k]+=(f==3?4:f==6?1:3)}}};line[NR]=$1" | "$2" | "$3" | "$4}
-    END{for(r=1;r<=NR;r++){s=0;for(k in want)if((r,k) in pts)s+=pts[r,k]*log(1+NR/df[k]);if(s>3)printf "%06.2f %s\n",s,line[r]}}' | sort -r | head -8 | cut -c8-; done;;
+    END{for(r=1;r<=NR;r++){s=0;c=0;for(k in want)if((r,k) in pts){s+=pts[r,k]*log(1+NR/df[k]);c++};s*=c;if(s>3)printf "%07.2f %s\n",s,line[r]}}' | sort -r | head -8 | cut -c9-; done;;
 cards) dir=$1; shift; mkdir -p "$dir/pictures" || exit 1; bad=0
   for id in "$@"; do ok "$id" || { bad=1; continue; }
     c=$(file "cards/$id.json") && [ -n "$c" ] || { echo "No card: $id" >&2; bad=1; continue; }
