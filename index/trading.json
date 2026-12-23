@@ -1,0 +1,106 @@
+{
+ "id": "trading",
+ "name": "Trading and order books",
+ "kinds": [
+  {
+   "id": "engine",
+   "name": "Matching engine",
+   "when": "now",
+   "say": "The part that pairs buyers with sellers",
+   "what": "It takes every new order, looks for someone on the other side at an acceptable price, and makes the trade. It is the heart of the project.",
+   "tell": "Build a matching engine that processes orders one at a time.",
+   "pic": "book",
+   "links": [
+    "ptime",
+    "single",
+    "limit"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Order_matching_system",
+   "kinds": [
+    {
+     "id": "ptime",
+     "name": "Price-time priority",
+     "when": "now",
+     "say": "Best price first, then whoever came first",
+     "what": "The most common fairness rule. Better prices trade first. At the same price, the earliest order wins.",
+     "tell": "Match orders using price-time priority.",
+     "pic": "line",
+     "links": [
+      "prorata",
+      "sorted"
+     ],
+     "url": "https://en.wikipedia.org/wiki/Order_matching_system"
+    },
+    {
+     "id": "prorata",
+     "name": "Pro-rata matching",
+     "when": "later",
+     "say": "Everyone at that price gets a share",
+     "what": "Orders at the same price split the trade by size, instead of first come, first served. Some futures markets use it.",
+     "tell": "Match orders at the same price pro-rata, by size.",
+     "pic": "share",
+     "links": [
+      "ptime"
+     ],
+     "url": "https://en.wikipedia.org/wiki/Order_matching_system"
+    }
+   ]
+  },
+  {
+   "id": "limit",
+   "name": "Limit order",
+   "when": "now",
+   "say": "Only buy if it is this cheap",
+   "what": "An order with a price limit. If nobody matches it, it waits in the book.",
+   "tell": "Support limit orders that rest in the book until matched or cancelled.",
+   "pic": "book",
+   "links": [
+    "market",
+    "spread"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Order_(exchange)"
+  },
+  {
+   "id": "market",
+   "name": "Market order",
+   "when": "now",
+   "say": "Just buy it now, whatever it costs",
+   "what": "It trades right away at the best prices available. Large ones can move the price.",
+   "tell": "Support market orders that fill against the best available prices.",
+   "pic": "eat",
+   "links": [
+    "limit",
+    "depth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Order_(exchange)"
+  },
+  {
+   "id": "spread",
+   "name": "Bid-ask spread",
+   "when": "later",
+   "say": "The gap between buyers and sellers",
+   "what": "The distance between the highest buy price and the lowest sell price. A small gap usually means a busy market.",
+   "tell": "Show the live bid-ask spread.",
+   "pic": "gap",
+   "links": [
+    "depth",
+    "limit"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Bid%E2%80%93ask_spread"
+  },
+  {
+   "id": "depth",
+   "name": "Market depth",
+   "when": "later",
+   "say": "How much is waiting at each price",
+   "what": "The total size of orders at every price. This is the wall-shaped chart you see on trading sites.",
+   "tell": "Expose market depth, grouped by price level.",
+   "pic": "depth",
+   "links": [
+    "spread",
+    "ws"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Market_depth"
+  }
+ ]
+}

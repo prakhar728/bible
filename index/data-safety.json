@@ -1,0 +1,64 @@
+{
+ "id": "data-safety",
+ "name": "Keeping data safe",
+ "kinds": [
+  {
+   "id": "elog",
+   "name": "Event sourcing",
+   "when": "now",
+   "say": "Save everything that ever happened",
+   "what": "You store each change in order, not just the final result. After a crash, you replay the list and get the exact same result back.",
+   "tell": "Record every change in an append-only log and rebuild the state by replaying it.",
+   "pic": "log",
+   "links": [
+    "snap",
+    "single"
+   ],
+   "words": "history undo replay crash recover record",
+   "url": "https://martinfowler.com/eaaDev/EventSourcing.html"
+  },
+  {
+   "id": "snap",
+   "name": "Snapshot",
+   "when": "later",
+   "say": "A save point, like in a game",
+   "what": "A saved copy of everything at one moment. After a crash you load it, then replay only what came later.",
+   "tell": "Take regular snapshots so recovery doesn’t replay the full log.",
+   "pic": "snap",
+   "links": [
+    "elog"
+   ],
+   "words": "save backup checkpoint restore faster",
+   "url": "https://martinfowler.com/eaaDev/EventSourcing.html"
+  },
+  {
+   "id": "cache",
+   "name": "Cache",
+   "when": "later",
+   "say": "Remember it so we don’t ask again",
+   "what": "A small, fast copy of things people ask for often. The hard part is knowing when the copy is out of date.",
+   "tell": "Cache reads that repeat often, and set when each copy expires.",
+   "pic": "cache",
+   "links": [
+    "repl"
+   ],
+   "words": "faster slow loading memory remember",
+   "url": "https://en.wikipedia.org/wiki/Cache_(computing)"
+  },
+  {
+   "id": "repl",
+   "name": "Replication",
+   "when": "later",
+   "say": "Keep a second copy somewhere else",
+   "what": "Data is copied to other machines, so losing one doesn’t mean losing everything.",
+   "tell": "Replicate the data to a second machine.",
+   "pic": "repl",
+   "links": [
+    "fail",
+    "cache"
+   ],
+   "words": "backup copy lose data duplicate",
+   "url": "https://en.wikipedia.org/wiki/Replication_(computing)"
+  }
+ ]
+}

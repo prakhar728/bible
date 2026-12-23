@@ -1,0 +1,67 @@
+{
+ "id": "messages",
+ "name": "Moving messages",
+ "kinds": [
+  {
+   "id": "queue",
+   "name": "Message queue",
+   "when": "later",
+   "say": "A waiting line, so nothing gets lost",
+   "what": "Jobs wait in line and get handled at a steady pace, even when lots arrive at once.",
+   "tell": "Put a message queue between the part that receives work and the part that does it.",
+   "pic": "queue",
+   "links": [
+    "press",
+    "pubsub",
+    "single"
+   ],
+   "words": "wait line buffer burst busy",
+   "url": "https://en.wikipedia.org/wiki/Message_queue"
+  },
+  {
+   "id": "pubsub",
+   "name": "Pub/sub",
+   "when": "later",
+   "say": "Tell everyone at once",
+   "what": "One part announces something, and everyone who subscribed hears it. Useful when several parts need the same news.",
+   "tell": "Publish shared events over pub/sub.",
+   "pic": "pub",
+   "links": [
+    "queue",
+    "ws"
+   ],
+   "words": "broadcast announce notify everybody",
+   "url": "https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern"
+  },
+  {
+   "id": "ws",
+   "name": "WebSocket",
+   "when": "now",
+   "say": "Update live, without refreshing",
+   "what": "A connection that stays open, so the server can send updates the moment something changes.",
+   "tell": "Stream live updates to the browser over WebSocket.",
+   "pic": "ws",
+   "links": [
+    "pubsub",
+    "depth",
+    "fastapi"
+   ],
+   "words": "real time realtime live updates refresh instantly",
+   "url": "https://en.wikipedia.org/wiki/WebSocket"
+  },
+  {
+   "id": "press",
+   "name": "Backpressure",
+   "when": "later",
+   "say": "Tell the sender to slow down",
+   "what": "When one part can’t keep up, it signals the part before it to slow down, instead of falling over.",
+   "tell": "Apply backpressure when the work queue is full.",
+   "pic": "press",
+   "links": [
+    "queue",
+    "rate"
+   ],
+   "words": "overflow full too fast cannot keep up"
+  }
+ ]
+}

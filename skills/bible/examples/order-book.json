@@ -1,0 +1,496 @@
+{
+ "id": "order-book",
+ "label": "Order book",
+ "idea": "I want to make a *system* *design* project in *Python* with an *order* *book*.",
+ "guide": [
+  "engine",
+  "ptime",
+  "limit",
+  "sorted",
+  "decimal",
+  "single",
+  "elog",
+  "lb"
+ ],
+ "topics": [
+  {
+   "id": "g1",
+   "name": "Order book",
+   "kinds": [
+    {
+     "id": "engine",
+     "name": "Matching engine",
+     "when": "now",
+     "say": "The part that pairs buyers with sellers",
+     "what": "It takes every new order, looks for someone on the other side at an acceptable price, and makes the trade. It is the heart of the project.",
+     "tell": "Build a matching engine that processes orders one at a time.",
+     "pic": "book",
+     "links": [
+      "ptime",
+      "single",
+      "limit"
+     ],
+     "url": "https://en.wikipedia.org/wiki/Order_matching_system",
+     "kinds": [
+      {
+       "id": "ptime",
+       "name": "Price-time priority",
+       "when": "now",
+       "say": "Best price first, then whoever came first",
+       "what": "The most common fairness rule. Better prices trade first. At the same price, the earliest order wins.",
+       "tell": "Match orders using price-time priority.",
+       "pic": "line",
+       "links": [
+        "prorata",
+        "sorted"
+       ],
+       "url": "https://en.wikipedia.org/wiki/Order_matching_system"
+      },
+      {
+       "id": "prorata",
+       "name": "Pro-rata matching",
+       "when": "later",
+       "say": "Everyone at that price gets a share",
+       "what": "Orders at the same price split the trade by size, instead of first come, first served. Some futures markets use it.",
+       "tell": "Match orders at the same price pro-rata, by size.",
+       "pic": "share",
+       "links": [
+        "ptime"
+       ],
+       "url": "https://en.wikipedia.org/wiki/Order_matching_system"
+      }
+     ]
+    },
+    {
+     "id": "limit",
+     "name": "Limit order",
+     "when": "now",
+     "say": "Only buy if it is this cheap",
+     "what": "An order with a price limit. If nobody matches it, it waits in the book.",
+     "tell": "Support limit orders that rest in the book until matched or cancelled.",
+     "pic": "book",
+     "links": [
+      "market",
+      "spread"
+     ],
+     "url": "https://en.wikipedia.org/wiki/Order_(exchange)"
+    },
+    {
+     "id": "market",
+     "name": "Market order",
+     "when": "now",
+     "say": "Just buy it now, whatever it costs",
+     "what": "It trades right away at the best prices available. Large ones can move the price.",
+     "tell": "Support market orders that fill against the best available prices.",
+     "pic": "eat",
+     "links": [
+      "limit",
+      "depth"
+     ],
+     "url": "https://en.wikipedia.org/wiki/Order_(exchange)"
+    },
+    {
+     "id": "spread",
+     "name": "Bid-ask spread",
+     "when": "later",
+     "say": "The gap between buyers and sellers",
+     "what": "The distance between the highest buy price and the lowest sell price. A small gap usually means a busy market.",
+     "tell": "Show the live bid-ask spread.",
+     "pic": "gap",
+     "links": [
+      "depth",
+      "limit"
+     ],
+     "url": "https://en.wikipedia.org/wiki/Bid%E2%80%93ask_spread"
+    },
+    {
+     "id": "depth",
+     "name": "Market depth",
+     "when": "later",
+     "say": "How much is waiting at each price",
+     "what": "The total size of orders at every price. This is the wall-shaped chart you see on trading sites.",
+     "tell": "Expose market depth, grouped by price level.",
+     "pic": "depth",
+     "links": [
+      "spread",
+      "ws"
+     ],
+     "url": "https://en.wikipedia.org/wiki/Market_depth"
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "name": "Handling traffic",
+   "kinds": [
+    {
+     "id": "lb",
+     "name": "Load balancer",
+     "when": "later",
+     "say": "Some way to spread out all the requests",
+     "what": "It stands in front of several servers and shares requests between them, so no single one gets swamped. You need it once one server isn’t enough. Matching for one market still has to happen in one place.",
+     "tell": "Put a load balancer in front of the API servers, not the matching engine.",
+     "pic": "lb0",
+     "links": [
+      "scale",
+      "fail",
+      "rate"
+     ],
+     "words": "balance balancing too many users overloaded split traffic servers crash",
+     "url": "https://en.wikipedia.org/wiki/Load_balancing_(computing)",
+     "kinds": [
+      {
+       "id": "rr",
+       "name": "Round robin",
+       "when": "later",
+       "say": "Take turns, one each",
+       "what": "Server 1, server 2, server 3, then back to 1. Simple, and a good default when requests are similar.",
+       "tell": "Balance the load with round robin.",
+       "pic": "lb0",
+       "links": [
+        "least",
+        "sticky"
+       ],
+       "url": "https://nginx.org/en/docs/http/load_balancing.html"
+      },
+      {
+       "id": "least",
+       "name": "Least connections",
+       "when": "later",
+       "say": "Send it to whoever is least busy",
+       "what": "New requests go to the server with the fewest open connections. Better when some requests take much longer.",
+       "tell": "Balance the load with least connections.",
+       "pic": "lb1",
+       "links": [
+        "rr",
+        "sticky"
+       ],
+       "url": "https://nginx.org/en/docs/http/load_balancing.html"
+      },
+      {
+       "id": "sticky",
+       "name": "IP hash",
+       "when": "later",
+       "say": "Same person, same server every time",
+       "what": "It uses the visitor’s address to pick a server, so they normally land on the same one each time.",
+       "tell": "Use IP hash load balancing so each client stays on one server.",
+       "pic": "lb2",
+       "links": [
+        "rr",
+        "ws"
+       ],
+       "url": "https://nginx.org/en/docs/http/load_balancing.html"
+      }
+     ]
+    },
+    {
+     "id": "rate",
+     "name": "Rate limiter",
+     "when": "later",
+     "say": "Stop one person spamming us",
+     "what": "It caps how many requests each user can send in a period of time. Extra ones are refused.",
+     "tell": "Add a rate limiter per user on the order endpoint.",
+     "pic": "rate",
+     "links": [
+      "gate",
+      "press"
+     ],
+     "words": "too many requests bots abuse slow down block spam",
+     "url": "https://en.wikipedia.org/wiki/Rate_limiting"
+    },
+    {
+     "id": "gate",
+     "name": "API gateway",
+     "when": "later",
+     "say": "One front door for everything",
+     "what": "A single entrance that checks who you are and sends you to the right service.",
+     "tell": "Route all client traffic through one API gateway.",
+     "pic": "gate",
+     "links": [
+      "lb",
+      "rate"
+     ],
+     "words": "entrance login route",
+     "url": "https://en.wikipedia.org/wiki/API_management"
+    },
+    {
+     "id": "scale",
+     "name": "Horizontal scaling",
+     "when": "later",
+     "say": "Just add more computers",
+     "what": "You handle more users by adding machines, instead of buying one bigger machine.",
+     "tell": "Keep the API servers stateless so they can scale horizontally.",
+     "pic": "scale",
+     "links": [
+      "lb",
+      "repl"
+     ],
+     "words": "grow more users bigger machines",
+     "url": "https://en.wikipedia.org/wiki/Scalability"
+    }
+   ]
+  },
+  {
+   "id": "g3",
+   "name": "Moving messages",
+   "kinds": [
+    {
+     "id": "queue",
+     "name": "Message queue",
+     "when": "later",
+     "say": "A waiting line, so nothing gets lost",
+     "what": "Orders wait in line and get handled at a steady pace, even when lots arrive at once.",
+     "tell": "Put a message queue between the API and the matching engine.",
+     "pic": "queue",
+     "links": [
+      "press",
+      "pubsub",
+      "single"
+     ],
+     "words": "wait line buffer burst busy",
+     "url": "https://en.wikipedia.org/wiki/Message_queue"
+    },
+    {
+     "id": "pubsub",
+     "name": "Pub/sub",
+     "when": "later",
+     "say": "Tell everyone at once",
+     "what": "One part announces something, and everyone who subscribed hears it. Useful for sending out each trade.",
+     "tell": "Publish every trade over pub/sub.",
+     "pic": "pub",
+     "links": [
+      "queue",
+      "ws"
+     ],
+     "words": "broadcast announce notify everybody",
+     "url": "https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern"
+    },
+    {
+     "id": "ws",
+     "name": "WebSocket",
+     "when": "now",
+     "say": "Update live, without refreshing",
+     "what": "A connection that stays open, so the server can send new prices the moment they change.",
+     "tell": "Stream book updates to the browser over WebSocket.",
+     "pic": "ws",
+     "links": [
+      "pubsub",
+      "depth",
+      "fastapi"
+     ],
+     "words": "real time realtime live updates refresh instantly",
+     "url": "https://en.wikipedia.org/wiki/WebSocket"
+    },
+    {
+     "id": "press",
+     "name": "Backpressure",
+     "when": "later",
+     "say": "Tell the sender to slow down",
+     "what": "When one part can’t keep up, it signals the part before it to slow down, instead of falling over.",
+     "tell": "Apply backpressure when the order queue is full.",
+     "pic": "press",
+     "links": [
+      "queue",
+      "rate"
+     ],
+     "words": "overflow full too fast cannot keep up"
+    }
+   ]
+  },
+  {
+   "id": "g4",
+   "name": "Keeping data safe",
+   "kinds": [
+    {
+     "id": "elog",
+     "name": "Event sourcing",
+     "when": "now",
+     "say": "Save everything that ever happened",
+     "what": "You store each change in order, not just the final result. After a crash, you replay the list and get the exact same book back.",
+     "tell": "Record every order event in an append-only log and rebuild the book by replaying it.",
+     "pic": "log",
+     "links": [
+      "snap",
+      "single"
+     ],
+     "words": "history undo replay crash recover record",
+     "url": "https://martinfowler.com/eaaDev/EventSourcing.html"
+    },
+    {
+     "id": "snap",
+     "name": "Snapshot",
+     "when": "later",
+     "say": "A save point, like in a game",
+     "what": "A saved copy of the whole book at one moment. After a crash you load it, then replay only what came later.",
+     "tell": "Take regular snapshots so recovery doesn’t replay the full log.",
+     "pic": "snap",
+     "links": [
+      "elog"
+     ],
+     "words": "save backup checkpoint restore faster",
+     "url": "https://martinfowler.com/eaaDev/EventSourcing.html"
+    },
+    {
+     "id": "cache",
+     "name": "Cache",
+     "when": "later",
+     "say": "Remember it so we don’t ask again",
+     "what": "A small, fast copy of things people ask for often. The hard part is knowing when the copy is out of date.",
+     "tell": "Cache market data reads, and never use the cache to decide a trade.",
+     "pic": "cache",
+     "links": [
+      "repl"
+     ],
+     "words": "faster slow loading memory remember",
+     "url": "https://en.wikipedia.org/wiki/Cache_(computing)"
+    },
+    {
+     "id": "repl",
+     "name": "Replication",
+     "when": "later",
+     "say": "Keep a second copy somewhere else",
+     "what": "Data is copied to other machines, so losing one doesn’t mean losing everything.",
+     "tell": "Replicate the event log to a second machine.",
+     "pic": "repl",
+     "links": [
+      "fail",
+      "cache"
+     ],
+     "words": "backup copy lose data duplicate",
+     "url": "https://en.wikipedia.org/wiki/Replication_(computing)"
+    }
+   ]
+  },
+  {
+   "id": "g5",
+   "name": "Not breaking",
+   "kinds": [
+    {
+     "id": "race",
+     "name": "Race condition",
+     "when": "now",
+     "say": "Two people bought the same last one",
+     "what": "A bug where two things happen at once and the result depends on which finishes first.",
+     "tell": "Make sure two orders can never fill against the same quantity.",
+     "pic": "race",
+     "links": [
+      "single",
+      "idem"
+     ],
+     "words": "same time both twice bug random",
+     "url": "https://en.wikipedia.org/wiki/Race_condition"
+    },
+    {
+     "id": "single",
+     "name": "Single writer",
+     "when": "now",
+     "say": "Only one hand touches the book",
+     "what": "Just one worker is allowed to change the book. With no one to collide with, a whole group of bugs disappears.",
+     "tell": "Use a single writer per market, so the book needs no locks.",
+     "pic": "single",
+     "links": [
+      "race",
+      "engine",
+      "queue"
+     ],
+     "words": "one at a time lock conflict",
+     "url": "https://martinfowler.com/articles/lmax.html"
+    },
+    {
+     "id": "idem",
+     "name": "Idempotency key",
+     "when": "now",
+     "say": "Clicking twice shouldn’t buy twice",
+     "what": "Each order carries a unique ID. If the same one arrives again, it is recognised and not repeated.",
+     "tell": "Require an idempotency key on every order request.",
+     "pic": "idem",
+     "links": [
+      "race"
+     ],
+     "words": "double click duplicate twice again retry",
+     "url": "https://en.wikipedia.org/wiki/Idempotence"
+    },
+    {
+     "id": "fail",
+     "name": "Failover",
+     "when": "later",
+     "say": "If one dies, another takes over",
+     "what": "A spare machine takes over when the main one stops working.",
+     "tell": "Add failover to a standby engine.",
+     "pic": "fail",
+     "links": [
+      "repl",
+      "lb"
+     ],
+     "words": "crash down offline spare backup dies",
+     "url": "https://en.wikipedia.org/wiki/Failover"
+    }
+   ]
+  },
+  {
+   "id": "g6",
+   "name": "Python tools",
+   "kinds": [
+    {
+     "id": "fastapi",
+     "name": "FastAPI",
+     "when": "now",
+     "say": "A way for apps to talk to my code",
+     "what": "A popular Python tool for building APIs. It checks incoming data and writes its own docs page. It supports WebSockets too.",
+     "tell": "Use FastAPI for the HTTP and WebSocket API.",
+     "pic": "gate",
+     "links": [
+      "ws",
+      "aio"
+     ],
+     "words": "api website server backend",
+     "url": "https://fastapi.tiangolo.com/"
+    },
+    {
+     "id": "aio",
+     "name": "asyncio",
+     "when": "now",
+     "say": "Do other things while waiting",
+     "what": "Built into Python. One worker handles many waiting tasks by switching between them.",
+     "tell": "Use asyncio for network work, and keep the matching code plain and synchronous.",
+     "pic": "aio",
+     "links": [
+      "fastapi",
+      "single"
+     ],
+     "words": "wait many things at once concurrent parallel",
+     "url": "https://docs.python.org/3/library/asyncio.html"
+    },
+    {
+     "id": "sorted",
+     "name": "SortedDict",
+     "when": "now",
+     "say": "A list that keeps itself in order",
+     "what": "From the sortedcontainers package. It keeps prices sorted as they change, so the best price is always at the end you need.",
+     "tell": "Store price levels in a SortedDict from sortedcontainers.",
+     "pic": "sort",
+     "links": [
+      "ptime",
+      "decimal"
+     ],
+     "words": "sort order prices list",
+     "url": "https://grantjenks.com/docs/sortedcontainers/sorteddict.html"
+    },
+    {
+     "id": "decimal",
+     "name": "Decimal",
+     "when": "now",
+     "say": "Why does 0.1 + 0.2 look wrong?",
+     "what": "Built into Python. Normal decimals in code have tiny rounding errors. Decimal stores money values exactly.",
+     "tell": "Use Decimal or whole-number ticks for prices, never float.",
+     "pic": "dec",
+     "links": [
+      "sorted"
+     ],
+     "words": "money rounding wrong number cents price",
+     "url": "https://docs.python.org/3/library/decimal.html"
+    }
+   ]
+  }
+ ]
+}
