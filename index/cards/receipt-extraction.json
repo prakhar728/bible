@@ -1,0 +1,31 @@
+{
+ "id": "receipt-extraction",
+ "topic": "camera",
+ "name": "Document data extraction",
+ "when": "later",
+ "say": "Fill in the shop and total from a receipt",
+ "what": "Reads a photo of a receipt or invoice and puts the shop, date and total into their own boxes. It does get digits and dates wrong, so a person should check before money moves.",
+ "tell": "Ask for a fixed set of fields (merchant, date, currency, total, tax) and allow each to be empty. Show them beside the photo for the user to correct, flag totals that do not match the line items, and keep the image. Say where the photo is sent.",
+ "words": "receipt scanning invoices parsing scan expense total date merchant key information",
+ "image": "pictures/receipt-extraction.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/receipt",
+ "links": [
+  "ocr",
+  "vision-input",
+  "document-scanner"
+ ],
+ "ready": [
+  {
+   "name": "invoice2data",
+   "by": "invoice-x",
+   "url": "https://github.com/invoice-x/invoice2data",
+   "code": "https://github.com/invoice-x/invoice2data",
+   "licence": "MIT",
+   "note": "Python. Invoices, using your templates."
+  }
+ ],
+ "aka": [
+  "Receipt OCR"
+ ],
+ "colour": "#ee8db6"
+}

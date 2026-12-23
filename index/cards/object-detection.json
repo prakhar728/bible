@@ -1,0 +1,36 @@
+{
+ "id": "object-detection",
+ "topic": "camera",
+ "name": "Object detection",
+ "when": "later",
+ "say": "Find every cup in the picture",
+ "what": "Draws a box round each thing it recognises and names it. A ready model only knows the kinds it was trained on, and it misses or mislabels small and overlapping things.",
+ "tell": "Start with a pretrained model and check its class list covers your objects; otherwise train on your own labelled photos. Show boxes with labels, drop results below a confidence threshold (start with about 0.5), and let users correct them. Check model licences.",
+ "words": "detect locate boxes count things recognise yolo computer vision",
+ "image": "pictures/object-detection.svg",
+ "url": "https://en.wikipedia.org/wiki/Object_detection",
+ "links": [
+  "image-classification",
+  "pose-estimation",
+  "vision-input"
+ ],
+ "ready": [
+  {
+   "name": "RF-DETR",
+   "by": "Roboflow",
+   "url": "https://rfdetr.roboflow.com/latest/",
+   "code": "https://github.com/roboflow/rf-detr",
+   "licence": "Apache-2.0",
+   "note": "Python. Some sizes use another licence."
+  },
+  {
+   "name": "Ultralytics YOLO",
+   "by": "Ultralytics",
+   "url": "https://docs.ultralytics.com",
+   "code": "https://github.com/ultralytics/ultralytics",
+   "licence": "AGPL-3.0",
+   "note": "Python. AGPL, models too, unless you pay."
+  }
+ ],
+ "colour": "#ee8db6"
+}

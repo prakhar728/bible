@@ -1,0 +1,31 @@
+{
+ "id": "camera-capture",
+ "topic": "camera",
+ "name": "Live camera (getUserMedia)",
+ "when": "either",
+ "say": "Show the camera right inside my page",
+ "what": "Puts the live camera picture in your own page, so you can draw guides over it and take the shot. The browser asks permission first, people can say no, and it only works over HTTPS.",
+ "tell": "Ask for the camera with getUserMedia only after the user presses a camera button. Show it in a video element (playsinline, muted), take the shot by drawing a frame to a canvas, and stop every track when done. If it is refused or missing, offer a file upload instead.",
+ "words": "webcam take photo in browser web app video stream viewfinder selfie snap",
+ "image": "pictures/camera-capture.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia",
+ "links": [
+  "capture-input",
+  "permission-prompt",
+  "mirrored-preview"
+ ],
+ "ready": [
+  {
+   "name": "react-webcam",
+   "by": "Moz Morris",
+   "url": "https://github.com/mozmorris/react-webcam",
+   "code": "https://github.com/mozmorris/react-webcam",
+   "licence": "MIT",
+   "note": "For React. Live view and screenshot."
+  }
+ ],
+ "aka": [
+  "getUserMedia"
+ ],
+ "colour": "#ee8db6"
+}

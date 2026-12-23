@@ -1,0 +1,22 @@
+{
+ "id": "blur-detection",
+ "topic": "camera",
+ "name": "Blur detection",
+ "when": "later",
+ "say": "Tell them the photo is too blurry",
+ "what": "Scores how sharp a photo is, so your app can ask for another before it is too late. The cut-off depends on what you photograph: a smooth wall or soft background can look blurry to it.",
+ "tell": "Turn the image grey at a fixed size, apply a Laplacian filter and take the variance; low means blurry. Pick the threshold by testing your own sharp and blurry photos. Warn and offer a retake, but let the user keep the photo anyway.",
+ "words": "sharpness focus check quality shaky laplacian retake out of focus",
+ "image": "pictures/blur-detection.svg",
+ "url": "https://pyimagesearch.com/2015/09/07/blur-detection-with-opencv/",
+ "links": [
+  "document-scanner",
+  "camera-capture"
+ ],
+ "try": {
+  "off": "pictures/blur-detection-off.svg",
+  "on": "pictures/blur-detection-on.svg",
+  "see": "The same shaky photo. On, the app spots it and asks for another."
+ },
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "perceptual-hash",
+ "topic": "camera",
+ "name": "Perceptual hash",
+ "when": "later",
+ "say": "They uploaded the same pic twice, resized",
+ "what": "Makes a short fingerprint from how a picture looks, so resized or re-saved copies land close together. It is not proof: it can miss edits, match different photos, and be fooled on purpose.",
+ "tell": "Store a perceptual hash for each image and compare new ones by Hamming distance. Tune the cut-off on your own photos, show possible duplicates for a person to confirm, and never auto-delete. Use a normal checksum for exact copies.",
+ "words": "duplicate photos similar images fingerprint near match find copies dedupe",
+ "image": "pictures/perceptual-hash.svg",
+ "url": "https://en.wikipedia.org/wiki/Perceptual_hashing",
+ "links": [
+  "deduplication",
+  "checksum"
+ ],
+ "ready": [
+  {
+   "name": "ImageHash",
+   "by": "Johannes Buchner",
+   "url": "https://github.com/JohannesBuchner/imagehash",
+   "code": "https://github.com/JohannesBuchner/imagehash",
+   "licence": "BSD-2-Clause",
+   "note": "Python. Several hash types."
+  },
+  {
+   "name": "imagededup",
+   "by": "idealo",
+   "url": "https://idealo.github.io/imagededup/",
+   "code": "https://github.com/idealo/imagededup",
+   "licence": "Apache-2.0",
+   "note": "Python. Hashes or a neural network."
+  }
+ ],
+ "aka": [
+  "Image hashing"
+ ],
+ "colour": "#ee8db6"
+}

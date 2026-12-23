@@ -1,0 +1,44 @@
+{
+ "id": "image-resizing",
+ "topic": "camera",
+ "name": "Client-side image resizing",
+ "when": "now",
+ "say": "Their photos are huge and slow to send",
+ "what": "Shrinks and re-saves a photo on the person’s own device, so it uploads much faster. Detail you throw away is gone for good, and the hidden photo details are usually lost too.",
+ "tell": "Before upload, scale the longest side down (start with about 2000 px) and save as JPEG or WebP at a quality of about 0.8. Never enlarge, respect the photo’s rotation, and skip files that are already small. Still check size and type on the server.",
+ "words": "compress shrink downscale client side smaller file slow upload megabytes",
+ "image": "pictures/image-resizing.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/toBlob",
+ "links": [
+  "file-upload",
+  "responsive-images",
+  "image-formats"
+ ],
+ "try": {
+  "off": "pictures/image-resizing-off.svg",
+  "on": "pictures/image-resizing-on.svg",
+  "see": "The same photo going up. On, it is shrunk first and arrives much sooner."
+ },
+ "ready": [
+  {
+   "name": "Compressor.js",
+   "by": "Chen Fengyuan",
+   "url": "https://fengyuanchen.github.io/compressorjs/",
+   "code": "https://github.com/fengyuanchen/compressorjs",
+   "licence": "MIT",
+   "note": "Browser. Simple; drops EXIF by default."
+  },
+  {
+   "name": "pica",
+   "by": "nodeca",
+   "url": "https://nodeca.github.io/pica/demo/",
+   "code": "https://github.com/nodeca/pica",
+   "licence": "MIT",
+   "note": "Browser. High-quality resizing."
+  }
+ ],
+ "aka": [
+  "Client-side compression"
+ ],
+ "colour": "#ee8db6"
+}

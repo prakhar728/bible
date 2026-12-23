@@ -1,0 +1,44 @@
+{
+ "id": "exif",
+ "topic": "camera",
+ "name": "EXIF metadata",
+ "when": "now",
+ "say": "Does my photo give away where I live?",
+ "what": "Hidden notes inside a photo file: camera, time, settings and often the exact GPS spot. Handy for sorting, risky when shared. Removing them does not hide what is visible in the picture.",
+ "tell": "Strip metadata, especially GPS and the embedded thumbnail, from any photo others can download. Apply the rotation first. Do it on the server even if the app does it too. Read the date or place only if the feature needs it, and say so.",
+ "words": "location gps metadata strip privacy geotag camera info date taken hidden",
+ "image": "pictures/exif.svg",
+ "url": "https://en.wikipedia.org/wiki/Exif",
+ "links": [
+  "exif-orientation",
+  "data-anonymization",
+  "image-resizing"
+ ],
+ "try": {
+  "off": "pictures/exif-off.svg",
+  "on": "pictures/exif-on.svg",
+  "see": "The same shared photo. On, the hidden home location is stripped out."
+ },
+ "ready": [
+  {
+   "name": "ExifReader",
+   "by": "Mattias Wallander",
+   "url": "https://mattiasw.github.io/ExifReader/",
+   "code": "https://github.com/mattiasw/ExifReader",
+   "licence": "MPL-2.0",
+   "note": "JavaScript. Reads the tags; no removing."
+  },
+  {
+   "name": "ExifTool",
+   "by": "Phil Harvey",
+   "url": "https://exiftool.org",
+   "code": "https://github.com/exiftool/exiftool",
+   "licence": "GPL-3.0",
+   "note": "Command line. GPL or Perl Artistic licence."
+  }
+ ],
+ "aka": [
+  "Exif"
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "heic",
+ "topic": "camera",
+ "name": "HEIC",
+ "when": "now",
+ "say": "iPhone pictures won’t open on my site",
+ "what": "The photo format many iPhones use by default: smaller than JPEG, but among web browsers only Safari can show it. Convert it, or people elsewhere see a broken picture.",
+ "tell": "Accept .heic and .heif uploads and convert them to JPEG or WebP before showing them, on the server or in the browser. Check the real file contents, not just the extension, and keep the original if people may want it back.",
+ "words": "heif apple iphone photo format convert jpg not showing broken image",
+ "image": "pictures/heic.svg",
+ "url": "https://en.wikipedia.org/wiki/High_Efficiency_Image_File_Format",
+ "links": [
+  "image-formats",
+  "image-resizing",
+  "file-upload"
+ ],
+ "try": {
+  "off": "pictures/heic-off.svg",
+  "on": "pictures/heic-on.svg",
+  "see": "The same iPhone upload. On, it is converted, so the photo shows."
+ },
+ "ready": [
+  {
+   "name": "heic-to",
+   "by": "hoppergee",
+   "url": "https://hoppergee.github.io/heic-to/",
+   "code": "https://github.com/hoppergee/heic-to",
+   "licence": "LGPL-3.0",
+   "note": "Browser. Uses libheif. LGPL."
+  }
+ ],
+ "aka": [
+  "HEIF"
+ ],
+ "seen": "iPhone: Settings, Camera, Formats.",
+ "colour": "#ee8db6"
+}

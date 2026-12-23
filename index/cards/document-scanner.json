@@ -1,0 +1,45 @@
+{
+ "id": "document-scanner",
+ "topic": "camera",
+ "name": "Document scanning",
+ "when": "either",
+ "say": "Make my snap of a page look like a scan",
+ "what": "Finds the edges of a page in a photo, cuts away the table and pulls the slanted page flat. It can pick the wrong edges on a pale or cluttered background, so let people move the corners.",
+ "tell": "Detect the four corners of the page, show them as handles the user can drag, then apply a perspective transform to get a flat rectangle. Offer a grayscale or higher-contrast version and keep the original. On Android, ML Kit has a ready-made scanner screen.",
+ "words": "scan paper edge detection straighten perspective correction deskew pdf camscanner",
+ "image": "pictures/document-scanner.svg",
+ "url": "https://developers.google.com/ml-kit/vision/doc-scanner",
+ "links": [
+  "ocr",
+  "receipt-extraction",
+  "blur-detection"
+ ],
+ "try": {
+  "off": "pictures/document-scanner-off.svg",
+  "on": "pictures/document-scanner-on.svg",
+  "see": "The same slanted photo. On, the page is cut out and pulled flat."
+ },
+ "ready": [
+  {
+   "name": "jscanify",
+   "by": "puffinsoft",
+   "url": "https://puffinsoft.github.io/jscanify/",
+   "code": "https://github.com/puffinsoft/jscanify",
+   "licence": "MIT",
+   "note": "JavaScript, built on OpenCV.js."
+  },
+  {
+   "name": "Document Scanner Plugin",
+   "by": "WebsiteBeaver",
+   "url": "https://github.com/WebsiteBeaver/react-native-document-scanner-plugin",
+   "code": "https://github.com/WebsiteBeaver/react-native-document-scanner-plugin",
+   "licence": "MIT",
+   "note": "React Native, for iOS and Android."
+  }
+ ],
+ "aka": [
+  "Document scanner",
+  "Perspective correction"
+ ],
+ "colour": "#ee8db6"
+}

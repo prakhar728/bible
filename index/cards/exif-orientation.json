@@ -1,0 +1,33 @@
+{
+ "id": "exif-orientation",
+ "topic": "camera",
+ "name": "EXIF orientation",
+ "when": "now",
+ "say": "Why are my photos showing up sideways?",
+ "what": "Cameras often save the pixels as the sensor saw them and add a note saying which way up. Browsers obey the note by default, but some image tools ignore it or drop it.",
+ "tell": "When processing uploads, rotate the pixels to match the EXIF orientation first, then remove the tag so nothing turns it twice (sharp: autoOrient()). Test with portrait, landscape and upside-down photos from real phones.",
+ "words": "sideways rotated upside down portrait turned wrong way auto rotate thumbnail",
+ "image": "pictures/exif-orientation.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/image-orientation",
+ "links": [
+  "exif",
+  "image-resizing",
+  "mirrored-preview"
+ ],
+ "try": {
+  "off": "pictures/exif-orientation-off.svg",
+  "on": "pictures/exif-orientation-on.svg",
+  "see": "The same upload. On, the rotation note is applied and it stands upright."
+ },
+ "ready": [
+  {
+   "name": "sharp",
+   "by": "Lovell Fuller",
+   "url": "https://sharp.pixelplumbing.com",
+   "code": "https://github.com/lovell/sharp",
+   "licence": "Apache-2.0",
+   "note": "Node.js. autoOrient() does it for you."
+  }
+ ],
+ "colour": "#ee8db6"
+}
