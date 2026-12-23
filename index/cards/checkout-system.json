@@ -1,0 +1,46 @@
+{
+ "id": "checkout-system",
+ "topic": "community",
+ "name": "Equipment checkout",
+ "aka": [
+  "Check-out system",
+  "Library circulation",
+  "Check-in and check-out"
+ ],
+ "when": "now",
+ "say": "Who has my ladder right now?",
+ "what": "Each loan is noted: what left, who took it, when it’s due back. Return closes it. It only tells the truth if people record both ends.",
+ "tell": "Make a loan record with item, borrower, date out, date due and date returned; an item with no return date is out and cannot be lent again. Show the borrower’s name on the item, remind before the due date and list overdue ones first.",
+ "words": "lending borrow return log loan tracker overdue sign out who has it",
+ "image": "pictures/checkout-system.svg",
+ "try": {
+  "off": "pictures/checkout-system-off.svg",
+  "on": "pictures/checkout-system-on.svg",
+  "see": "Off, the ladder is just gone. On, there’s a name and a day on the empty hook."
+ },
+ "url": "https://en.wikipedia.org/wiki/Library_circulation",
+ "links": [
+  "tool-library",
+  "hold-queue",
+  "due-date"
+ ],
+ "ready": [
+  {
+   "name": "Shelf",
+   "by": "Shelf Asset Management",
+   "url": "https://www.shelf.nu",
+   "code": "https://github.com/Shelf-nu/shelf.nu",
+   "licence": "AGPL-3.0",
+   "note": "QR tags; AGPL, phone app is not open."
+  },
+  {
+   "name": "Snipe-IT",
+   "by": "Grokability",
+   "url": "https://snipeitapp.com",
+   "code": "https://github.com/grokability/snipe-it",
+   "licence": "AGPL-3.0",
+   "note": "Check items out and in. AGPL."
+  }
+ ],
+ "colour": "#f98b74"
+}
