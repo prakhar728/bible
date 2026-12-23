@@ -1,0 +1,44 @@
+{
+ "id": "deduplication",
+ "topic": "search",
+ "name": "Deduplication",
+ "aka": [
+  "Duplicate detection",
+  "Record linkage"
+ ],
+ "when": "later",
+ "say": "The same person is in my list twice",
+ "what": "Finds entries that mean the same thing, even with different capitals or spacing, and merges or removes them. Match too loosely and two different people become one.",
+ "tell": "Clean values first (trim spaces, ignore capitals in emails and names), then match on a reliable field such as email. Treat looser matches as suggestions for a person to confirm, keep a way to undo a merge, and block new duplicates.",
+ "words": "duplicates merge contacts remove repeated entries same record twice clean up data",
+ "image": "pictures/deduplication.svg",
+ "try": {
+  "off": "pictures/deduplication-off.svg",
+  "on": "pictures/deduplication-on.svg",
+  "see": "Sam was imported twice. Off, both stay. On, they fold into one."
+ },
+ "url": "https://en.wikipedia.org/wiki/Record_linkage",
+ "ready": [
+  {
+   "name": "Splink",
+   "by": "UK Ministry of Justice",
+   "url": "https://moj-analytical-services.github.io/splink/",
+   "code": "https://github.com/moj-analytical-services/splink",
+   "licence": "MIT",
+   "note": "Python. Links records at large scale."
+  },
+  {
+   "name": "dedupe",
+   "by": "Forest Gregg and Derek Eder",
+   "url": "https://docs.dedupe.io/en/latest/",
+   "code": "https://github.com/dedupeio/dedupe",
+   "licence": "MIT",
+   "note": "Python. Learns from pairs you label."
+  }
+ ],
+ "links": [
+  "csv-import",
+  "fuzzy-search"
+ ],
+ "colour": "#74a9f7"
+}

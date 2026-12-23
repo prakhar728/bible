@@ -1,0 +1,45 @@
+{
+ "id": "fuzzy-search",
+ "topic": "search",
+ "name": "Fuzzy search",
+ "aka": [
+  "Approximate string matching",
+  "Typo tolerance"
+ ],
+ "when": "now",
+ "say": "Still find it when I spell it wrong",
+ "what": "Matches words that are close to what was typed: a letter missing, extra, wrong or swapped. Allow too much and short words start matching all sorts of unrelated things.",
+ "tell": "Make search forgive typos by allowing a small edit distance, stricter for short words, and rank exact matches above near ones. Elasticsearch: fuzziness AUTO (up to 2 letters exact, 3 to 5 allow one edit, longer allow two).",
+ "words": "typo tolerance misspelling spelling mistake approximate matching did you mean close match",
+ "image": "pictures/fuzzy-search.svg",
+ "try": {
+  "off": "pictures/fuzzy-search-off.svg",
+  "on": "pictures/fuzzy-search-on.svg",
+  "see": "Someone types “piza”. Off, nothing matches. On, Pizza still turns up."
+ },
+ "url": "https://en.wikipedia.org/wiki/Approximate_string_matching",
+ "ready": [
+  {
+   "name": "Fuse.js",
+   "by": "Kiro Risk",
+   "url": "https://www.fusejs.io/demo.html",
+   "code": "https://github.com/krisk/Fuse",
+   "licence": "Apache-2.0",
+   "note": "JavaScript. For small to medium lists."
+  },
+  {
+   "name": "uFuzzy",
+   "by": "Leon Sorokin",
+   "url": "https://leeoniya.github.io/uFuzzy/demos/compare.html",
+   "code": "https://github.com/leeoniya/uFuzzy",
+   "licence": "MIT",
+   "note": "Tiny JavaScript matcher for short text."
+  }
+ ],
+ "links": [
+  "full-text-search",
+  "synonyms",
+  "no-results-page"
+ ],
+ "colour": "#74a9f7"
+}

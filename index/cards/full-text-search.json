@@ -1,0 +1,44 @@
+{
+ "id": "full-text-search",
+ "topic": "search",
+ "name": "Full-text search",
+ "when": "now",
+ "say": "Search the words inside, not just titles",
+ "what": "Looks through the whole body of your posts, notes or files and lists the ones that contain the words. A plain “contains” check gets slow as they grow and misses other forms of a word.",
+ "tell": "Search the full text of each item, not only its title, using a real text index, and put the best matches first. PostgreSQL: its built-in full text search (tsvector, tsquery, a GIN index). Static site: index the pages at build time.",
+ "words": "search box find inside content body keyword site search text query",
+ "image": "pictures/full-text-search.svg",
+ "url": "https://www.postgresql.org/docs/current/textsearch-intro.html",
+ "ready": [
+  {
+   "name": "Pagefind",
+   "by": "Pagefind",
+   "url": "https://pagefind.app",
+   "code": "https://github.com/Pagefind/pagefind",
+   "licence": "MIT",
+   "note": "For static sites. No search server."
+  },
+  {
+   "name": "MiniSearch",
+   "by": "Luca Ongaro",
+   "url": "https://lucaong.github.io/minisearch/demo/",
+   "code": "https://github.com/lucaong/minisearch",
+   "licence": "MIT",
+   "note": "Small JavaScript index held in memory."
+  },
+  {
+   "name": "Meilisearch",
+   "by": "Meili",
+   "url": "https://www.meilisearch.com",
+   "code": "https://github.com/meilisearch/meilisearch",
+   "licence": "MIT",
+   "note": "Search server. MIT core; some parts paid."
+  }
+ ],
+ "links": [
+  "inverted-index",
+  "ranking-and-relevance",
+  "stemming"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "stemming",
+ "topic": "search",
+ "name": "Stemming",
+ "when": "later",
+ "say": "Searching “run” should find “running” too",
+ "what": "Cuts words down to a common root, so different endings still match. It is rough: it can miss irregular words like “ran” and sometimes joins words that aren’t related.",
+ "tell": "Make search match other forms of a word by applying the same stemmer to the stored text and the query, set to the right language. PostgreSQL: use a language configuration such as english instead of simple.",
+ "words": "word endings plurals root form running runs lemmatisation snowball porter",
+ "image": "pictures/stemming.svg",
+ "try": {
+  "off": "pictures/stemming-off.svg",
+  "on": "pictures/stemming-on.svg",
+  "see": "A search for “run”. On, “runs” and “running” count as matches too."
+ },
+ "url": "https://en.wikipedia.org/wiki/Stemming",
+ "ready": [
+  {
+   "name": "Snowball",
+   "by": "Snowball project",
+   "url": "https://snowballstem.org/demo.html",
+   "code": "https://github.com/snowballstem/snowball",
+   "licence": "BSD-3-Clause",
+   "note": "Stemmers for many languages."
+  }
+ ],
+ "links": [
+  "full-text-search",
+  "synonyms"
+ ],
+ "colour": "#74a9f7"
+}
