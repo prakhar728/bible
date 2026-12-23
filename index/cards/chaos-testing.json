@@ -1,0 +1,40 @@
+{
+ "id": "chaos-testing",
+ "topic": "reliability",
+ "name": "Chaos engineering",
+ "aka": [
+  "Chaos testing"
+ ],
+ "when": "later",
+ "say": "Break it on purpose to see if it copes",
+ "what": "Deliberately causing failures, like killing a server or slowing the network, to check the system survives. Start small, with a way to stop: it can cause a real outage.",
+ "seen": "Netflix’s Chaos Monkey switches off live servers.",
+ "tell": "Pick a measure of normal behaviour, predict it will hold, then inject one failure (dead server, slow network, full disk) in a test setup first. Limit how much it can affect, keep a stop button, and fix what you find.",
+ "words": "chaos monkey kill servers resilience test fault injection failure drill game day",
+ "image": "pictures/chaos-testing.svg",
+ "url": "https://principlesofchaos.org/",
+ "ready": [
+  {
+   "name": "Toxiproxy",
+   "by": "Shopify",
+   "url": "https://github.com/Shopify/toxiproxy",
+   "code": "https://github.com/Shopify/toxiproxy",
+   "licence": "MIT",
+   "note": "Fakes bad networks in tests."
+  },
+  {
+   "name": "Chaos Mesh",
+   "by": "Chaos Mesh team",
+   "url": "https://chaos-mesh.org/",
+   "code": "https://github.com/chaos-mesh/chaos-mesh",
+   "licence": "Apache-2.0",
+   "note": "For apps running on Kubernetes."
+  }
+ ],
+ "links": [
+  "fail",
+  "redundancy",
+  "postmortem"
+ ],
+ "colour": "#f98b74"
+}

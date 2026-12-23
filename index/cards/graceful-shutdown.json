@@ -1,0 +1,24 @@
+{
+ "id": "graceful-shutdown",
+ "topic": "reliability",
+ "name": "Graceful shutdown",
+ "when": "later",
+ "say": "Finish what you’re doing, then close",
+ "what": "When told to stop, the app takes no new work, finishes what is in progress, saves and then exits. Set a time limit, or one stuck job can hold it open until it gets killed.",
+ "seen": "Kubernetes gives a pod 30 seconds by default.",
+ "tell": "On SIGTERM, stop accepting new requests and jobs, finish current ones, close database connections and exit. Finish within the platform’s grace period (Docker on Linux defaults to 10 seconds, Kubernetes to 30).",
+ "words": "restart deploy stop cleanly drain connections sigterm cut off half done shut down",
+ "image": "pictures/graceful-shutdown.svg",
+ "try": {
+  "off": "pictures/graceful-shutdown-off.svg",
+  "on": "pictures/graceful-shutdown-on.svg",
+  "see": "Stop is pressed mid-job. Off, the jobs are cut off. On, they finish first."
+ },
+ "url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#pod-termination",
+ "links": [
+  "restart-policy",
+  "rollback",
+  "idem"
+ ],
+ "colour": "#f98b74"
+}

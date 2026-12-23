@@ -4,14 +4,30 @@
  "name": "Failover",
  "when": "later",
  "say": "If one dies, another takes over",
- "what": "A spare machine takes over when the main one stops working.",
- "tell": "Add failover to a standby server.",
- "pic": "fail",
- "links": [
-  "repl",
-  "lb"
- ],
- "words": "crash down offline spare backup dies",
+ "what": "A standby machine takes over automatically when the main one stops working. It only helps if the spare has the data it needs and you have tried the switch before it matters.",
+ "tell": "Add automatic failover: keep a standby ready with replicated data, detect a dead main server with health checks, and move traffic across. Make sure the old main can’t keep accepting writes, and rehearse the switch.",
+ "words": "crash down offline spare server dies standby high availability switchover",
+ "image": "pictures/fail.svg",
+ "try": {
+  "off": "pictures/fail-off.svg",
+  "on": "pictures/fail-on.svg",
+  "see": "The top server dies. Off, people hit a dead end. On, the spare picks them up."
+ },
  "url": "https://en.wikipedia.org/wiki/Failover",
+ "ready": [
+  {
+   "name": "Patroni",
+   "by": "Patroni team",
+   "url": "https://patroni.github.io/latest/",
+   "code": "https://github.com/patroni/patroni",
+   "licence": "MIT",
+   "note": "Automatic failover for PostgreSQL."
+  }
+ ],
+ "links": [
+  "redundancy",
+  "single-point-of-failure",
+  "leader-election"
+ ],
  "colour": "#f98b74"
 }

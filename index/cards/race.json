@@ -4,14 +4,15 @@
  "name": "Race condition",
  "when": "now",
  "say": "Two people bought the same last one",
- "what": "A bug where two things happen at once and the result depends on which finishes first.",
- "tell": "Make sure two requests can never claim the same item.",
- "pic": "race",
- "links": [
-  "single",
-  "idem"
- ],
- "words": "same time both twice bug random",
+ "what": "A bug where two things happen at nearly the same moment and the result depends on which gets there first. It can pass every test and still strike when the app gets busy.",
+ "tell": "Find every check-then-write on shared data, such as stock, balances or usernames. Make each one a single atomic update, a database constraint or a locked transaction. Test by firing many requests at once.",
+ "words": "same time both twice concurrency bug random oversold double booking toctou",
+ "image": "pictures/race.svg",
  "url": "https://en.wikipedia.org/wiki/Race_condition",
+ "links": [
+  "atomic-operation",
+  "mutex",
+  "optimistic-locking"
+ ],
  "colour": "#f98b74"
 }

@@ -2,17 +2,20 @@
  "id": "single",
  "topic": "reliability",
  "name": "Single writer",
- "when": "now",
- "say": "Only one hand touches the data",
- "what": "Just one worker is allowed to change the data. With no one to collide with, a whole group of bugs disappears.",
- "tell": "Send all changes through a single writer, so the data needs no locks.",
- "pic": "single",
+ "aka": [
+  "Single writer principle"
+ ],
+ "when": "either",
+ "say": "Let just one thing do all the writing",
+ "what": "Only one worker is allowed to change a piece of data; everyone else sends it requests. Writes can’t collide, but that one worker can become the slow point.",
+ "tell": "Give each piece of shared data one owner that applies changes one at a time from a queue. Others send it messages and read copies. Split the data between several owners if one can’t keep up.",
+ "words": "one at a time only one owner conflict serialise actor no locks",
+ "image": "pictures/single.svg",
+ "url": "https://mechanical-sympathy.blogspot.com/2011/09/single-writer-principle.html",
  "links": [
   "race",
-  "engine",
+  "mutex",
   "queue"
  ],
- "words": "one at a time lock conflict",
- "url": "https://martinfowler.com/articles/lmax.html",
  "colour": "#f98b74"
 }

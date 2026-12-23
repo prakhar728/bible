@@ -1,0 +1,50 @@
+{
+ "id": "circuit-breaker",
+ "topic": "reliability",
+ "name": "Circuit breaker",
+ "when": "later",
+ "say": "Stop calling it while it’s broken",
+ "what": "After repeated failures, calls to a broken service are refused at once for a while, then one is let through as a test. Your app stops piling up waiting requests, but you must decide what users see meanwhile.",
+ "seen": "Michael Nygard’s book Release It! made it popular.",
+ "tell": "Wrap calls to each outside service in a circuit breaker with a timeout. Open it when failures pass a threshold (start with about half of recent calls), wait (about 30 seconds), then allow one trial call. Return a clear fallback while open and log each change.",
+ "words": "service down keeps failing stop trying trip fuse cascading failure third party api",
+ "image": "pictures/circuit-breaker.svg",
+ "try": {
+  "off": "pictures/circuit-breaker-off.svg",
+  "on": "pictures/circuit-breaker-on.svg",
+  "see": "The service is down. Off, requests pile up. On, the switch opens and answers fast."
+ },
+ "url": "https://martinfowler.com/bliki/CircuitBreaker.html",
+ "ready": [
+  {
+   "name": "Resilience4j",
+   "by": "Resilience4j team",
+   "url": "https://resilience4j.readme.io/docs/circuitbreaker",
+   "code": "https://github.com/resilience4j/resilience4j",
+   "licence": "Apache-2.0",
+   "note": "For Java."
+  },
+  {
+   "name": "Opossum",
+   "by": "Nodeshift",
+   "url": "https://nodeshift.dev/opossum/",
+   "code": "https://github.com/nodeshift/opossum",
+   "licence": "Apache-2.0",
+   "note": "For Node.js."
+  },
+  {
+   "name": "PyBreaker",
+   "by": "Daniel Fernandes Martins",
+   "url": "https://github.com/danielfm/pybreaker",
+   "code": "https://github.com/danielfm/pybreaker",
+   "licence": "BSD-3-Clause",
+   "note": "For Python."
+  }
+ ],
+ "links": [
+  "fallback",
+  "bulkhead",
+  "request-timeout"
+ ],
+ "colour": "#f98b74"
+}

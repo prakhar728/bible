@@ -1,0 +1,28 @@
+{
+ "id": "memory-leak",
+ "topic": "reliability",
+ "name": "Memory leak",
+ "when": "later",
+ "say": "It gets slower until it crashes",
+ "what": "The program keeps holding memory it no longer needs, so use creeps up until things slow or fall over. Restarting hides it for a while.",
+ "tell": "Graph memory use over time under repeated actions. Compare heap snapshots to find what keeps growing: listeners and timers never removed, caches with no limit, lists only added to. Fix the cause rather than relying on restarts.",
+ "words": "ram keeps growing out of memory sluggish after hours heap crash overnight",
+ "image": "pictures/memory-leak.svg",
+ "url": "https://en.wikipedia.org/wiki/Memory_leak",
+ "ready": [
+  {
+   "name": "MemLab",
+   "by": "Meta",
+   "url": "https://meta.github.io/memlab/",
+   "code": "https://github.com/meta/memlab",
+   "licence": "MIT",
+   "note": "Finds leaks in JavaScript apps."
+  }
+ ],
+ "links": [
+  "restart-policy",
+  "profiler",
+  "uptime-monitoring"
+ ],
+ "colour": "#f98b74"
+}

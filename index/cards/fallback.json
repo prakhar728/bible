@@ -1,0 +1,28 @@
+{
+ "id": "fallback",
+ "topic": "reliability",
+ "name": "Fallback",
+ "when": "now",
+ "say": "If that doesn’t work, use plan B",
+ "what": "A backup answer used when the normal one fails: a default picture, a saved copy, a simpler method. A backup path that rarely runs can be broken without anyone knowing.",
+ "tell": "For each call that can fail, decide on a safe default, cached value or simpler alternative, and tell the user if it matters. Keep it far simpler than the main path, log every use and test it. Never fake success for payments or saves.",
+ "words": "plan b default value second choice substitute placeholder if it fails",
+ "image": "pictures/fallback.svg",
+ "url": "https://www.pollydocs.org/strategies/fallback",
+ "ready": [
+  {
+   "name": "Polly",
+   "by": "App vNext",
+   "url": "https://www.pollydocs.org/strategies/fallback",
+   "code": "https://github.com/App-vNext/Polly",
+   "licence": "BSD-3-Clause",
+   "note": "For .NET. Fallback, retry and more."
+  }
+ ],
+ "links": [
+  "graceful-degradation",
+  "circuit-breaker",
+  "error-boundary"
+ ],
+ "colour": "#f98b74"
+}

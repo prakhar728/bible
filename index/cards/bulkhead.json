@@ -1,0 +1,34 @@
+{
+ "id": "bulkhead",
+ "topic": "reliability",
+ "name": "Bulkhead",
+ "when": "later",
+ "say": "Don’t let one slow part sink everything",
+ "what": "Gives each part of an app its own limited share of connections or workers, so a failure can use up only that share. The price is some capacity sitting idle.",
+ "seen": "Named after the walls that divide a ship’s hull.",
+ "tell": "Put separate limits (connection pools, worker pools or concurrency caps) on each outside service or feature. When one is full, fail that call quickly instead of borrowing from the others.",
+ "words": "isolate compartments separate pools resource limit one failure spreads ship walls",
+ "image": "pictures/bulkhead.svg",
+ "try": {
+  "off": "pictures/bulkhead-off.svg",
+  "on": "pictures/bulkhead-on.svg",
+  "see": "One part springs a leak. Off, all of it floods. On, only that section does."
+ },
+ "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead",
+ "ready": [
+  {
+   "name": "Resilience4j",
+   "by": "Resilience4j team",
+   "url": "https://resilience4j.readme.io/docs/bulkhead",
+   "code": "https://github.com/resilience4j/resilience4j",
+   "licence": "Apache-2.0",
+   "note": "For Java. Limits concurrent calls."
+  }
+ ],
+ "links": [
+  "circuit-breaker",
+  "graceful-degradation",
+  "connection-pool"
+ ],
+ "colour": "#f98b74"
+}

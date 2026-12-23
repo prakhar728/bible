@@ -1,0 +1,27 @@
+{
+ "id": "restart-policy",
+ "topic": "reliability",
+ "name": "Restart policy",
+ "aka": [
+  "Auto-restart"
+ ],
+ "when": "now",
+ "say": "If it crashes, start it again by itself",
+ "what": "A rule that lets the system restart your program when it stops unexpectedly. It gets you back up but doesn’t fix the bug, and can loop crash, restart, crash.",
+ "seen": "Docker doubles the wait between repeated restarts.",
+ "tell": "Run the app under a supervisor that restarts it on failure, with growing delays and crash alerts. Keep important state outside the process. Docker: --restart unless-stopped. Kubernetes has restartPolicy; on a plain server use systemd or PM2.",
+ "words": "self healing auto restart crashed process keeps dying supervisor stays down daemon",
+ "image": "pictures/restart-policy.svg",
+ "try": {
+  "off": "pictures/restart-policy-off.svg",
+  "on": "pictures/restart-policy-on.svg",
+  "see": "The app crashes. Off, it stays down. On, it starts again by itself."
+ },
+ "url": "https://docs.docker.com/engine/containers/start-containers-automatically/",
+ "links": [
+  "watchdog",
+  "graceful-shutdown",
+  "uptime-monitoring"
+ ],
+ "colour": "#f98b74"
+}

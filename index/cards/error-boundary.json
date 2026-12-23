@@ -1,0 +1,34 @@
+{
+ "id": "error-boundary",
+ "topic": "reliability",
+ "name": "Error boundary",
+ "when": "now",
+ "say": "One broken box, not a blank white page",
+ "what": "A wrapper around part of the screen that catches a crash inside it and shows a small message instead. In React it misses errors in click handlers and most later, delayed code.",
+ "seen": "Without one, a React render error clears the screen.",
+ "tell": "Wrap the app, and each independent section, in an error boundary with a short message, a retry button and error reporting. Handle errors in event handlers and async code separately. React: use a class component or react-error-boundary.",
+ "words": "white screen of death react component crashed whole page disappears catch ui",
+ "image": "pictures/error-boundary.svg",
+ "try": {
+  "off": "pictures/error-boundary-off.svg",
+  "on": "pictures/error-boundary-on.svg",
+  "see": "The middle chart crashes. Off, the page goes blank. On, only that box does."
+ },
+ "url": "https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary",
+ "ready": [
+  {
+   "name": "react-error-boundary",
+   "by": "Brian Vaughn",
+   "url": "https://react-error-boundary-lib.vercel.app/",
+   "code": "https://github.com/bvaughn/react-error-boundary",
+   "licence": "MIT",
+   "note": "For React. Includes reset and retry."
+  }
+ ],
+ "links": [
+  "fallback",
+  "graceful-degradation",
+  "error-tracking"
+ ],
+ "colour": "#f98b74"
+}

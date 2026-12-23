@@ -1,0 +1,27 @@
+{
+ "id": "optimistic-locking",
+ "topic": "reliability",
+ "name": "Optimistic locking",
+ "aka": [
+  "Optimistic concurrency control"
+ ],
+ "when": "now",
+ "say": "Don’t let my save wipe out theirs",
+ "what": "Nobody is locked out. Each save says which version it started from, and is refused if the record has changed since. The person then has to reload or merge.",
+ "seen": "Most wikis and version control tools work this way.",
+ "tell": "Add a version number to records people can edit. Save with “update where id and version match”, increase the version, and treat zero rows changed as a conflict to show the user. Over HTTP, use an ETag with If-Match.",
+ "words": "overwrite lost update edit conflict two editors version number etag stale save",
+ "image": "pictures/optimistic-locking.svg",
+ "try": {
+  "off": "pictures/optimistic-locking-off.svg",
+  "on": "pictures/optimistic-locking-on.svg",
+  "see": "Two people edit one page. Off, the first save vanishes. On, the late one is refused."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Conditional_requests#avoiding_the_lost_update_problem_with_optimistic_locking",
+ "links": [
+  "race",
+  "mutex",
+  "transaction"
+ ],
+ "colour": "#f98b74"
+}

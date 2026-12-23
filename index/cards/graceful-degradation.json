@@ -1,0 +1,23 @@
+{
+ "id": "graceful-degradation",
+ "topic": "reliability",
+ "name": "Graceful degradation",
+ "when": "later",
+ "say": "If one bit breaks, keep the rest working",
+ "what": "When something fails or struggles, the app drops or simplifies that part and keeps doing its main job. You have to decide in advance what can be sacrificed.",
+ "tell": "List each outside dependency and what the app does without it. Keep the core task working: hide optional features, show saved or simpler content, and tell users plainly. Test by switching each dependency off.",
+ "words": "partly broken still usable reduced mode limp along keep working outage soft dependency",
+ "image": "pictures/graceful-degradation.svg",
+ "try": {
+  "off": "pictures/graceful-degradation-off.svg",
+  "on": "pictures/graceful-degradation-on.svg",
+  "see": "The tips box breaks. Off, the whole shop closes. On, it still sells."
+ },
+ "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/rel05-bp01.html",
+ "links": [
+  "fallback",
+  "circuit-breaker",
+  "error-boundary"
+ ],
+ "colour": "#f98b74"
+}

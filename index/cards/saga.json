@@ -1,0 +1,20 @@
+{
+ "id": "saga",
+ "topic": "reliability",
+ "name": "Saga",
+ "aka": [
+  "Saga pattern"
+ ],
+ "when": "later",
+ "say": "Step 3 failed, so undo steps 1 and 2",
+ "what": "A long job across several services is split into steps, each with a matching “undo” that runs if a later step fails. Others can see the half-finished state meanwhile.",
+ "tell": "Model the flow as a saga: give every step a compensating action (cancel, refund, release), record progress so it can resume after a crash, and make steps and compensations safe to repeat. Use a single database transaction instead where one database will do.",
+ "words": "undo steps compensation multi service booking cancel workflow orchestration distributed",
+ "image": "pictures/saga.svg",
+ "url": "https://microservices.io/patterns/data/saga.html",
+ "links": [
+  "transaction",
+  "idem"
+ ],
+ "colour": "#f98b74"
+}

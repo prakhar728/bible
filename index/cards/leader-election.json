@@ -1,0 +1,18 @@
+{
+ "id": "leader-election",
+ "topic": "reliability",
+ "name": "Leader election",
+ "when": "later",
+ "say": "Let the servers pick who’s in charge",
+ "what": "Several copies of a program agree that exactly one of them leads, and choose a new one if it disappears. Getting it right is hard: a bad version ends up with two leaders.",
+ "tell": "Don’t write your own election. Use one from a proven system, such as etcd, ZooKeeper or your platform. Give leadership an expiry that must be renewed, and make sure an old leader can’t still write after losing it.",
+ "words": "choose a boss primary node cluster coordinator split brain only one instance runs raft",
+ "image": "pictures/leader-election.svg",
+ "url": "https://en.wikipedia.org/wiki/Leader_election",
+ "links": [
+  "fail",
+  "single",
+  "redundancy"
+ ],
+ "colour": "#f98b74"
+}

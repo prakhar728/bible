@@ -1,0 +1,22 @@
+{
+ "id": "watchdog",
+ "topic": "reliability",
+ "name": "Watchdog timer",
+ "aka": [
+  "Watchdog"
+ ],
+ "when": "later",
+ "say": "Reboot it if it freezes",
+ "what": "A countdown the program must keep resetting. If it freezes and stops resetting, the timer runs out and restarts it. A loop that resets it blindly can hide a freeze.",
+ "seen": "A watchdog kept resetting Mars Pathfinder in 1997.",
+ "tell": "Have the main loop report to a watchdog only after real progress, and restart the process or device if nothing arrives within a limit set well above the slowest normal task. Log why it fired.",
+ "words": "frozen hang unresponsive auto reboot countdown stuck device embedded",
+ "image": "pictures/watchdog.svg",
+ "url": "https://en.wikipedia.org/wiki/Watchdog_timer",
+ "links": [
+  "restart-policy",
+  "deadlock",
+  "uptime-monitoring"
+ ],
+ "colour": "#f98b74"
+}

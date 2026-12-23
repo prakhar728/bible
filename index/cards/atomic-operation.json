@@ -1,0 +1,19 @@
+{
+ "id": "atomic-operation",
+ "topic": "reliability",
+ "name": "Atomic operation",
+ "when": "now",
+ "say": "Nobody should catch it half done",
+ "what": "A step that happens completely or not at all, with nothing able to slip in the middle. Several atomic steps in a row are not atomic as a group.",
+ "seen": "Redis INCR adds 1 as one atomic step.",
+ "tell": "Replace read, change, write on shared values with one atomic operation: an increment or conditional update in the database, or compare-and-swap in code. Use a transaction when several records must change together.",
+ "words": "all at once indivisible uninterruptible counter increment compare and swap thread safe",
+ "image": "pictures/atomic-operation.svg",
+ "url": "https://en.wikipedia.org/wiki/Linearizability",
+ "links": [
+  "race",
+  "transaction",
+  "mutex"
+ ],
+ "colour": "#f98b74"
+}

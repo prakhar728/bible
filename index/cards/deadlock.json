@@ -1,0 +1,19 @@
+{
+ "id": "deadlock",
+ "topic": "reliability",
+ "name": "Deadlock",
+ "when": "later",
+ "say": "They’re both stuck waiting on each other",
+ "what": "A holds something B needs, while B holds something A needs, so neither ever moves. The app seems frozen with no crash to explain it.",
+ "seen": "PostgreSQL spots one and cancels one side.",
+ "tell": "Prevent deadlocks by taking locks in the same order everywhere, holding them briefly and never waiting on the network while holding one. Add lock timeouts. If the database reports a deadlock, retry the whole transaction.",
+ "words": "frozen stuck hang waiting forever standstill circular wait locked each other",
+ "image": "pictures/deadlock.svg",
+ "url": "https://en.wikipedia.org/wiki/Deadlock_(computer_science)",
+ "links": [
+  "mutex",
+  "race",
+  "transaction"
+ ],
+ "colour": "#f98b74"
+}

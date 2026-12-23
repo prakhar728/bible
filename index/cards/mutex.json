@@ -1,0 +1,36 @@
+{
+ "id": "mutex",
+ "topic": "reliability",
+ "name": "Mutex (lock)",
+ "aka": [
+  "Mutual exclusion lock"
+ ],
+ "when": "either",
+ "say": "Only let one in at a time",
+ "what": "A lock that one task holds while it uses something shared; the others wait their turn. A normal one only covers one running program, not several servers.",
+ "tell": "Protect the shared step with a mutex, keep the locked part as small as possible, and always release it, even on errors (use a with, using or finally block). With several servers, use a database lock or constraint instead.",
+ "words": "lock take turns mutual exclusion thread safe one at a time synchronise critical section",
+ "image": "pictures/mutex.svg",
+ "try": {
+  "off": "pictures/mutex-off.svg",
+  "on": "pictures/mutex-on.svg",
+  "see": "Both add 1 to 5. Off, one gets lost and it says 6. On, they take turns: 7."
+ },
+ "url": "https://en.wikipedia.org/wiki/Lock_(computer_science)",
+ "ready": [
+  {
+   "name": "async-mutex",
+   "by": "Christian Speckner",
+   "url": "https://github.com/DirtyHairy/async-mutex",
+   "code": "https://github.com/DirtyHairy/async-mutex",
+   "licence": "MIT",
+   "note": "For JavaScript and TypeScript async code."
+  }
+ ],
+ "links": [
+  "race",
+  "deadlock",
+  "atomic-operation"
+ ],
+ "colour": "#f98b74"
+}
