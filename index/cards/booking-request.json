@@ -1,0 +1,35 @@
+{
+ "id": "booking-request",
+ "topic": "bookings",
+ "name": "Booking request",
+ "aka": [
+  "Requires confirmation"
+ ],
+ "when": "either",
+ "say": "Let me say yes before it’s booked",
+ "what": "The customer asks, and nothing is booked until you accept. Good for custom jobs. The opposite is instant booking. Slow replies lose people, so answer quickly.",
+ "tell": "Save new requests as pending, hold the time meanwhile, and alert the owner with Accept and Decline. Tell the customer plainly that it isn't confirmed yet. Expire unanswered requests after a set time (start with about 24 hours) and tell them.",
+ "words": "request to book approve accept decline pending enquiry manual confirmation instant booking",
+ "image": "pictures/booking-request.svg",
+ "try": {
+  "off": "pictures/booking-request-off.svg",
+  "on": "pictures/booking-request-on.svg",
+  "see": "Same request. On, it waits for your yes."
+ },
+ "url": "https://cal.com/help/event-types/how-to-requires",
+ "ready": [
+  {
+   "name": "TastyIgniter",
+   "by": "TastyIgniter team",
+   "url": "https://tastyigniter.com/features",
+   "code": "https://github.com/tastyigniter/TastyIgniter",
+   "licence": "MIT",
+   "note": "Table bookings: auto or manual confirm."
+  }
+ ],
+ "links": [
+  "deposit",
+  "approval-workflow"
+ ],
+ "colour": "#f5a25d"
+}

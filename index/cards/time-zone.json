@@ -1,0 +1,32 @@
+{
+ "id": "time-zone",
+ "topic": "bookings",
+ "name": "Time zone handling",
+ "when": "either",
+ "say": "Show the time in their own clock",
+ "what": "Each person sees the booking in their local time, so online classes don't get missed. Summer clock changes break simple hour sums.",
+ "tell": "Save each booking's local date and time with the time zone name, such as Europe/London, never a fixed offset, and work out the exact moment from those. Show online events in the viewer's zone with the zone written beside it, and shop visits in the shop's zone.",
+ "words": "timezone wrong time abroad overseas daylight saving summer time utc online class",
+ "image": "pictures/time-zone.svg",
+ "try": {
+  "off": "pictures/time-zone-off.svg",
+  "on": "pictures/time-zone-on.svg",
+  "see": "Same class. On, they see it in New York time."
+ },
+ "url": "https://www.w3.org/TR/timezone/",
+ "ready": [
+  {
+   "name": "Luxon",
+   "by": "Moment team",
+   "url": "https://moment.github.io/luxon/",
+   "code": "https://github.com/moment/luxon",
+   "licence": "MIT",
+   "note": "JavaScript dates with named time zones."
+  }
+ ],
+ "links": [
+  "calendar-invite",
+  "recurring-appointment"
+ ],
+ "colour": "#f5a25d"
+}
