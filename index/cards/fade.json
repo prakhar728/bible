@@ -1,0 +1,32 @@
+{
+ "id": "fade",
+ "topic": "audio-editing",
+ "name": "Fade in and out",
+ "when": "now",
+ "say": "Don’t start and stop so suddenly",
+ "what": "The volume rises gently from silence at the start and sinks back at the end. A long fade-in can swallow the first word.",
+ "tell": "Fade in at the start and out at the end: a few milliseconds is enough to stop a click, a few seconds suits the end of music. Use a curve that sounds even to the ear, not only a straight line (FFmpeg: afade with the curve option).",
+ "words": "volume ramp gradually abrupt ending intro outro click soft start envelope",
+ "image": "pictures/fade.svg",
+ "try": {
+  "off": "pictures/fade-off.svg",
+  "on": "pictures/fade-on.svg",
+  "see": "Off, the sound begins and ends like a wall. On, it swells and dies away."
+ },
+ "url": "https://en.wikipedia.org/wiki/Fade_(audio_engineering)",
+ "ready": [
+  {
+   "name": "wavesurfer.js envelope",
+   "by": "katspaugh",
+   "url": "https://wavesurfer.xyz/examples/envelope/",
+   "code": "https://github.com/katspaugh/wavesurfer.js",
+   "licence": "BSD-3-Clause",
+   "note": "Drag points to draw fades. JavaScript."
+  }
+ ],
+ "links": [
+  "crossfade",
+  "ducking"
+ ],
+ "colour": "#56c7c0"
+}

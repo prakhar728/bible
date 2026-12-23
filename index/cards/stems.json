@@ -1,0 +1,38 @@
+{
+ "id": "stems",
+ "topic": "audio-editing",
+ "name": "Stems",
+ "aka": [
+  "Stem separation"
+ ],
+ "when": "later",
+ "say": "Pull the singing out of a song",
+ "what": "Stems are a song’s separate parts, such as vocals, drums and bass. AI can now split a finished song into them, but expect some bleed and odd artefacts.",
+ "tell": "Split the uploaded song into vocals, drums, bass and other with a source-separation model, as a background job with progress. Play the stems in sync with mute and solo. Check the licence of the model weights as well as the code, and the rights to the song. Demucs: its code is MIT, but the licence of its trained model is unclear, even to its author.",
+ "words": "vocal remover karaoke instrumental acapella isolate separate split drums demix",
+ "image": "pictures/stems.svg",
+ "url": "https://en.wikipedia.org/wiki/Music_source_separation",
+ "ready": [
+  {
+   "name": "Demucs",
+   "by": "Alexandre Défossez",
+   "url": "https://github.com/adefossez/demucs",
+   "code": "https://github.com/adefossez/demucs",
+   "licence": "MIT",
+   "note": "Python. Licence of its AI model is unclear."
+  },
+  {
+   "name": "Spleeter",
+   "by": "Deezer",
+   "url": "https://github.com/deezer/spleeter",
+   "code": "https://github.com/deezer/spleeter",
+   "licence": "MIT",
+   "note": "Python. 2, 4 or 5 parts."
+  }
+ ],
+ "links": [
+  "mixing",
+  "spectrogram"
+ ],
+ "colour": "#56c7c0"
+}

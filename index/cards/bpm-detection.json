@@ -1,0 +1,32 @@
+{
+ "id": "bpm-detection",
+ "topic": "audio-editing",
+ "name": "BPM detection",
+ "aka": [
+  "Beat detection",
+  "Tempo detection"
+ ],
+ "when": "later",
+ "say": "How fast is this song’s beat?",
+ "what": "Listens to a track and works out its tempo in beats per minute. It can guess half or double the real speed, and struggles with loose or beatless music.",
+ "tell": "Estimate the tempo of the loaded track, show it as a number people can correct, and offer halve, double and tap-tempo buttons. Set the expected range to suit the music (web-audio-beat-detector assumes 90 to 180 BPM unless told).",
+ "words": "tempo beat finder speed metronome tap dj match sync rhythm",
+ "image": "pictures/bpm-detection.svg",
+ "url": "https://en.wikipedia.org/wiki/Beat_detection",
+ "ready": [
+  {
+   "name": "web-audio-beat-detector",
+   "by": "chrisguttandin",
+   "url": "https://github.com/chrisguttandin/web-audio-beat-detector",
+   "code": "https://github.com/chrisguttandin/web-audio-beat-detector",
+   "licence": "MIT",
+   "note": "JavaScript. Best on electronic music."
+  }
+ ],
+ "links": [
+  "time-stretch",
+  "audio-loop",
+  "sequencer"
+ ],
+ "colour": "#56c7c0"
+}

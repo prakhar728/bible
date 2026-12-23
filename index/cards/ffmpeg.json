@@ -4,25 +4,33 @@
  "name": "FFmpeg",
  "when": "now",
  "say": "The thing that actually cuts the audio",
- "what": "A free tool that cuts, joins and converts almost any sound file. It has no buttons: your app gives it written commands, and Claude can write those.",
- "tell": "Use FFmpeg to apply the cut list and export the finished episode as an MP3.",
- "links": [
-  "edl",
-  "crossfade",
-  "loudness"
- ],
- "words": "trim join merge convert mp3 wav export split",
+ "what": "A free tool that cuts, joins and converts almost any sound or video file. It has no buttons: your app gives it written commands, and Claude can write those.",
+ "tell": "Use FFmpeg to apply the cut list and export the finished file in the format you need. Pass file names as separate arguments, never pasted into a shell string. Check the licence of the build you ship: FFmpeg is LGPL 2.1 or later, but optional parts make it GPL.",
+ "words": "trim stitch merge convert mp3 wav export split command line",
+ "image": "pictures/ffmpeg.svg",
  "url": "https://ffmpeg.org/",
  "ready": [
+  {
+   "name": "FFmpeg",
+   "by": "FFmpeg team",
+   "url": "https://ffmpeg.org",
+   "code": "https://github.com/FFmpeg/FFmpeg",
+   "licence": "LGPL-2.1",
+   "note": "Command line. LGPL; optional parts are GPL."
+  },
   {
    "name": "ffmpeg.wasm",
    "by": "ffmpeg.wasm",
    "url": "https://ffmpegwasm.netlify.app/playground",
    "code": "https://github.com/ffmpegwasm/ffmpeg.wasm",
    "licence": "MIT",
-   "note": "Runs FFmpeg inside a web page."
+   "note": "In the browser. The core build is GPL."
   }
  ],
- "image": "pictures/ffmpeg.svg",
+ "links": [
+  "edl",
+  "crossfade",
+  "loudness"
+ ],
  "colour": "#56c7c0"
 }

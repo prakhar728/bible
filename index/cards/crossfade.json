@@ -4,14 +4,20 @@
  "name": "Crossfade",
  "when": "now",
  "say": "Hide the click where I cut",
- "what": "The end of one piece fades out while the next fades in. Without it, cuts can click or jump. Too long and words blur together.",
- "tell": "Add a short crossfade of about 20 milliseconds at every cut.",
- "links": [
-  "ffmpeg",
-  "silence"
- ],
- "words": "smooth pop jump join seamless blend abrupt",
- "url": "https://en.wikipedia.org/wiki/Fade_(audio_engineering)",
+ "what": "The end of one piece fades out while the next fades in over it. Without it, cuts can click or jump. Make it too long and words blur together.",
+ "tell": "Add a short crossfade at every cut: start with about 20 milliseconds for speech, a few seconds between songs. If a long blend dips in the middle, use an equal-power curve (FFmpeg: acrossfade).",
+ "words": "smooth pop jump abrupt stitch seamless blend songs transition dj",
  "image": "pictures/crossfade.svg",
+ "try": {
+  "off": "pictures/crossfade-off.svg",
+  "on": "pictures/crossfade-on.svg",
+  "see": "Off, the clips bump together and click. On, one melts into the other."
+ },
+ "url": "https://en.wikipedia.org/wiki/Fade_(audio_engineering)",
+ "links": [
+  "fade",
+  "silence",
+  "ffmpeg"
+ ],
  "colour": "#56c7c0"
 }
