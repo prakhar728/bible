@@ -1,0 +1,33 @@
+{
+ "id": "fog-of-war",
+ "topic": "games",
+ "name": "Fog of war",
+ "when": "later",
+ "say": "Hide the map until I've been there",
+ "what": "Areas you haven't explored stay dark, and often enemies are hidden once you move away. It makes exploring matter, but hides things players may need, and a cheater can read data kept on their device.",
+ "tell": "Keep a grid with three states per cell: unseen (black), seen before (dimmed, terrain only) and visible now. Update it from each unit's sight range, with walls blocking view if the game needs it. In online games, don't send hidden enemies to the client.",
+ "words": "reveal map exploration darkness hidden area line of sight vision radius",
+ "image": "pictures/fog-of-war.svg",
+ "try": {
+  "off": "pictures/fog-of-war-off.svg",
+  "on": "pictures/fog-of-war-on.svg",
+  "see": "The cat explores. Off, you see it all. On, only where it has been."
+ },
+ "url": "https://en.wikipedia.org/wiki/Fog_of_war",
+ "links": [
+  "tilemap",
+  "procedural-generation"
+ ],
+ "seen": "Warcraft and StarCraft hide what your units can't see.",
+ "ready": [
+  {
+   "name": "rot.js",
+   "by": "Ondřej Žára",
+   "url": "https://ondras.github.io/rot.js/manual/",
+   "code": "https://github.com/ondras/rot.js",
+   "licence": "BSD-3-Clause",
+   "note": "Works out what is in view on a grid."
+  }
+ ],
+ "colour": "#f98b74"
+}

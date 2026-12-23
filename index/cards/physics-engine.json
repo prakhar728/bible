@@ -1,0 +1,49 @@
+{
+ "id": "physics-engine",
+ "topic": "games",
+ "name": "Physics engine",
+ "when": "either",
+ "say": "Things should fall, bounce and roll",
+ "what": "Ready-made code that works out gravity, bumps, bouncing and friction. It only approximates real life, so fast objects can pass through thin walls, and it can be hard to make movement feel just as you want.",
+ "tell": "Use a 2D physics library instead of writing gravity and collisions by hand. Give each object a simple shape and a weight, step physics at a fixed rate, and let resting objects sleep. Move the player character deliberately, not only by forces.",
+ "words": "gravity bounce knock over topple realistic movement rigid body matter box2d",
+ "image": "pictures/physics-engine.svg",
+ "try": {
+  "off": "pictures/physics-engine-off.svg",
+  "on": "pictures/physics-engine-on.svg",
+  "see": "The paw pushes the vase off the table. Off, it floats. On, it falls and bounces."
+ },
+ "url": "https://en.wikipedia.org/wiki/Physics_engine",
+ "links": [
+  "collision-detection",
+  "ragdoll",
+  "delta-time"
+ ],
+ "ready": [
+  {
+   "name": "Matter.js",
+   "by": "Liam Brummitt",
+   "url": "https://brm.io/matter-js/",
+   "code": "https://github.com/liabru/matter-js",
+   "licence": "MIT",
+   "note": "2D, for JavaScript. Easy to start with."
+  },
+  {
+   "name": "Rapier",
+   "by": "Dimforge",
+   "url": "https://rapier.rs/docs/",
+   "code": "https://github.com/dimforge/rapier",
+   "licence": "Apache-2.0",
+   "note": "2D and 3D. Rust, with JavaScript version."
+  },
+  {
+   "name": "Planck.js",
+   "by": "Ali Shakiba",
+   "url": "https://piqnt.com/planck.js/docs/index.html",
+   "code": "https://github.com/piqnt/planck.js",
+   "licence": "MIT",
+   "note": "Box2D rewritten in JavaScript."
+  }
+ ],
+ "colour": "#f98b74"
+}

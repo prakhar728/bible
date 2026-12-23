@@ -1,0 +1,40 @@
+{
+ "id": "pathfinding",
+ "topic": "games",
+ "name": "Pathfinding",
+ "when": "later",
+ "say": "Enemies should walk around walls to me",
+ "what": "The game searches for a short route from one place to another that avoids obstacles. A* is the usual method. Running it for many characters on a big map every frame is slow.",
+ "tell": "Describe the walkable space as a grid (or a navigation mesh for free-form levels) and use A* to find a path. Recalculate only when the target or the map changes, or a few times a second, and spread the work across frames.",
+ "words": "a star astar enemy follows chase navmesh route around obstacles stuck on walls",
+ "image": "pictures/pathfinding.svg",
+ "try": {
+  "off": "pictures/pathfinding-off.svg",
+  "on": "pictures/pathfinding-on.svg",
+  "see": "The vacuum hunts the cat. Off, it butts into a wall. On, it goes round."
+ },
+ "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
+ "links": [
+  "finite-state-machine",
+  "tilemap"
+ ],
+ "ready": [
+  {
+   "name": "rot.js",
+   "by": "Ondřej Žára",
+   "url": "https://ondras.github.io/rot.js/manual/",
+   "code": "https://github.com/ondras/rot.js",
+   "licence": "BSD-3-Clause",
+   "note": "Grid paths, for JavaScript."
+  },
+  {
+   "name": "recast-navigation-js",
+   "by": "Isaac Mason",
+   "url": "https://github.com/isaac-mason/recast-navigation-js#readme",
+   "code": "https://github.com/isaac-mason/recast-navigation-js",
+   "licence": "MIT",
+   "note": "Navigation meshes for 3D, on the web."
+  }
+ ],
+ "colour": "#f98b74"
+}
