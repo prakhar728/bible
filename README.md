@@ -19,7 +19,7 @@ It needs Claude Code and a Claude account. Your canvas is a private Claude page,
 
 ## The index
 
-`index/` holds the shared cards. The skill searches it on your own computer and downloads only the cards an idea needs.
+`index/` holds the shared cards. The skill downloads it once a day and searches it on your own computer, so nobody sees what you looked for.
 
 - `cards/`: one small file per card. Every card is a real thing, explained in plain words.
 - `pictures/`: the drawings.

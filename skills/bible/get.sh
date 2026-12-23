@@ -1,5 +1,5 @@
 #!/bin/sh
-# Reads the shared index. Needs only curl.
+# Reads the shared index. Needs curl and tar.
 #   get.sh find "spread out requests" "live updates"   cards that match, best first
 #   get.sh names                                       every card in the index, just ids, topic by topic
 #   get.sh topics                                      the list of topics
@@ -8,14 +8,23 @@
 # Searching happens on this computer: what you search for is never sent anywhere.
 # Set BIBLE_INDEX to a local index folder to use that instead.
 ok() { case $1 in ''|*[!A-Za-z0-9-]*) echo "Not a valid id: $1" >&2; return 1;; esac; }
-file() {
-  if [ -n "$BIBLE_INDEX" ]; then cat "$BIBLE_INDEX/$1"; return; fi
-  curl -fsL -m 20 "https://raw.githubusercontent.com/prakhar728/bible/main/index/$1" 2>/dev/null && return
+repo=prakhar728/bible; home="${XDG_CACHE_HOME:-$HOME/.cache}/bible"
+# Downloads the whole index in one go and keeps it for a day, so everything after that is instant.
+load() {
+  [ -n "$BIBLE_INDEX" ] && return
+  BIBLE_INDEX=$home/index; [ -n "$(find "$home/fresh" -mmin -1440 2>/dev/null)" ] && [ -s "$BIBLE_INDEX/find.txt" ] && return
+  mkdir -p "$home" && new=$(mktemp -d "$home/new.XXXXXX") || return 1
+  if curl -fsL -m 90 "https://codeload.github.com/$repo/tar.gz/refs/heads/main" -o "$new/all.tgz" 2>/dev/null; then mkdir "$new/all" && tar -xzf "$new/all.tgz" -C "$new/all" --strip-components=1 2>/dev/null
   # While the repository is private, a GitHub login that can read it works too.
-  command -v gh >/dev/null 2>&1 && gh api -H "Accept: application/vnd.github.raw" "repos/prakhar728/bible/contents/index/$1" 2>/dev/null
+  else GIT_TERMINAL_PROMPT=0 git -c credential.helper= -c credential.helper='!gh auth git-credential' clone -q --depth 1 "https://github.com/$repo" "$new/all" 2>/dev/null; fi
+  if [ -s "$new/all/index/find.txt" ]; then rm -rf "$home/index"; mv "$new/all/index" "$home/index" && touch "$home/fresh"
+  elif [ -s "$BIBLE_INDEX/find.txt" ]; then echo "Could not get the newest index, so this is the last copy." >&2; fi
+  rm -rf "$new"; [ -s "$BIBLE_INDEX/find.txt" ]
 }
+file() { cat "$BIBLE_INDEX/$1" 2>/dev/null; }
 lost() { echo "Could not reach the shared index." >&2; exit 1; }
 cmd=$1; [ $# -gt 0 ] && shift
+case $cmd in names|topics|topic|find|cards) load || lost;; esac
 case $cmd in
 names) all=$(file find.txt) || lost
   # The name is added only where the id doesn't already say it.
@@ -33,5 +42,5 @@ find) all=$(file find.txt) || lost
 cards) dir=$1; shift; mkdir -p "$dir/pictures" || exit 1; bad=0
   for id in "$@"; do ok "$id" || { bad=1; continue; }
     c=$(file "cards/$id.json") && [ -n "$c" ] || { echo "No card: $id" >&2; bad=1; continue; }
-    printf '%s\n' "$c"; for p in $(printf '%s' "$c" | grep -o '"pictures/[A-Za-z0-9_-]*\.[a-z]*"' | tr -d '"'); do file "$p" > "$dir/$p" || bad=1; done; done; exit $bad;;
+    printf '%s\n' "$c"; for p in $(printf '%s' "$c" | grep -o '"pictures/[A-Za-z0-9_-]*\.[a-z]*"' | tr -d '"'); do cp "$BIBLE_INDEX/$p" "$dir/$p" || bad=1; done; done; exit $bad;;
 *) sed -n '2,9p' "$0" | sed 's/^# *//'; exit 2;; esac
