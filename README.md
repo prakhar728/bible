@@ -21,6 +21,7 @@ It needs Claude Code and a Claude account. Your canvas is a private Claude page,
 
 - `topics.json` lists the topics. Each topic has its own file.
 - Every card is a real thing with a picture and a plain explanation. Most also have a link.
+- Many cards list polished, open-source versions under `ready`, with the author, code link and licence.
 - The card format is described in [`SKILL.md`](skills/bible/SKILL.md).
 
 To add cards, edit a topic file or add a new one, update `topics.json`, run `sh index/check.sh`, and open a pull request.

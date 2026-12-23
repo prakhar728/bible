@@ -25,6 +25,12 @@ for w in W:
             if len(o.get('say',''))>45:e.append(f'{i}: say is over 45 characters')
             if 'pic' in o and o['pic'] not in PICS:e.append(f"{i}: no ready-made picture called {o['pic']}")
             if o.get('url','https://')[:8]!='https://':e.append(f'{i}: url must start with https://')
+            for q in o.get('ready',[]):
+                for k in('name','by','url','code','licence','note'):
+                    if not q.get(k):e.append(f'{i}: ready item is missing {k}')
+                for k in('url','code'):
+                    if not str(q.get(k,'')).startswith('https://'):e.append(f'{i}: ready {k} must start with https://')
+            if len(o.get('ready',[]))>3:e.append(f'{i}: at most 3 ready items')
             if 'svg' in o:
                 if 'viewBox="0 0 372 162"' not in o['svg']:e.append(f'{i}: svg needs viewBox 0 0 372 162')
                 if re.search(r'<script|<image|href=.http',o['svg']):e.append(f'{i}: svg uses a script or an outside file')
@@ -41,6 +47,6 @@ for w in W:
 print('\n'.join(e) or 'Cards: fine');sys.exit(bool(e))
 P
 else echo "No Python here, so only the web links were checked."; fi
-out=$(grep -oE '"(url|css)": *"[^"]+"' "$f" | sed 's/^[^:]*: *"//;s/"$//' | sort -u | xargs -P 12 -I{} curl -sL -m 12 -A "Mozilla/5.0" -o /dev/null -w '%{http_code} {}\n' '{}' | grep -v '^200')
+out=$(grep -oE '"(url|css|code)": *"[^"]+"' "$f" | sed 's/^[^:]*: *"//;s/"$//' | sort -u | xargs -P 12 -I{} curl -sL -m 12 -A "Mozilla/5.0" -o /dev/null -w '%{http_code} {}\n' '{}' | grep -v '^200')
 [ -z "$out" ] && echo "Links: all open" || { echo "Links to look at:"; echo "$out"; bad=1; }
 exit $bad
