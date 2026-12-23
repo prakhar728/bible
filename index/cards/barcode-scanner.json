@@ -1,0 +1,29 @@
+{
+ "id": "barcode-scanner",
+ "topic": "mobile",
+ "name": "Barcode scanner",
+ "aka": [
+  "Code scanner"
+ ],
+ "when": "later",
+ "say": "Point the camera at it and know what it is",
+ "what": "Uses the camera to read a barcode or QR code. It only gives you the number or text inside, so to show a product name you need your own list or a product database.",
+ "tell": "Open the camera with a framing guide, read the code on the device, stop after the first good read and vibrate once. Let people type the code if scanning fails. Web support for the built-in Barcode Detection API is limited, so use a library.",
+ "words": "qr code reader scan product camera ean upc ticket ml kit",
+ "image": "pictures/barcode-scanner.svg",
+ "url": "https://developers.google.com/ml-kit/vision/barcode-scanning",
+ "ready": [
+  {
+   "name": "VisionCamera",
+   "by": "Margelo",
+   "url": "https://visioncamera.margelo.com",
+   "code": "https://github.com/margelo/react-native-vision-camera",
+   "licence": "MIT",
+   "note": "React Native camera with QR and barcodes."
+  }
+ ],
+ "links": [
+  "permission-prompt"
+ ],
+ "colour": "#a793f5"
+}

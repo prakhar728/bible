@@ -1,0 +1,35 @@
+{
+ "id": "safe-area",
+ "topic": "mobile",
+ "name": "Safe area",
+ "aka": [
+  "Safe area insets"
+ ],
+ "when": "now",
+ "say": "The notch is covering my button",
+ "what": "The part of a phone screen not hidden by the camera cutout, rounded corners, status bar or the home bar. Keep text and buttons inside it, while backgrounds can still fill the whole screen.",
+ "tell": "Keep all text and controls inside the safe area on every screen, and let backgrounds run edge to edge. Android 15 and later draws apps edge to edge (Google), so handle it there too. Web: add viewport-fit=cover and pad with env(safe-area-inset-top) and the other three. React Native: use react-native-safe-area-context.",
+ "words": "notch dynamic island cut off hidden behind home indicator insets edge",
+ "image": "pictures/safe-area.svg",
+ "try": {
+  "off": "pictures/safe-area-off.svg",
+  "on": "pictures/safe-area-on.svg",
+  "see": "Same screen twice. Look at the title and the Send button near the edges."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/env",
+ "ready": [
+  {
+   "name": "safe-area-context",
+   "by": "AppAndFlow",
+   "url": "https://rnsac.appandflow.com/",
+   "code": "https://github.com/appandflow/react-native-safe-area-context",
+   "licence": "MIT",
+   "note": "React Native. Gives the edge sizes."
+  }
+ ],
+ "links": [
+  "keyboard-avoidance",
+  "touch-target"
+ ],
+ "colour": "#a793f5"
+}

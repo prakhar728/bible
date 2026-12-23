@@ -1,0 +1,35 @@
+{
+ "id": "offline-mode",
+ "topic": "mobile",
+ "name": "Offline mode",
+ "aka": [
+  "Offline-first"
+ ],
+ "when": "later",
+ "say": "It should still work with no signal",
+ "what": "The app keeps what it needs on the phone, so people can read and often edit without a connection. The hard part is what happens when changes made offline clash with newer ones.",
+ "tell": "Save the data people need in a database on the phone and show screens from that copy, updating it from the server when online. Queue edits made offline and send them later, mark them as waiting, and decide what wins when two copies differ.",
+ "words": "works without internet airplane mode no connection offline first local data",
+ "image": "pictures/offline-mode.svg",
+ "try": {
+  "off": "pictures/offline-mode-off.svg",
+  "on": "pictures/offline-mode-on.svg",
+  "see": "No signal in both. One spins forever; the other still shows your list."
+ },
+ "url": "https://developer.android.com/topic/architecture/data-layer/offline-first",
+ "ready": [
+  {
+   "name": "Dexie.js",
+   "by": "Dexie team",
+   "url": "https://dexie.org",
+   "code": "https://github.com/dexie/Dexie.js",
+   "licence": "Apache-2.0",
+   "note": "Web. Keeps data in the browser."
+  }
+ ],
+ "links": [
+  "background-sync",
+  "progressive-web-app"
+ ],
+ "colour": "#a793f5"
+}

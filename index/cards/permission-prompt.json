@@ -1,0 +1,30 @@
+{
+ "id": "permission-prompt",
+ "topic": "mobile",
+ "name": "Permission prompt",
+ "aka": [
+  "Runtime permission"
+ ],
+ "when": "now",
+ "say": "The “Allow camera?” popup",
+ "what": "The system box asking to use the camera, location, contacts and so on. If people say no you may not be able to ask again, so ask only when they understand why.",
+ "tell": "Ask for each permission only when the person uses the feature that needs it, never all at first launch, and say plainly why. If they refuse, keep the rest of the app working. iPhone normally asks only once (Apple); on Android a second refusal stops the popup (Google). After that, offer a Settings link only when they try the feature again, without nagging.",
+ "words": "allow access camera location popup request permission denied privacy dialog",
+ "image": "pictures/permission-prompt.svg",
+ "url": "https://developer.android.com/training/permissions/requesting",
+ "ready": [
+  {
+   "name": "react-native-permissions",
+   "by": "zoontek",
+   "url": "https://github.com/zoontek/react-native-permissions",
+   "code": "https://github.com/zoontek/react-native-permissions",
+   "licence": "MIT",
+   "note": "React Native. Check and ask in one place."
+  }
+ ],
+ "links": [
+  "barcode-scanner",
+  "biometric-unlock"
+ ],
+ "colour": "#a793f5"
+}

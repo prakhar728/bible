@@ -1,0 +1,29 @@
+{
+ "id": "biometric-unlock",
+ "topic": "mobile",
+ "name": "Biometric unlock",
+ "aka": [
+  "Biometric authentication"
+ ],
+ "when": "later",
+ "say": "Open it with my face or fingerprint",
+ "what": "Letting people get back into your app with Face ID or a fingerprint. The phone does the checking and your app only hears yes or no. Faces and fingers can fail, so there must be another way in.",
+ "tell": "After the person has signed in once, unlock with the system’s biometric prompt, with the device passcode or your own password as the way back in (Google). Apple advises against adding your own on/off setting for it. Keep secrets in the Keychain or Keystore. iPhone: set NSFaceIDUsageDescription.",
+ "words": "face id touch id fingerprint face unlock sign in biometrics lock app",
+ "image": "pictures/biometric-unlock.svg",
+ "url": "https://developer.android.com/identity/sign-in/biometric-auth",
+ "ready": [
+  {
+   "name": "react-native-keychain",
+   "by": "oblador",
+   "url": "https://github.com/oblador/react-native-keychain",
+   "code": "https://github.com/oblador/react-native-keychain",
+   "licence": "MIT",
+   "note": "React Native. Locks secrets behind Face ID."
+  }
+ ],
+ "links": [
+  "permission-prompt"
+ ],
+ "colour": "#a793f5"
+}

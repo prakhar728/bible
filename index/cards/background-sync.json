@@ -1,0 +1,31 @@
+{
+ "id": "background-sync",
+ "topic": "mobile",
+ "name": "Background sync",
+ "when": "later",
+ "say": "Send it later, when the signal comes back",
+ "what": "Changes that could not be sent are kept and sent once the phone is online again, even if you have moved on. The phone decides exactly when, and some browsers don’t support it.",
+ "tell": "Store every unsent change on the phone and retry when the connection returns, also each time the app opens. Make retries safe so nothing is saved twice. Web: use the Background Synchronization API where it exists. Android: use WorkManager.",
+ "words": "retry later outbox send when online queue upload workmanager reconnect pending",
+ "image": "pictures/background-sync.svg",
+ "try": {
+  "off": "pictures/background-sync-off.svg",
+  "on": "pictures/background-sync-on.svg",
+  "see": "The signal returns. One message goes up by itself; the other stays stuck."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Background_Synchronization_API",
+ "ready": [
+  {
+   "name": "Workbox",
+   "by": "Google Chrome team",
+   "url": "https://developer.chrome.com/docs/workbox/modules/workbox-background-sync",
+   "code": "https://github.com/GoogleChrome/workbox",
+   "licence": "MIT",
+   "note": "Web. Replays failed requests later."
+  }
+ ],
+ "links": [
+  "offline-mode"
+ ],
+ "colour": "#a793f5"
+}
