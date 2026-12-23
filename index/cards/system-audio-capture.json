@@ -1,0 +1,40 @@
+{
+ "id": "system-audio-capture",
+ "topic": "recording",
+ "name": "System audio capture",
+ "aka": [
+  "Loopback recording",
+  "Desktop audio"
+ ],
+ "when": "later",
+ "say": "Record the sound my computer is playing",
+ "what": "Records what plays inside the computer, not what the mic hears. Support differs by system and browser. If it records other people, ask them first; laws differ by country and state.",
+ "tell": "On the web, use getDisplayMedia with audio and systemAudio: \"include\", then check an audio track really arrived, because it often does not. On desktop, use the system’s loopback or a virtual audio device. Ask everyone first; laws differ by country and state. Do not capture audio you have no right to copy.",
+ "words": "desktop sound loopback internal audio stereo mix what u hear zoom call",
+ "image": "pictures/system-audio-capture.svg",
+ "url": "https://support.audacityteam.org/basics/recording-desktop-audio",
+ "ready": [
+  {
+   "name": "BlackHole",
+   "by": "Existential Audio",
+   "url": "https://github.com/ExistentialAudio/BlackHole",
+   "code": "https://github.com/ExistentialAudio/BlackHole",
+   "licence": "GPL-3.0",
+   "note": "Mac virtual cable. GPL, or buy a licence."
+  },
+  {
+   "name": "Audacity",
+   "by": "Audacity team",
+   "url": "https://support.audacityteam.org/basics/recording-desktop-audio",
+   "code": "https://github.com/audacity/audacity",
+   "licence": "GPL-3.0",
+   "note": "Records system sound on Windows, Linux. GPL."
+  }
+ ],
+ "links": [
+  "consent",
+  "recorder",
+  "input-device-picker"
+ ],
+ "colour": "#f98b74"
+}

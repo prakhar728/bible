@@ -4,15 +4,25 @@
  "name": "MediaRecorder",
  "when": "now",
  "say": "A record button inside my app",
- "what": "The browser's built-in recorder. It captures the microphone with no install. Phones may stop it when the screen locks, and a crash can lose everything unless you save as you go.",
- "tell": "Build a web app that records the microphone with the MediaRecorder API. Save chunks to IndexedDB every few seconds so a crash does not lose the recording.",
+ "what": "The browser’s built-in recorder: nothing to install. Save the pieces as they arrive, or a crash can lose the take. A locked phone screen can cut the mic. Ask everyone first; laws differ by country and state.",
+ "tell": "Record the microphone with getUserMedia and MediaRecorder. Call start() with a time slice of a few seconds and save each chunk to IndexedDB, so a crash does not lose everything. Check MediaRecorder.isTypeSupported() before choosing a format. Show clearly when recording is on, and test on real phones what happens when the screen locks. Ask everyone first; laws differ by country and state.",
+ "words": "microphone mic voice capture browser web app start stop",
+ "image": "pictures/recorder.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder",
+ "ready": [
+  {
+   "name": "wavesurfer.js Record",
+   "by": "katspaugh",
+   "url": "https://wavesurfer.xyz/examples/?record.js",
+   "code": "https://github.com/katspaugh/wavesurfer.js",
+   "licence": "BSD-3-Clause",
+   "note": "Web library: records mic, draws waveform."
+  }
+ ],
  "links": [
-  "multitrack",
-  "waveform",
+  "level-meter",
+  "input-device-picker",
   "consent"
  ],
- "words": "microphone mic voice capture browser web app start stop",
- "url": "https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder",
- "image": "pictures/recorder.svg",
  "colour": "#f98b74"
 }

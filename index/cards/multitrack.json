@@ -4,14 +4,38 @@
  "name": "Multitrack recording",
  "when": "later",
  "say": "Record each person separately",
- "what": "Every voice gets its own file, so you can fix one without touching the other. It needs one microphone per person. It can wait if you record alone.",
- "tell": "Record each speaker to a separate, time-aligned track and mix them only on export.",
+ "what": "Every voice gets its own track, so you can fix or turn down one without touching the others. It needs a mic per person. Ask everyone first; laws differ by country and state.",
+ "tell": "Record each speaker from their own microphone to a separate, time-aligned track, and mix them only on export. Several USB mics count as separate devices; one interface with several inputs is simpler. Let each track be muted and turned up or down on its own. Ask everyone first; laws differ by country and state.",
+ "words": "guest two people tracks separate microphones talking over each other",
+ "image": "pictures/multitrack.svg",
+ "try": {
+  "off": "pictures/multitrack-off.svg",
+  "on": "pictures/multitrack-on.svg",
+  "see": "Turn the loud guest down. Off, your voice shrinks too. On, only theirs does."
+ },
+ "url": "https://en.wikipedia.org/wiki/Multitrack_recording",
+ "ready": [
+  {
+   "name": "Ardour",
+   "by": "Ardour team",
+   "url": "https://ardour.org/",
+   "code": "https://github.com/Ardour/ardour",
+   "licence": "GPL-2.0",
+   "note": "Studio app, paid builds from US$1. GPL."
+  },
+  {
+   "name": "Audacity",
+   "by": "Audacity team",
+   "url": "https://www.audacityteam.org/",
+   "code": "https://github.com/audacity/audacity",
+   "licence": "GPL-3.0",
+   "note": "Free. Records one device at a time. GPL."
+  }
+ ],
  "links": [
   "double-ender",
-  "loudness"
+  "sync-clap",
+  "consent"
  ],
- "words": "guest two people tracks separate microphones talking over each other",
- "url": "https://en.wikipedia.org/wiki/Multitrack_recording",
- "image": "pictures/multitrack.svg",
  "colour": "#f98b74"
 }
