@@ -1,0 +1,36 @@
+{
+ "id": "autoscaling",
+ "topic": "traffic",
+ "name": "Autoscaling",
+ "aka": [
+  "Auto scaling"
+ ],
+ "when": "later",
+ "say": "Add servers by itself when it gets busy",
+ "what": "Servers are added when load rises and removed when it falls, so you don’t pay for the peak all day. New ones take time to start, and a bug or an attack can run up the bill.",
+ "tell": "Skip it while a fixed number of servers comfortably handles your busiest times. Otherwise scale the app on a measured signal such as CPU use, requests per server or queue length, set a minimum and a maximum, scale down more slowly than up (Kubernetes waits 5 minutes by default), and add a spending alert.",
+ "words": "auto scaling automatic elastic spikes traffic surge scale to demand cloud bill",
+ "image": "pictures/autoscaling.svg",
+ "try": {
+  "off": "pictures/autoscaling-off.svg",
+  "on": "pictures/autoscaling-on.svg",
+  "see": "Same rush of traffic. Off, two servers buckle. On, more join, then leave."
+ },
+ "url": "https://en.wikipedia.org/wiki/Autoscaling",
+ "ready": [
+  {
+   "name": "KEDA",
+   "by": "KEDA project (CNCF)",
+   "url": "https://keda.sh",
+   "code": "https://github.com/kedacore/keda",
+   "licence": "Apache-2.0",
+   "note": "Kubernetes. Scales on queues and events."
+  }
+ ],
+ "links": [
+  "scale",
+  "health-check",
+  "load-shedding"
+ ],
+ "colour": "#74a9f7"
+}

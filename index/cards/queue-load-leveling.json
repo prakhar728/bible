@@ -1,0 +1,25 @@
+{
+ "id": "queue-load-leveling",
+ "topic": "traffic",
+ "name": "Queue-based load leveling",
+ "aka": [
+  "Load leveling"
+ ],
+ "when": "later",
+ "say": "Don’t let a sudden rush crush my database",
+ "what": "Requests wait in a queue and are worked through at a steady pace, so a spike doesn’t hit the slow part all at once. The answer arrives later, and if the rush never ends the line just grows.",
+ "tell": "For work that need not finish while the user waits, put it on a queue and let workers take jobs at a fixed rate the database can stand. Show the user it is pending. Make jobs safe to run twice, and alert when the queue keeps growing.",
+ "words": "spikes bursts smooth traffic flash sale write later peak",
+ "image": "pictures/queue-load-leveling.svg",
+ "try": {
+  "off": "pictures/queue-load-leveling-off.svg",
+  "on": "pictures/queue-load-leveling-on.svg",
+  "see": "Same burst. Off, it all hits the database. On, it waits and drips in."
+ },
+ "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/queue-based-load-leveling",
+ "links": [
+  "load-shedding",
+  "thundering-herd"
+ ],
+ "colour": "#74a9f7"
+}

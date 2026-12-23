@@ -2,15 +2,17 @@
  "id": "rr",
  "topic": "traffic",
  "name": "Round robin",
- "when": "later",
- "say": "Take turns, one each",
- "what": "Server 1, server 2, server 3, then back to 1. Simple, and a good default when requests are similar.",
- "tell": "Balance the load with round robin.",
- "pic": "lb0",
+ "when": "either",
+ "say": "Give each server a turn",
+ "what": "Server 1, server 2, server 3, then back to 1. Simple and fair when requests cost about the same. It doesn’t notice that one server is still stuck on a slow job.",
+ "tell": "Balance requests with round robin: each new one goes to the next server in the list. It is the usual default (nginx uses it when you name no method). Give stronger servers a higher weight. Switch to least connections if some requests run much longer than others.",
+ "words": "take turns rotate in order one each rotation weighted even split",
+ "image": "pictures/rr.svg",
+ "url": "https://nginx.org/en/docs/http/load_balancing.html",
  "links": [
   "least",
-  "ip-hash"
+  "ip-hash",
+  "lb"
  ],
- "url": "https://nginx.org/en/docs/http/load_balancing.html",
  "colour": "#74a9f7"
 }

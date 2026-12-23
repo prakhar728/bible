@@ -1,0 +1,21 @@
+{
+ "id": "tail-latency",
+ "topic": "traffic",
+ "name": "Tail latency",
+ "aka": [
+  "p99 latency",
+  "99th percentile latency"
+ ],
+ "when": "later",
+ "say": "Fast for me, but slow for some people",
+ "what": "The slowest few requests, often reported as p99: the time that 99 in 100 beat. An average can look great while some people wait many times longer.",
+ "tell": "Track the 50th, 95th and 99th percentile response times for each main endpoint, and alert on the high ones, not on the average. Then trace some of the slow requests to see where their time went. Set timeouts on calls to other services.",
+ "words": "p99 p95 percentile slowest outliers average hides sometimes slow long tail",
+ "image": "pictures/tail-latency.svg",
+ "url": "https://sre.google/sre-book/service-level-objectives/",
+ "links": [
+  "latency-throughput",
+  "bottleneck"
+ ],
+ "colour": "#74a9f7"
+}

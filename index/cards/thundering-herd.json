@@ -1,0 +1,20 @@
+{
+ "id": "thundering-herd",
+ "topic": "traffic",
+ "name": "Thundering herd",
+ "aka": [
+  "Thundering herd problem"
+ ],
+ "when": "later",
+ "say": "Everyone rushes back at once and it dies",
+ "what": "Lots of waiting clients or processes wake at the same moment and pile onto one thing, such as a server just back up or a cache entry just expired. Random delays spread them out.",
+ "tell": "Add random jitter to retry delays, reconnects, cache expiry times and scheduled jobs, so they don’t all fire together. Back off longer after each failure and cap the retries. When a popular cache entry expires, let one request rebuild it while the others wait or get the old copy.",
+ "words": "everyone retries at once reconnect storm crashes again after restart stampede jitter retry storm",
+ "image": "pictures/thundering-herd.svg",
+ "url": "https://en.wikipedia.org/wiki/Thundering_herd_problem",
+ "links": [
+  "load-shedding",
+  "queue-load-leveling"
+ ],
+ "colour": "#74a9f7"
+}

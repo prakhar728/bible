@@ -1,0 +1,43 @@
+{
+ "id": "reverse-proxy",
+ "topic": "traffic",
+ "name": "Reverse proxy",
+ "when": "either",
+ "say": "Put something in front of my server",
+ "what": "A server that takes visitors’ requests and passes them on to your app, which stays out of sight. A common place to handle HTTPS, caching and sending different paths to different apps.",
+ "tell": "Put a reverse proxy in front of the app: end HTTPS there, forward to the app on a private port, and pass the visitor’s real address in a header such as X-Forwarded-For. Trust that header only from your own proxy. Many hosting platforms already do this for you.",
+ "words": "proxy server forward https termination hide backend port in front",
+ "image": "pictures/reverse-proxy.svg",
+ "url": "https://en.wikipedia.org/wiki/Reverse_proxy",
+ "ready": [
+  {
+   "name": "Caddy",
+   "by": "Matt Holt and contributors",
+   "url": "https://caddyserver.com",
+   "code": "https://github.com/caddyserver/caddy",
+   "licence": "Apache-2.0",
+   "note": "Short config, sets up HTTPS by itself."
+  },
+  {
+   "name": "nginx",
+   "by": "nginx team (F5)",
+   "url": "https://docs.f5.com/nginx/admin-guide/web-server/reverse-proxy/",
+   "code": "https://github.com/nginx/nginx",
+   "licence": "BSD-2-Clause",
+   "note": "The classic. Some extras are paid."
+  },
+  {
+   "name": "Traefik",
+   "by": "Traefik Labs",
+   "url": "https://traefik.io",
+   "code": "https://github.com/traefik/traefik",
+   "licence": "MIT",
+   "note": "Finds Docker and Kubernetes services itself."
+  }
+ ],
+ "links": [
+  "lb",
+  "gate"
+ ],
+ "colour": "#74a9f7"
+}

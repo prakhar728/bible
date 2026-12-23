@@ -3,25 +3,26 @@
  "topic": "traffic",
  "name": "API gateway",
  "when": "later",
- "say": "One front door for everything",
- "what": "A single entrance that checks who you are and sends you to the right service.",
- "tell": "Route all client traffic through one API gateway.",
- "pic": "gate",
- "links": [
-  "lb",
-  "rate"
- ],
- "words": "entrance login route",
- "url": "https://en.wikipedia.org/wiki/API_management",
+ "say": "One front door for all my services",
+ "what": "A single entrance that receives every request and passes it to the right service. It can also check sign-ins and limit traffic. It is one more thing to run, and if it goes down everything does.",
+ "tell": "Route client requests through one API gateway that forwards by path, checks authentication and applies rate limits, and run more than one copy of it. Keep business rules in the services, not in the gateway. A single app with one backend does not need one.",
+ "words": "single entry point entrance router central auth",
+ "image": "pictures/gate.svg",
+ "url": "https://microservices.io/patterns/apigateway.html",
  "ready": [
   {
-   "name": "Kong",
-   "by": "Kong",
-   "url": "https://github.com/Kong/kong",
-   "code": "https://github.com/Kong/kong",
+   "name": "Apache APISIX",
+   "by": "Apache Software Foundation",
+   "url": "https://apisix.apache.org",
+   "code": "https://github.com/apache/apisix",
    "licence": "Apache-2.0",
-   "note": "Big. For many services."
+   "note": "Routing and limits you can change live."
   }
+ ],
+ "links": [
+  "reverse-proxy",
+  "microservices",
+  "rate"
  ],
  "colour": "#74a9f7"
 }

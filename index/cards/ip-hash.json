@@ -2,15 +2,20 @@
  "id": "ip-hash",
  "topic": "traffic",
  "name": "IP hash",
- "when": "later",
- "say": "Same person, same server every time",
- "what": "It uses the visitor’s address to pick a server, so they normally land on the same one each time.",
- "tell": "Use IP hash load balancing so each client stays on one server.",
- "pic": "lb2",
- "links": [
-  "rr",
-  "ws"
+ "aka": [
+  "Source IP hash"
  ],
+ "when": "either",
+ "say": "Let their address pick the server",
+ "what": "A sum on the visitor’s network address picks the server, so the same address lands on the same one. But a whole office can share an address, and phones change theirs.",
+ "tell": "Balance by a hash of the client IP so one address keeps reaching the same server (nginx: ip_hash, which for IPv4 looks only at the first three numbers). If a CDN or proxy sits in front, hash the real client address, not the proxy’s. Better still, keep sessions in a store every server shares.",
+ "words": "source ip affinity same server by address hashing client ip_hash",
+ "image": "pictures/ip-hash.svg",
  "url": "https://nginx.org/en/docs/http/load_balancing.html",
+ "links": [
+  "sticky-session",
+  "consistent-hashing",
+  "rr"
+ ],
  "colour": "#74a9f7"
 }

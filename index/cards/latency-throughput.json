@@ -1,0 +1,27 @@
+{
+ "id": "latency-throughput",
+ "topic": "traffic",
+ "name": "Latency vs throughput",
+ "when": "either",
+ "say": "Is it slow, or just too crowded?",
+ "what": "Latency is how long one request takes. Throughput is how many get done per second. A system can do well at one and badly at the other, and pushing it near full usually makes waits longer.",
+ "tell": "Measure both before optimising: response time (percentiles, not just the average) and requests per second, under realistic traffic. Say which one is the goal. Batching and queues can raise throughput while making each request wait longer.",
+ "words": "response time delay bandwidth capacity speed rps lag",
+ "image": "pictures/latency-throughput.svg",
+ "url": "https://en.wikipedia.org/wiki/Network_performance",
+ "ready": [
+  {
+   "name": "autocannon",
+   "by": "Matteo Collina",
+   "url": "https://github.com/mcollina/autocannon",
+   "code": "https://github.com/mcollina/autocannon",
+   "licence": "MIT",
+   "note": "Node tool. Shows both for your server."
+  }
+ ],
+ "links": [
+  "tail-latency",
+  "bottleneck"
+ ],
+ "colour": "#74a9f7"
+}

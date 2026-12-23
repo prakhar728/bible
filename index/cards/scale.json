@@ -2,16 +2,20 @@
  "id": "scale",
  "topic": "traffic",
  "name": "Horizontal scaling",
+ "aka": [
+  "Scaling out"
+ ],
  "when": "later",
  "say": "Just add more computers",
- "what": "You handle more users by adding machines, instead of buying one bigger machine.",
- "tell": "Keep the API servers stateless so they can scale horizontally.",
- "pic": "scale",
- "links": [
-  "lb",
-  "repl"
- ],
- "words": "grow more users bigger machines",
+ "what": "You handle more users by adding machines that share the work, instead of buying one bigger machine. It only works smoothly if any machine can serve any request.",
+ "tell": "Don’t bother while one server copes; a bigger server is often the simpler next step. When you need more, make the app able to run as identical copies behind a load balancer: no sessions, uploads or scheduled jobs that live on one machine only. The database usually needs its own plan.",
+ "words": "scale out add servers more machines grow handle more users",
+ "image": "pictures/scale.svg",
  "url": "https://en.wikipedia.org/wiki/Scalability",
+ "links": [
+  "vertical-scaling",
+  "stateless-server",
+  "lb"
+ ],
  "colour": "#74a9f7"
 }

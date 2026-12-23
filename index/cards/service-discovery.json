@@ -1,0 +1,27 @@
+{
+ "id": "service-discovery",
+ "topic": "traffic",
+ "name": "Service discovery",
+ "when": "later",
+ "say": "How do my services find each other?",
+ "what": "A live list of which services are running and where, so they can call each other by name even as machines come and go. Many platforms have it built in.",
+ "tell": "With one app and its database you don’t need this: put the address in a setting. With several services, have them call each other by name, not by a hard-coded IP address. Use what the platform gives first (Kubernetes Services with DNS, Docker Compose service names), and add a separate registry only if you have none.",
+ "words": "service registry find servers by name changing ip addresses lookup",
+ "image": "pictures/service-discovery.svg",
+ "url": "https://microservices.io/patterns/service-registry.html",
+ "ready": [
+  {
+   "name": "Eureka",
+   "by": "Netflix",
+   "url": "https://github.com/Netflix/eureka/wiki",
+   "code": "https://github.com/Netflix/eureka",
+   "licence": "Apache-2.0",
+   "note": "A registry for Java services."
+  }
+ ],
+ "links": [
+  "microservices",
+  "health-check"
+ ],
+ "colour": "#74a9f7"
+}

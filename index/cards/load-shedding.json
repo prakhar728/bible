@@ -1,0 +1,41 @@
+{
+ "id": "load-shedding",
+ "topic": "traffic",
+ "name": "Load shedding",
+ "when": "later",
+ "say": "Turn some away so the rest still work",
+ "what": "When a server is nearly full it refuses extra requests straight away, so the ones it accepts still finish. Without it, everyone can end up waiting and nobody gets served.",
+ "tell": "Give each server a limit, such as requests in progress or signs of strain like lag and memory. Past it, answer 503 quickly instead of queueing, turning away less important work first and keeping health checks and key actions such as paying. Find the limit by load testing, and count what you reject.",
+ "words": "overload 503 reject excess drop server full crash under traffic brownout",
+ "image": "pictures/load-shedding.svg",
+ "try": {
+  "off": "pictures/load-shedding-off.svg",
+  "on": "pictures/load-shedding-on.svg",
+  "see": "Off, it takes everyone and fails. On, extras get a 503 and the rest finish."
+ },
+ "url": "https://builder.aws.com/content/3Eun1EEyX6p2e3VYNyRLSJzLuMV/using-load-shedding-to-avoid-overload",
+ "ready": [
+  {
+   "name": "under-pressure",
+   "by": "Fastify team",
+   "url": "https://github.com/fastify/under-pressure",
+   "code": "https://github.com/fastify/under-pressure",
+   "licence": "MIT",
+   "note": "Fastify. Sends 503 when the process is busy."
+  },
+  {
+   "name": "concurrency-limits",
+   "by": "Netflix",
+   "url": "https://github.com/Netflix/concurrency-limits",
+   "code": "https://github.com/Netflix/concurrency-limits",
+   "licence": "Apache-2.0",
+   "note": "Java. Works out the limit by itself."
+  }
+ ],
+ "links": [
+  "rate",
+  "queue-load-leveling",
+  "waiting-room"
+ ],
+ "colour": "#74a9f7"
+}

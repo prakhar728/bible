@@ -1,0 +1,20 @@
+{
+ "id": "stateless-server",
+ "topic": "traffic",
+ "name": "Stateless server",
+ "aka": [
+  "Stateless processes"
+ ],
+ "when": "now",
+ "say": "So any server can answer anyone",
+ "what": "The server remembers nothing between requests: anything worth keeping lives in a shared database or comes with the request. Copies become swappable, at the price of extra lookups.",
+ "tell": "Keep no user data in the app’s memory or local disk between requests. Put sessions in a database or cache every copy can reach (or a signed cookie), and uploads in object storage. Then any copy can be added, restarted or removed.",
+ "words": "stateless no memory interchangeable servers shared session store twelve factor lose sessions restart",
+ "image": "pictures/stateless-server.svg",
+ "url": "https://12factor.net/processes",
+ "links": [
+  "sticky-session",
+  "scale"
+ ],
+ "colour": "#74a9f7"
+}

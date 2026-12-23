@@ -1,0 +1,35 @@
+{
+ "id": "sharding",
+ "topic": "traffic",
+ "name": "Sharding",
+ "when": "later",
+ "say": "My database got too big for one machine",
+ "what": "Split the rows across several databases, each holding its own slice, such as names A to H. It adds a lot of complexity: questions that touch every slice get slow or awkward. Try simpler fixes first.",
+ "tell": "Don’t shard a new app. Consider it only when indexes, caching, a bigger server and read replicas are not enough. Pick a shard key that most queries include and that spreads load evenly, often something like a customer id, and plan how to move data when you add a shard.",
+ "words": "split database shards partitioning too much data scale the database shard key",
+ "image": "pictures/sharding.svg",
+ "url": "https://en.wikipedia.org/wiki/Database_sharding",
+ "ready": [
+  {
+   "name": "Vitess",
+   "by": "Vitess project (CNCF)",
+   "url": "https://vitess.io",
+   "code": "https://github.com/vitessio/vitess",
+   "licence": "Apache-2.0",
+   "note": "Sharding for MySQL."
+  },
+  {
+   "name": "Citus",
+   "by": "Citus Data (Microsoft)",
+   "url": "https://www.citusdata.com",
+   "code": "https://github.com/citusdata/citus",
+   "licence": "AGPL-3.0",
+   "note": "Postgres extension. AGPL licence."
+  }
+ ],
+ "links": [
+  "consistent-hashing",
+  "scale"
+ ],
+ "colour": "#74a9f7"
+}

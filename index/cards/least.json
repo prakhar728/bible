@@ -2,15 +2,24 @@
  "id": "least",
  "topic": "traffic",
  "name": "Least connections",
- "when": "later",
+ "aka": [
+  "Least-connected"
+ ],
+ "when": "either",
  "say": "Send it to whoever is least busy",
- "what": "New requests go to the server with the fewest open connections. Better when some requests take much longer.",
- "tell": "Balance the load with least connections.",
- "pic": "lb1",
+ "what": "Each new request goes to the server handling the fewest right now. Helps when some requests take much longer than others. It counts open connections, not how hard each one is working.",
+ "tell": "Balance requests with least connections, so a new request goes to the server with the fewest active ones (nginx: add least_conn to the upstream block). Use server weights if the machines differ in size.",
+ "words": "least busy shortest line least loaded freest server least_conn",
+ "image": "pictures/least.svg",
+ "try": {
+  "off": "pictures/least-off.svg",
+  "on": "pictures/least-on.svg",
+  "see": "The blue one is new. Off, it takes its turn. On, it joins the shortest pile."
+ },
+ "url": "https://nginx.org/en/docs/http/load_balancing.html",
  "links": [
   "rr",
-  "ip-hash"
+  "lb"
  ],
- "url": "https://nginx.org/en/docs/http/load_balancing.html",
  "colour": "#74a9f7"
 }

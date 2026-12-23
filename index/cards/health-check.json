@@ -1,0 +1,26 @@
+{
+ "id": "health-check",
+ "topic": "traffic",
+ "name": "Health check",
+ "aka": [
+  "Health endpoint",
+  "Readiness probe"
+ ],
+ "when": "now",
+ "say": "Stop sending people to a dead server",
+ "what": "An address the app answers to say “I’m fine”. It gets asked every few seconds, and a copy that stops answering gets no more visitors. Check too much and one slow database can take every copy out.",
+ "tell": "Add a cheap health endpoint that returns 200 when this copy can serve requests, and point the load balancer or host at it. Remove a copy only after a few failures in a row (Kubernetes defaults: every 10 seconds, 3 failures). Keep “restart me” and “send me traffic” as separate checks.",
+ "words": "healthz ping alive dead server readiness liveness probe endpoint",
+ "image": "pictures/health-check.svg",
+ "try": {
+  "off": "pictures/health-check-off.svg",
+  "on": "pictures/health-check-on.svg",
+  "see": "One server has died. Off, requests still go to it. On, they go around."
+ },
+ "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/health-endpoint-monitoring",
+ "links": [
+  "lb",
+  "autoscaling"
+ ],
+ "colour": "#74a9f7"
+}

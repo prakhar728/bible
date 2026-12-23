@@ -1,0 +1,27 @@
+{
+ "id": "sticky-session",
+ "topic": "traffic",
+ "name": "Sticky session",
+ "aka": [
+  "Session affinity",
+  "Session persistence"
+ ],
+ "when": "either",
+ "say": "Keep each user on the server they started on",
+ "what": "The load balancer sends a visitor back to the same server every time, usually by setting a cookie, so what that server remembers is still there. If it dies, that memory goes with it.",
+ "tell": "Turn on sticky sessions only when something really must stay on one server, such as an older app that keeps sessions in memory. Use the load balancer’s cookie option with an expiry. The better fix is a shared session store, so any server will do.",
+ "words": "session affinity persistence same server cookie cart disappears logged out randomly stickiness",
+ "image": "pictures/sticky-session.svg",
+ "try": {
+  "off": "pictures/sticky-session-off.svg",
+  "on": "pictures/sticky-session-on.svg",
+  "see": "Off, the next server has no cart. On, they always go back to it."
+ },
+ "url": "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/edit-target-group-attributes.html#sticky-sessions",
+ "links": [
+  "stateless-server",
+  "ip-hash",
+  "lb"
+ ],
+ "colour": "#74a9f7"
+}

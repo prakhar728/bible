@@ -1,0 +1,32 @@
+{
+ "id": "consistent-hashing",
+ "topic": "traffic",
+ "name": "Consistent hashing",
+ "when": "later",
+ "say": "Add a server without reshuffling everything",
+ "what": "A way of deciding which server holds what, so adding or removing one moves only a small share of items. With the simple method, nearly everything moves and caches go cold.",
+ "tell": "When keys are spread over a changing set of cache or data servers, use consistent hashing (many points per server on the ring) instead of hash modulo server count. Use a tested library or a built-in option (nginx: hash $request_uri consistent).",
+ "words": "hash ring ketama add node rebalance keys move remap modulo virtual nodes",
+ "image": "pictures/consistent-hashing.svg",
+ "try": {
+  "off": "pictures/consistent-hashing-off.svg",
+  "on": "pictures/consistent-hashing-on.svg",
+  "see": "A blue server joins. Count how many dots change owner."
+ },
+ "url": "https://en.wikipedia.org/wiki/Consistent_hashing",
+ "ready": [
+  {
+   "name": "consistent",
+   "by": "Burak Sezer",
+   "url": "https://github.com/buraksezer/consistent",
+   "code": "https://github.com/buraksezer/consistent",
+   "licence": "MIT",
+   "note": "Go. Also caps how full a server gets."
+  }
+ ],
+ "links": [
+  "sharding",
+  "ip-hash"
+ ],
+ "colour": "#74a9f7"
+}
