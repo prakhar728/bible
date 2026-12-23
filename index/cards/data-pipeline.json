@@ -1,0 +1,39 @@
+{
+ "id": "data-pipeline",
+ "topic": "automation",
+ "name": "Data pipeline (ETL)",
+ "aka": [
+  "Extract, transform, load"
+ ],
+ "when": "later",
+ "say": "Move data from there to here, cleaned up",
+ "what": "Steps that collect data from one place, tidy it and load it somewhere else, usually on a schedule. Bad or changed source data can flow straight through unnoticed.",
+ "tell": "Extract, transform, then load. Keep the raw input, check rows and reject bad ones with a reason, and make reruns safe so nothing is loaded twice. Fetch only what changed since last time, and alert when a run fails or brings in nothing.",
+ "words": "etl elt import sync move transform clean data warehouse nightly",
+ "image": "pictures/data-pipeline.svg",
+ "url": "https://en.wikipedia.org/wiki/Extract,_transform,_load",
+ "ready": [
+  {
+   "name": "dlt",
+   "by": "dltHub",
+   "url": "https://dlthub.com/docs",
+   "code": "https://github.com/dlt-hub/dlt",
+   "licence": "Apache-2.0",
+   "note": "Python library for loading data."
+  },
+  {
+   "name": "Meltano",
+   "by": "Matatika",
+   "url": "https://meltano.com/",
+   "code": "https://github.com/meltano/meltano",
+   "licence": "MIT",
+   "note": "Command line. Paid cloud is optional."
+  }
+ ],
+ "links": [
+  "cron-job",
+  "workflow-automation",
+  "batch-processing"
+ ],
+ "colour": "#56c7c0"
+}

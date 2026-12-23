@@ -1,0 +1,34 @@
+{
+ "id": "pdf-generation",
+ "topic": "automation",
+ "name": "PDF generation",
+ "when": "later",
+ "say": "Give people a PDF they can download",
+ "what": "The app builds a document such as an invoice or ticket from its own data. PDFs look the same everywhere, but long tables, page breaks and missing fonts take care.",
+ "tell": "Make the PDF from a template on the server or with a PDF library. Embed the fonts, set the paper size, and test very long names, many rows and non-English text. For HTML templates, control page breaks with print CSS.",
+ "words": "create export download bill report ticket certificate printable document",
+ "image": "pictures/pdf-generation.svg",
+ "ready": [
+  {
+   "name": "WeasyPrint",
+   "by": "Kozea and CourtBouillon",
+   "url": "https://weasyprint.org",
+   "code": "https://github.com/Kozea/WeasyPrint",
+   "licence": "BSD-3-Clause",
+   "note": "Python, HTML and CSS to PDF. Use 70 or newer."
+  },
+  {
+   "name": "react-pdf",
+   "by": "Diego Muracciole",
+   "url": "https://react-pdf.org",
+   "code": "https://github.com/diegomura/react-pdf",
+   "licence": "MIT",
+   "note": "Build the PDF with React components."
+  }
+ ],
+ "links": [
+  "invoice",
+  "headless-browser"
+ ],
+ "colour": "#56c7c0"
+}

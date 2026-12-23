@@ -1,0 +1,40 @@
+{
+ "id": "clipboard-manager",
+ "topic": "automation",
+ "name": "Clipboard manager",
+ "when": "later",
+ "say": "Get back the thing I copied before this one",
+ "what": "Keeps a history of what you copy, so older items can be pasted again. That history can hold passwords and private text unless they are left out.",
+ "tell": "Keep a searchable history with a size limit and a clear button. Skip items marked secret or temporary (macOS: the nspasteboard.org markers), store it only on the device, and open it with a hotkey.",
+ "words": "copy paste history multiple copies lost clipboard previous",
+ "image": "pictures/clipboard-manager.svg",
+ "try": {
+  "off": "pictures/clipboard-manager-off.svg",
+  "on": "pictures/clipboard-manager-on.svg",
+  "see": "Three things copied. Off, only the last is left. On, all three are."
+ },
+ "url": "https://en.wikipedia.org/wiki/Clipboard_manager",
+ "ready": [
+  {
+   "name": "Maccy",
+   "by": "p0deje",
+   "url": "https://maccy.app",
+   "code": "https://github.com/p0deje/Maccy",
+   "licence": "MIT",
+   "note": "macOS 14+. Get it only from maccy.app."
+  },
+  {
+   "name": "CopyQ",
+   "by": "hluk",
+   "url": "https://github.com/hluk/CopyQ",
+   "code": "https://github.com/hluk/CopyQ",
+   "licence": "GPL-3.0",
+   "note": "Windows, macOS and Linux. GPL."
+  }
+ ],
+ "links": [
+  "global-hotkey",
+  "menu-bar-app"
+ ],
+ "colour": "#56c7c0"
+}

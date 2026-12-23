@@ -1,0 +1,28 @@
+{
+ "id": "email-parsing",
+ "topic": "automation",
+ "name": "Email parsing",
+ "when": "later",
+ "say": "Pull the order number out of these emails",
+ "what": "A program reads incoming emails and picks out details such as order numbers or dates. Senders change their wording and layouts, so it can quietly start missing things.",
+ "tell": "Decode the message with an email library, not by splitting raw text. Take only the fields you need, check their format, and set aside any email that does not match for a person. Treat contents and attachments as untrusted: the sender address can be faked.",
+ "words": "read inbox extract from mail receipts incoming automatically attachments",
+ "image": "pictures/email-parsing.svg",
+ "url": "https://docs.python.org/3/library/email.parser.html",
+ "links": [
+  "data-pipeline",
+  "ocr",
+  "trigger-and-action"
+ ],
+ "ready": [
+  {
+   "name": "postal-mime",
+   "by": "Andris Reinman",
+   "url": "https://postal-mime.postalsys.com",
+   "code": "https://github.com/postalsys/postal-mime",
+   "licence": "MIT-0",
+   "note": "JavaScript. Free, no credit needed."
+  }
+ ],
+ "colour": "#56c7c0"
+}

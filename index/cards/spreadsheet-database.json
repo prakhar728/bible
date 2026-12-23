@@ -1,0 +1,27 @@
+{
+ "id": "spreadsheet-database",
+ "topic": "automation",
+ "name": "Spreadsheet as a database",
+ "when": "either",
+ "say": "Can’t I just keep it all in a Google Sheet?",
+ "what": "The app reads and writes rows in a spreadsheet you can also edit by hand. Fine for small, simple lists; it struggles with heavy use, linked data and private records.",
+ "tell": "Use it only for small, low-traffic data. Keep one header row and an ID column, call the sheet from the server so keys stay secret, check values on read, and cache reads. Google Sheets API limits requests per minute (60 per user each for reads and writes).",
+ "words": "google sheets excel airtable backend no database simple storage rows",
+ "image": "pictures/spreadsheet-database.svg",
+ "url": "https://blog.n8n.io/google-sheets-as-database/",
+ "ready": [
+  {
+   "name": "node-google-spreadsheet",
+   "by": "Theo Ephraim",
+   "url": "https://theoephraim.github.io/node-google-spreadsheet",
+   "code": "https://github.com/theoephraim/node-google-spreadsheet",
+   "licence": "MIT",
+   "note": "JavaScript helper for Google Sheets."
+  }
+ ],
+ "links": [
+  "relational-database",
+  "csv-export"
+ ],
+ "colour": "#56c7c0"
+}

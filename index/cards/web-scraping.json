@@ -1,0 +1,32 @@
+{
+ "id": "web-scraping",
+ "topic": "automation",
+ "name": "Web scraping",
+ "aka": [
+  "Web data extraction",
+  "Web harvesting"
+ ],
+ "when": "either",
+ "say": "Grab all the prices off that website",
+ "what": "A program reads web pages and pulls out the bits you want into a list or table. It breaks when the site changes its layout, and a site may not allow it at all.",
+ "tell": "Before scraping, look for an official API or download, read the site's terms and robots.txt, and ask permission if unsure. Go slowly: one request at a time, starting with about one every few seconds, with a user agent that says who you are. Cache pages and stop if the site refuses. Never work around logins or blocks.",
+ "words": "scraper extract collect data from site copy listings harvest",
+ "image": "pictures/web-scraping.svg",
+ "url": "https://en.wikipedia.org/wiki/Web_scraping",
+ "ready": [
+  {
+   "name": "Scrapy",
+   "by": "Zyte and contributors",
+   "url": "https://scrapy.org",
+   "code": "https://github.com/scrapy/scrapy",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Use AutoThrottle to go gently."
+  }
+ ],
+ "links": [
+  "headless-browser",
+  "robots-txt",
+  "data-pipeline"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "headless-browser",
+ "topic": "automation",
+ "name": "Headless browser",
+ "aka": [
+  "Headless mode"
+ ],
+ "when": "either",
+ "say": "Run a browser without the window showing",
+ "what": "A real web browser with no window, driven by code. It can load pages, click, type and take screenshots. It uses far more memory and time than a plain web request.",
+ "tell": "Use a headless browser only when a plain request or API won't do, such as pages built by JavaScript. Wait for the element you need, not a fixed time, and always close the browser, even after errors. On other people's sites, follow their terms and robots.txt and go slowly.",
+ "words": "invisible chrome no screen automate browser screenshots robot clicking puppeteer",
+ "image": "pictures/headless-browser.svg",
+ "url": "https://developer.chrome.com/docs/automation-and-testing/headless",
+ "ready": [
+  {
+   "name": "Playwright",
+   "by": "Microsoft",
+   "url": "https://playwright.dev",
+   "code": "https://github.com/microsoft/playwright",
+   "licence": "Apache-2.0",
+   "note": "Drives Chromium, Firefox and WebKit."
+  },
+  {
+   "name": "Puppeteer",
+   "by": "Puppeteer team",
+   "url": "https://pptr.dev",
+   "code": "https://github.com/puppeteer/puppeteer",
+   "licence": "Apache-2.0",
+   "note": "JavaScript. Drives Chrome or Firefox."
+  }
+ ],
+ "links": [
+  "web-scraping",
+  "rpa",
+  "pdf-generation"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "shell-script",
+ "topic": "automation",
+ "name": "Shell script",
+ "when": "either",
+ "say": "Save these commands and run them all at once",
+ "what": "A text file of terminal commands that run top to bottom. Great for repeated chores, but by default it carries on after a command fails, and it may not work on Windows.",
+ "tell": "Put the commands in a script file that starts with a shebang line. In Bash add set -euo pipefail so most failures stop it, put quotes around every variable, and check it with ShellCheck. Move to Python or similar once it needs real logic.",
+ "words": "bash sh zsh batch file commands .sh setup script terminal",
+ "image": "pictures/shell-script.svg",
+ "url": "https://en.wikipedia.org/wiki/Shell_script",
+ "ready": [
+  {
+   "name": "ShellCheck",
+   "by": "koalaman",
+   "url": "https://www.shellcheck.net",
+   "code": "https://github.com/koalaman/shellcheck",
+   "licence": "GPL-3.0",
+   "note": "Finds bugs in your script. GPL."
+  }
+ ],
+ "links": [
+  "command-line-tool",
+  "cron-job"
+ ],
+ "colour": "#56c7c0"
+}

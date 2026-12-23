@@ -1,0 +1,40 @@
+{
+ "id": "file-watcher",
+ "topic": "automation",
+ "name": "File watcher",
+ "when": "either",
+ "say": "Redo it every time I save the file",
+ "what": "Watches files or folders and runs something when they change, such as rebuilding a page. One save can fire several times, and some network or container folders report nothing.",
+ "tell": "Watch only the folders you need and ignore output and dependency folders, or it can trigger itself. Wait until changes stop (start with about 0.1 seconds) before running, and never run two builds at once.",
+ "words": "watch mode auto rebuild on save live rebuild folder changes monitor",
+ "image": "pictures/file-watcher.svg",
+ "try": {
+  "off": "pictures/file-watcher-off.svg",
+  "on": "pictures/file-watcher-on.svg",
+  "see": "You save a new colour. On, the preview follows by itself."
+ },
+ "url": "https://nodejs.org/docs/latest/api/fs.html#fswatchfilename-options-listener",
+ "ready": [
+  {
+   "name": "Chokidar",
+   "by": "Paul Miller",
+   "url": "https://github.com/paulmillr/chokidar",
+   "code": "https://github.com/paulmillr/chokidar",
+   "licence": "MIT",
+   "note": "For Node.js. Tidies up double events."
+  },
+  {
+   "name": "Watchexec",
+   "by": "watchexec",
+   "url": "https://watchexec.github.io",
+   "code": "https://github.com/watchexec/watchexec",
+   "licence": "Apache-2.0",
+   "note": "Runs any command when files change."
+  }
+ ],
+ "links": [
+  "trigger-and-action",
+  "command-line-tool"
+ ],
+ "colour": "#56c7c0"
+}
