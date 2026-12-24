@@ -1,0 +1,36 @@
+{
+ "id": "http-request",
+ "topic": "networks",
+ "name": "HTTP request",
+ "when": "now",
+ "say": "How does my app ask a server for something?",
+ "what": "A message from your app to a server (a computer that answers): what you want (GET to read, POST to send), where, and sometimes some data. The server replies with a status code saying how it went. It can fail or never answer.",
+ "tell": "Send requests with the right method, set a timeout, and check the status code before using the reply. Handle errors and slow networks visibly. Use HTTPS, keep secrets out of the address, and only repeat a request automatically if repeating it is safe.",
+ "words": "get post fetch call server response headers url web request curl",
+ "image": "pictures/http-request.svg",
+ "ready": [
+  {
+   "name": "Bruno",
+   "by": "Bruno team",
+   "url": "https://www.usebruno.com/",
+   "code": "https://github.com/usebruno/bruno",
+   "licence": "MIT",
+   "note": "Try requests; saves them as files."
+  },
+  {
+   "name": "Hoppscotch",
+   "by": "Hoppscotch team",
+   "url": "https://hoppscotch.io",
+   "code": "https://github.com/hoppscotch/hoppscotch",
+   "licence": "MIT",
+   "note": "In the browser. Sign in and it syncs online."
+  }
+ ],
+ "links": [
+  "status-codes",
+  "rest-api",
+  "request-timeout"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages",
+ "colour": "#56c7c0"
+}

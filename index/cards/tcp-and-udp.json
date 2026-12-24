@@ -1,0 +1,22 @@
+{
+ "id": "tcp-and-udp",
+ "topic": "networks",
+ "name": "TCP and UDP",
+ "when": "later",
+ "say": "Should it be fast, or should it all arrive?",
+ "what": "Two ways to send data. TCP resends what gets lost and keeps it in order, so one gap holds up the rest. UDP just sends: no waiting, but pieces can vanish or arrive jumbled.",
+ "tell": "Use TCP (or HTTP) for anything that must arrive whole: files, pages, payments. Use UDP for live voice, video or game positions, where late data is useless. In a browser, use WebRTC, with a data channel set to unordered and no retransmits for UDP-like sending.",
+ "words": "udp tcp reliable unreliable protocol datagram game networking lost data order speed",
+ "image": "pictures/tcp-and-udp.svg",
+ "aka": [
+  "Transmission Control Protocol",
+  "User Datagram Protocol"
+ ],
+ "links": [
+  "packet",
+  "webrtc",
+  "tick-rate"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Glossary/UDP",
+ "colour": "#56c7c0"
+}

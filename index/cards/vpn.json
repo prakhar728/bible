@@ -1,0 +1,44 @@
+{
+ "id": "vpn",
+ "topic": "networks",
+ "name": "VPN",
+ "when": "either",
+ "say": "Hide my browsing on café Wi-Fi",
+ "what": "Virtual private network: puts your traffic in a locked tube to a server elsewhere, so the café can't see which sites you visit. The risk: whoever runs that server can see them instead. It doesn't make you anonymous or stop scams.",
+ "tell": "To protect your own traffic or reach your own private network, use an established VPN protocol such as WireGuard; never invent the encryption. Say who runs the far end and what it can see. If you run the server, keep it updated and keep its admin page off the internet. HTTPS is still needed, and laws on VPNs differ by country.",
+ "words": "virtual private network public wifi privacy encrypted tunnel wireguard openvpn work from home",
+ "image": "pictures/vpn.svg",
+ "aka": [
+  "Virtual private network"
+ ],
+ "try": {
+  "off": "pictures/vpn-off.svg",
+  "on": "pictures/vpn-on.svg",
+  "see": "The same visit. Off, the eye reads the site's name. On, it sees only a tube."
+ },
+ "ready": [
+  {
+   "name": "Algo",
+   "by": "Trail of Bits",
+   "url": "https://github.com/trailofbits/algo",
+   "code": "https://github.com/trailofbits/algo",
+   "licence": "AGPL-3.0",
+   "note": "Sets up your own VPN server. AGPL."
+  },
+  {
+   "name": "wg-easy",
+   "by": "wg-easy team",
+   "url": "https://wg-easy.github.io/wg-easy/latest/",
+   "code": "https://github.com/wg-easy/wg-easy",
+   "licence": "AGPL-3.0",
+   "note": "WireGuard with a web page. AGPL."
+  }
+ ],
+ "links": [
+  "mesh-vpn",
+  "proxy-server",
+  "end-to-end-encryption"
+ ],
+ "url": "https://ssd.eff.org/module/choosing-vpn-thats-right-you",
+ "colour": "#56c7c0"
+}

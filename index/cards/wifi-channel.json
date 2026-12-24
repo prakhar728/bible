@@ -1,0 +1,33 @@
+{
+ "id": "wifi-channel",
+ "topic": "networks",
+ "name": "Wi-Fi channel",
+ "when": "either",
+ "say": "My Wi-Fi is slow when neighbours are online",
+ "what": "Wi-Fi uses numbered channels, like lanes on a road. Neighbours on the same or an overlapping lane slow each other down. Which channels are allowed, and which overlap, differs by country.",
+ "tell": "First leave the router's channel on Auto. If still poor, scan nearby networks and pick a quieter one; on 2.4 GHz use 20 MHz width and, in North America, channel 1, 6 or 11. Or move to 5 or 6 GHz, which is usually less crowded but reaches less far.",
+ "words": "interference crowded wireless 2.4ghz 5ghz neighbours slow wifi analyzer change channel",
+ "image": "pictures/wifi-channel.svg",
+ "try": {
+  "off": "pictures/wifi-channel-off.svg",
+  "on": "pictures/wifi-channel-on.svg",
+  "see": "Three networks. Off, all share one channel. On, yours has its own."
+ },
+ "ready": [
+  {
+   "name": "WiFiAnalyzer",
+   "by": "VREM Software Development",
+   "url": "https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer",
+   "code": "https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer",
+   "licence": "GPL-3.0",
+   "note": "Android. Shows crowded channels. GPL."
+  }
+ ],
+ "links": [
+  "mesh-wi-fi",
+  "router",
+  "bandwidth"
+ ],
+ "url": "https://support.apple.com/en-us/102766",
+ "colour": "#56c7c0"
+}

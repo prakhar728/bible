@@ -1,0 +1,36 @@
+{
+ "id": "mesh-vpn",
+ "topic": "networks",
+ "name": "Mesh VPN",
+ "when": "either",
+ "say": "Reach my home computer from anywhere",
+ "what": "An app that links your own devices into one private, scrambled network wherever they are, without opening your router. A company's server usually introduces them. Whoever gets into your account can reach your devices.",
+ "tell": "To reach your own machines remotely, install a mesh VPN (such as Tailscale) on each, and use their private names instead of opening ports. Turn on two-step sign-in for the account, remove lost devices, and check the current free-plan limits.",
+ "words": "tailscale headscale nebula overlay network private network remote access home lab wireguard",
+ "image": "pictures/mesh-vpn.svg",
+ "ready": [
+  {
+   "name": "Tailscale",
+   "by": "Tailscale",
+   "url": "https://tailscale.com",
+   "code": "https://github.com/tailscale/tailscale",
+   "licence": "BSD-3-Clause",
+   "note": "Easy. Its server and some apps are closed."
+  },
+  {
+   "name": "Headscale",
+   "by": "Juan Font and others",
+   "url": "https://github.com/juanfont/headscale",
+   "code": "https://github.com/juanfont/headscale",
+   "licence": "BSD-3-Clause",
+   "note": "Run the Tailscale server part yourself."
+  }
+ ],
+ "links": [
+  "vpn",
+  "port-forwarding",
+  "stun-and-turn"
+ ],
+ "url": "https://tailscale.com/docs/concepts/what-is-tailscale",
+ "colour": "#56c7c0"
+}

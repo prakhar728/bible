@@ -1,0 +1,41 @@
+{
+ "id": "bluetooth-low-energy",
+ "topic": "networks",
+ "name": "Bluetooth Low Energy",
+ "when": "either",
+ "say": "Talk to a little sensor on a tiny battery",
+ "what": "A kind of Bluetooth that sends small bits of data now and then, so gadgets can last a long time on a small battery. It isn't for streaming big files. Phones ask permission to use it.",
+ "tell": "Scan for the device's service ID, connect, then subscribe to changes instead of asking repeatedly. Ask for Bluetooth permission only when needed, and handle drops by reconnecting. Web Bluetooth is missing from some major browsers, so check support first.",
+ "words": "ble bluetooth smart beacon heart rate wearable gadget esp32 gatt pairing",
+ "image": "pictures/bluetooth-low-energy.svg",
+ "aka": [
+  "BLE",
+  "Bluetooth LE",
+  "Bluetooth Smart"
+ ],
+ "ready": [
+  {
+   "name": "react-native-ble-plx",
+   "by": "dotintent",
+   "url": "https://github.com/dotintent/react-native-ble-plx",
+   "code": "https://github.com/dotintent/react-native-ble-plx",
+   "licence": "Apache-2.0",
+   "note": "For React Native apps."
+  },
+  {
+   "name": "NimBLE-Arduino",
+   "by": "h2zero",
+   "url": "https://h2zero.github.io/NimBLE-Arduino/",
+   "code": "https://github.com/h2zero/NimBLE-Arduino",
+   "licence": "Apache-2.0",
+   "note": "For ESP32 boards. Light on memory."
+  }
+ ],
+ "links": [
+  "nfc",
+  "health-data-sync",
+  "permission-prompt"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Bluetooth_Low_Energy",
+ "colour": "#56c7c0"
+}

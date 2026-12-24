@@ -1,0 +1,31 @@
+{
+ "id": "packet",
+ "topic": "networks",
+ "name": "Packet",
+ "when": "later",
+ "say": "How does a big file travel over the net?",
+ "what": "Data is cut into small labelled pieces. Each carries where it's from and going, may take its own route, and is put back together at the other end. Some get lost, and often have to be sent again.",
+ "tell": "Design for pieces that arrive late, out of order or not at all. Don't assume one send equals one receive on a TCP stream: mark where each message ends, with a length or a separator.",
+ "words": "data chunks network traffic sniffing capture header payload datagram split pieces",
+ "image": "pictures/packet.svg",
+ "aka": [
+  "Network packet"
+ ],
+ "ready": [
+  {
+   "name": "Wireshark",
+   "by": "Wireshark Foundation",
+   "url": "https://www.wireshark.org",
+   "code": "https://github.com/wireshark/wireshark",
+   "licence": "GPL-2.0",
+   "note": "Look inside your own traffic. GPL."
+  }
+ ],
+ "links": [
+  "tcp-and-udp",
+  "bandwidth",
+  "ping-and-traceroute"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Glossary/Packet",
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "bandwidth",
+ "topic": "networks",
+ "name": "Bandwidth",
+ "when": "later",
+ "say": "How much can my internet carry at once?",
+ "what": "How much your internet connection can carry each second, like the width of a water pipe. Plans count in bits: divide by 8 to get bytes. A wide pipe can still feel slow if the other end takes long to reply.",
+ "tell": "Label units clearly: Mbps is megabits and MB/s is megabytes, 8 times bigger. Estimate transfer time from measured speed, not the plan's advertised one. Test on a slow connection and send smaller files where you can.",
+ "words": "internet speed mbps gbps throughput speed test data rate upload download capacity",
+ "image": "pictures/bandwidth.svg",
+ "ready": [
+  {
+   "name": "LibreSpeed",
+   "by": "LibreSpeed team",
+   "url": "https://librespeed.org",
+   "code": "https://github.com/librespeed/speedtest",
+   "licence": "LGPL-3.0",
+   "note": "Host your own speed test page."
+  },
+  {
+   "name": "iperf3",
+   "by": "ESnet",
+   "url": "https://github.com/esnet/iperf",
+   "code": "https://github.com/esnet/iperf",
+   "licence": "BSD-3-Clause",
+   "note": "Speed between two of your own computers."
+  }
+ ],
+ "links": [
+  "latency-throughput",
+  "text-compression",
+  "adaptive-streaming"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Glossary/Bandwidth",
+ "colour": "#56c7c0"
+}

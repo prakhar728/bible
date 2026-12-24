@@ -1,0 +1,36 @@
+{
+ "id": "ad-blocking-dns",
+ "topic": "networks",
+ "name": "Ad-blocking DNS",
+ "when": "either",
+ "say": "Block ads on every device in my house",
+ "what": "A small box or program that looks up website names for your whole home and refuses known ad and tracker ones. It can't remove ads sent by the same site as the video, as on YouTube. If it stops, sites may not load.",
+ "tell": "Run a filtering DNS server on your own network and set the router to hand out its address. Give it a fixed address, keep an easy off switch and allowlist for sites that break, and don't open it to the internet.",
+ "words": "pi-hole pihole adguard home network ad blocker sinkhole block trackers smart tv ads",
+ "image": "pictures/ad-blocking-dns.svg",
+ "aka": [
+  "DNS sinkhole"
+ ],
+ "try": {
+  "off": "pictures/ad-blocking-dns-off.svg",
+  "on": "pictures/ad-blocking-dns-on.svg",
+  "see": "The same page. On, the box won't look up the ad server, so the slot stays empty."
+ },
+ "ready": [
+  {
+   "name": "AdGuard Home",
+   "by": "AdGuard",
+   "url": "https://github.com/AdguardTeam/AdGuardHome",
+   "code": "https://github.com/AdguardTeam/AdGuardHome",
+   "licence": "GPL-3.0",
+   "note": "Use v1.0.3 or newer: older has a hole. GPL."
+  }
+ ],
+ "links": [
+  "dns",
+  "router",
+  "dhcp"
+ ],
+ "url": "https://docs.pi-hole.net/",
+ "colour": "#56c7c0"
+}

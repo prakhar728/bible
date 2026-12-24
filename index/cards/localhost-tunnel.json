@@ -1,0 +1,49 @@
+{
+ "id": "localhost-tunnel",
+ "topic": "networks",
+ "name": "Tunnel to localhost",
+ "when": "either",
+ "say": "Show a friend the app on my laptop",
+ "what": "A small program that gives the app on your computer a temporary public web address, without touching your router. The risk: anyone who gets the link can use it and try to break into it. It stops when your computer does.",
+ "tell": "To show a local app or receive webhooks, start a tunnel (such as cloudflared quick tunnels) to the local port. Put a password or email check in front, don't expose admin pages or real data, and shut it when done. It is for testing, not for hosting.",
+ "words": "ngrok cloudflare tunnel expose local server public url share demo test bore frp",
+ "image": "pictures/localhost-tunnel.svg",
+ "try": {
+  "off": "pictures/localhost-tunnel-off.svg",
+  "on": "pictures/localhost-tunnel-on.svg",
+  "see": "Off, the friend can't open your app. On, a public link leads straight to it."
+ },
+ "ready": [
+  {
+   "name": "cloudflared",
+   "by": "Cloudflare",
+   "url": "https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/",
+   "code": "https://github.com/cloudflare/cloudflared",
+   "licence": "Apache-2.0",
+   "note": "Quick tunnels need no account."
+  },
+  {
+   "name": "bore",
+   "by": "Eric Zhang",
+   "url": "https://github.com/ekzhang/bore",
+   "code": "https://github.com/ekzhang/bore",
+   "licence": "MIT",
+   "note": "Tiny. Traffic is not encrypted by default."
+  },
+  {
+   "name": "frp",
+   "by": "fatedier",
+   "url": "https://github.com/fatedier/frp",
+   "code": "https://github.com/fatedier/frp",
+   "licence": "Apache-2.0",
+   "note": "Both ends on your server. Keep it updated."
+  }
+ ],
+ "links": [
+  "localhost",
+  "preview-deployment",
+  "webhook"
+ ],
+ "url": "https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/",
+ "colour": "#56c7c0"
+}

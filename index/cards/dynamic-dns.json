@@ -1,0 +1,44 @@
+{
+ "id": "dynamic-dns",
+ "topic": "networks",
+ "name": "Dynamic DNS",
+ "when": "later",
+ "say": "My home internet address keeps changing",
+ "what": "A small program notices when your home gets a new internet address and points your web name at it. To let visitors in you must also open your router, and then strangers can try that device.",
+ "tell": "Run an updater on the home machine or router that changes the DNS record when the public address changes, using an access token limited to that record. Warn that the name shows the home address to anyone who looks it up. Check first that the connection has a real public address, not carrier-grade NAT.",
+ "words": "ddns dyndns changing ip home server domain name updater duckdns no-ip",
+ "image": "pictures/dynamic-dns.svg",
+ "aka": [
+  "DDNS"
+ ],
+ "try": {
+  "off": "pictures/dynamic-dns-off.svg",
+  "on": "pictures/dynamic-dns-on.svg",
+  "see": "The home gets a new address. Off, the name points at the old one. On, it follows."
+ },
+ "ready": [
+  {
+   "name": "ddns-updater",
+   "by": "qdm12",
+   "url": "https://github.com/qdm12/ddns-updater",
+   "code": "https://github.com/qdm12/ddns-updater",
+   "licence": "MIT",
+   "note": "Many providers, with a status page."
+  },
+  {
+   "name": "ddclient",
+   "by": "ddclient team",
+   "url": "https://ddclient.net",
+   "code": "https://github.com/ddclient/ddclient",
+   "licence": "GPL-2.0",
+   "note": "Classic for Linux and macOS. GPL."
+  }
+ ],
+ "links": [
+  "dns",
+  "port-forwarding",
+  "custom-domain"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Dynamic_DNS",
+ "colour": "#56c7c0"
+}

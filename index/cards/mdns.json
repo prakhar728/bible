@@ -1,0 +1,34 @@
+{
+ "id": "mdns",
+ "topic": "networks",
+ "name": "mDNS",
+ "when": "either",
+ "say": "Find a gadget by name, not by numbers",
+ "what": "Multicast DNS: your device asks the whole Wi-Fi “who is pi.local?” and the owner answers with its number. No setup needed. It only works inside your own network, and some guest or office Wi-Fi blocks it.",
+ "tell": "Advertise the device or app under a name ending in .local and use that name instead of a fixed number. To have apps find it by themselves, add DNS-SD service discovery. Keep a manual address box as a fallback, because some networks block it.",
+ "words": "bonjour zeroconf avahi .local hostname find device printer discovery raspberry pi name",
+ "image": "pictures/mdns.svg",
+ "aka": [
+  "Multicast DNS",
+  "Bonjour",
+  "Zeroconf"
+ ],
+ "seen": "Apple calls its version Bonjour.",
+ "ready": [
+  {
+   "name": "Avahi",
+   "by": "Avahi team",
+   "url": "https://www.avahi.org",
+   "code": "https://github.com/avahi/avahi",
+   "licence": "LGPL-2.1",
+   "note": "For Linux. In most distributions."
+  }
+ ],
+ "links": [
+  "local-network",
+  "dns",
+  "dhcp"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Multicast_DNS",
+ "colour": "#56c7c0"
+}

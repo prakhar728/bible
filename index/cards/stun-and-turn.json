@@ -1,0 +1,36 @@
+{
+ "id": "stun-and-turn",
+ "topic": "networks",
+ "name": "STUN and TURN",
+ "when": "later",
+ "say": "Video calls work at home but not at work",
+ "what": "Helper servers for video and voice calls between two devices. STUN tells a device its public address. If a network still blocks a direct link, TURN passes the whole call through a server, which costs you data.",
+ "tell": "In WebRTC, list both a STUN and a TURN server in iceServers. Give TURN short-lived credentials made by your server, never a fixed password in the page, and stop it relaying to your own private addresses. Test on a restrictive network with relay forced (iceTransportPolicy: \"relay\"), and budget for relayed traffic.",
+ "words": "traversal relay server ice coturn video call fails connecting stuck",
+ "image": "pictures/stun-and-turn.svg",
+ "aka": [
+  "ICE servers"
+ ],
+ "try": {
+  "off": "pictures/stun-and-turn-off.svg",
+  "on": "pictures/stun-and-turn-on.svg",
+  "see": "Two walls block the call. On, a relay server carries it around them."
+ },
+ "ready": [
+  {
+   "name": "coturn",
+   "by": "coturn project",
+   "url": "https://github.com/coturn/coturn",
+   "code": "https://github.com/coturn/coturn",
+   "licence": "BSD-3-Clause",
+   "note": "Run your own. Keep it updated."
+  }
+ ],
+ "links": [
+  "webrtc",
+  "nat",
+  "peer-to-peer"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API/Protocols",
+ "colour": "#56c7c0"
+}

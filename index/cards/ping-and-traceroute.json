@@ -1,0 +1,36 @@
+{
+ "id": "ping-and-traceroute",
+ "topic": "networks",
+ "name": "Ping and traceroute",
+ "when": "later",
+ "say": "Where is my connection getting stuck?",
+ "what": "Two quick tests. Ping asks another computer “are you there?” and times the answer. Traceroute lists each stop on the way there. Some computers ignore these tests, so silence doesn't prove it's down.",
+ "tell": "For connection trouble, check in order: ping your router, then an outside address, then a name; then run traceroute (tracert on Windows) to your own service. Don't treat a missing ping reply as an outage: check the service itself too.",
+ "words": "is it down network diagnose tracert mtr hops reachable timeout icmp troubleshoot",
+ "image": "pictures/ping-and-traceroute.svg",
+ "ready": [
+  {
+   "name": "Trippy",
+   "by": "fujiapple852",
+   "url": "https://trippy.rs",
+   "code": "https://github.com/fujiapple852/trippy",
+   "licence": "Apache-2.0",
+   "note": "Live traceroute view in the terminal."
+  },
+  {
+   "name": "mtr",
+   "by": "mtr maintainers",
+   "url": "https://github.com/traviscross/mtr",
+   "code": "https://github.com/traviscross/mtr",
+   "licence": "GPL-2.0",
+   "note": "Both in one. Windows needs WSL. GPL."
+  }
+ ],
+ "links": [
+  "packet",
+  "uptime-monitoring",
+  "health-check"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Traceroute",
+ "colour": "#56c7c0"
+}

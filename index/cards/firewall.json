@@ -1,0 +1,41 @@
+{
+ "id": "firewall",
+ "topic": "networks",
+ "name": "Firewall",
+ "when": "now",
+ "say": "Stop strangers getting into my computer",
+ "what": "A gatekeeper on a computer or router that lets through only the connections your rules allow. It can't protect you from what you let in, such as a bad download or a weak password on something you left open.",
+ "tell": "On your own server, block all incoming connections by default, then open only the ports the app needs. Allow your remote login before switching it on, so you don't lock yourself out. Keep databases closed to the internet.",
+ "words": "block incoming traffic rules ufw close ports protect server allow deny network guard",
+ "image": "pictures/firewall.svg",
+ "try": {
+  "off": "pictures/firewall-off.svg",
+  "on": "pictures/firewall-on.svg",
+  "see": "Red visitors are uninvited. Off, they reach the computer. On, the wall stops them."
+ },
+ "ready": [
+  {
+   "name": "Portmaster",
+   "by": "Safing",
+   "url": "https://safing.io",
+   "code": "https://github.com/safing/portmaster",
+   "licence": "GPL-3.0",
+   "note": "Windows and Linux. Some parts paid. GPL."
+  },
+  {
+   "name": "LuLu",
+   "by": "Objective-See",
+   "url": "https://objective-see.org/products/lulu.html",
+   "code": "https://github.com/objective-see/LuLu",
+   "licence": "GPL-3.0",
+   "note": "Mac. Only checks apps calling out. GPL."
+  }
+ ],
+ "links": [
+  "port-forwarding",
+  "ssh",
+  "least-privilege"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Firewall_(computing)",
+ "colour": "#56c7c0"
+}
