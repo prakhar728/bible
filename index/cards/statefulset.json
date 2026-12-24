@@ -1,0 +1,23 @@
+{
+ "id": "statefulset",
+ "topic": "kubernetes-deep",
+ "name": "StatefulSet",
+ "when": "later",
+ "say": "Each copy needs its own name and disk",
+ "what": "Runs copies that keep a fixed number, network name and disk when restarted, and starts them in order. It does not copy data between them, and running a database well takes much more.",
+ "tell": "Use a StatefulSet only when copies need stable identity or their own storage; otherwise use a Deployment. It needs a headless Service. Its volumes are kept when you delete it. Consider a managed database first.",
+ "words": "database in cluster stable identity ordered pods stateful app sts",
+ "image": "pictures/statefulset.svg",
+ "url": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/",
+ "links": [
+  "persistent-volume",
+  "operator-k8s",
+  "deployment-k8s"
+ ],
+ "colour": "#74a9f7",
+ "try": {
+  "off": "pictures/statefulset-off.svg",
+  "on": "pictures/statefulset-on.svg",
+  "see": "The middle copy restarts. On, it returns as 1, to its own disk."
+ }
+}

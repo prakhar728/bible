@@ -19,7 +19,7 @@ It needs Claude Code and a Claude account. Your canvas is a private Claude page,
 
 ## The index
 
-`index/` holds the shared cards: 2,436 of them in 89 topics, from game feel and fonts to databases and sewing patterns. The skill downloads it once a day and searches it on your own computer, so nobody sees what you looked for.
+`index/` holds the shared cards: 9,743 of them in 295 topics, from game feel and fonts to databases and sewing patterns. The skill downloads it once a day and searches it on your own computer, so nobody sees what you looked for.
 
 - `cards/`: one small file per card. Every card is a real thing, explained in plain words.
 - `pictures/`: the drawings.

@@ -1,0 +1,23 @@
+{
+ "id": "dynamic-colour",
+ "topic": "compose-deep",
+ "name": "Dynamic colour",
+ "when": "either",
+ "say": "Match the app to their wallpaper",
+ "what": "Android builds a colour set from the person's wallpaper and your app wears it. It needs Android 12 or later, and your brand colours give way when it is on.",
+ "tell": "Use dynamicLightColorScheme / dynamicDarkColorScheme when Build.VERSION.SDK_INT >= Build.VERSION_CODES.S, and fall back to your own schemes below that.",
+ "words": "monet wallpaper colors personalised android 12 colorscheme",
+ "image": "pictures/dynamic-colour.svg",
+ "url": "https://developer.android.com/develop/ui/compose/designsystems/material3",
+ "try": {
+  "off": "pictures/dynamic-colour-off.svg",
+  "on": "pictures/dynamic-colour-on.svg",
+  "see": "The wallpaper changes. Off, the app keeps its colours. On, they follow."
+ },
+ "links": [
+  "material-you",
+  "compose-theme"
+ ],
+ "pick": "Pick this if fitting the phone matters more than your brand.",
+ "colour": "#78cc8f"
+}

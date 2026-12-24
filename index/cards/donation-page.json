@@ -1,0 +1,41 @@
+{
+ "id": "donation-page",
+ "topic": "charity-and-civic",
+ "name": "Donation page",
+ "when": "now",
+ "say": "A page where people can give us money",
+ "what": "A page built to take a gift: a few amounts, a short form and a clear reason. Long forms put people off. Charity, tax and payment rules differ by country.",
+ "tell": "Make one short page: say what the money does, offer (start with about) three amounts and a free choice, one-off or monthly (never pre-ticked), and ask only for what payment and receipts need. Use a hosted payment page so card numbers never touch you. Send a receipt at once. Do not call gifts tax-relievable unless you are registered for it.",
+ "words": "give online donate form charity checkout support us contribute giving money cause",
+ "image": "pictures/donation-page.svg",
+ "try": {
+  "off": "pictures/donation-page-off.svg",
+  "on": "pictures/donation-page-on.svg",
+  "see": "The same page. Off, a long form. On, three amounts and one button."
+ },
+ "links": [
+  "donation-button",
+  "recurring-giving",
+  "charity-app"
+ ],
+ "next": [
+  {
+   "ask": "How will they pay?",
+   "of": [
+    "hosted-checkout",
+    "wallet-button",
+    "payment-link"
+   ]
+  },
+  {
+   "ask": "What helps givers trust it?",
+   "of": [
+    "transparency-page",
+    "impact-report",
+    "gift-aid"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

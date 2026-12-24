@@ -1,0 +1,42 @@
+{
+ "id": "public-map-report",
+ "topic": "charity-and-civic",
+ "name": "Report a problem on a map",
+ "when": "later",
+ "say": "Tap the map to report a broken light",
+ "what": "Residents mark a problem, such as a pothole, on a map and it goes to whoever can fix it. It only works if someone answers, and reports can expose where people are.",
+ "tell": "Let people drop a pin, add a photo and pick a category. Show nearby open reports first so they can add to one instead of duplicating. Route it to the responsible body, show its status, strip photo location data, moderate before publishing, hide the reporter’s identity and say this is not for emergencies.",
+ "words": "pothole broken streetlight fix my street complaint council pin location 311",
+ "image": "pictures/public-map-report.svg",
+ "try": {
+  "off": "pictures/public-map-report-off.svg",
+  "on": "pictures/public-map-report-on.svg",
+  "see": "Off, five reports of one hole. On, one pin with a count."
+ },
+ "url": "https://en.wikipedia.org/wiki/FixMyStreet",
+ "links": [
+  "map-marker",
+  "photo-metadata",
+  "crowdmap"
+ ],
+ "ready": [
+  {
+   "name": "FixMyStreet",
+   "by": "mySociety",
+   "url": "https://fixmystreet.org/",
+   "code": "https://github.com/mysociety/fixmystreet",
+   "licence": "AGPL-3.0",
+   "note": "Sends street reports to councils. AGPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What will draw the map?",
+   "of": [
+    "maplibre",
+    "leaflet"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

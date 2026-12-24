@@ -1,0 +1,18 @@
+{
+ "id": "taints-tolerations",
+ "topic": "kubernetes-deep",
+ "name": "Taints and tolerations",
+ "when": "later",
+ "say": "Keep other apps off my special machine",
+ "what": "A taint on a node turns pods away unless they carry a matching toleration. A toleration only allows a pod there; it does not send it there.",
+ "tell": "Taint the special nodes (`kubectl taint nodes <node> key=value:NoSchedule`), add the toleration to the pods that belong, and add node affinity or a selector if they must land there.",
+ "words": "dedicated node repel gpu reserved scheduling noschedule affinity",
+ "image": "pictures/taints-tolerations.svg",
+ "url": "https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/",
+ "links": [
+  "node-pool",
+  "pending-pod",
+  "daemonset"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "oomkilled",
+ "topic": "kubernetes-deep",
+ "name": "OOMKilled",
+ "when": "now",
+ "say": "It got killed for using too much memory",
+ "what": "The container went past its memory limit, or the machine ran short, and was stopped, usually with exit code 137. It restarts, then often hits the same wall again.",
+ "tell": "Confirm with `kubectl describe pod` (reason OOMKilled). Measure real memory use, fix leaks or unbounded caches, then set the request and limit with room to spare.",
+ "words": "out of memory 137 killed memory limit leak oom crash",
+ "image": "pictures/oomkilled.svg",
+ "url": "https://kubernetes.io/docs/tasks/configure-pod-container/assign-memory-resource/",
+ "links": [
+  "resource-limits",
+  "crashloopbackoff",
+  "memory-leak"
+ ],
+ "colour": "#74a9f7"
+}

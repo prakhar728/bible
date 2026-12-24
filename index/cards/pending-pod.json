@@ -1,0 +1,27 @@
+{
+ "id": "pending-pod",
+ "topic": "kubernetes-deep",
+ "name": "Pending pod",
+ "when": "now",
+ "say": "My app just says waiting and never starts",
+ "what": "Pending often means no node can take the pod: not enough spare CPU or memory, rules that fit no machine, or a volume that isn’t ready. Nothing crashes, it just sits there.",
+ "tell": "Run `kubectl describe pod <name>` and read the events at the bottom. Then lower an oversized request, add capacity, or fix the selector, taint or volume it names.",
+ "words": "stuck pending unschedulable insufficient cpu memory failedscheduling",
+ "image": "pictures/pending-pod.svg",
+ "url": "https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/",
+ "links": [
+  "resource-limits",
+  "node-autoscaling",
+  "crashloopbackoff"
+ ],
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How do you make room?",
+   "of": [
+    "resource-limits",
+    "node-autoscaling"
+   ]
+  }
+ ]
+}

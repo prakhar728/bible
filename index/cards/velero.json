@@ -1,0 +1,28 @@
+{
+ "id": "velero",
+ "topic": "kubernetes-deep",
+ "name": "Velero",
+ "when": "either",
+ "say": "Save my apps and their disks, then restore",
+ "what": "An open-source tool that backs up cluster objects and persistent volumes and restores them, also into another cluster. Whether it can copy the files on a disk depends on your storage and how you set it up.",
+ "tell": "Install Velero (1.18.1 or newer) with storage outside the cluster, schedule backups, choose how volumes are copied, and test a restore into a spare namespace or cluster.",
+ "words": "heptio restore migrate cluster volumes save recover copy",
+ "image": "pictures/velero.svg",
+ "url": "https://velero.io/docs/",
+ "links": [
+  "etcd-backup",
+  "persistent-volume",
+  "restore-test"
+ ],
+ "colour": "#74a9f7",
+ "ready": [
+  {
+   "name": "Velero",
+   "by": "Velero project",
+   "url": "https://velero.io/",
+   "code": "https://github.com/velero-io/velero",
+   "licence": "Apache-2.0",
+   "note": "Backs up objects and volumes."
+  }
+ ]
+}

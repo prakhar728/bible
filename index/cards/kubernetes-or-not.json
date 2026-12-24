@@ -1,0 +1,40 @@
+{
+ "id": "kubernetes-or-not",
+ "topic": "kubernetes-deep",
+ "name": "Do you need Kubernetes",
+ "when": "now",
+ "say": "Do I really need Kubernetes for this?",
+ "what": "Most small projects don't. One server or a hosted platform runs a few containers with far less to learn and look after. Kubernetes starts to pay off with many services on many machines and someone to run it.",
+ "tell": "Start without Kubernetes: use a hosted platform, or Docker Compose on one server. Move only when you can name what you're missing (spreading across machines, rolling updates for many services) and who will maintain the cluster.",
+ "words": "overkill k8s small project simple hosting worth it too complex side project several computers servers",
+ "image": "pictures/kubernetes-or-not.svg",
+ "url": "https://kubernetes.io/docs/concepts/overview/",
+ "links": [
+  "kubernetes",
+  "serverless-vs-server",
+  "container"
+ ],
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "What will you run it on?",
+   "of": [
+    "platform-as-a-service",
+    "docker-compose",
+    "kamal",
+    "cloud-run",
+    "managed-kubernetes",
+    "k3s"
+   ]
+  },
+  {
+   "ask": "Then what runs your app?",
+   "of": [
+    "pod",
+    "deployment-k8s",
+    "service-k8s"
+   ],
+   "maybe": true
+  }
+ ]
+}

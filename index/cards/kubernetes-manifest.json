@@ -1,0 +1,28 @@
+{
+ "id": "kubernetes-manifest",
+ "topic": "kubernetes-deep",
+ "name": "Manifest",
+ "when": "now",
+ "say": "The file that says what should run",
+ "what": "A YAML or JSON file describing one or more things for the cluster: kind, name and the state you want. Small indent or spelling slips break it, and files multiply fast.",
+ "tell": "Keep manifests in version control. Check changes with `kubectl diff -f` or `kubectl apply --dry-run=server` before `kubectl apply -f`. Do not put plain passwords in them.",
+ "words": "k8s spec apiVersion apply deployment file declare resources indent",
+ "image": "pictures/kubernetes-manifest.svg",
+ "url": "https://kubernetes.io/docs/concepts/overview/working-with-objects/",
+ "links": [
+  "kubectl",
+  "kubernetes-secret",
+  "desired-state"
+ ],
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How will you reuse them?",
+   "of": [
+    "kustomize",
+    "helm"
+   ],
+   "maybe": true
+  }
+ ]
+}

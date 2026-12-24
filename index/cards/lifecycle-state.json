@@ -1,0 +1,25 @@
+{
+ "id": "lifecycle-state",
+ "topic": "compose-deep",
+ "name": "Collect with lifecycle",
+ "when": "now",
+ "say": "Stop updating when my app is hidden",
+ "what": "Listens to a data stream only while the screen is active enough to matter, then picks it up again. It saves battery. The older collectAsState keeps listening in the background.",
+ "tell": "On Android, collect flows in composables with collectAsStateWithLifecycle() (lifecycle-runtime-compose). Use collectAsState only in shared, non-Android code.",
+ "words": "battery drain background collect pause collectasstate lifecycle aware",
+ "image": "pictures/lifecycle-state.svg",
+ "url": "https://developer.android.com/develop/ui/compose/state",
+ "try": {
+  "off": "pictures/lifecycle-state-off.svg",
+  "on": "pictures/lifecycle-state-on.svg",
+  "see": "The app goes away. Off, data keeps flowing. On, it pauses until you return."
+ },
+ "links": [
+  "stateflow",
+  "kotlin-flow"
+ ],
+ "aka": [
+  "collectAsStateWithLifecycle"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "node-drain",
+ "topic": "kubernetes-deep",
+ "name": "Draining a node",
+ "when": "later",
+ "say": "Move everything off before I switch it off",
+ "what": "Marks a node as closed to new pods, then evicts the ones on it so their controllers start them elsewhere. Pods with no controller don’t come back, and there must be room elsewhere.",
+ "tell": "Run `kubectl drain <node> --ignore-daemonsets`, wait for it to finish, do the work, then `kubectl uncordon <node>`. Check what local data would be lost before forcing anything.",
+ "words": "cordon evict maintenance reboot node safely uncordon decommission",
+ "image": "pictures/node-drain.svg",
+ "url": "https://kubernetes.io/docs/tasks/administer-cluster/safely-drain-node/",
+ "links": [
+  "pod-disruption-budget",
+  "graceful-shutdown",
+  "cluster-upgrade"
+ ],
+ "colour": "#74a9f7",
+ "try": {
+  "off": "pictures/node-drain-off.svg",
+  "on": "pictures/node-drain-on.svg",
+  "see": "The machine goes off. On, its apps move out first."
+ },
+ "next": [
+  {
+   "ask": "How do you stay up meanwhile?",
+   "of": [
+    "pod-disruption-budget",
+    "deployment-k8s"
+   ]
+  }
+ ]
+}

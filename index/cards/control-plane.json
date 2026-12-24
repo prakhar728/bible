@@ -1,0 +1,18 @@
+{
+ "id": "control-plane",
+ "topic": "kubernetes-deep",
+ "name": "Control plane",
+ "when": "later",
+ "say": "What’s actually in charge of the cluster?",
+ "what": "The part that takes your requests, stores the cluster’s state, decides which machine runs what, and keeps fixing differences. If it is down, apps may keep running but nothing can be changed or repaired.",
+ "tell": "Know the pieces: API server, etcd (the store), scheduler and controller manager; each worker runs a kubelet. For live use run more than one control plane machine, or let a managed service do it.",
+ "words": "master node api server scheduler controller manager brain of cluster kubelet",
+ "image": "pictures/control-plane.svg",
+ "url": "https://kubernetes.io/docs/concepts/overview/components/",
+ "links": [
+  "etcd-backup",
+  "managed-kubernetes",
+  "desired-state"
+ ],
+ "colour": "#74a9f7"
+}

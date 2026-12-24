@@ -1,0 +1,22 @@
+{
+ "id": "stable-keys",
+ "topic": "compose-deep",
+ "name": "Item keys",
+ "when": "now",
+ "say": "My list mixes up rows when it changes",
+ "what": "A lasting id for each row. Without one, Compose matches a row's remembered state by its position, so adding a row on top can hand your tick to the wrong row.",
+ "tell": "Give every lazy list item a key from the data, such as items(books, key = { it.id }). Keys must be unique and a type that fits in a Bundle. Never use the position as the key.",
+ "words": "wrong row ticked list jumps scroll position reorder items id",
+ "image": "pictures/stable-keys.svg",
+ "url": "https://developer.android.com/develop/ui/compose/lists",
+ "try": {
+  "off": "pictures/stable-keys-off.svg",
+  "on": "pictures/stable-keys-on.svg",
+  "see": "A new row arrives on top. Does the tick stay with “mine”?"
+ },
+ "links": [
+  "lazy-column",
+  "recomposition"
+ ],
+ "colour": "#78cc8f"
+}

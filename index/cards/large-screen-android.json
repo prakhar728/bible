@@ -1,0 +1,32 @@
+{
+ "id": "large-screen-android",
+ "topic": "compose-deep",
+ "name": "Tablets and foldables",
+ "when": "now",
+ "say": "Make it look right on a tablet too",
+ "what": "Layouts that change with the size of the app's window, which can be resized or unfolded. Apps targeting Android 17 can't lock orientation or block resizing on large screens; games are one exception.",
+ "tell": "Design for any window size: don't lock orientation or assume a phone. Decide layout from window size classes, keep state across resizes, and test folded, unfolded, split-screen and landscape.",
+ "words": "big screen ipad stretched landscape adaptive responsive foldable chromebook",
+ "image": "pictures/large-screen-android.svg",
+ "url": "https://developer.android.com/develop/ui/compose/layouts/adaptive/app-orientation-aspect-ratio-resizability",
+ "try": {
+  "off": "pictures/large-screen-android-off.svg",
+  "on": "pictures/large-screen-android-on.svg",
+  "see": "Same wide screen. Off, a stretched phone list. On, the room gets used."
+ },
+ "links": [
+  "window-size-class",
+  "foldable-layout"
+ ],
+ "next": [
+  {
+   "ask": "What should use the extra room?",
+   "of": [
+    "list-detail-layout",
+    "lazy-grid"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

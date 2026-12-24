@@ -1,0 +1,23 @@
+{
+ "id": "pod-disruption-budget",
+ "topic": "kubernetes-deep",
+ "name": "Pod disruption budget",
+ "when": "later",
+ "say": "Never take all my copies down at once",
+ "what": "Says how many copies must stay up during planned work such as drains. It can’t stop crashes or dead machines, and deleting pods directly skips it. Set too strict, it blocks maintenance.",
+ "tell": "For apps with several replicas, add a PodDisruptionBudget such as `maxUnavailable: 1`. Avoid zero allowed disruptions, which stops nodes draining.",
+ "words": "minavailable maxunavailable eviction voluntary maintenance availability replicas",
+ "image": "pictures/pod-disruption-budget.svg",
+ "url": "https://kubernetes.io/docs/concepts/workloads/pods/disruptions/",
+ "links": [
+  "node-drain",
+  "rolling-update",
+  "quorum"
+ ],
+ "colour": "#74a9f7",
+ "try": {
+  "off": "pictures/pod-disruption-budget-off.svg",
+  "on": "pictures/pod-disruption-budget-on.svg",
+  "see": "Maintenance arrives. On, only one copy may leave at a time."
+ }
+}

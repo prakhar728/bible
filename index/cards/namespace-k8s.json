@@ -1,0 +1,28 @@
+{
+ "id": "namespace-k8s",
+ "topic": "kubernetes-deep",
+ "name": "Namespace",
+ "when": "now",
+ "say": "Keep teams and apps apart in one cluster",
+ "what": "A named section of a cluster, so names don’t clash and rules can be set per section. It is not a wall by itself: by default, apps in different namespaces can still reach each other.",
+ "tell": "Put each app or team in its own namespace, not `default`, and set access rules and quotas per namespace. Add network policies if they must not talk. For hard separation consider separate clusters.",
+ "words": "folder for cluster separate environments dev staging tenant default kube-system",
+ "image": "pictures/namespace-k8s.svg",
+ "url": "https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/",
+ "links": [
+  "kubernetes-rbac",
+  "network-policy",
+  "resource-limits"
+ ],
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How will you wall it off?",
+   "of": [
+    "kubernetes-rbac",
+    "network-policy"
+   ],
+   "maybe": true
+  }
+ ]
+}

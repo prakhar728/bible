@@ -1,0 +1,24 @@
+{
+ "id": "remember-saveable",
+ "topic": "compose-deep",
+ "name": "rememberSaveable",
+ "when": "now",
+ "say": "Don't lose what I typed when I rotate",
+ "what": "Keeps a small value when the screen is rebuilt, say after turning the phone, or after Android closes the app in the background. It is not for big lists, and closing the app yourself clears it.",
+ "tell": "Use rememberSaveable for small UI state such as typed text, a chosen tab or an expanded flag. Don't put large objects or lists in it (the Bundle is limited): save real data in storage and keep only an id.",
+ "words": "forgets rotate screen form text disappears keep state configuration change",
+ "image": "pictures/remember-saveable.svg",
+ "url": "https://developer.android.com/develop/ui/compose/state-saving",
+ "try": {
+  "off": "pictures/remember-saveable-off.svg",
+  "on": "pictures/remember-saveable-on.svg",
+  "see": "Turn the phone. Off, the typed name vanishes. On, it is still there."
+ },
+ "links": [
+  "compose-state",
+  "viewmodel-android",
+  "process-death"
+ ],
+ "pick": "Pick this for small things the person typed or chose.",
+ "colour": "#78cc8f"
+}

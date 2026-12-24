@@ -1,0 +1,18 @@
+{
+ "id": "launched-effect",
+ "topic": "compose-deep",
+ "name": "LaunchedEffect",
+ "when": "now",
+ "say": "Do this once when the screen opens",
+ "what": "Runs background work when a piece of the screen appears, and cancels it when it leaves. It runs again if its key changes. A plain call in the screen code would repeat on every redraw.",
+ "tell": "Put work tied to appearing on screen in LaunchedEffect(key), with the key being what should restart it. For work started by a tap, use rememberCoroutineScope. To clean up listeners, use DisposableEffect.",
+ "words": "side effects onload on appear useeffect init call once runs repeatedly",
+ "image": "pictures/launched-effect.svg",
+ "url": "https://developer.android.com/develop/ui/compose/side-effects",
+ "links": [
+  "recomposition",
+  "kotlin-coroutine",
+  "viewmodel-android"
+ ],
+ "colour": "#78cc8f"
+}

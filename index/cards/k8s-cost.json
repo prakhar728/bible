@@ -1,0 +1,29 @@
+{
+ "id": "k8s-cost",
+ "topic": "kubernetes-deep",
+ "name": "What a cluster costs",
+ "when": "now",
+ "say": "Why is my cluster so expensive?",
+ "what": "You pay for machines whether pods use them or not, often plus a fee per cluster, disks, load balancers and traffic. Spare room from oversized requests is the usual surprise.",
+ "tell": "Before building, price the whole thing on your provider’s page: cluster fee, nodes, disks, load balancers, traffic, logs. Set billing alerts and compare requests with real use. GKE and EKS, for example, charge for each hour a cluster exists; free tiers differ.",
+ "words": "bill price spend idle nodes overprovisioned fee finops expensive",
+ "image": "pictures/k8s-cost.svg",
+ "url": "https://cloud.google.com/kubernetes-engine/pricing",
+ "links": [
+  "billing-alert",
+  "kubernetes-or-not",
+  "managed-kubernetes"
+ ],
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How do you bring it down?",
+   "of": [
+    "resource-limits",
+    "node-autoscaling",
+    "horizontal-autoscaler"
+   ],
+   "maybe": true
+  }
+ ]
+}

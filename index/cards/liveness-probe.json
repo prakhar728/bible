@@ -1,0 +1,23 @@
+{
+ "id": "liveness-probe",
+ "topic": "kubernetes-deep",
+ "name": "Health probes",
+ "when": "now",
+ "say": "Notice when my app freezes and fix it",
+ "what": "Checks Kubernetes runs on a container. Readiness keeps traffic away until it can serve; liveness restarts a stuck one; startup gives slow starters time. A bad liveness check can cause restart storms.",
+ "tell": "Always add a readiness check. Add liveness only for hangs that a restart fixes, and keep outside services such as the database out of it. Use a startup probe for slow starts.",
+ "words": "liveness readiness startup probe healthcheck frozen hung restart healthz",
+ "image": "pictures/liveness-probe.svg",
+ "url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/",
+ "links": [
+  "health-check",
+  "crashloopbackoff",
+  "graceful-shutdown"
+ ],
+ "colour": "#74a9f7",
+ "try": {
+  "off": "pictures/liveness-probe-off.svg",
+  "on": "pictures/liveness-probe-on.svg",
+  "see": "One copy is broken. On, visitors are kept away from it."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "etcd-backup",
+ "topic": "kubernetes-deep",
+ "name": "Cluster backup",
+ "when": "later",
+ "say": "If the cluster dies, can I get it back?",
+ "what": "A snapshot of etcd, where the cluster keeps its objects, secrets included. It does not contain the files on your apps’ disks, and a backup you never restored is only a hope.",
+ "tell": "On clusters you run, take regular `etcdctl snapshot save` snapshots, encrypt them, keep them elsewhere and rehearse a restore. On managed clusters you may not reach etcd: keep manifests in Git and back up through the API.",
+ "words": "restore disaster state store lost cluster save recover",
+ "image": "pictures/etcd-backup.svg",
+ "url": "https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd/",
+ "links": [
+  "velero",
+  "backup",
+  "restore-test"
+ ],
+ "colour": "#74a9f7"
+}

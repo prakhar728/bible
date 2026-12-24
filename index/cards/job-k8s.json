@@ -1,0 +1,18 @@
+{
+ "id": "job-k8s",
+ "topic": "kubernetes-deep",
+ "name": "Job and CronJob",
+ "when": "now",
+ "say": "Run this once, or every night, then stop",
+ "what": "A Job runs a task until it succeeds, retrying failures; a CronJob starts Jobs on a timetable. A run can sometimes happen twice, and by default a slow one can overlap the next.",
+ "tell": "Make the task safe to run twice. Set `backoffLimit` (default 6), a time limit, and for CronJobs `concurrencyPolicy: Forbid` if runs must not overlap, plus `timeZone` if the hour matters.",
+ "words": "cron batch task scheduled nightly one-off run to completion timer",
+ "image": "pictures/job-k8s.svg",
+ "url": "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/",
+ "links": [
+  "cron-job",
+  "deployment-k8s",
+  "liveness-probe"
+ ],
+ "colour": "#74a9f7"
+}

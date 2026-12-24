@@ -1,0 +1,23 @@
+{
+ "id": "daemonset",
+ "topic": "kubernetes-deep",
+ "name": "DaemonSet",
+ "when": "later",
+ "say": "Run one helper on every machine",
+ "what": "Keeps one copy of a pod on every node, or on chosen ones, including nodes added later. Typical for log collectors, monitoring agents and network helpers. Its cost is paid again on every machine.",
+ "tell": "Use a DaemonSet for node-level agents, not for your web app. Set resource requests, and add tolerations only for the tainted nodes it really must run on.",
+ "words": "agent on every node log collector monitoring daemon per machine ds",
+ "image": "pictures/daemonset.svg",
+ "url": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/",
+ "links": [
+  "node-pool",
+  "log-aggregation",
+  "taints-tolerations"
+ ],
+ "colour": "#74a9f7",
+ "try": {
+  "off": "pictures/daemonset-off.svg",
+  "on": "pictures/daemonset-on.svg",
+  "see": "A new machine joins. On, it gets a helper by itself."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "cluster-upgrade",
+ "topic": "kubernetes-deep",
+ "name": "Cluster upgrade",
+ "when": "later",
+ "say": "My Kubernetes version is getting old",
+ "what": "Kubernetes releases often and each minor version gets about a year of patches. Upgrades go control plane first, then nodes, and removed API versions can break old manifests.",
+ "tell": "Upgrade one minor version at a time. Read the release notes and deprecated API list first, try it on a test cluster, back up, then drain and update nodes in turn.",
+ "words": "version upgrade end of support deprecated api skew old cluster",
+ "image": "pictures/cluster-upgrade.svg",
+ "url": "https://kubernetes.io/docs/tasks/administer-cluster/cluster-upgrade/",
+ "links": [
+  "node-drain",
+  "etcd-backup",
+  "managed-kubernetes"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "desired-state",
+ "topic": "kubernetes-deep",
+ "name": "Desired state",
+ "when": "now",
+ "say": "I say three copies, it keeps it that way",
+ "what": "You declare what you want, and controllers keep comparing it with what exists and fixing the gap. The catch: a change made by hand can be undone, and a wrong declaration is enforced just as faithfully.",
+ "tell": "Describe what should exist in files and apply them, rather than creating things by hand. To remove a copy for good, change the declared number or delete its owner, not the single pod.",
+ "words": "declarative reconciliation controller self healing comes back deleted copy again",
+ "image": "pictures/desired-state.svg",
+ "url": "https://kubernetes.io/docs/concepts/architecture/controller/",
+ "links": [
+  "deployment-k8s",
+  "gitops",
+  "kubernetes-manifest"
+ ],
+ "colour": "#74a9f7",
+ "try": {
+  "off": "pictures/desired-state-off.svg",
+  "on": "pictures/desired-state-on.svg",
+  "see": "One copy dies. Off, the gap stays. On, a new one appears."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "imagepullbackoff",
+ "topic": "kubernetes-deep",
+ "name": "ImagePullBackOff",
+ "when": "now",
+ "say": "It can’t download my container",
+ "what": "Kubernetes could not fetch the image and is waiting longer between tries. Usual causes: a typo in the name or tag, a private registry with no login, or an image that was never pushed.",
+ "tell": "Run `kubectl describe pod <name>` for the exact error. Check the image name and tag exist, and add an `imagePullSecrets` entry or node permission for private registries.",
+ "words": "errimagepull cannot pull registry unauthorized not found tag download",
+ "image": "pictures/imagepullbackoff.svg",
+ "url": "https://kubernetes.io/docs/concepts/containers/images/",
+ "links": [
+  "image-registry",
+  "pending-pod",
+  "crashloopbackoff"
+ ],
+ "colour": "#74a9f7"
+}

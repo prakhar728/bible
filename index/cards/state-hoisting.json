@@ -1,0 +1,33 @@
+{
+ "id": "state-hoisting",
+ "topic": "compose-deep",
+ "name": "State hoisting",
+ "when": "now",
+ "say": "Two parts of my screen disagree",
+ "what": "Move a value up into the parent that both parts share. The parent holds it, passes it down, and the children report changes back. Don't push it higher than it needs to go.",
+ "tell": "Hoist state to the lowest common parent of everything that reads or writes it: pass the value down and an onChange lambda up. Put it in a screen-level state holder such as a ViewModel only when business logic needs it.",
+ "words": "lift state up shared value out of sync pass down parent child",
+ "image": "pictures/state-hoisting.svg",
+ "url": "https://developer.android.com/develop/ui/compose/state-hoisting",
+ "try": {
+  "off": "pictures/state-hoisting-off.svg",
+  "on": "pictures/state-hoisting-on.svg",
+  "see": "Two counters. Off, each keeps its own number. On, one shared number feeds both."
+ },
+ "links": [
+  "compose-state",
+  "viewmodel-android",
+  "stateflow"
+ ],
+ "next": [
+  {
+   "ask": "Where should the value live?",
+   "of": [
+    "viewmodel-android",
+    "remember-saveable"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "node-autoscaling",
+ "topic": "kubernetes-deep",
+ "name": "Node autoscaling",
+ "when": "later",
+ "say": "Add machines when there’s no room left",
+ "what": "Adds nodes when pods can’t be placed and removes underused ones. It goes by what pods request, not what they actually use, so wrong requests waste money. A new machine takes a while.",
+ "tell": "Set honest resource requests, and set a minimum and maximum size. Use your provider’s built-in node autoscaling, or Cluster Autoscaler or Karpenter where supported. It works alongside pod autoscaling.",
+ "words": "cluster autoscaler karpenter add nodes scale machines consolidation",
+ "image": "pictures/node-autoscaling.svg",
+ "url": "https://kubernetes.io/docs/concepts/cluster-administration/node-autoscaling/",
+ "links": [
+  "horizontal-autoscaler",
+  "k8s-cost",
+  "pending-pod"
+ ],
+ "colour": "#74a9f7",
+ "try": {
+  "off": "pictures/node-autoscaling-off.svg",
+  "on": "pictures/node-autoscaling-on.svg",
+  "see": "Two new pods need room. On, a machine arrives for them."
+ },
+ "ready": [
+  {
+   "name": "Karpenter",
+   "by": "Kubernetes SIG Autoscaling",
+   "url": "https://karpenter.sh/",
+   "code": "https://github.com/kubernetes-sigs/karpenter",
+   "licence": "Apache-2.0",
+   "note": "Needs a provider for your cloud."
+  },
+  {
+   "name": "Cluster Autoscaler",
+   "by": "Kubernetes SIG Autoscaling",
+   "url": "https://github.com/kubernetes/autoscaler/tree/master/cluster-autoscaler",
+   "code": "https://github.com/kubernetes/autoscaler",
+   "licence": "Apache-2.0",
+   "note": "Grows and shrinks node groups."
+  }
+ ]
+}

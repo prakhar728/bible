@@ -1,0 +1,38 @@
+{
+ "id": "managed-kubernetes",
+ "topic": "kubernetes-deep",
+ "name": "Managed Kubernetes",
+ "when": "either",
+ "say": "Let the cloud run the cluster for me",
+ "what": "A cloud company runs the cluster’s control plane, and you bring your apps. You still pay for machines and still own your settings, access rules and much of the upgrade care.",
+ "tell": "Prefer a managed cluster over building your own. Check the fee per cluster, what the provider upgrades by itself, how long each version is supported, and what you must still back up.",
+ "words": "eks aks doks hosted cluster cloud k8s run by provider service",
+ "image": "pictures/managed-kubernetes.svg",
+ "url": "https://kubernetes.io/docs/setup/production-environment/",
+ "links": [
+  "control-plane",
+  "k8s-cost",
+  "cluster-upgrade"
+ ],
+ "colour": "#74a9f7",
+ "pick": "Pick this if you do need Kubernetes: the safe default.",
+ "next": [
+  {
+   "ask": "Which cloud?",
+   "of": [
+    "digitalocean",
+    "google-cloud",
+    "aws",
+    "azure"
+   ]
+  },
+  {
+   "ask": "What will you set up first?",
+   "of": [
+    "namespace-k8s",
+    "kubernetes-manifest",
+    "deployment-k8s"
+   ]
+  }
+ ]
+}

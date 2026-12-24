@@ -1,0 +1,18 @@
+{
+ "id": "port-forward",
+ "topic": "kubernetes-deep",
+ "name": "kubectl port-forward",
+ "when": "now",
+ "say": "Open a cluster app on my own laptop",
+ "what": "`kubectl port-forward` makes a port on your machine lead to one inside the cluster, without making it public. It lasts only while the command runs, so it is for checking, not for users.",
+ "tell": "Use `kubectl port-forward svc/<name> 8080:80` to test or debug, then open localhost:8080. For real visitors use a Service with Gateway API or Ingress instead.",
+ "words": "tunnel debug reach database test locally 8080 access",
+ "image": "pictures/port-forward.svg",
+ "url": "https://kubernetes.io/docs/tasks/access-application-cluster/port-forward-access-application-cluster/",
+ "links": [
+  "service-k8s",
+  "gateway-api",
+  "kubectl"
+ ],
+ "colour": "#74a9f7"
+}

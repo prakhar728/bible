@@ -1,0 +1,23 @@
+{
+ "id": "lazy-column",
+ "topic": "compose-deep",
+ "name": "LazyColumn",
+ "when": "now",
+ "say": "A very long list that scrolls smoothly",
+ "what": "A scrolling list that only builds the rows you can see, plus what it needs next. A plain Column builds every row at once, which gets slow with long lists.",
+ "tell": "Use LazyColumn (LazyRow sideways) for long or unknown-length lists. Give items a stable key, don't nest it in another scroller of the same direction, and avoid zero-height placeholder rows while images load.",
+ "words": "recyclerview long list scrolling rows feed listview laggy list",
+ "image": "pictures/lazy-column.svg",
+ "url": "https://developer.android.com/develop/ui/compose/lists",
+ "try": {
+  "off": "pictures/lazy-column-off.svg",
+  "on": "pictures/lazy-column-on.svg",
+  "see": "Count the rows built. Off, all of them. On, only the ones in view."
+ },
+ "links": [
+  "stable-keys",
+  "lazy-grid",
+  "virtualized-list"
+ ],
+ "colour": "#78cc8f"
+}

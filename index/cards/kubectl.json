@@ -1,0 +1,28 @@
+{
+ "id": "kubectl",
+ "topic": "kubernetes-deep",
+ "name": "kubectl",
+ "when": "now",
+ "say": "The command for talking to my cluster",
+ "what": "The official command-line tool for looking at and changing a cluster. It acts on whichever cluster your current context points to, so it is easy to run something on live by mistake.",
+ "tell": "Check `kubectl config current-context` before changing anything. Look with `get`, `describe` and `logs`; change with `apply`. Keep kubectl within one minor version of the cluster.",
+ "words": "kube control kube cuddle cli command line get pods describe logs apply",
+ "image": "pictures/kubectl.svg",
+ "url": "https://kubernetes.io/docs/reference/kubectl/",
+ "links": [
+  "kubeconfig",
+  "kubernetes-manifest",
+  "k9s"
+ ],
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "Want something to look around with?",
+   "of": [
+    "k9s",
+    "headlamp"
+   ],
+   "maybe": true
+  }
+ ]
+}

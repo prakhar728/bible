@@ -1,0 +1,28 @@
+{
+ "id": "cert-manager",
+ "topic": "kubernetes-deep",
+ "name": "cert-manager",
+ "when": "later",
+ "say": "Get HTTPS certificates that renew themselves",
+ "what": "An add-on that asks an issuer such as Let’s Encrypt for certificates, stores them in Secrets and renews them before expiry. A wrong DNS record or route still means no certificate.",
+ "tell": "Install a current cert-manager release and keep it updated, create an Issuer or ClusterIssuer, and reference it from your Gateway or Ingress. Try the issuer’s staging service first, and alert if a certificate nears expiry.",
+ "words": "tls ssl https lets encrypt acme renew expiring k8s addon issuer",
+ "image": "pictures/cert-manager.svg",
+ "url": "https://cert-manager.io/docs/",
+ "links": [
+  "gateway-api",
+  "ingress",
+  "certificate-automation"
+ ],
+ "colour": "#74a9f7",
+ "ready": [
+  {
+   "name": "cert-manager",
+   "by": "cert-manager project",
+   "url": "https://cert-manager.io/",
+   "code": "https://github.com/cert-manager/cert-manager",
+   "licence": "Apache-2.0",
+   "note": "Issues and renews certificates."
+  }
+ ]
+}
