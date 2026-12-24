@@ -1,0 +1,36 @@
+{
+ "id": "automated-moderation",
+ "topic": "community",
+ "name": "Automated moderation",
+ "aka": [
+  "Automated content moderation"
+ ],
+ "when": "now",
+ "say": "Block nude photos and rude names by itself",
+ "what": "Software scores each upload or message for nudity, abuse and the like, and blocks or holds what crosses your line. It misses some and wrongly blocks others, so people still need a say.",
+ "tell": "Check text and images on the server before anyone else sees them. Block clear cases, queue unsure ones for a person, let users report and appeal, and treat scores as signals rather than verdicts. Illegal material, above all involving children, has legal reporting duties that differ by country.",
+ "words": "content filter nsfw detection profanity filter nudity image screening uploads bad words",
+ "image": "pictures/automated-moderation.svg",
+ "try": {
+  "off": "pictures/automated-moderation-off.svg",
+  "on": "pictures/automated-moderation-on.svg",
+  "see": "A bad photo is uploaded. On, it never reaches the page."
+ },
+ "url": "https://en.wikipedia.org/wiki/Content_moderation",
+ "ready": [
+  {
+   "name": "NSFWJS",
+   "by": "Infinite Red",
+   "url": "https://nsfwjs.com",
+   "code": "https://github.com/infinitered/nsfwjs",
+   "licence": "MIT",
+   "note": "Nude images only, browser or Node. Imperfect."
+  }
+ ],
+ "links": [
+  "moderation-queue",
+  "report-and-block",
+  "file-upload-scanning"
+ ],
+ "colour": "#f98b74"
+}

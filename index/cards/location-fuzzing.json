@@ -1,0 +1,27 @@
+{
+ "id": "location-fuzzing",
+ "topic": "maps",
+ "name": "Location obfuscation",
+ "aka": [
+  "Location fuzzing"
+ ],
+ "when": "now",
+ "say": "Show roughly where I am, not my house",
+ "what": "The app shows an area or a shifted point instead of the true spot. Done carelessly it still leaks: if the random point changes every time, the average gives the real place away.",
+ "seen": "Android offers apps an “approximate” location.",
+ "tell": "Blur location on the server before it is sent to anyone: snap to a grid or neighbourhood, and keep the same blurred point for the same place instead of re-randomising. Never send exact coordinates to other users, show distances only in rough bands, and strip location data from photos.",
+ "words": "location fuzzing approximate location privacy blur neighbourhood area not exact address",
+ "image": "pictures/location-fuzzing.svg",
+ "try": {
+  "off": "pictures/location-fuzzing-off.svg",
+  "on": "pictures/location-fuzzing-on.svg",
+  "see": "Off, the pin is on one house. On, it’s only a neighbourhood."
+ },
+ "url": "https://en.wikipedia.org/wiki/Location_obfuscation",
+ "links": [
+  "geolocation",
+  "exif",
+  "data-anonymization"
+ ],
+ "colour": "#78cc8f"
+}
