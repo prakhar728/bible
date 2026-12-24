@@ -1,0 +1,27 @@
+{
+ "id": "electricity-maps",
+ "topic": "climate-energy",
+ "name": "Electricity Maps",
+ "when": "either",
+ "say": "A live map of where power is clean",
+ "what": "A service showing each grid area’s power mix, carbon intensity and flows between neighbours, with an API. Many values are estimates, and the open-source part is mainly the data parsers.",
+ "tell": "Request the zone, not just the country, and store the time and whether the value is estimated. Check the current plan and licence before you build on the API. Credit the source, and fall back sensibly when a zone has no data.",
+ "words": "carbon map live grid data api power mix imports zones electricitymap",
+ "image": "pictures/electricity-maps.svg",
+ "url": "https://www.electricitymaps.com/",
+ "links": [
+  "carbon-intensity",
+  "carbon-aware-computing"
+ ],
+ "ready": [
+  {
+   "name": "electricitymaps-contrib",
+   "by": "Electricity Maps",
+   "url": "https://www.electricitymaps.com/",
+   "code": "https://github.com/electricitymaps/electricitymaps-contrib",
+   "licence": "AGPL-3.0",
+   "note": "Open data parsers, not the whole app. AGPL."
+  }
+ ],
+ "colour": "#78cc8f"
+}

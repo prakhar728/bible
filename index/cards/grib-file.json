@@ -1,0 +1,27 @@
+{
+ "id": "grib-file",
+ "topic": "climate-energy",
+ "name": "GRIB",
+ "when": "either",
+ "say": "What is this weird weather file?",
+ "what": "The compact binary format weather centres use for gridded data: a value at every point of a map, one message per variable, level and time. You need a decoder, not a text editor.",
+ "tell": "Read GRIB with ecCodes, or cfgrib with xarray in Python. Download only the variables, area and times you need, because full model runs are huge. Check units, level and whether times are the run time or the valid time.",
+ "words": "grib2 grb binary weather file format gridded model output wmo decode",
+ "image": "pictures/grib-file.svg",
+ "url": "https://en.wikipedia.org/wiki/GRIB",
+ "links": [
+  "era5"
+ ],
+ "pick": "Pick this when you need raw model output, not a ready answer.",
+ "ready": [
+  {
+   "name": "cfgrib",
+   "by": "ECMWF",
+   "url": "https://github.com/ecmwf/cfgrib",
+   "code": "https://github.com/ecmwf/cfgrib",
+   "licence": "Apache-2.0",
+   "note": "Opens GRIB in Python with xarray."
+  }
+ ],
+ "colour": "#78cc8f"
+}

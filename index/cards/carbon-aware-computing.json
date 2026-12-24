@@ -1,0 +1,33 @@
+{
+ "id": "carbon-aware-computing",
+ "topic": "climate-energy",
+ "name": "Carbon-aware computing",
+ "when": "either",
+ "say": "Run the big job when power is cleaner",
+ "what": "Move work that can wait to a time, or a place, where electricity is cleaner. Only flexible jobs suit it, and the saving depends on how much the grid actually varies.",
+ "tell": "Give each flexible job a deadline, fetch a carbon forecast for the region, and start it in the cleanest window that still finishes in time. If the forecast is missing, run it anyway. Count the cost of moving data, and report estimated savings as estimates.",
+ "words": "green software shift batch jobs schedule low carbon hours demand shifting",
+ "image": "pictures/carbon-aware-computing.svg",
+ "try": {
+  "off": "pictures/carbon-aware-computing-off.svg",
+  "on": "pictures/carbon-aware-computing-on.svg",
+  "see": "Off, the job starts at once. On, it waits for the cleaner hours."
+ },
+ "url": "https://carbon-aware-sdk.greensoftware.foundation/",
+ "links": [
+  "carbon-intensity",
+  "cron-job"
+ ],
+ "ready": [
+  {
+   "name": "Carbon Aware SDK",
+   "by": "Green Software Foundation",
+   "url": "https://carbon-aware-sdk.greensoftware.foundation/",
+   "code": "https://github.com/Green-Software-Foundation/carbon-aware-sdk",
+   "licence": "MIT",
+   "note": "CLI and web API. Bring a carbon data key."
+  }
+ ],
+ "pick": "Pick this for computing jobs that can wait.",
+ "colour": "#78cc8f"
+}

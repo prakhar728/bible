@@ -1,0 +1,18 @@
+{
+ "id": "key-rotation-e2ee",
+ "topic": "encrypted-apps",
+ "name": "Changing keys",
+ "when": "later",
+ "say": "Swap the lock without losing old files",
+ "what": "Making a new key for new data while keeping older keys so earlier data still opens. Every device and member must get the new one. It limits future damage but does nothing for data an attacker already copied.",
+ "tell": "Store a key version with every encrypted item. Write with the newest key, read with whichever the item names, and re-encrypt old items in the background if the old key leaked. Make switching idempotent, handle offline devices, and use a library format (age or Tink) so algorithms can change too.",
+ "words": "rotate rekey new key version old data compromised key e2ee",
+ "image": "pictures/key-rotation-e2ee.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html",
+ "links": [
+  "key-rotation",
+  "crypto-agility",
+  "revoke-access-e2ee"
+ ],
+ "colour": "#78cc8f"
+}

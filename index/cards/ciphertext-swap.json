@@ -1,0 +1,22 @@
+{
+ "id": "ciphertext-swap",
+ "topic": "encrypted-apps",
+ "name": "Swapped ciphertext",
+ "when": "now",
+ "say": "Can the server shuffle my locked files?",
+ "what": "A server that cannot read your data may still move a valid locked item somewhere else, say into another record, and it opens fine there. Bind each item to where it belongs so a moved one fails.",
+ "tell": "When encrypting, pass the record ID, owner, field and key version as associated data (libsodium AEAD, or additionalData in AES-GCM) and check them on decrypt. This does not stop the server serving an old version or hiding items: add signed version numbers if that matters.",
+ "words": "associated data aad context binding record substitution tampering malicious server",
+ "image": "pictures/ciphertext-swap.svg",
+ "try": {
+  "off": "pictures/ciphertext-swap-off.svg",
+  "on": "pictures/ciphertext-swap-on.svg",
+  "see": "The server swaps two locked boxes. On, each one is refused in the wrong place."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/AesGcmParams",
+ "links": [
+  "authenticated-encryption",
+  "honest-but-curious"
+ ],
+ "colour": "#78cc8f"
+}

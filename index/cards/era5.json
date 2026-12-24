@@ -1,0 +1,28 @@
+{
+ "id": "era5",
+ "topic": "climate-energy",
+ "name": "ERA5",
+ "when": "either",
+ "say": "What was the weather here back in 1980?",
+ "what": "A rebuilt record of past weather, hour by hour since 1940, made by fitting a weather model to old observations. It is a best estimate on a coarse grid, not a reading from your street.",
+ "tell": "Use ERA5 from the Copernicus Climate Data Store for long, consistent history. Its grid is 0.25 degrees and recent days arrive about 5 days late, as early data that can still change. It needs a free account and token; credit it (CC BY 4.0). For one exact site, compare with a nearby station.",
+ "words": "historical past weather archive reanalysis copernicus ecmwf since 1940 climate record",
+ "image": "pictures/era5.svg",
+ "url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview",
+ "links": [
+  "grib-file",
+  "climate-scenario"
+ ],
+ "pick": "Pick this for past weather over years, not for tomorrow.",
+ "ready": [
+  {
+   "name": "cdsapi",
+   "by": "ECMWF",
+   "url": "https://cds.climate.copernicus.eu/how-to-api",
+   "code": "https://github.com/ecmwf/cdsapi",
+   "licence": "Apache-2.0",
+   "note": "Python downloader for the data store."
+  }
+ ],
+ "colour": "#78cc8f"
+}

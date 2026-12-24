@@ -1,0 +1,33 @@
+{
+ "id": "smart-meter-data",
+ "topic": "climate-energy",
+ "name": "Smart meter data",
+ "when": "either",
+ "say": "See my power use hour by hour",
+ "what": "Readings a digital meter records at short intervals, so you can see when power is used, not only how much. It reveals when people are home, so treat it as private.",
+ "tell": "Get the household’s clear consent and keep only what you need. Access differs by country and supplier: many North American utilities offer Green Button downloads. Store times in UTC, expect gaps and clock-change days, and never confuse kW with kWh.",
+ "words": "half hourly consumption readings kwh interval green button usage history meter",
+ "image": "pictures/smart-meter-data.svg",
+ "try": {
+  "off": "pictures/smart-meter-data-off.svg",
+  "on": "pictures/smart-meter-data-on.svg",
+  "see": "Off, one monthly total. On, the morning and evening peaks appear."
+ },
+ "url": "https://www.greenbuttonalliance.org/green-button",
+ "links": [
+  "energy-monitor",
+  "time-series-database"
+ ],
+ "pick": "Pick this if the user wants to understand their own power use.",
+ "next": [
+  {
+   "ask": "What will you do with it?",
+   "of": [
+    "load-forecast",
+    "time-of-use-tariff",
+    "anomaly-detection"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

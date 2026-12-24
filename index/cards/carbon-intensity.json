@@ -1,0 +1,28 @@
+{
+ "id": "carbon-intensity",
+ "topic": "climate-energy",
+ "name": "Carbon intensity",
+ "when": "either",
+ "say": "How dirty is the electricity right now?",
+ "what": "The grams of CO2 released for each kilowatt-hour of electricity. It changes by place and hour: windy, sunny hours are usually cleaner.",
+ "tell": "Get it in gCO2/kWh for the user’s grid zone, with the time and whether it is measured, estimated or forecast. Sources count differently, so do not mix them. Great Britain has a free official API (CC BY 4.0); elsewhere try Electricity Maps.",
+ "words": "gco2 kwh grid mix clean power green electricity now forecast zone",
+ "image": "pictures/carbon-intensity.svg",
+ "url": "https://carbonintensity.org.uk/",
+ "links": [
+  "electricity-maps",
+  "emission-factor"
+ ],
+ "pick": "Pick this if the aim is lower emissions rather than cost.",
+ "next": [
+  {
+   "ask": "What will you shift to clean hours?",
+   "of": [
+    "carbon-aware-computing",
+    "ev-charging",
+    "battery-dispatch"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "codecarbon",
+ "topic": "climate-energy",
+ "name": "CodeCarbon",
+ "when": "either",
+ "say": "How much CO2 did my training run make?",
+ "what": "A Python package that estimates the electricity your code’s processor, graphics card and memory use, then turns it into CO2 for your region. It does not count networking or cooling.",
+ "tell": "pip install codecarbon and wrap the run in its tracker, or run “codecarbon monitor --no-api -- your command”. Set the country if it cannot tell. Report the number as an estimate with hardware and region: without access to power counters it guesses from load. Check what its online dashboard would upload.",
+ "words": "ml emissions tracker package gpu energy training co2 measure compute",
+ "image": "pictures/codecarbon.svg",
+ "url": "https://github.com/mlco2/codecarbon",
+ "links": [
+  "carbon-intensity",
+  "carbon-aware-computing"
+ ],
+ "pick": "Pick this when the footprint is your own code’s.",
+ "ready": [
+  {
+   "name": "CodeCarbon",
+   "by": "CodeCarbon team",
+   "url": "https://docs.codecarbon.io/",
+   "code": "https://github.com/mlco2/codecarbon",
+   "licence": "MIT",
+   "note": "Python. Tracks a script or a command."
+  }
+ ],
+ "colour": "#78cc8f"
+}

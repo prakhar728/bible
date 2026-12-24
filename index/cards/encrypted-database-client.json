@@ -1,0 +1,38 @@
+{
+ "id": "encrypted-database-client",
+ "topic": "encrypted-apps",
+ "name": "Encrypted local database",
+ "when": "either",
+ "say": "Lock the database on their phone",
+ "what": "The app’s own database file is encrypted, so a copied or stolen file is unreadable without the key. It does not help while the app is open and unlocked, or if the key sits next to the file.",
+ "tell": "Use a maintained encrypted SQLite (SQLCipher, or SQLite3 Multiple Ciphers 2.8.0 or newer) rather than encrypting rows by hand. Give it a random key kept in the phone’s secure storage or unwrapped by the user’s password, and check that backups and temp files are covered.",
+ "words": "encrypted db offline app local data stolen phone database file",
+ "image": "pictures/encrypted-database-client.svg",
+ "url": "https://utelle.github.io/SQLite3MultipleCiphers/",
+ "pick": "Pick this when the app searches and works offline.",
+ "ready": [
+  {
+   "name": "SQLite3 Multiple Ciphers",
+   "by": "Ulrich Telle",
+   "url": "https://utelle.github.io/SQLite3MultipleCiphers/",
+   "code": "https://github.com/utelle/SQLite3MultipleCiphers",
+   "licence": "MIT",
+   "note": "SQLite with several ciphers to choose."
+  }
+ ],
+ "links": [
+  "sqlite",
+  "encryption-at-rest",
+  "insecure-local-storage"
+ ],
+ "next": [
+  {
+   "ask": "Where is its key kept?",
+   "of": [
+    "secure-storage-mobile",
+    "password-derived-key"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

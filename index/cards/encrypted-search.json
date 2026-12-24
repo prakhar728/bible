@@ -1,0 +1,27 @@
+{
+ "id": "encrypted-search",
+ "topic": "encrypted-apps",
+ "name": "Search on encrypted data",
+ "when": "later",
+ "say": "Search my stuff when the server can't read",
+ "what": "Normal server search stops working. Either each device keeps its own readable index and searches there, or the server matches scrambled tokens, which gives away some patterns, such as which items are alike.",
+ "tell": "First search on the device: decrypt, index locally and keep the index encrypted at rest (SQLCipher does this). Only if the data is too big, add server matching with a maintained scheme (CipherSweet), write down what it leaks, and don’t use it on values that are easy to guess.",
+ "words": "find in encrypted notes client side search local query ciphertext",
+ "image": "pictures/encrypted-search.svg",
+ "url": "https://ciphersweet.paragonie.com/",
+ "links": [
+  "server-blind-features",
+  "searchable-encryption"
+ ],
+ "next": [
+  {
+   "ask": "How will it search?",
+   "of": [
+    "encrypted-database-client",
+    "blind-index",
+    "searchable-encryption"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

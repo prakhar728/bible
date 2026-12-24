@@ -1,0 +1,26 @@
+{
+ "id": "grid-simulation",
+ "topic": "climate-energy",
+ "name": "Grid simulation",
+ "when": "either",
+ "say": "Will the wires cope if we add all this?",
+ "what": "A computer model of power lines, transformers, generators and users, to see voltages, overloads or what to build. Results are only as good as the network data, which is often incomplete.",
+ "tell": "Say which question you have: static flows and voltages, or planning over time. Check the model against measured data or a known case, state assumptions, and label results as a study. Real grid decisions need a qualified power engineer.",
+ "words": "power system model network overload voltage lines study wires",
+ "image": "pictures/grid-simulation.svg",
+ "url": "https://en.wikipedia.org/wiki/Power-flow_study",
+ "links": [
+  "load-forecast"
+ ],
+ "pick": "Pick this to study lines, transformers or a whole power system.",
+ "next": [
+  {
+   "ask": "Which question are you asking?",
+   "of": [
+    "pandapower",
+    "pypsa"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

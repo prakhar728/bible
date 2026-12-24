@@ -1,0 +1,40 @@
+{
+ "id": "passkey-prf",
+ "topic": "encrypted-apps",
+ "name": "Key from a passkey",
+ "aka": [
+  "WebAuthn PRF extension"
+ ],
+ "when": "either",
+ "say": "Unlock their data with a fingerprint",
+ "what": "Some passkeys can also hand your page a secret that only that passkey can produce, and you make an encryption key from it. No password to remember. Not every passkey or browser supports it, and losing the passkey loses the data.",
+ "tell": "Ask for the WebAuthn prf extension, check it really returned a result, then feed it through HKDF (Web Crypto) with a purpose label; for files, the typage library does this. Use it only to wrap a random account key, so you can add other passkeys and a recovery key. Keep a fallback for devices without support.",
+ "words": "webauthn prf face id touch id encrypt passwordless encryption secret",
+ "image": "pictures/passkey-prf.svg",
+ "url": "https://developers.yubico.com/WebAuthn/Concepts/PRF_Extension/Developers_Guide_to_PRF.html",
+ "pick": "Pick this for no passwords, if people can keep a backup way in.",
+ "ready": [
+  {
+   "name": "typage",
+   "by": "Filippo Valsorda",
+   "url": "https://github.com/FiloSottile/typage",
+   "code": "https://github.com/FiloSottile/typage",
+   "licence": "BSD-3-Clause",
+   "note": "JavaScript. Encrypts files with a passkey."
+  }
+ ],
+ "links": [
+  "passkey",
+  "key-wrapping"
+ ],
+ "next": [
+  {
+   "ask": "What if the passkey is gone?",
+   "of": [
+    "recovery-kit",
+    "social-recovery-keys"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

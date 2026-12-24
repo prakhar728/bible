@@ -1,0 +1,27 @@
+{
+ "id": "key-hierarchy",
+ "topic": "encrypted-apps",
+ "name": "Key hierarchy",
+ "when": "now",
+ "say": "One password that opens all my things",
+ "what": "Keys that lock other keys: one at the top, unlocked by the person, opens the ones below, and those lock the data. It lets you change passwords or share one item without redoing everything. Lose the top key and all is lost.",
+ "tell": "Draw it before coding: a random account key, keys under it per space or item, and each lower key stored only in locked form. Unlock the account key with a password or passkey, and add a second way in for recovery. Use your library’s key wrapping and key derivation (libsodium, Web Crypto).",
+ "words": "master key account key vault key layers of keys design",
+ "image": "pictures/key-hierarchy.svg",
+ "url": "https://bitwarden.com/help/bitwarden-security-white-paper/",
+ "links": [
+  "key-wrapping",
+  "data-encryption-key",
+  "envelope-encryption"
+ ],
+ "next": [
+  {
+   "ask": "What opens the top key?",
+   "of": [
+    "password-derived-key",
+    "passkey-prf"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

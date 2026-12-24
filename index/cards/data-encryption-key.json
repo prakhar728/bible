@@ -1,0 +1,21 @@
+{
+ "id": "data-encryption-key",
+ "topic": "encrypted-apps",
+ "name": "Data key",
+ "aka": [
+  "DEK"
+ ],
+ "when": "now",
+ "say": "A different lock for every file",
+ "what": "A random key made just to lock one file, record or folder. It is then locked with another key and stored next to the data. Sharing or leaking one does not give away the rest. Lose the locked copy and that item is gone.",
+ "tell": "Generate a fresh random key with your library for each file or record, encrypt with its authenticated cipher (libsodium secretstream or AEAD, or AES-GCM in Web Crypto), and store only the wrapped key beside the data. Never reuse a data key for another purpose.",
+ "words": "dek per file key content key item key random symmetric key",
+ "image": "pictures/data-encryption-key.svg",
+ "url": "https://docs.aws.amazon.com/kms/latest/developerguide/data-keys.html",
+ "links": [
+  "key-wrapping",
+  "envelope-encryption",
+  "key-hierarchy"
+ ],
+ "colour": "#78cc8f"
+}

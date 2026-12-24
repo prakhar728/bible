@@ -1,0 +1,43 @@
+{
+ "id": "ocpp",
+ "topic": "climate-energy",
+ "name": "OCPP",
+ "when": "either",
+ "say": "How do chargers talk to my server?",
+ "what": "The open protocol between EV chargers and the system that manages them, over a connection the charger opens. Versions 1.6 and 2.x are not compatible, and chargers vary in practice.",
+ "tell": "Check which version your chargers support: 1.6 is still common, 2.0.1 and 2.1 are newer. Use a secure WebSocket (wss) with each charger authenticated. Cope with reconnects, repeated and late messages, and test with the real hardware.",
+ "words": "open charge point protocol charger backend csms charging station management",
+ "image": "pictures/ocpp.svg",
+ "url": "https://openchargealliance.org/protocols/open-charge-point-protocol/",
+ "links": [
+  "ev-charging",
+  "ws"
+ ],
+ "ready": [
+  {
+   "name": "ocpp",
+   "by": "The Mobility House",
+   "url": "https://github.com/mobilityhouse/ocpp",
+   "code": "https://github.com/mobilityhouse/ocpp",
+   "licence": "MIT",
+   "note": "Python library for both ends."
+  },
+  {
+   "name": "CitrineOS",
+   "by": "CitrineOS team",
+   "url": "https://github.com/citrineos/citrineos-core",
+   "code": "https://github.com/citrineos/citrineos-core",
+   "licence": "Apache-2.0",
+   "note": "Server for OCPP 1.6 and 2.0.1. Use 2.0+."
+  },
+  {
+   "name": "SteVe",
+   "by": "SteVe community",
+   "url": "https://github.com/steve-community/steve",
+   "code": "https://github.com/steve-community/steve",
+   "licence": "GPL-3.0",
+   "note": "OCPP 1.x only. GPL. Use 3.14.1 or newer."
+  }
+ ],
+ "colour": "#78cc8f"
+}

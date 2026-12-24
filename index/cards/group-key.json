@@ -1,0 +1,19 @@
+{
+ "id": "group-key",
+ "topic": "encrypted-apps",
+ "name": "Group key",
+ "when": "either",
+ "say": "A shared folder only our team can open",
+ "what": "One key locks what the group shares, and each member gets a copy locked just for them. Adding someone is cheap. Removing someone means a new key, and whoever had the old one may still have what it opened.",
+ "tell": "Make a random key per shared space and wrap it to each member’s public key with age or libsodium (a post-quantum hybrid where you can). Number each key version and sign membership changes so the server can’t slip someone in. For group chat, use an MLS library instead of a plain shared key.",
+ "words": "team key shared vault workspace encryption members shared secret",
+ "image": "pictures/group-key.svg",
+ "url": "https://book.keybase.io/docs/teams/crypto",
+ "pick": "Pick this for shared folders, vaults and documents.",
+ "links": [
+  "revoke-access-e2ee",
+  "group-encryption",
+  "mls"
+ ],
+ "colour": "#78cc8f"
+}

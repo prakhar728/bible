@@ -1,0 +1,29 @@
+{
+ "id": "libsodium-js",
+ "topic": "encrypted-apps",
+ "name": "libsodium in the browser",
+ "when": "either",
+ "say": "Good encryption in my web page, ready made",
+ "what": "The well-known libsodium library built for JavaScript. It has safe ready-made calls Web Crypto lacks, such as Argon2 password keys and streaming file encryption. It adds a few hundred kilobytes and, like any web code, trusts your server.",
+ "tell": "Install libsodium-wrappers (libsodium-wrappers-sumo if you need crypto_pwhash for passwords: the standard build leaves it out) and await sodium.ready. Use secretstream for files. For new long-lived secrets use crypto_kem, a post-quantum hybrid, rather than X25519 alone. Keep algorithms easy to swap.",
+ "words": "libsodium.js sodium wrappers wasm js crypto library secretbox",
+ "image": "pictures/libsodium-js.svg",
+ "url": "https://github.com/jedisct1/libsodium.js",
+ "pick": "Pick this when Web Crypto lacks what you need.",
+ "ready": [
+  {
+   "name": "libsodium.js",
+   "by": "Frank Denis and others",
+   "url": "https://github.com/jedisct1/libsodium.js",
+   "code": "https://github.com/jedisct1/libsodium.js",
+   "licence": "ISC",
+   "note": "Browser and Node. WebAssembly build."
+  }
+ ],
+ "links": [
+  "libsodium",
+  "web-crypto",
+  "post-quantum"
+ ],
+ "colour": "#78cc8f"
+}

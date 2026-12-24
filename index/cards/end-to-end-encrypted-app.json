@@ -1,0 +1,62 @@
+{
+ "id": "end-to-end-encrypted-app",
+ "topic": "encrypted-apps",
+ "name": "End-to-end encrypted app",
+ "when": "either",
+ "say": "An app where even we can't see their stuff",
+ "what": "The users’ devices lock and unlock everything, so your server only keeps and passes on scrambled data. You must plan keys, sharing and lost phones early, and server features like search get harder.",
+ "tell": "Before coding, list what the server must never read, including titles, names and attachments. Decide where keys come from, how sharing works and what happens when a phone is lost. Use libsodium, age or a protocol library, never your own cryptography. Promise only what is true, and say what you can still see.",
+ "words": "private app design server cannot read users data plan lost phone sharing",
+ "image": "pictures/end-to-end-encrypted-app.svg",
+ "try": {
+  "off": "pictures/end-to-end-encrypted-app-off.svg",
+  "on": "pictures/end-to-end-encrypted-app-on.svg",
+  "see": "The message crosses your server. On, the server only ever holds scramble."
+ },
+ "url": "https://plus.excalidraw.com/blog/end-to-end-encryption",
+ "links": [
+  "end-to-end-encryption",
+  "server-blind-features",
+  "key-hierarchy"
+ ],
+ "next": [
+  {
+   "ask": "Where will the key come from?",
+   "of": [
+    "password-derived-key",
+    "passkey-prf",
+    "secure-storage-mobile",
+    "non-extractable-key"
+   ]
+  },
+  {
+   "ask": "How will people share things?",
+   "of": [
+    "sharing-encrypted-file",
+    "group-key",
+    "encrypted-sharing"
+   ]
+  },
+  {
+   "ask": "What if they lose their phone?",
+   "of": [
+    "recovery-kit",
+    "social-recovery-keys",
+    "device-pairing",
+    "encrypted-backup"
+   ]
+  },
+  {
+   "ask": "What could go wrong or stop working?",
+   "of": [
+    "server-blind-features",
+    "e2ee-in-browser-trust",
+    "ciphertext-swap",
+    "padding-size-leak",
+    "metadata-messaging"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

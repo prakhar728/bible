@@ -1,0 +1,34 @@
+{
+ "id": "ev-charging",
+ "topic": "climate-energy",
+ "name": "EV charging",
+ "when": "now",
+ "say": "Let people plug in and charge their car",
+ "what": "The software around chargers: find one, start a session, measure energy, take payment and share limited power. The hardware carries high current and must be installed by professionals.",
+ "tell": "Decide first: home, workplace or public. Record each session’s start, end and kWh from the charger’s meter. Handle chargers going offline, and set the site’s power limit in the charger or a local controller, not only on your server. Public charging has payment, pricing and metering rules that differ by country.",
+ "words": "electric vehicle car charger station plug session smart charging cpo kwh",
+ "image": "pictures/ev-charging.svg",
+ "links": [
+  "ocpp",
+  "demand-response"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Charging_station",
+ "pick": "Pick this if cars plug in and can charge later.",
+ "try": {
+  "off": "pictures/ev-charging-off.svg",
+  "on": "pictures/ev-charging-on.svg",
+  "see": "Off, three cars at full power pass the site limit. On, they share and stay under."
+ },
+ "next": [
+  {
+   "ask": "What decides when to charge?",
+   "of": [
+    "time-of-use-tariff",
+    "carbon-intensity",
+    "demand-response"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

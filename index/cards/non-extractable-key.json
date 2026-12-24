@@ -1,0 +1,19 @@
+{
+ "id": "non-extractable-key",
+ "topic": "encrypted-apps",
+ "name": "Non-extractable key",
+ "when": "either",
+ "say": "Keep the key so scripts can't copy it out",
+ "what": "The browser can hold a key that code may use but cannot read out, and keep it between visits. A malicious script on your page can still use it while it runs, and the browser can delete stored data, so never keep the only copy there.",
+ "tell": "With Web Crypto, create or import the CryptoKey with extractable set to false and store the object in IndexedDB. Keep a wrapped copy elsewhere so a cleared browser can recover: Safari can delete script-written storage after seven days of use without a visit. Add a strict Content Security Policy.",
+ "words": "web crypto cryptokey store key in browser cannot export stay unlocked",
+ "image": "pictures/non-extractable-key.svg",
+ "url": "https://w3c.github.io/webcrypto/",
+ "pick": "Pick this to stay unlocked on a web app between visits.",
+ "links": [
+  "web-crypto",
+  "indexeddb",
+  "content-security-policy"
+ ],
+ "colour": "#78cc8f"
+}

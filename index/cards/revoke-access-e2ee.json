@@ -1,0 +1,23 @@
+{
+ "id": "revoke-access-e2ee",
+ "topic": "encrypted-apps",
+ "name": "Taking access away",
+ "when": "either",
+ "say": "Someone left. Stop them opening new things",
+ "what": "Your server can refuse to send files to them, and a new key locks everything from now on. You cannot take back what they already saw, copied or saved.",
+ "tell": "On removal, block their account on the server, make a new group or folder key with libsodium or age, wrap it for the remaining members only and use it for new writes. Re-encrypt old data if the old key must not open it, at once or at the next edit. Say plainly that past copies stay theirs.",
+ "words": "remove member kick user revoke unshare rekey lazy",
+ "image": "pictures/revoke-access-e2ee.svg",
+ "try": {
+  "off": "pictures/revoke-access-e2ee-off.svg",
+  "on": "pictures/revoke-access-e2ee-on.svg",
+  "see": "The removed person tries their old key. On, new files no longer open."
+ },
+ "url": "https://book.keybase.io/docs/teams/clkr",
+ "links": [
+  "group-key",
+  "key-rotation-e2ee",
+  "session-revocation"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "battery-dispatch",
+ "topic": "climate-energy",
+ "name": "Battery scheduling",
+ "when": "either",
+ "say": "When should the battery charge and empty?",
+ "what": "Planning when a battery charges and discharges, using prices, expected solar and expected use. A wrong forecast or lost efficiency can wipe out the gain.",
+ "tell": "Model capacity, power limits, losses, reserve and wear, then optimise the next day (linear programming is the usual start) and re-plan as new data arrives. Keep the battery maker’s safety limits in hardware, not only in your code. Electrical work needs a professional.",
+ "words": "home battery charge discharge schedule storage optimise bess solar self use",
+ "image": "pictures/battery-dispatch.svg",
+ "try": {
+  "off": "pictures/battery-dispatch-off.svg",
+  "on": "pictures/battery-dispatch-on.svg",
+  "see": "Off, it charges at once, at a high price. On, it fills when cheap and empties at the peak."
+ },
+ "url": "https://emhass.readthedocs.io/en/latest/",
+ "links": [
+  "forecast-uncertainty",
+  "linear-programming",
+  "home-assistant"
+ ],
+ "ready": [
+  {
+   "name": "EMHASS",
+   "by": "David Hernandez Torres",
+   "url": "https://emhass.readthedocs.io/en/latest/",
+   "code": "https://github.com/davidusb-geek/emhass",
+   "licence": "MIT",
+   "note": "Home Assistant planner. Use 0.21 or newer."
+  }
+ ],
+ "pick": "Pick this if you have storage that can hold power for later.",
+ "next": [
+  {
+   "ask": "What tells it when to charge?",
+   "of": [
+    "time-of-use-tariff",
+    "solar-estimate",
+    "load-forecast",
+    "carbon-intensity"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

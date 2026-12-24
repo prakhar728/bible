@@ -1,0 +1,34 @@
+{
+ "id": "e2ee-in-browser-trust",
+ "topic": "encrypted-apps",
+ "name": "Trusting web code",
+ "when": "now",
+ "say": "Can the website quietly change the lock?",
+ "what": "A web page is sent fresh by your server each visit, so a hacked or forced server can send code that leaks keys. Encryption in the browser cannot stop this by itself. Installed apps and code checks make it harder or easier to notice.",
+ "tell": "Say this limit openly. Load no third-party scripts (bundle libsodium or your crypto library yourself), set a strict Content Security Policy, use Subresource Integrity, and publish source and file hashes. For high-risk users offer a signed installed app. A browser-wide check (WAICT) is only an early prototype: don’t rely on it.",
+ "words": "js cryptography problem web e2ee server serves code tampering code verify",
+ "image": "pictures/e2ee-in-browser-trust.svg",
+ "try": {
+  "off": "pictures/e2ee-in-browser-trust-off.svg",
+  "on": "pictures/e2ee-in-browser-trust-on.svg",
+  "see": "The server slips in bad code. On, a check spots the change and stops it."
+ },
+ "url": "https://blog.cloudflare.com/improving-the-trustworthiness-of-javascript-on-the-web/",
+ "seen": "Meta’s Code Verify checks WhatsApp’s web code.",
+ "links": [
+  "client-side-encryption",
+  "open-source-trust",
+  "reproducible-build"
+ ],
+ "next": [
+  {
+   "ask": "How do you limit it?",
+   "of": [
+    "content-security-policy",
+    "subresource-integrity",
+    "independent-audit"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

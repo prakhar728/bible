@@ -1,0 +1,32 @@
+{
+ "id": "opaque-login",
+ "topic": "encrypted-apps",
+ "name": "OPAQUE password login",
+ "aka": [
+  "aPAKE"
+ ],
+ "when": "later",
+ "say": "Log in without ever sending the password",
+ "what": "A way for a server to check a password without receiving it, even at sign-up. Useful when the same password also unlocks encrypted data. A stolen database can still be guessed against, just not prepared for in advance.",
+ "tell": "Use a maintained OPAQUE library that follows RFC 9807 (opaque-ke in Rust: the stable 4.x with its default ristretto255 suite, not the 5.0 pre-release) for sign-up and login; never build the protocol. Rate limit guesses. It relies on elliptic curves, so keep it easy to swap and check current guidance.",
+ "words": "pake aug-pake srp server never sees password secure login",
+ "image": "pictures/opaque-login.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc9807.html",
+ "pick": "Pick this if the server must never see the password, even once.",
+ "ready": [
+  {
+   "name": "opaque-ke",
+   "by": "Meta and contributors",
+   "url": "https://docs.rs/opaque-ke/",
+   "code": "https://github.com/facebook/opaque-ke",
+   "licence": "Apache-2.0",
+   "note": "Rust, RFC 9807. Use stable 4.x. Also MIT."
+  }
+ ],
+ "links": [
+  "password-derived-key",
+  "password-hashing",
+  "post-quantum"
+ ],
+ "colour": "#78cc8f"
+}

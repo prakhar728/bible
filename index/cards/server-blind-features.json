@@ -1,0 +1,34 @@
+{
+ "id": "server-blind-features",
+ "topic": "encrypted-apps",
+ "name": "Server-blind trade-offs",
+ "when": "now",
+ "say": "What breaks if the server can't read it?",
+ "what": "Once the server only holds scramble, it cannot search, preview, resize, filter spam or reset a lost password for you. Some of this can move to the device, at the cost of battery, speed and effort. Some just goes.",
+ "tell": "Before promising end-to-end encryption, list every feature that reads content: search, previews, notifications, web access, sharing links, moderation, support tools, account reset. For each, move it to the device (with libsodium or age for keys), drop it, or say clearly that it is not end-to-end encrypted.",
+ "words": "limitations trade offs features lost e2ee product decisions preview",
+ "image": "pictures/server-blind-features.svg",
+ "url": "https://support.apple.com/en-us/108756",
+ "seen": "Apple’s Advanced Data Protection turns off iCloud.com by default.",
+ "links": [
+  "key-recovery",
+  "end-to-end-encryption"
+ ],
+ "next": [
+  {
+   "ask": "What must still work?",
+   "of": [
+    "encrypted-search",
+    "push-notification-privacy"
+   ]
+  },
+  {
+   "ask": "How can people check your promise?",
+   "of": [
+    "open-source-trust",
+    "independent-audit"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

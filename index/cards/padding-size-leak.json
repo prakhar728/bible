@@ -1,0 +1,23 @@
+{
+ "id": "padding-size-leak",
+ "topic": "encrypted-apps",
+ "name": "Size leak",
+ "when": "later",
+ "say": "Can they guess what it is from the size?",
+ "what": "Encryption hides the words, not the length. A short message or a known file can be recognised by its size alone. Adding filler up to fixed sizes blurs this, at the cost of storage and bandwidth.",
+ "tell": "Pad before encrypting and remove after decrypting, using the library’s function (libsodium sodium_pad). Round to a few size steps; for files with widely varying sizes look at Padmé. Padding does not hide when or how often things are sent.",
+ "words": "length hiding padding file size fingerprint eavesdropper",
+ "image": "pictures/padding-size-leak.svg",
+ "try": {
+  "off": "pictures/padding-size-leak-off.svg",
+  "on": "pictures/padding-size-leak-on.svg",
+  "see": "An onlooker sees only parcel sizes. On, they all look the same."
+ },
+ "url": "https://doc.libsodium.org/padding",
+ "links": [
+  "traffic-analysis",
+  "metadata-messaging",
+  "inference-side-channel"
+ ],
+ "colour": "#78cc8f"
+}

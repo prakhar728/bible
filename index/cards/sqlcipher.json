@@ -1,0 +1,28 @@
+{
+ "id": "sqlcipher",
+ "topic": "encrypted-apps",
+ "name": "SQLCipher",
+ "when": "either",
+ "say": "SQLite, but the whole file is locked",
+ "what": "A version of SQLite that encrypts every page of the database file and detects tampering. You still write normal SQL. It does not manage your key, and the free edition asks you to credit it.",
+ "tell": "Set the key with PRAGMA key before any other operation, then read something to confirm it opened. Pass a random 32-byte raw key if you manage keys yourself; a passphrase is stretched with PBKDF2. Stay on 4.x while 5.0 is a release candidate meant only for testing, and include the licence notice.",
+ "words": "zetetic android ios encrypted db aes database",
+ "image": "pictures/sqlcipher.svg",
+ "url": "https://www.zetetic.net/sqlcipher/",
+ "pick": "Pick this for the best known option in phone and desktop apps.",
+ "ready": [
+  {
+   "name": "SQLCipher",
+   "by": "Zetetic",
+   "url": "https://www.zetetic.net/sqlcipher/",
+   "code": "https://github.com/sqlcipher/sqlcipher",
+   "licence": "BSD-3-Clause",
+   "note": "Community edition. Paid editions exist."
+  }
+ ],
+ "links": [
+  "sqlite",
+  "encrypted-database-client"
+ ],
+ "colour": "#78cc8f"
+}

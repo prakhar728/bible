@@ -1,0 +1,19 @@
+{
+ "id": "social-recovery-keys",
+ "topic": "encrypted-apps",
+ "name": "Recovery by friends",
+ "when": "later",
+ "say": "Let two friends help me get back in",
+ "what": "The recovery secret is cut into pieces and given to people you trust. A set number of them, say 2 of 3, rebuild it; fewer learn nothing. If friends lose their pieces or team up against you, it fails.",
+ "tell": "Split a random recovery key, not the password, with an audited Shamir library (such as shamir-secret-sharing; start with 2 of 3). Encrypt each share to its holder and label the account. It does not check the result, so test that the rebuilt key opens the data. Remind holders to confirm they still have theirs.",
+ "words": "friends trusted contacts guardians recovery split key lost phone get back in",
+ "image": "pictures/social-recovery-keys.svg",
+ "url": "https://en.wikipedia.org/wiki/Shamir%27s_secret_sharing",
+ "pick": "Pick this if a printed key would get lost and people have friends.",
+ "links": [
+  "secret-sharing",
+  "social-recovery",
+  "recovery-kit"
+ ],
+ "colour": "#78cc8f"
+}

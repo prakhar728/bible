@@ -1,0 +1,20 @@
+{
+ "id": "device-pairing",
+ "topic": "encrypted-apps",
+ "name": "Adding a device",
+ "when": "now",
+ "say": "Scan a code to get my stuff on the new phone",
+ "what": "The new device shows a code, a device you already use scans it, and a private channel between them carries the keys across. No password goes through your server. An attacker who tricks someone into scanning their code gets linked too.",
+ "tell": "Have the new device show a one-time QR code with a fresh public key; the signed-in device scans it, asks to confirm, and sends the keys encrypted with a reviewed library (libsodium; prefer its post-quantum hybrid crypto_kem). Expire codes fast, list linked devices and alert on new ones. Keep algorithms easy to swap.",
+ "words": "link new phone scan to log in transfer keys second device linking",
+ "image": "pictures/device-pairing.svg",
+ "url": "https://signal.org/blog/a-synchronized-start-for-linked-devices/",
+ "pick": "Pick this when they still have a device that works.",
+ "links": [
+  "multi-device-encryption",
+  "safety-number",
+  "post-quantum"
+ ],
+ "seen": "Signal links a computer when your phone scans its QR code.",
+ "colour": "#78cc8f"
+}

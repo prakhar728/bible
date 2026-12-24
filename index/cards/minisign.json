@@ -1,0 +1,29 @@
+{
+ "id": "minisign",
+ "topic": "encrypted-apps",
+ "name": "minisign",
+ "when": "later",
+ "say": "Prove this download really came from me",
+ "what": "A tiny tool that signs a file with your secret key so others can check it with your public key. It shows the file is unchanged and who signed it. It hides nothing, and people need your public key from a place they trust.",
+ "tell": "Sign release files with minisign and publish the public key somewhere separate from the downloads. Keep the secret key encrypted and offline. Since 2.0, new keys are post-quantum (SLH-DSA), which 0.12 and earlier can’t verify: for older users make an Ed25519 key with -G -E. Keep the method easy to swap.",
+ "words": "sign files verify signature release download authenticity gpg alternative",
+ "image": "pictures/minisign.svg",
+ "url": "https://jedisct1.github.io/minisign/",
+ "pick": "Pick this to sign downloads and update files simply.",
+ "ready": [
+  {
+   "name": "minisign",
+   "by": "Frank Denis",
+   "url": "https://jedisct1.github.io/minisign/",
+   "code": "https://github.com/jedisct1/minisign",
+   "licence": "ISC",
+   "note": "Command line. Windows, macOS and Linux."
+  }
+ ],
+ "links": [
+  "digital-signature",
+  "checksum",
+  "post-quantum"
+ ],
+ "colour": "#78cc8f"
+}

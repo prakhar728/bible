@@ -1,0 +1,46 @@
+{
+ "id": "sharing-encrypted-file",
+ "topic": "encrypted-apps",
+ "name": "Sharing an encrypted file",
+ "when": "either",
+ "say": "Send a locked file to one person",
+ "what": "The file stays locked with its own key, and you lock just that key for the other person using their public key. The big file is not re-encrypted. The risk is a server handing you the wrong public key.",
+ "tell": "Encrypt the file with a random key, then encrypt that key to each recipient with age, whose new keys are post-quantum hybrid (or with libsodium: crypto_kem per person, then lock the file key with the shared secret). Sign it if the sender matters, let people compare key fingerprints, and keep algorithms easy to swap.",
+ "words": "share with user public key recipient send file securely",
+ "image": "pictures/sharing-encrypted-file.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc9180.html",
+ "pick": "Pick this when the other person has an account and a key.",
+ "ready": [
+  {
+   "name": "typage",
+   "by": "Filippo Valsorda",
+   "url": "https://github.com/FiloSottile/typage",
+   "code": "https://github.com/FiloSottile/typage",
+   "licence": "BSD-3-Clause",
+   "note": "JavaScript age. New keys are post-quantum."
+  }
+ ],
+ "links": [
+  "encrypted-sharing",
+  "post-quantum",
+  "hpke"
+ ],
+ "next": [
+  {
+   "ask": "Which tool locks it?",
+   "of": [
+    "age-encryption",
+    "libsodium-js",
+    "web-crypto"
+   ]
+  },
+  {
+   "ask": "Is it really their key?",
+   "of": [
+    "safety-number",
+    "key-transparency"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

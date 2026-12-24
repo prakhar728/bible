@@ -1,0 +1,19 @@
+{
+ "id": "load-forecast",
+ "topic": "climate-energy",
+ "name": "Load forecast",
+ "when": "either",
+ "say": "Guess how much power we’ll need tomorrow",
+ "what": "A prediction of electricity demand for the next hours or days, from past use, weather and the calendar. Holidays, heatwaves and new chargers can catch it out.",
+ "tell": "Start with a naive baseline (same hour last week) and keep a model only if it beats it on later, unseen data. Feed it the weather forecast, not the weather that happened. Give a range, and retrain as use changes.",
+ "words": "demand prediction electricity consumption tomorrow short term peak energy model",
+ "image": "pictures/load-forecast.svg",
+ "url": "https://openstef.github.io/openstef/",
+ "links": [
+  "forecasting",
+  "forecast-uncertainty",
+  "smart-meter-data"
+ ],
+ "pick": "Pick this to plan around what you will use.",
+ "colour": "#78cc8f"
+}

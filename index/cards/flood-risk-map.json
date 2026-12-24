@@ -1,0 +1,24 @@
+{
+ "id": "flood-risk-map",
+ "topic": "climate-energy",
+ "name": "Flood risk map",
+ "when": "either",
+ "say": "Could this address flood?",
+ "what": "A map of where water from rivers, sea or rain is likely to reach, often by yearly chance. A 1% area can flood two years running, and a map does not judge one building.",
+ "tell": "Use the official flood map for the country and show its date, flood type and yearly chance. Say what it leaves out, such as surface water or climate change. Never present it as a verdict on a property: point to the authority or a surveyor.",
+ "words": "flood zone hazard 100 year 1 percent river coastal surface water property",
+ "image": "pictures/flood-risk-map.svg",
+ "try": {
+  "off": "pictures/flood-risk-map-off.svg",
+  "on": "pictures/flood-risk-map-on.svg",
+  "see": "Off, just streets and a river. On, the areas water could reach show up."
+ },
+ "url": "https://www.gov.uk/check-long-term-flood-risk",
+ "links": [
+  "geojson",
+  "choropleth-map",
+  "climate-scenario"
+ ],
+ "pick": "Pick this if people ask about the risk at a place.",
+ "colour": "#78cc8f"
+}

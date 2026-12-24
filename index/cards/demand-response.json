@@ -1,0 +1,32 @@
+{
+ "id": "demand-response",
+ "topic": "climate-energy",
+ "name": "Demand response",
+ "when": "either",
+ "say": "Turn things down when the grid is stretched",
+ "what": "Customers use less, or later, when supply is tight, in return for lower prices or payment. It only works if people or devices really respond, and they must be able to say no.",
+ "tell": "Define the signal (price or event), what each device may change, limits on comfort and time, and a manual override. Confirm what actually happened from meter data. Joining a grid programme has its own rules, which differ by country.",
+ "words": "peak shaving load shifting flexibility grid events reduce usage smart devices",
+ "image": "pictures/demand-response.svg",
+ "try": {
+  "off": "pictures/demand-response-off.svg",
+  "on": "pictures/demand-response-on.svg",
+  "see": "Off, the evening peak breaks the limit. On, some devices wait and it stays under."
+ },
+ "url": "https://en.wikipedia.org/wiki/Demand_response",
+ "links": [
+  "load-forecast",
+  "battery-dispatch"
+ ],
+ "pick": "Pick this when the grid or supplier asks for less at peak times.",
+ "next": [
+  {
+   "ask": "How does the signal arrive?",
+   "of": [
+    "openadr",
+    "time-of-use-tariff"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

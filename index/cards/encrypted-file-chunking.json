@@ -1,0 +1,23 @@
+{
+ "id": "encrypted-file-chunking",
+ "topic": "encrypted-apps",
+ "name": "Chunked file encryption",
+ "when": "later",
+ "say": "Lock a huge video without running out of RAM",
+ "what": "The file is encrypted in small pieces, each sealed and numbered, so it can stream and resume. Done by hand, pieces can be cut off, swapped or repeated without anyone noticing.",
+ "tell": "Use a library’s streaming format: libsodium secretstream with the final tag, or age. Don’t split it yourself and encrypt each part with plain AES-GCM. Treat output as unverified until the end marker arrives, and reject a file that stops early.",
+ "words": "large file streaming encryption chunks upload big video secretstream",
+ "image": "pictures/encrypted-file-chunking.svg",
+ "try": {
+  "off": "pictures/encrypted-file-chunking-off.svg",
+  "on": "pictures/encrypted-file-chunking-on.svg",
+  "see": "A big file meets a small memory. On, it goes through in sealed pieces."
+ },
+ "url": "https://doc.libsodium.org/secret-key_cryptography/secretstream",
+ "links": [
+  "libsodium",
+  "age-encryption",
+  "resumable-upload"
+ ],
+ "colour": "#78cc8f"
+}

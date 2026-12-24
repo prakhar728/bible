@@ -1,0 +1,42 @@
+{
+ "id": "biodiversity-monitoring",
+ "topic": "climate-energy",
+ "name": "Wildlife monitoring",
+ "when": "either",
+ "say": "Which animals are living here?",
+ "what": "Leave cameras or microphones in the field and let a model sort thousands of photos or hours of sound. The model makes mistakes, especially on rare species and new places.",
+ "tell": "Photos: MegaDetector finds animals, people and vehicles but does not name species. Sound: BirdNET suggests species with a score. Check a sample by hand before counting anything, handle pictures of people lawfully, and keep locations of rare species private.",
+ "words": "camera trap bird song identification species acoustic conservation ecology birdnet megadetector",
+ "image": "pictures/biodiversity-monitoring.svg",
+ "try": {
+  "off": "pictures/biodiversity-monitoring-off.svg",
+  "on": "pictures/biodiversity-monitoring-on.svg",
+  "see": "Off, every photo needs a look. On, empty ones fade and animals are boxed."
+ },
+ "url": "https://birdnet.cornell.edu/",
+ "links": [
+  "bird-call-identification",
+  "species-identification",
+  "object-detection"
+ ],
+ "ready": [
+  {
+   "name": "BirdNET-Analyzer",
+   "by": "BirdNET team",
+   "url": "https://birdnet.cornell.edu/",
+   "code": "https://github.com/birdnet-team/BirdNET-Analyzer",
+   "licence": "MIT",
+   "note": "Sound. 2.4 and older: non-commercial."
+  },
+  {
+   "name": "MegaDetector",
+   "by": "Dan Morris and others",
+   "url": "https://github.com/agentmorris/MegaDetector",
+   "code": "https://github.com/agentmorris/MegaDetector",
+   "licence": "MIT",
+   "note": "Camera traps: finds animals, not species."
+  }
+ ],
+ "pick": "Pick this if you have field photos or recordings to sort.",
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "blind-index",
+ "topic": "encrypted-apps",
+ "name": "Blind index",
+ "when": "later",
+ "say": "Find a user by email without storing it",
+ "what": "Next to the locked value you store a keyed fingerprint of it. To look something up, fingerprint the search word and compare. It only finds exact matches, and whoever sees the table learns which rows share a value.",
+ "tell": "Use a maintained library (CipherSweet) or your library’s keyed hash with a separate key kept away from the database. Normalise input first, use a slow hash for guessable values, and shorten the output as the library advises so matches are ambiguous. Don’t index values with few options.",
+ "words": "exact match encrypted column keyed lookup hashed email search",
+ "image": "pictures/blind-index.svg",
+ "url": "https://ciphersweet.paragonie.com/internals/blind-index",
+ "pick": "Pick this for exact lookups such as an email or ID number.",
+ "ready": [
+  {
+   "name": "CipherSweet",
+   "by": "Paragon Initiative",
+   "url": "https://ciphersweet.paragonie.com/",
+   "code": "https://github.com/paragonie/ciphersweet",
+   "licence": "ISC",
+   "note": "PHP. Field encryption with blind indexes."
+  }
+ ],
+ "links": [
+  "hmac",
+  "field-level-encryption",
+  "encrypted-search"
+ ],
+ "colour": "#78cc8f"
+}

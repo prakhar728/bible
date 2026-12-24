@@ -1,0 +1,23 @@
+{
+ "id": "key-wrapping",
+ "topic": "encrypted-apps",
+ "name": "Key wrapping",
+ "when": "now",
+ "say": "Change the password without redoing files",
+ "what": "Locking a key with another key. Your files stay locked with their own key, and only that small key is locked again when the password changes. It does not help if the file key itself has leaked.",
+ "tell": "Lock files with a random key, and store that key wrapped by a key made from the password or passkey. On a password change, unwrap it and wrap it again. Use the library’s own call (Web Crypto wrapKey and unwrapKey, or libsodium secretbox); don’t invent a format for it.",
+ "words": "wrap unwrap encrypt a key with a key kek change password rekey",
+ "image": "pictures/key-wrapping.svg",
+ "try": {
+  "off": "pictures/key-wrapping-off.svg",
+  "on": "pictures/key-wrapping-on.svg",
+  "see": "The password changes. On, only the small locked key is redone, not the files."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/wrapKey",
+ "links": [
+  "key-hierarchy",
+  "data-encryption-key",
+  "key-rotation-e2ee"
+ ],
+ "colour": "#78cc8f"
+}

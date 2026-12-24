@@ -1,0 +1,48 @@
+{
+ "id": "climate-app",
+ "topic": "climate-energy",
+ "name": "Climate app",
+ "when": "either",
+ "say": "An app that helps with climate stuff",
+ "what": "Software that uses weather, energy or emissions data to help someone decide something. The catch: much of that data is estimated, so say how sure you are.",
+ "tell": "Start from one decision the user makes, then pick the data for it. Show the unit, the place, the time and the source beside each number, and mark estimates as estimates. Get a professional for anything wired to mains or the grid.",
+ "words": "green tech sustainability eco environment energy weather planet project idea",
+ "image": "pictures/climate-app.svg",
+ "next": [
+  {
+   "ask": "What should it help with?",
+   "of": [
+    "weather-forecast-api",
+    "carbon-footprint-calculation",
+    "smart-meter-data",
+    "solar-estimate",
+    "battery-dispatch",
+    "ev-charging",
+    "heat-pump-sizing",
+    "grid-simulation",
+    "flood-risk-map",
+    "biodiversity-monitoring",
+    "wildfire-detection",
+    "openaq"
+   ]
+  },
+  {
+   "ask": "Where does weather data come from?",
+   "of": [
+    "open-meteo",
+    "era5",
+    "grib-file"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "greenwashing",
+    "forecast-uncertainty"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}
