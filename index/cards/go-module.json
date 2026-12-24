@@ -1,0 +1,18 @@
+{
+ "id": "go-module",
+ "topic": "rust-go-more",
+ "name": "Go module",
+ "when": "now",
+ "say": "Keep track of the libraries I use",
+ "what": "Go’s unit of versioning: a folder with a go.mod file naming the module and the versions it needs, plus go.sum with checksums to spot changed downloads. From version 2 the path ends in /v2 and so on.",
+ "tell": "Run go mod init once, commit both go.mod and go.sum, and run go mod tidy after changing imports. Run govulncheck in CI for known holes in dependencies.",
+ "words": "go.mod go.sum tidy dependencies versions import paths checksums",
+ "links": [
+  "go-lang",
+  "dependency",
+  "semantic-versioning"
+ ],
+ "url": "https://go.dev/ref/mod",
+ "image": "pictures/go-module.svg",
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "pymc",
+ "topic": "data-science-tools",
+ "name": "PyMC",
+ "when": "either",
+ "say": "Let me write my hunch as Python code",
+ "what": "A Python library where you describe a Bayesian model in a few lines and it draws thousands of plausible answers for you. It can be slow on big data, and a run can finish while its results are still unreliable.",
+ "tell": "PyMC: define priors and the likelihood inside a model block and call pm.sample. Before reading results, check with ArviZ: aim for zero divergences, R-hat below about 1.01 and a large effective sample size.",
+ "words": "pymc3 probabilistic programming mcmc nuts bayes library",
+ "image": "pictures/pymc.svg",
+ "links": [
+  "bayesian-model",
+  "arviz"
+ ],
+ "ready": [
+  {
+   "name": "PyMC",
+   "by": "PyMC developers",
+   "url": "https://www.pymc.io/projects/docs/en/stable/learn/core_notebooks/pymc_overview.html",
+   "code": "https://github.com/pymc-devs/pymc",
+   "licence": "Apache-2.0",
+   "note": "Python. Write the model, it samples."
+  }
+ ],
+ "url": "https://www.pymc.io/projects/docs/en/stable/learn/core_notebooks/pymc_overview.html",
+ "pick": "Pick this to stay in Python.",
+ "colour": "#56c7c0"
+}

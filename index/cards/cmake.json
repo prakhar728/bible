@@ -1,0 +1,38 @@
+{
+ "id": "cmake",
+ "topic": "rust-go-more",
+ "name": "CMake",
+ "when": "now",
+ "say": "Build my C++ project on any computer",
+ "what": "The most common build tool for C and C++: you describe the program once, and it writes the build files for each system’s own tools. Its language is quirky, and old examples use outdated commands.",
+ "tell": "Use target-based commands (add_library, target_link_libraries, target_include_directories), not global ones. Build in a separate folder with cmake -S . -B build, then cmake --build build.",
+ "words": "CMakeLists ninja visual studio compile cross platform configure project files",
+ "links": [
+  "cpp",
+  "c-language",
+  "build-step"
+ ],
+ "url": "https://cmake.org/cmake/help/latest/guide/tutorial/index.html",
+ "image": "pictures/cmake.svg",
+ "ready": [
+  {
+   "name": "CMake",
+   "by": "Kitware",
+   "url": "https://cmake.org",
+   "code": "https://github.com/Kitware/CMake",
+   "licence": "BSD-3-Clause",
+   "note": "C and C++. Writes Make, Ninja, VS files."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you catch hidden bugs?",
+   "of": [
+    "address-sanitizer",
+    "thread-sanitizer"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "residual-plot",
+ "topic": "data-science-tools",
+ "name": "Residual plot",
+ "when": "later",
+ "say": "Is a straight line really the right shape?",
+ "what": "Draws what your model got wrong, point by point. A good fit leaves a shapeless band around zero. A curve or a widening funnel means it is missing something. No pattern still doesn’t prove the model is right.",
+ "tell": "After fitting, plot residuals against fitted values and against each input, plus against time if the data has an order. If you see a curve, add a term or transform; if the spread grows, change the scale or use robust errors.",
+ "words": "residuals errors left over model diagnostics fit check heteroscedasticity pattern",
+ "image": "pictures/residual-plot.svg",
+ "links": [
+  "regression-line",
+  "regression-model",
+  "anscombe-quartet"
+ ],
+ "ready": [
+  {
+   "name": "statsmodels",
+   "by": "statsmodels developers",
+   "url": "https://www.statsmodels.org/stable/gettingstarted.html",
+   "code": "https://github.com/statsmodels/statsmodels",
+   "licence": "BSD-3-Clause",
+   "note": "Diagnostic plots for fitted models."
+  }
+ ],
+ "pick": "The first check after fitting a line.",
+ "url": "https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm",
+ "colour": "#56c7c0"
+}

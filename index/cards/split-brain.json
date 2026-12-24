@@ -1,0 +1,28 @@
+{
+ "id": "split-brain",
+ "topic": "system-design",
+ "name": "Split brain",
+ "when": "later",
+ "say": "Two servers both think they’re the boss",
+ "what": "When servers lose contact, each side may decide the other is dead and carry on alone. Both accept changes, and the records drift apart. Sorting that out afterwards can be painful or impossible.",
+ "tell": "Require a majority before anything acts as leader, use an odd number of voters or a witness, and give storage a fencing token so an old leader’s writes are refused. Test by cutting the network, not just by killing a server.",
+ "words": "two leaders network partition both primary diverged data cluster brain split",
+ "image": "pictures/split-brain.svg",
+ "url": "https://en.wikipedia.org/wiki/Split-brain_(computing)",
+ "links": [
+  "leader-election",
+  "fail",
+  "cap-theorem"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "quorum",
+    "fencing-token",
+    "consensus-raft"
+   ]
+  }
+ ]
+}

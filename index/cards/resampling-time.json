@@ -1,0 +1,42 @@
+{
+ "id": "resampling-time",
+ "topic": "data-science-tools",
+ "name": "Resampling",
+ "when": "either",
+ "say": "Turn my minute-by-minute data into days",
+ "what": "Changes how often a time series is recorded: squeezes many readings into one per hour, day or month, or stretches it out. Stretching invents nothing, so the new slots are blank or guessed.",
+ "tell": "Choose the new interval and how to combine values: sum for amounts, last for balances, mean for readings. Fix the time zone first, check which edge of each bucket is labelled (pandas differs for week and month) and leave empty buckets visible.",
+ "words": "downsample upsample daily weekly monthly time buckets time series frequency ohlc aggregate by date",
+ "image": "pictures/resampling-time.svg",
+ "try": {
+  "off": "pictures/resampling-time-off.svg",
+  "on": "pictures/resampling-time-on.svg",
+  "see": "The same readings. On, they are summed into equal weeks."
+ },
+ "links": [
+  "window-calculation",
+  "missing-data",
+  "seasonality"
+ ],
+ "ready": [
+  {
+   "name": "pandas",
+   "by": "pandas team",
+   "url": "https://pandas.pydata.org/docs/user_guide/timeseries.html#resampling",
+   "code": "https://github.com/pandas-dev/pandas",
+   "licence": "BSD-3-Clause",
+   "note": "Python. resample on a date index."
+  },
+  {
+   "name": "Polars",
+   "by": "Polars team",
+   "url": "https://docs.pola.rs/",
+   "code": "https://github.com/pola-rs/polars",
+   "licence": "MIT",
+   "note": "Python, Rust. group_by_dynamic."
+  }
+ ],
+ "pick": "Pick this to change time steps, such as minutes to days.",
+ "url": "https://pandas.pydata.org/docs/user_guide/timeseries.html#resampling",
+ "colour": "#56c7c0"
+}

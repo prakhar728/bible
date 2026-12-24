@@ -1,0 +1,37 @@
+{
+ "id": "pivot-table-code",
+ "topic": "data-science-tools",
+ "name": "Pivot in code",
+ "when": "either",
+ "say": "Make months the columns, from my script",
+ "what": "Turns a long list into a grid: one field down the side, another across the top, numbers added up where they meet. The result is easy to read, but awkward to filter or chart again.",
+ "tell": "Keep the long table as the source and build the grid from it. Name the summing function: pandas pivot_table averages by default, so pass aggfunc=\"sum\" for totals. Decide what an empty cell means before filling it with zero.",
+ "words": "pivot_table reshape wide long to wide crosstab unstack melt summary grid script",
+ "image": "pictures/pivot-table-code.svg",
+ "links": [
+  "pivot-table",
+  "pandas-groupby",
+  "tidy-data"
+ ],
+ "ready": [
+  {
+   "name": "pandas",
+   "by": "pandas team",
+   "url": "https://pandas.pydata.org/docs/user_guide/reshaping.html",
+   "code": "https://github.com/pandas-dev/pandas",
+   "licence": "BSD-3-Clause",
+   "note": "Python. pivot_table, pivot and melt."
+  },
+  {
+   "name": "Polars",
+   "by": "Polars team",
+   "url": "https://docs.pola.rs/",
+   "code": "https://github.com/pola-rs/polars",
+   "licence": "MIT",
+   "note": "Python, Rust. pivot and unpivot."
+  }
+ ],
+ "pick": "Pick this for a grid that people will read.",
+ "url": "https://pandas.pydata.org/docs/user_guide/reshaping.html",
+ "colour": "#56c7c0"
+}

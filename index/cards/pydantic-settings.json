@@ -1,0 +1,28 @@
+{
+ "id": "pydantic-settings",
+ "topic": "server-frameworks",
+ "name": "Pydantic Settings",
+ "when": "later",
+ "say": "Check my settings when the app starts",
+ "what": "An add-on that reads environment variables and secret files into a typed class, so a missing or wrong value stops the app at start instead of failing later. A .env file holds secrets: keep it out of git.",
+ "tell": "Define one settings class that inherits BaseSettings (package pydantic-settings, 2.14.2 or newer), give secrets no default, load it once at startup, and keep .env out of version control.",
+ "words": "env config dotenv basesettings environment typed configuration",
+ "image": "pictures/pydantic-settings.svg",
+ "url": "https://pydantic.dev/docs/validation/latest/concepts/pydantic_settings/",
+ "links": [
+  "environment-variables",
+  "pydantic-model",
+  "secrets-manager"
+ ],
+ "ready": [
+  {
+   "name": "pydantic-settings",
+   "by": "Pydantic",
+   "url": "https://pydantic.dev/docs/validation/latest/concepts/pydantic_settings/",
+   "code": "https://github.com/pydantic/pydantic-settings",
+   "licence": "MIT",
+   "note": "Python. Env vars into typed settings."
+  }
+ ],
+ "colour": "#f5a25d"
+}

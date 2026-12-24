@@ -1,0 +1,27 @@
+{
+ "id": "two-phase-commit",
+ "topic": "system-design",
+ "name": "Two-phase commit",
+ "when": "later",
+ "say": "Both databases save it, or neither does",
+ "what": "A coordinator first asks everyone “can you?”, and only if all say yes tells them “do it”. Participants hold locks while waiting, so a dead coordinator can leave them stuck. One database avoids all this.",
+ "tell": "First ask whether the data can live in one database with one transaction. If it truly spans systems that support it, use a tested transaction manager, log every decision to disk, and watch for transactions left prepared. Otherwise use a saga.",
+ "words": "2pc distributed atomic save in two databases all or nothing prepare coordinator xa",
+ "image": "pictures/two-phase-commit.svg",
+ "url": "https://en.wikipedia.org/wiki/Two-phase_commit_protocol",
+ "try": {
+  "off": "pictures/two-phase-commit-off.svg",
+  "on": "pictures/two-phase-commit-on.svg",
+  "see": "The second store refuses. On, the first one doesn’t save half the job."
+ },
+ "aka": [
+  "2PC"
+ ],
+ "pick": "Pick this when it must be all or nothing and every system supports it.",
+ "links": [
+  "saga",
+  "transaction",
+  "database-per-service"
+ ],
+ "colour": "#a793f5"
+}

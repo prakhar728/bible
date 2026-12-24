@@ -1,0 +1,23 @@
+{
+ "id": "lifetime-rust",
+ "topic": "rust-go-more",
+ "name": "Lifetime",
+ "when": "later",
+ "say": "Stop me using something already thrown away",
+ "what": "How long a reference stays valid. Rust usually works it out; marks like ’a only tell it how references relate when it can’t. The mark never makes data live longer.",
+ "tell": "Let lifetimes be inferred. If the compiler asks for one, first see whether the function or struct should own the value instead. Add ’a only to say which input a returned reference comes from.",
+ "words": "tick a apostrophe dangling reference does not live long enough elision borrowed value E0597",
+ "links": [
+  "borrow-checker",
+  "ownership-borrowing",
+  "memory-safety"
+ ],
+ "url": "https://doc.rust-lang.org/book/ch10-03-lifetime-syntax.html",
+ "image": "pictures/lifetime-rust.svg",
+ "try": {
+  "off": "pictures/lifetime-rust-off.svg",
+  "on": "pictures/lifetime-rust-on.svg",
+  "see": "The box is thrown away. Off, the pointer still points there. On, it lets go first."
+ },
+ "colour": "#74a9f7"
+}

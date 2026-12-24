@@ -1,0 +1,23 @@
+{
+ "id": "coupling-cohesion",
+ "topic": "system-design",
+ "name": "Coupling and cohesion",
+ "when": "now",
+ "say": "I change one thing and five others break",
+ "what": "Coupling is how much parts depend on each other; cohesion is how well the things inside one part belong together. Aim for loose coupling and high cohesion. Some coupling is unavoidable.",
+ "tell": "Group code that changes for the same reason. Let other code use a part only through a small interface, never its internals or tables. When one change keeps touching many files, move those pieces together.",
+ "words": "loose coupling tight coupling dependencies spaghetti tangled code high cohesion modular",
+ "image": "pictures/coupling-cohesion.svg",
+ "url": "https://en.wikipedia.org/wiki/Coupling_(computer_programming)",
+ "try": {
+  "off": "pictures/coupling-cohesion-off.svg",
+  "on": "pictures/coupling-cohesion-on.svg",
+  "see": "The same part changes. On, the damage stops at its own walls."
+ },
+ "links": [
+  "modular-monolith",
+  "dependency-injection",
+  "refactoring"
+ ],
+ "colour": "#a793f5"
+}

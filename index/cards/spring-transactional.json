@@ -1,0 +1,22 @@
+{
+ "id": "spring-transactional",
+ "topic": "server-frameworks",
+ "name": "@Transactional",
+ "when": "now",
+ "say": "All of it saves, or none of it does",
+ "what": "A Spring annotation that wraps a method in a database transaction. Two catches: by default checked exceptions don’t undo anything, and a method calling another in the same class skips it.",
+ "tell": "On Spring Boot 4.2, put @Transactional on public service methods that change several rows, set rollbackFor when checked exceptions must undo, call it from another bean, and keep slow network calls outside it.",
+ "words": "atomic service all or nothing rollbackfor undo",
+ "image": "pictures/spring-transactional.svg",
+ "url": "https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/annotations.html",
+ "links": [
+  "transaction",
+  "spring-data"
+ ],
+ "try": {
+  "off": "pictures/spring-transactional-off.svg",
+  "on": "pictures/spring-transactional-on.svg",
+  "see": "It crashes halfway through a payment. On, the coin goes back."
+ },
+ "colour": "#f5a25d"
+}

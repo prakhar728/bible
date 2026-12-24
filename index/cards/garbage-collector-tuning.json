@@ -1,0 +1,33 @@
+{
+ "id": "garbage-collector-tuning",
+ "topic": "rust-go-more",
+ "name": "Garbage collector tuning",
+ "when": "later",
+ "say": "My app pauses or eats memory now and then",
+ "what": "Adjusting how often a language cleans up unused memory. Less often saves processor time but uses more memory; more often does the reverse. First check that cleaning is really the cause.",
+ "tell": "Measure first with a profiler. Allocate less before turning knobs. Go: GOGC (default 100) sets headroom, and GOMEMLIMIT sets a soft memory limit Go can still exceed; keep it 5–10% under a container’s limit.",
+ "words": "gc pause latency spikes GOGC GOMEMLIMIT heap size JVM flags stutter server memory keeps growing",
+ "links": [
+  "garbage-collection",
+  "memory-profiler",
+  "tail-latency"
+ ],
+ "url": "https://go.dev/doc/gc-guide",
+ "image": "pictures/garbage-collector-tuning.svg",
+ "try": {
+  "off": "pictures/garbage-collector-tuning-off.svg",
+  "on": "pictures/garbage-collector-tuning-on.svg",
+  "see": "Small bin: the worker keeps stopping. Big bin: fewer stops, more space used."
+ },
+ "next": [
+  {
+   "ask": "What else could be holding memory in Go?",
+   "of": [
+    "goroutine-leak",
+    "go-slice-trap"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

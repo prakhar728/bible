@@ -1,0 +1,28 @@
+{
+ "id": "credible-interval",
+ "topic": "data-science-tools",
+ "name": "Credible interval",
+ "when": "later",
+ "say": "Give me a range it’s probably inside",
+ "what": "A Bayesian range: given your model and starting belief, the value lies inside it with the stated chance. It reads the way people expect, but it is only as good as the model and the starting belief.",
+ "tell": "Report the estimate with its interval, state the level (95% is common, but tools differ in their default) and whether it is equal-tailed or highest-density. Don’t call a confidence interval a credible interval; they answer different questions.",
+ "words": "bayesian range posterior interval hdi highest density uncertainty probability it is between",
+ "image": "pictures/credible-interval.svg",
+ "links": [
+  "confidence-interval",
+  "bayesian-model"
+ ],
+ "ready": [
+  {
+   "name": "ArviZ",
+   "by": "ArviZ developers",
+   "url": "https://python.arviz.org/en/stable/",
+   "code": "https://github.com/arviz-devs/arviz",
+   "licence": "Apache-2.0",
+   "note": "Python. Checks and plots for samples."
+  }
+ ],
+ "pick": "Pick this to report a Bayesian estimate with its doubt.",
+ "url": "https://en.wikipedia.org/wiki/Credible_interval",
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "fastapi-dependency",
+ "topic": "server-frameworks",
+ "name": "FastAPI dependency",
+ "when": "now",
+ "say": "Give each request the logged-in user",
+ "what": "A function you name in a route with Depends(), so FastAPI runs it first and hands you the result: a database session, the current user, a permission check. Dependencies can depend on each other.",
+ "tell": "On FastAPI 0.168 (the newest), put shared setup and checks in dependencies declared as Annotated[Type, Depends(fn)]. Use yield to close what you opened, such as a database session, and override dependencies in tests.",
+ "words": "depends injection inject current user db session annotated yield",
+ "image": "pictures/fastapi-dependency.svg",
+ "url": "https://fastapi.tiangolo.com/tutorial/dependencies/",
+ "links": [
+  "dependency-injection",
+  "fastapi-lifespan",
+  "pydantic-model"
+ ],
+ "colour": "#f5a25d"
+}

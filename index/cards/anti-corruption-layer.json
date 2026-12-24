@@ -1,0 +1,23 @@
+{
+ "id": "anti-corruption-layer",
+ "topic": "system-design",
+ "name": "Anti-corruption layer",
+ "when": "later",
+ "say": "Don’t let the old system’s mess leak in",
+ "what": "A translator between your clean code and an old or outside system, so its odd names and shapes stop at the door. It adds a step to run and maintain. Skip it if both sides already agree.",
+ "tell": "Put one module between your code and the other system. It converts their fields, codes and errors into your own types, and nothing else imports theirs. Test it with recorded real responses, and remove it when the old system goes.",
+ "words": "acl adapter translator legacy integration facade wrapper outside api clean boundary",
+ "image": "pictures/anti-corruption-layer.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/anti-corruption-layer",
+ "try": {
+  "off": "pictures/anti-corruption-layer-off.svg",
+  "on": "pictures/anti-corruption-layer-on.svg",
+  "see": "Odd shapes arrive from the old system. On, they are translated at the door."
+ },
+ "links": [
+  "strangler-fig",
+  "bounded-context",
+  "hexagonal-architecture"
+ ],
+ "colour": "#a793f5"
+}

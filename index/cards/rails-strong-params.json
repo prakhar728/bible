@@ -1,0 +1,22 @@
+{
+ "id": "rails-strong-params",
+ "topic": "server-frameworks",
+ "name": "Strong parameters",
+ "when": "now",
+ "say": "Only save the fields I allow",
+ "what": "Rails refuses to save a whole submitted form straight into a record: you list which fields are allowed. It stops someone adding admin=true to the request. The list is only as good as what you put on it.",
+ "tell": "On Rails 8.1, read input with params.expect(person: [:name, :email]) in a private controller method, and never allow role, owner or price fields from users.",
+ "words": "params.expect params expect whitelist controller filter fields",
+ "image": "pictures/rails-strong-params.svg",
+ "url": "https://guides.rubyonrails.org/action_controller_overview.html",
+ "links": [
+  "mass-assignment",
+  "form-request"
+ ],
+ "try": {
+  "off": "pictures/rails-strong-params-off.svg",
+  "on": "pictures/rails-strong-params-on.svg",
+  "see": "Someone slips in a crown, meaning admin. On, it never reaches the record."
+ },
+ "colour": "#f5a25d"
+}

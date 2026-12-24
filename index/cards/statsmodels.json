@@ -1,0 +1,47 @@
+{
+ "id": "statsmodels",
+ "topic": "data-science-tools",
+ "name": "statsmodels",
+ "when": "either",
+ "say": "Which things go with a higher price?",
+ "what": "A Python library for classic statistics: it fits lines and other models and prints each effect with its error range and p-value. It explains more than it predicts, and it can’t tell cause from coincidence.",
+ "tell": "statsmodels: the formula interface (y ~ x1 + x2) adds the constant term for you; with plain arrays (sm.OLS) add it with add_constant. Read the whole summary(), then plot residuals before believing any p-value.",
+ "words": "regression summary table coefficients p values ols econometrics formula",
+ "image": "pictures/statsmodels.svg",
+ "links": [
+  "linear-regression-ml",
+  "statistical-significance",
+  "confidence-interval"
+ ],
+ "ready": [
+  {
+   "name": "statsmodels",
+   "by": "statsmodels developers",
+   "url": "https://www.statsmodels.org/stable/index.html",
+   "code": "https://github.com/statsmodels/statsmodels",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Models, tests and summaries."
+  }
+ ],
+ "url": "https://www.statsmodels.org/stable/index.html",
+ "next": [
+  {
+   "ask": "How do you check the fit?",
+   "of": [
+    "residual-plot",
+    "anscombe-quartet",
+    "cross-validation-ml"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "multicollinearity",
+    "p-hacking",
+    "confounding-variable"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

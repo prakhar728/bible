@@ -1,0 +1,54 @@
+{
+ "id": "ffi",
+ "topic": "rust-go-more",
+ "name": "FFI",
+ "when": "later",
+ "say": "Use code written in another language",
+ "what": "A foreign function interface lets one language call code from another, usually through C’s calling rules. The compiler can’t check across that border: wrong types or ownership crash or corrupt memory.",
+ "tell": "Keep the boundary small and wrap it in a safe layer. Say who allocates and frees each value, and don’t let panics or exceptions cross. Use a binding generator instead of writing declarations by hand.",
+ "words": "foreign bindings extern C call library cgo bindgen interop wrapper",
+ "links": [
+  "unsafe-rust",
+  "c-language",
+  "undefined-behaviour"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Foreign_function_interface",
+ "image": "pictures/ffi.svg",
+ "ready": [
+  {
+   "name": "PyO3",
+   "by": "PyO3 team",
+   "url": "https://pyo3.rs",
+   "code": "https://github.com/PyO3/pyo3",
+   "licence": "Apache-2.0",
+   "note": "Rust and Python, both ways. Also MIT."
+  },
+  {
+   "name": "CXX",
+   "by": "David Tolnay",
+   "url": "https://github.com/dtolnay/cxx",
+   "code": "https://github.com/dtolnay/cxx",
+   "licence": "Apache-2.0",
+   "note": "Safe bridge: Rust and C++. Also MIT."
+  },
+  {
+   "name": "UniFFI",
+   "by": "Mozilla",
+   "url": "https://github.com/mozilla/uniffi-rs",
+   "code": "https://github.com/mozilla/uniffi-rs",
+   "licence": "MPL-2.0",
+   "note": "Call Rust from Kotlin, Swift, Python."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where will your Rust be called from?",
+   "of": [
+    "pyo3",
+    "wasm-pack"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

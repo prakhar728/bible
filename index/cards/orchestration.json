@@ -1,0 +1,30 @@
+{
+ "id": "orchestration",
+ "topic": "system-design",
+ "name": "Orchestration",
+ "when": "either",
+ "say": "One boss tells each service its turn",
+ "what": "A coordinator holds the whole flow: it calls each step, waits, retries and undoes. You can read the process in one place. The coordinator must stay up, and can slowly collect logic that belongs elsewhere.",
+ "tell": "Put the flow in one coordinator that stores its progress, calls each service, retries safely and runs the undo steps on failure. Keep business rules inside the services. For a few steps inside one app, a plain function is enough.",
+ "words": "orchestrator central coordinator workflow engine manager steps in order",
+ "image": "pictures/orchestration.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga",
+ "pick": "Pick this when steps are many, or must be seen and undone.",
+ "links": [
+  "choreography",
+  "saga",
+  "durable-execution"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "Which tool runs the steps?",
+   "of": [
+    "temporal",
+    "inngest",
+    "cloudflare-workflows",
+    "lambda-durable-functions"
+   ]
+  }
+ ]
+}

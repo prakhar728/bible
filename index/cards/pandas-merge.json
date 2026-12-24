@@ -1,0 +1,45 @@
+{
+ "id": "pandas-merge",
+ "topic": "data-science-tools",
+ "name": "Joining tables",
+ "aka": [
+  "Merge"
+ ],
+ "when": "now",
+ "say": "Glue my two files together by customer ID",
+ "what": "Lines up rows from two tables that share a value, such as an ID, whatever order they are in. If an ID repeats on both sides, rows multiply and totals quietly inflate.",
+ "tell": "Merge on an explicit key column and say which rows to keep (left, inner or outer). State the expected shape, such as pandas validate=\"many_to_one\", and pass indicator=True to see which rows found no match. Compare row counts before and after.",
+ "words": "combine files vlookup in code match ids left inner outer lookup two sheets",
+ "image": "pictures/pandas-merge.svg",
+ "try": {
+  "off": "pictures/pandas-merge-off.svg",
+  "on": "pictures/pandas-merge-on.svg",
+  "see": "Colour is the ID. Off, rows are pasted side by side. On, they find their match."
+ },
+ "links": [
+  "join",
+  "dataframe",
+  "column-types"
+ ],
+ "ready": [
+  {
+   "name": "pandas",
+   "by": "pandas team",
+   "url": "https://pandas.pydata.org/docs/user_guide/merging.html",
+   "code": "https://github.com/pandas-dev/pandas",
+   "licence": "BSD-3-Clause",
+   "note": "Python. merge, with validate checks."
+  },
+  {
+   "name": "Polars",
+   "by": "Polars team",
+   "url": "https://docs.pola.rs/",
+   "code": "https://github.com/pola-rs/polars",
+   "licence": "MIT",
+   "note": "Python, Rust. join on key columns."
+  }
+ ],
+ "pick": "Pick this when the facts sit in two tables.",
+ "url": "https://pandas.pydata.org/docs/user_guide/merging.html",
+ "colour": "#56c7c0"
+}

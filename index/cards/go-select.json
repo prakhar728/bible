@@ -1,0 +1,18 @@
+{
+ "id": "go-select",
+ "topic": "rust-go-more",
+ "name": "select",
+ "when": "later",
+ "say": "Wait for whichever happens first",
+ "what": "Go’s statement for waiting on several channels at once. It runs the case that is ready; if several are, it picks one at random. With a default case it doesn’t wait at all.",
+ "tell": "In any loop that receives, add a case on ctx.Done() so it can stop. Use time or context for timeouts. Avoid a default inside a loop unless you want it to spin.",
+ "words": "multiple channels timeout case default non blocking first ready",
+ "links": [
+  "channel-go",
+  "context-go",
+  "goroutine"
+ ],
+ "url": "https://go.dev/ref/spec#Select_statements",
+ "image": "pictures/go-select.svg",
+ "colour": "#74a9f7"
+}

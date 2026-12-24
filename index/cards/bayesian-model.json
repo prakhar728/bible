@@ -1,0 +1,48 @@
+{
+ "id": "bayesian-model",
+ "topic": "data-science-tools",
+ "name": "Bayesian model",
+ "aka": [
+  "Bayesian inference"
+ ],
+ "when": "later",
+ "say": "Start with a hunch, update it with data",
+ "what": "You write down what you believed before, the data shifts that belief, and you get a whole spread of likely values rather than one number. With little data, your starting belief strongly shapes the answer.",
+ "tell": "State each prior and why it is reasonable. Simulate from the priors to see that they allow sensible data, fit, then check that data simulated from the fitted model looks like yours. Re-run with other priors and report if conclusions change.",
+ "words": "bayes prior posterior probability belief update uncertainty inference mcmc small data",
+ "image": "pictures/bayesian-model.svg",
+ "links": [
+  "pymc",
+  "credible-interval",
+  "base-rate"
+ ],
+ "ready": [
+  {
+   "name": "PyMC",
+   "by": "PyMC developers",
+   "url": "https://www.pymc.io/projects/docs/en/stable/learn/core_notebooks/pymc_overview.html",
+   "code": "https://github.com/pymc-devs/pymc",
+   "licence": "Apache-2.0",
+   "note": "Python. Write the model, it samples."
+  }
+ ],
+ "url": "https://en.wikipedia.org/wiki/Bayesian_inference",
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "pymc",
+    "stan",
+    "arviz"
+   ]
+  },
+  {
+   "ask": "How do you say how sure?",
+   "of": [
+    "credible-interval"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

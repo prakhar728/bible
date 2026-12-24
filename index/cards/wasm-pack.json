@@ -1,0 +1,29 @@
+{
+ "id": "wasm-pack",
+ "topic": "rust-go-more",
+ "name": "wasm-pack",
+ "when": "either",
+ "say": "Use my Rust code in a web page",
+ "what": "A tool that compiles a Rust library to WebAssembly and wraps it as a JavaScript package you can import or publish to npm. Calls that copy lots of data across can cost more than the speed gained.",
+ "tell": "Make a cdylib crate using wasm-bindgen and run wasm-pack build --target web (or bundler). Pass few, large pieces of data across. Measure against plain JavaScript first.",
+ "words": "compile to web browser package wasm-bindgen front end bindings",
+ "links": [
+  "webassembly",
+  "ffi",
+  "crate"
+ ],
+ "url": "https://wasm-bindgen.github.io/wasm-pack/",
+ "image": "pictures/wasm-pack.svg",
+ "pick": "Pick this when your Rust must run in a web page or Node.",
+ "ready": [
+  {
+   "name": "wasm-pack",
+   "by": "wasm-bindgen org, drager",
+   "url": "https://wasm-bindgen.github.io/wasm-pack/",
+   "code": "https://github.com/wasm-bindgen/wasm-pack",
+   "licence": "Apache-2.0",
+   "note": "Rust to npm package. Also MIT."
+  }
+ ],
+ "colour": "#74a9f7"
+}

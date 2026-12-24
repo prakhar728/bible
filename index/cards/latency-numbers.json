@@ -1,0 +1,18 @@
+{
+ "id": "latency-numbers",
+ "topic": "system-design",
+ "name": "Latency numbers",
+ "when": "later",
+ "say": "How slow is disk compared with memory?",
+ "what": "Rough figures for how long basic actions take. Memory answers in nanoseconds, an SSD in microseconds, a trip to another continent in around 100 milliseconds. Hardware changes, so trust the gaps more than the digits.",
+ "tell": "Use orders of magnitude when judging a design: avoid network or disk trips inside loops, batch them, cache near the reader and put servers near users. Take figures from a recently measured table, and measure your own system before optimising.",
+ "words": "numbers every programmer should know how fast memory ssd disk network round trip nanoseconds",
+ "image": "pictures/latency-numbers.svg",
+ "url": "https://github.com/sirupsen/napkin-math",
+ "links": [
+  "back-of-envelope",
+  "latency-throughput",
+  "cache"
+ ],
+ "colour": "#a793f5"
+}

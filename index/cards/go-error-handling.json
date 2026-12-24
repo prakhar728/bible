@@ -1,0 +1,18 @@
+{
+ "id": "go-error-handling",
+ "topic": "rust-go-more",
+ "name": "Go errors",
+ "when": "now",
+ "say": "Why do I keep writing if err != nil?",
+ "what": "In Go a failing function returns an error as an ordinary extra value, and the caller checks it. It keeps failures visible, but nothing forces the check, and it is easy to drop one.",
+ "tell": "Check every error. Add context with fmt.Errorf(\"saving user: %w\", err), test with errors.Is or errors.As, and either handle or return it, not both. Run a linter that flags ignored errors.",
+ "words": "if err nil return wrap errors.Is errors.As fmt.Errorf no exceptions",
+ "links": [
+  "result-option",
+  "try-catch",
+  "defer-go"
+ ],
+ "url": "https://go.dev/blog/go1.13-errors",
+ "image": "pictures/go-error-handling.svg",
+ "colour": "#74a9f7"
+}

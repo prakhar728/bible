@@ -1,0 +1,19 @@
+{
+ "id": "interior-mutability",
+ "topic": "rust-go-more",
+ "name": "Interior mutability",
+ "when": "later",
+ "say": "Change it even though it’s shared",
+ "what": "Rust types such as Cell, RefCell and Mutex that let you change a value through a shared reference. The borrowing rules still hold, checked while running: break them with RefCell and the program panics.",
+ "tell": "Use Cell for small copied values, RefCell for single-threaded sharing and Mutex or RwLock across threads. Hold each borrow or lock for as short a time as possible.",
+ "words": "RefCell RwLock borrow_mut run time borrow check already borrowed shared state",
+ "links": [
+  "borrow-checker",
+  "smart-pointer-rust",
+  "mutex"
+ ],
+ "url": "https://doc.rust-lang.org/book/ch15-05-interior-mutability.html",
+ "image": "pictures/interior-mutability.svg",
+ "pick": "For one thread, when the compiler can’t see your borrow is safe.",
+ "colour": "#74a9f7"
+}

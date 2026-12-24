@@ -1,0 +1,32 @@
+{
+ "id": "static-files-server",
+ "topic": "server-frameworks",
+ "name": "Static files",
+ "when": "now",
+ "say": "My styles vanished on the live site",
+ "what": "The files that are the same for everyone: CSS, scripts, images. A development server hands them out for you; in production something else must. WhiteNoise below is for Python apps only; nginx or a CDN suit any stack.",
+ "tell": "Plan how static files are served before going live. Django 6.1: set STATIC_ROOT, run collectstatic on deploy and serve the folder with a web server, WhiteNoise or a CDN. Use names that change when content changes so browsers can cache for long.",
+ "words": "collectstatic assets stylesheet js images production 404 unstyled page",
+ "image": "pictures/static-files-server.svg",
+ "url": "https://docs.djangoproject.com/en/6.1/howto/static-files/deployment/",
+ "links": [
+  "browser-cache",
+  "static-hosting"
+ ],
+ "try": {
+  "off": "pictures/static-files-server-off.svg",
+  "on": "pictures/static-files-server-on.svg",
+  "see": "On, a shelf hands out files and the app is free for real work."
+ },
+ "next": [
+  {
+   "ask": "What will hand them out?",
+   "of": [
+    "nginx",
+    "whitenoise",
+    "cdn"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

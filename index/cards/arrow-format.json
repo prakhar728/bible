@@ -1,0 +1,31 @@
+{
+ "id": "arrow-format",
+ "topic": "data-science-tools",
+ "name": "Apache Arrow",
+ "aka": [
+  "Arrow"
+ ],
+ "when": "later",
+ "say": "Pass big tables between tools without copying",
+ "what": "A shared way of laying a table out in memory, column by column, so different languages and tools can read the same data with little or no conversion. It is for memory; for compact files on disk use Parquet.",
+ "tell": "Exchange tables between libraries and processes as Arrow instead of CSV or JSON, so types survive and copying is avoided. Store long-term files as Parquet. pandas, Polars and DuckDB can all take Arrow data.",
+ "words": "pyarrow columnar in-memory interchange between languages share tables serialisation speed",
+ "image": "pictures/arrow-format.svg",
+ "links": [
+  "parquet",
+  "dataframe",
+  "duckdb"
+ ],
+ "ready": [
+  {
+   "name": "Apache Arrow",
+   "by": "Apache Software Foundation",
+   "url": "https://arrow.apache.org/overview/",
+   "code": "https://github.com/apache/arrow",
+   "licence": "Apache-2.0",
+   "note": "Libraries for Python, Java, Rust and more."
+  }
+ ],
+ "url": "https://arrow.apache.org/overview/",
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "database-per-service",
+ "topic": "system-design",
+ "name": "Database per service",
+ "when": "later",
+ "say": "Each service keeps its own data",
+ "what": "Only the owning service touches its tables; others must ask it. Services can then change on their own. Joins and all-or-nothing updates across them get much harder, so one app should keep one database.",
+ "tell": "Give each service its own schema or database and credentials that cannot read the others. Share data through its API or events. Plan how cross-service reports and changes will work before splitting.",
+ "words": "own tables private data no shared database split the data",
+ "image": "pictures/database-per-service.svg",
+ "url": "https://microservices.io/patterns/data/database-per-service.html",
+ "links": [
+  "microservices",
+  "cqrs",
+  "distributed-monolith"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "How do you change two at once?",
+   "of": [
+    "saga",
+    "two-phase-commit"
+   ]
+  },
+  {
+   "ask": "How do others hear of changes?",
+   "of": [
+    "transactional-outbox",
+    "change-data-capture"
+   ],
+   "maybe": true
+  }
+ ]
+}

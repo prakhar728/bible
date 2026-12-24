@@ -1,0 +1,24 @@
+{
+ "id": "hot-standby",
+ "topic": "system-design",
+ "name": "Hot standby",
+ "when": "later",
+ "say": "A spare server that’s already running",
+ "what": "A second machine is kept running and up to date, ready to take over when the main one dies. You pay for a server that mostly waits. A small app can often just restore from backup.",
+ "tell": "Put a standby in a different data centre, fed by replication. Automate or script the switch, stop the old primary from writing, and rehearse it. Asynchronous copying can lose the latest writes, and you still need backups. PostgreSQL’s “hot standby” means a spare that answers reads.",
+ "words": "spare server ready to take over active passive high availability data centre outage",
+ "image": "pictures/hot-standby.svg",
+ "url": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html",
+ "try": {
+  "off": "pictures/hot-standby-off.svg",
+  "on": "pictures/hot-standby-on.svg",
+  "see": "The main server dies. On, the running spare takes the visitors."
+ },
+ "pick": "Pick this when even a short outage is expensive.",
+ "links": [
+  "fail",
+  "warm-standby",
+  "split-brain"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "hexagonal-architecture",
+ "topic": "system-design",
+ "name": "Hexagonal architecture",
+ "when": "either",
+ "say": "Swap the database without touching rules",
+ "what": "The app’s rules sit in the middle and talk to the outside only through “ports”; adapters plug the database, screen or email into them. Easy to test. For a simple form-and-table app it is extra ceremony.",
+ "tell": "Keep business logic free of framework, database and network code. Define an interface for each thing it needs or offers, write adapters that implement them, and test the core with fake adapters. Skip it for plain create-and-read screens.",
+ "words": "ports and adapters swap database mock test core isolate framework plug in",
+ "image": "pictures/hexagonal-architecture.svg",
+ "url": "https://alistair.cockburn.us/hexagonal-architecture",
+ "aka": [
+  "Ports and adapters"
+ ],
+ "pick": "Pick this when real rules must be tested without the outside world.",
+ "links": [
+  "clean-architecture",
+  "dependency-injection",
+  "architecture-test"
+ ],
+ "colour": "#a793f5"
+}

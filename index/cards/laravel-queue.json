@@ -1,0 +1,33 @@
+{
+ "id": "laravel-queue",
+ "topic": "server-frameworks",
+ "name": "Laravel queue",
+ "when": "now",
+ "say": "Don’t make them wait for the email",
+ "what": "Laravel’s built-in way to push slow work onto a waiting line that separate worker processes empty. New apps use their own database as the line, Postgres or not. Workers keep old code in memory until you restart them.",
+ "tell": "On Laravel 13 (the newest), keep the `database` connection to start (it works on MySQL, PostgreSQL or SQLite) or switch to Redis or SQS, make jobs with `make:job`, dispatch them, run `php artisan queue:work` under a process monitor, set tries and a timeout, watch failed jobs, and run `queue:restart` on every deploy.",
+ "words": "jobs dispatch worker queue:work later failed jobs async",
+ "image": "pictures/laravel-queue.svg",
+ "url": "https://laravel.com/php/docs/13.x/queues",
+ "links": [
+  "laravel-horizon",
+  "job-queue",
+  "idem"
+ ],
+ "try": {
+  "off": "pictures/laravel-queue-off.svg",
+  "on": "pictures/laravel-queue-on.svg",
+  "see": "On, the customer leaves at once while the work waits on the rail."
+ },
+ "next": [
+  {
+   "ask": "Where will waiting jobs sit?",
+   "of": [
+    "postgres-queue",
+    "redis",
+    "amazon-sqs"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

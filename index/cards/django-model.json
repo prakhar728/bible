@@ -1,0 +1,28 @@
+{
+ "id": "django-model",
+ "topic": "server-frameworks",
+ "name": "Django model",
+ "when": "now",
+ "say": "Describe my data once, in Python",
+ "what": "A Python class that stands for one database table: each attribute is a column. Django builds the queries and forms from it. Bulk updates skip the class’s own save method, so rules placed there can be missed.",
+ "tell": "On Django 6.1 (the newest), define each table as a Model class, set on_delete on every foreign key deliberately, give it a __str__, and add constraints in Meta so the database enforces them too. Then run makemigrations and migrate.",
+ "words": "table fields models.py database row column define data",
+ "image": "pictures/django-model.svg",
+ "url": "https://docs.djangoproject.com/en/6.1/topics/db/models/",
+ "links": [
+  "django-migration",
+  "django-orm"
+ ],
+ "next": [
+  {
+   "ask": "What will you build on it?",
+   "of": [
+    "django-admin",
+    "django-rest-framework",
+    "django-ninja"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

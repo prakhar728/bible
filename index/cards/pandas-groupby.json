@@ -1,0 +1,50 @@
+{
+ "id": "pandas-groupby",
+ "topic": "data-science-tools",
+ "name": "Group by",
+ "aka": [
+  "Split-apply-combine"
+ ],
+ "when": "now",
+ "say": "Give me the total for each shop",
+ "what": "Splits rows into piles that share a value, works out a sum, average or count for each pile, and puts the answers in a new small table. An average hides how different the rows inside a pile are.",
+ "tell": "Group by the column that names the pile and state each result explicitly (sum, mean, count). Show the row count next to every average. pandas drops rows with a missing group key unless you pass dropna=False.",
+ "words": "groupby aggregate sum per category split apply combine totals by average for each count per",
+ "image": "pictures/pandas-groupby.svg",
+ "links": [
+  "pivot-table-code",
+  "dataframe"
+ ],
+ "ready": [
+  {
+   "name": "pandas",
+   "by": "pandas team",
+   "url": "https://pandas.pydata.org/docs/user_guide/groupby.html",
+   "code": "https://github.com/pandas-dev/pandas",
+   "licence": "BSD-3-Clause",
+   "note": "Python. df.groupby, then sum or agg."
+  },
+  {
+   "name": "Polars",
+   "by": "Polars team",
+   "url": "https://docs.pola.rs/",
+   "code": "https://github.com/pola-rs/polars",
+   "licence": "MIT",
+   "note": "Python, Rust. group_by and agg."
+  }
+ ],
+ "pick": "Pick this for a total or average per category.",
+ "url": "https://pandas.pydata.org/docs/user_guide/groupby.html",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "missing-data",
+    "simpsons-paradox",
+    "outlier"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

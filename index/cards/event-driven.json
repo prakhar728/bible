@@ -1,0 +1,50 @@
+{
+ "id": "event-driven",
+ "topic": "system-design",
+ "name": "Event-driven design",
+ "when": "either",
+ "say": "Announce what happened, let others react",
+ "what": "Parts publish facts such as “order placed”, and whoever cares reacts. The sender doesn’t know who is listening. Skip it when a direct call is enough: it is harder to follow and others catch up late.",
+ "tell": "Publish past-tense events (OrderPlaced) with an ID and a time, and let each consumer act on its own. Make consumers safe to run twice and tolerant of late or out-of-order events. Keep direct calls where the caller needs the answer now.",
+ "words": "eda events publish subscribe asynchronous decoupled when something happens listeners",
+ "image": "pictures/event-driven.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven",
+ "try": {
+  "off": "pictures/event-driven-off.svg",
+  "on": "pictures/event-driven-on.svg",
+  "see": "The shop takes three orders. On, it no longer waits for email, stock and billing."
+ },
+ "pick": "Pick this when many parts care and nobody needs an instant answer.",
+ "links": [
+  "event-carried-state",
+  "synchronous-call",
+  "elog"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "What carries the events?",
+   "of": [
+    "message-broker",
+    "pubsub"
+   ]
+  },
+  {
+   "ask": "Who keeps the steps in order?",
+   "of": [
+    "choreography",
+    "orchestration"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "message-ordering",
+    "poison-message",
+    "consumer-lag"
+   ],
+   "maybe": true
+  }
+ ]
+}

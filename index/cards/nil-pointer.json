@@ -1,0 +1,18 @@
+{
+ "id": "nil-pointer",
+ "topic": "rust-go-more",
+ "name": "Nil pointer",
+ "when": "now",
+ "say": "It crashed: nil pointer dereference",
+ "what": "Following a pointer that points at nothing. In Go it panics at run time; in C and C++ it is undefined behaviour and often a segmentation fault. It usually means a value was never set up.",
+ "tell": "Trace back to where the value should have been set: an ignored error, a missing map entry or an unfilled struct field. Check errors before using results (Go) and use optional types where the language has them.",
+ "words": "segfault invalid memory address crash NPE nothing there pointer exception",
+ "links": [
+  "null",
+  "null-safety",
+  "segmentation-fault"
+ ],
+ "url": "https://go.dev/ref/spec#Address_operators",
+ "image": "pictures/nil-pointer.svg",
+ "colour": "#74a9f7"
+}

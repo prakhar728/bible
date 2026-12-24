@@ -1,0 +1,36 @@
+{
+ "id": "cross-compile",
+ "topic": "rust-go-more",
+ "name": "Cross-compiling",
+ "when": "later",
+ "say": "Build it here to run on a different machine",
+ "what": "Making a program on one computer for another kind, such as building for a Raspberry Pi on a laptop. Pure code is often easy; C libraries and system linkers are where it gets painful.",
+ "tell": "Name the exact target system and chip. Go: set GOOS and GOARCH, and CGO_ENABLED=0 if you need no C. Rust: rustup target add, plus a matching linker. Test on the real device.",
+ "words": "target triple arm64 GOOS GOARCH linker build for linux from mac other computer",
+ "links": [
+  "ffi",
+  "zig",
+  "build-step"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Cross_compiler",
+ "image": "pictures/cross-compile.svg",
+ "ready": [
+  {
+   "name": "cross",
+   "by": "cross-rs team",
+   "url": "https://github.com/cross-rs/cross",
+   "code": "https://github.com/cross-rs/cross",
+   "licence": "Apache-2.0",
+   "note": "Rust. Needs Docker or Podman. Also MIT."
+  },
+  {
+   "name": "cargo-zigbuild",
+   "by": "messense",
+   "url": "https://github.com/rust-cross/cargo-zigbuild",
+   "code": "https://github.com/rust-cross/cargo-zigbuild",
+   "licence": "MIT",
+   "note": "Rust. Uses Zig as the linker."
+  }
+ ],
+ "colour": "#74a9f7"
+}

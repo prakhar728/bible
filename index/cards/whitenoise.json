@@ -1,0 +1,28 @@
+{
+ "id": "whitenoise",
+ "topic": "server-frameworks",
+ "name": "WhiteNoise",
+ "when": "either",
+ "say": "Let my Python app serve its own CSS",
+ "what": "A Python package that serves your static files from the app itself, with compression and long caching. No separate web server is needed. It is not meant for files that users upload.",
+ "tell": "Add WhiteNoise’s middleware right after SecurityMiddleware, run collectstatic on deploy, use CompressedManifestStaticFilesStorage, and put a CDN in front for heavy traffic. Keep user uploads in separate storage.",
+ "words": "static assets wsgi compression brotli gzip caching",
+ "image": "pictures/whitenoise.svg",
+ "url": "https://whitenoise.readthedocs.io/en/stable/",
+ "pick": "The simplest choice for a Python app on a single host.",
+ "links": [
+  "static-files-server",
+  "cdn"
+ ],
+ "ready": [
+  {
+   "name": "WhiteNoise",
+   "by": "David Evans",
+   "url": "https://whitenoise.readthedocs.io",
+   "code": "https://github.com/evansd/whitenoise",
+   "licence": "MIT",
+   "note": "Django and any WSGI app."
+  }
+ ],
+ "colour": "#f5a25d"
+}

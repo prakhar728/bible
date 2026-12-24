@@ -1,0 +1,18 @@
+{
+ "id": "task-schedule-framework",
+ "topic": "server-frameworks",
+ "name": "Built-in scheduler",
+ "when": "later",
+ "say": "Run this every night, from my code",
+ "what": "Some frameworks let you list repeating jobs in code instead of editing the server’s timetable. With several servers, each may run the same job. Django and FastAPI have no built-in one.",
+ "tell": "Keep the timetable in the code. Laravel: Schedule in routes/console.php, one cron entry calling schedule:run, onOneServer for several servers. Rails: Solid Queue recurring.yml. Spring: @EnableScheduling and @Scheduled. NestJS: @nestjs/schedule.",
+ "words": "scheduler recurring every night scheduled timer timetable",
+ "image": "pictures/task-schedule-framework.svg",
+ "url": "https://laravel.com/php/docs/13.x/scheduling",
+ "links": [
+  "cron-job",
+  "scheduled-job-lock",
+  "idem"
+ ],
+ "colour": "#f5a25d"
+}

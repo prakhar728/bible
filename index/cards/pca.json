@@ -1,0 +1,31 @@
+{
+ "id": "pca",
+ "topic": "data-science-tools",
+ "name": "PCA",
+ "aka": [
+  "Principal component analysis"
+ ],
+ "when": "later",
+ "say": "Squash 50 columns into a few I can plot",
+ "what": "Finds new directions that capture as much of the spread as possible, so a few of them can stand in for many columns. Each is a blend of the originals, so it is hard to name, and small-spread signals can be lost.",
+ "tell": "Scale the columns first: scikit-learn PCA centres them but does not scale them. Fit on training data only. Report how much of the variance the kept components explain, and look at their loadings before naming them.",
+ "words": "dimensionality reduction reduce columns compress features principal components explained variance 2d plot",
+ "image": "pictures/pca.svg",
+ "links": [
+  "feature-scaling",
+  "correlation-matrix",
+  "clustering"
+ ],
+ "ready": [
+  {
+   "name": "scikit-learn",
+   "by": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/decomposition.html#pca",
+   "code": "https://github.com/scikit-learn/scikit-learn",
+   "licence": "BSD-3-Clause",
+   "note": "Python. PCA and variants."
+  }
+ ],
+ "url": "https://scikit-learn.org/stable/modules/decomposition.html#pca",
+ "colour": "#56c7c0"
+}

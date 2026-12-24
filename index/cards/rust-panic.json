@@ -1,0 +1,18 @@
+{
+ "id": "rust-panic",
+ "topic": "rust-go-more",
+ "name": "Panic",
+ "when": "now",
+ "say": "It just crashed. What does unwrap do?",
+ "what": "Rust’s stop-right-now: something happened that the code can’t carry on from, such as unwrap on nothing or reading past the end of a list. By default it unwinds and ends that thread.",
+ "tell": "Use panic only for bugs and impossible states. For bad input, missing files or network trouble, return Result. Search the code for unwrap(), expect() and direct indexing on data that users control.",
+ "words": "panicked at unwrap crash abort unwinding out of bounds expect",
+ "links": [
+  "result-option",
+  "go-error-handling",
+  "try-catch"
+ ],
+ "url": "https://doc.rust-lang.org/book/ch09-01-unrecoverable-errors-with-panic.html",
+ "image": "pictures/rust-panic.svg",
+ "colour": "#74a9f7"
+}

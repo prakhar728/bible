@@ -1,0 +1,34 @@
+{
+ "id": "bounded-context",
+ "topic": "system-design",
+ "name": "Bounded context",
+ "when": "later",
+ "say": "Sales and support mean different “customer”",
+ "what": "A border inside which every word has one meaning and one model. Another area may model the same thing its own way. In a small app with one team there may be only one, so don’t invent more.",
+ "tell": "List the areas of the business and where a word changes meaning, give each its own model and data, and make them talk through a small, explicit interface. Draw the borders before splitting anything into services.",
+ "words": "boundaries domain split modules same word different meaning map of areas where to cut services",
+ "image": "pictures/bounded-context.svg",
+ "url": "https://martinfowler.com/bliki/BoundedContext.html",
+ "links": [
+  "domain-driven-design",
+  "anti-corruption-layer",
+  "conways-law"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "How do you split them?",
+   "of": [
+    "modular-monolith",
+    "microservices"
+   ]
+  },
+  {
+   "ask": "How do they talk?",
+   "of": [
+    "synchronous-call",
+    "event-driven"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "nestjs-guard",
+ "topic": "server-frameworks",
+ "name": "NestJS guard",
+ "when": "now",
+ "say": "Only admins can reach this route",
+ "what": "A class that answers yes or no before a route’s code runs, based on who is asking. It runs after middleware and before input pipes. A route without the guard is open.",
+ "tell": "On NestJS 12, implement CanActivate, read required roles from route metadata, apply the guard globally and mark public routes, and return 401 for not signed in and 403 for not allowed.",
+ "words": "canactivate authorization roles protect route useguards auth check",
+ "image": "pictures/nestjs-guard.svg",
+ "url": "https://docs.nestjs.com/guards",
+ "links": [
+  "roles-and-permissions",
+  "nestjs-module",
+  "request-lifecycle"
+ ],
+ "try": {
+  "off": "pictures/nestjs-guard-off.svg",
+  "on": "pictures/nestjs-guard-on.svg",
+  "see": "On, only the visitor with a badge gets into the admin room."
+ },
+ "colour": "#f5a25d"
+}

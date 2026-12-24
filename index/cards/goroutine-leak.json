@@ -1,0 +1,43 @@
+{
+ "id": "goroutine-leak",
+ "topic": "rust-go-more",
+ "name": "Goroutine leak",
+ "when": "now",
+ "say": "Background tasks keep piling up",
+ "what": "Goroutines that wait for something that will never come, usually a channel nobody reads or writes. Go does not collect them, so memory and open connections grow while the app looks healthy.",
+ "tell": "Before starting a goroutine, decide how it ends. Give blocking sends and receives a ctx.Done() case, close channels from the sender and check for leaks in tests. To find one, read pprof’s goroutine profile.",
+ "words": "stuck forever blocked never exits memory grows runaway count goleak golang server more memory",
+ "links": [
+  "goroutine",
+  "pprof",
+  "memory-leak"
+ ],
+ "url": "https://go.dev/blog/pipelines",
+ "image": "pictures/goroutine-leak.svg",
+ "ready": [
+  {
+   "name": "goleak",
+   "by": "Uber",
+   "url": "https://github.com/uber-go/goleak",
+   "code": "https://github.com/uber-go/goleak",
+   "licence": "MIT",
+   "note": "Go. Fails a test that leaves goroutines."
+  }
+ ],
+ "try": {
+  "off": "pictures/goroutine-leak-off.svg",
+  "on": "pictures/goroutine-leak-on.svg",
+  "see": "Jobs end. Off, workers stay waiting and the room fills. On, they leave."
+ },
+ "pick": "When the number of goroutines keeps rising.",
+ "next": [
+  {
+   "ask": "How will you stop them?",
+   "of": [
+    "context-go",
+    "channel-go"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

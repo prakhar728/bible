@@ -1,0 +1,23 @@
+{
+ "id": "form-request",
+ "topic": "server-frameworks",
+ "name": "Checked form request",
+ "when": "now",
+ "say": "Reject bad input before my code sees it",
+ "what": "The rules for a submitted form, kept in one place and run before your code: missing or wrong fields are sent back with messages. Laravel calls this a form request. It doesn’t replace database rules or permission checks.",
+ "tell": "Describe the accepted fields and rules per action, run them on the server, save only the checked values, and return clear errors (422 for APIs). Laravel 13: `make:request`, fill rules() and authorize(), use $request->validated().",
+ "words": "validation rules server side 422 formrequest sanitise check fields",
+ "image": "pictures/form-request.svg",
+ "url": "https://laravel.com/php/docs/13.x/validation",
+ "links": [
+  "input-validation",
+  "mass-assignment",
+  "pydantic-model"
+ ],
+ "try": {
+  "off": "pictures/form-request-off.svg",
+  "on": "pictures/form-request-on.svg",
+  "see": "On, the half-empty form bounces back and never reaches the database."
+ },
+ "colour": "#f5a25d"
+}

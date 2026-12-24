@@ -1,0 +1,23 @@
+{
+ "id": "defer-go",
+ "topic": "rust-go-more",
+ "name": "defer",
+ "when": "now",
+ "say": "Always close it, however the function ends",
+ "what": "Go’s way to schedule a call for when the function returns, by any path, even a panic. Deferred calls run last-in first-out, and their arguments are fixed at the defer line.",
+ "tell": "Right after a successful open or lock, write the matching defer close or unlock. In a long loop, move the body into its own function, or nothing is released until the whole function ends.",
+ "words": "cleanup close unlock finally recover LIFO release on return",
+ "links": [
+  "raii",
+  "go-error-handling",
+  "context-go"
+ ],
+ "url": "https://go.dev/blog/defer-panic-and-recover",
+ "image": "pictures/defer-go.svg",
+ "try": {
+  "off": "pictures/defer-go-off.svg",
+  "on": "pictures/defer-go-on.svg",
+  "see": "Leaving early by the side door. Off, the light stays on. On, it goes off anyway."
+ },
+ "colour": "#74a9f7"
+}

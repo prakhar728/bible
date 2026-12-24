@@ -1,0 +1,55 @@
+{
+ "id": "dataframe",
+ "topic": "data-science-tools",
+ "name": "Dataframe",
+ "when": "now",
+ "say": "My spreadsheet, but inside my code",
+ "what": "A table held in your program: named columns, each with its own type, and one record per row. You filter and total it with code instead of clicking. Unlike a spreadsheet, you don’t see all of it at once.",
+ "tell": "Load the data into a dataframe. Right after loading, print its shape, column types and first few rows to check nothing was misread. Work on whole columns rather than looping over rows.",
+ "words": "table in code rows columns data frame tibble tabular load csv spreadsheet programming",
+ "image": "pictures/dataframe.svg",
+ "links": [
+  "tidy-data",
+  "column-types"
+ ],
+ "ready": [
+  {
+   "name": "pandas",
+   "by": "pandas team",
+   "url": "https://pandas.pydata.org",
+   "code": "https://github.com/pandas-dev/pandas",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Most examples use it."
+  },
+  {
+   "name": "Polars",
+   "by": "Polars team",
+   "url": "https://docs.pola.rs/",
+   "code": "https://github.com/pola-rs/polars",
+   "licence": "MIT",
+   "note": "Fast, with its own style. Python, Rust."
+  }
+ ],
+ "url": "https://pandas.pydata.org/docs/user_guide/dsintro.html",
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "pandas",
+    "polars"
+   ]
+  },
+  {
+   "ask": "What will you do with it?",
+   "of": [
+    "pandas-groupby",
+    "pandas-merge",
+    "pivot-table-code",
+    "window-calculation",
+    "resampling-time"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

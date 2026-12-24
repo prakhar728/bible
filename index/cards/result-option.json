@@ -1,0 +1,46 @@
+{
+ "id": "result-option",
+ "topic": "rust-go-more",
+ "name": "Result and Option",
+ "when": "now",
+ "say": "Make me deal with it when something fails",
+ "what": "Two Rust types: Option is a value or nothing, Result is a value or an error. You must unpack them to reach the value, so the empty case is hard to forget. Calling unwrap() skips the care and can crash.",
+ "tell": "Return Result for anything that can fail and Option for a value that may be absent. Pass errors up with ?. Keep unwrap() and expect() for tests and cases that truly cannot happen, with a message saying why.",
+ "words": "some none ok err question mark unwrap missing value handle failure",
+ "links": [
+  "rust-panic",
+  "pattern-matching",
+  "null-safety"
+ ],
+ "url": "https://doc.rust-lang.org/book/ch09-02-recoverable-errors-with-result.html",
+ "image": "pictures/result-option.svg",
+ "ready": [
+  {
+   "name": "anyhow",
+   "by": "David Tolnay",
+   "url": "https://github.com/dtolnay/anyhow",
+   "code": "https://github.com/dtolnay/anyhow",
+   "licence": "Apache-2.0",
+   "note": "Rust apps: one easy error type. Also MIT."
+  },
+  {
+   "name": "thiserror",
+   "by": "David Tolnay",
+   "url": "https://github.com/dtolnay/thiserror",
+   "code": "https://github.com/dtolnay/thiserror",
+   "licence": "Apache-2.0",
+   "note": "Rust libraries: your own errors. Also MIT."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What if you skip it?",
+   "of": [
+    "rust-panic",
+    "null-safety"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

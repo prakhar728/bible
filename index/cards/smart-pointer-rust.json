@@ -1,0 +1,29 @@
+{
+ "id": "smart-pointer-rust",
+ "topic": "rust-go-more",
+ "name": "Box, Rc and Arc",
+ "when": "later",
+ "say": "Let several parts of my code share it",
+ "what": "Rust’s smart pointers. Box puts a value on the heap with one owner. Rc counts several owners in one thread; Arc does it across threads. The value is freed when the last owner goes; loops of them leak.",
+ "tell": "Keep plain ownership first. Use Box for large or recursive types, Rc for shared reading in one thread and Arc across threads. To change shared data add a RefCell or Mutex, and break cycles with Weak.",
+ "words": "smart pointer reference counting shared owners heap weak cycle RefCount",
+ "links": [
+  "ownership-borrowing",
+  "interior-mutability",
+  "send-sync"
+ ],
+ "url": "https://doc.rust-lang.org/book/ch15-00-smart-pointers.html",
+ "image": "pictures/smart-pointer-rust.svg",
+ "pick": "When one value really needs several owners.",
+ "next": [
+  {
+   "ask": "Need to change the shared value?",
+   "of": [
+    "interior-mutability",
+    "mutex"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

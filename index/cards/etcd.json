@@ -1,0 +1,28 @@
+{
+ "id": "etcd",
+ "topic": "system-design",
+ "name": "etcd",
+ "when": "later",
+ "say": "A place all servers agree on settings",
+ "what": "A small, strongly consistent key-value store for the facts a cluster must not disagree about, such as settings and who leads. It uses Raft. It is not a general database, and needs a majority to work.",
+ "tell": "Use it only for small, critical coordination data. Run 3 or 5 members on fast disks, never expose it to the internet, turn on TLS and authentication, keep it patched, back up snapshots and watch its size limit.",
+ "words": "config store coordination cluster shared settings distributed",
+ "image": "pictures/etcd.svg",
+ "url": "https://etcd.io/",
+ "links": [
+  "consensus-raft",
+  "service-discovery",
+  "leader-election"
+ ],
+ "ready": [
+  {
+   "name": "etcd",
+   "by": "etcd community (CNCF)",
+   "url": "https://etcd.io/",
+   "code": "https://github.com/etcd-io/etcd",
+   "licence": "Apache-2.0",
+   "note": "Server with watch support. Uses Raft."
+  }
+ ],
+ "colour": "#a793f5"
+}

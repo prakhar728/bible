@@ -1,0 +1,18 @@
+{
+ "id": "stack-and-heap",
+ "topic": "rust-go-more",
+ "name": "Stack and heap",
+ "when": "later",
+ "say": "Where does my data actually live?",
+ "what": "Two areas of memory. The stack holds each function call’s values and clears them on return: fast, but size-limited. The heap holds things that must last or grow, and something has to free them.",
+ "tell": "Don’t hand-optimise placement first. Profile, then cut heap allocations in hot loops: reuse buffers and size lists up front. Deep recursion can overflow the stack.",
+ "words": "memory allocation overflow escape analysis lifo on the heap call frames",
+ "links": [
+  "smart-pointer-rust",
+  "recursion",
+  "garbage-collection"
+ ],
+ "url": "https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html",
+ "image": "pictures/stack-and-heap.svg",
+ "colour": "#74a9f7"
+}

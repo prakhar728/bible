@@ -1,0 +1,18 @@
+{
+ "id": "request-lifecycle",
+ "topic": "server-frameworks",
+ "name": "Request lifecycle",
+ "when": "later",
+ "say": "What happens between a click and the reply?",
+ "what": "The fixed path a request takes through a framework: in through middleware and checks, into your code, and back out. Put code at the wrong step and it runs too early, too late or not at all.",
+ "tell": "Before adding code that touches every request, read your framework’s request lifecycle and place it at the right step: middleware for all requests, then permission checks, then input checks, then the handler. Django 6.1 runs middleware top to bottom going in and in reverse going out; NestJS 12 runs middleware, guards, interceptors, then pipes.",
+ "words": "order of execution pipeline request response what runs first kernel",
+ "image": "pictures/request-lifecycle.svg",
+ "url": "https://laravel.com/php/docs/13.x/lifecycle",
+ "links": [
+  "middleware",
+  "nestjs-guard",
+  "form-request"
+ ],
+ "colour": "#f5a25d"
+}

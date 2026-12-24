@@ -1,0 +1,18 @@
+{
+ "id": "rust-string-types",
+ "topic": "rust-go-more",
+ "name": "String and &str",
+ "when": "now",
+ "say": "Why are there two kinds of text?",
+ "what": "String owns its text and can grow; &str is a borrowed view of text stored somewhere else. Both are UTF-8 bytes, so you can’t ask for letter number 3, and slicing through the middle of a letter panics.",
+ "tell": "Take &str as a function argument and return or store String when the value must be kept. Use chars() or a grapheme library to walk text, never raw byte positions on user input.",
+ "words": "str slice owned borrowed utf8 to_string char boundary text type mismatch",
+ "links": [
+  "borrow-checker",
+  "string",
+  "rust-panic"
+ ],
+ "url": "https://doc.rust-lang.org/book/ch08-02-strings.html",
+ "image": "pictures/rust-string-types.svg",
+ "colour": "#74a9f7"
+}

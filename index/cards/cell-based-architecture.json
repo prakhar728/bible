@@ -1,0 +1,23 @@
+{
+ "id": "cell-based-architecture",
+ "topic": "system-design",
+ "name": "Cell-based architecture",
+ "when": "later",
+ "say": "If it breaks, only some users notice",
+ "what": "Run several complete, separate copies of the app and give each a share of the users. A failure or bad release hits one cell only. It multiplies the running work, so it suits very large services.",
+ "tell": "Split users by a stable key, give each cell its own servers and data, keep the router in front as simple as possible, and release to one cell at a time. Don’t start here: one well-run deployment comes first.",
+ "words": "cells isolate failures many small copies limit outage split customers",
+ "image": "pictures/cell-based-architecture.svg",
+ "url": "https://docs.aws.amazon.com/wellarchitected/latest/reducing-scope-of-impact-with-cell-based-architecture/what-is-a-cell-based-architecture.html",
+ "try": {
+  "off": "pictures/cell-based-architecture-off.svg",
+  "on": "pictures/cell-based-architecture-on.svg",
+  "see": "One part fails. On, only the users in that cell go dark."
+ },
+ "links": [
+  "bulkhead",
+  "sharding",
+  "blast-radius"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "event-carried-state",
+ "topic": "system-design",
+ "name": "Event-carried state",
+ "when": "later",
+ "say": "Send the details along with the news",
+ "what": "The event holds the changed data itself, not just “something changed”, so receivers keep their own copy and needn’t call back. They keep working if the sender is down, but copies lag and take space.",
+ "tell": "Put the fields consumers need in the event, with the record’s ID and a version number, and have consumers ignore older versions. Leave out secrets and personal data they don’t need. If consumers need little, send only the ID.",
+ "words": "fat message full data in message local copy no calling back state transfer",
+ "image": "pictures/event-carried-state.svg",
+ "url": "https://martinfowler.com/articles/201701-event-driven.html",
+ "aka": [
+  "Event-carried state transfer"
+ ],
+ "links": [
+  "event-driven",
+  "schema-registry",
+  "eventual-consistency"
+ ],
+ "colour": "#a793f5"
+}

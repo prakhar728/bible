@@ -1,0 +1,32 @@
+{
+ "id": "django-debug-toolbar",
+ "topic": "server-frameworks",
+ "name": "Django Debug Toolbar",
+ "when": "later",
+ "say": "Why is my Django page so slow?",
+ "what": "A side panel on your own pages, during development, showing the database queries, timings and settings behind each one. It makes repeated queries obvious. It shows private details, so never run it on a live site.",
+ "tell": "Install django-debug-toolbar for local development only, show it only when DEBUG is on and for your own address (INTERNAL_IPS), then open the SQL panel on slow pages and look for the same query repeated.",
+ "words": "djdt query count slow page panel development timings panels",
+ "image": "pictures/django-debug-toolbar.svg",
+ "url": "https://django-debug-toolbar.readthedocs.io/en/latest/installation.html",
+ "links": [
+  "n-plus-1-query",
+  "debug-mode-live"
+ ],
+ "try": {
+  "off": "pictures/django-debug-toolbar-off.svg",
+  "on": "pictures/django-debug-toolbar-on.svg",
+  "see": "On, the panel shows one slow page is asking the database again and again."
+ },
+ "ready": [
+  {
+   "name": "Django Debug Toolbar",
+   "by": "Django Commons",
+   "url": "https://django-debug-toolbar.readthedocs.io",
+   "code": "https://github.com/django-commons/django-debug-toolbar",
+   "licence": "BSD-3-Clause",
+   "note": "Django. SQL, time and template panels."
+  }
+ ],
+ "colour": "#f5a25d"
+}

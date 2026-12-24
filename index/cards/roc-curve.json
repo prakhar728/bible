@@ -1,0 +1,31 @@
+{
+ "id": "roc-curve",
+ "topic": "data-science-tools",
+ "name": "ROC curve",
+ "aka": [
+  "Receiver operating characteristic"
+ ],
+ "when": "later",
+ "say": "How good is it at telling the two apart?",
+ "what": "Plots real cases caught against false alarms at every possible cut-off. The area under it is the chance a random yes scores above a random no; 0.5 is a coin flip. When yes cases are rare, it can look rosier than it is.",
+ "tell": "Plot it from scores, not yes/no answers, on data the model never saw, and report the area under it. When the thing you hunt is rare, show a precision-recall curve too. Pick the cut-off separately, from what each mistake costs.",
+ "words": "auc auroc area under curve true positive rate false positive rate classifier quality threshold",
+ "image": "pictures/roc-curve.svg",
+ "links": [
+  "precision-recall",
+  "confusion-matrix",
+  "decision-threshold"
+ ],
+ "ready": [
+  {
+   "name": "scikit-learn",
+   "by": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+   "code": "https://github.com/scikit-learn/scikit-learn",
+   "licence": "BSD-3-Clause",
+   "note": "Python. roc_curve and roc_auc_score."
+  }
+ ],
+ "url": "https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc",
+ "colour": "#56c7c0"
+}

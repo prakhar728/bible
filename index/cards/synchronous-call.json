@@ -1,0 +1,32 @@
+{
+ "id": "synchronous-call",
+ "topic": "system-design",
+ "name": "Synchronous call",
+ "when": "now",
+ "say": "Ask the other service and wait for it",
+ "what": "One part calls another and waits for the reply, as with an ordinary web request. Simple to write and debug, and the usual first choice. In a long chain, one slow or dead service holds up everyone.",
+ "tell": "Call the other service directly and use its reply. Set a timeout on every call, retry only requests that are safe to repeat, and avoid long chains of calls. Move work the user need not wait for into a queue.",
+ "words": "request response rpc blocking api call http sync wait for reply direct call",
+ "image": "pictures/synchronous-call.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/design/interservice-communication",
+ "aka": [
+  "Request/response"
+ ],
+ "pick": "The default: pick this when you need the answer right away.",
+ "links": [
+  "queue",
+  "event-driven",
+  "grpc"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "What if the other one is slow or down?",
+   "of": [
+    "request-timeout",
+    "retry-with-backoff",
+    "circuit-breaker"
+   ]
+  }
+ ]
+}

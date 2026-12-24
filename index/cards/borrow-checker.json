@@ -1,0 +1,51 @@
+{
+ "id": "borrow-checker",
+ "topic": "rust-go-more",
+ "name": "Borrow checker",
+ "when": "now",
+ "say": "Why won’t Rust let me change this?",
+ "what": "The part of Rust’s compiler that checks every reference: many readers or one writer, never both, and no reference may outlive its data. It stops real bugs, but also some code that would have been fine.",
+ "tell": "When the borrow checker objects, read the whole message and change who owns or borrows the data. End a borrow before changing the value. Don’t add clone() or unsafe just to silence it.",
+ "words": "compiler error mutable reference cannot borrow fighting rustc readers writer E0502 borrowed value",
+ "links": [
+  "ownership-borrowing",
+  "lifetime-rust",
+  "interior-mutability"
+ ],
+ "url": "https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html",
+ "image": "pictures/borrow-checker.svg",
+ "try": {
+  "off": "pictures/borrow-checker-off.svg",
+  "on": "pictures/borrow-checker-on.svg",
+  "see": "Someone is still reading. Off, the pen scribbles anyway. On, it waits its turn."
+ },
+ "next": [
+  {
+   "ask": "Must two parts hold it?",
+   "of": [
+    "smart-pointer-rust",
+    "interior-mutability"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Sharing one thing?",
+   "of": [
+    "smart-pointer-rust",
+    "interior-mutability",
+    "send-sync"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Breaking the rules?",
+   "of": [
+    "unsafe-rust",
+    "miri",
+    "undefined-behaviour"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

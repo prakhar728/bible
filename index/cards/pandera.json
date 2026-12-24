@@ -1,0 +1,34 @@
+{
+ "id": "pandera",
+ "topic": "data-science-tools",
+ "name": "Pandera",
+ "when": "later",
+ "say": "Stop bad rows before they wreck my numbers",
+ "what": "A Python library where you write the rules your table must follow, such as no negative prices, and it raises an error when data breaks them. It only catches what you thought to write down.",
+ "tell": "Pandera: define a schema with column types, allowed ranges, whether blanks are allowed and unique keys, and validate at the point data enters. Pass lazy=True to collect every failure at once. Decide whether bad rows stop the run or are set aside.",
+ "words": "check rules assert quality reject bad input negative values dataframes",
+ "image": "pictures/pandera.svg",
+ "try": {
+  "off": "pictures/pandera-off.svg",
+  "on": "pictures/pandera-on.svg",
+  "see": "One price is negative. Off, it gets into the table. On, the check stops it."
+ },
+ "links": [
+  "great-expectations",
+  "data-quality-test",
+  "column-types"
+ ],
+ "ready": [
+  {
+   "name": "Pandera",
+   "by": "Union.ai",
+   "url": "https://pandera.readthedocs.io/en/stable/",
+   "code": "https://github.com/unionai-oss/pandera",
+   "licence": "MIT",
+   "note": "For pandas, Polars, PySpark and more."
+  }
+ ],
+ "pick": "Pick this to check dataframes inside your Python code.",
+ "url": "https://pandera.readthedocs.io/en/stable/",
+ "colour": "#56c7c0"
+}

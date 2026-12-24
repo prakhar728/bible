@@ -1,0 +1,28 @@
+{
+ "id": "race-detector-go",
+ "topic": "rust-go-more",
+ "name": "Go race detector",
+ "when": "now",
+ "say": "Find where two tasks clash over data",
+ "what": "A Go build option, -race, that watches memory while the program runs and reports unsynchronised access. It only sees code that actually runs, and can use 5 to 10 times the memory and run 2 to 20 times slower.",
+ "tell": "Run go test -race in CI and exercise concurrent paths under load. Treat every report as a bug. Don’t ship the -race build to all production traffic.",
+ "words": "-race data clash detect concurrent map writes flaky golang",
+ "links": [
+  "data-race",
+  "race",
+  "thread-sanitizer"
+ ],
+ "url": "https://go.dev/doc/articles/race_detector",
+ "image": "pictures/race-detector-go.svg",
+ "next": [
+  {
+   "ask": "How will you fix what it finds?",
+   "of": [
+    "mutex",
+    "channel-go"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

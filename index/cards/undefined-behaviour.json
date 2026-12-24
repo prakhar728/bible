@@ -1,0 +1,31 @@
+{
+ "id": "undefined-behaviour",
+ "topic": "rust-go-more",
+ "name": "Undefined behaviour",
+ "when": "later",
+ "say": "Works on my machine, breaks when optimised",
+ "what": "Code that breaks the language’s rules so badly that anything may happen: C, C++ and unsafe Rust have it. It can look fine for years, then fail after a compiler or setting changes.",
+ "tell": "Turn on warnings and run tests with sanitizers (C and C++: AddressSanitizer and UndefinedBehaviorSanitizer). Check bounds, lifetimes and signed overflow. Unsafe Rust: use Miri.",
+ "words": "UB nasal demons compiler optimisation dangling out of bounds signed overflow",
+ "links": [
+  "unsafe-rust",
+  "address-sanitizer",
+  "memory-safety"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Undefined_behavior",
+ "image": "pictures/undefined-behaviour.svg",
+ "aka": [
+  "UB"
+ ],
+ "next": [
+  {
+   "ask": "Catching it in C or C++?",
+   "of": [
+    "address-sanitizer",
+    "thread-sanitizer"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

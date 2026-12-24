@@ -1,0 +1,17 @@
+{
+ "id": "django-signal",
+ "topic": "server-frameworks",
+ "name": "Django signal",
+ "when": "later",
+ "say": "Run this whenever something gets saved",
+ "what": "A hook that tells your functions when something happens, such as a row being saved. Handy for reacting to code you don’t own. Django warns it can get hard to follow, and bulk updates send no save signals.",
+ "tell": "Prefer calling the function directly from the code that saves. If you must use a signal on Django 6.1, connect it in AppConfig.ready(), give it a dispatch_uid, and don’t rely on post_save for queryset update() or bulk_create().",
+ "words": "post_save pre_save receiver handler listener on save notify",
+ "image": "pictures/django-signal.svg",
+ "url": "https://docs.djangoproject.com/en/6.1/topics/signals/",
+ "links": [
+  "observer-pattern",
+  "django-model"
+ ],
+ "colour": "#f5a25d"
+}

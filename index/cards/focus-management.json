@@ -1,0 +1,23 @@
+{
+ "id": "focus-management",
+ "topic": "accessibility-deep",
+ "name": "Focus management",
+ "when": "now",
+ "say": "New screen, but the reader stays put",
+ "what": "Moving the keyboard’s position on purpose when the page changes underneath it. In one-page apps a new screen or a deleted row can leave people nowhere, with nothing announced.",
+ "tell": "After a view change, move focus to the new heading (give it tabindex=\"-1\") and update the page title. After deleting an item, focus the next one. After closing a dialog, return to what opened it. Never move focus just because something updated.",
+ "words": "set focus single page app route change lost place programmatic after delete",
+ "image": "pictures/focus-management.svg",
+ "links": [
+  "focus-trap",
+  "tab-order",
+  "live-region"
+ ],
+ "url": "https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/",
+ "try": {
+  "off": "pictures/focus-management-off.svg",
+  "on": "pictures/focus-management-on.svg",
+  "see": "The screen changes. Off, the outline is left behind. On, it lands on the new title."
+ },
+ "colour": "#a793f5"
+}

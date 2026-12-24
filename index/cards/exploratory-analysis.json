@@ -1,0 +1,71 @@
+{
+ "id": "exploratory-analysis",
+ "topic": "data-science-tools",
+ "name": "First look at the data",
+ "aka": [
+  "Exploratory data analysis"
+ ],
+ "when": "now",
+ "say": "I got a data file. Where do I start?",
+ "what": "Look before you conclude: size, column types, gaps, ranges, odd values and how columns relate, mostly with quick charts. It gives you questions, not proof. A pattern you found by hunting needs fresh data to confirm.",
+ "tell": "Keep the raw file untouched. Before any model, report row and column counts, what one row is, each column’s type and share of missing values, minimum and maximum, duplicates and a histogram per number column. List surprises and ask about them. Label findings as hunches, not results.",
+ "words": "eda messy spreadsheet explore new dataset summary statistics profiling understand describe",
+ "image": "pictures/exploratory-analysis.svg",
+ "links": [
+  "data-cleaning",
+  "data-dictionary",
+  "anscombe-quartet"
+ ],
+ "ready": [
+  {
+   "name": "skrub",
+   "by": "skrub team",
+   "url": "https://skrub-data.org/stable/reference/generated/skrub.TableReport.html",
+   "code": "https://github.com/skrub-data/skrub",
+   "licence": "BSD-3-Clause",
+   "note": "Python. TableReport summarises each column."
+  }
+ ],
+ "url": "https://en.wikipedia.org/wiki/Exploratory_data_analysis",
+ "next": [
+  {
+   "ask": "Where will you explore?",
+   "of": [
+    "jupyter-notebook",
+    "marimo"
+   ]
+  },
+  {
+   "ask": "What will you check?",
+   "of": [
+    "unit-of-analysis",
+    "column-types",
+    "missing-data",
+    "deduplication",
+    "outlier",
+    "histogram",
+    "correlation-matrix"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "p-hacking",
+    "data-leakage",
+    "simpsons-paradox"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What fools people?",
+   "of": [
+    "anscombe-quartet",
+    "multicollinearity",
+    "unit-of-analysis"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

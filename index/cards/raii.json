@@ -1,0 +1,23 @@
+{
+ "id": "raii",
+ "topic": "rust-go-more",
+ "name": "RAII",
+ "when": "now",
+ "say": "Tidy up automatically when I’m done",
+ "what": "A C++ and Rust habit: tie a file, lock or memory to an object, and release it when the object goes out of scope, even on errors. Forgetting is hard, though cycles or a killed process can still skip it.",
+ "tell": "Never pair manual open and close. C++: use smart pointers, lock_guard and file stream objects. Rust: implement Drop for your own resources. Releasing must not throw.",
+ "words": "destructor drop lock_guard unique_ptr resource acquisition is initialization cleanup",
+ "links": [
+  "defer-go",
+  "context-manager",
+  "memory-leak"
+ ],
+ "url": "https://en.cppreference.com/cpp/language/raii",
+ "image": "pictures/raii.svg",
+ "try": {
+  "off": "pictures/raii-off.svg",
+  "on": "pictures/raii-on.svg",
+  "see": "The person walks away. Off, the tap runs on. On, it shuts itself."
+ },
+ "colour": "#74a9f7"
+}

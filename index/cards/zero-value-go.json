@@ -1,0 +1,18 @@
+{
+ "id": "zero-value-go",
+ "topic": "rust-go-more",
+ "name": "Zero value",
+ "when": "now",
+ "say": "What’s in it before I set it?",
+ "what": "Go fills every new variable with a default: 0, false, empty text or nil. No garbage, but “not filled in” looks the same as a real 0, and writing to a nil map panics.",
+ "tell": "Design structs so the zero value is usable. Make maps with make before writing. Where “missing” differs from 0 or false, use a pointer or a second ok value.",
+ "words": "default initial uninitialized empty nil map comma ok blank values",
+ "links": [
+  "variable",
+  "nil-pointer",
+  "go-lang"
+ ],
+ "url": "https://go.dev/ref/spec#The_zero_value",
+ "image": "pictures/zero-value-go.svg",
+ "colour": "#74a9f7"
+}

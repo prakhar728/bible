@@ -1,0 +1,34 @@
+{
+ "id": "column-types",
+ "topic": "data-science-tools",
+ "name": "Column types",
+ "when": "now",
+ "say": "It thinks 100 comes before 9",
+ "what": "Every column has a type: number, text, date, true or false. One stray symbol or comma can make numbers load as text, so they sort letter by letter and can’t be added up properly.",
+ "tell": "Set types explicitly when loading and check them after. Keep IDs and postcodes as text. Convert with a strict parser (pandas to_numeric, to_datetime), say which date order and decimal mark the file uses, and count the values that fail.",
+ "words": "dtype numbers stored as text wrong order parse dates convert leading zeros",
+ "image": "pictures/column-types.svg",
+ "try": {
+  "off": "pictures/column-types-off.svg",
+  "on": "pictures/column-types-on.svg",
+  "see": "The same three values, sorted. Off, they are text. On, they are numbers."
+ },
+ "links": [
+  "data-cleaning",
+  "dataframe",
+  "csv-quoting"
+ ],
+ "ready": [
+  {
+   "name": "pandas",
+   "by": "pandas team",
+   "url": "https://pandas.pydata.org/docs/user_guide/basics.html#dtypes",
+   "code": "https://github.com/pandas-dev/pandas",
+   "licence": "BSD-3-Clause",
+   "note": "Python. dtypes, astype, to_numeric."
+  }
+ ],
+ "pick": "Check this first: wrong types spoil everything after.",
+ "url": "https://pandas.pydata.org/docs/user_guide/basics.html#dtypes",
+ "colour": "#56c7c0"
+}

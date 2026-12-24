@@ -1,0 +1,18 @@
+{
+ "id": "go-interface",
+ "topic": "rust-go-more",
+ "name": "Go interface",
+ "when": "now",
+ "say": "Accept anything that has these methods",
+ "what": "A list of method names. Any Go type that has them fits automatically, with no “implements” line. One trap: an interface holding a nil pointer is not itself equal to nil.",
+ "tell": "Keep interfaces small, often one method, and declare them where they are used rather than beside the type. Accept interfaces, return concrete types. Don’t return a nil pointer as an error.",
+ "words": "implements duck typing method set any accept",
+ "links": [
+  "generics",
+  "trait-rust",
+  "nil-pointer"
+ ],
+ "url": "https://go.dev/doc/effective_go#interfaces",
+ "image": "pictures/go-interface.svg",
+ "colour": "#74a9f7"
+}

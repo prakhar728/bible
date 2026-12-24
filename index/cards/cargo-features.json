@@ -1,0 +1,18 @@
+{
+ "id": "cargo-features",
+ "topic": "rust-go-more",
+ "name": "Cargo features",
+ "when": "later",
+ "say": "Only include the parts I actually use",
+ "what": "Named switches in a Rust library that turn optional code and dependencies on. If two libraries ask for different features of the same one, you get both, so a feature should only ever add.",
+ "tell": "List only the features you need in Cargo.toml, and consider default-features = false for small or embedded builds. In your own library make features additive: switching one on must not remove anything.",
+ "words": "optional flags default-features compile time switch Cargo.toml feature unification smaller build",
+ "links": [
+  "crate",
+  "cargo",
+  "dependency"
+ ],
+ "url": "https://doc.rust-lang.org/cargo/reference/features.html",
+ "image": "pictures/cargo-features.svg",
+ "colour": "#74a9f7"
+}

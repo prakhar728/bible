@@ -1,0 +1,19 @@
+{
+ "id": "go-slice-trap",
+ "topic": "rust-go-more",
+ "name": "Slice aliasing",
+ "when": "now",
+ "say": "I changed one list and the other changed",
+ "what": "A Go slice is a window onto an array, not a copy. Two slices can share it, so writing through one shows in the other. append may or may not move to a new array, which makes it look random.",
+ "tell": "Copy when you need independence: slices.Clone or copy. Don’t keep a small slice of a huge array for long, since it holds the whole thing. Always use the value append returns.",
+ "words": "slice append shared underlying capacity copy surprise gotcha mutate overwritten",
+ "links": [
+  "array",
+  "memory-leak",
+  "go-lang"
+ ],
+ "url": "https://go.dev/blog/slices-intro",
+ "image": "pictures/go-slice-trap.svg",
+ "pick": "When a small slice keeps a huge array in memory.",
+ "colour": "#74a9f7"
+}

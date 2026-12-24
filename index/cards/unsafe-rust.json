@@ -1,0 +1,28 @@
+{
+ "id": "unsafe-rust",
+ "topic": "rust-go-more",
+ "name": "unsafe",
+ "when": "later",
+ "say": "Switch the safety checks off just here",
+ "what": "A marked block where Rust lets you do a few extra things, such as follow raw pointers or call C. The borrow checker still runs. You now promise the compiler the rest is correct, and a wrong promise can break anything.",
+ "tell": "Avoid unsafe unless there is no safe way. Keep blocks tiny, write a SAFETY comment saying why each is sound, wrap them in a safe function and run the tests under Miri (needs nightly Rust, as does cargo-fuzz).",
+ "words": "raw pointer SAFETY comment unsound low level superpowers skip checks",
+ "links": [
+  "ffi",
+  "undefined-behaviour",
+  "memory-safety"
+ ],
+ "url": "https://doc.rust-lang.org/book/ch20-01-unsafe-rust.html",
+ "image": "pictures/unsafe-rust.svg",
+ "next": [
+  {
+   "ask": "How will you check it?",
+   "of": [
+    "miri",
+    "cargo-fuzz"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "vectorization",
+ "topic": "data-science-tools",
+ "name": "Vectorization",
+ "aka": [
+  "Vectorisation"
+ ],
+ "when": "later",
+ "say": "My loop over the rows takes forever",
+ "what": "Do one operation on a whole column at once instead of looping row by row in Python. The library runs the loop in fast compiled code. Logic where each row depends on the last can be harder to write this way.",
+ "tell": "Replace row loops with column operations, built-in methods and boolean masks. In pandas avoid iterrows and, where a built-in exists, apply. Time it before and after, and check the results match on a small sample.",
+ "words": "vectorized speed up slow for-loop iterrows apply whole column operation",
+ "image": "pictures/vectorization.svg",
+ "try": {
+  "off": "pictures/vectorization-off.svg",
+  "on": "pictures/vectorization-on.svg",
+  "see": "Eight numbers to double. Off, one at a time. On, the whole column at once."
+ },
+ "links": [
+  "dataframe",
+  "polars",
+  "numpy"
+ ],
+ "ready": [
+  {
+   "name": "NumPy",
+   "by": "NumPy developers",
+   "url": "https://numpy.org/doc/stable/user/whatisnumpy.html",
+   "code": "https://github.com/numpy/numpy",
+   "licence": "BSD-3-Clause",
+   "note": "Python arrays. Some parts other licences."
+  },
+  {
+   "name": "pandas",
+   "by": "pandas team",
+   "url": "https://pandas.pydata.org",
+   "code": "https://github.com/pandas-dev/pandas",
+   "licence": "BSD-3-Clause",
+   "note": "Column maths on dataframes."
+  }
+ ],
+ "url": "https://numpy.org/doc/stable/user/whatisnumpy.html",
+ "colour": "#56c7c0"
+}

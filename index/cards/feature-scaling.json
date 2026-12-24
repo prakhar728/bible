@@ -1,0 +1,33 @@
+{
+ "id": "feature-scaling",
+ "topic": "data-science-tools",
+ "name": "Feature scaling",
+ "when": "either",
+ "say": "The big numbers are drowning the small ones",
+ "what": "Puts number columns on a similar scale, so salary doesn’t outweigh age just because its numbers are bigger. Methods that measure distance need it; tree-based ones mostly don’t. Extreme values can squash everything else.",
+ "tell": "Scale number inputs for distance-based or gradient-trained methods. Fit the scaler on the training data only and reuse it on test and live data. With many extreme values, use a median-based scaler (scikit-learn RobustScaler).",
+ "words": "normalise standardise standardize min-max z-score scaler same range units preprocessing",
+ "image": "pictures/feature-scaling.svg",
+ "try": {
+  "off": "pictures/feature-scaling-off.svg",
+  "on": "pictures/feature-scaling-on.svg",
+  "see": "Age and pay for three people. Off, age barely shows. On, both can be compared."
+ },
+ "links": [
+  "data-leakage",
+  "k-means",
+  "pca"
+ ],
+ "ready": [
+  {
+   "name": "scikit-learn",
+   "by": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+   "code": "https://github.com/scikit-learn/scikit-learn",
+   "licence": "BSD-3-Clause",
+   "note": "Python. StandardScaler, RobustScaler."
+  }
+ ],
+ "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+ "colour": "#56c7c0"
+}

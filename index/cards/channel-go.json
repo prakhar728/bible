@@ -1,0 +1,19 @@
+{
+ "id": "channel-go",
+ "topic": "rust-go-more",
+ "name": "Go channel",
+ "when": "now",
+ "say": "Pass things safely between running tasks",
+ "what": "A typed pipe in Go: one goroutine sends, another receives. With no buffer, both wait until they meet. Sending on a closed channel panics, and a nil channel blocks for ever.",
+ "tell": "Use a channel to hand data or signals between goroutines. Let only the sender close it, once. Start unbuffered and add a buffer only with a reason. A plain counter or map is simpler with a mutex.",
+ "words": "chan send receive arrow buffered unbuffered close communicate between",
+ "links": [
+  "goroutine",
+  "go-select",
+  "goroutine-leak"
+ ],
+ "url": "https://go.dev/ref/spec#Channel_types",
+ "image": "pictures/channel-go.svg",
+ "pick": "Pick this to pass data or a done signal between tasks.",
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "big-csv",
+ "topic": "data-science-tools",
+ "name": "CSV too big to open",
+ "when": "either",
+ "say": "My CSV is too big to even open",
+ "what": "An Excel sheet stops at 1,048,576 rows, and loading a huge file can use up your memory. You can read it in pieces, pick only the columns you need, or let a query tool work through it on disk.",
+ "tell": "Don’t load the whole file. Query it with DuckDB or a lazy Polars scan, or in pandas pass usecols and chunksize. If you will read it again, convert it once to Parquet. Never open and re-save the original in a spreadsheet.",
+ "words": "huge file out of memory excel row limit million rows crashes large dataset chunks",
+ "image": "pictures/big-csv.svg",
+ "links": [
+  "parquet",
+  "csv-quoting"
+ ],
+ "ready": [
+  {
+   "name": "DuckDB",
+   "by": "DuckDB Foundation",
+   "url": "https://duckdb.org",
+   "code": "https://github.com/duckdb/duckdb",
+   "licence": "MIT",
+   "note": "SQL straight on the file, no server."
+  },
+  {
+   "name": "Polars",
+   "by": "Polars team",
+   "url": "https://docs.pola.rs/",
+   "code": "https://github.com/pola-rs/polars",
+   "licence": "MIT",
+   "note": "scan_csv reads only what it needs."
+  }
+ ],
+ "url": "https://pandas.pydata.org/docs/user_guide/scale.html",
+ "next": [
+  {
+   "ask": "How will you get through it?",
+   "of": [
+    "duckdb",
+    "polars",
+    "dask"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

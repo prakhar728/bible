@@ -1,0 +1,27 @@
+{
+ "id": "laravel-horizon",
+ "topic": "server-frameworks",
+ "name": "Laravel Horizon",
+ "when": "later",
+ "say": "Show me what my queue is doing",
+ "what": "A dashboard and settings file for Laravel queues: how many jobs run, how long they take and which failed. It works only with Redis queues, and not with Redis Cluster.",
+ "tell": "Install Horizon on Laravel 13 with the queue connection set to redis, run `php artisan horizon` under a process monitor, restart it on deploy, and limit who can open /horizon in production.",
+ "words": "dashboard monitor failed jobs throughput workers supervisor",
+ "image": "pictures/laravel-horizon.svg",
+ "url": "https://laravel.com/php/docs/13.x/horizon",
+ "links": [
+  "laravel-queue",
+  "redis"
+ ],
+ "ready": [
+  {
+   "name": "Horizon",
+   "by": "Laravel",
+   "url": "https://laravel.com/php/docs/13.x/horizon",
+   "code": "https://github.com/laravel/horizon",
+   "licence": "MIT",
+   "note": "Laravel. Redis queues only."
+  }
+ ],
+ "colour": "#f5a25d"
+}

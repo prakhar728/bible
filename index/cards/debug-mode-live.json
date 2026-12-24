@@ -1,0 +1,40 @@
+{
+ "id": "debug-mode-live",
+ "topic": "server-frameworks",
+ "name": "Debug mode left on",
+ "when": "now",
+ "say": "Strangers can see my code in the error",
+ "what": "The developer setting that shows full error details, left on in a live site. Visitors may see source code, file paths, settings and sometimes secrets. It is one line, and easy to forget.",
+ "tell": "Turn debug off in production and make off the default: Django DEBUG=False with ALLOWED_HOSTS set, Laravel APP_DEBUG=false, Rails config.consider_all_requests_local false. Send error details to logs or an error tracker instead, and change any secret that was shown.",
+ "words": "debug true production app_debug settings shown visitors leaking details",
+ "image": "pictures/debug-mode-live.svg",
+ "url": "https://docs.djangoproject.com/en/6.1/howto/deployment/checklist/",
+ "links": [
+  "verbose-errors",
+  "exposed-secrets"
+ ],
+ "try": {
+  "off": "pictures/debug-mode-live-off.svg",
+  "on": "pictures/debug-mode-live-on.svg",
+  "see": "On, a stranger reads your code and keys on the error page."
+ },
+ "next": [
+  {
+   "ask": "What helps you keep it off?",
+   "of": [
+    "environment-variables",
+    "error-tracking",
+    "security-check"
+   ]
+  },
+  {
+   "ask": "What happens on each visit?",
+   "of": [
+    "request-lifecycle",
+    "template-engine"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

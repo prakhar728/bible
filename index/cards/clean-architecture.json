@@ -1,0 +1,19 @@
+{
+ "id": "clean-architecture",
+ "topic": "system-design",
+ "name": "Clean architecture",
+ "when": "either",
+ "say": "Keep business rules free of frameworks",
+ "what": "Rings of code where dependencies point only inwards: rules in the centre know nothing about web, database or tools. Easy to test and to swap parts. In a small app the extra layers mostly add files.",
+ "tell": "Put entities and use cases in the middle, with no imports from the framework or database. Outer code calls in; where the inside needs something outside, it declares an interface. Don’t add layers that only pass data along.",
+ "words": "onion rings layers inward rule uncle bob use cases domain independent",
+ "image": "pictures/clean-architecture.svg",
+ "url": "https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html",
+ "pick": "Pick this for long-lived apps with many rules.",
+ "links": [
+  "hexagonal-architecture",
+  "layered-architecture",
+  "architecture-test"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "context-go",
+ "topic": "rust-go-more",
+ "name": "Go context",
+ "when": "now",
+ "say": "If the user gives up, stop the work",
+ "what": "A Go value passed down a chain of calls that carries a stop signal and a deadline. Cancel the parent and every child hears it. It only works if the code listens: nothing is killed by force.",
+ "tell": "Take ctx context.Context as the first argument and pass it to every database and network call. Set timeouts with context.WithTimeout and always defer cancel(). Don’t store it in a struct.",
+ "words": "ctx cancel deadline timeout request scoped WithCancel Done abort",
+ "links": [
+  "go-select",
+  "goroutine-leak",
+  "request-timeout"
+ ],
+ "url": "https://pkg.go.dev/context",
+ "image": "pictures/context-go.svg",
+ "pick": "The usual way to tell work to stop or give up in time.",
+ "try": {
+  "off": "pictures/context-go-off.svg",
+  "on": "pictures/context-go-on.svg",
+  "see": "The request is cancelled. Off, every worker keeps going. On, they all stop."
+ },
+ "colour": "#74a9f7"
+}

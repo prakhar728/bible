@@ -1,0 +1,22 @@
+{
+ "id": "vertical-slice",
+ "topic": "system-design",
+ "name": "Vertical slice",
+ "when": "either",
+ "say": "Keep one feature’s code all together",
+ "what": "Code is grouped by feature, such as “place order”, from screen to database, instead of by layer. A change stays in one folder. Slices may repeat each other, and someone must spot when to share.",
+ "tell": "Give each request or feature its own folder with its input, rules, data access and tests. Keep slices independent, let simple ones be simple, and move code to a shared place only once real duplication hurts.",
+ "words": "feature folders by feature not layer group code use case slices organise",
+ "image": "pictures/vertical-slice.svg",
+ "url": "https://www.jimmybogard.com/vertical-slice-architecture/",
+ "aka": [
+  "Vertical slice architecture"
+ ],
+ "pick": "Pick this when most changes add or alter one feature.",
+ "links": [
+  "layered-architecture",
+  "walking-skeleton",
+  "cqrs"
+ ],
+ "colour": "#a793f5"
+}

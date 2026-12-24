@@ -1,0 +1,17 @@
+{
+ "id": "django-tasks",
+ "topic": "server-frameworks",
+ "name": "Django Tasks",
+ "when": "later",
+ "say": "Send the email without making people wait",
+ "what": "Django’s built-in way (6.0 on) to queue a function for later. It only queues: something else must run it. Out of the box it runs the task at once, so people still wait. Both built-in backends are for development and tests.",
+ "tell": "On Django 6.0 or newer, write tasks with @task and call .enqueue(). Choose a real backend and worker for production from Django’s Community Ecosystem page, such as django-tasks-db (queue in your database) or django-tasks-rq (Redis); do not ship ImmediateBackend or DummyBackend. Pass ids, not model objects.",
+ "words": "enqueue worker task later async offload send afterwards",
+ "image": "pictures/django-tasks.svg",
+ "url": "https://docs.djangoproject.com/en/6.1/topics/tasks/",
+ "links": [
+  "job-queue",
+  "celery"
+ ],
+ "colour": "#f5a25d"
+}

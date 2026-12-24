@@ -1,0 +1,27 @@
+{
+ "id": "unit-of-analysis",
+ "topic": "data-science-tools",
+ "name": "What is one row",
+ "aka": [
+  "Unit of analysis"
+ ],
+ "when": "now",
+ "say": "Am I counting orders or customers?",
+ "what": "The thing your question is about: a person, an order, a visit, a day. If one row means something else, counts and averages answer a different question, and repeat customers get counted many times.",
+ "tell": "Write down in one sentence what a single row represents and which column makes it unique, and test that it is unique. Before averaging or testing, combine rows to the level of the question, and recheck after every join.",
+ "words": "grain granularity one row per what observation double counting duplicate customers",
+ "image": "pictures/unit-of-analysis.svg",
+ "try": {
+  "off": "pictures/unit-of-analysis-off.svg",
+  "on": "pictures/unit-of-analysis-on.svg",
+  "see": "Five orders from two people. Off, it counts 5 customers. On, one row each gives 2."
+ },
+ "links": [
+  "tidy-data",
+  "pandas-groupby",
+  "data-dictionary"
+ ],
+ "pick": "Check this before counting or averaging anything.",
+ "url": "https://en.wikipedia.org/wiki/Unit_of_analysis",
+ "colour": "#56c7c0"
+}

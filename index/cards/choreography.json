@@ -1,0 +1,31 @@
+{
+ "id": "choreography",
+ "topic": "system-design",
+ "name": "Choreography",
+ "when": "either",
+ "say": "Each service knows what to do next",
+ "what": "No one is in charge: each service reacts to the last one’s event and publishes its own. Fine for a few steps. With many, nobody can see the whole flow, and loops can creep in.",
+ "tell": "Have each service subscribe to the events it cares about and publish when it is done. Give every flow one ID that travels with each event, make handlers safe to repeat, and write down the chain. Switch to a coordinator if it grows.",
+ "words": "services listen no central controller chain of events decentralised workflow",
+ "image": "pictures/choreography.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/choreography",
+ "pick": "Pick this for short flows of a few steps with no central logic.",
+ "links": [
+  "orchestration",
+  "saga",
+  "distributed-tracing"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "What carries the events?",
+   "of": [
+    "message-broker",
+    "rabbitmq",
+    "kafka",
+    "google-pubsub",
+    "eventbridge"
+   ]
+  }
+ ]
+}

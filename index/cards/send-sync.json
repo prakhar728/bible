@@ -1,0 +1,18 @@
+{
+ "id": "send-sync",
+ "topic": "rust-go-more",
+ "name": "Send and Sync",
+ "when": "later",
+ "say": "Why can’t I pass this to another thread?",
+ "what": "Two Rust marks on types. Send means the value may move to another thread; Sync means threads may share references to it. The compiler adds them itself and refuses code that would be unsafe.",
+ "tell": "If a type is not Send, find the field that isn’t, often an Rc or a RefCell borrow held across an await, and swap it for Arc or Mutex or end the borrow sooner. Don’t write unsafe impl to force it.",
+ "words": "marker cannot be sent between threads safely future is not Send",
+ "links": [
+  "smart-pointer-rust",
+  "data-race",
+  "async-await"
+ ],
+ "url": "https://doc.rust-lang.org/book/ch16-04-extensible-concurrency-sync-and-send.html",
+ "image": "pictures/send-sync.svg",
+ "colour": "#74a9f7"
+}

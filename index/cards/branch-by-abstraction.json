@@ -1,0 +1,18 @@
+{
+ "id": "branch-by-abstraction",
+ "topic": "system-design",
+ "name": "Branch by abstraction",
+ "when": "later",
+ "say": "Swap a big part without a long branch",
+ "what": "Put a thin layer in front of the part you’re replacing, build the new one behind it while still releasing, then switch and delete the old. Extra work now; pointless if the change fits in a day.",
+ "tell": "Add an interface around the old component and move all callers to it. Build the new implementation behind the same interface, switch callers gradually, then delete the old code and, if it no longer helps, the layer.",
+ "words": "replace library big refactor without long running side line swap implementation",
+ "image": "pictures/branch-by-abstraction.svg",
+ "url": "https://martinfowler.com/bliki/BranchByAbstraction.html",
+ "links": [
+  "strangler-fig",
+  "feature-flag",
+  "trunk-based"
+ ],
+ "colour": "#a793f5"
+}

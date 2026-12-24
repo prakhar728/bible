@@ -1,0 +1,23 @@
+{
+ "id": "fastapi-lifespan",
+ "topic": "server-frameworks",
+ "name": "FastAPI lifespan",
+ "when": "later",
+ "say": "Open it once when the app starts",
+ "what": "Code that runs when the app starts and when it stops, for things worth sharing such as a connection pool or a loaded model. Each worker process has its own copy.",
+ "tell": "On FastAPI 0.166 or newer, create shared clients in a dependency used with Depends(fn, scope=\"lifespan\"), cleaning up after yield. On older versions use the lifespan context manager, not the on_event startup and shutdown handlers.",
+ "words": "startup shutdown on_event load model once app start warm up",
+ "image": "pictures/fastapi-lifespan.svg",
+ "url": "https://fastapi.tiangolo.com/advanced/lifespan/",
+ "links": [
+  "fastapi-dependency",
+  "connection-pool",
+  "graceful-shutdown"
+ ],
+ "try": {
+  "off": "pictures/fastapi-lifespan-off.svg",
+  "on": "pictures/fastapi-lifespan-on.svg",
+  "see": "On, every request rides one open line instead of building its own."
+ },
+ "colour": "#f5a25d"
+}

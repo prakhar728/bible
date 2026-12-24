@@ -1,0 +1,19 @@
+{
+ "id": "warm-standby",
+ "topic": "system-design",
+ "name": "Warm standby",
+ "when": "later",
+ "say": "A small spare that can grow in a hurry",
+ "what": "A smaller but working copy of your system runs elsewhere with fresh data. In a disaster you scale it up and send traffic over. Cheaper than a full spare, slower to take over.",
+ "tell": "Keep a scaled-down, working copy in another data centre or region, with data replicated to it. Script the scale-up and traffic switch, and test it on a schedule. Keep backups too: replication copies mistakes and corruption.",
+ "words": "smaller copy second site scale up data centre outage dr plan",
+ "image": "pictures/warm-standby.svg",
+ "url": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html",
+ "pick": "Pick this when minutes of downtime are fine but a day is not.",
+ "links": [
+  "hot-standby",
+  "disaster-recovery",
+  "active-active"
+ ],
+ "colour": "#a793f5"
+}

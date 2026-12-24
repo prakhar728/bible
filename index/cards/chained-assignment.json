@@ -1,0 +1,34 @@
+{
+ "id": "chained-assignment",
+ "topic": "data-science-tools",
+ "name": "Chained assignment",
+ "aka": [
+  "Chained indexing"
+ ],
+ "when": "later",
+ "say": "I changed the value and nothing happened",
+ "what": "Picking part of a table and then writing into that pick can change a temporary copy, not your table. In pandas 3 this never updates the original, so old examples can silently do nothing.",
+ "tell": "pandas: select and assign in one step, df.loc[rows, \"col\"] = value, never df[\"col\"][rows] = value. To work on a subset separately, treat it as its own table. Code written for older pandas needs checking before an upgrade to 3.",
+ "words": "settingwithcopywarning copy on write update not saved loc view original unchanged upgrade",
+ "image": "pictures/chained-assignment.svg",
+ "try": {
+  "off": "pictures/chained-assignment-off.svg",
+  "on": "pictures/chained-assignment-on.svg",
+  "see": "One cell to change. Off, a copy gets it. On, your table does."
+ },
+ "links": [
+  "dataframe"
+ ],
+ "ready": [
+  {
+   "name": "pandas",
+   "by": "pandas team",
+   "url": "https://pandas.pydata.org/docs/user_guide/migration.html",
+   "code": "https://github.com/pandas-dev/pandas",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Use loc to write."
+  }
+ ],
+ "url": "https://pandas.pydata.org/docs/user_guide/migration.html",
+ "colour": "#56c7c0"
+}

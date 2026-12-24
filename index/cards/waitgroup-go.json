@@ -1,0 +1,24 @@
+{
+ "id": "waitgroup-go",
+ "topic": "rust-go-more",
+ "name": "WaitGroup",
+ "when": "now",
+ "say": "Don’t carry on until they’ve all finished",
+ "what": "A Go counter for waiting on a group of goroutines: the count goes up as they start and down as they end, and Wait blocks until it reaches zero. It doesn’t collect errors or cancel anyone.",
+ "tell": "Use sync.WaitGroup: wg.Go(f) on Go 1.25 or newer, otherwise Add before starting and defer Done inside. If tasks can fail or must be limited, use errgroup from golang.org/x/sync instead.",
+ "words": "sync Wait Done Add wait for all goroutines errgroup fan out",
+ "links": [
+  "goroutine",
+  "channel-go",
+  "context-go"
+ ],
+ "url": "https://pkg.go.dev/sync#WaitGroup",
+ "image": "pictures/waitgroup-go.svg",
+ "pick": "Pick this when you only need to wait for all of them.",
+ "try": {
+  "off": "pictures/waitgroup-go-off.svg",
+  "on": "pictures/waitgroup-go-on.svg",
+  "see": "Off, the bus leaves with workers still out. On, it waits until the count is zero."
+ },
+ "colour": "#74a9f7"
+}

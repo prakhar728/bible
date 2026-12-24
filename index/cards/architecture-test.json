@@ -1,0 +1,36 @@
+{
+ "id": "architecture-test",
+ "topic": "system-design",
+ "name": "Architecture test",
+ "when": "later",
+ "say": "Fail the build if someone crosses a wall",
+ "what": "An automated check on who may import whom, such as “screens never touch the database”. It stops borders eroding quietly. It checks dependencies, not whether the design is any good.",
+ "tell": "Write a few rules that match your real borders (no cycles, no imports of another module’s internals), run them in CI and fail on new breaks. Java: ArchUnit. JavaScript and TypeScript: dependency-cruiser.",
+ "words": "fitness rules enforce boundaries import rules lint imports circular imports layers",
+ "image": "pictures/architecture-test.svg",
+ "url": "https://www.archunit.org/",
+ "links": [
+  "modular-monolith",
+  "coupling-cohesion",
+  "ci-pipeline"
+ ],
+ "ready": [
+  {
+   "name": "dependency-cruiser",
+   "by": "Sander Verweij",
+   "url": "https://github.com/sverweij/dependency-cruiser",
+   "code": "https://github.com/sverweij/dependency-cruiser",
+   "licence": "MIT",
+   "note": "JavaScript and TypeScript import rules."
+  },
+  {
+   "name": "ArchUnit",
+   "by": "TNG Technology Consulting",
+   "url": "https://www.archunit.org/",
+   "code": "https://github.com/TNG/ArchUnit",
+   "licence": "Apache-2.0",
+   "note": "Java rules written as unit tests."
+  }
+ ],
+ "colour": "#a793f5"
+}

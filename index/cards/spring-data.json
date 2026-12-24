@@ -1,0 +1,27 @@
+{
+ "id": "spring-data",
+ "topic": "server-frameworks",
+ "name": "Spring Data",
+ "when": "now",
+ "say": "Find users by name without writing SQL",
+ "what": "You write an interface such as UserRepository and Spring writes the code: save, find, delete, and queries read from method names like findByLastName. It is easy to make a slow query without seeing it.",
+ "tell": "On Spring Boot 4.2, pick the Spring Data module for your store, extend a repository interface, use @Query when a method name gets long, page large results, and log the SQL while developing.",
+ "words": "jpa crud findby derived query methods",
+ "image": "pictures/spring-data.svg",
+ "url": "https://spring.io/projects/spring-data/",
+ "links": [
+  "hibernate",
+  "n-plus-1-query"
+ ],
+ "next": [
+  {
+   "ask": "Which database?",
+   "of": [
+    "postgresql",
+    "mysql",
+    "mongodb"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

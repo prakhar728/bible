@@ -1,0 +1,19 @@
+{
+ "id": "miri",
+ "topic": "rust-go-more",
+ "name": "Miri",
+ "when": "later",
+ "say": "Catch the mistakes hiding in unsafe code",
+ "what": "A Rust tool that runs your program or tests step by step and reports broken rules, such as reading freed memory. It is slow, only sees the paths that run, and can’t run most outside C code.",
+ "tell": "Install Miri on the nightly toolchain and run cargo miri test in CI for any crate containing unsafe. Write tests that reach each unsafe block. A clean run is not a proof.",
+ "words": "interpreter undefined behavior checker nightly use after free detector",
+ "links": [
+  "unsafe-rust",
+  "undefined-behaviour",
+  "address-sanitizer"
+ ],
+ "url": "https://github.com/rust-lang/miri",
+ "image": "pictures/miri.svg",
+ "pick": "For checking unsafe Rust on the paths your tests reach.",
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "multicollinearity",
+ "topic": "data-science-tools",
+ "name": "Multicollinearity",
+ "aka": [
+  "Collinearity"
+ ],
+ "when": "later",
+ "say": "Two inputs are telling me the same thing",
+ "what": "When inputs rise and fall almost together, a model can’t tell which one deserves the credit. Their effects swing wildly or look unimportant, even though predictions may stay fine.",
+ "tell": "Check correlations and variance inflation factors among inputs. If you need to explain effects, combine or drop redundant inputs using knowledge of the subject, or collect more varied data. If you only predict, it may not matter.",
+ "words": "collinearity correlated predictors vif unstable coefficients redundant variables regression",
+ "image": "pictures/multicollinearity.svg",
+ "links": [
+  "correlation-matrix",
+  "regression-model",
+  "pca"
+ ],
+ "ready": [
+  {
+   "name": "statsmodels",
+   "by": "statsmodels developers",
+   "url": "https://www.statsmodels.org/stable/index.html",
+   "code": "https://github.com/statsmodels/statsmodels",
+   "licence": "BSD-3-Clause",
+   "note": "variance_inflation_factor is built in."
+  }
+ ],
+ "pick": "Watch for this when you explain effects, not just predict.",
+ "url": "https://en.wikipedia.org/wiki/Multicollinearity",
+ "colour": "#56c7c0"
+}

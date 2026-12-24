@@ -1,0 +1,26 @@
+{
+ "id": "rails-active-job",
+ "topic": "server-frameworks",
+ "name": "Active Job",
+ "when": "now",
+ "say": "One way to do slow work in Rails",
+ "what": "Rails’s common front for background jobs: you write a job once and pick what runs it behind the scenes. A job can run more than once, so make repeating it harmless.",
+ "tell": "On Rails 8.1 (the newest), generate a job, call perform_later, pass records or ids rather than big objects, declare retry_on and discard_on, and make each job safe to run twice.",
+ "words": "perform_later adapter deliver_later async later worker enqueue",
+ "image": "pictures/rails-active-job.svg",
+ "url": "https://guides.rubyonrails.org/active_job_basics.html",
+ "links": [
+  "job-queue",
+  "idem"
+ ],
+ "next": [
+  {
+   "ask": "What should run the jobs?",
+   "of": [
+    "solid-queue",
+    "sidekiq"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

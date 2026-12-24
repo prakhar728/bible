@@ -1,0 +1,37 @@
+{
+ "id": "correlation-matrix",
+ "topic": "data-science-tools",
+ "name": "Correlation matrix",
+ "when": "either",
+ "say": "Which of my columns move together?",
+ "what": "A grid scoring every pair of number columns from -1 to 1. It is quick for spotting twins and leads. The usual score only measures straight-line links, so a strong curve can read as near zero.",
+ "tell": "Compute it on number columns only and draw it as a heatmap with a two-sided colour scale centred on zero. Use a rank method such as Spearman for curved but steady relations. Scatter-plot any pair you care about, and don’t read cause into it.",
+ "words": "corr pearson spearman relationships between variables grid pairs",
+ "image": "pictures/correlation-matrix.svg",
+ "links": [
+  "heatmap",
+  "correlation-vs-causation",
+  "multicollinearity"
+ ],
+ "ready": [
+  {
+   "name": "pandas",
+   "by": "pandas team",
+   "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.corr.html",
+   "code": "https://github.com/pandas-dev/pandas",
+   "licence": "BSD-3-Clause",
+   "note": "df.corr with three methods."
+  },
+  {
+   "name": "seaborn",
+   "by": "Michael Waskom",
+   "url": "https://seaborn.pydata.org",
+   "code": "https://github.com/mwaskom/seaborn",
+   "licence": "BSD-3-Clause",
+   "note": "Python. heatmap draws the grid."
+  }
+ ],
+ "pick": "Pick this to scan many number columns at once.",
+ "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.corr.html",
+ "colour": "#56c7c0"
+}

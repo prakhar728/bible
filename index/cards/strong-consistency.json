@@ -1,0 +1,24 @@
+{
+ "id": "strong-consistency",
+ "topic": "system-design",
+ "name": "Strong consistency",
+ "when": "either",
+ "say": "Everyone must see the new number at once",
+ "what": "Once a change is confirmed, every later read sees it, as if there were only one copy. It costs speed, and when servers lose touch some requests must fail. Many screens don’t need it.",
+ "tell": "Use it where a stale value does harm, such as balances, stock and unique usernames: read and write through the primary or a quorum, inside a transaction. Let feeds and counters lag. Check what your database really promises.",
+ "words": "linearizable linearizability up to date latest value no stale reads consistent immediately",
+ "image": "pictures/strong-consistency.svg",
+ "url": "https://jepsen.io/consistency/models/linearizable",
+ "try": {
+  "off": "pictures/strong-consistency-off.svg",
+  "on": "pictures/strong-consistency-on.svg",
+  "see": "Both read just after the price changes. On, the second reader never sees the old one."
+ },
+ "pick": "Pick this when an old value could cost money or break a rule.",
+ "links": [
+  "eventual-consistency",
+  "read-your-writes",
+  "cap-theorem"
+ ],
+ "colour": "#a793f5"
+}

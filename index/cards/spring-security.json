@@ -1,0 +1,28 @@
+{
+ "id": "spring-security",
+ "topic": "server-frameworks",
+ "name": "Spring Security",
+ "when": "now",
+ "say": "Lock down my Java app",
+ "what": "Spring’s own layer for login and permissions, as a chain of filters in front of your code, with protection against common attacks. Once added, every page asks for a login until you say otherwise.",
+ "tell": "On Spring Boot 4.2 with Spring Security 7.2 (the newest), add the starter, declare a SecurityFilterChain that lists public paths and requires login for the rest, keep CSRF protection on for browser sessions, and test both allowed and refused requests.",
+ "words": "auth login filter chain authorization oauth protect endpoints",
+ "image": "pictures/spring-security.svg",
+ "url": "https://docs.spring.io/spring-security/reference/servlet/getting-started.html",
+ "links": [
+  "spring-boot",
+  "roles-and-permissions"
+ ],
+ "next": [
+  {
+   "ask": "How will people sign in?",
+   "of": [
+    "session-cookie",
+    "social-login",
+    "jwt",
+    "passkey"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

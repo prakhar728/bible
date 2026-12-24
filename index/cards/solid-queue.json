@@ -1,0 +1,29 @@
+{
+ "id": "solid-queue",
+ "topic": "server-frameworks",
+ "name": "Solid Queue",
+ "when": "either",
+ "say": "Background jobs without adding Redis",
+ "what": "A job runner for Rails that keeps the waiting line in your SQL database: PostgreSQL, MySQL or SQLite. New Rails 8 apps come set up with it. It also handles delayed and repeating jobs.",
+ "tell": "On Rails 8.1, keep Solid Queue as the Active Job backend, run workers with `bin/jobs`, list repeating work in config/recurring.yml, and give failed jobs a place to be seen.",
+ "words": "rails 8 database jobs backend skip locked recurring worker",
+ "image": "pictures/solid-queue.svg",
+ "url": "https://github.com/rails/solid_queue",
+ "pick": "The default for new Rails apps: nothing extra to run.",
+ "links": [
+  "rails-active-job",
+  "mission-control-jobs",
+  "postgres-queue"
+ ],
+ "ready": [
+  {
+   "name": "Solid Queue",
+   "by": "Rails",
+   "url": "https://github.com/rails/solid_queue",
+   "code": "https://github.com/rails/solid_queue",
+   "licence": "MIT",
+   "note": "Rails. Uses your SQL database."
+  }
+ ],
+ "colour": "#f5a25d"
+}

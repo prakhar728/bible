@@ -1,0 +1,47 @@
+{
+ "id": "notebook-to-app",
+ "topic": "data-science-tools",
+ "name": "Notebook to app",
+ "when": "later",
+ "say": "Let my boss use my notebook, no code shown",
+ "what": "Runs a notebook as a web page with the code hidden and sliders or menus to change inputs. It usually needs a computer running Python, and whoever can open it can use whatever data and keys it holds.",
+ "tell": "If they only need to read it, send an HTML export without code (jupyter nbconvert --to html --no-input). For inputs they can change: Voilà runs a Jupyter notebook as it is, marimo needs marimo convert first, and Streamlit, Gradio, Shiny or Dash need an app script. Restart and run all first. Add a login before others can reach it, keep secrets out and keep the tool updated.",
+ "words": "share jupyter dashboard publish interactive report web app from ipynb hide code",
+ "image": "pictures/notebook-to-app.svg",
+ "links": [
+  "jupyter-notebook",
+  "env-file-leak"
+ ],
+ "ready": [
+  {
+   "name": "Voilà",
+   "by": "Voilà team",
+   "url": "https://voila.readthedocs.io/en/stable/",
+   "code": "https://github.com/voila-dashboards/voila",
+   "licence": "BSD-3-Clause",
+   "note": "Runs a Jupyter notebook as a page."
+  },
+  {
+   "name": "marimo",
+   "by": "marimo team",
+   "url": "https://docs.marimo.io/guides/apps/",
+   "code": "https://github.com/marimo-team/marimo",
+   "licence": "Apache-2.0",
+   "note": "Convert a Jupyter notebook to it first."
+  }
+ ],
+ "url": "https://voila.readthedocs.io/en/stable/",
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "streamlit",
+    "marimo",
+    "gradio",
+    "shiny",
+    "dash-plotly"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

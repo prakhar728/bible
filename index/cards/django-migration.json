@@ -1,0 +1,18 @@
+{
+ "id": "django-migration",
+ "topic": "server-frameworks",
+ "name": "Django migration",
+ "when": "now",
+ "say": "I changed my class. Now change the table",
+ "what": "A small file Django writes from your model changes, which then alters the real database in order. It is history you commit with the code. A change that is quick on a laptop can lock a big live table.",
+ "tell": "After editing models run `manage.py makemigrations`, read the generated file, commit it with the model change and run `manage.py migrate` when deploying. Never edit a migration already applied in production. Django 6.1: use `sqlmigrate` to see the SQL first.",
+ "words": "makemigrations migrate change table alter column history versions models.py",
+ "image": "pictures/django-migration.svg",
+ "url": "https://docs.djangoproject.com/en/6.1/topics/migrations/",
+ "links": [
+  "zero-downtime-migration",
+  "django-model",
+  "migration"
+ ],
+ "colour": "#f5a25d"
+}

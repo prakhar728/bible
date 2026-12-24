@@ -1,0 +1,27 @@
+{
+ "id": "distributed-monolith",
+ "topic": "system-design",
+ "name": "Distributed monolith",
+ "when": "later",
+ "say": "We split it up, now it all breaks together",
+ "what": "Services that are separate on paper but must still be changed and released together. You get the network’s delays and failures without the independence. Usually a sign the split was made in the wrong places.",
+ "tell": "Check whether one feature forces changes and ordered releases in several services, or a shared database ties them. If so, merge the services that always change together, or give each real ownership of its data and a stable interface.",
+ "words": "anti pattern tightly coupled deploy together chatty services shared database mistake",
+ "image": "pictures/distributed-monolith.svg",
+ "url": "https://www.gremlin.com/blog/is-your-microservice-a-distributed-monolith",
+ "links": [
+  "microservices",
+  "coupling-cohesion"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "How do you fix it?",
+   "of": [
+    "modular-monolith",
+    "bounded-context",
+    "database-per-service"
+   ]
+  }
+ ]
+}

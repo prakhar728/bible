@@ -1,0 +1,28 @@
+{
+ "id": "accessible-pdf",
+ "topic": "accessibility-deep",
+ "name": "Accessible PDF",
+ "when": "later",
+ "say": "My PDF is gibberish when read aloud",
+ "what": "A tagged PDF records its headings, reading order, picture descriptions and table headers. Without tags, or from a scan, a screen reader may read nothing or nonsense. A web page is often the better choice.",
+ "tell": "Publish as HTML where you can. For PDFs, use real heading styles and alt text in the source, export as tagged PDF, set the title and language, run OCR on scans, then check reading order by hand and with a PDF/UA validator.",
+ "words": "tagged pdf ua reading order scanned document tags acrobat export word",
+ "image": "pictures/accessible-pdf.svg",
+ "links": [
+  "searchable-pdf",
+  "alt-text",
+  "heading-levels"
+ ],
+ "url": "https://www.w3.org/WAI/WCAG22/Techniques/pdf/PDF3",
+ "ready": [
+  {
+   "name": "veraPDF",
+   "by": "veraPDF consortium",
+   "url": "https://verapdf.org/",
+   "code": "https://github.com/veraPDF/veraPDF-library",
+   "licence": "GPL-3.0",
+   "note": "Checks PDF/UA. GPL or MPL."
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "active-active",
+ "topic": "system-design",
+ "name": "Active-active",
+ "when": "later",
+ "say": "Run in two places, both taking traffic",
+ "what": "Two or more sites serve users at the same time, so losing one leaves the others working. The costliest setup, and if both accept writes to the same data they can clash. Most apps don’t need it.",
+ "tell": "Decide how writes work first: one home region per record, or accept clashes and merge them by a stated rule. Keep spare room in each site to carry the others’ load, and practise taking a site out.",
+ "words": "multi site both live two regions load shared no spare idle multi primary geo redundant",
+ "image": "pictures/active-active.svg",
+ "url": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html",
+ "aka": [
+  "Multi-site active/active"
+ ],
+ "pick": "Pick this when an outage of one region must barely show.",
+ "links": [
+  "multi-region",
+  "hot-standby",
+  "split-brain"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "What happens when writes clash?",
+   "of": [
+    "last-write-wins",
+    "crdt"
+   ]
+  }
+ ]
+}

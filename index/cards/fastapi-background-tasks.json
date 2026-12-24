@@ -1,0 +1,27 @@
+{
+ "id": "fastapi-background-tasks",
+ "topic": "server-frameworks",
+ "name": "FastAPI background task",
+ "when": "later",
+ "say": "Reply first, then do the slow bit",
+ "what": "BackgroundTasks runs a function after the response has been sent, in the same app process. Good for a small email. Nothing saves the list or retries it, so a restart or crash loses the work.",
+ "tell": "Use FastAPI BackgroundTasks only for short, losable work such as a notification. For heavy or must-not-lose work, send it to a task queue with its own workers.",
+ "words": "backgroundtasks after response fire and forget send email later",
+ "image": "pictures/fastapi-background-tasks.svg",
+ "url": "https://fastapi.tiangolo.com/tutorial/background-tasks/",
+ "links": [
+  "job-queue",
+  "fastapi-dependency"
+ ],
+ "next": [
+  {
+   "ask": "What if the work must not be lost?",
+   "of": [
+    "celery",
+    "temporal"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

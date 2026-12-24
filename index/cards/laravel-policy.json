@@ -1,0 +1,22 @@
+{
+ "id": "laravel-policy",
+ "topic": "server-frameworks",
+ "name": "Laravel policy",
+ "when": "now",
+ "say": "Only the owner can edit this",
+ "what": "A class that holds the rules for who may view, change or delete one kind of record. You ask it before acting. Writing the rule does nothing unless every route really asks.",
+ "tell": "On Laravel 13, create a policy per model (`make:policy --model=Post`), check it in the controller, route or form request with authorize or Gate, and test that another user gets a 403.",
+ "words": "authorization gate can edit 403 access rules who may",
+ "image": "pictures/laravel-policy.svg",
+ "url": "https://laravel.com/php/docs/13.x/authorization",
+ "links": [
+  "roles-and-permissions",
+  "form-request"
+ ],
+ "try": {
+  "off": "pictures/laravel-policy-off.svg",
+  "on": "pictures/laravel-policy-on.svg",
+  "see": "Blue tries to edit orange’s post. On, the rule stops it."
+ },
+ "colour": "#f5a25d"
+}

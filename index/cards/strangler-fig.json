@@ -1,0 +1,46 @@
+{
+ "id": "strangler-fig",
+ "topic": "system-design",
+ "name": "Strangler fig",
+ "when": "later",
+ "say": "Replace the old system bit by bit",
+ "what": "New code grows around the old system and takes over one feature at a time, until the old one can be switched off. Both must run meanwhile. A small app is often quicker to just rewrite.",
+ "tell": "Put a router or facade in front of the old system, move one small feature to the new code, send its traffic there, and check the results before the next. Keep a way back, and delete old code as you go.",
+ "words": "migrate legacy rewrite gradually replace old app incremental modernisation strangler pattern",
+ "image": "pictures/strangler-fig.svg",
+ "url": "https://martinfowler.com/bliki/StranglerFigApplication.html",
+ "aka": [
+  "Strangler fig application"
+ ],
+ "links": [
+  "anti-corruption-layer",
+  "branch-by-abstraction"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "What switches traffic over?",
+   "of": [
+    "gate",
+    "feature-flag",
+    "canary-release"
+   ]
+  },
+  {
+   "ask": "How do you check the new part?",
+   "of": [
+    "shadow-testing",
+    "contract-testing-api"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Keeping the old one out?",
+   "of": [
+    "anti-corruption-layer",
+    "branch-by-abstraction"
+   ],
+   "maybe": true
+  }
+ ]
+}

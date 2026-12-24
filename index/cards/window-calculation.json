@@ -1,0 +1,29 @@
+{
+ "id": "window-calculation",
+ "topic": "data-science-tools",
+ "name": "Rolling window",
+ "when": "either",
+ "say": "The total of the last 7 days, every day",
+ "what": "A frame of fixed size slides down your rows and computes a sum, maximum or average of what is inside, giving one answer per row. The first rows lack history, and missing dates can stretch “7 rows” past 7 days.",
+ "tell": "Sort by time first. Use a time-based window (pandas rolling(\"7D\")) when dates have gaps, and a row count only when spacing is even. Decide whether incomplete early windows stay blank. Never let a window include future rows.",
+ "words": "moving window rolling sum running maximum last n days sliding lag trailing seven day",
+ "image": "pictures/window-calculation.svg",
+ "links": [
+  "moving-average",
+  "resampling-time",
+  "seasonality"
+ ],
+ "ready": [
+  {
+   "name": "pandas",
+   "by": "pandas team",
+   "url": "https://pandas.pydata.org/docs/user_guide/window.html",
+   "code": "https://github.com/pandas-dev/pandas",
+   "licence": "BSD-3-Clause",
+   "note": "Python. rolling, expanding, ewm."
+  }
+ ],
+ "pick": "Pick this for one running answer on every row.",
+ "url": "https://pandas.pydata.org/docs/user_guide/window.html",
+ "colour": "#56c7c0"
+}

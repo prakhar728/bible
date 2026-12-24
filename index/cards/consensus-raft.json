@@ -1,0 +1,30 @@
+{
+ "id": "consensus-raft",
+ "topic": "system-design",
+ "name": "Raft",
+ "when": "later",
+ "say": "Servers must agree, even if one dies",
+ "what": "A recipe for keeping several servers’ records identical: they elect a leader, and a change counts once most have stored it. Don’t write your own, and don’t add it if one database will do.",
+ "tell": "Don’t implement Raft yourself: use a database or service that already has it, such as etcd. Run an odd number of members, usually 3 or 5, so a majority can still form after failures (5 survive the loss of 2).",
+ "words": "consensus algorithm agree elect replicated log majority distributed cluster",
+ "image": "pictures/consensus-raft.svg",
+ "url": "https://raft.github.io/",
+ "aka": [
+  "Raft consensus algorithm"
+ ],
+ "links": [
+  "etcd",
+  "quorum",
+  "split-brain"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "Use one ready-made?",
+   "of": [
+    "etcd"
+   ],
+   "maybe": true
+  }
+ ]
+}

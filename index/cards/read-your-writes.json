@@ -1,0 +1,27 @@
+{
+ "id": "read-your-writes",
+ "topic": "system-design",
+ "name": "Read-your-writes",
+ "when": "either",
+ "say": "I saved it, why do I see the old one?",
+ "what": "A promise that after you change something, you see your own change, even if others see it a bit later. It often breaks when reads go to a copy that hasn’t caught up.",
+ "tell": "After a user saves, read their own data from the primary for a short while, or wait until the copy has reached that write, or show the new value from the response. Test with a deliberately slow replica.",
+ "words": "read my writes stale after save replica lag old value disappears after refresh session consistency",
+ "image": "pictures/read-your-writes.svg",
+ "url": "https://jepsen.io/consistency/models/read-your-writes",
+ "try": {
+  "off": "pictures/read-your-writes-off.svg",
+  "on": "pictures/read-your-writes-on.svg",
+  "see": "A name is saved, then reloaded. On, its author sees the new one."
+ },
+ "aka": [
+  "Read my writes"
+ ],
+ "pick": "Pick this when others may lag but the author must not.",
+ "links": [
+  "read-replica",
+  "eventual-consistency",
+  "strong-consistency"
+ ],
+ "colour": "#a793f5"
+}
