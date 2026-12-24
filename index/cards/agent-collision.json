@@ -1,0 +1,32 @@
+{
+ "id": "agent-collision",
+ "topic": "customers",
+ "name": "Agent collision detection",
+ "when": "later",
+ "say": "Stop two of us replying to the same person",
+ "what": "It shows when a teammate already has a conversation open or is typing, and can hold your reply if theirs landed first. It warns people; it does not decide who should answer.",
+ "tell": "Show who is viewing or replying to each conversation in real time. When someone presses send, check for newer replies or notes; if there are any, hold the message, show what changed and let them send or discard it.",
+ "words": "double reply duplicate answer someone else is typing agent collision two agents same email",
+ "image": "pictures/agent-collision.svg",
+ "try": {
+  "off": "pictures/agent-collision-off.svg",
+  "on": "pictures/agent-collision-on.svg",
+  "see": "Watch the second teammate. Off, the customer gets two answers."
+ },
+ "links": [
+  "shared-inbox",
+  "presence",
+  "typing-indicator"
+ ],
+ "ready": [
+  {
+   "name": "FreeScout",
+   "by": "FreeScout team",
+   "url": "https://freescout.net",
+   "code": "https://github.com/freescout-help-desk/freescout",
+   "licence": "AGPL-3.0",
+   "note": "Warns when two open one conversation. AGPL."
+  }
+ ],
+ "colour": "#f98b74"
+}
