@@ -1,0 +1,40 @@
+{
+ "id": "ascii-art",
+ "topic": "art-styles",
+ "name": "ASCII art",
+ "when": "either",
+ "say": "Pictures made out of keyboard characters",
+ "what": "Images built from letters and symbols in a fixed-width font. It works in terminals and plain text, but falls apart in other fonts and is gibberish to screen readers.",
+ "tell": "Make ASCII art with a monospace font and white-space: pre, so columns line up. Keep it narrow enough for small screens, and give it a text alternative (role=\"img\" with aria-label) so screen readers skip the symbols.",
+ "words": "text art characters figlet symbols console retro ansi",
+ "image": "pictures/ascii-art.svg",
+ "try": {
+  "off": "pictures/ascii-art-off.svg",
+  "on": "pictures/ascii-art-on.svg",
+  "see": "The same cat. On, it is typed out in symbols."
+ },
+ "url": "https://en.wikipedia.org/wiki/ASCII_art",
+ "ready": [
+  {
+   "name": "figlet.js",
+   "by": "patorjk",
+   "url": "https://patorjk.com/software/taag/",
+   "code": "https://github.com/patorjk/figlet.js",
+   "licence": "MIT",
+   "note": "JavaScript. Turns text into big letters."
+  },
+  {
+   "name": "Chafa",
+   "by": "hpjansson",
+   "url": "https://hpjansson.org/chafa/",
+   "code": "https://github.com/hpjansson/chafa",
+   "licence": "LGPL-3.0",
+   "note": "Turns pictures into terminal art. LGPL."
+  }
+ ],
+ "links": [
+  "terminal-ui",
+  "monospace"
+ ],
+ "colour": "#f5a25d"
+}
