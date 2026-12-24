@@ -1,0 +1,31 @@
+{
+ "id": "gtfs",
+ "topic": "travel",
+ "name": "GTFS",
+ "aka": [
+  "General Transit Feed Specification"
+ ],
+ "when": "later",
+ "say": "Get every bus time into my app",
+ "what": "An open file format that transit agencies use to publish stops, routes and timetables, plus a live version for delays. Not every agency offers it, and quality varies.",
+ "tell": "Download the agency's GTFS schedule zip, validate it, load stops, routes, trips and times into a database, and refresh it regularly. Times can go past 24:00 for late-night trips and calendar exceptions matter. Check the feed's licence and show credit.",
+ "words": "public transport data bus train timetable feed transit api schedule stops routes",
+ "image": "pictures/gtfs.svg",
+ "url": "https://gtfs.org/getting-started/what-is-gtfs/",
+ "ready": [
+  {
+   "name": "GTFS Validator",
+   "by": "MobilityData",
+   "url": "https://gtfs-validator.mobilitydata.org",
+   "code": "https://github.com/MobilityData/gtfs-validator",
+   "licence": "Apache-2.0",
+   "note": "Checks a feed before you use it."
+  }
+ ],
+ "links": [
+  "departure-board",
+  "routing",
+  "bike-share"
+ ],
+ "colour": "#74a9f7"
+}

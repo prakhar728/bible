@@ -1,0 +1,33 @@
+{
+ "id": "wallet-pass",
+ "topic": "travel",
+ "name": "Wallet pass",
+ "when": "later",
+ "say": "Put my ticket in the phone's wallet",
+ "what": "A ticket, boarding pass or loyalty card saved in Apple Wallet or Google Wallet, so it is easy to find and can be updated. Each wallet has its own format and setup.",
+ "tell": "Offer an Add to Wallet button beside the ticket and in the confirmation email. Make a signed pass for Apple Wallet and a pass for Google Wallet, include the scan code, time and place, and push changes such as a new gate. Keep a normal web copy too.",
+ "words": "apple wallet google wallet add to wallet pkpass ticket on phone loyalty pass mobile ticket",
+ "image": "pictures/wallet-pass.svg",
+ "try": {
+  "off": "pictures/wallet-pass-off.svg",
+  "on": "pictures/wallet-pass-on.svg",
+  "see": "At the gate. Off, you dig through emails. On, the ticket is right there."
+ },
+ "url": "https://developer.apple.com/documentation/walletpasses",
+ "ready": [
+  {
+   "name": "passkit-generator",
+   "by": "Alexander Cerutti",
+   "url": "https://github.com/alexandercerutti/passkit-generator",
+   "code": "https://github.com/alexandercerutti/passkit-generator",
+   "licence": "MIT",
+   "note": "Node.js. Apple passes only."
+  }
+ ],
+ "links": [
+  "boarding-pass",
+  "qr-code",
+  "wallet-button"
+ ],
+ "colour": "#74a9f7"
+}

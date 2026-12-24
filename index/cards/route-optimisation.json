@@ -1,0 +1,44 @@
+{
+ "id": "route-optimisation",
+ "topic": "travel",
+ "name": "Route optimisation",
+ "aka": [
+  "Vehicle routing problem"
+ ],
+ "when": "later",
+ "say": "What order should I visit all these?",
+ "what": "Software picks the order of many stops to cut time or distance. With lots of stops it usually finds a very good answer rather than the proven best one.",
+ "tell": "Get travel times between all stops from a routing service, then pass them to a solver with the start, end, opening times and any limits. Show the order, total time and saving, let people lock or drag stops, and don't hand-roll the solver.",
+ "words": "best order of stops delivery round trip planner delivery van multi stop waypoint shortest tour errands",
+ "image": "pictures/route-optimisation.svg",
+ "try": {
+  "off": "pictures/route-optimisation-off.svg",
+  "on": "pictures/route-optimisation-on.svg",
+  "see": "Same six stops. On, the line stops crossing itself and gets shorter."
+ },
+ "url": "https://developers.google.com/optimization/routing",
+ "ready": [
+  {
+   "name": "VROOM",
+   "by": "VROOM Project",
+   "url": "https://github.com/VROOM-Project/vroom",
+   "code": "https://github.com/VROOM-Project/vroom",
+   "licence": "BSD-2-Clause",
+   "note": "Fast solver; plugs into OSRM."
+  },
+  {
+   "name": "OR-Tools",
+   "by": "Google",
+   "url": "https://developers.google.com/optimization/routing",
+   "code": "https://github.com/google/or-tools",
+   "licence": "Apache-2.0",
+   "note": "Python, C++, Java. Many constraints."
+  }
+ ],
+ "links": [
+  "distance-matrix",
+  "routing",
+  "opening-hours"
+ ],
+ "colour": "#74a9f7"
+}

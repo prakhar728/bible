@@ -1,0 +1,23 @@
+{
+ "id": "departure-board",
+ "topic": "travel",
+ "name": "Departure board",
+ "when": "either",
+ "say": "When is the next bus actually coming?",
+ "what": "A list of the next services from a stop or station, counting down and showing delays. Live times are predictions: when the data stops arriving, it must say so.",
+ "tell": "List the next departures with line, destination and minutes left. Use live predictions where there are any, mark timetable-only times as such, and show when data was last updated. GTFS Realtime: treat trip updates older than 90 seconds as stale.",
+ "words": "live departures arrivals real time next train tram countdown station screen delays",
+ "image": "pictures/departure-board.svg",
+ "try": {
+  "off": "pictures/departure-board-off.svg",
+  "on": "pictures/departure-board-on.svg",
+  "see": "Same stop. Off, only printed times. On, you see the 5 is 2 min away."
+ },
+ "url": "https://gtfs.org/documentation/realtime/reference/",
+ "links": [
+  "gtfs",
+  "live-location-tracking",
+  "stale-while-revalidate"
+ ],
+ "colour": "#74a9f7"
+}
