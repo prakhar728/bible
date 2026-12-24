@@ -1,0 +1,29 @@
+{
+ "id": "hls-js",
+ "topic": "video-streaming",
+ "name": "hls.js",
+ "when": "either",
+ "say": "Make my stream play in every browser",
+ "what": "A small library that lets a plain video element play HLS streams by feeding it the pieces itself. It brings no buttons or design, and some codecs still depend on the device.",
+ "tell": "If Hls.isSupported(), load the playlist with hls.js and attach it to the video element; otherwise set src to the playlist where the browser plays HLS natively. Handle fatal errors by retrying or showing a message, and destroy the instance on leaving. Install a numbered release, not a canary build: two canaries carried malware in 2026.",
+ "words": "m3u8 player chrome firefox playback library not playing",
+ "image": "pictures/hls-js.svg",
+ "url": "https://github.com/video-dev/hls.js",
+ "pick": "Just playback, with your own or the browser’s buttons.",
+ "ready": [
+  {
+   "name": "hls.js",
+   "by": "video-dev",
+   "url": "https://hlsjs.video-dev.org/demo/",
+   "code": "https://github.com/video-dev/hls.js",
+   "licence": "Apache-2.0",
+   "note": "Plays HLS in a plain video element."
+  }
+ ],
+ "links": [
+  "adaptive-streaming",
+  "video-player",
+  "video-js"
+ ],
+ "colour": "#ee8db6"
+}

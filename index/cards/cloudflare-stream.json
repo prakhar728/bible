@@ -1,0 +1,37 @@
+{
+ "id": "cloudflare-stream",
+ "topic": "video-streaming",
+ "name": "Cloudflare Stream",
+ "when": "either",
+ "say": "Upload a video, get a player back",
+ "what": "Cloudflare’s paid video service: it stores, converts and delivers, on demand or live, and bills by minutes kept and minutes watched. On-demand output is H.264 up to 1080p, so it is not for 4K.",
+ "tell": "Give users a one-time upload address so files go straight to Stream, wait until processing is done, then embed its player or use the HLS or DASH link with your own. Require signed URLs for private videos, and delete videos you no longer need. Live: browser (WHIP) streams are not recorded and play only by WHEP.",
+ "words": "hosted video service embed minutes serverless live upload",
+ "image": "pictures/cloudflare-stream.svg",
+ "url": "https://developers.cloudflare.com/stream/",
+ "pick": "Simple per-minute bill, good if you already use Cloudflare.",
+ "links": [
+  "signed-video-url",
+  "video-storage-cost"
+ ],
+ "next": [
+  {
+   "ask": "Which player shows it?",
+   "of": [
+    "video-js",
+    "hls-js",
+    "shaka-player"
+   ]
+  },
+  {
+   "ask": "Going live? How will you send it?",
+   "of": [
+    "rtmp-ingest",
+    "srt-protocol",
+    "whip-whep"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

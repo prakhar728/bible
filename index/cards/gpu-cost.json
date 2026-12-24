@@ -1,0 +1,28 @@
+{
+ "id": "gpu-cost",
+ "topic": "shaders",
+ "name": "GPU cost",
+ "when": "now",
+ "say": "My pretty effect drains the battery",
+ "what": "Fragment work grows with the number of pixels and how often each is painted over. A sharp phone screen has millions, so a heavy shader means heat, stutter and a flat battery. It is easy to miss on a fast computer.",
+ "tell": "Measure frame time on a mid-range phone. Render at a lower resolution (cap the pixel ratio, starting around 2 or less), cut overlapping transparent layers, move work to the vertex shader where possible, and pause when the page is hidden.",
+ "words": "performance slow lag battery hot fill rate overdraw fps optimise",
+ "image": "pictures/gpu-cost.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/WebGL_best_practices",
+ "links": [
+  "frame-rate",
+  "fragment-shader",
+  "varying"
+ ],
+ "next": [
+  {
+   "ask": "How do you lighten a 3D scene?",
+   "of": [
+    "instancing",
+    "level-of-detail"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

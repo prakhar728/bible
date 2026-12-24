@@ -1,0 +1,48 @@
+{
+ "id": "strapi",
+ "topic": "cms-tools",
+ "name": "Strapi",
+ "when": "either",
+ "say": "Give me an admin screen and an API",
+ "what": "An open-source headless CMS written in JavaScript that you run yourself: you define content types, editors fill them in, and your site reads them through an API. Some features need a paid plan, and upgrades are your job.",
+ "tell": "Run Strapi on your own server with a real database and uploads kept outside the app folder. Give the public role read access only to what must be public. Check which features are in the free edition before relying on them, and back up database and uploads.",
+ "words": "self hosted headless node rest open source api content types",
+ "image": "pictures/strapi.svg",
+ "url": "https://docs.strapi.io/cms/intro",
+ "pick": "Pick this for a ready admin panel you host in Node.",
+ "ready": [
+  {
+   "name": "Strapi",
+   "by": "Strapi",
+   "url": "https://strapi.io",
+   "code": "https://github.com/strapi/strapi",
+   "licence": "MIT",
+   "note": "Parts under ee/ need a paid licence."
+  }
+ ],
+ "links": [
+  "headless-cms",
+  "hosting-provider",
+  "rest-api"
+ ],
+ "next": [
+  {
+   "ask": "Which database?",
+   "of": [
+    "postgresql",
+    "mysql",
+    "mariadb",
+    "sqlite"
+   ]
+  },
+  {
+   "ask": "What will build the pages?",
+   "of": [
+    "nextjs",
+    "astro",
+    "nuxt"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

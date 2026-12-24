@@ -1,0 +1,38 @@
+{
+ "id": "srt-protocol",
+ "topic": "video-streaming",
+ "name": "SRT",
+ "when": "either",
+ "say": "Keep the stream steady on bad internet",
+ "what": "A way to send live video over shaky networks: lost data is asked for again within a short waiting window, and it can be encrypted. Browsers can’t send or play it, and fewer services accept it.",
+ "tell": "Use SRT between an encoder and your server or service when the link loses data. Set the latency window well above the network’s round trip (start with about 4 times it, more if much is lost), set a passphrase, and convert to HLS or WebRTC for viewers.",
+ "words": "secure reliable transport unstable connection remote contribution dropouts",
+ "image": "pictures/srt-protocol.svg",
+ "url": "https://en.wikipedia.org/wiki/Secure_Reliable_Transport",
+ "aka": [
+  "Secure Reliable Transport"
+ ],
+ "pick": "For field or venue feeds over unreliable links.",
+ "links": [
+  "rtmp-ingest",
+  "live-streaming"
+ ],
+ "next": [
+  {
+   "ask": "What receives the feed?",
+   "of": [
+    "mediamtx",
+    "mux",
+    "cloudflare-stream"
+   ]
+  },
+  {
+   "ask": "What sends it?",
+   "of": [
+    "obs-studio",
+    "ffmpeg"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

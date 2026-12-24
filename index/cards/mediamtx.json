@@ -1,0 +1,38 @@
+{
+ "id": "mediamtx",
+ "topic": "video-streaming",
+ "name": "MediaMTX",
+ "when": "either",
+ "say": "Take a camera feed and show it in a browser",
+ "what": "A free single-program media server: feeds come in one way (RTMP, SRT, RTSP, WebRTC) and go out another (HLS, WebRTC and more), and it can record. It is plumbing, with no viewer website or chat.",
+ "tell": "Run MediaMTX near the source and publish to a named path. Turn on authentication before exposing it: set who may publish and who may read, close unused protocols and ports, and put HTTPS in front of browser playback.",
+ "words": "media server rtsp ip camera restream convert protocol proxy cctv",
+ "image": "pictures/mediamtx.svg",
+ "url": "https://mediamtx.org/docs/kickoff/introduction",
+ "pick": "A light server that converts between protocols.",
+ "ready": [
+  {
+   "name": "MediaMTX",
+   "by": "bluenviron",
+   "url": "https://mediamtx.org",
+   "code": "https://github.com/bluenviron/mediamtx",
+   "licence": "MIT",
+   "note": "One binary. Records and converts streams."
+  }
+ ],
+ "links": [
+  "rtmp-ingest",
+  "srt-protocol"
+ ],
+ "next": [
+  {
+   "ask": "How do viewers watch?",
+   "of": [
+    "whip-whep",
+    "low-latency-hls",
+    "hls-js"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

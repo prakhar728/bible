@@ -1,0 +1,31 @@
+{
+ "id": "mpeg-dash",
+ "topic": "video-streaming",
+ "name": "MPEG-DASH",
+ "when": "either",
+ "say": "The open standard for quality that adapts",
+ "what": "An international standard that cuts video into pieces at several qualities, listed in one file, and lets the player choose. It works with any codec, but Apple devices don’t play it by themselves.",
+ "tell": "Package each quality as segments with a .mpd manifest and play it with a DASH player (Shaka Player, Video.js or dash.js). For Apple devices also offer HLS, ideally from the same CMAF segments, and test on a real iPhone.",
+ "words": "dash mpd manifest adaptive streaming standard youtube netflix",
+ "image": "pictures/mpeg-dash.svg",
+ "url": "https://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP",
+ "aka": [
+  "Dynamic Adaptive Streaming over HTTP",
+  "DASH"
+ ],
+ "pick": "When you need open standards or DRM outside Apple.",
+ "links": [
+  "adaptive-streaming",
+  "cmaf"
+ ],
+ "next": [
+  {
+   "ask": "Which player plays it?",
+   "of": [
+    "shaka-player",
+    "video-js"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

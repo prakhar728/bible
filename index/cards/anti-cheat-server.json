@@ -1,0 +1,26 @@
+{
+ "id": "anti-cheat-server",
+ "topic": "multiplayer-deep",
+ "name": "Server-side checks",
+ "when": "now",
+ "say": "Refuse moves that can’t possibly be real",
+ "what": "The server tests what a player’s device asks for: too fast, too far, too often, not owned. It stops impossible actions cheaply. It can’t spot a bot that plays perfectly within the rules.",
+ "tell": "Never accept results from a client, only requests. Check speed, range, cooldown, ammunition and ownership on the server, allow a little slack for lag, and log rejections before banning anyone.",
+ "words": "speed hack teleport validation never trust the client sanity check cheating",
+ "url": "https://en.wikipedia.org/wiki/Cheating_in_online_games",
+ "image": "pictures/anti-cheat-server.svg",
+ "links": [
+  "authoritative-server",
+  "anti-cheat",
+  "interest-management"
+ ],
+ "try": {
+  "off": "pictures/anti-cheat-server-off.svg",
+  "on": "pictures/anti-cheat-server-on.svg",
+  "see": "A hacked jump. Off, it lands. On, the server says it is too far."
+ },
+ "aka": [
+  "Server-side validation"
+ ],
+ "colour": "#f5a25d"
+}

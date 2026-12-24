@@ -1,0 +1,29 @@
+{
+ "id": "peer-to-peer-game",
+ "topic": "multiplayer-deep",
+ "name": "Peer-to-peer match",
+ "when": "either",
+ "say": "Players connect straight to each other",
+ "what": "Every player’s device talks to every other, with no server running the game. Cheap, and quick between neighbours, but traffic grows fast with more players, addresses can be exposed and cheating is hard to stop.",
+ "tell": "Keep it to small matches. Send inputs rather than the whole world, and use lockstep or rollback so every copy agrees. You still need a way to introduce players and a relay for those who can’t connect directly.",
+ "words": "p2p no server direct versus serverless fighting",
+ "url": "https://gafferongames.com/post/what_every_programmer_needs_to_know_about_game_networking/",
+ "image": "pictures/peer-to-peer-game.svg",
+ "links": [
+  "peer-to-peer",
+  "stun-and-turn",
+  "listen-server"
+ ],
+ "pick": "Pick this for one-against-one games with rollback or lockstep.",
+ "next": [
+  {
+   "ask": "How will players stay in step?",
+   "of": [
+    "rollback-netcode",
+    "deterministic-lockstep",
+    "input-delay"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "relay-server",
+ "topic": "multiplayer-deep",
+ "name": "Game relay",
+ "when": "either",
+ "say": "Friends can’t connect, their routers block it",
+ "what": "A server in the middle that just passes messages between players. It gets past home routers and hides players’ addresses. It doesn’t run the game, so it can’t stop cheating, and it can add delay.",
+ "tell": "Connect every player outward to a relay near them and send game messages through it. Keep one player or a server as the judge. Use a hosted relay before running your own.",
+ "words": "punch through middleman forward cannot connect hidden ip turn for games",
+ "url": "https://heroiclabs.com/docs/nakama/concepts/multiplayer/relayed/",
+ "image": "pictures/relay-server.svg",
+ "links": [
+  "stun-and-turn",
+  "nat",
+  "peer-to-peer-game"
+ ],
+ "try": {
+  "off": "pictures/relay-server-off.svg",
+  "on": "pictures/relay-server-on.svg",
+  "see": "Off, messages bounce off each other’s routers. On, they go round via the relay."
+ },
+ "pick": "Pick this for small casual matches without running game logic.",
+ "next": [
+  {
+   "ask": "Which relay will you use?",
+   "of": [
+    "steamworks-networking",
+    "epic-online-services",
+    "photon",
+    "nakama"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,58 @@
+{
+ "id": "webgl",
+ "topic": "shaders",
+ "name": "WebGL",
+ "when": "now",
+ "say": "Draw with the graphics chip in a web page",
+ "what": "The long-standing browser API for fast 2D and 3D drawing on a canvas, supported by all modern browsers. On its own it is very low level: a single triangle takes a lot of setup, so most people use a library on top.",
+ "tell": "Render with WebGL 2 through a library unless raw control is needed. Handle a lost context, cap the drawing resolution on dense screens, avoid getError and readPixels in the frame loop, and show something if WebGL is unavailable.",
+ "words": "browser gpu 3d canvas graphics api opengl es web",
+ "image": "pictures/webgl.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API",
+ "links": [
+  "html-canvas",
+  "webgpu",
+  "threejs"
+ ],
+ "aka": [
+  "Web Graphics Library"
+ ],
+ "pick": "Pick this when it must run in nearly every browser.",
+ "ready": [
+  {
+   "name": "TWGL.js",
+   "by": "Gregg Tavares",
+   "url": "https://twgljs.org/",
+   "code": "https://github.com/greggman/twgl.js",
+   "licence": "MIT",
+   "note": "Thin helpers that shorten raw WebGL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which library on top?",
+   "of": [
+    "threejs",
+    "ogl-library",
+    "regl",
+    "babylonjs"
+   ]
+  },
+  {
+   "ask": "Write it in what?",
+   "of": [
+    "glsl",
+    "three-tsl"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "gpu-context-lost",
+    "shader-compile-stutter"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

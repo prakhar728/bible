@@ -1,0 +1,47 @@
+{
+ "id": "nakama",
+ "topic": "multiplayer-deep",
+ "name": "Nakama",
+ "when": "either",
+ "say": "A ready-made server for accounts and matches",
+ "what": "An open-source game backend you can host yourself: sign-in, friends, chat, parties, matchmaking, leaderboards and real-time matches. It needs a PostgreSQL-compatible database, and you run and update it.",
+ "tell": "Run Nakama with its database (Docker is the quick start). Use relayed matches for casual play, or write an authoritative match handler in Lua, TypeScript or Go when the server must judge.",
+ "words": "heroic labs game backend open source chat friends self-hosted accounts",
+ "url": "https://heroiclabs.com/docs/nakama/getting-started/",
+ "image": "pictures/nakama.svg",
+ "links": [
+  "colyseus",
+  "backend-as-a-service",
+  "leaderboard"
+ ],
+ "pick": "Pick this for accounts, friends and matchmaking in one server.",
+ "ready": [
+  {
+   "name": "Nakama",
+   "by": "Heroic Labs",
+   "url": "https://heroiclabs.com/docs/nakama/getting-started/",
+   "code": "https://github.com/heroiclabs/nakama",
+   "licence": "Apache-2.0",
+   "note": "Go server with many game engine SDKs."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Who decides what happened?",
+   "of": [
+    "authoritative-server",
+    "relay-server"
+   ]
+  },
+  {
+   "ask": "What else will players need?",
+   "of": [
+    "party-system",
+    "matchmaking",
+    "leaderboard"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

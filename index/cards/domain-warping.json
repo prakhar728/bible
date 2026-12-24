@@ -1,0 +1,24 @@
+{
+ "id": "domain-warping",
+ "topic": "shaders",
+ "name": "Domain warping",
+ "when": "later",
+ "say": "Make patterns swirl like marble",
+ "what": "Bends the positions before drawing a pattern, usually by pushing each pixel sideways with noise. Straight stripes turn into marble, smoke or oil on water. Push too hard and it becomes mud, and noise inside noise gets expensive.",
+ "tell": "Warp the coordinates before sampling: p2 = p + strength * vec2(noise(p), noise(p + offset)), then draw the pattern at p2. Start with a small strength and animate the warp slowly. One level first; nest only if it runs fast enough.",
+ "words": "distortion warp marble swirl liquid organic noise",
+ "image": "pictures/domain-warping.svg",
+ "url": "https://iquilezles.org/articles/warp/",
+ "links": [
+  "shader-noise",
+  "fractal-noise",
+  "flow-field"
+ ],
+ "try": {
+  "off": "pictures/domain-warping-off.svg",
+  "on": "pictures/domain-warping-on.svg",
+  "see": "The same stripes. On, noise pushes each pixel sideways and they turn to marble."
+ },
+ "pick": "Pick this for marble, ink or liquid swirls.",
+ "colour": "#56c7c0"
+}

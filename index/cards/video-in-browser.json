@@ -1,0 +1,52 @@
+{
+ "id": "video-in-browser",
+ "topic": "video-streaming",
+ "name": "In-browser video editing",
+ "when": "either",
+ "say": "Trim a video without uploading it",
+ "what": "Cutting, converting or joining video on the person’s own device, using the browser’s codecs or FFmpeg compiled to run there. Nothing is uploaded, but phones can run out of memory or battery.",
+ "tell": "Prefer WebCodecs, with a library to read and write files, for speed; use ffmpeg.wasm when you need FFmpeg’s features and files are small. Run the work in a Web Worker, show progress with a cancel button, test on a cheap phone, and offer a server fallback.",
+ "words": "client side video editor wasm local convert compress no server private",
+ "image": "pictures/video-in-browser.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebCodecs_API",
+ "ready": [
+  {
+   "name": "Mediabunny",
+   "by": "Vanilagy",
+   "url": "https://mediabunny.dev",
+   "code": "https://github.com/Vanilagy/mediabunny",
+   "licence": "MPL-2.0",
+   "note": "Read, write and convert files in the browser."
+  },
+  {
+   "name": "ffmpeg.wasm",
+   "by": "ffmpegwasm",
+   "url": "https://ffmpegwasm.netlify.app",
+   "code": "https://github.com/ffmpegwasm/ffmpeg.wasm",
+   "licence": "MIT",
+   "note": "Wrapper is MIT; the FFmpeg core is GPL."
+  }
+ ],
+ "links": [
+  "web-worker",
+  "webassembly"
+ ],
+ "next": [
+  {
+   "ask": "What will people do?",
+   "of": [
+    "video-trimming",
+    "timeline-editor"
+   ]
+  },
+  {
+   "ask": "What does the work?",
+   "of": [
+    "webcodecs",
+    "remotion"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

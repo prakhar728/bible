@@ -1,0 +1,41 @@
+{
+ "id": "tus-protocol",
+ "topic": "video-streaming",
+ "name": "tus",
+ "when": "later",
+ "say": "My big video upload keeps failing",
+ "what": "An open protocol for uploads that can stop and carry on: the server remembers how many bytes arrived and the app sends the rest. Both ends must speak it.",
+ "tell": "Use a tus client and a tus server or a service that accepts tus (not every one does). Store the upload address so a reload can resume, retry with growing delays, require sign-in to create an upload, and delete unfinished ones after a while.",
+ "words": "resume interrupted large file chunk retry tusd uppy bad connection",
+ "image": "pictures/tus-protocol.svg",
+ "url": "https://tus.io/protocols/resumable-upload",
+ "pick": "An open standard, so client and server can be swapped.",
+ "ready": [
+  {
+   "name": "tus-js-client",
+   "by": "tus",
+   "url": "https://tus.io",
+   "code": "https://github.com/tus/tus-js-client",
+   "licence": "MIT",
+   "note": "Browser and Node upload client."
+  },
+  {
+   "name": "tusd",
+   "by": "tus",
+   "url": "https://tus.github.io/tusd/",
+   "code": "https://github.com/tus/tusd",
+   "licence": "MIT",
+   "note": "Reference server in Go."
+  }
+ ],
+ "links": [
+  "resumable-upload",
+  "file-upload"
+ ],
+ "try": {
+  "off": "pictures/tus-protocol-off.svg",
+  "on": "pictures/tus-protocol-on.svg",
+  "see": "The signal drops at 60%. Off, the bar starts over. On, it carries on."
+ },
+ "colour": "#ee8db6"
+}

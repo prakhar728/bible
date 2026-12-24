@@ -1,0 +1,23 @@
+{
+ "id": "shader-precision",
+ "topic": "shaders",
+ "name": "Shader precision",
+ "when": "later",
+ "say": "Why is my effect blocky only on phones?",
+ "what": "Shaders can ask for low, medium or high precision numbers. A desktop may quietly use high anyway while a phone does not, so patterns turn blocky or jitter there, often after the page has been open a while.",
+ "tell": "Use highp floats for time, coordinates and noise inputs, and mediump only where tested. Keep numbers small: wrap time and scale coordinates near zero. Test on real phones, since a desktop can hide the problem.",
+ "words": "mediump highp banding blocky jitter mobile bug float accuracy",
+ "image": "pictures/shader-precision.svg",
+ "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-precision-issues.html",
+ "links": [
+  "shader-debugging",
+  "shader-noise",
+  "glsl"
+ ],
+ "try": {
+  "off": "pictures/shader-precision-off.svg",
+  "on": "pictures/shader-precision-on.svg",
+  "see": "The same wave on a phone. Off, too few number steps. On, high precision."
+ },
+ "colour": "#56c7c0"
+}

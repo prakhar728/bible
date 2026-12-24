@@ -1,0 +1,28 @@
+{
+ "id": "fractal-noise",
+ "topic": "shaders",
+ "name": "Layered noise",
+ "when": "later",
+ "say": "Give the noise finer, rocky detail",
+ "what": "Adds several copies of noise, each finer and fainter than the last, so big hills carry small bumps. It gives natural clouds, rock and coastlines. Every extra layer costs about one more noise lookup per pixel.",
+ "tell": "Build fractal noise (fBm): sum noise in a loop, doubling frequency and halving strength each step. Start with 4 to 6 layers and use fewer on phones. Divide by the total strength to keep the result in range.",
+ "words": "fbm octaves fractional brownian motion turbulence mountains clouds detail",
+ "image": "pictures/fractal-noise.svg",
+ "url": "https://iquilezles.org/articles/fbm/",
+ "links": [
+  "shader-noise",
+  "domain-warping",
+  "gpu-cost"
+ ],
+ "try": {
+  "off": "pictures/fractal-noise-off.svg",
+  "on": "pictures/fractal-noise-on.svg",
+  "see": "The same skyline. On, finer layers of noise are added to the big hills."
+ },
+ "aka": [
+  "Fractal Brownian motion",
+  "fBm"
+ ],
+ "pick": "Pick this when the noise looks too smooth.",
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "geckos",
+ "topic": "multiplayer-deep",
+ "name": "UDP in the browser",
+ "when": "either",
+ "say": "Fast messages in a web game, no waiting",
+ "what": "Web pages can’t open raw UDP. They can get the same no-waiting delivery through WebRTC data channels or WebTransport datagrams. Setup is harder than WebSocket, and some networks block it.",
+ "tell": "Start with WebSocket; move to unreliable delivery only if stalls are a real problem. Use a WebRTC data channel with ordered off and no retransmits, or WebTransport datagrams, and keep a WebSocket fallback.",
+ "words": "datachannel webtransport datagram html5 browser game geckos.io low latency",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebTransport_API",
+ "image": "pictures/geckos.svg",
+ "links": [
+  "unreliable-messages",
+  "webrtc",
+  "socket-io"
+ ],
+ "ready": [
+  {
+   "name": "geckos.io",
+   "by": "geckosio",
+   "url": "https://github.com/geckosio/geckos.io",
+   "code": "https://github.com/geckosio/geckos.io",
+   "licence": "BSD-3-Clause",
+   "note": "Node.js server and browser client over WebRTC"
+  }
+ ],
+ "pick": "Pick this if resent messages make your web game stutter.",
+ "colour": "#f5a25d"
+}

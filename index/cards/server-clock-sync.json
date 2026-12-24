@@ -1,0 +1,26 @@
+{
+ "id": "server-clock-sync",
+ "topic": "multiplayer-deep",
+ "name": "Server time",
+ "when": "later",
+ "say": "Start the countdown at the same moment",
+ "what": "Each device’s own clock differs and messages take time to travel. The game estimates the server’s clock and times shared events by that. It stays an estimate, so the server still decides close calls.",
+ "tell": "Time shared things (countdowns, moving platforms, round ends) from the server’s clock, not the device’s. Estimate it from round trips to the server and correct gently. Netcode for GameObjects: use NetworkTime.ServerTime.",
+ "words": "synchronise clocks timer same moment network time offset ntp",
+ "url": "https://docs.unity3d.com/Packages/com.unity.netcode.gameobjects@3.3/manual/advanced-topics/networktime-ticks.html",
+ "image": "pictures/server-clock-sync.svg",
+ "links": [
+  "tick-rate",
+  "ping-display",
+  "game-state-sync"
+ ],
+ "try": {
+  "off": "pictures/server-clock-sync-off.svg",
+  "on": "pictures/server-clock-sync-on.svg",
+  "see": "Two players, one countdown. Off, the lights turn green apart. On, together."
+ },
+ "aka": [
+  "Network time"
+ ],
+ "colour": "#f5a25d"
+}

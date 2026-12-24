@@ -1,0 +1,27 @@
+{
+ "id": "smooth-minimum",
+ "topic": "shaders",
+ "name": "Smooth blend",
+ "when": "later",
+ "say": "Make two blobs melt into one",
+ "what": "A soft version of picking the nearer of two shapes, so where they get close they join with a rounded neck, like drops of liquid. It works on distance fields. Too much blend and everything turns into one lump.",
+ "tell": "Combine signed distance shapes with a smooth minimum instead of min(), with a blend width k in the same units as the distance. Start with a small k and raise it until the join looks right.",
+ "words": "smin smooth union melt gooey liquid joined",
+ "image": "pictures/smooth-minimum.svg",
+ "url": "https://iquilezles.org/articles/smin/",
+ "links": [
+  "signed-distance-field",
+  "metaballs",
+  "ray-marching"
+ ],
+ "try": {
+  "off": "pictures/smooth-minimum-off.svg",
+  "on": "pictures/smooth-minimum-on.svg",
+  "see": "The same two circles. On, they grow a neck as they meet."
+ },
+ "aka": [
+  "Smooth minimum",
+  "Smooth union"
+ ],
+ "colour": "#56c7c0"
+}

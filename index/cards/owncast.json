@@ -1,0 +1,37 @@
+{
+ "id": "owncast",
+ "topic": "video-streaming",
+ "name": "Owncast",
+ "when": "either",
+ "say": "My own Twitch, just for my channel",
+ "what": "Free software that runs your own live stream page with chat, fed by the usual streaming apps. It suits one channel, and your server’s upload speed limits the audience unless you add object storage or a CDN.",
+ "tell": "Run Owncast on a server with HTTPS, change the default admin password, and point your streaming software at it with a private stream key. Choose few output qualities to save processor time, and use object storage or a CDN for bigger audiences.",
+ "words": "self hosted live stream chat twitch alternative own server broadcast",
+ "image": "pictures/owncast.svg",
+ "url": "https://owncast.online/docs/broadcasting/",
+ "pick": "One channel with chat, and no platform in between.",
+ "ready": [
+  {
+   "name": "Owncast",
+   "by": "Owncast",
+   "url": "https://owncast.online",
+   "code": "https://github.com/owncast/owncast",
+   "licence": "MIT",
+   "note": "Stream page and chat, ready to run."
+  }
+ ],
+ "links": [
+  "rtmp-ingest",
+  "live-streaming"
+ ],
+ "next": [
+  {
+   "ask": "What will you stream from?",
+   "of": [
+    "obs-studio",
+    "ffmpeg"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

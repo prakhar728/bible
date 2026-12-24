@@ -1,0 +1,61 @@
+{
+ "id": "netcode",
+ "topic": "multiplayer-deep",
+ "name": "Netcode",
+ "when": "now",
+ "say": "Let friends play together online",
+ "what": "The part of a game that keeps players’ screens agreeing across a network. Messages arrive late or get lost, so it has to hide that. Choose it early: adding it to a finished game can mean rewriting much of it.",
+ "tell": "Start from the kind of game: turns can simply send each move to a server, fighting games suit rollback, huge armies suit lockstep, shooters and party games share the server’s state. Decide who has the final say, then test with delay and loss early.",
+ "words": "online multiplayer networking code lag sync connection internet game",
+ "url": "https://en.wikipedia.org/wiki/Netcode",
+ "image": "pictures/netcode.svg",
+ "links": [
+  "rollback-netcode",
+  "client-side-prediction",
+  "network-emulation"
+ ],
+ "next": [
+  {
+   "ask": "How will players stay in step?",
+   "of": [
+    "game-state-sync",
+    "rollback-netcode",
+    "deterministic-lockstep",
+    "async-multiplayer"
+   ]
+  },
+  {
+   "ask": "Who is in charge of the match?",
+   "of": [
+    "listen-server",
+    "dedicated-server",
+    "peer-to-peer-game"
+   ]
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "netcode-for-gameobjects",
+    "godot-multiplayer",
+    "unreal-replication",
+    "colyseus",
+    "nakama",
+    "photon",
+    "mirror-networking",
+    "fishnet",
+    "spacetimedb",
+    "steamworks-networking",
+    "ggpo"
+   ]
+  },
+  {
+   "ask": "How will players find each other?",
+   "of": [
+    "room-code",
+    "lobby",
+    "matchmaking-service"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

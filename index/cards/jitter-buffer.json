@@ -1,0 +1,23 @@
+{
+ "id": "jitter-buffer",
+ "topic": "multiplayer-deep",
+ "name": "Jitter buffer",
+ "when": "later",
+ "say": "Updates come in clumps and movement stutters",
+ "what": "Messages sent at a steady beat arrive unevenly. A jitter buffer holds them for a moment and hands them out on the beat again. Motion gets smoother, at the price of a little extra delay.",
+ "tell": "Number each update. Hold arriving updates briefly and release them in order at the rate they were sent. Make the hold just long enough to cover normal unevenness; start small and raise it while testing on a bad network.",
+ "words": "choppy uneven stutter smooth bunched arrivals buffering network wobble",
+ "url": "https://gafferongames.com/post/state_synchronization/",
+ "image": "pictures/jitter-buffer.svg",
+ "links": [
+  "entity-interpolation",
+  "network-emulation",
+  "ping-display"
+ ],
+ "try": {
+  "off": "pictures/jitter-buffer-off.svg",
+  "on": "pictures/jitter-buffer-on.svg",
+  "see": "Messages clump on the way in. Off, the ball lurches. On, it rolls evenly."
+ },
+ "colour": "#f5a25d"
+}

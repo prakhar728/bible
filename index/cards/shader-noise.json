@@ -1,0 +1,38 @@
+{
+ "id": "shader-noise",
+ "topic": "shaders",
+ "name": "Noise in shaders",
+ "when": "now",
+ "say": "Smooth randomness for clouds and smoke",
+ "what": "Shaders have no random button, so random-looking values are calculated from each pixel's position. Value, gradient and simplex noise make them change smoothly. Plain sine tricks for randomness can look different between devices.",
+ "tell": "Use a tested GLSL or WGSL noise function (value, Perlin or simplex) instead of per-pixel white noise. Scale the input to set feature size and add time to animate. Keep inputs small, or the pattern breaks up on some phones.",
+ "words": "random procedural value noise hash organic clouds smoke",
+ "image": "pictures/shader-noise.svg",
+ "url": "https://thebookofshaders.com/11/",
+ "links": [
+  "perlin-noise",
+  "fragment-shader",
+  "shader-precision"
+ ],
+ "ready": [
+  {
+   "name": "webgl-noise",
+   "by": "Stefan Gustavson",
+   "url": "https://github.com/stegu/webgl-noise",
+   "code": "https://github.com/stegu/webgl-noise",
+   "licence": "MIT",
+   "note": "Noise functions in GLSL, no textures."
+  }
+ ],
+ "pick": "Pick this for clouds, smoke and living backgrounds.",
+ "next": [
+  {
+   "ask": "Make it richer how?",
+   "of": [
+    "fractal-noise",
+    "domain-warping"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

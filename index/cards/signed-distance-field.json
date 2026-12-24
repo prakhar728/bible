@@ -1,0 +1,31 @@
+{
+ "id": "signed-distance-field",
+ "topic": "shaders",
+ "name": "Signed distance field",
+ "when": "later",
+ "say": "Draw crisp shapes from maths alone",
+ "what": "A formula or image that tells each pixel how far it is from a shape's edge: negative inside, positive outside. That one number gives sharp edges, outlines and glows at any size. Complex artwork is hard to describe this way.",
+ "tell": "Draw shapes as signed distance functions in the fragment shader: combine them with min, max and subtraction, then turn distance into colour with smoothstep about one pixel wide. For text or logos, use a precomputed SDF or MSDF texture.",
+ "words": "sdf msdf distance outline glow sharp text procedural shapes",
+ "image": "pictures/signed-distance-field.svg",
+ "url": "https://iquilezles.org/articles/distfunctions2d/",
+ "links": [
+  "smooth-minimum",
+  "smoothstep",
+  "ray-marching"
+ ],
+ "aka": [
+  "SDF"
+ ],
+ "next": [
+  {
+   "ask": "What do you build with it?",
+   "of": [
+    "smooth-minimum",
+    "ray-marching"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

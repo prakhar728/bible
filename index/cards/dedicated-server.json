@@ -1,0 +1,53 @@
+{
+ "id": "dedicated-server",
+ "topic": "multiplayer-deep",
+ "name": "Dedicated server",
+ "when": "either",
+ "say": "Run the game on a computer no one plays on",
+ "what": "A separate machine runs the match, with no screen and no player of its own. Fairer and steadier than a player hosting, and harder to cheat, but someone has to pay for it and keep it running.",
+ "tell": "Build a headless version of the game that runs only the simulation. Put it in the regions where players are, start one per match or per world, and shut it down when empty. Check that the hosting company is still taking new games.",
+ "words": "hosted server headless own server fair match official cloud hosting",
+ "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/networking-overview-for-unreal-engine",
+ "image": "pictures/dedicated-server.svg",
+ "links": [
+  "authoritative-server",
+  "listen-server",
+  "game-server-cost"
+ ],
+ "pick": "Pick this for ranked or competitive play, where fairness matters.",
+ "next": [
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "gamelift",
+    "edgegap",
+    "agones"
+   ]
+  },
+  {
+   "ask": "How will players find a match?",
+   "of": [
+    "matchmaking-service",
+    "lobby",
+    "room-code"
+   ]
+  },
+  {
+   "ask": "How do browser players connect?",
+   "of": [
+    "ws",
+    "geckos"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you stop cheats?",
+   "of": [
+    "anti-cheat-server",
+    "anti-cheat"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

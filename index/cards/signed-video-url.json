@@ -1,0 +1,36 @@
+{
+ "id": "signed-video-url",
+ "topic": "video-streaming",
+ "name": "Signed video link",
+ "when": "later",
+ "say": "Stop people sharing my course video link",
+ "what": "A playback link your server signs, so it stops working after a set time or breaks if edited. It stops casual sharing, not a paying viewer who downloads or records while it works.",
+ "tell": "Check the person may watch, then make the signed token on the server with an expiry that covers the video’s length. Protect the playlist and the segments, not only the page, and never put the signing key in the app. Use your host’s signed playback if it has one.",
+ "words": "token expiring link private video hotlinking paid course signed playback",
+ "image": "pictures/signed-video-url.svg",
+ "url": "https://developers.cloudflare.com/stream/viewing-videos/securing-your-stream/",
+ "aka": [
+  "Signed playback URL",
+  "Token authentication"
+ ],
+ "links": [
+  "presigned-url",
+  "paywall"
+ ],
+ "try": {
+  "off": "pictures/signed-video-url-off.svg",
+  "on": "pictures/signed-video-url-on.svg",
+  "see": "A link copied a week ago. On, it has run out, so the stranger is locked out."
+ },
+ "next": [
+  {
+   "ask": "Need it locked harder?",
+   "of": [
+    "drm",
+    "video-watermark"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "bitrate-ladder",
+ "topic": "video-streaming",
+ "name": "Bitrate ladder",
+ "when": "later",
+ "say": "Which sizes and qualities should I make?",
+ "what": "The list of versions you make from one video, from small and rough to large and sharp, for the player to climb. More rungs mean smoother switching but more processing and storage.",
+ "tell": "Make several sizes, never larger than the source. Apple’s example H.264 ladder runs from 416×234 at 145 kbit/s through 960×540 at 2,000 to 1920×1080 at 6,000–7,800. Trim rungs for calm content, such as talking heads, and check the picture by eye.",
+ "words": "encoding ladder renditions resolutions 1080p 720p quality levels variants",
+ "image": "pictures/bitrate-ladder.svg",
+ "url": "https://developer.apple.com/documentation/http-live-streaming/hls-authoring-specification-for-apple-devices",
+ "aka": [
+  "Encoding ladder"
+ ],
+ "links": [
+  "adaptive-streaming",
+  "vmaf",
+  "transcoding"
+ ],
+ "try": {
+  "off": "pictures/bitrate-ladder-off.svg",
+  "on": "pictures/bitrate-ladder-on.svg",
+  "see": "A weak signal. On, the player steps down a rung and the picture keeps moving."
+ },
+ "pick": "Fewer, better-chosen sizes: less to make and keep.",
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "fast-start",
+ "topic": "video-streaming",
+ "name": "Fast start",
+ "when": "now",
+ "say": "My video won’t play until it’s all loaded",
+ "what": "An MP4 keeps an index of where everything is, often written at the end. Moving it to the front lets playback begin while the rest is still downloading. It does nothing for a slow connection.",
+ "tell": "When exporting MP4 for the web, move the index (the moov atom) to the start: FFmpeg -movflags +faststart, which needs no re-encoding with -c copy. Check the server answers range requests so viewers can jump ahead.",
+ "words": "moov atom faststart progressive download slow to start mp4 web optimised",
+ "image": "pictures/fast-start.svg",
+ "url": "https://ffmpeg.org/ffmpeg-formats.html",
+ "links": [
+  "video-container",
+  "ffmpeg"
+ ],
+ "try": {
+  "off": "pictures/fast-start-off.svg",
+  "on": "pictures/fast-start-on.svg",
+  "see": "A player downloads the same file. On, it can start long before the end arrives."
+ },
+ "colour": "#ee8db6"
+}

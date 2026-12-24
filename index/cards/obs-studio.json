@@ -1,0 +1,50 @@
+{
+ "id": "obs-studio",
+ "topic": "video-streaming",
+ "name": "OBS Studio",
+ "when": "either",
+ "say": "Show my screen and face on one live stream",
+ "what": "The free desktop app for mixing screen, camera, pictures and sound into scenes, then recording or streaming them. It is flexible but takes some setup, and a weak computer drops frames.",
+ "tell": "Set up scenes for screen and camera, paste the server address and stream key from your service, and do a private test first. Match resolution and bitrate to the real upload speed, watch the dropped-frames figure, and record locally as a backup.",
+ "words": "obs streaming software screen webcam overlay scenes broadcaster",
+ "image": "pictures/obs-studio.svg",
+ "url": "https://en.wikipedia.org/wiki/OBS_Studio",
+ "aka": [
+  "Open Broadcaster Software"
+ ],
+ "ready": [
+  {
+   "name": "OBS Studio",
+   "by": "OBS Project",
+   "url": "https://obsproject.com",
+   "code": "https://github.com/obsproject/obs-studio",
+   "licence": "GPL-2.0",
+   "note": "GPL. Windows, macOS and Linux app."
+  }
+ ],
+ "links": [
+  "live-streaming",
+  "screen-recording"
+ ],
+ "next": [
+  {
+   "ask": "How will it send the feed?",
+   "of": [
+    "rtmp-ingest",
+    "srt-protocol",
+    "whip-whep"
+   ]
+  },
+  {
+   "ask": "Where will it go?",
+   "of": [
+    "mux",
+    "cloudflare-stream",
+    "owncast",
+    "mediamtx",
+    "peertube"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

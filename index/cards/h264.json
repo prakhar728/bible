@@ -1,0 +1,22 @@
+{
+ "id": "h264",
+ "topic": "video-streaming",
+ "name": "H.264",
+ "when": "now",
+ "say": "Just give me a video that plays everywhere",
+ "what": "The old, safe video codec that browsers, phones and TVs handle, often with special hardware. Files are bigger than with newer codecs, and it is patented, so check licensing for commercial products.",
+ "tell": "Encode H.264 video with AAC audio in MP4 as the default that always works. Use a widely supported profile and 8-bit 4:2:0 colour (FFmpeg: -c:v libx264 -pix_fmt yuv420p). For streaming, make several sizes and put a keyframe every 2 seconds.",
+ "words": "avc x264 mp4 compatible default codec iphone android universal",
+ "image": "pictures/h264.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs",
+ "aka": [
+  "AVC",
+  "Advanced Video Coding"
+ ],
+ "pick": "The safe default: choose it unless bandwidth costs hurt.",
+ "links": [
+  "video-container",
+  "bitrate-ladder"
+ ],
+ "colour": "#ee8db6"
+}

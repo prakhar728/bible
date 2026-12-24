@@ -1,0 +1,32 @@
+{
+ "id": "skill-rating",
+ "topic": "multiplayer-deep",
+ "name": "Skill rating",
+ "when": "later",
+ "say": "Work out how good each player is in teams",
+ "what": "Systems such as Glicko-2, TrueSkill or OpenSkill keep a guess of each player’s skill and how sure it is. New players move fast, known ones slowly. TrueSkill is Microsoft’s, with patents and a trademark: check before selling a game with it.",
+ "tell": "Store a rating and an uncertainty per player and mode. Update after each match, and match on the rating while widening the range for uncertain players. Keep any visible rank separate from the hidden number.",
+ "words": "mmr glicko trueskill openskill hidden rank uncertainty ladder",
+ "url": "https://en.wikipedia.org/wiki/Glicko_rating_system",
+ "image": "pictures/skill-rating.svg",
+ "links": [
+  "elo-rating",
+  "matchmaking",
+  "ranked-season"
+ ],
+ "pick": "Pick this for teams or many players; Elo suits one against one.",
+ "aka": [
+  "MMR"
+ ],
+ "ready": [
+  {
+   "name": "openskill.py",
+   "by": "Vivek Joshy",
+   "url": "https://openskill.me/en/stable/",
+   "code": "https://github.com/vivekjoshy/openskill.py",
+   "licence": "MIT",
+   "note": "Python. Team and free-for-all ratings."
+  }
+ ],
+ "colour": "#f5a25d"
+}

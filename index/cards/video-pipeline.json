@@ -1,0 +1,52 @@
+{
+ "id": "video-pipeline",
+ "topic": "video-streaming",
+ "name": "Video pipeline",
+ "when": "now",
+ "say": "I want video in my app",
+ "what": "Everything between a camera or a file and someone’s screen: get it in, convert, store, deliver, play. Uploaded clips, live shows and calls are built differently, and each step costs money or can break.",
+ "tell": "Decide first whether people watch later, watch live, or talk to each other. For uploads: send files straight to storage or a video host, convert in a background job, keep the original, deliver through a CDN and track each video’s status. Treat every upload as untrusted.",
+ "words": "add videos upload stream share clips hosting processing workflow encoding media backend",
+ "image": "pictures/video-pipeline.svg",
+ "url": "https://www.mux.com/docs/guides/upload-files-directly",
+ "links": [
+  "video-player",
+  "adaptive-streaming",
+  "video-storage-cost"
+ ],
+ "next": [
+  {
+   "ask": "Uploaded, live, or a call?",
+   "of": [
+    "video-on-demand",
+    "live-streaming",
+    "webrtc"
+   ]
+  },
+  {
+   "ask": "For people who can’t hear or see it?",
+   "of": [
+    "captions",
+    "live-captions",
+    "audio-description"
+   ]
+  },
+  {
+   "ask": "How do you keep it cheap?",
+   "of": [
+    "bitrate-ladder",
+    "cdn",
+    "av1"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "file-upload-attack",
+    "egress-fee"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

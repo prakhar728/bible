@@ -1,0 +1,23 @@
+{
+ "id": "vertex-shader",
+ "topic": "shaders",
+ "name": "Vertex shader",
+ "when": "now",
+ "say": "Bend and wave the shape itself",
+ "what": "A program the graphics chip runs once for every corner point of a 3D shape, to decide where that point lands on screen. Move the points and the shape waves or swells. A shape with few points can't bend smoothly.",
+ "tell": "Move vertices in the vertex shader using position and a time uniform, and give the mesh enough subdivisions for a smooth bend. If lighting or shadows matter, update the normals and the shadow pass to match.",
+ "words": "vertex corner point wave flag wobble deform bend geometry animation",
+ "image": "pictures/vertex-shader.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/GLSL_Shaders",
+ "links": [
+  "fragment-shader",
+  "varying",
+  "displacement-map"
+ ],
+ "try": {
+  "off": "pictures/vertex-shader-off.svg",
+  "on": "pictures/vertex-shader-on.svg",
+  "see": "The same flag. On, the program moves its corner points and it ripples."
+ },
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,75 @@
+{
+ "id": "fragment-shader",
+ "topic": "shaders",
+ "name": "Fragment shader",
+ "when": "now",
+ "say": "Make a glowing, moving background",
+ "what": "A tiny program the graphics chip runs for every pixel a shape covers, all at once, to pick its colour. Each pixel can't see what the others are doing, so you have to think in formulas, not in brush strokes.",
+ "tell": "Write a fragment shader that works out each pixel's colour from its position (UV coordinates) and a time uniform. Keep it cheap and test on a phone. For a background, stop or slow it under reduced motion, and never flash more than three times a second.",
+ "words": "per pixel colour program gpu procedural animated background wallpaper",
+ "image": "pictures/fragment-shader.svg",
+ "url": "https://thebookofshaders.com/01/",
+ "links": [
+  "shader",
+  "vertex-shader",
+  "uv-coordinates"
+ ],
+ "aka": [
+  "Pixel shader"
+ ],
+ "ready": [
+  {
+   "name": "glslViewer",
+   "by": "Patricio Gonzalez Vivo",
+   "url": "https://github.com/patriciogonzalezvivo/glslViewer",
+   "code": "https://github.com/patriciogonzalezvivo/glslViewer",
+   "licence": "BSD-3-Clause",
+   "note": "Runs a GLSL file live from the terminal."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "webgl",
+    "webgpu",
+    "godot-shader",
+    "shader-graph",
+    "hlsl",
+    "metal-shading",
+    "agsl-shader"
+   ]
+  },
+  {
+   "ask": "Which look?",
+   "of": [
+    "shader-noise",
+    "bloom",
+    "water-shader",
+    "dissolve-shader",
+    "domain-warping",
+    "feedback-buffer"
+   ]
+  },
+  {
+   "ask": "Where do you try ideas?",
+   "of": [
+    "shadertoy",
+    "shader-graph",
+    "babylon-node-material",
+    "touchdesigner"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "gpu-cost",
+    "flashing-content",
+    "shader-precision"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,60 @@
+{
+ "id": "video-on-demand",
+ "topic": "video-streaming",
+ "name": "Video on demand",
+ "when": "either",
+ "say": "People watch my videos whenever they like",
+ "what": "Videos are uploaded once and played later, at any time, rather than as they happen. You can prepare every size in advance, but each file you keep and each view costs something.",
+ "tell": "Upload straight to a video host or to storage, convert once in the background, and show the video only when it is ready. Keep the original. A short clip can be one MP4 with its index at the front; longer videos need adaptive streaming. Offer captions.",
+ "words": "vod uploaded recorded clips library watch later catalogue course lessons replay",
+ "image": "pictures/video-on-demand.svg",
+ "url": "https://en.wikipedia.org/wiki/Video_on_demand",
+ "aka": [
+  "VOD"
+ ],
+ "pick": "Clips and lessons people watch after you upload them.",
+ "links": [
+  "fast-start",
+  "adaptive-streaming",
+  "poster-frame"
+ ],
+ "next": [
+  {
+   "ask": "A hosted service or your own?",
+   "of": [
+    "mux",
+    "cloudflare-stream",
+    "bunny-stream",
+    "transcoding",
+    "peertube"
+   ]
+  },
+  {
+   "ask": "How will big files get in?",
+   "of": [
+    "resumable-upload",
+    "tus-protocol",
+    "presigned-url"
+   ]
+  },
+  {
+   "ask": "Which format?",
+   "of": [
+    "h264",
+    "av1",
+    "vp9",
+    "hevc"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which player shows it?",
+   "of": [
+    "video-js",
+    "hls-js",
+    "shaka-player"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

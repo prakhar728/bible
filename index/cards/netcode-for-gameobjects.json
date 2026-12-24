@@ -1,0 +1,35 @@
+{
+ "id": "netcode-for-gameobjects",
+ "topic": "multiplayer-deep",
+ "name": "Netcode for GameObjects",
+ "when": "either",
+ "say": "Unity’s own way to add multiplayer",
+ "what": "Unity’s official package for syncing objects and calling functions across players. It fits the usual Unity workflow. Its licence only allows use in Unity projects, and new versions need a recent Unity.",
+ "tell": "Add the Netcode for GameObjects package and check which Unity version the release needs. Put a NetworkObject on shared things, use NetworkVariables for lasting values and RPCs for one-off events, and test as host plus client.",
+ "words": "ngo official c# networkobject package multiplayer services",
+ "url": "https://docs.unity3d.com/Packages/com.unity.netcode.gameobjects@3.3/manual/index.html",
+ "image": "pictures/netcode-for-gameobjects.svg",
+ "links": [
+  "unity",
+  "mirror-networking",
+  "fishnet"
+ ],
+ "pick": "Pick this to stay with Unity’s official tools.",
+ "next": [
+  {
+   "ask": "Who runs the match?",
+   "of": [
+    "listen-server",
+    "dedicated-server"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "network-emulation",
+    "unity-test-framework"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

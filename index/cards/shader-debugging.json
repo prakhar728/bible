@@ -1,0 +1,44 @@
+{
+ "id": "shader-debugging",
+ "topic": "shaders",
+ "name": "Debugging shaders",
+ "when": "now",
+ "say": "My screen is black and there is no error",
+ "what": "You can't print from inside a shader. People read the compile log, paint suspect values as colours, and capture one frame with a tool that lists every draw. It takes patience, but it turns guessing into looking.",
+ "tell": "Check compile and link logs first. Then output the suspect value as the pixel colour (red for bad, green for fine) and simplify until something shows. Capture a frame with Spector.js for WebGL or RenderDoc for native apps.",
+ "words": "debug black screen compile error frame capture print colour",
+ "image": "pictures/shader-debugging.svg",
+ "url": "https://github.com/BabylonJS/Spector.js",
+ "links": [
+  "shader-precision",
+  "uv-coordinates",
+  "gpu-context-lost"
+ ],
+ "ready": [
+  {
+   "name": "Spector.js",
+   "by": "Babylon.js team",
+   "url": "https://spector.babylonjs.com/",
+   "code": "https://github.com/BabylonJS/Spector.js",
+   "licence": "MIT",
+   "note": "Captures a WebGL frame, call by call."
+  },
+  {
+   "name": "WebGPU Inspector",
+   "by": "Brendan Duncan",
+   "url": "https://github.com/brendan-duncan/webgpu_inspector",
+   "code": "https://github.com/brendan-duncan/webgpu_inspector",
+   "licence": "MIT",
+   "note": "Browser extension for WebGPU pages."
+  },
+  {
+   "name": "RenderDoc",
+   "by": "Baldur Karlsson",
+   "url": "https://renderdoc.org/",
+   "code": "https://github.com/baldurk/renderdoc",
+   "licence": "MIT",
+   "note": "Frame debugger for native apps."
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "directus",
+ "topic": "cms-tools",
+ "name": "Directus",
+ "when": "either",
+ "say": "Put an editing screen on my database",
+ "what": "Wraps a SQL database in an editing screen and an API, so people can manage rows without writing queries. It is source-available, not open source: free within limits, or for firms under $5M revenue and 50 staff; bigger use is paid.",
+ "tell": "Point Directus at your SQL database, set permissions per role and field before inviting anyone, keep public access off and keep it updated. Check the licence first: the free tier caps seats and tables, and the small-firm grant needs a key. Back up before changing the data model.",
+ "words": "database admin gui no code backend api over rows spreadsheet view internal tool",
+ "image": "pictures/directus.svg",
+ "url": "https://directus.com/docs/getting-started/overview",
+ "pick": "Pick this if the data already lives in a SQL database.",
+ "links": [
+  "headless-cms",
+  "cms-roles",
+  "rest-api"
+ ],
+ "next": [
+  {
+   "ask": "Which database?",
+   "of": [
+    "postgresql",
+    "mysql",
+    "mariadb",
+    "sqlite"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

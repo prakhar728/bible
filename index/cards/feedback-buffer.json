@@ -1,0 +1,24 @@
+{
+ "id": "feedback-buffer",
+ "topic": "shaders",
+ "name": "Feedback buffer",
+ "when": "later",
+ "say": "Leave glowing trails behind moving things",
+ "what": "The last frame is fed back in as an input for the next one, often faded or zoomed a little. It gives trails, echoes and endless tunnels. Without enough fading the screen fills up and washes out.",
+ "tell": "Keep the previous frame in a texture and blend it under the new one: new = max(current, previous * fade), with fade a little under 1. Use two textures and swap them. Clear both on start and resize, and avoid rapid flashing.",
+ "words": "trails ghosting motion smear previous frame accumulation tunnel video",
+ "image": "pictures/feedback-buffer.svg",
+ "url": "https://derivative.ca/UserGuide/Feedback_TOP",
+ "links": [
+  "ping-pong-buffer",
+  "render-target",
+  "flashing-content"
+ ],
+ "try": {
+  "off": "pictures/feedback-buffer-off.svg",
+  "on": "pictures/feedback-buffer-on.svg",
+  "see": "The same moving dot. On, earlier frames stay behind and fade."
+ },
+ "pick": "Pick this for trails and endless echoes.",
+ "colour": "#56c7c0"
+}

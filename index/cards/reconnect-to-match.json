@@ -1,0 +1,18 @@
+{
+ "id": "reconnect-to-match",
+ "topic": "multiplayer-deep",
+ "name": "Rejoin a match",
+ "when": "later",
+ "say": "My app closed, put me back in the game",
+ "what": "A dropped player returns to the same match and gets the current state. The server must remember who they are and keep the seat, and their screen must rebuild from scratch without old leftovers.",
+ "tell": "Save the match ID on the device and tie the seat to the signed-in player, not the connection. On return, check they belong, send a full snapshot, then resume updates. Say so if the match has ended.",
+ "words": "reconnect rejoin crash disconnected come back resume session mid game",
+ "url": "https://docs.unity3d.com/Packages/com.unity.netcode.gameobjects@3.3/manual/advanced-topics/reconnecting-mid-game.html",
+ "image": "pictures/reconnect-to-match.svg",
+ "links": [
+  "reconnect-window",
+  "auto-reconnect",
+  "bot-backfill"
+ ],
+ "colour": "#f5a25d"
+}

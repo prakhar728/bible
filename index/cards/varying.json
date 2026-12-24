@@ -1,0 +1,18 @@
+{
+ "id": "varying",
+ "topic": "shaders",
+ "name": "Varying",
+ "when": "later",
+ "say": "Blend a value smoothly across a shape",
+ "what": "A value the vertex shader sets at each corner and hands to the fragment shader. In between, the chip mixes the corner values for you, so three coloured corners make a smooth triangle. It's how most data travels between the two.",
+ "tell": "Pass per-corner data (UVs, colour, normals) from the vertex shader to the fragment shader as varyings, with matching names and types. Move maths that changes evenly across a triangle into the vertex shader. Re-normalise interpolated normals per pixel.",
+ "words": "interpolate interpolation pass data between shaders triangle corners",
+ "image": "pictures/varying.svg",
+ "url": "https://webglfundamentals.org/webgl/lessons/webgl-how-it-works.html",
+ "links": [
+  "vertex-shader",
+  "fragment-shader",
+  "uniform-value"
+ ],
+ "colour": "#56c7c0"
+}

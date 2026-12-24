@@ -1,0 +1,48 @@
+{
+ "id": "compute-shader",
+ "topic": "shaders",
+ "name": "Compute shader",
+ "when": "later",
+ "say": "Use the graphics chip to crunch numbers",
+ "what": "A program for the graphics chip that draws nothing: thousands of small workers read and write lists of data side by side. Great for particles and simulations. WebGL doesn't have it, and reading results back to your code is slow.",
+ "tell": "Use a compute shader for large sets of independent items (WebGPU, Metal, Direct3D or Vulkan). Keep the data on the GPU between frames. WebGPU: start with a workgroup size of 64 and provide a fallback where WebGPU is missing.",
+ "words": "gpgpu parallel gpu maths simulation kernel workgroup number crunching",
+ "image": "pictures/compute-shader.svg",
+ "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-compute-shaders.html",
+ "links": [
+  "ping-pong-buffer",
+  "webgpu",
+  "gpu-particles"
+ ],
+ "ready": [
+  {
+   "name": "WebGPU Samples",
+   "by": "WebGPU working group",
+   "url": "https://webgpu.github.io/webgpu-samples/",
+   "code": "https://github.com/webgpu/webgpu-samples",
+   "licence": "BSD-3-Clause",
+   "note": "Live WGSL demos with their source."
+  }
+ ],
+ "pick": "Pick this on WebGPU or native, not WebGL.",
+ "next": [
+  {
+   "ask": "Write it in what?",
+   "of": [
+    "wgsl",
+    "three-tsl",
+    "hlsl",
+    "glsl",
+    "metal-shading"
+   ]
+  },
+  {
+   "ask": "What will you make with it?",
+   "of": [
+    "gpu-particles"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

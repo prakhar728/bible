@@ -1,0 +1,29 @@
+{
+ "id": "steamworks-networking",
+ "topic": "multiplayer-deep",
+ "name": "Steam networking",
+ "when": "either",
+ "say": "Use Steam to connect my players",
+ "what": "Steam gives lobbies and message APIs that send traffic through Valve’s relays, hiding players’ addresses. The relays need a version of your game on Steam. The open-source copy of the library can’t use them.",
+ "tell": "Use ISteamMatchmaking for lobbies and ISteamNetworkingSockets or ISteamNetworkingMessages to send; avoid the deprecated ISteamNetworking. Keep the transport swappable if you also ship outside Steam.",
+ "words": "steam p2p datagram sdr lobbies valve gamenetworkingsockets invite friends",
+ "url": "https://partner.steamgames.com/doc/features/multiplayer/networking",
+ "image": "pictures/steamworks-networking.svg",
+ "links": [
+  "steam-release",
+  "relay-server",
+  "lobby"
+ ],
+ "pick": "Pick this if the game ships on Steam.",
+ "ready": [
+  {
+   "name": "GameNetworkingSockets",
+   "by": "Valve",
+   "url": "https://partner.steamgames.com/doc/features/multiplayer/networking",
+   "code": "https://github.com/ValveSoftware/GameNetworkingSockets",
+   "licence": "BSD-3-Clause",
+   "note": "C++. The messaging part, without the relays."
+  }
+ ],
+ "colour": "#f5a25d"
+}

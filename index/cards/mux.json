@@ -1,0 +1,44 @@
+{
+ "id": "mux",
+ "topic": "video-streaming",
+ "name": "Mux",
+ "when": "either",
+ "say": "Just give me a video API that handles it",
+ "what": "A paid service: you send it a video file or a live feed, it converts, stores and delivers it, and gives back an ID to play. Convenient, but you pay by the minute and your library lives with them.",
+ "tell": "Create a direct upload from your server so the file never passes through it, wait for the webhook saying the asset is ready, and play it by playback ID. Keep API keys on the server, use signed playback for private video, and keep your originals.",
+ "words": "hosted video api encoding service upload playback live paid",
+ "image": "pictures/mux.svg",
+ "url": "https://www.mux.com/docs/guides/upload-files-directly",
+ "pick": "Developer-friendly API with built-in viewer analytics.",
+ "links": [
+  "video-analytics",
+  "video-storage-cost"
+ ],
+ "next": [
+  {
+   "ask": "Which player shows it?",
+   "of": [
+    "video-js",
+    "hls-js",
+    "shaka-player"
+   ]
+  },
+  {
+   "ask": "Who may watch?",
+   "of": [
+    "signed-video-url",
+    "drm"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Going live too?",
+   "of": [
+    "rtmp-ingest",
+    "low-latency-hls"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

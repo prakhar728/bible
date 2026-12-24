@@ -1,0 +1,29 @@
+{
+ "id": "ggpo",
+ "topic": "multiplayer-deep",
+ "name": "GGPO-style rollback",
+ "when": "either",
+ "say": "Ready-made rollback for my fighting game",
+ "what": "A library that runs rollback for you: it guesses the other player’s input and replays frames when wrong. GGPO made this popular, but its own code has had no commits since 2019, so use a maintained one, such as GGRS for Rust.",
+ "tell": "Make the game able to save, load and re-run a frame with identical results from the same inputs. Then plug in a rollback library: GGRS for Rust, or one for your engine. Test by forcing rollbacks every frame.",
+ "words": "good game peace out fighting ggrs emulator online versus resimulate",
+ "url": "https://github.com/gschup/ggrs",
+ "image": "pictures/ggpo.svg",
+ "links": [
+  "rollback-netcode",
+  "state-desync",
+  "input-delay"
+ ],
+ "pick": "Fighting games: don’t write rollback yourself. GGRS is Rust.",
+ "ready": [
+  {
+   "name": "GGRS",
+   "by": "gschup",
+   "url": "https://github.com/gschup/ggrs",
+   "code": "https://github.com/gschup/ggrs",
+   "licence": "MIT",
+   "note": "Rust take on GGPO. MIT or Apache-2.0."
+  }
+ ],
+ "colour": "#f5a25d"
+}

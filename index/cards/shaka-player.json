@@ -1,0 +1,29 @@
+{
+ "id": "shaka-player",
+ "topic": "video-streaming",
+ "name": "Shaka Player",
+ "when": "either",
+ "say": "One player for streams and locked videos",
+ "what": "Google’s open-source player library for both DASH and HLS, with support for DRM and saving for offline. It is more to set up than a simple player, and DRM still needs a licence server.",
+ "tell": "Attach Shaka Player to a video element and load the .mpd or .m3u8 address. For DRM, give it your licence server for each key system and test on every target browser; Safari uses FairPlay. Show its errors by code so support can act.",
+ "words": "dash player widevine fairplay playready offline google library",
+ "image": "pictures/shaka-player.svg",
+ "url": "https://github.com/shaka-project/shaka-player",
+ "pick": "When you need DASH, DRM or offline playback.",
+ "ready": [
+  {
+   "name": "Shaka Player",
+   "by": "Shaka Project",
+   "url": "https://shaka-player-demo.appspot.com/",
+   "code": "https://github.com/shaka-project/shaka-player",
+   "licence": "Apache-2.0",
+   "note": "DASH and HLS, DRM, offline."
+  }
+ ],
+ "links": [
+  "drm",
+  "mpeg-dash",
+  "video-player"
+ ],
+ "colour": "#ee8db6"
+}

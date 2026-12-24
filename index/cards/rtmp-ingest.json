@@ -1,0 +1,41 @@
+{
+ "id": "rtmp-ingest",
+ "topic": "video-streaming",
+ "name": "RTMP",
+ "when": "either",
+ "say": "Where do I paste this stream key?",
+ "what": "The old but very common way streaming software sends a live feed to a server: an address plus a secret key. It came from Flash; viewers no longer watch with it, only the sending side uses it.",
+ "tell": "Give each broadcaster a server address and a secret stream key, use RTMPS (encrypted) where the service offers it, and let people reset a leaked key. The server converts the feed to HLS or similar for viewers. Start with H.264 video and AAC audio.",
+ "words": "stream key server url ingest rtmps twitch youtube publish",
+ "image": "pictures/rtmp-ingest.svg",
+ "url": "https://en.wikipedia.org/wiki/Real-Time_Messaging_Protocol",
+ "aka": [
+  "Real-Time Messaging Protocol",
+  "RTMPS"
+ ],
+ "pick": "The safe choice: nearly every tool and service takes it.",
+ "links": [
+  "live-streaming",
+  "srt-protocol"
+ ],
+ "next": [
+  {
+   "ask": "What receives the feed?",
+   "of": [
+    "mux",
+    "cloudflare-stream",
+    "mediamtx",
+    "owncast",
+    "peertube"
+   ]
+  },
+  {
+   "ask": "What sends it?",
+   "of": [
+    "obs-studio",
+    "ffmpeg"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

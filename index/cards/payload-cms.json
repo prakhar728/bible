@@ -1,0 +1,48 @@
+{
+ "id": "payload-cms",
+ "topic": "cms-tools",
+ "name": "Payload",
+ "when": "either",
+ "say": "Put the admin screen inside my Next.js app",
+ "what": "An open-source TypeScript CMS that installs into a Next.js app, so the site and its admin screen are one codebase. You describe content in code. Its team joined Figma in 2025 and said it stays open source.",
+ "tell": "Add Payload to a Next.js app, keep it updated (3.90 fixed serious holes) and define collections and fields in the config. Write access rules for every collection, since they decide who reads and writes. Use database migrations for schema changes and keep uploads in storage that survives a redeploy.",
+ "words": "nextjs headless admin collections config code first fullstack backend figma",
+ "image": "pictures/payload-cms.svg",
+ "url": "https://payloadcms.com/docs/getting-started/what-is-payload",
+ "pick": "Pick this if your site is Next.js and you like code.",
+ "ready": [
+  {
+   "name": "Payload",
+   "by": "Payload",
+   "url": "https://payloadcms.com",
+   "code": "https://github.com/payloadcms/payload",
+   "licence": "MIT",
+   "note": "Installs inside a Next.js app."
+  }
+ ],
+ "links": [
+  "headless-cms",
+  "nextjs",
+  "content-model"
+ ],
+ "next": [
+  {
+   "ask": "Which database?",
+   "of": [
+    "postgresql",
+    "mongodb",
+    "sqlite"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "vercel",
+    "netlify",
+    "cloudflare-workers",
+    "hosting-provider"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

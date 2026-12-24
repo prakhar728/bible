@@ -1,0 +1,29 @@
+{
+ "id": "water-shader",
+ "topic": "shaders",
+ "image": "pictures/water-shader.svg",
+ "name": "Water shader",
+ "when": "either",
+ "say": "Make water that moves and catches light",
+ "what": "Fakes water on a surface: waves move its points or bend its normals, and it reflects more when seen at a low angle. It looks like water but doesn't behave like it: floating and splashes are separate work.",
+ "tell": "Move a subdivided plane with a few waves of different size and direction, or scroll two normal maps across it. Add a Fresnel term, low roughness and a depth colour. If things float, work out the same wave height in game code.",
+ "words": "ocean sea lake ripples waves reflection pond liquid surface",
+ "pick": "Pick this for a sea, pond or pool.",
+ "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/your_first_shader/your_second_3d_shader.html",
+ "links": [
+  "vertex-shader",
+  "fresnel",
+  "normal-map"
+ ],
+ "ready": [
+  {
+   "name": "three.js ocean demo",
+   "by": "three.js",
+   "url": "https://threejs.org/examples/webgl_shaders_ocean.html",
+   "code": "https://github.com/mrdoob/three.js",
+   "licence": "MIT",
+   "note": "Moving sea and sky, with sliders."
+  }
+ ],
+ "colour": "#56c7c0"
+}

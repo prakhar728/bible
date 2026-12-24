@@ -1,0 +1,27 @@
+{
+ "id": "input-delay",
+ "topic": "multiplayer-deep",
+ "name": "Input delay",
+ "when": "either",
+ "say": "Make both sides act on the same frame",
+ "what": "The game holds your own button press for a few frames so the other player’s can arrive, then plays both together. Simple and fair, but it feels heavy when the connection is slow or uneven.",
+ "tell": "Queue each input for a fixed number of frames in the future and send it at once. Run a frame only when both players’ inputs for it are in. Keep the delay as small as the connection allows.",
+ "words": "delay-based fighting game heavy controls frames wait versus buffer frames",
+ "url": "https://words.infil.net/w02-netcode.html",
+ "image": "pictures/input-delay.svg",
+ "links": [
+  "rollback-netcode",
+  "deterministic-lockstep",
+  "jitter-buffer"
+ ],
+ "try": {
+  "off": "pictures/input-delay-off.svg",
+  "on": "pictures/input-delay-on.svg",
+  "see": "Two screens. Off, one punches first. On, both wait a beat and punch together."
+ },
+ "aka": [
+  "Delay-based netcode"
+ ],
+ "pick": "Simpler than rollback. Fine when players are close and pings are low.",
+ "colour": "#f5a25d"
+}

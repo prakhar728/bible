@@ -1,0 +1,46 @@
+{
+ "id": "godot-multiplayer",
+ "topic": "multiplayer-deep",
+ "name": "Godot multiplayer",
+ "when": "either",
+ "say": "Add online play to my Godot game",
+ "what": "Godot’s built-in high-level networking: connect peers, call functions remotely and sync nodes. The usual setup uses UDP, which a web export can’t; browser games need WebSocket or WebRTC instead.",
+ "tell": "Godot: create a peer (ENetMultiplayerPeer, or WebSocket or WebRTC for web), use @rpc functions and MultiplayerSynchronizer and Spawner nodes, and check the sender on anything a client may call.",
+ "words": "enet multiplayerapi synchronizer spawner built-in online high-level",
+ "url": "https://docs.godotengine.org/en/stable/tutorials/networking/high_level_multiplayer.html",
+ "image": "pictures/godot-multiplayer.svg",
+ "links": [
+  "godot",
+  "game-rpc",
+  "ws"
+ ],
+ "pick": "The natural choice if the game is already in Godot.",
+ "ready": [
+  {
+   "name": "netfox",
+   "by": "Fox’s Sake Studio",
+   "url": "https://foxssake.github.io/netfox/",
+   "code": "https://github.com/foxssake/netfox",
+   "licence": "MIT",
+   "note": "Godot. Adds rollback and smoothing."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Who runs the match?",
+   "of": [
+    "listen-server",
+    "dedicated-server"
+   ]
+  },
+  {
+   "ask": "Playing in a browser?",
+   "of": [
+    "ws",
+    "webrtc"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

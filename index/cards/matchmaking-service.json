@@ -1,0 +1,37 @@
+{
+ "id": "matchmaking-service",
+ "topic": "multiplayer-deep",
+ "name": "Matchmaking service",
+ "when": "later",
+ "say": "Rent the thing that builds the teams",
+ "what": "A server that holds waiting players and groups them by your rules, such as skill, region and party. Strict rules give better matches and longer waits, and a small player base makes that trade sharp.",
+ "tell": "Send each ticket with skill, region, mode and party. Start with loose rules and widen them as the wait grows. Log waiting times and match balance so you can tune it.",
+ "words": "tickets flexmatch matchmaker rules find opponents backend hosted pool",
+ "url": "https://docs.aws.amazon.com/gameliftservers/latest/flexmatchguide/match-intro.html",
+ "image": "pictures/matchmaking-service.svg",
+ "links": [
+  "matchmaking",
+  "lobby",
+  "bot-backfill"
+ ],
+ "next": [
+  {
+   "ask": "Which service?",
+   "of": [
+    "nakama",
+    "edgegap",
+    "gamelift",
+    "steamworks-networking",
+    "epic-online-services"
+   ]
+  },
+  {
+   "ask": "How will you judge skill?",
+   "of": [
+    "skill-rating",
+    "elo-rating"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

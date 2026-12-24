@@ -1,0 +1,19 @@
+{
+ "id": "dissolve-shader",
+ "topic": "shaders",
+ "image": "pictures/dissolve-shader.svg",
+ "name": "Dissolve effect",
+ "when": "either",
+ "say": "Make it burn away into nothing",
+ "what": "Compares noise at each pixel with a rising threshold and throws away the pixels below it, so a thing is eaten away in patches. Colouring the rim gives a burning edge. Thrown-away pixels aren't see-through fades: they are simply gone.",
+ "tell": "In the fragment shader, sample noise and discard pixels where it is below a progress uniform going from 0 to 1. Colour a thin band just above the threshold as a glowing edge. Make shadows use the same test, and check that 0 and 1 show all and nothing.",
+ "words": "burn disintegrate fade away vanish teleport death threshold alpha clip",
+ "pick": "Pick this when something should appear or vanish.",
+ "url": "https://www.cyanilux.com/tutorials/dissolve-shader-breakdown/",
+ "links": [
+  "shader-noise",
+  "fragment-shader",
+  "bloom"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "decap-cms",
+ "topic": "cms-tools",
+ "name": "Decap CMS",
+ "when": "either",
+ "say": "Add an /admin page to my static site",
+ "what": "An open-source editor you drop into a static site, usually at /admin, that saves each change to your Git repo. It was called Netlify CMS. Editors need a login set up, which takes more work than the editor itself.",
+ "tell": "Add the admin page and a config file listing your content folders and fields. Use version 3.19 or newer, as older ones had security holes. Decide how editors log in: the GitHub backend needs push access to the repo. Use the rich text widget, not the deprecated Markdown one.",
+ "words": "cms git based admin folder jamstack config yml static editor",
+ "image": "pictures/decap-cms.svg",
+ "url": "https://decapcms.org/docs/intro/",
+ "aka": [
+  "Netlify CMS"
+ ],
+ "pick": "Pick this to add editing to almost any static site.",
+ "ready": [
+  {
+   "name": "Decap CMS",
+   "by": "Decap team",
+   "url": "https://decapcms.org",
+   "code": "https://github.com/decaporg/decap-cms",
+   "licence": "MIT",
+   "note": "Git-based. Works with most generators."
+  }
+ ],
+ "links": [
+  "static-site-generator",
+  "editorial-workflow"
+ ],
+ "next": [
+  {
+   "ask": "What builds your site?",
+   "of": [
+    "hugo",
+    "eleventy",
+    "astro",
+    "nextjs",
+    "docusaurus"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

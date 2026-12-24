@@ -1,0 +1,35 @@
+{
+ "id": "unreal-replication",
+ "topic": "multiplayer-deep",
+ "name": "Unreal replication",
+ "when": "either",
+ "say": "Sync my Unreal game between players",
+ "what": "Unreal’s built-in system: the server holds the real game and copies marked objects and values to clients. It is powerful, but you must say what gets copied, and adding it late means reworking much of the game.",
+ "tell": "Unreal: set bReplicates on actors that matter, mark properties Replicated or ReplicatedUsing, and use RPCs for one-off actions. Change state on the server only. Test with more than one player from the start.",
+ "words": "ue5 actors replicated property blueprint c++ built-in multiplayer unreal networking",
+ "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/replicate-actor-properties-in-unreal-engine",
+ "image": "pictures/unreal-replication.svg",
+ "links": [
+  "unreal-engine",
+  "game-rpc",
+  "game-state-sync"
+ ],
+ "pick": "The natural choice if the game is already in Unreal.",
+ "next": [
+  {
+   "ask": "Who runs the match?",
+   "of": [
+    "listen-server",
+    "dedicated-server"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "network-emulation",
+    "unreal-automation-tests"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

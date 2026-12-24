@@ -1,0 +1,22 @@
+{
+ "id": "agsl-shader",
+ "topic": "shaders",
+ "image": "pictures/agsl-shader.svg",
+ "name": "AGSL",
+ "when": "either",
+ "say": "Custom effects in my Android app",
+ "aka": [
+  "Android Graphics Shading Language"
+ ],
+ "what": "Android's language for small pixel shaders inside apps, close to GLSL and usable with Jetpack Compose. It needs Android 13 or newer, so older phones need a plain fallback. Pasted GLSL needs changes, and y starts at the top.",
+ "tell": "Android: write the effect in AGSL, load it with RuntimeShader and set its uniforms from code (Compose: draw with a ShaderBrush). Use it only on Android 13 (API 33) and later and show a simple fallback below that. Flip y when porting GLSL.",
+ "words": "android skia compose runtimeshader phone ripple mobile",
+ "pick": "Pick this for a native Android app.",
+ "url": "https://developer.android.com/develop/ui/views/graphics/agsl",
+ "links": [
+  "glsl",
+  "jetpack-compose",
+  "metal-shading"
+ ],
+ "colour": "#56c7c0"
+}

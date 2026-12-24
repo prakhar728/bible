@@ -1,0 +1,38 @@
+{
+ "id": "ping-pong-buffer",
+ "topic": "shaders",
+ "name": "Ping-pong buffer",
+ "when": "later",
+ "say": "Let my effect remember what it did last",
+ "what": "A shader can't safely read and write the same texture, so you keep two: read A and write B, then swap. It is how WebGL runs simulations such as fluids and life games. Forget the swap and nothing moves.",
+ "tell": "Keep two render targets of the same size. Each step, read from one, write to the other, then swap. Use a float or half-float format for simulation values and check that the device can render to it. three.js: GPUComputationRenderer does this.",
+ "words": "double buffer swap fbo gpgpu simulation state previous frame",
+ "image": "pictures/ping-pong-buffer.svg",
+ "url": "https://webglfundamentals.org/webgl/lessons/webgl-gpgpu.html",
+ "links": [
+  "feedback-buffer",
+  "render-target",
+  "reaction-diffusion"
+ ],
+ "pick": "Pick this if you must run on WebGL.",
+ "ready": [
+  {
+   "name": "three.js GPGPU birds",
+   "by": "three.js",
+   "url": "https://threejs.org/examples/webgl_gpgpu_birds.html",
+   "code": "https://github.com/mrdoob/three.js",
+   "licence": "MIT",
+   "note": "Positions kept in textures, live."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What does it write to?",
+   "of": [
+    "render-target"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

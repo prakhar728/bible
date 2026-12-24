@@ -1,0 +1,26 @@
+{
+ "id": "redirect-map",
+ "topic": "cms-tools",
+ "name": "Redirects",
+ "when": "later",
+ "say": "Old links should still work after we move",
+ "what": "A list that sends each old address to its new one, so bookmarks and search results still land. Without it people hit “not found”. Sending everything to the home page is nearly as bad.",
+ "tell": "Before a move, list old addresses and match each to the closest new page. Return a permanent redirect (301 or 308) from the server, avoid chains, keep the redirects long after launch and watch the logs for missing pages.",
+ "words": "301 url changes broken links 404 site relaunch permanent forwarding rules",
+ "image": "pictures/redirect-map.svg",
+ "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+ "aka": [
+  "URL redirects"
+ ],
+ "links": [
+  "content-migration",
+  "slug",
+  "sitemap"
+ ],
+ "try": {
+  "off": "pictures/redirect-map-off.svg",
+  "on": "pictures/redirect-map-on.svg",
+  "see": "An old bookmark. On, the visitor is sent on to the new page."
+ },
+ "colour": "#56c7c0"
+}

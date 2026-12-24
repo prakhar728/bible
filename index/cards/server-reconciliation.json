@@ -1,0 +1,23 @@
+{
+ "id": "server-reconciliation",
+ "topic": "multiplayer-deep",
+ "name": "Server reconciliation",
+ "when": "later",
+ "say": "My character keeps snapping backwards",
+ "what": "When the server’s answer arrives, it is already old. The game takes that answer, then replays the moves you made since, so you don’t jump back. It goes with client-side prediction.",
+ "tell": "Number every input. Have the server say which number it last processed. On each update, set your character to the server’s state, drop inputs up to that number and replay the rest on top.",
+ "words": "rubberbanding rubber-banding teleport jump back correction replay inputs lag stutter",
+ "url": "https://www.gabrielgambetta.com/client-side-prediction-server-reconciliation.html",
+ "image": "pictures/server-reconciliation.svg",
+ "links": [
+  "client-side-prediction",
+  "authoritative-server",
+  "entity-interpolation"
+ ],
+ "try": {
+  "off": "pictures/server-reconciliation-off.svg",
+  "on": "pictures/server-reconciliation-on.svg",
+  "see": "Off, each old server answer yanks you back. On, you keep moving forward."
+ },
+ "colour": "#f5a25d"
+}

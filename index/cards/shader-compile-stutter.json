@@ -1,0 +1,23 @@
+{
+ "id": "shader-compile-stutter",
+ "topic": "shaders",
+ "name": "Shader compile stutter",
+ "when": "later",
+ "say": "It freezes the first time something appears",
+ "what": "Shaders are turned into chip code on the player's own device. If that happens the first time an effect shows up, the frame stalls. It often hides in testing, because the second run is already prepared.",
+ "tell": "Prepare shaders and materials during loading, not when they first appear, and reuse them instead of making new variants. three.js: call renderer.compileAsync(scene, camera). Godot: read its pipeline compilation guide.",
+ "words": "hitch freeze lag spike first time warmup pipeline jank",
+ "image": "pictures/shader-compile-stutter.svg",
+ "url": "https://docs.godotengine.org/en/stable/tutorials/performance/pipeline_compilations.html",
+ "links": [
+  "gpu-cost",
+  "shader-debugging",
+  "godot-shader"
+ ],
+ "try": {
+  "off": "pictures/shader-compile-stutter-off.svg",
+  "on": "pictures/shader-compile-stutter-on.svg",
+  "see": "A new object appears. Off, everything freezes for a moment. On, it was ready."
+ },
+ "colour": "#56c7c0"
+}

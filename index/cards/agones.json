@@ -1,0 +1,29 @@
+{
+ "id": "agones",
+ "topic": "multiplayer-deep",
+ "name": "Agones",
+ "when": "either",
+ "say": "Run lots of game servers on Kubernetes",
+ "what": "An open-source add-on for Kubernetes that starts, tracks and scales dedicated game servers, one per match. You need to know Kubernetes and run the cluster yourself; it is not a matchmaker.",
+ "tell": "Package the game server as a Linux container, add the Agones SDK to report ready and shutdown, define a Fleet, and have your matchmaker allocate a server for each match.",
+ "words": "fleet orchestration allocate dedicated open source google scaling containers pods",
+ "url": "https://agones.dev/site/docs/overview/",
+ "image": "pictures/agones.svg",
+ "links": [
+  "kubernetes",
+  "dedicated-server",
+  "matchmaking-service"
+ ],
+ "pick": "Pick this to run your own fleet and you know Kubernetes.",
+ "ready": [
+  {
+   "name": "Agones",
+   "by": "agones-dev",
+   "url": "https://agones.dev/site/docs/",
+   "code": "https://github.com/agones-dev/agones",
+   "licence": "Apache-2.0",
+   "note": "Kubernetes. Any Linux game server."
+  }
+ ],
+ "colour": "#f5a25d"
+}

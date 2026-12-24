@@ -1,0 +1,21 @@
+{
+ "id": "vmaf",
+ "topic": "video-streaming",
+ "name": "VMAF",
+ "when": "later",
+ "say": "Did compressing it make it look worse?",
+ "what": "A score from Netflix that predicts how good a compressed video looks to people, by comparing it with the original. It needs that original, and one average can hide a few bad seconds.",
+ "tell": "Compare each encode with its source at the same size and frame timing (FFmpeg built with libvmaf has a libvmaf filter). Look at the worst parts as well as the average, use it to choose ladder bitrates, and check anything surprising by eye.",
+ "words": "video quality score metric netflix perceptual psnr measure compare encode",
+ "image": "pictures/vmaf.svg",
+ "url": "https://github.com/Netflix/vmaf",
+ "aka": [
+  "Video Multi-Method Assessment Fusion"
+ ],
+ "links": [
+  "bitrate-ladder",
+  "video-codec",
+  "compression-artefacts"
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "cmaf",
+ "topic": "video-streaming",
+ "name": "CMAF",
+ "when": "later",
+ "say": "One set of files for HLS and DASH",
+ "what": "A shared way of packaging the video pieces so both major streaming formats can point at the same files. You store and cache them once. Very old players may still need the older kind of segment.",
+ "tell": "Package as fragmented MP4 CMAF segments and write both an HLS playlist and a DASH manifest over them. Keep renditions aligned so players can switch at any segment. FFmpeg can write CMAF-compatible output (-movflags cmaf).",
+ "words": "fmp4 fragmented mp4 common media application format packaging storage once",
+ "image": "pictures/cmaf.svg",
+ "url": "https://developer.apple.com/documentation/http-live-streaming/about-the-common-media-application-format-with-http-live-streaming-hls",
+ "aka": [
+  "Common Media Application Format"
+ ],
+ "links": [
+  "video-segment",
+  "mpeg-dash",
+  "adaptive-streaming"
+ ],
+ "try": {
+  "off": "pictures/cmaf-off.svg",
+  "on": "pictures/cmaf-on.svg",
+  "see": "Two kinds of device. On, one set of pieces feeds both, so you store it once."
+ },
+ "colour": "#ee8db6"
+}

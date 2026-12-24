@@ -1,0 +1,37 @@
+{
+ "id": "gpu-particles",
+ "topic": "shaders",
+ "name": "GPU particles",
+ "when": "later",
+ "say": "A million sparks without slowing down",
+ "what": "Particle positions are stored and moved on the graphics chip, so your main code never loops over them. It allows far more particles than doing it in JavaScript. Having them react to your game logic gets harder.",
+ "tell": "Simulate particle position and velocity on the GPU and draw them with one instanced or points draw call. Keep see-through particles small, since overlap is what costs most. Offer a lower count on weak devices.",
+ "words": "million particles sparks gpgpu simulation vfx fast",
+ "image": "pictures/gpu-particles.svg",
+ "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/particle_shader.html",
+ "links": [
+  "particle-system",
+  "instancing",
+  "gpu-cost"
+ ],
+ "ready": [
+  {
+   "name": "three.js GPGPU birds",
+   "by": "three.js",
+   "url": "https://threejs.org/examples/webgl_gpgpu_birds.html",
+   "code": "https://github.com/mrdoob/three.js",
+   "licence": "MIT",
+   "note": "Positions kept in textures, live."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you move them?",
+   "of": [
+    "compute-shader",
+    "ping-pong-buffer"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

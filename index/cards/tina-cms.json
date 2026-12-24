@@ -1,0 +1,39 @@
+{
+ "id": "tina-cms",
+ "topic": "cms-tools",
+ "name": "TinaCMS",
+ "when": "either",
+ "say": "Type in a side panel, watch my page change",
+ "what": "An open-source CMS that keeps Markdown and JSON in your Git repo and can show the page beside the fields as you type. That live view needs React, and you either use TinaCloud or host the backend yourself.",
+ "tell": "Define collections in the Tina config so content stays as files in the repo. For live editing, wire pages with the useTina hook in React. Choose TinaCloud or a self-hosted backend with its own login and database before inviting editors. Keep its packages updated: there have been serious security fixes.",
+ "words": "tina git based live preview editing visual side by side tinacloud",
+ "image": "pictures/tina-cms.svg",
+ "url": "https://tina.io/docs/product-tour",
+ "pick": "Pick this to see the page while editing Git files.",
+ "ready": [
+  {
+   "name": "TinaCMS",
+   "by": "Tina team",
+   "url": "https://tina.io",
+   "code": "https://github.com/tinacms/tinacms",
+   "licence": "Apache-2.0",
+   "note": "Git files. Live editing with React."
+  }
+ ],
+ "links": [
+  "visual-editing",
+  "mdx",
+  "content-collections"
+ ],
+ "next": [
+  {
+   "ask": "What will build the pages?",
+   "of": [
+    "nextjs",
+    "astro",
+    "hugo"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

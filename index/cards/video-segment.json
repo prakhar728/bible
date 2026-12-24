@@ -1,0 +1,27 @@
+{
+ "id": "video-segment",
+ "topic": "video-streaming",
+ "name": "Video segment",
+ "when": "now",
+ "say": "Cut it into little pieces so it starts fast",
+ "what": "Streaming video is sent as many short files, each a few seconds long, fetched one after another. Short pieces react faster to a bad connection; many tiny ones mean more requests.",
+ "tell": "Cut every quality at the same points, start each segment with a keyframe, and aim for about 6 seconds with a keyframe every 2 seconds (Apple’s HLS guidance). Cache segments hard on a CDN; keep the playlist’s cache short while live.",
+ "words": "chunk ts file m4s slice pieces buffering hls dash fragment",
+ "image": "pictures/video-segment.svg",
+ "url": "https://developer.apple.com/documentation/http-live-streaming/hls-authoring-specification-for-apple-devices",
+ "aka": [
+  "Media segment",
+  "Chunk"
+ ],
+ "links": [
+  "adaptive-streaming",
+  "video-keyframe",
+  "cdn"
+ ],
+ "try": {
+  "off": "pictures/video-segment-off.svg",
+  "on": "pictures/video-segment-on.svg",
+  "see": "The same video arriving. On, it plays as soon as the first slice is there."
+ },
+ "colour": "#ee8db6"
+}

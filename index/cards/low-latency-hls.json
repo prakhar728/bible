@@ -1,0 +1,45 @@
+{
+ "id": "low-latency-hls",
+ "topic": "video-streaming",
+ "name": "Low-latency HLS",
+ "when": "later",
+ "say": "My viewers are half a minute behind",
+ "what": "A version of HLS that sends each piece in small parts as it is made, cutting live delay from tens of seconds to a few. It still scales like ordinary streaming, but it is less forgiving of weak connections.",
+ "tell": "Expect about 30 seconds’ delay with ordinary HLS and about 5 with low latency, and measure yours. Turn on low-latency mode in your streaming service or server and use a player that supports partial segments. Test on weak networks, since a smaller buffer stalls sooner. If viewers only watch, keep normal HLS; for conversation use WebRTC instead.",
+ "words": "ll-hls lag live latency spoilers behind broadcast faster",
+ "image": "pictures/low-latency-hls.svg",
+ "url": "https://developer.apple.com/documentation/http-live-streaming/enabling-low-latency-http-live-streaming-hls",
+ "aka": [
+  "LL-HLS"
+ ],
+ "pick": "A few seconds’ delay for large audiences.",
+ "links": [
+  "adaptive-streaming",
+  "live-streaming",
+  "whip-whep"
+ ],
+ "try": {
+  "off": "pictures/low-latency-hls-off.svg",
+  "on": "pictures/low-latency-hls-on.svg",
+  "see": "The ball goes in at the stadium. Watch how late the phone shows it."
+ },
+ "next": [
+  {
+   "ask": "Who will produce it?",
+   "of": [
+    "mux",
+    "mediamtx",
+    "cloudflare-stream"
+   ]
+  },
+  {
+   "ask": "Which player?",
+   "of": [
+    "hls-js",
+    "video-js",
+    "shaka-player"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

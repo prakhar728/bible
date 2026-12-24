@@ -1,0 +1,23 @@
+{
+ "id": "unreliable-messages",
+ "topic": "multiplayer-deep",
+ "name": "Unreliable messages",
+ "when": "later",
+ "say": "Old positions can be lost, don’t resend them",
+ "what": "A way of sending that doesn’t retry. A lost position is useless anyway, because a newer one follows, so nothing waits behind it. Never use it for things that must arrive, such as a purchase or “you died”.",
+ "tell": "Send fast-changing data (positions, aim) unreliably with a sequence number, and ignore anything older than what you have. Send events that must happen exactly once on a reliable channel.",
+ "words": "udp fire and forget drop loss reliable channel stall head of line",
+ "url": "https://gafferongames.com/post/reliable_ordered_messages/",
+ "image": "pictures/unreliable-messages.svg",
+ "links": [
+  "tcp-and-udp",
+  "geckos",
+  "jitter-buffer"
+ ],
+ "try": {
+  "off": "pictures/unreliable-messages-off.svg",
+  "on": "pictures/unreliable-messages-on.svg",
+  "see": "One message is lost. Off, everything queues behind it. On, the next just passes."
+ },
+ "colour": "#f5a25d"
+}

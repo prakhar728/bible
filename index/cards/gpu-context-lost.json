@@ -1,0 +1,23 @@
+{
+ "id": "gpu-context-lost",
+ "topic": "shaders",
+ "name": "Lost graphics context",
+ "when": "later",
+ "say": "My canvas suddenly went blank",
+ "what": "The browser can take the graphics chip away, for example when memory runs out or the driver resets. The canvas goes blank and everything stored on the chip is gone. If you don't handle it, only a reload helps.",
+ "tell": "Listen for webglcontextlost and call preventDefault(), stop the render loop, then on webglcontextrestored rebuild shaders, textures and buffers (libraries may do part of this). Test with the WEBGL_lose_context extension. WebGPU: handle device.lost.",
+ "words": "context lost black canvas crash restore device lost blank driver",
+ "image": "pictures/gpu-context-lost.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/webglcontextlost_event",
+ "links": [
+  "webgl",
+  "shader-debugging",
+  "gpu-cost"
+ ],
+ "try": {
+  "off": "pictures/gpu-context-lost-off.svg",
+  "on": "pictures/gpu-context-lost-on.svg",
+  "see": "The graphics chip is taken away. On, the page rebuilds the picture."
+ },
+ "colour": "#56c7c0"
+}

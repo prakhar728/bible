@@ -1,0 +1,61 @@
+{
+ "id": "game-state-sync",
+ "topic": "multiplayer-deep",
+ "name": "State synchronisation",
+ "when": "now",
+ "say": "Everyone should see the same world",
+ "what": "One copy of the game, usually the server’s, is the real one. It keeps sending what changed, and each screen follows it. Screens are always a little behind, so you still have to smooth the movement.",
+ "tell": "Keep the real game state on the server. Send clients the values that matter (positions, health, scores) several times a second and draw from those. Do not let each client work out important outcomes on its own.",
+ "words": "sync world server copy shared objects positions update syncvar",
+ "url": "https://www.gabrielgambetta.com/client-server-game-architecture.html",
+ "image": "pictures/game-state-sync.svg",
+ "links": [
+  "authoritative-server",
+  "snapshot-delta",
+  "entity-interpolation"
+ ],
+ "try": {
+  "off": "pictures/game-state-sync-off.svg",
+  "on": "pictures/game-state-sync-on.svg",
+  "see": "The same ball on two screens. On, both follow the one real ball above."
+ },
+ "aka": [
+  "State synchronization"
+ ],
+ "pick": "Pick this for shooters, party games and most real-time games.",
+ "next": [
+  {
+   "ask": "How will you hide the delay?",
+   "of": [
+    "client-side-prediction",
+    "entity-interpolation",
+    "server-reconciliation",
+    "lag-compensation"
+   ]
+  },
+  {
+   "ask": "How will you send less?",
+   "of": [
+    "snapshot-delta",
+    "interest-management"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you stop cheats?",
+   "of": [
+    "anti-cheat-server",
+    "anti-cheat"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "network-emulation",
+    "playtesting"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

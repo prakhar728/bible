@@ -1,0 +1,27 @@
+{
+ "id": "notion-as-cms",
+ "topic": "cms-tools",
+ "name": "Notion as a CMS",
+ "when": "either",
+ "say": "Write posts in Notion, show them on my site",
+ "what": "Using Notion pages as the content store: your site reads them through Notion’s API. Writers already know the editor. But the API is rate limited, and links to files uploaded in Notion expire after about an hour.",
+ "tell": "Fetch pages with the Notion API at build time or behind a cache, never on every visit. Download images and files to your own storage, since Notion’s file links expire in about an hour. Publish only rows marked ready, and keep the access token on the server.",
+ "words": "notion blog database as backend write docs publish website api posts",
+ "image": "pictures/notion-as-cms.svg",
+ "url": "https://developers.notion.com/reference/file-object",
+ "pick": "Pick this if your writers already live in Notion.",
+ "links": [
+  "headless-cms",
+  "webhook-rebuild"
+ ],
+ "next": [
+  {
+   "ask": "What will build the pages?",
+   "of": [
+    "nextjs",
+    "astro"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

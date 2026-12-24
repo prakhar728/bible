@@ -1,0 +1,31 @@
+{
+ "id": "network-emulation",
+ "topic": "multiplayer-deep",
+ "name": "Bad network test",
+ "when": "now",
+ "say": "Pretend the player has awful wifi",
+ "what": "Tools that add delay, unevenness and lost messages on purpose. A game that feels perfect on your own machine can fall apart for real players. Simulated trouble is tidier than the real thing, so test outdoors too.",
+ "tell": "Test every build with added delay, jitter and loss on both sides. Linux: tc netem. Windows: clumsy (little changed since 2022). Chrome DevTools custom throttling can drop packets for WebRTC only. Mirror has latency simulation built in.",
+ "words": "lag latency loss netem clumsy slow connection testing fake bad wifi",
+ "url": "https://man7.org/linux/man-pages/man8/tc-netem.8.html",
+ "image": "pictures/network-emulation.svg",
+ "links": [
+  "playtesting",
+  "jitter-buffer",
+  "ping-display"
+ ],
+ "next": [
+  {
+   "ask": "What will trip you up?",
+   "of": [
+    "server-clock-sync",
+    "state-desync",
+    "jitter-buffer",
+    "unreliable-messages",
+    "game-server-cost"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

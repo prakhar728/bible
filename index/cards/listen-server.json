@@ -1,0 +1,41 @@
+{
+ "id": "listen-server",
+ "topic": "multiplayer-deep",
+ "name": "Listen server",
+ "when": "either",
+ "say": "Let one player host for their friends",
+ "what": "One player’s game is also the server, and the others connect to it. No hosting bill, but the host has a speed advantage, can cheat, and the match stops if they quit unless someone takes over.",
+ "tell": "Let one client run the server too. Write gameplay as if the server were elsewhere, so you can move to a dedicated one later. Plan what happens when the host leaves, and don’t rank matches played this way.",
+ "words": "player hosted host game friends co-op free hosting peer host client-host",
+ "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/networking-overview-for-unreal-engine",
+ "image": "pictures/listen-server.svg",
+ "links": [
+  "host-migration",
+  "dedicated-server",
+  "room-code"
+ ],
+ "pick": "Pick this for co-op with friends and no server bill.",
+ "aka": [
+  "Player-hosted server",
+  "Client-hosted"
+ ],
+ "next": [
+  {
+   "ask": "How will friends reach the host?",
+   "of": [
+    "relay-server",
+    "steamworks-networking",
+    "epic-online-services"
+   ]
+  },
+  {
+   "ask": "What if the host leaves?",
+   "of": [
+    "host-migration",
+    "reconnect-to-match"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

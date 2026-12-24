@@ -1,0 +1,27 @@
+{
+ "id": "state-desync",
+ "topic": "multiplayer-deep",
+ "name": "Desync",
+ "when": "later",
+ "say": "Our two screens show different games",
+ "what": "Copies of the game that should match drift apart. It often shows up in games that send only inputs, where one tiny difference in maths or order grows. It can go unnoticed until the results differ wildly.",
+ "tell": "Every so often, have each machine make a checksum of its game state and compare them; log the first frame that differs. Use one seeded random generator, a fixed time step and the same update order everywhere.",
+ "words": "out of sync diverge determinism floating point mismatch bug drift",
+ "url": "https://gafferongames.com/post/deterministic_lockstep/",
+ "image": "pictures/state-desync.svg",
+ "links": [
+  "deterministic-lockstep",
+  "rollback-netcode",
+  "delta-time"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "authoritative-server",
+    "game-state-sync"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

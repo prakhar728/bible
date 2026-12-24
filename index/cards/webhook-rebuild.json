@@ -1,0 +1,26 @@
+{
+ "id": "webhook-rebuild",
+ "topic": "cms-tools",
+ "name": "Rebuild on change",
+ "when": "now",
+ "say": "Update the site when someone hits publish",
+ "what": "The CMS calls a secret web address when content changes, and the host builds the site again. Ready-made pages stay fast. The change shows after the build finishes, not instantly, and many edits can start many builds.",
+ "tell": "Create a build hook at your host and have the CMS call it on publish and unpublish, not on every keystroke. Treat the hook address as a password. Show editors that an update takes a moment, and alert someone when a build fails.",
+ "words": "build deploy publish redeploy regenerate static refresh site",
+ "image": "pictures/webhook-rebuild.svg",
+ "url": "https://docs.netlify.com/build/configure-builds/build-hooks/",
+ "aka": [
+  "Build hook"
+ ],
+ "links": [
+  "webhook",
+  "static-site-generator",
+  "incremental-static"
+ ],
+ "try": {
+  "off": "pictures/webhook-rebuild-off.svg",
+  "on": "pictures/webhook-rebuild-on.svg",
+  "see": "After Publish. On, a signal runs to the builder and the page changes."
+ },
+ "colour": "#56c7c0"
+}

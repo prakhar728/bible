@@ -1,0 +1,32 @@
+{
+ "id": "whip-whep",
+ "topic": "video-streaming",
+ "name": "WHIP and WHEP",
+ "when": "either",
+ "say": "Go live from a browser with almost no delay",
+ "what": "Two simple web addresses for WebRTC video: WHIP sends a stream in, WHEP plays one out, with well under a second’s delay. WHIP is a finished standard; WHEP is still a draft, and support varies.",
+ "tell": "Publish with a WHIP client by POSTing the offer to the ingest address, and play through WHEP from the same server. Treat the publish address or token as a secret, provide TURN for strict networks, and check what recording and viewer limits your server has.",
+ "words": "ingest egress sub second real time broadcast browser obs",
+ "image": "pictures/whip-whep.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc9725.html",
+ "aka": [
+  "WebRTC-HTTP Ingestion Protocol",
+  "WebRTC-HTTP Egress Protocol"
+ ],
+ "pick": "When viewers must react in real time.",
+ "links": [
+  "webrtc",
+  "stun-and-turn",
+  "low-latency-hls"
+ ],
+ "next": [
+  {
+   "ask": "Which server takes it?",
+   "of": [
+    "mediamtx",
+    "cloudflare-stream"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "smoothstep",
+ "topic": "shaders",
+ "name": "Smoothstep",
+ "when": "now",
+ "say": "Soften the jagged edge of my shape",
+ "what": "A built-in shader function that fades gently from 0 to 1 between two limits instead of jumping. Use it for soft edges and masks. Fade too wide and the shape looks blurry; too narrow and the stair steps come back.",
+ "tell": "Replace hard if or step() edges with smoothstep(edge0, edge1, value). For crisp anti-aliased shapes, make the fade about one pixel wide using fwidth() of the value. Keep edge0 lower than edge1.",
+ "words": "anti aliasing antialias soft edge step ease jaggies",
+ "image": "pictures/smoothstep.svg",
+ "url": "https://en.wikipedia.org/wiki/Smoothstep",
+ "links": [
+  "signed-distance-field",
+  "fragment-shader",
+  "smooth-minimum"
+ ],
+ "try": {
+  "off": "pictures/smoothstep-off.svg",
+  "on": "pictures/smoothstep-on.svg",
+  "see": "A close-up of one edge. On, the in-between pixels get in-between shades."
+ },
+ "colour": "#56c7c0"
+}

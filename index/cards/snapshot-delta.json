@@ -1,0 +1,26 @@
+{
+ "id": "snapshot-delta",
+ "topic": "multiplayer-deep",
+ "name": "Delta snapshot",
+ "when": "later",
+ "say": "Only send what changed since last time",
+ "what": "Instead of sending the whole world each update, the server sends the differences from a version the player already confirmed. It saves a lot of data, but both sides must keep track of what has arrived.",
+ "tell": "Keep recent snapshots. Have each client acknowledge the last one it got, and encode the next one against that. Send a full snapshot when a client joins or has no usable baseline.",
+ "words": "delta compression smaller updates differences data usage send less",
+ "url": "https://gafferongames.com/post/snapshot_compression/",
+ "image": "pictures/snapshot-delta.svg",
+ "links": [
+  "interest-management",
+  "tick-rate",
+  "game-state-sync"
+ ],
+ "try": {
+  "off": "pictures/snapshot-delta-off.svg",
+  "on": "pictures/snapshot-delta-on.svg",
+  "see": "One block moves. Off, the whole world is resent. On, only that block."
+ },
+ "aka": [
+  "Delta compression"
+ ],
+ "colour": "#f5a25d"
+}

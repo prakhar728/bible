@@ -1,0 +1,36 @@
+{
+ "id": "bunny-stream",
+ "topic": "video-streaming",
+ "name": "Bunny Stream",
+ "when": "either",
+ "say": "Cheaper video hosting with a player",
+ "what": "bunny.net’s video hosting: upload, automatic conversion, delivery and an embeddable player. Standard encoding is included; you pay for stored gigabytes and delivery, and every extra size adds storage.",
+ "tell": "Create the video from your server, upload straight from the browser with tus using a signed request, then embed the player or use the HLS link. Turn on only the sizes you need, and token authentication for private videos. Keep your originals.",
+ "words": "bunny.net video hosting embed budget library cheap alternative",
+ "image": "pictures/bunny-stream.svg",
+ "url": "https://bunny.net/docs/stream",
+ "pick": "Usage pricing by gigabyte, with free standard encoding.",
+ "links": [
+  "tus-protocol",
+  "video-storage-cost"
+ ],
+ "next": [
+  {
+   "ask": "Which player shows it?",
+   "of": [
+    "video-js",
+    "hls-js",
+    "shaka-player"
+   ]
+  },
+  {
+   "ask": "Who may watch?",
+   "of": [
+    "signed-video-url",
+    "drm"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

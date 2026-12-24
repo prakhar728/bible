@@ -1,0 +1,73 @@
+{
+ "id": "glsl",
+ "topic": "shaders",
+ "name": "GLSL",
+ "when": "either",
+ "say": "The shader language WebGL speaks",
+ "what": "The C-like language of OpenGL and WebGL shaders, and the one most web examples are written in. Browsers on WebGL take a slightly stricter version. WebGPU doesn't accept it directly, so raw WebGPU needs WGSL instead.",
+ "tell": "Write the shaders in GLSL. For the web, target WebGL 2 (#version 300 es), declare float precision in fragment shaders, and check the compile log when nothing draws. Don't paste desktop GLSL without adapting it.",
+ "words": "opengl es c like code language for browsers",
+ "image": "pictures/glsl.svg",
+ "url": "https://en.wikipedia.org/wiki/OpenGL_Shading_Language",
+ "links": [
+  "wgsl",
+  "hlsl",
+  "webgl"
+ ],
+ "aka": [
+  "OpenGL Shading Language"
+ ],
+ "pick": "Pick this for WebGL and to follow most web examples.",
+ "ready": [
+  {
+   "name": "glslViewer",
+   "by": "Patricio Gonzalez Vivo",
+   "url": "https://github.com/patriciogonzalezvivo/glslViewer",
+   "code": "https://github.com/patriciogonzalezvivo/glslViewer",
+   "licence": "BSD-3-Clause",
+   "note": "Runs a GLSL file live from the terminal."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What do you write it with?",
+   "of": [
+    "threejs",
+    "shadertoy",
+    "ogl-library",
+    "regl",
+    "touchdesigner",
+    "webgl"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "shader-precision",
+    "shader-compile-stutter"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What words will you meet?",
+   "of": [
+    "uniform-value",
+    "uv-coordinates",
+    "varying",
+    "smoothstep",
+    "vertex-shader",
+    "signed-distance-field",
+    "palette-function"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Screen is black?",
+   "of": [
+    "shader-debugging"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}
