@@ -1,0 +1,33 @@
+{
+ "id": "cloudflare-workflows",
+ "topic": "serverless-edge",
+ "name": "Cloudflare Workflows",
+ "when": "later",
+ "say": "Redo only the step that broke",
+ "what": "Multi-step jobs on Cloudflare Workers: each step’s result is saved, failed steps retry, and a run can sleep or wait for approval for days. A step can run again, so it must not charge or email twice.",
+ "tell": "Put every outside call and anything random or time-based inside step.do, keep no state outside steps, and make each step safe to repeat. Name steps in a stable way. Use Workflows instead of waitUntil for work that must finish.",
+ "words": "cloudflare multi step jobs retries long running orchestration resume sleep approval",
+ "image": "pictures/cloudflare-workflows.svg",
+ "try": {
+  "off": "pictures/cloudflare-workflows-off.svg",
+  "on": "pictures/cloudflare-workflows-on.svg",
+  "see": "The climber slips. Off, back to the bottom. On, back to the last flag."
+ },
+ "url": "https://developers.cloudflare.com/workflows/",
+ "links": [
+  "durable-execution",
+  "inngest",
+  "temporal"
+ ],
+ "pick": "Pick this for long multi-step jobs inside Cloudflare.",
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "typescript",
+    "python-language"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

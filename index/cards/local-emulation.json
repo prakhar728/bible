@@ -1,0 +1,28 @@
+{
+ "id": "local-emulation",
+ "topic": "serverless-edge",
+ "name": "Local emulation",
+ "when": "now",
+ "say": "Try my function before uploading it",
+ "what": "Tools that imitate the cloud on your own computer, so you can run functions, queues and storage while you code. The copy is never exact: permissions, limits and some services behave differently or are missing.",
+ "tell": "Run the host’s own local tool with test data and test keys. Keep production resources disconnected by default. Before release, test in a real staging environment too, especially permissions, timeouts and triggers.",
+ "words": "run locally offline emulator simulate cloud testing miniflare sam local dev",
+ "image": "pictures/local-emulation.svg",
+ "url": "https://developers.cloudflare.com/workers/local-development/",
+ "links": [
+  "localhost",
+  "staging-environment",
+  "preview-deployment"
+ ],
+ "next": [
+  {
+   "ask": "Which tool, for your host?",
+   "of": [
+    "wrangler",
+    "aws-sam"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

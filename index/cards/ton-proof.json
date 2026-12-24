@@ -1,0 +1,18 @@
+{
+ "id": "ton-proof",
+ "topic": "ton-deep",
+ "name": "ton_proof",
+ "when": "either",
+ "say": "Prove this wallet is really theirs",
+ "what": "A sign-in step in TON Connect: your server gives a one-time phrase, the wallet signs it with your site's name, and you check the signature. A connected address alone proves nothing.",
+ "tell": "Create a random, expiring payload on the server, verify signature, domain, timestamp and payload there, then start a session and never reuse the payload. Wallets sign with Ed25519, an elliptic-curve scheme: keep that check easy to swap and follow current security guidance.",
+ "words": "sign in with wallet login authentication tonproof verify owner",
+ "image": "pictures/ton-proof.svg",
+ "url": "https://docs.ton.org/applications/ton-connect/how-to/ton-proof",
+ "links": [
+  "ton-connect",
+  "signature-replay",
+  "post-quantum"
+ ],
+ "colour": "#74a9f7"
+}

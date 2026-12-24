@@ -1,0 +1,29 @@
+{
+ "id": "squawk",
+ "topic": "postgres-deep",
+ "name": "Squawk",
+ "when": "later",
+ "say": "Warn me before a migration locks us up",
+ "what": "A checker that reads your SQL migration files and flags changes that would lock a busy table or break old code. It checks the text, not your data, so it cannot catch everything.",
+ "tell": "Run Squawk on new migration files in CI and fail the build on a warning. Fix the SQL, or ignore a rule with a written reason, for example on a table that is still empty.",
+ "words": "check ci lint lock warning script file review",
+ "image": "pictures/squawk.svg",
+ "url": "https://squawkhq.com/docs/",
+ "links": [
+  "zero-downtime-migration",
+  "continuous-integration",
+  "concurrent-index"
+ ],
+ "pick": "Pick this to check the SQL you already write.",
+ "ready": [
+  {
+   "name": "Squawk",
+   "by": "sbdchd and contributors",
+   "url": "https://play.squawkhq.com",
+   "code": "https://github.com/sbdchd/squawk",
+   "licence": "Apache-2.0",
+   "note": "CLI, editor plugin and GitHub Action."
+  }
+ ],
+ "colour": "#74a9f7"
+}

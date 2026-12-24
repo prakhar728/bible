@@ -1,0 +1,34 @@
+{
+ "id": "gin-index",
+ "topic": "postgres-deep",
+ "name": "GIN index",
+ "when": "either",
+ "say": "Find rows that contain this word or tag",
+ "what": "An index that lists, for each value inside a column, the rows that hold it: words in text, items in an array, keys in JSON. Fast to search, slower to keep up to date.",
+ "tell": "Use GIN when one row holds many searchable values: tsvector text search, jsonb containment, arrays, and LIKE with pg_trgm. It costs more on writes, so index only columns you really search.",
+ "words": "inverted generalized jsonb contains tags words inside column",
+ "image": "pictures/gin-index.svg",
+ "url": "https://www.postgresql.org/docs/current/gin.html",
+ "try": {
+  "off": "pictures/gin-index-off.svg",
+  "on": "pictures/gin-index-on.svg",
+  "see": "Off, each row is opened to look for the tag. On, the tag points straight at them."
+ },
+ "links": [
+  "inverted-index",
+  "jsonb",
+  "btree-index"
+ ],
+ "pick": "Pick this to search inside text, arrays or JSON.",
+ "next": [
+  {
+   "ask": "What are you searching inside?",
+   "of": [
+    "full-text-search-pg",
+    "jsonb",
+    "pg-trgm"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

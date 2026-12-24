@@ -1,0 +1,23 @@
+{
+ "id": "concurrent-index",
+ "topic": "postgres-deep",
+ "name": "Concurrent index build",
+ "when": "later",
+ "say": "Add an index without freezing the app",
+ "what": "A normal index build blocks writes to the table until it finishes. CREATE INDEX CONCURRENTLY lets writes carry on. It takes longer, and if it fails it leaves a broken index behind.",
+ "tell": "On a live table use CREATE INDEX CONCURRENTLY, outside a transaction block (turn that off for this step in your migration tool). If it fails, drop the INVALID index and retry. Partitioned tables need it done partition by partition.",
+ "words": "create without lock writes blocked online build invalid",
+ "image": "pictures/concurrent-index.svg",
+ "url": "https://www.postgresql.org/docs/current/sql-createindex.html#SQL-CREATEINDEX-CONCURRENTLY",
+ "try": {
+  "off": "pictures/concurrent-index-off.svg",
+  "on": "pictures/concurrent-index-on.svg",
+  "see": "Off, writes queue until the build ends. On, they keep flowing past it."
+ },
+ "links": [
+  "zero-downtime-migration",
+  "squawk",
+  "statement-timeout"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "pgroll",
+ "topic": "postgres-deep",
+ "name": "pgroll",
+ "when": "later",
+ "say": "Old and new app versions, one database",
+ "what": "A migration tool that keeps the old and new shape of a table available at once through views, fills new columns in the background, and can roll back until you finish.",
+ "tell": "Write the change as a pgroll migration, start it, roll out the app pointing at the new schema version, then complete. Needs PostgreSQL 14 or later. Watch load and disk during the backfill.",
+ "words": "expand contract reversible views undo change old new versions",
+ "image": "pictures/pgroll.svg",
+ "url": "https://github.com/xataio/pgroll",
+ "links": [
+  "expand-contract",
+  "zero-downtime-migration",
+  "migration-tool"
+ ],
+ "pick": "Pick this when you want undo during a live change.",
+ "ready": [
+  {
+   "name": "pgroll",
+   "by": "Xata",
+   "url": "https://pgroll.com/",
+   "code": "https://github.com/xataio/pgroll",
+   "licence": "Apache-2.0",
+   "note": "A single Go program."
+  }
+ ],
+ "colour": "#74a9f7"
+}

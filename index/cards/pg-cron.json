@@ -1,0 +1,28 @@
+{
+ "id": "pg-cron",
+ "topic": "postgres-deep",
+ "name": "pg_cron",
+ "when": "later",
+ "say": "Run a clean-up every night in the database",
+ "what": "An extension that runs SQL on a timetable from inside PostgreSQL. No separate scheduler to keep. A job that fails does so quietly unless you look at its run history.",
+ "tell": "Add pg_cron to shared_preload_libraries, then cron.schedule(name, schedule, SQL). Times are GMT unless cron.timezone says otherwise. Watch cron.job_run_details, and make jobs safe to run twice.",
+ "words": "scheduled job timer nightly task inside postgres crontab",
+ "image": "pictures/pg-cron.svg",
+ "url": "https://github.com/citusdata/pg_cron",
+ "links": [
+  "cron-job",
+  "postgres-extension",
+  "materialized-view"
+ ],
+ "ready": [
+  {
+   "name": "pg_cron",
+   "by": "Citus Data",
+   "url": "https://github.com/citusdata/pg_cron",
+   "code": "https://github.com/citusdata/pg_cron",
+   "licence": "PostgreSQL",
+   "note": "Many hosted Postgres services include it."
+  }
+ ],
+ "colour": "#74a9f7"
+}

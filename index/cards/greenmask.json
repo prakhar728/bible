@@ -1,0 +1,29 @@
+{
+ "id": "greenmask",
+ "topic": "data-privacy-ops",
+ "name": "Greenmask",
+ "when": "either",
+ "say": "Dump the database with names swapped",
+ "what": "A command-line tool that dumps a database and rewrites sensitive columns on the way out, using a config file. It can also take a smaller slice that keeps linked rows. MySQL support is still in beta.",
+ "tell": "Describe transformations per column in its config and keep that file in version control. Use a hash-based transformer where the same input must give the same fake across tables. Use subset conditions for a smaller copy. Run it where production data may lawfully be read, and check the output.",
+ "words": "pg_dump anonymize cli test data management database subset obfuscate transform dump",
+ "image": "pictures/greenmask.svg",
+ "pick": "Pick this if you cannot add extensions to the database.",
+ "ready": [
+  {
+   "name": "Greenmask",
+   "by": "Greenmask",
+   "url": "https://www.greenmask.io/docs/greenmask",
+   "code": "https://github.com/GreenmaskIO/greenmask",
+   "licence": "Apache-2.0",
+   "note": "Postgres; MySQL in beta. Subsets too"
+  }
+ ],
+ "links": [
+  "postgresql-anonymizer",
+  "test-data-masking",
+  "backup"
+ ],
+ "url": "https://www.greenmask.io/docs/greenmask",
+ "colour": "#f5a25d"
+}

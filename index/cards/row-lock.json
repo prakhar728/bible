@@ -1,0 +1,27 @@
+{
+ "id": "row-lock",
+ "topic": "postgres-deep",
+ "name": "Row lock",
+ "aka": [
+  "SELECT FOR UPDATE"
+ ],
+ "when": "later",
+ "say": "Hold this one row until I am done",
+ "what": "SELECT … FOR UPDATE reserves chosen rows until your transaction ends. Others who want to change them wait in line; plain reads carry on. Held too long, it stalls the app.",
+ "tell": "Inside a transaction, SELECT … FOR UPDATE, then update and commit at once. Never wait on a person or another service while holding it. Lock rows in the same order everywhere. NOWAIT or SKIP LOCKED avoids waiting.",
+ "words": "select for update wait reserve hold seat stock",
+ "image": "pictures/row-lock.svg",
+ "url": "https://www.postgresql.org/docs/current/explicit-locking.html#LOCKING-ROWS",
+ "try": {
+  "off": "pictures/row-lock-off.svg",
+  "on": "pictures/row-lock-on.svg",
+  "see": "Off, both grab the same last item. On, the second waits and then sees it is gone."
+ },
+ "links": [
+  "transaction",
+  "advisory-lock",
+  "deadlock"
+ ],
+ "pick": "Pick this when many requests fight over one row.",
+ "colour": "#74a9f7"
+}

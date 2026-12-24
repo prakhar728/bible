@@ -1,0 +1,18 @@
+{
+ "id": "ton-cell",
+ "topic": "ton-deep",
+ "name": "Cell",
+ "when": "later",
+ "say": "How is data packed on TON?",
+ "what": "TON's building block for all data, code and messages: a little box with up to 1023 bits and up to 4 links to more boxes. Bigger data becomes a tree of them.",
+ "tell": "Describe data as Tolk structs and let the compiler pack the cells; hand-read bits only if you must. Keep each struct within 1023 bits and 4 references, and move large or rarely read parts into a referenced cell.",
+ "words": "cells slice builder boc bag 1023 bits refs serialization packing",
+ "image": "pictures/ton-cell.svg",
+ "url": "https://docs.ton.org/foundations/serialization/cells",
+ "links": [
+  "ton-exit-codes",
+  "ton-message",
+  "tolk"
+ ],
+ "colour": "#74a9f7"
+}

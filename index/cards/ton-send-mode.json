@@ -1,0 +1,23 @@
+{
+ "id": "ton-send-mode",
+ "topic": "ton-deep",
+ "name": "Send mode",
+ "when": "later",
+ "say": "Give the leftover money back",
+ "what": "A number set on each outgoing message that says how much it carries: a set amount, everything left from the incoming message, or the contract's whole balance. A wrong one can empty the contract.",
+ "tell": "Return unused Gram with SEND_MODE_CARRY_ALL_REMAINING_MESSAGE_VALUE after reserving what the contract must keep. Avoid SEND_MODE_CARRY_ALL_BALANCE unless draining is the point, and add destroy only when nothing can still be in flight.",
+ "words": "mode 64 128 carry value excess change destroy sendrawmsg rest",
+ "image": "pictures/ton-send-mode.svg",
+ "url": "https://docs.ton.org/foundations/messages/modes",
+ "try": {
+  "off": "pictures/ton-send-mode-off.svg",
+  "on": "pictures/ton-send-mode-on.svg",
+  "see": "Watch the unused coins. Off, they pile up. On, they go back."
+ },
+ "links": [
+  "ton-gas",
+  "ton-storage-fee",
+  "ton-message"
+ ],
+ "colour": "#74a9f7"
+}

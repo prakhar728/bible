@@ -1,0 +1,22 @@
+{
+ "id": "expression-index",
+ "topic": "postgres-deep",
+ "name": "Expression index",
+ "aka": [
+  "Index on expression"
+ ],
+ "when": "later",
+ "say": "Search emails ignoring capital letters",
+ "what": "An index on the result of a calculation, such as lower(email), instead of the raw column. The query must use the same expression, and every write has to work it out again.",
+ "tell": "Index exactly the expression the query filters on, for example CREATE INDEX ON users (lower(email)). Make it UNIQUE to block accounts differing only in capitals. Run ANALYZE afterwards so the planner has statistics for it.",
+ "words": "functional lower case insensitive computed column wrapped",
+ "image": "pictures/expression-index.svg",
+ "url": "https://www.postgresql.org/docs/current/indexes-expressional.html",
+ "links": [
+  "btree-index",
+  "generated-column",
+  "partial-index"
+ ],
+ "pick": "Pick this when queries wrap the column in a function.",
+ "colour": "#74a9f7"
+}

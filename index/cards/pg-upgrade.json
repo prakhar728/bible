@@ -1,0 +1,18 @@
+{
+ "id": "pg-upgrade",
+ "topic": "postgres-deep",
+ "name": "pg_upgrade",
+ "when": "either",
+ "say": "Upgrade in place without copying it all",
+ "what": "The built-in tool that converts a server’s data to a new major version without a dump and reload. Fast, but the database is down while it runs, and link mode removes the easy way back.",
+ "tell": "Run pg_upgrade --check first. With --link, --clone or --swap it takes minutes, but read what each means for going back. Afterwards run the vacuumdb --analyze commands it prints, and rebuild any indexes the release notes name.",
+ "words": "in place upgrade link mode downtime major version tool",
+ "image": "pictures/pg-upgrade.svg",
+ "url": "https://www.postgresql.org/docs/current/pgupgrade.html",
+ "links": [
+  "planner-statistics",
+  "backup"
+ ],
+ "pick": "The usual way, if a short outage is fine.",
+ "colour": "#74a9f7"
+}

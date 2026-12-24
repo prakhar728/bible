@@ -1,0 +1,29 @@
+{
+ "id": "cloudnativepg",
+ "topic": "postgres-deep",
+ "name": "CloudNativePG",
+ "when": "later",
+ "say": "Run Postgres properly on Kubernetes",
+ "what": "A Kubernetes operator that creates PostgreSQL clusters, replaces failed ones, and handles backups and upgrades from a config file. Only worth it if you already run Kubernetes.",
+ "tell": "Declare a Cluster with three instances on separate nodes, back up to object storage through a backup plugin, and rehearse a restore. Point apps at the services it creates so they follow the primary. Keep the operator up to date.",
+ "words": "cnpg k8s postgres cluster declarative replace dead instance",
+ "image": "pictures/cloudnativepg.svg",
+ "url": "https://cloudnative-pg.io/docs/",
+ "links": [
+  "kubernetes",
+  "managed-database",
+  "backup"
+ ],
+ "pick": "Pick this if your servers are already Kubernetes.",
+ "ready": [
+  {
+   "name": "CloudNativePG",
+   "by": "CloudNativePG project",
+   "url": "https://cloudnative-pg.io/",
+   "code": "https://github.com/cloudnative-pg/cloudnative-pg",
+   "licence": "Apache-2.0",
+   "note": "Kubernetes operator."
+  }
+ ],
+ "colour": "#74a9f7"
+}

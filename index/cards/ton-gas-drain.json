@@ -1,0 +1,23 @@
+{
+ "id": "ton-gas-drain",
+ "topic": "ton-deep",
+ "name": "Unconditional accept",
+ "when": "later",
+ "say": "Strangers can burn my contract's money",
+ "what": "Outside messages carry no money, so a contract that says accept pays the gas itself. If it accepts before checking who is asking, anyone can keep sending until it is empty.",
+ "tell": "In onExternalMessage, check the signature, sequence number and expiry first, and only then call acceptExternalMessage. Avoid taking external messages at all if internal ones from wallets will do.",
+ "words": "accept_message acceptexternalmessage drain external message gas attack",
+ "image": "pictures/ton-gas-drain.svg",
+ "url": "https://docs.ton.org/contracts/techniques/security#unconditional-accepting-of-external-messages",
+ "try": {
+  "off": "pictures/ton-gas-drain-off.svg",
+  "on": "pictures/ton-gas-drain-on.svg",
+  "see": "Strangers keep knocking. Off, each knock costs gas. On, the door checks first."
+ },
+ "links": [
+  "ton-replay-protection",
+  "ton-gas",
+  "access-control-bug"
+ ],
+ "colour": "#74a9f7"
+}

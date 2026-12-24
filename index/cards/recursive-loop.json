@@ -1,0 +1,32 @@
+{
+ "id": "recursive-loop",
+ "topic": "serverless-edge",
+ "name": "Recursive loop",
+ "when": "later",
+ "say": "My function keeps setting itself off",
+ "what": "A function writes to the very place that triggers it, such as saving a resized photo into the folder it watches. It then runs again and again, piling up charges until something stops it.",
+ "tell": "Write output somewhere the trigger does not watch, or check for a marker and stop. Cap concurrency, set a budget alert and know how to disable the trigger. AWS Lambda detects some loops (SQS, SNS, S3, EventBridge custom buses) but not all.",
+ "words": "infinite runaway lambda s3 cost repeating forever itself again",
+ "image": "pictures/recursive-loop.svg",
+ "try": {
+  "off": "pictures/recursive-loop-off.svg",
+  "on": "pictures/recursive-loop-on.svg",
+  "see": "One function wakes itself. Off, the count races away. On, it is stopped early."
+ },
+ "url": "https://docs.aws.amazon.com/lambda/latest/dg/invocation-recursion.html",
+ "links": [
+  "event-trigger",
+  "serverless-cost-trap"
+ ],
+ "next": [
+  {
+   "ask": "How do you limit the damage?",
+   "of": [
+    "concurrency-limit",
+    "billing-alert",
+    "spend-limit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

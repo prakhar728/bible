@@ -1,0 +1,19 @@
+{
+ "id": "cloudflare-kv",
+ "topic": "serverless-edge",
+ "name": "Workers KV",
+ "when": "either",
+ "say": "Read the same settings fast, everywhere",
+ "what": "Cloudflare’s key-value store: save a value under a name, read it quickly worldwide. Changes can take 60 seconds or more to show elsewhere, so it is wrong for counters or stock levels.",
+ "tell": "Use Workers KV for data read often and changed rarely, such as settings or redirects. Never treat a read as the latest value. Don’t write one key more than once a second. For counters or anything that must be exact, use a Durable Object or a database.",
+ "words": "cloudflare key value store global settings config lookup eventually consistent",
+ "image": "pictures/cloudflare-kv.svg",
+ "url": "https://developers.cloudflare.com/kv/concepts/how-kv-works/",
+ "links": [
+  "durable-object",
+  "cloudflare-d1",
+  "eventual-consistency"
+ ],
+ "pick": "Pick this to read small, rarely changed values on Workers.",
+ "colour": "#a793f5"
+}

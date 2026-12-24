@@ -1,0 +1,40 @@
+{
+ "id": "aws-sam",
+ "topic": "serverless-edge",
+ "name": "AWS SAM",
+ "when": "later",
+ "say": "Describe my Lambda app in one file",
+ "what": "Amazon’s open-source tool for serverless apps: a short template lists functions, queues and tables, and its command line builds, tests and deploys them. It turns into CloudFormation, so it is AWS only.",
+ "tell": "Keep the app in a SAM template in version control. Build with sam build, try functions locally with sam local (it needs Docker), and deploy with sam deploy. Give each function only the permissions it needs.",
+ "words": "serverless application model cloudformation template deploy lambda build tool",
+ "image": "pictures/aws-sam.svg",
+ "url": "https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/what-is-concepts.html",
+ "ready": [
+  {
+   "name": "AWS SAM CLI",
+   "by": "AWS",
+   "url": "https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/using-sam-cli-local-invoke.html",
+   "code": "https://github.com/aws/aws-sam-cli",
+   "licence": "Apache-2.0",
+   "note": "Build, run locally and deploy Lambda apps."
+  }
+ ],
+ "links": [
+  "infrastructure-as-code",
+  "aws-cdk",
+  "serverless-framework"
+ ],
+ "pick": "Pick this for a mostly Lambda app described in YAML.",
+ "next": [
+  {
+   "ask": "Where will it keep data?",
+   "of": [
+    "dynamodb",
+    "relational-database",
+    "object-storage"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

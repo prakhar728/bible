@@ -1,0 +1,48 @@
+{
+ "id": "deletion-pipeline",
+ "topic": "data-privacy-ops",
+ "name": "Deletion pipeline",
+ "when": "later",
+ "say": "Delete my account everywhere, for real",
+ "what": "One request sets off a tracked list of deletions: database, files, search, caches, analytics and outside services. Deleting just the user row leaves copies behind. Each step must retry and record that it finished.",
+ "tell": "Keep a list of every place that holds a person’s data, with one delete step for each. Run the steps as background jobs that are safe to repeat, retry failures and alert on stuck ones. Tell outside processors to delete too. Record the request and the finish date, not the deleted data.",
+ "words": "erase everywhere cascade purge all copies erasure workflow job wipe user",
+ "image": "pictures/deletion-pipeline.svg",
+ "try": {
+  "off": "pictures/deletion-pipeline-off.svg",
+  "on": "pictures/deletion-pipeline-on.svg",
+  "see": "The same delete request. On, every copy goes, not only the first."
+ },
+ "links": [
+  "legal-hold",
+  "account-deletion",
+  "soft-delete"
+ ],
+ "url": "https://docs.cloud.google.com/docs/security/deletion",
+ "next": [
+  {
+   "ask": "What about the backups?",
+   "of": [
+    "delete-from-backups",
+    "crypto-shredding"
+   ]
+  },
+  {
+   "ask": "What runs the steps?",
+   "of": [
+    "job-queue",
+    "workflow-orchestrator"
+   ]
+  },
+  {
+   "ask": "What starts a deletion?",
+   "of": [
+    "account-deletion",
+    "right-to-be-forgotten",
+    "data-retention"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

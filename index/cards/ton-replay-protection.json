@@ -1,0 +1,23 @@
+{
+ "id": "ton-replay-protection",
+ "topic": "ton-deep",
+ "name": "Replay protection",
+ "when": "now",
+ "say": "Stop one approval being used twice",
+ "what": "A signed request is public once sent, so anyone could send it again. The contract must remember which ones it has used, usually with a counter, and reject old or expired copies.",
+ "tell": "Sign a sequence number, an expiry time and the contract's ID along with the action. Check all of them and the signature before accepting an external message, then advance the counter. Ed25519 is an elliptic-curve scheme: keep it easy to swap and follow current security guidance.",
+ "words": "seqno valid_until nonce replay attack signed message twice query id",
+ "image": "pictures/ton-replay-protection.svg",
+ "url": "https://docs.ton.org/contracts/standard/wallets/how-it-works#how-replay-protection-works",
+ "try": {
+  "off": "pictures/ton-replay-protection-off.svg",
+  "on": "pictures/ton-replay-protection-on.svg",
+  "see": "The same signed note arrives twice. Off, it pays twice. On, once."
+ },
+ "links": [
+  "signature-replay",
+  "ton-gas-drain",
+  "post-quantum"
+ ],
+ "colour": "#74a9f7"
+}

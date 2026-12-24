@@ -1,0 +1,28 @@
+{
+ "id": "gist-index",
+ "topic": "postgres-deep",
+ "name": "GiST index",
+ "when": "either",
+ "say": "What is near me, or overlaps this?",
+ "what": "A tree of boxes within boxes, for data with no simple order: shapes, places and time ranges. It answers “what overlaps” and “what is nearest”, which a plain sorted index cannot.",
+ "tell": "Use GiST for geometry and geography (PostGIS), range types and exclusion constraints, and nearest-first queries (ORDER BY with the distance operator). For plain equals and ranges keep a B-tree.",
+ "words": "generalized search nearest neighbour overlap geometry spatial range type",
+ "image": "pictures/gist-index.svg",
+ "url": "https://www.postgresql.org/docs/current/gist.html",
+ "links": [
+  "spatial-index",
+  "btree-index"
+ ],
+ "pick": "Pick this for places, shapes and overlapping ranges.",
+ "next": [
+  {
+   "ask": "What is it for?",
+   "of": [
+    "postgis",
+    "exclusion-constraint",
+    "pg-trgm"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "write-skew",
+ "topic": "postgres-deep",
+ "name": "Write skew",
+ "when": "later",
+ "say": "Both checked first, both broke the rule",
+ "what": "Two transactions read the same facts, then change different rows. Each looks fine alone; together they break a rule, like both doctors going off call. Row clashes never show it.",
+ "tell": "Find rules that span rows, such as at least one doctor on call. Run all those transactions as Serializable and retry. SELECT … FOR UPDATE works only if the rows it locks already exist: for “no second booking”, use a constraint or lock a parent row.",
+ "words": "anomaly concurrent rule broken on call doctors overlap",
+ "image": "pictures/write-skew.svg",
+ "url": "https://wiki.postgresql.org/wiki/SSI",
+ "links": [
+  "transaction-isolation",
+  "race",
+  "exclusion-constraint"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "serializable-isolation",
+    "row-lock"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "function-region",
+ "topic": "serverless-edge",
+ "name": "Function region",
+ "when": "now",
+ "say": "Put my code next to my database",
+ "what": "Where in the world your function runs. If it sits far from the database, every query makes a long round trip, and a page often makes several. Near the data usually beats near the visitor.",
+ "tell": "Run database-heavy functions in the same region as the database. Check the host’s default (Vercel starts new projects in Washington, D.C.). Keep only quick, data-free work close to visitors. Where data may be stored differs by country and contract.",
+ "words": "location latency slow queries round trip placement colocate far away distance",
+ "image": "pictures/function-region.svg",
+ "try": {
+  "off": "pictures/function-region-off.svg",
+  "on": "pictures/function-region-on.svg",
+  "see": "Off, each query crosses the world. On, the trips are tiny and done much sooner."
+ },
+ "url": "https://vercel.com/docs/functions/configuring-functions/region",
+ "links": [
+  "region-choice",
+  "edge-function",
+  "latency-throughput"
+ ],
+ "colour": "#a793f5"
+}

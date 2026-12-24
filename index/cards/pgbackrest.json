@@ -1,0 +1,29 @@
+{
+ "id": "pgbackrest",
+ "topic": "postgres-deep",
+ "name": "pgBackRest",
+ "when": "later",
+ "say": "Back up a big database and rewind it",
+ "what": "A backup tool for PostgreSQL: full, differential and incremental copies plus the change log, to disk or cloud storage, so you can restore to a chosen moment. You must run and watch it.",
+ "tell": "Set up a repository away from the database server, turn on WAL archiving to it, schedule full and incremental backups, encrypt them, and rehearse a point-in-time restore. Alert when a backup or archive push fails.",
+ "words": "physical wal archive incremental restore s3 pitr tool",
+ "image": "pictures/pgbackrest.svg",
+ "url": "https://pgbackrest.org/",
+ "links": [
+  "point-in-time-recovery",
+  "restore-test",
+  "3-2-1-backup-rule"
+ ],
+ "pick": "Pick this for large databases and object storage.",
+ "ready": [
+  {
+   "name": "pgBackRest",
+   "by": "pgBackRest project",
+   "url": "https://pgbackrest.org/",
+   "code": "https://github.com/pgbackrest/pgbackrest",
+   "licence": "MIT",
+   "note": "Parallel; S3, Azure, GCS or SFTP."
+  }
+ ],
+ "colour": "#74a9f7"
+}

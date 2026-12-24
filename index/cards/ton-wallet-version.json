@@ -1,0 +1,28 @@
+{
+ "id": "ton-wallet-version",
+ "topic": "ton-deep",
+ "name": "Wallet versions",
+ "when": "later",
+ "say": "Same secret words, different address?",
+ "what": "A TON wallet is itself a contract, and each version of it gets a different address, even from the same key. Importing your words may show an empty account until you pick the right version.",
+ "tell": "Default new wallets to V5R1; services sending many payments use Highload v3. When importing, check the versions in use (V5, V4, Telegram's WalletTg) for balances. These sign with Ed25519, an elliptic-curve scheme: keep signing easy to swap and follow current guidance.",
+ "words": "v4 v5 w5 v5r1 wallettg highload empty balance import mnemonic",
+ "image": "pictures/ton-wallet-version.svg",
+ "url": "https://docs.ton.org/contracts/standard/wallets/comparison",
+ "links": [
+  "ton-replay-protection",
+  "derivation-path",
+  "post-quantum"
+ ],
+ "ready": [
+  {
+   "name": "Wallet V5",
+   "by": "TON",
+   "url": "https://docs.ton.org/contracts/standard/wallets/v5",
+   "code": "https://github.com/ton-blockchain/wallet-contract-v5",
+   "licence": "MIT",
+   "note": "The official V5 wallet contract, in FunC."
+  }
+ ],
+ "colour": "#74a9f7"
+}

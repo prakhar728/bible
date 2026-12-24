@@ -1,0 +1,19 @@
+{
+ "id": "pgaudit",
+ "topic": "data-privacy-ops",
+ "name": "pgAudit",
+ "when": "either",
+ "say": "Make Postgres note who read the table",
+ "what": "A Postgres extension that writes database statements, reads included, to the server log in an auditable form. It can watch only chosen tables. It logs statements, not who your app’s end user was, and can’t reliably audit superusers.",
+ "tell": "Turn on object audit logging for the sensitive tables rather than logging every read, which gets huge and can slow things. Limit superuser accounts, since pgAudit cannot reliably audit them. If your app shares one database login, log the real user in the app as well. Check your host offers it.",
+ "words": "postgres audit extension select statements database read compliance who queried",
+ "image": "pictures/pgaudit.svg",
+ "pick": "Pick this when people query the database directly.",
+ "links": [
+  "data-access-log",
+  "audit-log",
+  "postgres-role"
+ ],
+ "url": "https://github.com/pgaudit/pgaudit",
+ "colour": "#f5a25d"
+}

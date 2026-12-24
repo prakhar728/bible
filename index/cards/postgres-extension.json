@@ -1,0 +1,34 @@
+{
+ "id": "postgres-extension",
+ "topic": "postgres-deep",
+ "name": "Extension",
+ "when": "either",
+ "say": "Bolt a new power onto my database",
+ "what": "An add-on installed into Postgres with one command, adding types, functions or index kinds. The files must already be on the server, so a hosted database offers only its own list.",
+ "tell": "Check your host supports it before designing around it. CREATE EXTENSION name; some need shared_preload_libraries and a restart. Treat it as code with database powers: install only maintained ones, and check it before upgrades.",
+ "words": "add on create extension module contrib install feature",
+ "image": "pictures/postgres-extension.svg",
+ "url": "https://www.postgresql.org/docs/current/extend-extensions.html",
+ "links": [
+  "postgresql",
+  "managed-database",
+  "postgres-upgrade"
+ ],
+ "next": [
+  {
+   "ask": "Which one do you need?",
+   "of": [
+    "pgvector",
+    "postgis",
+    "pg-trgm",
+    "pg-cron",
+    "timescaledb",
+    "pg-partman",
+    "citus",
+    "pgaudit",
+    "hypopg"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

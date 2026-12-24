@@ -1,0 +1,18 @@
+{
+ "id": "auto-explain",
+ "topic": "postgres-deep",
+ "name": "auto_explain",
+ "when": "later",
+ "say": "Save the plan of the query that was slow",
+ "what": "A built-in module that writes the query plan into the log whenever a statement is slow, so you see what really happened at 3 a.m. Timing every step can slow the whole server.",
+ "tell": "Load auto_explain and set auto_explain.log_min_duration. Leave log_analyze off at first: with it on, every statement is timed, slow or not (log_timing = off cuts that cost). Set log_parameter_max_length = 0 if values are private.",
+ "words": "automatic explain plan of slow statement production module",
+ "image": "pictures/auto-explain.svg",
+ "url": "https://www.postgresql.org/docs/current/auto-explain.html",
+ "links": [
+  "explain-analyze",
+  "slow-query-log"
+ ],
+ "pick": "Pick this when a query is only slow sometimes.",
+ "colour": "#74a9f7"
+}

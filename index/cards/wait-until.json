@@ -1,0 +1,38 @@
+{
+ "id": "wait-until",
+ "topic": "serverless-edge",
+ "name": "waitUntil",
+ "aka": [
+  "ctx.waitUntil"
+ ],
+ "when": "later",
+ "say": "Answer first, then finish the chores",
+ "what": "Lets a function send its reply straight away and keep running a little longer for logging, emails or cache updates. It is not a safe queue: if time runs out or it fails, the work is simply lost.",
+ "tell": "Pass short, non-critical work to waitUntil after building the reply, and catch its errors. Put anything that must happen in a queue. Cloudflare allows up to 30 seconds after the response; on Vercel it shares the function’s time limit.",
+ "words": "after response deferred work fire and forget reply early ctx",
+ "image": "pictures/wait-until.svg",
+ "try": {
+  "off": "pictures/wait-until-off.svg",
+  "on": "pictures/wait-until-on.svg",
+  "see": "Off, the customer waits while the clerk files. On, they leave at once."
+ },
+ "url": "https://developers.cloudflare.com/workers/runtime-apis/context/",
+ "links": [
+  "job-queue",
+  "cloudflare-workers",
+  "function-timeout"
+ ],
+ "next": [
+  {
+   "ask": "What if it must not be lost?",
+   "of": [
+    "job-queue",
+    "cloudflare-queues",
+    "trigger-dev",
+    "inngest"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

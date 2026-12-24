@@ -1,0 +1,30 @@
+{
+ "id": "azure-functions",
+ "topic": "serverless-edge",
+ "name": "Azure Functions",
+ "when": "either",
+ "say": "Microsoft runs my code when needed",
+ "what": "Microsoft’s serverless functions: code starts on a web request, a timer, a queue message or a new file, and scales by itself. Limits, cold starts and price depend heavily on which hosting plan you pick.",
+ "tell": "Choose the hosting plan first; Flex Consumption scales to zero and can keep instances ready. Use built-in triggers and bindings, use a managed identity instead of passwords, and store anything that must last outside the function.",
+ "words": "azure serverless microsoft faas triggers bindings durable functions consumption plan",
+ "image": "pictures/azure-functions.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview",
+ "links": [
+  "azure",
+  "serverless-function",
+  "aws-lambda"
+ ],
+ "pick": "Pick this if your work already lives in Microsoft Azure.",
+ "next": [
+  {
+   "ask": "What could catch you out?",
+   "of": [
+    "cold-start",
+    "function-timeout",
+    "vendor-lock-in"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

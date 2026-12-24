@@ -1,0 +1,54 @@
+{
+ "id": "ton-jetton-build",
+ "topic": "ton-deep",
+ "name": "Building a Jetton",
+ "when": "either",
+ "say": "Actually launch my own token on TON",
+ "what": "Making the contracts for a TON token: one master that mints and keeps the total, plus a small wallet contract for each holder. Anyone can copy your name and logo.",
+ "tell": "Start from the jetton template in Acton (acton new, template jetton) or another reviewed implementation, not your own design. Decide who can mint and when that right is given up. Publish the master address. Token rules differ by country: ask a lawyer before launch.",
+ "words": "create token mint coin launch master minter tep-74 fungible",
+ "image": "pictures/ton-jetton-build.svg",
+ "url": "https://docs.ton.org/contracts/standard/tokens/jettons/create",
+ "pick": "Pick this if people need many identical units.",
+ "links": [
+  "jetton",
+  "ton-sharding-contract",
+  "ton-fake-jetton"
+ ],
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "acton",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "How do you put it live?",
+   "of": [
+    "deploy-script",
+    "source-verification"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "ton-message-race",
+    "honeypot-contract",
+    "ton-storage-fee"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

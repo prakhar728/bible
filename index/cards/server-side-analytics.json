@@ -1,0 +1,35 @@
+{
+ "id": "server-side-analytics",
+ "topic": "data-privacy-ops",
+ "name": "Server-side analytics",
+ "when": "either",
+ "say": "Count visits without a tracking script",
+ "what": "Your server, or its logs, records the visit, so no tracking script runs in the page. Ad blockers and switched-off scripts don’t hide visits. Bots swell the numbers, and it can still be personal data needing consent.",
+ "tell": "Count from access logs or send events from your backend. Filter known bots, drop query strings and don’t keep full IP addresses. If you forward events, pass the visitor’s User-Agent and IP headers the way the tool asks, or counts go wrong. Moving collection server-side does not remove privacy duties.",
+ "words": "log analytics backend tracking no js access logs events api without script",
+ "image": "pictures/server-side-analytics.svg",
+ "try": {
+  "off": "pictures/server-side-analytics-off.svg",
+  "on": "pictures/server-side-analytics-on.svg",
+  "see": "The same page visits. On, the server counts them, so no script runs in the page."
+ },
+ "pick": "Pick this if you want no tracking script in the page.",
+ "links": [
+  "privacy-friendly-analytics",
+  "web-analytics",
+  "pii-in-urls"
+ ],
+ "url": "https://plausible.io/docs/events-api",
+ "next": [
+  {
+   "ask": "Which tool can take it?",
+   "of": [
+    "plausible",
+    "umami",
+    "matomo",
+    "goatcounter"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

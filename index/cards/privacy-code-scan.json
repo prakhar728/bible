@@ -1,0 +1,18 @@
+{
+ "id": "privacy-code-scan",
+ "topic": "data-privacy-ops",
+ "name": "Privacy code scan",
+ "when": "later",
+ "say": "Show me where our code sends user data",
+ "what": "A tool reads your source code and traces personal fields to databases, logs and outside services. It catches leaks before they ship. It only sees code it understands, so custom or indirect paths can slip past.",
+ "tell": "Run it in CI and read the list of data types and outside services it finds. Compare that with your privacy policy and data map. Treat a new destination in a pull request as something a person must approve. Check the tool supports your language before relying on it.",
+ "words": "static analysis pii in code third-party sharing detect leaks source scanner",
+ "image": "pictures/privacy-code-scan.svg",
+ "links": [
+  "data-map",
+  "sdk-data-leak",
+  "static-analysis"
+ ],
+ "url": "https://docs.bearer.com/explanations/reports/",
+ "colour": "#f5a25d"
+}

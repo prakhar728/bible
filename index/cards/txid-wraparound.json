@@ -1,0 +1,17 @@
+{
+ "id": "txid-wraparound",
+ "topic": "postgres-deep",
+ "name": "Transaction ID wraparound",
+ "when": "later",
+ "say": "The database stops taking writes",
+ "what": "Each writing transaction gets a number from a counter that eventually wraps round. Vacuum must mark old rows as safe in time. If it is blocked, Postgres stops accepting writes to protect data.",
+ "tell": "Leave autovacuum on, and alert on age(datfrozenxid) long before it nears two billion. Look for what holds vacuum back: old transactions, forgotten replication slots and prepared transactions.",
+ "words": "xid freeze autovacuum emergency counter datfrozenxid read only",
+ "image": "pictures/txid-wraparound.svg",
+ "url": "https://www.postgresql.org/docs/current/routine-vacuuming.html#VACUUM-FOR-WRAPAROUND",
+ "links": [
+  "table-bloat",
+  "mvcc"
+ ],
+ "colour": "#74a9f7"
+}

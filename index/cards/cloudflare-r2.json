@@ -1,0 +1,19 @@
+{
+ "id": "cloudflare-r2",
+ "topic": "serverless-edge",
+ "name": "R2",
+ "when": "either",
+ "say": "Store files without paying per download",
+ "what": "Cloudflare’s file storage, which speaks much of Amazon’s S3 language. There is no charge for data going out, but you still pay for storage and for each operation. It is not a database.",
+ "tell": "Keep uploads and media in an R2 bucket, not on the app’s disk. Keep the bucket private and hand out short-lived presigned links. With S3 tools set the region to auto, and check the S3 compatibility page for features R2 lacks.",
+ "words": "cloudflare bucket s3 compatible egress files uploads blob media downloads",
+ "image": "pictures/cloudflare-r2.svg",
+ "url": "https://developers.cloudflare.com/r2/",
+ "links": [
+  "object-storage",
+  "presigned-url",
+  "egress-fee"
+ ],
+ "pick": "Pick this if people download your files a lot.",
+ "colour": "#a793f5"
+}

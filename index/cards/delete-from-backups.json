@@ -1,0 +1,32 @@
+{
+ "id": "delete-from-backups",
+ "topic": "data-privacy-ops",
+ "name": "Deleting from backups",
+ "when": "later",
+ "say": "It’s deleted, but what about old backups?",
+ "what": "Backups are frozen copies, so you usually can’t cut one person out. The common answer is to let them expire on a schedule, and delete again if one is restored. Rules on this differ by country.",
+ "tell": "Give every backup an end date and let it expire. Keep a small separate list of deleted account IDs and replay those deletions after any restore. Say in your privacy policy how long backups live. Per-person encryption keys allow earlier erasure. Have a professional check your country’s rules.",
+ "words": "erase old snapshots restore brings back deleted user expiry put beyond use",
+ "image": "pictures/delete-from-backups.svg",
+ "try": {
+  "off": "pictures/delete-from-backups-off.svg",
+  "on": "pictures/delete-from-backups-on.svg",
+  "see": "The same restore from an old backup. On, the deleted person is removed again."
+ },
+ "links": [
+  "backup",
+  "restore-test",
+  "deletion-pipeline"
+ ],
+ "url": "https://docs.cloud.google.com/docs/security/deletion",
+ "next": [
+  {
+   "ask": "How do they stop being readable?",
+   "of": [
+    "data-retention",
+    "crypto-shredding"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

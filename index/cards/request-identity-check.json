@@ -1,0 +1,28 @@
+{
+ "id": "request-identity-check",
+ "topic": "data-privacy-ops",
+ "name": "Requester identity check",
+ "when": "later",
+ "say": "Make sure it’s them before sending data",
+ "what": "A step that confirms a person who asks for data, or for deletion, is the person it concerns. Skip it and a stranger can collect someone’s file. Ask for too much and you gather new sensitive data.",
+ "tell": "Prefer what you already have: a signed-in session, or a link sent to the address on the account. Ask for more only when you have real doubt, and only as much as that needs. Don’t keep ID scans longer than the check. Under EU or UK GDPR the answer is due within a month, extendable in complex cases.",
+ "words": "verify requester subject access fraud confirm identity dsar proof stranger",
+ "image": "pictures/request-identity-check.svg",
+ "links": [
+  "data-subject-request",
+  "identity-verification",
+  "deletion-pipeline"
+ ],
+ "url": "https://gdpr-info.eu/art-12-gdpr/",
+ "next": [
+  {
+   "ask": "What did they ask for?",
+   "of": [
+    "data-export",
+    "right-to-be-forgotten"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "postgres-upgrade",
+ "topic": "postgres-deep",
+ "name": "Major upgrade",
+ "when": "later",
+ "say": "Move to the newest Postgres safely",
+ "what": "Going from one major version to the next changes how data is stored, so swapping the program is not enough. Skip it too long and the old version stops getting fixes.",
+ "tell": "Check the versioning page for your version’s end date. Read the Migration notes of every major version you skip, check extensions support the target, rehearse on a copy, and keep a tested backup and a way back. Apply minor releases too.",
+ "words": "version upgrade end of life eol migrate new release postgres",
+ "image": "pictures/postgres-upgrade.svg",
+ "url": "https://www.postgresql.org/support/versioning/",
+ "links": [
+  "database-branching",
+  "restore-test"
+ ],
+ "next": [
+  {
+   "ask": "How will you move the data?",
+   "of": [
+    "pg-upgrade",
+    "logical-replication",
+    "pg-dump"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

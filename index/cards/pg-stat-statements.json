@@ -1,0 +1,36 @@
+{
+ "id": "pg-stat-statements",
+ "topic": "postgres-deep",
+ "name": "pg_stat_statements",
+ "when": "now",
+ "say": "Which queries eat the most time overall?",
+ "what": "A built-in extension that adds up calls and time for every kind of query. It shows that a quick query run a million times can cost more than one slow report.",
+ "tell": "Add pg_stat_statements to shared_preload_libraries (needs a restart), then CREATE EXTENSION. Sort by total_exec_time, not mean_exec_time, and fix the top few.",
+ "words": "query statistics top queries total time calls workload profiling pg",
+ "image": "pictures/pg-stat-statements.svg",
+ "url": "https://www.postgresql.org/docs/current/pgstatstatements.html",
+ "links": [
+  "explain-analyze",
+  "n-plus-1-query",
+  "pghero"
+ ],
+ "pick": "Pick this to find where the time really goes.",
+ "next": [
+  {
+   "ask": "Why is that query costing so much?",
+   "of": [
+    "explain-analyze",
+    "n-plus-1-query"
+   ]
+  },
+  {
+   "ask": "Want a report or dashboard?",
+   "of": [
+    "pghero",
+    "pgbadger"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

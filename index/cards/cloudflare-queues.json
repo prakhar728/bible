@@ -1,0 +1,29 @@
+{
+ "id": "cloudflare-queues",
+ "topic": "serverless-edge",
+ "name": "Cloudflare Queues",
+ "when": "either",
+ "say": "Do it later, straight from my Worker",
+ "what": "A queue for Cloudflare Workers: one Worker drops in a message and another handles it afterwards, with retries. A message can occasionally arrive twice, and very big ones don’t fit.",
+ "tell": "Send small messages (128 KB at most) and put large data in storage, passing only its key. Give each message an ID so handling it twice is harmless. Acknowledge after the work succeeds, set retries and a dead-letter queue, and check how long your plan keeps messages.",
+ "words": "cloudflare async jobs buffer batch consumer producer retries later",
+ "image": "pictures/cloudflare-queues.svg",
+ "url": "https://developers.cloudflare.com/queues/",
+ "links": [
+  "queue",
+  "amazon-sqs",
+  "job-queue"
+ ],
+ "pick": "Pick this if the app already runs on Cloudflare Workers.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "poison-message",
+    "message-ordering"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

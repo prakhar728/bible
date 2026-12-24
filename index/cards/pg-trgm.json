@@ -1,0 +1,32 @@
+{
+ "id": "pg-trgm",
+ "topic": "postgres-deep",
+ "name": "pg_trgm",
+ "when": "later",
+ "say": "Find it even when they misspell it",
+ "what": "An extension that compares words by their three-letter pieces, so “postgers” still finds “postgres”. It can also speed up LIKE with a wildcard in front. Very short searches gain little.",
+ "tell": "CREATE EXTENSION pg_trgm, then add a GIN or GiST index with gin_trgm_ops or gist_trgm_ops. Search with % or similarity() and order by it. Tune pg_trgm.similarity_threshold (default 0.3) on your own names.",
+ "words": "trigram typo similarity like wildcard misspelt names search",
+ "image": "pictures/pg-trgm.svg",
+ "url": "https://www.postgresql.org/docs/current/pgtrgm.html",
+ "try": {
+  "off": "pictures/pg-trgm-off.svg",
+  "on": "pictures/pg-trgm-on.svg",
+  "see": "Off, the typo matches nothing. On, shared three-letter pieces find the word."
+ },
+ "links": [
+  "fuzzy-search",
+  "full-text-search-pg"
+ ],
+ "pick": "Pick this for typo-friendly name and title search.",
+ "next": [
+  {
+   "ask": "Which index goes with it?",
+   "of": [
+    "gin-index",
+    "gist-index"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

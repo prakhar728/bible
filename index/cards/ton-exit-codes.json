@@ -1,0 +1,18 @@
+{
+ "id": "ton-exit-codes",
+ "topic": "ton-deep",
+ "name": "TON exit codes",
+ "when": "now",
+ "say": "It failed and just shows a number",
+ "what": "When a TON contract runs, the transaction records a number. 0 means the code ran fine. Others name the failure: -14 ran out of gas, 9 read past the data, 37 not enough Gram. Contracts add their own.",
+ "tell": "Open the transaction in an explorer and check both the compute phase and the action phase of the receiving contract. 65535 usually means the contract didn't know the request. Give your own errors named codes from 256 to 65535.",
+ "words": "error number failed 65535 -14 out of gas underflow debug reason",
+ "image": "pictures/ton-exit-codes.svg",
+ "url": "https://docs.ton.org/tvm/exit-codes",
+ "links": [
+  "ton-trace",
+  "ton-explorer",
+  "ton-bounce"
+ ],
+ "colour": "#74a9f7"
+}

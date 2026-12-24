@@ -1,0 +1,23 @@
+{
+ "id": "ton-storage-fee",
+ "topic": "ton-deep",
+ "name": "Storage fee",
+ "when": "now",
+ "say": "My contract stopped after months",
+ "what": "TON charges every account rent for the data it keeps, taken from its balance over time. If the unpaid debt passes a network limit, now 0.1 Gram, the contract is frozen and stops working.",
+ "tell": "Keep a small reserve on every contract and never send out its whole balance. Store little, check balances from a script, and top up before they run low. Unfreezing is possible but awkward, so don't rely on it.",
+ "words": "rent storage frozen balance empty reserve account stopped working",
+ "image": "pictures/ton-storage-fee.svg",
+ "url": "https://docs.ton.org/foundations/status",
+ "try": {
+  "off": "pictures/ton-storage-fee-off.svg",
+  "on": "pictures/ton-storage-fee-on.svg",
+  "see": "Time passes and the rent is taken. Off, it freezes. On, a reserve covers it."
+ },
+ "links": [
+  "ton-gas",
+  "ton-send-mode",
+  "ton-sharding-contract"
+ ],
+ "colour": "#74a9f7"
+}

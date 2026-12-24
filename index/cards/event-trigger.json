@@ -1,0 +1,39 @@
+{
+ "id": "event-trigger",
+ "topic": "serverless-edge",
+ "name": "Event trigger",
+ "when": "now",
+ "say": "Run my code when a file arrives",
+ "what": "The thing that starts a function without anyone calling it: a new upload, a message in a queue, a changed row, a timer. The same event may arrive more than once, and failures happen out of sight.",
+ "tell": "Name the event that should start each function. Make the handler safe to run twice, check the input, set retries and keep failed events somewhere you will look. Don’t write back to the source that triggered it.",
+ "words": "on upload driven source automatic s3 starts run when something happens",
+ "image": "pictures/event-trigger.svg",
+ "url": "https://docs.aws.amazon.com/lambda/latest/dg/concepts-event-driven-architectures.html",
+ "links": [
+  "serverless-function",
+  "webhook",
+  "at-least-once-delivery"
+ ],
+ "next": [
+  {
+   "ask": "What carries the event?",
+   "of": [
+    "amazon-sqs",
+    "amazon-sns",
+    "eventbridge",
+    "cloudflare-queues"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "recursive-loop",
+    "poison-message",
+    "cold-start"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

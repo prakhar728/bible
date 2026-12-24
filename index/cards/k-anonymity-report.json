@@ -1,0 +1,36 @@
+{
+ "id": "k-anonymity-report",
+ "topic": "data-privacy-ops",
+ "name": "Small-cell suppression",
+ "when": "later",
+ "say": "Don’t show counts that point to one person",
+ "what": "Reports hide or merge any group smaller than a set number, so “1 person in this town with this illness” never appears. Hidden numbers can still be worked out from totals or from comparing two reports.",
+ "tell": "Set a minimum group size and merge or blank anything below it; the US Medicare data rules, for one, forbid showing counts of 1 to 10. Also hide whatever lets the blank be subtracted back from a total, including percentages. Apply it in the query layer, so filters and exports obey it too.",
+ "words": "cell size suppression minimum threshold small numbers aggregate hide low counts dashboard",
+ "image": "pictures/k-anonymity-report.svg",
+ "try": {
+  "off": "pictures/k-anonymity-report-off.svg",
+  "on": "pictures/k-anonymity-report-on.svg",
+  "see": "The same report by town. On, the tiny group is merged so nobody stands out."
+ },
+ "aka": [
+  "Cell size suppression"
+ ],
+ "links": [
+  "data-anonymization",
+  "differential-privacy",
+  "business-intelligence"
+ ],
+ "url": "https://resdac.org/articles/cms-cell-size-suppression-policy",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "differencing-attack",
+    "reidentification"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

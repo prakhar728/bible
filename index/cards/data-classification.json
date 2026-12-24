@@ -1,0 +1,37 @@
+{
+ "id": "data-classification",
+ "topic": "data-privacy-ops",
+ "name": "Data classification",
+ "when": "later",
+ "say": "Mark which fields are sensitive",
+ "what": "Every field gets a label such as public, internal, personal or highly sensitive, and each label has its own rules. It only helps if the code and people actually act on the label.",
+ "tell": "Pick three or four levels. Label each column and file type where the schema lives, and write down for each level who may read it, whether it is encrypted, whether it may be logged and how long it is kept. Make a new unlabelled column fail a check. Laws differ by country on what counts as sensitive.",
+ "words": "sensitivity levels tag columns confidential restricted pii grading fields",
+ "image": "pictures/data-classification.svg",
+ "links": [
+  "data-map",
+  "data-discovery-scan",
+  "data-minimisation"
+ ],
+ "url": "https://github.com/OWASP/ASVS/blob/master/5.0/en/0x23-V14-Data-Protection.md",
+ "next": [
+  {
+   "ask": "What follows from the label?",
+   "of": [
+    "field-level-encryption",
+    "data-access-log",
+    "purpose-limitation-code",
+    "test-data-masking"
+   ]
+  },
+  {
+   "ask": "What counts as sensitive by law?",
+   "of": [
+    "special-category-data",
+    "personal-data"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

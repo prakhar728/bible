@@ -1,0 +1,18 @@
+{
+ "id": "security-definer",
+ "topic": "postgres-deep",
+ "name": "SECURITY DEFINER",
+ "when": "later",
+ "say": "Let them do one thing they normally cannot",
+ "what": "A database function that runs with its owner’s rights, not the caller’s. It opens one narrow hatch into protected data. Written carelessly, it hands the whole key over.",
+ "tell": "Set a fixed search_path on the function (trusted schemas, then pg_temp), REVOKE EXECUTE FROM PUBLIC and grant only the roles that need it, in the same transaction. Check every argument. Do not own it with a superuser.",
+ "words": "runs as owner elevated rights search_path security invoker stored",
+ "image": "pictures/security-definer.svg",
+ "url": "https://www.postgresql.org/docs/current/sql-createfunction.html#SQL-CREATEFUNCTION-SECURITY",
+ "links": [
+  "stored-procedure",
+  "row-level-security",
+  "postgres-role"
+ ],
+ "colour": "#74a9f7"
+}

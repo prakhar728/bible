@@ -1,0 +1,23 @@
+{
+ "id": "pii-in-urls",
+ "topic": "data-privacy-ops",
+ "name": "Personal data in URLs",
+ "when": "now",
+ "say": "Why is their email in the web address?",
+ "what": "Web addresses get copied into server logs, browser history, analytics and shared links. An email or token put there spreads to all of them. Moving it into the request body or a random ID stops most of that.",
+ "tell": "Never put emails, names, search text about people, or tokens in a path or query string. Send them in the request body or a header and use random IDs in links. Strip query strings before logging or sending page views to analytics. Where a link must carry a token, make it short-lived and single-use.",
+ "words": "query email token leak url parameters referrer logs sensitive address bar",
+ "image": "pictures/pii-in-urls.svg",
+ "try": {
+  "off": "pictures/pii-in-urls-off.svg",
+  "on": "pictures/pii-in-urls-on.svg",
+  "see": "The same visit is logged. On, the address carries a code, not the email."
+ },
+ "links": [
+  "log-scrubbing",
+  "third-party-scripts",
+  "share-link-expiry"
+ ],
+ "url": "https://support.google.com/analytics/answer/6366371",
+ "colour": "#f5a25d"
+}

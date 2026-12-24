@@ -1,0 +1,20 @@
+{
+ "id": "pg-hba",
+ "topic": "postgres-deep",
+ "name": "pg_hba.conf",
+ "aka": [
+  "Client authentication file"
+ ],
+ "when": "later",
+ "say": "Who is allowed to connect, and from where?",
+ "what": "The server’s door list. Each line names a connection type, address, database, user and how to prove who they are. The first matching line decides; no match means refused.",
+ "tell": "Use hostssl lines with scram-sha-256 and narrow address ranges. Never use trust on a network, and move off md5, which is deprecated. Order matters. Reload the server after editing. Many hosted databases show an IP allow list for part of this.",
+ "words": "host based authentication allow list scram refused ssl ip",
+ "image": "pictures/pg-hba.svg",
+ "url": "https://www.postgresql.org/docs/current/auth-pg-hba-conf.html",
+ "links": [
+  "postgres-role",
+  "managed-database"
+ ],
+ "colour": "#74a9f7"
+}

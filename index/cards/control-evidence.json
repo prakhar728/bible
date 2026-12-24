@@ -1,0 +1,47 @@
+{
+ "id": "control-evidence",
+ "topic": "security-compliance",
+ "name": "Control evidence",
+ "when": "later",
+ "say": "Prove to the auditor we really do it",
+ "what": "The records showing a rule was followed: a setting, a ticket, a log, a signed review. Auditors sample these instead of taking your word. Proof made up just before the visit, or missing for some months, shows.",
+ "tell": "For each control, write down what proves it, who collects it, how often and where it lives. Prefer records your systems create by themselves, keep their dates, and save them as you go. Remove secrets and personal data you don't need from screenshots. This isn't legal advice: rules differ by country and change, so have a professional check yours.",
+ "words": "audit proof screenshots records artefacts samples auditor asks show documentation",
+ "image": "pictures/control-evidence.svg",
+ "url": "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final",
+ "links": [
+  "compliance-automation",
+  "continuous-compliance",
+  "audit-finding"
+ ],
+ "ready": [
+  {
+   "name": "Probo",
+   "by": "Probo",
+   "url": "https://www.probo.com/docs",
+   "code": "https://github.com/getprobo/probo",
+   "licence": "MIT",
+   "note": "Evidence per control. Use v0.361.1 or newer."
+  }
+ ],
+ "pick": "Fine by hand while you have only a few controls.",
+ "next": [
+  {
+   "ask": "Where does proof come from?",
+   "of": [
+    "audit-log",
+    "access-review",
+    "restore-test",
+    "postmortem"
+   ]
+  },
+  {
+   "ask": "Who checks the proof?",
+   "of": [
+    "internal-audit",
+    "auditor-choice"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "wrangler",
+ "topic": "serverless-edge",
+ "name": "Wrangler",
+ "when": "now",
+ "say": "Put my Cloudflare code online by typing",
+ "what": "Cloudflare’s command-line tool: it starts a Worker on your computer, creates its storage and queues, stores secrets and publishes it. It is only for Cloudflare.",
+ "tell": "Keep the Wrangler config file in version control and install Wrangler in the project, not globally. Use wrangler dev to try changes, wrangler secret put for keys and wrangler deploy to publish. In CI use an API token with only the rights it needs.",
+ "words": "cloudflare cli command line deploy workers publish dev tool config",
+ "image": "pictures/wrangler.svg",
+ "url": "https://developers.cloudflare.com/workers/wrangler/",
+ "ready": [
+  {
+   "name": "Wrangler",
+   "by": "Cloudflare",
+   "url": "https://developers.cloudflare.com/workers/wrangler/",
+   "code": "https://github.com/cloudflare/workers-sdk",
+   "licence": "Apache-2.0",
+   "note": "Cloudflare only. Includes a local simulator."
+  }
+ ],
+ "links": [
+  "cloudflare-workers",
+  "local-emulation",
+  "ci-secret"
+ ],
+ "next": [
+  {
+   "ask": "Where will data live?",
+   "of": [
+    "cloudflare-d1",
+    "cloudflare-kv",
+    "cloudflare-r2",
+    "durable-object"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

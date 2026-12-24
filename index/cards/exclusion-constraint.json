@@ -1,0 +1,23 @@
+{
+ "id": "exclusion-constraint",
+ "topic": "postgres-deep",
+ "name": "Exclusion constraint",
+ "when": "later",
+ "say": "No two bookings for the same room at once",
+ "what": "A rule that no two rows may clash, for example time ranges that overlap for one room. The database enforces it even when two people book in the same instant.",
+ "tell": "Use a range column and EXCLUDE USING gist (room WITH =, during WITH &&); the btree_gist extension lets a plain column join in. Catch the error and tell the person the slot was taken.",
+ "words": "double booking overlap range reservation calendar conflict unique for ranges",
+ "image": "pictures/exclusion-constraint.svg",
+ "url": "https://www.postgresql.org/docs/current/rangetypes.html#RANGETYPES-CONSTRAINT",
+ "try": {
+  "off": "pictures/exclusion-constraint-off.svg",
+  "on": "pictures/exclusion-constraint-on.svg",
+  "see": "Off, the second booking sits on top of the first. On, it is refused."
+ },
+ "links": [
+  "gist-index",
+  "unique-constraint",
+  "race"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "pg-partman",
+ "topic": "postgres-deep",
+ "name": "pg_partman",
+ "when": "later",
+ "say": "Make next month’s table for me, drop old",
+ "what": "An extension that looks after partitions split by time or number: it creates new ones ahead and removes old ones by your retention rule. A wrong rule deletes real data.",
+ "tell": "Partition the table first, then let pg_partman premake future partitions and run its maintenance (background worker or scheduled). Set retention only after a restore test. Do not give its role superuser.",
+ "words": "partition manager automatic monthly partitions retention rotate drop old data",
+ "image": "pictures/pg-partman.svg",
+ "url": "https://github.com/pgpartman/pg_partman",
+ "links": [
+  "table-partitioning",
+  "data-retention",
+  "pg-cron"
+ ],
+ "ready": [
+  {
+   "name": "pg_partman",
+   "by": "pg_partman project",
+   "url": "https://github.com/pgpartman/pg_partman",
+   "code": "https://github.com/pgpartman/pg_partman",
+   "licence": "PostgreSQL",
+   "note": "Works with built-in partitioning."
+  }
+ ],
+ "colour": "#74a9f7"
+}

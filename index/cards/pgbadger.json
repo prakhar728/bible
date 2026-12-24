@@ -1,0 +1,28 @@
+{
+ "id": "pgbadger",
+ "topic": "postgres-deep",
+ "name": "pgBadger",
+ "when": "later",
+ "say": "Turn a giant database log into a report",
+ "what": "A program that reads PostgreSQL log files and builds a report of the slowest and most frequent queries, errors and waits. It can only show what you told the server to log.",
+ "tell": "Set log_min_duration_statement and a log_line_prefix pgBadger understands, then run it over the log files on a schedule. Keep the reports private: they can quote real values from queries.",
+ "words": "log analyzer report html slow queries errors parse postgres logs",
+ "image": "pictures/pgbadger.svg",
+ "url": "https://pgbadger.darold.net/",
+ "links": [
+  "slow-query-log",
+  "pg-stat-statements"
+ ],
+ "pick": "Pick this for reports from logs, after the fact.",
+ "ready": [
+  {
+   "name": "pgBadger",
+   "by": "Gilles Darold",
+   "url": "https://pgbadger.darold.net/",
+   "code": "https://github.com/darold/pgbadger",
+   "licence": "PostgreSQL",
+   "note": "Reads log files; writes HTML reports."
+  }
+ ],
+ "colour": "#74a9f7"
+}

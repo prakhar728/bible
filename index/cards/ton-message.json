@@ -1,0 +1,28 @@
+{
+ "id": "ton-message",
+ "topic": "ton-deep",
+ "name": "TON message",
+ "when": "now",
+ "say": "How one contract talks to another",
+ "what": "Contracts on TON can't call each other and get an answer back. They send messages, each carrying data and usually some Gram, which arrive and run later. One click can set off a chain of them.",
+ "tell": "Design each flow as messages that can fail halfway: list every message, what it carries, who may send it, and what happens if the next step never succeeds. Check the sender's address, and attach enough Gram to pay for every hop.",
+ "words": "async message call contract internal external send receive asynchronous",
+ "image": "pictures/ton-message.svg",
+ "url": "https://docs.ton.org/foundations/messages/overview",
+ "links": [
+  "ton-bounce",
+  "ton-actor-model",
+  "ton-trace"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "ton-message-race",
+    "ton-fake-jetton"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

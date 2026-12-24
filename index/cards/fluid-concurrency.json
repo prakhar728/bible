@@ -1,0 +1,23 @@
+{
+ "id": "fluid-concurrency",
+ "topic": "serverless-edge",
+ "name": "Shared instances",
+ "when": "later",
+ "say": "Why pay while it just sits waiting?",
+ "what": "One running copy of a function handles several requests at once, useful while each waits on a database or AI. Vercel calls its version Fluid compute. Catch: requests share memory and can crowd a busy processor.",
+ "tell": "Turn on in-instance concurrency for code that mostly waits. Never keep per-user data in global variables, since other requests can see them. Reuse connections and clients. Vercel: Fluid compute, on by default for new projects; concurrency works for Node.js and Python.",
+ "words": "fluid compute many at once one instance idle waiting cheaper shared memory",
+ "image": "pictures/fluid-concurrency.svg",
+ "try": {
+  "off": "pictures/fluid-concurrency-off.svg",
+  "on": "pictures/fluid-concurrency-on.svg",
+  "see": "Three slow requests. Off, three copies wait. On, one copy holds all three."
+ },
+ "url": "https://vercel.com/docs/fluid-compute",
+ "links": [
+  "serverless-function",
+  "stateless-server",
+  "cold-start"
+ ],
+ "colour": "#a793f5"
+}

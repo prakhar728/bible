@@ -1,0 +1,18 @@
+{
+ "id": "unused-index",
+ "topic": "postgres-deep",
+ "name": "Unused index",
+ "when": "later",
+ "say": "Is this index even doing anything?",
+ "what": "An index no query reads still has to be updated on every insert and many updates, and it takes disk space. It is easy to collect them by adding indexes on a guess.",
+ "tell": "Check pg_stat_user_indexes for idx_scan = 0 over a full business cycle, on the primary and every replica. Keep indexes behind primary key, unique and exclusion constraints. Remove the rest with DROP INDEX CONCURRENTLY.",
+ "words": "dead never scanned slow inserts cleanup idx_scan redundant",
+ "image": "pictures/unused-index.svg",
+ "url": "https://www.postgresql.org/docs/current/monitoring-stats.html#MONITORING-PG-STAT-ALL-INDEXES-VIEW",
+ "links": [
+  "index",
+  "pghero",
+  "concurrent-index"
+ ],
+ "colour": "#74a9f7"
+}

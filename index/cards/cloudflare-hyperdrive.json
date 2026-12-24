@@ -1,0 +1,33 @@
+{
+ "id": "cloudflare-hyperdrive",
+ "topic": "serverless-edge",
+ "name": "Hyperdrive",
+ "when": "later",
+ "say": "Let my Worker reach my own database",
+ "what": "Cloudflare’s go-between for an existing Postgres or MySQL database. It keeps connections open and shares them, so Workers connect faster and don’t swamp it. It can also cache reads, which may be slightly old.",
+ "tell": "Create a Hyperdrive configuration for the database and connect your usual driver to the connection string it gives, creating the client per request. Check which queries are cached and turn caching off where reads must be fresh.",
+ "words": "cloudflare accelerate existing database pooler workers query speed remote",
+ "image": "pictures/cloudflare-hyperdrive.svg",
+ "try": {
+  "off": "pictures/cloudflare-hyperdrive-off.svg",
+  "on": "pictures/cloudflare-hyperdrive-on.svg",
+  "see": "Off, every caller opens its own lines. On, they share a few."
+ },
+ "url": "https://developers.cloudflare.com/hyperdrive/",
+ "links": [
+  "connection-pool",
+  "serverless-database-connection",
+  "cloudflare-workers"
+ ],
+ "pick": "Pick this if Workers talk to Postgres or MySQL elsewhere.",
+ "next": [
+  {
+   "ask": "Which database?",
+   "of": [
+    "postgresql",
+    "mysql"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "hipaa-security",
+ "topic": "security-compliance",
+ "name": "HIPAA Security Rule",
+ "when": "either",
+ "say": "What security does patient data need?",
+ "what": "The part of US health law about electronic patient data. It asks for a risk analysis plus administrative, physical and technical safeguards. It binds covered healthcare bodies and their suppliers, not every health app.",
+ "tell": "Check you are a covered entity or business associate first. Do a written risk analysis, then give each person their own login, limit and log access, protect data in transit and at rest, and train staff. 'Addressable' does not mean optional: assess it and record your choice. A stricter rule proposed in January 2025 was not final at the end of 2026. This isn't legal advice: rules differ by country and change, so have a professional check yours.",
+ "words": "ephi electronic health records safeguards us healthcare business associate risk analysis medical app",
+ "image": "pictures/hipaa-security.svg",
+ "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-306.pdf",
+ "links": [
+  "hipaa",
+  "risk-register",
+  "security-training"
+ ],
+ "pick": "Pick this if you hold patient data for US healthcare.",
+ "next": [
+  {
+   "ask": "What must you build?",
+   "of": [
+    "audit-log",
+    "roles-and-permissions",
+    "encryption-in-transit",
+    "encryption-at-rest"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

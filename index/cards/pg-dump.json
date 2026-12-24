@@ -1,0 +1,32 @@
+{
+ "id": "pg-dump",
+ "topic": "postgres-deep",
+ "name": "pg_dump",
+ "aka": [
+  "Logical backup"
+ ],
+ "when": "either",
+ "say": "Save my database into one file",
+ "what": "The built-in tool that exports one database to a file while it stays in use. Easy to move and restore. It is a picture of one moment, and slow for very big databases.",
+ "tell": "Use pg_dump -Fc with pg_restore, plus pg_dumpall --globals-only for roles. Keep encrypted copies elsewhere and restore one regularly to prove it works. The docs say it is generally not right for regular production backups: use physical ones.",
+ "words": "export script file logical dump pg_restore copy database",
+ "image": "pictures/pg-dump.svg",
+ "url": "https://www.postgresql.org/docs/current/app-pgdump.html",
+ "links": [
+  "backup",
+  "restore-test",
+  "point-in-time-recovery"
+ ],
+ "pick": "Pick this for small databases, copies and moves.",
+ "next": [
+  {
+   "ask": "Need to rewind to any minute?",
+   "of": [
+    "pgbackrest",
+    "barman"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

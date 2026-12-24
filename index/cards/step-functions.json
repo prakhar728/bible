@@ -1,0 +1,19 @@
+{
+ "id": "step-functions",
+ "topic": "serverless-edge",
+ "name": "Step Functions",
+ "when": "either",
+ "say": "Draw the steps and let AWS run them",
+ "what": "Amazon’s service for multi-step processes: you describe the steps, choices and retries as a state machine, and AWS runs it and shows where it is. The definition is its own language, tied to AWS.",
+ "tell": "Define the process as a state machine, with retry and catch on steps that call other services. Use Standard workflows for long or non-repeatable work (up to a year). Express ones stop at five minutes and can run twice, so make their steps safe to repeat.",
+ "words": "orchestration steps retries visual flowchart serverless amazon states language",
+ "image": "pictures/step-functions.svg",
+ "url": "https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html",
+ "links": [
+  "lambda-durable-functions",
+  "durable-execution",
+  "aws-lambda"
+ ],
+ "pick": "Pick this to connect many AWS services with a visual history.",
+ "colour": "#a793f5"
+}

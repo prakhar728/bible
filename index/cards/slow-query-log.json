@@ -1,0 +1,28 @@
+{
+ "id": "slow-query-log",
+ "topic": "postgres-deep",
+ "name": "Slow query log",
+ "when": "now",
+ "say": "Write down every query that drags",
+ "what": "The database logs each statement that takes longer than a limit you set, with how long it took. Off by default. A limit set too low can fill the disk, and logs may hold private values.",
+ "tell": "Set log_min_duration_statement (start with about 500 ms, then lower it). On busy servers, sample with log_min_duration_sample and log_statement_sample_rate. Treat the log as sensitive: query text can contain personal data.",
+ "words": "log_min_duration_statement slow queries threshold postgres milliseconds",
+ "image": "pictures/slow-query-log.svg",
+ "url": "https://www.postgresql.org/docs/current/runtime-config-logging.html#GUC-LOG-MIN-DURATION-STATEMENT",
+ "links": [
+  "explain-analyze",
+  "pg-stat-statements",
+  "pgbadger"
+ ],
+ "pick": "Pick this to catch each slow run as it happens.",
+ "next": [
+  {
+   "ask": "How will you see why it was slow?",
+   "of": [
+    "explain-analyze",
+    "auto-explain"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

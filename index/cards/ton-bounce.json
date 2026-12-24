@@ -1,0 +1,23 @@
+{
+ "id": "ton-bounce",
+ "topic": "ton-deep",
+ "name": "Bounced message",
+ "when": "now",
+ "say": "If it fails, send my money back",
+ "what": "When a message can't be handled, TON can send it back to the sender, with what value is left after fees. Your contract must catch that reply and undo what it assumed had worked.",
+ "tell": "Send contract-to-contract messages as bounceable and handle them in onBouncedMessage: restore balances or clear the pending state. A default bounce carries only the first 256 bits of the body, so put what you need to undo first, or ask for a rich bounce.",
+ "words": "bounce bounceable returned failed message onbouncedmessage error reply",
+ "image": "pictures/ton-bounce.svg",
+ "url": "https://docs.ton.org/foundations/messages/internal#bounces",
+ "try": {
+  "off": "pictures/ton-bounce-off.svg",
+  "on": "pictures/ton-bounce-on.svg",
+  "see": "Watch the coin. Off, it stays behind the shut door. On, it comes back."
+ },
+ "links": [
+  "ton-message",
+  "ton-address",
+  "ton-exit-codes"
+ ],
+ "colour": "#74a9f7"
+}

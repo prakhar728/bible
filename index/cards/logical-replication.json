@@ -1,0 +1,18 @@
+{
+ "id": "logical-replication",
+ "topic": "postgres-deep",
+ "name": "Logical replication",
+ "when": "either",
+ "say": "Upgrade with only seconds of downtime",
+ "what": "Sends row changes from one Postgres to another, even across major versions, so the new server catches up while the old one serves. Table changes (DDL) are not copied.",
+ "tell": "Copy the schema, publish on the old server, subscribe on the new, let it catch up, stop writes, sync sequences, then switch. Freeze schema changes meanwhile. Updates and deletes need a primary key or replica identity. Large objects are not copied.",
+ "words": "publication subscription publish subscribe copy row changes between servers",
+ "image": "pictures/logical-replication.svg",
+ "url": "https://www.postgresql.org/docs/current/logical-replication.html",
+ "links": [
+  "change-data-capture",
+  "repl"
+ ],
+ "pick": "Pick this when you cannot afford the outage.",
+ "colour": "#74a9f7"
+}

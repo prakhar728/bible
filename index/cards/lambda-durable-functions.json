@@ -1,0 +1,31 @@
+{
+ "id": "lambda-durable-functions",
+ "topic": "serverless-edge",
+ "name": "Lambda durable functions",
+ "when": "later",
+ "say": "Let my Lambda wait days for a reply",
+ "what": "A Lambda feature that saves a checkpoint after each step, stops while waiting, then replays the code and skips finished steps. Waits can reach a year. Because code is replayed, it must behave the same each time.",
+ "tell": "Use the AWS durable execution SDK. Put side effects, random numbers and clock reads inside steps, make steps safe to repeat and use waits instead of sleeping. Check that your runtime and region support it.",
+ "words": "replay wait resume long running workflow lambda steps sleep",
+ "image": "pictures/lambda-durable-functions.svg",
+ "url": "https://docs.aws.amazon.com/lambda/latest/dg/durable-functions.html",
+ "links": [
+  "durable-execution",
+  "step-functions",
+  "aws-lambda"
+ ],
+ "pick": "Pick this to write long AWS processes as ordinary code.",
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "typescript",
+    "python-language",
+    "java",
+    "go-lang",
+    "csharp"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

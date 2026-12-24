@@ -1,0 +1,29 @@
+{
+ "id": "serverless-database-connection",
+ "topic": "serverless-edge",
+ "name": "Database connection limit",
+ "when": "later",
+ "say": "My site breaks when it gets popular",
+ "what": "A database accepts only so many connections. Each new copy of a function opens its own, so a burst of visitors can use them all up and new requests fail, even though the database is barely working.",
+ "tell": "Put a pooler between functions and the database, or use an HTTP database driver. Create the client outside the handler so a warm instance reuses it, keep its pool very small, and cap how many function copies may run.",
+ "words": "too many connections exhausted postgres serverless lambda pool traffic spike error",
+ "image": "pictures/serverless-database-connection.svg",
+ "url": "https://docs.aws.amazon.com/lambda/latest/dg/services-rds.html",
+ "links": [
+  "connection-pool",
+  "serverless-database",
+  "aws-lambda"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "connection-pool",
+    "cloudflare-hyperdrive",
+    "rds-proxy",
+    "concurrency-limit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

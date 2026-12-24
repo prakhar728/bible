@@ -1,0 +1,39 @@
+{
+ "id": "supabase-edge-functions",
+ "topic": "serverless-edge",
+ "name": "Supabase Edge Functions",
+ "when": "either",
+ "say": "Catch payment alerts next to Supabase",
+ "what": "Small TypeScript functions that come with a Supabase project, for webhooks and calls to other services. They have tight memory and processor limits and run on a Deno-compatible runtime, whose maker is winding Deno down.",
+ "tell": "Keep each function short and I/O-bound, store keys as function secrets, verify webhook signatures, and check the current limits. Deno’s team says it ends development of the Deno runtime about a year after October 2026: follow what Supabase says about its runtime.",
+ "words": "serverless backend small script outside service callbacks postgres project server code",
+ "image": "pictures/supabase-edge-functions.svg",
+ "url": "https://supabase.com/docs/guides/functions",
+ "ready": [
+  {
+   "name": "Edge Runtime",
+   "by": "Supabase",
+   "url": "https://supabase.com/docs/guides/functions",
+   "code": "https://github.com/supabase/edge-runtime",
+   "licence": "MIT",
+   "note": "Still beta. The runtime behind the functions."
+  }
+ ],
+ "links": [
+  "supabase",
+  "webhook-signature",
+  "edge-function"
+ ],
+ "pick": "Pick this if your data and logins are already in Supabase.",
+ "next": [
+  {
+   "ask": "What could catch you out?",
+   "of": [
+    "function-timeout",
+    "cold-start"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

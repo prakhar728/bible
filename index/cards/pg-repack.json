@@ -1,0 +1,33 @@
+{
+ "id": "pg-repack",
+ "topic": "postgres-deep",
+ "name": "pg_repack",
+ "when": "later",
+ "say": "Shrink a swollen table without downtime",
+ "what": "An extension that rebuilds a bloated table and its indexes while it stays usable, locking only briefly. It needs a primary key or a unique, not-null key, and free disk about twice the table and its indexes.",
+ "tell": "Fix what causes the bloat first, then repack one table in a quiet hour with a recent backup. PostgreSQL 19 has its own REPACK (CONCURRENTLY). It is new: its docs warn that transactions begun before it can see the table as empty, so read them first.",
+ "words": "reclaim disk space online rebuild compact swollen table",
+ "image": "pictures/pg-repack.svg",
+ "url": "https://reorg.github.io/pg_repack/",
+ "try": {
+  "off": "pictures/pg-repack-off.svg",
+  "on": "pictures/pg-repack-on.svg",
+  "see": "Off, readers wait while the table is rebuilt. On, they keep reading."
+ },
+ "links": [
+  "table-bloat",
+  "unused-index"
+ ],
+ "pick": "Pick this to get space back on a live table.",
+ "ready": [
+  {
+   "name": "pg_repack",
+   "by": "reorg project",
+   "url": "https://reorg.github.io/pg_repack/",
+   "code": "https://github.com/reorg/pg_repack",
+   "licence": "BSD-3-Clause",
+   "note": "Needs the extension on the server."
+  }
+ ],
+ "colour": "#74a9f7"
+}

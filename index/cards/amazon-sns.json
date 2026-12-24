@@ -1,0 +1,19 @@
+{
+ "id": "amazon-sns",
+ "topic": "serverless-edge",
+ "name": "Amazon SNS",
+ "when": "either",
+ "say": "Send one AWS message to many places",
+ "what": "Amazon’s publish and subscribe service: you send a message to a topic and every subscriber gets a copy, whether a queue, a function, a web address, email or text message. It pushes; it isn’t a store to read later.",
+ "tell": "Publish to a topic and let each consumer subscribe. Put an SQS queue between the topic and any worker that must not lose messages, and make handlers safe to repeat. Text messages and email have their own rules and costs, which differ by country.",
+ "words": "simple notification service pubsub publisher subscribers mobile push sms alerts broadcast",
+ "image": "pictures/amazon-sns.svg",
+ "url": "https://docs.aws.amazon.com/sns/latest/dg/welcome.html",
+ "links": [
+  "pubsub",
+  "fan-out",
+  "amazon-sqs"
+ ],
+ "pick": "Pick this to copy each message to several AWS receivers.",
+ "colour": "#a793f5"
+}

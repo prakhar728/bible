@@ -1,0 +1,37 @@
+{
+ "id": "ton-connect",
+ "topic": "ton-deep",
+ "name": "TON Connect",
+ "when": "now",
+ "say": "A connect wallet button for TON",
+ "what": "The standard way for a website or Mini App to link to a TON wallet. The wallet keeps the keys and asks the user to approve each action. Approved does not mean the payment succeeded.",
+ "tell": "Use @tonconnect/ui-react (React) or @tonconnect/ui, host tonconnect-manifest.json over HTTPS, set network and a short validUntil on every request, and confirm the result on-chain before you give anything.",
+ "words": "wallet button login sign approve tonkeeper link wallet dapp",
+ "image": "pictures/ton-connect.svg",
+ "url": "https://docs.ton.org/applications/ton-connect/overview",
+ "links": [
+  "ton-proof",
+  "walletconnect",
+  "ton-wallet-version"
+ ],
+ "ready": [
+  {
+   "name": "TON Connect SDK",
+   "by": "ton-connect",
+   "url": "https://tonconnect-sdk-demo-dapp.vercel.app/",
+   "code": "https://github.com/ton-connect/sdk",
+   "licence": "Apache-2.0",
+   "note": "React or plain JS. Button and wallet list."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What do you need from the wallet?",
+   "of": [
+    "ton-payment",
+    "ton-proof"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

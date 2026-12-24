@@ -1,0 +1,36 @@
+{
+ "id": "data-discovery-scan",
+ "topic": "data-privacy-ops",
+ "name": "Personal data scan",
+ "when": "later",
+ "say": "Where else did their emails end up?",
+ "what": "A tool searches your databases and files for names, emails, ID numbers and the like, and reports where they sit. It finds copies you forgot. It also misses things and raises false alarms, so a person checks.",
+ "tell": "Scan every store, not only the main database: files, logs, backups you can restore, analytics and support tools. Sample rows and match both column names and contents. Save where each hit is, never the value itself. Review hits by hand and scan again on a schedule.",
+ "words": "pii discovery find emails crawl columns where stored hunt detect copies",
+ "image": "pictures/data-discovery-scan.svg",
+ "links": [
+  "presidio",
+  "pii-redaction",
+  "data-catalog"
+ ],
+ "url": "https://docs.cloud.google.com/sensitive-data-protection/docs/data-profiles",
+ "next": [
+  {
+   "ask": "What do you do with the finds?",
+   "of": [
+    "data-classification",
+    "data-map",
+    "log-scrubbing"
+   ]
+  },
+  {
+   "ask": "Where else should you look?",
+   "of": [
+    "privacy-code-scan",
+    "third-party-scripts"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

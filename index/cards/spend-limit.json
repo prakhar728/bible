@@ -1,0 +1,24 @@
+{
+ "id": "spend-limit",
+ "topic": "serverless-edge",
+ "name": "Spend limit",
+ "when": "now",
+ "say": "Switch it off before it costs too much",
+ "what": "A budget that makes the host act when spending reaches it, such as pausing your site. It saves money but takes you offline, and checks lag, so you can overshoot. Many services only warn.",
+ "tell": "Set a budget below the most you can afford and check what really happens when it is reached. Vercel: on Pro and Enterprise, a budget only stops usage if “Pause production deployments” is on, and checks run every few minutes. Test how you bring the site back.",
+ "words": "hard cap budget limit pause project billing maximum spend stop charges",
+ "image": "pictures/spend-limit.svg",
+ "try": {
+  "off": "pictures/spend-limit-off.svg",
+  "on": "pictures/spend-limit-on.svg",
+  "see": "Costs climb. Off, they pour past the line. On, the valve shuts and the site pauses."
+ },
+ "url": "https://vercel.com/docs/spend-management",
+ "links": [
+  "billing-alert",
+  "ai-spend-limit",
+  "serverless-cost-trap"
+ ],
+ "pick": "Pick this if going offline is better than overpaying.",
+ "colour": "#a793f5"
+}

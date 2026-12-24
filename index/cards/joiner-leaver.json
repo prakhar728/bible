@@ -1,0 +1,33 @@
+{
+ "id": "joiner-leaver",
+ "topic": "security-compliance",
+ "name": "Joiners and leavers",
+ "when": "now",
+ "say": "Cut off access when someone leaves",
+ "what": "A routine for people joining, changing job and leaving: give only what the role needs, and take it away promptly. Forgotten accounts are an easy way in. Shared passwords and personal sign-ups slip through.",
+ "tell": "Keep one list of who has which account. Trigger it from HR, not memory: on joining give the role's access, on moving remove the old, on leaving disable sign-in the same day, end sessions, change shared secrets and recover devices. Keep a dated record. This isn't legal advice: rules differ by country and change, so have a professional check yours.",
+ "words": "offboarding onboarding movers employee departure deprovisioning revoke accounts ex staff still access",
+ "image": "pictures/joiner-leaver.svg",
+ "url": "https://www.ncsc.gov.uk/collection/10-steps/identity-and-access-management",
+ "links": [
+  "access-review",
+  "least-privilege",
+  "key-rotation"
+ ],
+ "try": {
+  "off": "pictures/joiner-leaver-off.svg",
+  "on": "pictures/joiner-leaver-on.svg",
+  "see": "Off, the leaver keeps a key. On, it goes back on the hook."
+ },
+ "next": [
+  {
+   "ask": "How do you make it automatic?",
+   "of": [
+    "single-sign-on",
+    "scim"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

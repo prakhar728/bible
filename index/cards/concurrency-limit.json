@@ -1,0 +1,23 @@
+{
+ "id": "concurrency-limit",
+ "topic": "serverless-edge",
+ "name": "Concurrency limit",
+ "when": "later",
+ "say": "Don’t let it start a thousand copies",
+ "what": "A ceiling on how many copies of a function run at the same moment. It protects your database and your wallet. The price: at busy times extra requests wait, retry or are refused.",
+ "tell": "Set a maximum for every function that reaches a limited resource, starting below the database’s connection limit. Decide what happens to the overflow: queue it where you can. AWS Lambda: reserved concurrency, which also sets capacity aside for that function.",
+ "words": "instances reserved concurrency cap parallel copies scaling ceiling maximum",
+ "image": "pictures/concurrency-limit.svg",
+ "try": {
+  "off": "pictures/concurrency-limit-off.svg",
+  "on": "pictures/concurrency-limit-on.svg",
+  "see": "A rush arrives. Off, copies swamp the database. On, three work and others wait."
+ },
+ "url": "https://docs.aws.amazon.com/lambda/latest/dg/configuration-concurrency.html",
+ "links": [
+  "autoscaling",
+  "load-shedding",
+  "serverless-database-connection"
+ ],
+ "colour": "#a793f5"
+}

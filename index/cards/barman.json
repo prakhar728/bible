@@ -1,0 +1,29 @@
+{
+ "id": "barman",
+ "topic": "postgres-deep",
+ "name": "Barman",
+ "when": "later",
+ "say": "One place that backs up all my servers",
+ "what": "A backup manager for PostgreSQL that collects base backups and change logs from one or many servers, and restores them to a chosen time. It is another machine to look after.",
+ "tell": "Run Barman on a separate host, stream or archive WAL to it, set a retention policy, check `barman check` in monitoring and rehearse restores onto a spare server.",
+ "words": "recovery manager wal streaming central server restore",
+ "image": "pictures/barman.svg",
+ "url": "https://github.com/EnterpriseDB/barman",
+ "links": [
+  "point-in-time-recovery",
+  "restore-test",
+  "disaster-recovery"
+ ],
+ "pick": "Pick this to manage many servers from one host.",
+ "ready": [
+  {
+   "name": "Barman",
+   "by": "EnterpriseDB",
+   "url": "https://pgbarman.org/",
+   "code": "https://github.com/EnterpriseDB/barman",
+   "licence": "GPL-3.0",
+   "note": "GPL. Python, runs on its own host."
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "postgres-role",
+ "topic": "postgres-deep",
+ "name": "Database role",
+ "when": "now",
+ "say": "Give the app only the rights it needs",
+ "what": "A login, or a group of rights, inside PostgreSQL. A role reads or changes only what it was granted. If your app connects as the superuser, one injected query can do anything at all.",
+ "tell": "Create separate roles: one owns the tables and runs migrations, the app gets only the SELECT, INSERT, UPDATE and DELETE it needs, reporting gets read-only. Never let the app connect as a superuser or table owner.",
+ "words": "user grant revoke permissions superuser read only account",
+ "image": "pictures/postgres-role.svg",
+ "url": "https://www.postgresql.org/docs/current/user-manag.html",
+ "links": [
+  "roles-and-permissions",
+  "sql-injection",
+  "security-definer"
+ ],
+ "next": [
+  {
+   "ask": "What else guards the data?",
+   "of": [
+    "row-level-security",
+    "pg-hba",
+    "pgaudit"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

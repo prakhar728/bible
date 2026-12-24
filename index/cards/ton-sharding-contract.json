@@ -1,0 +1,23 @@
+{
+ "id": "ton-sharding-contract",
+ "topic": "ton-deep",
+ "name": "Contract sharding",
+ "when": "now",
+ "say": "One contract per user, not one giant list",
+ "what": "Instead of one contract holding everyone's records, a parent makes a small child contract for each user or item. No contract grows without limit, but reading them all takes off-chain help.",
+ "tell": "For anything that grows with users, give each one a child contract whose address comes from the parent's address and the user's key. Children store the parent address and accept changes only from it. Use an indexer for lists and totals.",
+ "words": "shard pattern child contract per user unbounded map parent",
+ "image": "pictures/ton-sharding-contract.svg",
+ "url": "https://docs.ton.org/contracts/techniques/contract-sharding",
+ "try": {
+  "off": "pictures/ton-sharding-contract-off.svg",
+  "on": "pictures/ton-sharding-contract-on.svg",
+  "see": "Off, one box holds everyone and keeps swelling. On, each gets their own."
+ },
+ "links": [
+  "ton-jetton-build",
+  "ton-storage-fee",
+  "sharding-chain"
+ ],
+ "colour": "#74a9f7"
+}

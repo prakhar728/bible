@@ -1,0 +1,29 @@
+{
+ "id": "eventbridge",
+ "topic": "serverless-edge",
+ "name": "EventBridge",
+ "when": "either",
+ "say": "When this happens, tell the right service",
+ "what": "Amazon’s event router. Services and your own code send events in, and it passes each one on to whoever asked for that kind. The newer bus can also keep events and replay them, but it is not a database. AWS only.",
+ "tell": "Give events a clear source and type, and let each consumer take only what it needs. For your own app, AWS says start with the Custom Event Bus; check it is in your region. Older guides show the Classic bus with rules. Set a dead-letter queue and handle repeats.",
+ "words": "rules integration pubsub scheduler decouple publish subscribers",
+ "image": "pictures/eventbridge.svg",
+ "url": "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is.html",
+ "links": [
+  "event-bus",
+  "amazon-sns",
+  "amazon-sqs"
+ ],
+ "pick": "Pick this to route many kinds of events inside AWS.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "recursive-loop",
+    "message-ordering"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

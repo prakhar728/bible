@@ -1,0 +1,24 @@
+{
+ "id": "brin-index",
+ "topic": "postgres-deep",
+ "name": "BRIN index",
+ "when": "later",
+ "say": "A tiny index for a giant log table",
+ "what": "Notes only the lowest and highest value in each block of the table, so whole blocks can be skipped. Tiny, but useful only when rows sit on disk in roughly that order, like timestamps.",
+ "tell": "Use BRIN on very large, append-mostly tables for a column that follows insert order, such as created_at. It returns whole block ranges and rechecks them, so compare with a B-tree using EXPLAIN ANALYZE before settling.",
+ "words": "range summary time series huge append only timestamps small summary",
+ "image": "pictures/brin-index.svg",
+ "url": "https://www.postgresql.org/docs/current/brin.html",
+ "try": {
+  "off": "pictures/brin-index-off.svg",
+  "on": "pictures/brin-index-on.svg",
+  "see": "Off, every block is read. On, blocks whose range cannot match are skipped."
+ },
+ "links": [
+  "btree-index",
+  "table-partitioning",
+  "timescaledb"
+ ],
+ "pick": "Pick this for huge tables written in time order.",
+ "colour": "#74a9f7"
+}

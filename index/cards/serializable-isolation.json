@@ -1,0 +1,18 @@
+{
+ "id": "serializable-isolation",
+ "topic": "postgres-deep",
+ "name": "Serializable isolation",
+ "when": "later",
+ "say": "Act as if people took turns",
+ "what": "The strictest level: the result matches running the transactions one at a time. PostgreSQL does not make them queue. It watches for clashes and rejects one, which your code must retry.",
+ "tell": "Run the transactions that guard a rule at SERIALIZABLE, all of them, not just one. On error code 40001 retry the whole transaction, reads included, with a small delay. Keep them short.",
+ "words": "strictest level serialization failure retry ssi one at a time",
+ "image": "pictures/serializable-isolation.svg",
+ "url": "https://www.postgresql.org/docs/current/transaction-iso.html#XACT-SERIALIZABLE",
+ "links": [
+  "transaction-isolation",
+  "retry-with-backoff"
+ ],
+ "pick": "Pick this when a rule spans many rows.",
+ "colour": "#74a9f7"
+}

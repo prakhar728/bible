@@ -1,0 +1,18 @@
+{
+ "id": "ton-address",
+ "topic": "ton-deep",
+ "name": "TON address",
+ "when": "now",
+ "say": "Why does my address start EQ or UQ?",
+ "what": "One TON account can be written several ways. EQ asks for coins to bounce back if the receiver fails; UQ suits wallets that may not be set up yet. kQ and 0Q are testnet forms.",
+ "tell": "Parse addresses with a library and compare the raw values, never the text. Show UQ (non-bounceable) for receiving to a wallet and EQ (bounceable) for your contracts. Reject testnet-only addresses in a mainnet app.",
+ "words": "eq uq kq 0q bounceable non-bounceable raw friendly format starts with",
+ "image": "pictures/ton-address.svg",
+ "url": "https://docs.ton.org/foundations/addresses/formats",
+ "links": [
+  "ton-bounce",
+  "public-address",
+  "wrong-network"
+ ],
+ "colour": "#74a9f7"
+}

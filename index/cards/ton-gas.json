@@ -1,0 +1,28 @@
+{
+ "id": "ton-gas",
+ "topic": "ton-deep",
+ "name": "TON gas",
+ "when": "now",
+ "say": "Who pays the fees for each step?",
+ "what": "Running code on TON costs gas, paid in Gram, and sending each message costs a forwarding fee. A chain of messages needs enough attached to reach the end, or it stops partway.",
+ "tell": "Measure each path in tests, require enough attached value up front for the whole chain (compute, forwarding and storage), and send the unused rest back to the sender. Don't hard-code prices: the network can change them.",
+ "words": "fees cost compute forward fee gram attach value excess",
+ "image": "pictures/ton-gas.svg",
+ "url": "https://docs.ton.org/foundations/fees",
+ "links": [
+  "ton-send-mode",
+  "ton-storage-fee",
+  "ton-exit-codes"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "ton-storage-fee",
+    "ton-gas-drain"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

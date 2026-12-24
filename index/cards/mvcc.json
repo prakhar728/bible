@@ -1,0 +1,30 @@
+{
+ "id": "mvcc",
+ "topic": "postgres-deep",
+ "name": "MVCC",
+ "aka": [
+  "Multiversion concurrency control"
+ ],
+ "when": "later",
+ "say": "How can I read while someone is writing?",
+ "what": "PostgreSQL keeps old versions of a row, so each query sees a steady snapshot. Readers and writers do not block each other. The price is dead versions that vacuum must clean up.",
+ "tell": "Expect updates and deletes to leave dead rows: keep autovacuum on and do not leave transactions open, since an old snapshot stops the clean-up. Writers of the same row still wait for each other.",
+ "words": "multiversion concurrency control row versions readers writers visibility",
+ "image": "pictures/mvcc.svg",
+ "url": "https://www.postgresql.org/docs/current/mvcc-intro.html",
+ "links": [
+  "transaction-isolation",
+  "write-ahead-log"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "table-bloat",
+    "txid-wraparound"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

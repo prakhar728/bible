@@ -1,0 +1,29 @@
+{
+ "id": "upstash",
+ "topic": "serverless-edge",
+ "name": "Upstash",
+ "when": "either",
+ "say": "Redis I can call from a tiny function",
+ "what": "A company selling serverless data services, best known for Redis reached over ordinary web requests, plus QStash for messages and schedules. You pay by plan or use, and each call crosses the network.",
+ "tell": "Use Upstash Redis for caches, rate limits and short-lived data from functions, over its REST client where TCP is restricted. Put it in the same region as your functions, keep tokens server-side, set expiry times and set a budget.",
+ "words": "http rest qstash hosted data per request pricing vector",
+ "image": "pictures/upstash.svg",
+ "url": "https://upstash.com/docs/introduction",
+ "ready": [
+  {
+   "name": "upstash-redis",
+   "by": "Upstash",
+   "url": "https://upstash.com/docs/redis/overall/getstarted",
+   "code": "https://github.com/upstash/redis-js",
+   "licence": "MIT",
+   "note": "HTTP client. Telemetry is on unless disabled."
+  }
+ ],
+ "links": [
+  "redis",
+  "rate",
+  "in-memory-database"
+ ],
+ "pick": "Pick this for Redis without running a server.",
+ "colour": "#a793f5"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "rds-proxy",
+ "topic": "serverless-edge",
+ "name": "RDS Proxy",
+ "when": "later",
+ "say": "Share a few database lines on AWS",
+ "what": "Amazon’s managed connection pool for its RDS and Aurora databases. Functions connect to the proxy, which reuses a smaller set of real connections. It costs extra and only fits AWS databases.",
+ "tell": "Point functions at the proxy address instead of the database and load credentials from Secrets Manager or use IAM. Check that your engine version is supported, set how much of the database’s connections the proxy may use, and watch for pinned sessions.",
+ "words": "pooler aurora lambda database too many connections managed middleman",
+ "image": "pictures/rds-proxy.svg",
+ "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-proxy.html",
+ "links": [
+  "connection-pool",
+  "serverless-database-connection",
+  "aws-lambda"
+ ],
+ "pick": "Pick this for Lambda talking to RDS or Aurora.",
+ "colour": "#a793f5"
+}

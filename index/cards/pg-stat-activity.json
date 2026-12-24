@@ -1,0 +1,28 @@
+{
+ "id": "pg-stat-activity",
+ "topic": "postgres-deep",
+ "name": "pg_stat_activity",
+ "when": "later",
+ "say": "What is the database doing right now?",
+ "what": "A built-in view listing every connection: the query it is running, what it is waiting for, and whether it is sitting idle inside a transaction. It shows now, not history.",
+ "tell": "Look for long-running queries, a Lock wait, and “idle in transaction”. Stop one with pg_cancel_backend; use pg_terminate_backend only if that fails. Give monitoring the pg_read_all_stats role, not superuser.",
+ "words": "running queries sessions stuck hanging waiting locks processlist kill query",
+ "image": "pictures/pg-stat-activity.svg",
+ "url": "https://www.postgresql.org/docs/current/monitoring-stats.html#MONITORING-PG-STAT-ACTIVITY-VIEW",
+ "links": [
+  "row-lock",
+  "deadlock",
+  "statement-timeout"
+ ],
+ "ready": [
+  {
+   "name": "pg_activity",
+   "by": "Dalibo",
+   "url": "https://github.com/dalibo/pg_activity",
+   "code": "https://github.com/dalibo/pg_activity",
+   "licence": "PostgreSQL",
+   "note": "A top-like live view in the terminal."
+  }
+ ],
+ "colour": "#74a9f7"
+}

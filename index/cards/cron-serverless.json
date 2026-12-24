@@ -1,0 +1,33 @@
+{
+ "id": "cron-serverless",
+ "topic": "serverless-edge",
+ "name": "Scheduled function",
+ "when": "either",
+ "say": "No server, but run this every morning",
+ "what": "A function the host starts on a timetable, so nothing has to stay running. Watch out: a run can be missed or happen twice, a failure may not be retried, and times are often UTC.",
+ "tell": "Set the schedule in the host’s config and check which time zone it uses, often UTC. Make each run safe to repeat and able to catch up on a missed one. Protect scheduled web routes with a secret, watch for runs that never happen, and check the host’s run-time limit.",
+ "words": "cron schedule timer nightly job serverless cron triggers scheduler recurring daily",
+ "image": "pictures/cron-serverless.svg",
+ "url": "https://vercel.com/docs/schedules/cron-jobs/manage-cron-jobs",
+ "links": [
+  "cron-job",
+  "heartbeat-monitor",
+  "scheduled-job-lock"
+ ],
+ "next": [
+  {
+   "ask": "Which host runs it?",
+   "of": [
+    "vercel",
+    "cloudflare-workers",
+    "netlify",
+    "aws-lambda",
+    "azure-functions",
+    "cloud-run",
+    "supabase-edge-functions",
+    "github-actions"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

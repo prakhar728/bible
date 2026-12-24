@@ -1,0 +1,23 @@
+{
+ "id": "check-constraint",
+ "topic": "postgres-deep",
+ "name": "Check constraint",
+ "when": "now",
+ "say": "Never let a price go below zero",
+ "what": "A rule on a table that every row must pass, whoever writes it: the app, a script or a person. It can look only at the row being saved, and a NULL value slips through.",
+ "tell": "Put rules that must always hold in the database, such as CHECK (price > 0), with NOT NULL where needed. On a large live table add it NOT VALID, then VALIDATE CONSTRAINT separately.",
+ "words": "validation rule column value positive database guard data integrity",
+ "image": "pictures/check-constraint.svg",
+ "url": "https://www.postgresql.org/docs/current/ddl-constraints.html#DDL-CONSTRAINTS-CHECK-CONSTRAINTS",
+ "try": {
+  "off": "pictures/check-constraint-off.svg",
+  "on": "pictures/check-constraint-on.svg",
+  "see": "Off, the negative price lands in the table. On, the database turns it away."
+ },
+ "links": [
+  "unique-constraint",
+  "foreign-key",
+  "inline-validation"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "btree-index",
+ "topic": "postgres-deep",
+ "name": "B-tree index",
+ "when": "now",
+ "say": "Jump to one row, or a range, in order",
+ "what": "The everyday index: keys kept sorted in a tree, so the database hops to what you want. Good for equals, ranges and sorting. No help for finding a word in the middle of text.",
+ "tell": "Index the columns you filter, join and sort on; a plain CREATE INDEX makes a B-tree. PostgreSQL does not index the referencing side of a foreign key by itself, so add one where you join or delete through it. Check the plan with EXPLAIN.",
+ "words": "btree default sorted balanced lookup range order by key",
+ "image": "pictures/btree-index.svg",
+ "url": "https://www.postgresql.org/docs/current/indexes-types.html",
+ "try": {
+  "off": "pictures/btree-index-off.svg",
+  "on": "pictures/btree-index-on.svg",
+  "see": "Off, every block is read in turn. On, three hops down the tree find the row."
+ },
+ "links": [
+  "index",
+  "composite-index",
+  "covering-index"
+ ],
+ "pick": "The default. Pick this for equals, ranges and sorting.",
+ "next": [
+  {
+   "ask": "Not being used? What to check",
+   "of": [
+    "explain-analyze",
+    "planner-statistics"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

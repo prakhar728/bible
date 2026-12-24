@@ -1,0 +1,21 @@
+{
+ "id": "ton-actor-model",
+ "topic": "ton-deep",
+ "name": "Actor contracts",
+ "when": "later",
+ "say": "Why doesn't my contract reply at once?",
+ "what": "Every TON contract keeps its own private data, handles one message at a time, and affects others only by sending messages. It scales well, but nothing happens all at once.",
+ "tell": "Treat each contract as its own small program. Keep data that must change together in one contract. For anything across contracts, save a pending state, wait for the reply or bounce, and never assume the other side is unchanged.",
+ "words": "actor model asynchronous async contracts isolated no return value await",
+ "image": "pictures/ton-actor-model.svg",
+ "url": "https://docs.ton.org/foundations/addresses/overview",
+ "aka": [
+  "Actor model"
+ ],
+ "links": [
+  "ton-message",
+  "ton-message-race",
+  "ton-sharding-contract"
+ ],
+ "colour": "#74a9f7"
+}

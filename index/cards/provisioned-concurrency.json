@@ -1,0 +1,23 @@
+{
+ "id": "provisioned-concurrency",
+ "topic": "serverless-edge",
+ "name": "Provisioned concurrency",
+ "when": "later",
+ "say": "Keep my function warmed up and waiting",
+ "what": "You pay to have some function copies started ahead of time, so requests don’t wait for a cold start. It costs money even when quiet, and traffic beyond that number can still start cold.",
+ "tell": "First measure how much cold starts hurt. Then keep a small number of instances ready only for user-facing functions, and adjust it to real traffic. AWS Lambda: provisioned concurrency. Azure Flex Consumption calls them always ready instances.",
+ "words": "keep warm pre warmed always ready min instances slow first request",
+ "image": "pictures/provisioned-concurrency.svg",
+ "try": {
+  "off": "pictures/provisioned-concurrency-off.svg",
+  "on": "pictures/provisioned-concurrency-on.svg",
+  "see": "A customer arrives. Off, they wait for the shutter. On, the shop is open."
+ },
+ "url": "https://docs.aws.amazon.com/lambda/latest/dg/provisioned-concurrency.html",
+ "links": [
+  "cold-start",
+  "aws-lambda",
+  "scale-to-zero"
+ ],
+ "colour": "#a793f5"
+}

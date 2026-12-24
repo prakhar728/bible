@@ -1,0 +1,48 @@
+{
+ "id": "test-data-masking",
+ "topic": "data-privacy-ops",
+ "name": "Masked test data",
+ "when": "later",
+ "say": "Test with real-looking data, not real people",
+ "what": "A copy of the live database where names, emails and numbers are swapped for fake ones before developers get it. Bugs still show up. Miss one column or a free-text note and real people are in your test server.",
+ "tell": "Mask before the copy leaves the protected environment, never after. Start from an allow list: any column not marked safe is replaced. Keep links between tables intact by giving the same input the same fake. Check free-text and JSON fields too, and treat the result as still sensitive.",
+ "words": "anonymise staging database fake copy of production sanitise dev data scrub dump",
+ "image": "pictures/test-data-masking.svg",
+ "try": {
+  "off": "pictures/test-data-masking-off.svg",
+  "on": "pictures/test-data-masking-on.svg",
+  "see": "The same database copy for testing. On, the names are swapped on the way."
+ },
+ "links": [
+  "data-masking",
+  "staging-environment",
+  "database-branching"
+ ],
+ "url": "https://www.greenmask.io/docs/greenmask",
+ "next": [
+  {
+   "ask": "Which tool for Postgres?",
+   "of": [
+    "postgresql-anonymizer",
+    "greenmask"
+   ]
+  },
+  {
+   "ask": "Could you skip real data?",
+   "of": [
+    "seed-data",
+    "synthetic-data"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "reidentification",
+    "data-breach"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

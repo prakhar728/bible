@@ -1,0 +1,33 @@
+{
+ "id": "change-management",
+ "topic": "security-compliance",
+ "name": "Change management",
+ "when": "now",
+ "say": "No sneaky changes straight to live",
+ "what": "A habit of recording, checking and approving changes to live systems, with a way back. Audits ask to see it. Heavy sign-off meetings slow everyone; a reviewed pull request is often enough.",
+ "tell": "Require a written change (such as a pull request), a second person's approval, passing tests and a rollback plan. Protect the main branch, log deployments, and allow an emergency path that is reviewed afterwards.",
+ "words": "change control approval release process production undo ticket sign off",
+ "image": "pictures/change-management.svg",
+ "url": "https://www.ncsc.gov.uk/collection/10-steps/architecture-and-configuration",
+ "links": [
+  "separation-of-duties",
+  "audit-log",
+  "control-evidence"
+ ],
+ "try": {
+  "off": "pictures/change-management-off.svg",
+  "on": "pictures/change-management-on.svg",
+  "see": "Off, the change goes straight to live. On, a second person checks it first."
+ },
+ "next": [
+  {
+   "ask": "What enforces it?",
+   "of": [
+    "protected-branch",
+    "code-review",
+    "audit-log"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

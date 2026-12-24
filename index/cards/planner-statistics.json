@@ -1,0 +1,25 @@
+{
+ "id": "planner-statistics",
+ "topic": "postgres-deep",
+ "name": "Planner statistics",
+ "aka": [
+  "Optimizer statistics"
+ ],
+ "when": "later",
+ "say": "It suddenly picked a terrible plan",
+ "what": "PostgreSQL chooses how to run a query from samples it has taken of your data. If those are out of date, or two columns move together, it guesses the row count badly and picks a slow way.",
+ "tell": "Run ANALYZE after a bulk load or a big change, and leave autovacuum on. Compare estimated with actual rows in EXPLAIN ANALYZE. For columns that depend on each other, CREATE STATISTICS, then ANALYZE.",
+ "words": "analyze row estimate query planner optimiser stale stats bad plan",
+ "image": "pictures/planner-statistics.svg",
+ "url": "https://www.postgresql.org/docs/current/planner-stats.html",
+ "try": {
+  "off": "pictures/planner-statistics-off.svg",
+  "on": "pictures/planner-statistics-on.svg",
+  "see": "Off, old notes say few rows, so it walks them one by one. On, it takes the fast way."
+ },
+ "links": [
+  "explain-analyze",
+  "pg-upgrade"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "patroni",
+ "topic": "postgres-deep",
+ "name": "Patroni",
+ "when": "later",
+ "say": "If the main database dies, promote a copy",
+ "what": "A tool that watches a group of PostgreSQL servers and promotes a standby when the leader fails. It needs a separate agreement store such as etcd, and someone who understands it.",
+ "tell": "Give the agreement store (such as etcd) an odd number of members, at least three, on separate machines: three survive losing one. Point apps at a proxy that follows the leader and test by killing it. With asynchronous replicas the newest writes can be lost.",
+ "words": "high availability leader standby promote cluster etcd ha",
+ "image": "pictures/patroni.svg",
+ "url": "https://patroni.github.io/latest/",
+ "try": {
+  "off": "pictures/patroni-off.svg",
+  "on": "pictures/patroni-on.svg",
+  "see": "Off, the leader dies and the app is stuck. On, a standby takes over."
+ },
+ "links": [
+  "fail",
+  "repl",
+  "quorum"
+ ],
+ "pick": "Pick this for failover on your own servers or VMs.",
+ "ready": [
+  {
+   "name": "Patroni",
+   "by": "Patroni project",
+   "url": "https://patroni.github.io/latest/",
+   "code": "https://github.com/patroni/patroni",
+   "licence": "MIT",
+   "note": "Uses etcd, Consul, ZooKeeper or Kubernetes."
+  }
+ ],
+ "colour": "#74a9f7"
+}

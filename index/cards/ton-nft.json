@@ -1,0 +1,45 @@
+{
+ "id": "ton-nft",
+ "topic": "ton-deep",
+ "name": "TON NFT",
+ "when": "either",
+ "say": "One-of-a-kind items people own on TON",
+ "what": "A collection contract plus a separate contract for every item, which records its owner. Good for tickets, art or game items. The picture often lives off-chain and can vanish.",
+ "tell": "Follow the TEP-62 standard, starting from Acton's nft template. Put metadata and images somewhere lasting. When checking ownership, ask the collection for the item's address rather than trusting what the item says about itself.",
+ "words": "collectible unique item collection tep-62 mint art ticket getgems",
+ "image": "pictures/ton-nft.svg",
+ "url": "https://docs.ton.org/contracts/standard/tokens/nft/overview",
+ "pick": "Pick this if each item must be different.",
+ "links": [
+  "nft-metadata",
+  "ton-sharding-contract",
+  "soulbound-token"
+ ],
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "acton",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "How do you put it live?",
+   "of": [
+    "deploy-script",
+    "source-verification"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "ton-message-race",
+    "ton-storage-fee"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

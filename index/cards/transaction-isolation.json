@@ -1,0 +1,29 @@
+{
+ "id": "transaction-isolation",
+ "topic": "postgres-deep",
+ "name": "Isolation level",
+ "when": "later",
+ "say": "What do two people at once get to see?",
+ "what": "A setting for how much one transaction notices others running beside it. PostgreSQL starts at Read Committed; stricter levels catch more clashes but make you retry.",
+ "tell": "Keep Read Committed for simple reads and single-statement updates. For a read then a write, lock the rows read. For a rule over many rows, or rows not there yet, use Serializable or a constraint. Retry the whole transaction on a serialization error.",
+ "words": "read committed repeatable read serializable concurrency anomaly",
+ "image": "pictures/transaction-isolation.svg",
+ "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+ "links": [
+  "transaction",
+  "acid",
+  "race"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "lost-update",
+    "write-skew",
+    "deadlock"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

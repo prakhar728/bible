@@ -1,0 +1,23 @@
+{
+ "id": "ton-message-race",
+ "topic": "ton-deep",
+ "name": "Message race",
+ "when": "later",
+ "say": "Two people grabbed the last one",
+ "what": "While one request is still hopping between contracts, another can start and change things. What you checked at step one may be untrue at step three, so things sell twice.",
+ "tell": "Take or lock the value in the same transaction that checks it, carry it along in the message, and undo on bounce. Test two flows interleaved. Never rely on a balance another contract reported earlier.",
+ "words": "async interleave stale check sold twice double spend overlap",
+ "image": "pictures/ton-message-race.svg",
+ "url": "https://docs.ton.org/contracts/techniques/security",
+ "try": {
+  "off": "pictures/ton-message-race-off.svg",
+  "on": "pictures/ton-message-race-on.svg",
+  "see": "Two buyers, one ticket. Off, both get it. On, the second is sent back."
+ },
+ "links": [
+  "ton-actor-model",
+  "ton-bounce",
+  "ton-sandbox"
+ ],
+ "colour": "#74a9f7"
+}

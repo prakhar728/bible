@@ -1,0 +1,27 @@
+{
+ "id": "lost-update",
+ "topic": "postgres-deep",
+ "name": "Lost update",
+ "when": "later",
+ "say": "Two saved at once and one change vanished",
+ "what": "Two requests read the same value, each works out a new one, and the second save overwrites the first. No error appears. Stock counts and balances drift quietly.",
+ "tell": "Let the database do the sum in one statement (UPDATE … SET n = n - 1 WHERE n > 0). If the code must read first, lock with SELECT … FOR UPDATE, check a version number, or use a stricter isolation level and retry.",
+ "words": "overwrite concurrent save race read modify write counter wrong stock",
+ "image": "pictures/lost-update.svg",
+ "url": "https://en.wikipedia.org/wiki/Concurrency_control",
+ "links": [
+  "race",
+  "transaction-isolation"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "row-lock",
+    "optimistic-locking",
+    "serializable-isolation"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

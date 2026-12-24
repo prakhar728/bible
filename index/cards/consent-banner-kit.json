@@ -1,0 +1,62 @@
+{
+ "id": "consent-banner-kit",
+ "topic": "data-privacy-ops",
+ "name": "Consent banner",
+ "when": "now",
+ "say": "Give me a cookie pop-up that works",
+ "what": "A ready-made banner that asks which tracking people accept, remembers the answer and tells your scripts. Showing the box is the easy part: trackers must really stay off until a yes, where the law requires that.",
+ "tell": "Make “reject” as easy as “accept”, with nothing pre-ticked. Block each non-essential script until its category is accepted, and add a footer link to change the choice. Then test in a private window that no tracking request fires before a click. Rules differ by country: check yours.",
+ "words": "cookie popup cmp notice accept reject all preferences library script",
+ "image": "pictures/consent-banner-kit.svg",
+ "ready": [
+  {
+   "name": "CookieConsent",
+   "by": "Orest Bida",
+   "url": "https://playground.cookieconsent.orestbida.com/",
+   "code": "https://github.com/orestbida/cookieconsent",
+   "licence": "MIT",
+   "note": "Plain JavaScript, no framework needed"
+  },
+  {
+   "name": "c15t",
+   "by": "c15t team",
+   "url": "https://c15t.com",
+   "code": "https://github.com/c15t/c15t",
+   "licence": "Apache-2.0",
+   "note": "React, Vue+. Own backend or paid Inth"
+  },
+  {
+   "name": "Klaro",
+   "by": "KIProtect",
+   "url": "https://klaro.org",
+   "code": "https://github.com/klaro-org/klaro-js",
+   "licence": "BSD-3-Clause",
+   "note": "Config per service. Quiet since early 2025"
+  }
+ ],
+ "links": [
+  "cookie-consent",
+  "consent-mode",
+  "consent-gdpr"
+ ],
+ "url": "https://cookieconsent.orestbida.com/advanced/manage-scripts.html",
+ "next": [
+  {
+   "ask": "What must it really do?",
+   "of": [
+    "prior-consent-blocking",
+    "consent-record",
+    "global-privacy-control"
+   ]
+  },
+  {
+   "ask": "Could you need no banner?",
+   "of": [
+    "cookieless",
+    "privacy-friendly-analytics"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

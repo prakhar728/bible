@@ -1,0 +1,22 @@
+{
+ "id": "statement-timeout",
+ "topic": "postgres-deep",
+ "name": "Statement timeout",
+ "when": "now",
+ "say": "Stop a runaway query by itself",
+ "what": "A limit after which the database cancels a query, so one bad request cannot hold connections and locks for ever. It is off by default, and too short a limit kills honest reports.",
+ "tell": "Set statement_timeout on the app’s role or session, not server-wide (start with a few seconds). Also set lock_timeout for migrations and idle_in_transaction_session_timeout. Give reports and jobs their own, longer limit.",
+ "words": "query kill long running lock_timeout idle limit cancel",
+ "image": "pictures/statement-timeout.svg",
+ "url": "https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-STATEMENT-TIMEOUT",
+ "try": {
+  "off": "pictures/statement-timeout-off.svg",
+  "on": "pictures/statement-timeout-on.svg",
+  "see": "Off, one endless query holds up the queue. On, it is cut and the rest get through."
+ },
+ "links": [
+  "pg-stat-activity",
+  "connection-pool"
+ ],
+ "colour": "#74a9f7"
+}

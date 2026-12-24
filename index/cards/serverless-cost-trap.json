@@ -1,0 +1,37 @@
+{
+ "id": "serverless-cost-trap",
+ "topic": "serverless-edge",
+ "name": "Surprise bill",
+ "when": "now",
+ "say": "I woke up to a huge cloud bill",
+ "what": "Paying per use means no ceiling unless you set one. A traffic flood, a bot, a function that triggers itself or a forgotten test can each run up charges for hours before anyone looks.",
+ "tell": "Before launch, set budget alerts and any hard cap the host offers, limit how many function copies can run, rate-limit public endpoints and guard against loops. Know how to switch the app off. Terms and refunds differ by provider, so read them.",
+ "words": "unexpected cloud bill runaway cost bankrupt usage spike expensive mistake",
+ "image": "pictures/serverless-cost-trap.svg",
+ "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/checklistforunwantedcharges.html",
+ "links": [
+  "billing-alert",
+  "denial-of-wallet",
+  "free-tier"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "spend-limit",
+    "billing-alert",
+    "concurrency-limit",
+    "rate"
+   ]
+  },
+  {
+   "ask": "What could cause it?",
+   "of": [
+    "recursive-loop",
+    "denial-of-wallet"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

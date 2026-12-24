@@ -1,0 +1,28 @@
+{
+ "id": "hypopg",
+ "topic": "postgres-deep",
+ "name": "HypoPG",
+ "when": "later",
+ "say": "Would an index help, before I build it?",
+ "what": "An extension that creates pretend indexes. EXPLAIN then shows whether the planner would use one, without spending the time or disk to build it. It exists only in your own session.",
+ "tell": "CREATE EXTENSION hypopg, call hypopg_create_index with a CREATE INDEX statement, then run plain EXPLAIN on the slow query. It covers B-tree, BRIN, hash and bloom, not GIN or GiST. EXPLAIN ANALYZE ignores pretend indexes: build the real one to time it.",
+ "words": "hypothetical virtual what if pretend planner try before build",
+ "image": "pictures/hypopg.svg",
+ "url": "https://hypopg.readthedocs.io/en/rel1_stable/",
+ "links": [
+  "explain-analyze",
+  "index",
+  "concurrent-index"
+ ],
+ "ready": [
+  {
+   "name": "HypoPG",
+   "by": "HypoPG authors",
+   "url": "https://github.com/HypoPG/hypopg",
+   "code": "https://github.com/HypoPG/hypopg",
+   "licence": "PostgreSQL",
+   "note": "A PostgreSQL extension. Check your host."
+  }
+ ],
+ "colour": "#74a9f7"
+}

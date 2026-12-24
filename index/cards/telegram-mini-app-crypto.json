@@ -1,0 +1,36 @@
+{
+ "id": "telegram-mini-app-crypto",
+ "topic": "ton-deep",
+ "name": "Mini App with a wallet",
+ "when": "either",
+ "say": "Pay with crypto inside Telegram",
+ "what": "A web app that opens in Telegram and connects to the user's TON wallet. Telegram allows only TON for blockchain assets there, and digital goods and services must be sold for Stars instead.",
+ "tell": "Use TON Connect only, set twaReturnUrl so the wallet returns to your app, verify Telegram initData and the wallet's ton_proof on your server, and confirm payments on-chain. Read Telegram's Blockchain Guidelines before you build.",
+ "words": "tma wallet in chat game shop crypto webview pay coins",
+ "image": "pictures/telegram-mini-app-crypto.svg",
+ "url": "https://docs.ton.org/applications/telegram/mini-apps",
+ "pick": "Pick this if people need screens, not just chat.",
+ "links": [
+  "telegram-mini-app",
+  "telegram-stars",
+  "ton-connect"
+ ],
+ "next": [
+  {
+   "ask": "What will the wallet do?",
+   "of": [
+    "ton-payment",
+    "ton-proof"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "ton-fake-jetton",
+    "exposed-secrets"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

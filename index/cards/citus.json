@@ -1,0 +1,29 @@
+{
+ "id": "citus",
+ "topic": "postgres-deep",
+ "name": "Citus",
+ "when": "later",
+ "say": "Spread one Postgres table over servers",
+ "what": "An extension that splits tables across several PostgreSQL servers, so reads and writes share the load. You must pick a column to split by, and a poor choice is painful to undo.",
+ "tell": "Exhaust indexes, a bigger server and replicas first. Choose a distribution column that most queries filter on, such as tenant_id, and keep shared lookup tables as reference tables. Citus is AGPL-3.0: check that suits you.",
+ "words": "distributed postgres scale out multi tenant nodes horizontal split",
+ "image": "pictures/citus.svg",
+ "url": "https://github.com/citusdata/citus",
+ "links": [
+  "sharding",
+  "partition-key",
+  "yugabytedb"
+ ],
+ "pick": "Pick this when one server cannot keep up with writes.",
+ "ready": [
+  {
+   "name": "Citus",
+   "by": "Citus Data",
+   "url": "https://www.citusdata.com/",
+   "code": "https://github.com/citusdata/citus",
+   "licence": "AGPL-3.0",
+   "note": "AGPL. Runs inside PostgreSQL."
+  }
+ ],
+ "colour": "#74a9f7"
+}

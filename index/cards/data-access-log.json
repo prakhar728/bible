@@ -1,0 +1,43 @@
+{
+ "id": "data-access-log",
+ "topic": "data-privacy-ops",
+ "name": "Data access log",
+ "when": "later",
+ "say": "Who has been looking at my record?",
+ "what": "A record of who viewed or exported personal data, when and why, not only who changed it. It helps catch snooping by staff. It is sensitive itself, and it is useless if nobody ever reads it.",
+ "tell": "Log reads and exports of sensitive records: who, which record, when, from where and the reason or ticket. Never put the data itself in the log. Send it somewhere the people being logged cannot edit, set how long it is kept, and alert on bulk or unusual viewing.",
+ "words": "who viewed read audit snooping staff access history view log record lookups",
+ "image": "pictures/data-access-log.svg",
+ "links": [
+  "break-glass",
+  "log-retention",
+  "impersonation"
+ ],
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html",
+ "next": [
+  {
+   "ask": "How do you record it?",
+   "of": [
+    "audit-log",
+    "pgaudit"
+   ]
+  },
+  {
+   "ask": "How do you stop people editing it?",
+   "of": [
+    "tamper-evident-log",
+    "append-only-log"
+   ]
+  },
+  {
+   "ask": "How do you limit who can look?",
+   "of": [
+    "roles-and-permissions",
+    "just-in-time-access",
+    "privileged-access"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

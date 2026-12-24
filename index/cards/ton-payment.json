@@ -1,0 +1,29 @@
+{
+ "id": "ton-payment",
+ "topic": "ton-deep",
+ "name": "Taking TON payments",
+ "when": "either",
+ "say": "Get paid in Gram and know who paid",
+ "what": "Watching the chain for incoming Gram or tokens and matching each one to an order, by a comment or by giving every buyer their own address. A forgotten comment needs sorting out by hand.",
+ "tell": "Credit only after finality, a successful non-bounced receipt, and matching asset, address, amount and order ID, once each. For tokens, verify the jetton wallet against its master. Digital goods and services inside Telegram must use Stars. Ask a professional about tax and money rules.",
+ "words": "accept checkout comment memo gram usdt merchant paid order",
+ "image": "pictures/ton-payment.svg",
+ "url": "https://docs.ton.org/applications/payments/overview",
+ "pick": "Pick this to sell physical goods or real-world services for Gram.",
+ "links": [
+  "accept-crypto",
+  "payment-memo",
+  "ton-center"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "ton-fake-jetton",
+    "wrong-network"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

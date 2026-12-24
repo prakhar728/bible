@@ -1,0 +1,19 @@
+{
+ "id": "postgresql-anonymizer",
+ "topic": "data-privacy-ops",
+ "name": "PostgreSQL Anonymizer",
+ "when": "either",
+ "say": "Write the masking rules in the database",
+ "what": "A Postgres extension where you declare, next to each column, how to fake or hide it. It can make a masked export, rewrite a copy in place or show masked values to chosen users. In-place rewriting destroys the originals.",
+ "tell": "Declare a masking rule on each sensitive column and keep the rules in your migrations. Run static masking only on a copy, never on the live database, because it replaces the real values for good. It must be installed on the server, so check your host allows the extension.",
+ "words": "postgres anon extension dynamic static dalibo security label fake columns",
+ "image": "pictures/postgresql-anonymizer.svg",
+ "pick": "Pick this if the rules should live inside Postgres itself.",
+ "links": [
+  "greenmask",
+  "data-masking",
+  "postgresql"
+ ],
+ "url": "https://postgresql-anonymizer.readthedocs.io/en/stable/static_masking/",
+ "colour": "#f5a25d"
+}
