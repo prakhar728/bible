@@ -1,0 +1,36 @@
+{
+ "id": "single-instance",
+ "topic": "desktop-apps",
+ "name": "Single instance",
+ "aka": [
+  "Single instance lock"
+ ],
+ "when": "now",
+ "say": "Don’t open it twice",
+ "what": "Opening the app again brings the running one forward instead of starting a second copy, which could overwrite the same data. Macs do much of this already; Windows and Linux don’t.",
+ "tell": "On start, take a single-instance lock. If another copy holds it, pass it the command line, quit, and have the first copy show and focus its window and open any file given. (Electron: requestSingleInstanceLock. Tauri: the single-instance plugin.)",
+ "words": "only one copy running twice duplicate window already open lock second launch",
+ "image": "pictures/single-instance.svg",
+ "try": {
+  "off": "pictures/single-instance-off.svg",
+  "on": "pictures/single-instance-on.svg",
+  "see": "Open the app again. On, you get the same window back."
+ },
+ "url": "https://v2.tauri.app/plugin/single-instance/",
+ "ready": [
+  {
+   "name": "Tauri plugins",
+   "by": "the Tauri team",
+   "url": "https://github.com/tauri-apps/plugins-workspace/tree/v2/plugins/single-instance",
+   "code": "https://github.com/tauri-apps/plugins-workspace",
+   "licence": "Apache-2.0",
+   "note": "Tauri: includes single-instance."
+  }
+ ],
+ "links": [
+  "multi-window",
+  "file-association",
+  "launch-at-login"
+ ],
+ "colour": "#74a9f7"
+}

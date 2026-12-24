@@ -1,0 +1,33 @@
+{
+ "id": "launch-at-login",
+ "topic": "desktop-apps",
+ "name": "Launch at login",
+ "when": "later",
+ "say": "Open it when the computer starts",
+ "what": "The app starts by itself each time someone signs in. Handy for tools that watch or remind, annoying when nobody asked, and people can switch it off in the system settings.",
+ "tell": "Offer “Launch at login” as a setting that is off until the person turns it on, show its real current state, and when it starts this way stay out of the way. (macOS: SMAppService. Electron: app.setLoginItemSettings. Tauri: the autostart plugin.)",
+ "words": "start on boot startup autostart run at startup login items automatically open",
+ "image": "pictures/launch-at-login.svg",
+ "try": {
+  "off": "pictures/launch-at-login-off.svg",
+  "on": "pictures/launch-at-login-on.svg",
+  "see": "The computer restarts. On, your app is already open."
+ },
+ "url": "https://v2.tauri.app/plugin/autostart/",
+ "ready": [
+  {
+   "name": "Tauri plugins",
+   "by": "the Tauri team",
+   "url": "https://github.com/tauri-apps/plugins-workspace/tree/v2/plugins/autostart",
+   "code": "https://github.com/tauri-apps/plugins-workspace",
+   "licence": "Apache-2.0",
+   "note": "Tauri: includes the autostart plugin."
+  }
+ ],
+ "links": [
+  "menu-bar-app",
+  "single-instance",
+  "window-state"
+ ],
+ "colour": "#74a9f7"
+}

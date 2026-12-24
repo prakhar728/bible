@@ -1,0 +1,32 @@
+{
+ "id": "app-data-folder",
+ "topic": "desktop-apps",
+ "name": "App data folder",
+ "aka": [
+  "userData",
+  "Application Support"
+ ],
+ "when": "now",
+ "say": "Where should my app save its stuff?",
+ "what": "Each system has a proper place per user for an app’s settings and data. Saving next to the program often fails without admin rights, and updates can wipe it.",
+ "tell": "Ask the system for the folder, never type the path: Application Support on macOS, AppData on Windows, the XDG folders under the home directory on Linux (Electron: app.getPath userData). Keep files the person made wherever they choose.",
+ "words": "settings config save location appdata application support userdata local storage preferences where",
+ "image": "pictures/app-data-folder.svg",
+ "url": "https://www.electronjs.org/docs/latest/api/app#appgetpathname",
+ "ready": [
+  {
+   "name": "electron-store",
+   "by": "Sindre Sorhus",
+   "url": "https://github.com/sindresorhus/electron-store",
+   "code": "https://github.com/sindresorhus/electron-store",
+   "licence": "MIT",
+   "note": "Electron: saves settings in that folder."
+  }
+ ],
+ "links": [
+  "file-dialog",
+  "portable-app",
+  "auto-update"
+ ],
+ "colour": "#74a9f7"
+}

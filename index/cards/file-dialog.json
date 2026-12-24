@@ -1,0 +1,31 @@
+{
+ "id": "file-dialog",
+ "topic": "desktop-apps",
+ "name": "Native file dialog",
+ "aka": [
+  "Open and save panels"
+ ],
+ "when": "now",
+ "say": "The normal Open and Save window",
+ "what": "The system’s own box for picking files and choosing where to save. People already know it, and in a sandboxed Mac app it is also how they grant access to a file.",
+ "tell": "Use the system Open and Save dialogs, never a home-made file browser. Attach them to the window, filter to the types you accept, suggest a file name, start in the last folder used, and handle Cancel quietly. (Electron: dialog.)",
+ "words": "open save as choose file picker browse folder select system panel",
+ "image": "pictures/file-dialog.svg",
+ "url": "https://www.electronjs.org/docs/latest/api/dialog",
+ "ready": [
+  {
+   "name": "Native File Dialog Extended",
+   "by": "btzy",
+   "url": "https://github.com/btzy/nativefiledialog-extended",
+   "code": "https://github.com/btzy/nativefiledialog-extended",
+   "licence": "Zlib",
+   "note": "C and C++. Windows, Mac and Linux."
+  }
+ ],
+ "links": [
+  "app-data-folder",
+  "app-sandbox",
+  "file-association"
+ ],
+ "colour": "#74a9f7"
+}

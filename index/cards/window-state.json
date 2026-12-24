@@ -1,0 +1,33 @@
+{
+ "id": "window-state",
+ "topic": "desktop-apps",
+ "name": "Window state",
+ "when": "later",
+ "say": "Reopen the window where I left it",
+ "what": "Saving each window’s size and position and putting it back next time. Watch for a screen that has since been unplugged, or the window can open where nobody can see it.",
+ "tell": "Save window size, position and maximised state, and restore them on launch before showing the window. If the saved spot is off every connected screen, ignore it and open at the default place. Linux with Wayland doesn’t let apps set position. (Tauri: window-state plugin.)",
+ "words": "remember size position restore reopen same place last time resize persist",
+ "image": "pictures/window-state.svg",
+ "try": {
+  "off": "pictures/window-state-off.svg",
+  "on": "pictures/window-state-on.svg",
+  "see": "Close and reopen. On, the window returns to where you left it."
+ },
+ "url": "https://v2.tauri.app/plugin/window-state/",
+ "ready": [
+  {
+   "name": "Tauri plugins",
+   "by": "the Tauri team",
+   "url": "https://github.com/tauri-apps/plugins-workspace/tree/v2/plugins/window-state",
+   "code": "https://github.com/tauri-apps/plugins-workspace",
+   "licence": "Apache-2.0",
+   "note": "Tauri: includes the window-state plugin."
+  }
+ ],
+ "links": [
+  "multi-window",
+  "app-data-folder",
+  "launch-at-login"
+ ],
+ "colour": "#74a9f7"
+}

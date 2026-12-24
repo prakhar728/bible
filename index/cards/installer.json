@@ -1,0 +1,36 @@
+{
+ "id": "installer",
+ "topic": "desktop-apps",
+ "name": "Installer",
+ "when": "now",
+ "say": "A setup file people double-click",
+ "what": "A file or small program that puts your app in the right place on someone’s computer and adds its shortcuts. Uninstalling needs as much care, or leftovers stay behind.",
+ "tell": "Ship the usual format for each system: a .dmg or .pkg for Mac, a setup .exe, .msi or MSIX for Windows, and packages such as .deb or AppImage for Linux. Install without admin rights where you can, and test upgrading and uninstalling on a clean machine.",
+ "words": "setup exe msi dmg pkg msix wizard download install package appimage deb",
+ "image": "pictures/installer.svg",
+ "url": "https://en.wikipedia.org/wiki/Installation_(computer_programs)",
+ "ready": [
+  {
+   "name": "electron-builder",
+   "by": "electron-userland",
+   "url": "https://www.electron.build",
+   "code": "https://github.com/electron-userland/electron-builder",
+   "licence": "MIT",
+   "note": "Electron: installers for all three systems."
+  },
+  {
+   "name": "create-dmg",
+   "by": "create-dmg team",
+   "url": "https://github.com/create-dmg/create-dmg",
+   "code": "https://github.com/create-dmg/create-dmg",
+   "licence": "MIT",
+   "note": "Mac: makes a styled drag-to-install .dmg."
+  }
+ ],
+ "links": [
+  "code-signing",
+  "auto-update",
+  "portable-app"
+ ],
+ "colour": "#74a9f7"
+}

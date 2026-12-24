@@ -1,0 +1,23 @@
+{
+ "id": "code-signing",
+ "topic": "desktop-apps",
+ "name": "Code signing",
+ "when": "now",
+ "say": "Show my name, not “unknown publisher”",
+ "what": "A digital seal saying who made the app and that nobody has changed it since. Unsigned apps get scary warnings or are blocked. Signing is not instant trust: Windows can still warn about a new app.",
+ "tell": "Sign every release on both Mac and Windows, including the installer, as an automatic step of the build. Keep signing keys in a secrets store, never in the repository. Certificates usually cost money and need identity checks, so start early.",
+ "words": "certificate unsigned warning windows protected your pc smartscreen unsafe publisher developer id trusted",
+ "image": "pictures/code-signing.svg",
+ "try": {
+  "off": "pictures/code-signing-off.svg",
+  "on": "pictures/code-signing-on.svg",
+  "see": "The same download. On, the warning names who made it."
+ },
+ "url": "https://www.electronjs.org/docs/latest/tutorial/code-signing",
+ "links": [
+  "notarization",
+  "installer",
+  "auto-update"
+ ],
+ "colour": "#74a9f7"
+}

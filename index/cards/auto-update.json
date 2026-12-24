@@ -1,0 +1,41 @@
+{
+ "id": "auto-update",
+ "topic": "desktop-apps",
+ "name": "Auto-update",
+ "when": "now",
+ "say": "Let the app update itself",
+ "what": "The app checks for a newer version, downloads it and installs it, so people are not stuck on old bugs. Build it into the first release: copies without it never learn about later ones.",
+ "tell": "Check for updates at start and now and then, download in the background, and install when the person agrees or quits. Verify each update’s signature. Test updating from the previous release before publishing. (Electron: autoUpdater is Mac and Windows only, and Mac needs a signed app.)",
+ "words": "update automatically new version self updating upgrade patch sparkle updater latest release",
+ "image": "pictures/auto-update.svg",
+ "try": {
+  "off": "pictures/auto-update-off.svg",
+  "on": "pictures/auto-update-on.svg",
+  "see": "A fix is released. On, the app fetches it and the bug is gone."
+ },
+ "url": "https://www.electronjs.org/docs/latest/tutorial/updates",
+ "ready": [
+  {
+   "name": "Sparkle",
+   "by": "Sparkle Project",
+   "url": "https://sparkle-project.org",
+   "code": "https://github.com/sparkle-project/Sparkle",
+   "licence": "MIT",
+   "note": "Mac. Some bundled code has other licences."
+  },
+  {
+   "name": "Velopack",
+   "by": "Velopack",
+   "url": "https://velopack.io",
+   "code": "https://github.com/velopack/velopack",
+   "licence": "MIT",
+   "note": "Installer and updates, many languages."
+  }
+ ],
+ "links": [
+  "code-signing",
+  "installer",
+  "single-instance"
+ ],
+ "colour": "#74a9f7"
+}
