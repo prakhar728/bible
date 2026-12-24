@@ -1,0 +1,41 @@
+{
+ "id": "recipe-import",
+ "topic": "home-life",
+ "name": "Recipe import",
+ "aka": [
+  "Recipe scraper",
+  "Recipe structured data"
+ ],
+ "when": "now",
+ "say": "Save a recipe from just its link",
+ "what": "The app reads a web page and pulls out the title, ingredients and steps, leaving the adverts behind. It works best when the site includes recipe data for machines; other pages may need fixing by hand.",
+ "seen": "Mealie imports a recipe when you paste its web address.",
+ "tell": "Import a recipe from a URL: first read its schema.org Recipe data (often JSON-LD), then fall back to reading the page. Show the result for editing before saving, and keep the source link and author's name.",
+ "words": "save from url scrape website clipper copy recipe without ads paste link",
+ "image": "pictures/recipe-import.svg",
+ "url": "https://schema.org/Recipe",
+ "ready": [
+  {
+   "name": "Mealie",
+   "by": "Mealie team",
+   "url": "https://docs.mealie.io/",
+   "code": "https://github.com/mealie-recipes/mealie",
+   "licence": "AGPL-3.0",
+   "note": "Self-hosted recipes and meal plans. AGPL."
+  },
+  {
+   "name": "recipe-scrapers",
+   "by": "hhursev",
+   "url": "https://github.com/hhursev/recipe-scrapers",
+   "code": "https://github.com/hhursev/recipe-scrapers",
+   "licence": "MIT",
+   "note": "Python. Reads recipe data from web pages."
+  }
+ ],
+ "links": [
+  "structured-data",
+  "recipe-scaling",
+  "shopping-list"
+ ],
+ "colour": "#f5a25d"
+}
