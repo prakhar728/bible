@@ -1,0 +1,29 @@
+{
+ "id": "mailpit",
+ "topic": "email-deep",
+ "name": "Mailpit",
+ "when": "either",
+ "say": "Catch my app’s emails on my own laptop",
+ "what": "A small free program that pretends to be a mail server and shows what arrives in a web page. It replaces MailHog, which is no longer maintained. It is for testing, not sending.",
+ "tell": "Run Mailpit locally or in your test containers, point the app’s SMTP at port 1025 and read mail at port 8025. Use its API in automated tests. Keep it off the public internet or add its login, keep it updated, and leave relaying off unless you mean it.",
+ "words": "mailhog alternative local mail server catch test emails docker web ui",
+ "image": "pictures/mailpit.svg",
+ "url": "https://mailpit.axllent.org/docs/",
+ "links": [
+  "email-testing-inbox",
+  "smtp",
+  "transactional-email"
+ ],
+ "pick": "Pick this for free local testing, with no account.",
+ "ready": [
+  {
+   "name": "Mailpit",
+   "by": "axllent",
+   "url": "https://mailpit.axllent.org/",
+   "code": "https://github.com/axllent/mailpit",
+   "licence": "MIT",
+   "note": "One program: SMTP in, web inbox out."
+  }
+ ],
+ "colour": "#74a9f7"
+}

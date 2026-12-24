@@ -1,0 +1,18 @@
+{
+ "id": "nft-metadata-fetch",
+ "topic": "onchain-data",
+ "name": "Collectible metadata",
+ "when": "now",
+ "say": "Show the picture and name of this NFT",
+ "what": "A token holds only a web address; the name, traits and image are in a file there. That file can be missing, slow, changed later or hostile, so what you showed yesterday may differ today.",
+ "tell": "Read tokenURI (ERC-1155: uri), resolve ipfs:// through a gateway, and fetch on your server with a size limit, time limit and blocked private addresses. Cache it, show a placeholder on failure, and treat any SVG or HTML as untrusted.",
+ "words": "collectible image tokenuri traits gallery show artwork missing picture",
+ "image": "pictures/nft-metadata-fetch.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-721",
+ "links": [
+  "nft-metadata",
+  "decentralised-storage-pinning",
+  "erc-721"
+ ],
+ "colour": "#56c7c0"
+}

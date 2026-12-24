@@ -1,0 +1,36 @@
+{
+ "id": "demand-forecast",
+ "topic": "ml-tools",
+ "name": "Demand forecast",
+ "when": "either",
+ "say": "How much stock should I order?",
+ "what": "Estimates how much people will want, per product and period, to plan stock and staff. Past sales are not the same as demand: when you sold out, people wanted more than the record shows.",
+ "tell": "Forecast per item for as far ahead as ordering takes. Mark sold-out periods instead of treating them as low demand, include promotions and holidays, give a range, and weigh running out against overstock.",
+ "words": "sales forecast stock planning restock replenishment predict orders supply",
+ "image": "pictures/demand-forecast.svg",
+ "url": "https://en.wikipedia.org/wiki/Demand_forecasting",
+ "colour": "#56c7c0",
+ "links": [
+  "forecasting",
+  "baseline-model",
+  "prediction-interval"
+ ],
+ "next": [
+  {
+   "ask": "Which tool makes the forecast?",
+   "of": [
+    "statsforecast",
+    "prophet",
+    "lightgbm"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "data-leakage",
+    "model-drift"
+   ],
+   "maybe": true
+  }
+ ]
+}

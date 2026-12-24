@@ -1,0 +1,27 @@
+{
+ "id": "holder-binding",
+ "topic": "digital-identity",
+ "name": "Holder binding",
+ "when": "later",
+ "say": "Stop them lending their ID to a friend",
+ "what": "Tying a credential to a key that stays in the owner’s device, so a copied file is useless without it. It stops copying, not someone handing over the whole phone or acting for another person.",
+ "tell": "Put the holder’s public key in the credential and require a fresh signature over your nonce and audience at each showing (SD-JWT calls this Key Binding). Where lending the phone matters, add a face or in-person check. Keep the signing algorithm easy to swap and check current guidance.",
+ "words": "key binding proof of possession copy stolen credential device bound share pass on",
+ "image": "pictures/holder-binding.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc9901.html",
+ "links": [
+  "sd-jwt",
+  "token-binding",
+  "post-quantum"
+ ],
+ "aka": [
+  "Key binding",
+  "Device binding"
+ ],
+ "try": {
+  "off": "pictures/holder-binding-off.svg",
+  "on": "pictures/holder-binding-on.svg",
+  "see": "A friend gets a copy. On, it fails: the key stayed on the first phone."
+ },
+ "colour": "#74a9f7"
+}

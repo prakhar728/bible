@@ -1,0 +1,44 @@
+{
+ "id": "lightgbm",
+ "topic": "ml-tools",
+ "name": "LightGBM",
+ "when": "either",
+ "say": "Boosted trees, but quick on big tables",
+ "what": "A gradient boosting library built for speed and low memory. It grows whichever leaf helps most, so trees get deep and lopsided. On small data that can easily memorise instead of learn.",
+ "tell": "Control num_leaves first and keep it below 2 to the power of max_depth; raise min_data_in_leaf if it overfits. Use early stopping on a validation set. Mark category columns as categorical instead of one-hot encoding them. Only load model files you trust: a crafted one can corrupt memory.",
+ "words": "light gbm fast leaf wise large dataset microsoft boosted trees",
+ "image": "pictures/lightgbm.svg",
+ "url": "https://lightgbm.readthedocs.io/en/stable/Features.html",
+ "colour": "#56c7c0",
+ "pick": "Pick this when the table is large and training speed matters.",
+ "links": [
+  "shap",
+  "xgboost",
+  "catboost"
+ ],
+ "next": [
+  {
+   "ask": "How will you test it honestly?",
+   "of": [
+    "train-test-split",
+    "cross-validation-ml"
+   ]
+  },
+  {
+   "ask": "How will you tune it?",
+   "of": [
+    "optuna",
+    "hyperparameter-search"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "overfitting",
+    "data-leakage",
+    "training-serving-skew"
+   ],
+   "maybe": true
+  }
+ ]
+}

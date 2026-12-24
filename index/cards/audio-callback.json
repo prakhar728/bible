@@ -1,0 +1,36 @@
+{
+ "id": "audio-callback",
+ "topic": "audio-dev",
+ "name": "Audio callback",
+ "when": "now",
+ "say": "What runs when the sound card wants more?",
+ "what": "A function of yours that the audio system calls again and again to get the next block. If it is late even once, you hear a click.",
+ "tell": "In the callback, only compute and copy. No memory allocation, no locks, no file or network work, no printing. Prepare everything beforehand, and pass changes in from the rest of the app through a lock-free queue.",
+ "words": "real time process glitch deadline processblock",
+ "image": "pictures/audio-callback.svg",
+ "links": [
+  "audio-buffer",
+  "audio-ring-buffer"
+ ],
+ "url": "https://portaudio.com/docs/v19-doxydocs/writing_a_callback.html",
+ "next": [
+  {
+   "ask": "Which library calls it for you?",
+   "of": [
+    "miniaudio",
+    "portaudio",
+    "cpal",
+    "juce"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "denormal",
+    "buffer-size-latency"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

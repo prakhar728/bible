@@ -1,0 +1,24 @@
+{
+ "id": "block-tag",
+ "topic": "onchain-data",
+ "name": "Safe and finalized blocks",
+ "when": "now",
+ "say": "Only show what can’t be taken back",
+ "what": "Instead of asking for the latest block, you can ask Ethereum-style nodes for the “safe” or “finalized” one. It is older and much harder or practically impossible to undo, so your screen lags behind.",
+ "tell": "Read with blockTag finalized (or safe) for balances that release goods or money, and latest only for quick feedback marked as pending. Check what these tags mean on each chain: some layer 2s and sidechains differ.",
+ "words": "finalized latest tag parameter pending confirmed reliable reads which height",
+ "image": "pictures/block-tag.svg",
+ "url": "https://ethereum.org/developers/docs/apis/json-rpc/",
+ "pick": "Pick this when a wrong answer would cost money.",
+ "try": {
+  "off": "pictures/block-tag-off.svg",
+  "on": "pictures/block-tag-on.svg",
+  "see": "Reading the newest block flickers. Reading a settled one holds still."
+ },
+ "links": [
+  "finality",
+  "chain-reorg",
+  "confirmations"
+ ],
+ "colour": "#56c7c0"
+}

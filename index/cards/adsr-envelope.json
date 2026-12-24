@@ -1,0 +1,23 @@
+{
+ "id": "adsr-envelope",
+ "topic": "audio-dev",
+ "name": "ADSR envelope",
+ "when": "now",
+ "say": "Make the note fade in and die away softly",
+ "what": "Four settings for how a note's volume moves: attack (rise), decay (drop), sustain (held level) and release (fade after you let go). Also used on filters.",
+ "tell": "Ramp the gain for every note: a short attack and release, never an instant jump. Start release from whatever level the note is at, even mid-attack. Start with about 0.01 s attack and 0.2 s release, then tune by ear.",
+ "words": "attack decay sustain release note shape fade synth volume curve pluck pad",
+ "image": "pictures/adsr-envelope.svg",
+ "try": {
+  "off": "pictures/adsr-envelope-off.svg",
+  "on": "pictures/adsr-envelope-on.svg",
+  "see": "Off, the note is a hard block. On, it swells, settles and fades after release."
+ },
+ "links": [
+  "synthesizer",
+  "tone-js",
+  "parameter-smoothing"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Envelope_(music)",
+ "colour": "#a793f5"
+}

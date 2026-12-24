@@ -1,0 +1,46 @@
+{
+ "id": "mint-redeem",
+ "topic": "real-assets",
+ "name": "Mint and redeem",
+ "when": "now",
+ "say": "Turn dollars into coins and back",
+ "what": "The issuer creates new tokens when money comes in and destroys them when it pays money out. Only approved customers may get this direct route, with checks, limits or fees. Everyone else trades on a market.",
+ "tell": "Say plainly who can redeem, how long it takes, the minimum, the fees and when it pauses. Mint only after the money has arrived, and burn or lock tokens before paying out. Give each mint role a limit. Redemption rights differ by country.",
+ "words": "create burn cash out convert primary market destroy tokens par",
+ "url": "https://www.federalreserve.gov/econres/notes/feds-notes/primary-and-secondary-markets-for-stablecoins-20240223.html",
+ "image": "pictures/mint-redeem.svg",
+ "ready": [
+  {
+   "name": "stablecoin-evm",
+   "by": "Circle",
+   "url": "https://developers.circle.com/stablecoins/what-is-usdc",
+   "code": "https://github.com/circlefin/stablecoin-evm",
+   "licence": "Apache-2.0",
+   "note": "The Solidity contracts behind USDC and EURC."
+  }
+ ],
+ "links": [
+  "token-burn",
+  "on-ramp",
+  "off-ramp"
+ ],
+ "pick": "For approved customers dealing with the issuer.",
+ "next": [
+  {
+   "ask": "How are customers checked?",
+   "of": [
+    "kyc",
+    "transaction-screening"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "redemption-risk",
+    "key-compromise"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

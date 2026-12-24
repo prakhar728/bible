@@ -1,0 +1,24 @@
+{
+ "id": "stop-generating",
+ "topic": "ai-interface",
+ "name": "Stop button",
+ "when": "now",
+ "say": "Let me shut it up halfway",
+ "what": "While a reply is being written, the send button turns into stop. It saves time and money when the answer is going wrong. Stopping the screen is not enough: the request to the model has to be cancelled too.",
+ "tell": "Swap Send for Stop while generating, in the same spot, and let Esc do the same. Cancel the request all the way to the model (web: AbortController), keep the text already written, and mark it as stopped. Don't undo actions already taken: say what was done.",
+ "words": "stop generating cancel response abort halt stop icon esc kill the reply",
+ "image": "pictures/stop-generating.svg",
+ "try": {
+  "off": "pictures/stop-generating-off.svg",
+  "on": "pictures/stop-generating-on.svg",
+  "see": "Same long reply. On, one press ends it and keeps what was written."
+ },
+ "pick": "Pick this for any reply that takes more than a moment.",
+ "links": [
+  "regenerate-answer",
+  "streaming",
+  "barge-in"
+ ],
+ "url": "https://www.shapeof.ai/patterns/controls",
+ "colour": "#a793f5"
+}

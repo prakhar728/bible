@@ -1,0 +1,37 @@
+{
+ "id": "account-recovery-identity",
+ "topic": "digital-identity",
+ "name": "Recovery with ID",
+ "when": "later",
+ "say": "Lost everything, show ID to get back in",
+ "what": "Getting back into an account by proving who you are again, when the password, phone and backup codes are all gone. It is a favourite target for impostors, and useless if you never knew who the user was.",
+ "tell": "Offer recovery codes and a second passkey first. For ID recovery, match against what was checked at sign-up, add a waiting period, notify every known contact, and end old sessions. Don’t let support staff skip the steps because a caller sounds upset.",
+ "words": "locked out lost phone regain access selfie with id support recover identity proofing",
+ "image": "pictures/account-recovery-identity.svg",
+ "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+ "links": [
+  "recovery-codes",
+  "password-reset",
+  "impersonation"
+ ],
+ "next": [
+  {
+   "ask": "How will you check them again?",
+   "of": [
+    "document-verification",
+    "identity-verification",
+    "nfc-passport",
+    "mobile-driving-licence"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "deepfake-scam",
+    "sim-swap"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

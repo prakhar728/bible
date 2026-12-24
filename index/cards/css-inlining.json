@@ -1,0 +1,28 @@
+{
+ "id": "css-inlining",
+ "topic": "email-deep",
+ "name": "CSS inlining",
+ "when": "later",
+ "say": "My email loses all its styling",
+ "what": "Copies your style rules onto each element as style=\"\" attributes. Some mail apps drop style blocks, and inline styles usually survive. It makes the message heavier.",
+ "tell": "Write styles normally, then inline them in the build step with a library (JavaScript: Juice) or an email framework that does it for you. Keep media queries in a style block in the head, keep total style blocks under Gmail’s 16,384 characters, and check the final size.",
+ "words": "inline styles style attribute juice premailer unstyled broken layout",
+ "image": "pictures/css-inlining.svg",
+ "url": "https://developers.google.com/workspace/gmail/design/css",
+ "links": [
+  "email-client-quirks",
+  "gmail-clipping",
+  "mjml"
+ ],
+ "ready": [
+  {
+   "name": "Juice",
+   "by": "Automattic",
+   "url": "https://github.com/Automattic/juice",
+   "code": "https://github.com/Automattic/juice",
+   "licence": "MIT",
+   "note": "Node.js. Puts CSS into style attributes."
+  }
+ ],
+ "colour": "#74a9f7"
+}

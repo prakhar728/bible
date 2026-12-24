@@ -1,0 +1,41 @@
+{
+ "id": "eth-getlogs",
+ "topic": "onchain-data",
+ "name": "eth_getLogs",
+ "when": "now",
+ "say": "Fetch old events without being refused",
+ "what": "The request that returns past logs matching a contract and topics. Node services cap how many blocks or results one call may cover, and the caps differ a lot between services and plans.",
+ "tell": "Ask for history in chunks of blocks, saving the last block done. If a call is refused as too large, halve the range and retry; grow it again when calls succeed. Always filter by address and topic, and check your provider’s limit.",
+ "words": "getlogs range limit past events too many results history fromblock",
+ "image": "pictures/eth-getlogs.svg",
+ "url": "https://ethereum.org/developers/docs/apis/json-rpc/#eth_getlogs",
+ "try": {
+  "off": "pictures/eth-getlogs-off.svg",
+  "on": "pictures/eth-getlogs-on.svg",
+  "see": "One giant request bounces. Small slices all arrive."
+ },
+ "links": [
+  "event-log-evm",
+  "backfill"
+ ],
+ "next": [
+  {
+   "ask": "Too much history for this?",
+   "of": [
+    "indexer",
+    "public-chain-datasets",
+    "chain-data-warehouse"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "public-rpc-limits",
+    "chain-reorg"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

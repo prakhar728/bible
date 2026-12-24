@@ -1,0 +1,29 @@
+{
+ "id": "message-branching",
+ "topic": "ai-interface",
+ "name": "Branching chat",
+ "when": "later",
+ "say": "Try another direction without losing this one",
+ "what": "The chat becomes a tree: from any message you can split off and explore, then come back. Small arrows like ‹ 2/3 › switch between versions. It gets confusing fast if people can't see which path they are on.",
+ "tell": "Store each message with its parent, not as a flat list. Show ‹ 2/3 › on a message that has siblings, and offer “Branch from here” that opens a new thread with the earlier messages copied. Send the model only the path on screen.",
+ "words": "conversation alternate versions side quests split arrows 1/2 return to earlier forked chat",
+ "image": "pictures/message-branching.svg",
+ "ready": [
+  {
+   "name": "LibreChat",
+   "by": "LibreChat team",
+   "url": "https://www.librechat.ai/docs/features/fork",
+   "code": "https://github.com/LibreChat-AI/LibreChat",
+   "licence": "MIT",
+   "note": "Fork from any message in a chat app"
+  }
+ ],
+ "links": [
+  "edit-and-resend",
+  "regenerate-answer",
+  "ai-history-search"
+ ],
+ "url": "https://www.shapeof.ai/patterns/branches",
+ "pick": "Pick this when people explore several directions.",
+ "colour": "#a793f5"
+}

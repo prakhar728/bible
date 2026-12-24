@@ -1,0 +1,44 @@
+{
+ "id": "email-deliverability",
+ "topic": "email-deep",
+ "name": "Email deliverability",
+ "when": "now",
+ "say": "Make my emails reach the inbox",
+ "what": "How much of your mail lands in the inbox instead of spam or nowhere. “Sent” or even “delivered” doesn’t mean anyone can see it.",
+ "tell": "Before launch: set up SPF, DKIM and DMARC, send only to people who asked, keep marketing apart from receipts, start new domains slowly, handle bounces and complaints, and watch Gmail Postmaster Tools. No setting can force mail into the inbox.",
+ "words": "inbox placement spam folder junk reputation not arriving going to spam delivery",
+ "image": "pictures/email-deliverability.svg",
+ "url": "https://support.google.com/mail/answer/81126?hl=en",
+ "links": [
+  "postmaster-tools",
+  "email-service-provider",
+  "marketing-email"
+ ],
+ "next": [
+  {
+   "ask": "How will mail services trust you?",
+   "of": [
+    "email-authentication",
+    "subdomain-sending",
+    "email-warm-up",
+    "bulk-sender-rules"
+   ]
+  },
+  {
+   "ask": "What happens to bad addresses?",
+   "of": [
+    "bounce-handling",
+    "suppression-list"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "complaint-rate",
+    "email-blocklist"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

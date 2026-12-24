@@ -1,0 +1,34 @@
+{
+ "id": "calibration",
+ "topic": "ml-tools",
+ "name": "Calibration",
+ "when": "later",
+ "say": "When it says 80%, make that true",
+ "what": "Makes a model’s percentages match reality: of the cases scored 80%, about 8 in 10 should happen. Many models are over- or under-sure. Calibrating fixes the numbers, not a model that can’t tell cases apart.",
+ "tell": "Plot predicted chance against what happened on held-back data. If they disagree, fit a calibrator on data not used for training: sigmoid for small sets, isotonic when there are more than about 1,000 samples. Recheck over time.",
+ "words": "probability calibration reliability diagram platt isotonic overconfident percentages brier",
+ "image": "pictures/calibration.svg",
+ "url": "https://scikit-learn.org/stable/modules/calibration.html",
+ "colour": "#56c7c0",
+ "ready": [
+  {
+   "name": "scikit-learn",
+   "by": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/calibration.html",
+   "code": "https://github.com/scikit-learn/scikit-learn",
+   "licence": "BSD-3-Clause",
+   "note": "Python. CalibratedClassifierCV."
+  }
+ ],
+ "links": [
+  "logistic-regression",
+  "decision-threshold",
+  "confidence-threshold"
+ ],
+ "try": {
+  "off": "pictures/calibration-off.svg",
+  "on": "pictures/calibration-on.svg",
+  "see": "Same 10 days, 5 rainy. On, the forecast says 50%, not 80%."
+ },
+ "pick": "Pick this when people will read the score as a real chance."
+}

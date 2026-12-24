@@ -1,0 +1,37 @@
+{
+ "id": "automl",
+ "topic": "ml-tools",
+ "name": "AutoML",
+ "when": "either",
+ "say": "Try all the models and pick one for me",
+ "what": "A tool that prepares the data, tries many models and settings, and often blends the best. A fast, strong starting point. The result can be large, slow and hard to explain, and it can’t fix bad data.",
+ "tell": "Give it a clean table, the target column, the score that matters and a time limit. Split off test data first, by time or group if needed. Check size and response time of the winner before shipping it.",
+ "words": "automated machine learning auto ml no code model selection autogluon flaml best model",
+ "image": "pictures/automl.svg",
+ "url": "https://developers.google.com/machine-learning/crash-course/automl",
+ "colour": "#56c7c0",
+ "pick": "Pick this for a strong first result with little code.",
+ "ready": [
+  {
+   "name": "AutoGluon",
+   "by": "AutoGluon (AWS)",
+   "url": "https://auto.gluon.ai/stable/index.html",
+   "code": "https://github.com/autogluon/autogluon",
+   "licence": "Apache-2.0",
+   "note": "Python. Few lines, strong on tables."
+  },
+  {
+   "name": "FLAML",
+   "by": "Microsoft",
+   "url": "https://microsoft.github.io/FLAML/",
+   "code": "https://github.com/microsoft/FLAML",
+   "licence": "MIT",
+   "note": "Python. Light, works within a time budget."
+  }
+ ],
+ "links": [
+  "hyperparameter-search",
+  "baseline-model",
+  "data-leakage"
+ ]
+}

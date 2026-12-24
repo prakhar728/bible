@@ -1,0 +1,33 @@
+{
+ "id": "rpc-fallback",
+ "topic": "onchain-data",
+ "name": "Backup RPC",
+ "when": "now",
+ "say": "Keep working when my node service is down",
+ "what": "A second and third node address that your app switches to when the first fails or falls behind. Services can disagree by a few blocks, and public backups may be too limited to carry real traffic.",
+ "tell": "Configure at least two independent providers with timeouts and a fallback order (viem: fallback transport). Check each is on the right chain and near the newest block, log every switch, and test by turning the first one off.",
+ "words": "second provider outage multiple endpoints retry node down spare",
+ "image": "pictures/rpc-fallback.svg",
+ "url": "https://viem.sh/docs/clients/transports/fallback",
+ "try": {
+  "off": "pictures/rpc-fallback-off.svg",
+  "on": "pictures/rpc-fallback-on.svg",
+  "see": "The first service dies. Requests stall, or move to the spare."
+ },
+ "ready": [
+  {
+   "name": "viem",
+   "by": "wevm",
+   "url": "https://viem.sh/docs/clients/transports/fallback",
+   "code": "https://github.com/wevm/viem",
+   "licence": "MIT",
+   "note": "TypeScript. Built-in fallback and ranking."
+  }
+ ],
+ "links": [
+  "rpc-provider",
+  "public-rpc-limits",
+  "circuit-breaker"
+ ],
+ "colour": "#56c7c0"
+}

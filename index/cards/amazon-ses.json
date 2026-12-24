@@ -1,0 +1,37 @@
+{
+ "id": "amazon-ses",
+ "topic": "email-deep",
+ "name": "Amazon SES",
+ "when": "either",
+ "say": "Send huge amounts of email cheaply",
+ "what": "Amazon’s bare sending service: low-level, built for volume. New accounts start in a “sandbox” that only mails addresses you have verified, until you ask to leave it.",
+ "tell": "Request production access early (the sandbox allows 200 messages a day, to verified addresses). Verify your domain, turn on the suppression list, send bounce and complaint events to your app, and keep hard bounces under 2%. Limits and access are set per AWS region.",
+ "words": "amazon simple email service bulk cheap cloud sandbox production access",
+ "image": "pictures/amazon-ses.svg",
+ "url": "https://docs.aws.amazon.com/ses/latest/dg/Welcome.html",
+ "links": [
+  "complaint-rate",
+  "suppression-list",
+  "dedicated-ip"
+ ],
+ "pick": "Pick this for high volume if you already run on AWS.",
+ "next": [
+  {
+   "ask": "How will you build the email?",
+   "of": [
+    "react-email",
+    "mjml",
+    "email-template"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "mailpit",
+    "email-testing-inbox"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

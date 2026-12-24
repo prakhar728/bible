@@ -14,5 +14,42 @@
   "email-authentication",
   "bounce-handling"
  ],
- "colour": "#f98b74"
+ "colour": "#f98b74",
+ "next": [
+  {
+   "ask": "Which sender?",
+   "of": [
+    "resend",
+    "postmark",
+    "amazon-ses",
+    "mailgun",
+    "sendgrid"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you build it?",
+   "of": [
+    "react-email",
+    "mjml",
+    "email-template"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Will it reach the inbox?",
+   "of": [
+    "email-deliverability"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "mailpit",
+    "email-testing-inbox"
+   ],
+   "maybe": true
+  }
+ ]
 }

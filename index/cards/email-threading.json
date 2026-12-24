@@ -1,0 +1,23 @@
+{
+ "id": "email-threading",
+ "topic": "email-deep",
+ "name": "Email threading",
+ "when": "later",
+ "say": "Keep the replies in one conversation",
+ "what": "Mail apps group messages using hidden ID headers and the subject. Get them wrong and each update starts a new conversation, or unrelated ones pile into one.",
+ "tell": "Give every message a unique Message-ID. For a follow-up, set In-Reply-To to the earlier ID, add it to References, and keep the same subject apart from “Re:” on real replies. To keep automated alerts separate, vary the subject and don’t reuse references.",
+ "words": "conversation view in-reply-to references message-id grouping reply chain",
+ "image": "pictures/email-threading.svg",
+ "url": "https://developers.google.com/workspace/gmail/api/guides/threads",
+ "links": [
+  "inbound-email",
+  "notification-grouping",
+  "smtp"
+ ],
+ "try": {
+  "off": "pictures/email-threading-off.svg",
+  "on": "pictures/email-threading-on.svg",
+  "see": "Three messages about one order. On, they arrive as one conversation."
+ },
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "corporate-action-onchain",
+ "topic": "real-assets",
+ "name": "Dividends on chain",
+ "when": "later",
+ "say": "Pay everyone who holds the token",
+ "what": "Paying income, or handling a split, for token holders. The contract needs to know who held what at a set moment. Tokens sitting in pools or exchanges make that hard to work out.",
+ "tell": "Fix a record block, then let holders claim instead of pushing payments in one loop. Say what happens to unclaimed money and to tokens held by contracts. Tax and withholding differ by country, so settle them with an accountant first.",
+ "words": "income coupon rent share holders record date claim split distribution",
+ "url": "https://en.wikipedia.org/wiki/Corporate_action",
+ "image": "pictures/corporate-action-onchain.svg",
+ "aka": [
+  "Corporate actions"
+ ],
+ "links": [
+  "security-token",
+  "tokenised-stock",
+  "pull-payment"
+ ],
+ "pick": "When holders are owed income or a split.",
+ "next": [
+  {
+   "ask": "How do holders get paid?",
+   "of": [
+    "pull-payment",
+    "merkle-airdrop"
+   ]
+  },
+  {
+   "ask": "In what money?",
+   "of": [
+    "usdc",
+    "fiat-backed-stablecoin",
+    "tokenised-deposit"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "survival-analysis",
+ "topic": "ml-tools",
+ "name": "Survival analysis",
+ "when": "later",
+ "say": "How long until they quit or it breaks?",
+ "what": "Estimates how long until something happens, using also the cases where it hasn’t happened yet. Dropping those, or counting them as finished, gives badly wrong answers.",
+ "tell": "For each case record the start, the time watched and whether the event happened. Plot a Kaplan-Meier curve first, then use a Cox model for the effect of inputs, and check its assumptions.",
+ "words": "time until kaplan meier cox hazard censored retention timing lifetime failure",
+ "image": "pictures/survival-analysis.svg",
+ "url": "https://en.wikipedia.org/wiki/Survival_analysis",
+ "colour": "#56c7c0",
+ "ready": [
+  {
+   "name": "lifelines",
+   "by": "Cameron Davidson-Pilon",
+   "url": "https://lifelines.readthedocs.io/en/latest/",
+   "code": "https://github.com/CamDavidsonPilon/lifelines",
+   "licence": "MIT",
+   "note": "Python. Curves and Cox models."
+  }
+ ],
+ "links": [
+  "churn-prediction",
+  "cohort-analysis"
+ ],
+ "pick": "Pick this when the question is how long until it happens."
+}

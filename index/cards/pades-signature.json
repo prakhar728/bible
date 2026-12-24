@@ -1,0 +1,41 @@
+{
+ "id": "pades-signature",
+ "topic": "digital-identity",
+ "name": "PAdES",
+ "when": "later",
+ "say": "Make the PDF show if someone changed it",
+ "what": "PDF Advanced Electronic Signatures: the European standard for signing inside a PDF, so a reader can check who signed and whether it changed afterwards. A drawn scribble on the page does neither.",
+ "tell": "Sign with a PAdES library and a real certificate, not a pasted image. For long-lived files add a trusted timestamp and validation data (levels B-T, B-LT, B-LTA). Test with a validator, since readers only trust certificates they know. Keep the signing algorithm easy to swap and check current guidance.",
+ "words": "pdf signing certificate tamper evident sign document timestamp acrobat valid",
+ "image": "pictures/pades-signature.svg",
+ "url": "https://en.wikipedia.org/wiki/PAdES",
+ "links": [
+  "qualified-signature",
+  "digital-signature",
+  "post-quantum"
+ ],
+ "ready": [
+  {
+   "name": "pyHanko",
+   "by": "Matthias Valvekens",
+   "url": "https://docs.pyhanko.eu/en/latest/",
+   "code": "https://github.com/MatthiasValvekens/pyHanko",
+   "licence": "MIT",
+   "note": "Python. Signs PAdES. Calls itself beta."
+  },
+  {
+   "name": "DSS",
+   "by": "European Commission",
+   "url": "https://github.com/esig/dss",
+   "code": "https://github.com/esig/dss",
+   "licence": "LGPL-2.1",
+   "note": "Java. All PAdES levels. LGPL."
+  }
+ ],
+ "try": {
+  "off": "pictures/pades-signature-off.svg",
+  "on": "pictures/pades-signature-on.svg",
+  "see": "Someone edits £100 to £900. On, the signature breaks and says so."
+ },
+ "colour": "#74a9f7"
+}

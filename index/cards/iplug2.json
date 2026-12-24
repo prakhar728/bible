@@ -1,0 +1,48 @@
+{
+ "id": "iplug2",
+ "topic": "audio-dev",
+ "name": "iPlug2",
+ "when": "either",
+ "say": "Build a plug-in without a paid licence",
+ "what": "A C++ framework for plug-ins and small audio apps, including web versions, under a permissive licence. Its community and guides are much smaller than JUCE's.",
+ "tell": "Start from the iPlug2 templates or examples, keep the processing block free of allocation and locks, and build one format first. Keep the licence notice when you share changes to the framework.",
+ "words": "c++ framework au permissive alternative web audio module",
+ "image": "pictures/iplug2.svg",
+ "links": [
+  "juce",
+  "plugin-testing"
+ ],
+ "url": "https://iplug2.github.io/",
+ "pick": "Pick this for C++ with a permissive licence.",
+ "next": [
+  {
+   "ask": "Which plug-in format?",
+   "of": [
+    "vst3",
+    "clap-plugin",
+    "audio-units"
+   ]
+  },
+  {
+   "ask": "Before you ship it?",
+   "of": [
+    "plugin-testing",
+    "installer",
+    "code-signing",
+    "notarization",
+    "licence-key"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you sell or share it?",
+   "of": [
+    "merchant-of-record",
+    "digital-download",
+    "open-source-licence"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

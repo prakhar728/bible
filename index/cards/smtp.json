@@ -1,0 +1,18 @@
+{
+ "id": "smtp",
+ "topic": "email-deep",
+ "name": "SMTP",
+ "when": "either",
+ "say": "The old way computers hand over email",
+ "what": "The standard language mail servers use to pass messages along, and a way apps can hand mail to a sending service. It moves mail; reading a mailbox uses other protocols.",
+ "tell": "To send from an app over SMTP, use your service’s submission port with TLS (587 with STARTTLS, or 465) and a password kept on the server. Use a mail library, never build headers from raw user input, and treat “accepted” as accepted, not as delivered.",
+ "words": "simple mail transfer protocol 587 465 25 mail server credentials",
+ "image": "pictures/smtp.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc5321.html",
+ "links": [
+  "mx-record",
+  "email-service-provider",
+  "mailpit"
+ ],
+ "colour": "#74a9f7"
+}

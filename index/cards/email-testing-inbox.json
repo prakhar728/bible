@@ -1,0 +1,28 @@
+{
+ "id": "email-testing-inbox",
+ "topic": "email-deep",
+ "name": "Test inbox",
+ "when": "now",
+ "say": "Try emails without sending to real people",
+ "what": "A fake destination that catches everything your app sends, so you can look at it safely. It shows the content, not whether real providers would accept it.",
+ "tell": "In development and staging, point sending at a capture tool or your service’s sandbox so no real customer can be mailed. Block real addresses there, never test with made-up ones (they bounce and hurt you), and do a last check in real Gmail and Outlook.",
+ "words": "fake sandbox staging catch all mail trap preview development",
+ "image": "pictures/email-testing-inbox.svg",
+ "url": "https://mailpit.axllent.org/docs/",
+ "links": [
+  "mailpit",
+  "email-client-quirks",
+  "bounce-handling"
+ ],
+ "ready": [
+  {
+   "name": "Mailpit",
+   "by": "axllent",
+   "url": "https://mailpit.axllent.org/",
+   "code": "https://github.com/axllent/mailpit",
+   "licence": "MIT",
+   "note": "Local mail catcher with a web inbox."
+  }
+ ],
+ "colour": "#74a9f7"
+}

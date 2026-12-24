@@ -1,0 +1,28 @@
+{
+ "id": "crypto-tax-export",
+ "topic": "onchain-data",
+ "name": "Tax export",
+ "when": "later",
+ "say": "A file of my trades for the tax return",
+ "what": "A list of every trade, transfer and fee with dates and values, plus gains worked out by a chosen method. Missing history or moves between your own wallets can give wrong results. Rules differ by country.",
+ "tell": "Export date, wallet, type, asset, amount, fee, value in the tax currency, price source and transaction id as CSV. Match transfers between the user’s own wallets, flag gaps instead of guessing, and tell users a tax professional must check the result.",
+ "words": "csv capital gains cost basis accountant report trades fifo profit statement",
+ "image": "pictures/crypto-tax-export.svg",
+ "url": "https://www.irs.gov/filing/digital-assets",
+ "ready": [
+  {
+   "name": "BittyTax",
+   "by": "Nano Nano Ltd",
+   "url": "https://github.com/BittyTax/BittyTax",
+   "code": "https://github.com/BittyTax/BittyTax",
+   "licence": "AGPL-3.0",
+   "note": "UK rules first. AGPL; price API personal."
+  }
+ ],
+ "links": [
+  "tax-lots",
+  "price-feed-history",
+  "csv-export"
+ ],
+ "colour": "#56c7c0"
+}

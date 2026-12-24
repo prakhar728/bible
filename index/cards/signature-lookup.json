@@ -1,0 +1,18 @@
+{
+ "id": "signature-lookup",
+ "topic": "onchain-data",
+ "name": "Signature lookup",
+ "when": "later",
+ "say": "What does this unknown function do?",
+ "what": "A public database that matches the first bytes of a call, or an event’s topic, to names people have submitted. Anyone can add entries and short ones collide, so a match is a hint, not proof.",
+ "tell": "When no verified ABI exists, look the 4-byte selector or 32-byte topic up in a signature database (Sourcify 4byte). Show the result as “probably”, list all matches, and never let it decide whether a transaction is safe to sign.",
+ "words": "4byte selector database method id unknown openchain guess",
+ "image": "pictures/signature-lookup.svg",
+ "url": "https://docs.sourcify.dev/docs/api/",
+ "links": [
+  "abi-decoding",
+  "function-selector",
+  "source-verification"
+ ],
+ "colour": "#56c7c0"
+}

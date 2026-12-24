@@ -1,0 +1,29 @@
+{
+ "id": "frequently-bought",
+ "topic": "recommendations",
+ "name": "Bought together",
+ "when": "later",
+ "say": "What do people buy along with this?",
+ "what": "Finds items that often land in the same order, such as bread and butter. Very common items seem to go with everything, so check the pairing beats chance.",
+ "tell": "Count pairs across past orders, not people. Keep a pair only with enough orders behind it and a lift above 1 (bought together more often than chance would give). Hide what is already in the cart or out of stock, and hand-pick pairs while data is thin.",
+ "words": "market basket analysis association rules lift goes well with pairs",
+ "image": "pictures/frequently-bought.svg",
+ "url": "https://en.wikipedia.org/wiki/Association_rule_learning",
+ "links": [
+  "cross-sell",
+  "product-bundle",
+  "collaborative-filtering"
+ ],
+ "ready": [
+  {
+   "name": "mlxtend",
+   "by": "Sebastian Raschka",
+   "url": "https://rasbt.github.io/mlxtend/user_guide/frequent_patterns/association_rules/",
+   "code": "https://github.com/rasbt/mlxtend",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Finds rules with support and lift."
+  }
+ ],
+ "pick": "Pick this for a shop with past orders: it is just counting.",
+ "colour": "#f5a25d"
+}

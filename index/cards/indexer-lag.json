@@ -1,0 +1,23 @@
+{
+ "id": "indexer-lag",
+ "topic": "onchain-data",
+ "name": "Indexing lag",
+ "when": "later",
+ "say": "Why isn’t my new payment showing yet?",
+ "what": "The gap between the chain’s newest block and the last one your indexer has processed. A screen reading from it can look wrong right after someone pays, and a stuck indexer looks just like a quiet day.",
+ "tell": "Show how far your data has got (“up to block N”) and keep a new transaction as pending until the indexer passes its block. Compare the indexer’s block with the node’s head and alert when the gap grows or errors appear.",
+ "words": "stale data behind head not showing sync status meta health catching up",
+ "image": "pictures/indexer-lag.svg",
+ "url": "https://thegraph.com/docs/en/subgraphs/querying/graphql-api/",
+ "try": {
+  "off": "pictures/indexer-lag-off.svg",
+  "on": "pictures/indexer-lag-on.svg",
+  "see": "On, the screen admits how far behind it is and marks the payment."
+ },
+ "links": [
+  "indexer",
+  "subgraph",
+  "optimistic-ui-chain"
+ ],
+ "colour": "#56c7c0"
+}

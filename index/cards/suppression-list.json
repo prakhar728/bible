@@ -1,0 +1,23 @@
+{
+ "id": "suppression-list",
+ "topic": "email-deep",
+ "name": "Suppression list",
+ "when": "now",
+ "say": "Never email these people again",
+ "what": "A list of addresses your system must skip: hard bounces, spam complaints and people who unsubscribed. Importing an old list can quietly bring them back if you don’t check it.",
+ "tell": "Check the list on your server before every send, including imports and new campaigns. Add hard bounces, complaints and unsubscribes automatically, keep unsubscribes scoped to what they left, and keep only what you need to recognise the address. Don’t bypass it.",
+ "words": "do not email unsubscribed bounced opt-out exclude remove",
+ "image": "pictures/suppression-list.svg",
+ "url": "https://docs.aws.amazon.com/ses/latest/dg/sending-email-suppression-list.html",
+ "links": [
+  "bounce-handling",
+  "unsubscribe-link",
+  "complaint-rate"
+ ],
+ "try": {
+  "off": "pictures/suppression-list-off.svg",
+  "on": "pictures/suppression-list-on.svg",
+  "see": "One address opted out. On, the send skips it."
+ },
+ "colour": "#74a9f7"
+}

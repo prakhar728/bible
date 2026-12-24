@@ -1,0 +1,28 @@
+{
+ "id": "mempool-watching",
+ "topic": "onchain-data",
+ "name": "Mempool watching",
+ "when": "later",
+ "say": "See transactions before they’re confirmed",
+ "what": "Listens for pending transactions waiting to enter a block. What you see is only your node’s view: private ones never appear, and pending ones can be replaced or dropped. Trading bots use it against others.",
+ "tell": "Subscribe to pending transactions on your node or provider and treat every one as unconfirmed. Use it to show “incoming” or to spot your own stuck sends. Never release goods on it, and do not build front-running.",
+ "words": "pending transactions unconfirmed watch incoming stream txpool waiting",
+ "image": "pictures/mempool-watching.svg",
+ "url": "https://viem.sh/docs/actions/public/watchPendingTransactions",
+ "ready": [
+  {
+   "name": "mempool",
+   "by": "Mempool project",
+   "url": "https://mempool.space",
+   "code": "https://github.com/mempool/mempool",
+   "licence": "AGPL-3.0",
+   "note": "Bitcoin only. AGPL; name is trademarked."
+  }
+ ],
+ "links": [
+  "mempool",
+  "private-mempool",
+  "mev"
+ ],
+ "colour": "#56c7c0"
+}

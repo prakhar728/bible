@@ -1,0 +1,42 @@
+{
+ "id": "tokenised-invoice",
+ "topic": "real-assets",
+ "name": "Tokenised invoice",
+ "when": "later",
+ "say": "Get cash now for a bill paid later",
+ "what": "An unpaid invoice recorded as a token so someone can fund it early for a fee. The chain cannot tell if the invoice is real, already pledged elsewhere or going to be paid.",
+ "tell": "Check with the customer that the invoice exists, make sure it is assigned only once, decide who takes the loss if it is not paid, and keep the customer’s details off the chain. Assigning debts and lending against them follow each country’s law.",
+ "words": "factoring receivables early payment trade finance unpaid bill supplier",
+ "image": "pictures/tokenised-invoice.svg",
+ "pick": "For short business debts with a named payer.",
+ "links": [
+  "real-world-asset",
+  "invoice",
+  "legal-wrapper"
+ ],
+ "url": "https://chain.link/article/invoice-tokenization-trade-finance",
+ "next": [
+  {
+   "ask": "How does the money move?",
+   "of": [
+    "stablecoin-payment",
+    "escrow-contract"
+   ]
+  },
+  {
+   "ask": "What makes the claim real?",
+   "of": [
+    "legal-wrapper",
+    "attestation-onchain"
+   ]
+  },
+  {
+   "ask": "Who may hold it?",
+   "of": [
+    "whitelist-investor",
+    "accredited-investor"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

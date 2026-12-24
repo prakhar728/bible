@@ -1,0 +1,40 @@
+{
+ "id": "indexing-solana",
+ "topic": "onchain-data",
+ "name": "Indexing Solana",
+ "when": "either",
+ "say": "Keep a history of what my Solana app did",
+ "what": "Solana data sits in accounts and in instructions inside transactions, at high volume. Asking a normal node for history is slow and incomplete, so apps stream new data into their own database and backfill the rest.",
+ "tell": "Decode your program’s instructions and accounts with its IDL, including inner instructions, and skip failed transactions. Store signature and instruction position as the key, and plan a separate backfill for the past.",
+ "words": "indexer geyser program history getsignatures stream accounts database",
+ "image": "pictures/indexing-solana.svg",
+ "url": "https://docs.anza.xyz/validator/geyser",
+ "ready": [
+  {
+   "name": "Carbon",
+   "by": "Seven Labs",
+   "url": "https://github.com/sevenlabs-hq/carbon",
+   "code": "https://github.com/sevenlabs-hq/carbon",
+   "licence": "MIT",
+   "note": "Rust framework with ready decoders."
+  }
+ ],
+ "links": [
+  "solana-events",
+  "subaccount-indexing",
+  "indexer"
+ ],
+ "next": [
+  {
+   "ask": "How will you get the data?",
+   "of": [
+    "helius",
+    "yellowstone-grpc",
+    "subsquid",
+    "goldsky",
+    "envio"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

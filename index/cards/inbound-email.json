@@ -1,0 +1,30 @@
+{
+ "id": "inbound-email",
+ "topic": "email-deep",
+ "name": "Receiving email by code",
+ "when": "either",
+ "say": "Let people reply and my app reads it",
+ "what": "Point a domain’s mail at a service that turns each incoming message into data your program gets. Anyone can send to it, so expect spam, forged senders and huge files.",
+ "tell": "Use a subdomain for the MX record so normal mailboxes keep working. Verify the webhook signature, save the raw message, don’t trust the From address, limit attachment size and type, clean any HTML, ignore duplicates, and never auto-reply to automatic mail.",
+ "words": "receive parse incoming mail reply by email ticket mx inbox",
+ "image": "pictures/inbound-email.svg",
+ "url": "https://resend.com/docs/dashboard/receiving/introduction",
+ "links": [
+  "email-parsing",
+  "mx-record",
+  "auto-reply"
+ ],
+ "next": [
+  {
+   "ask": "What will take the mail in?",
+   "of": [
+    "resend",
+    "postmark",
+    "mailgun",
+    "amazon-ses",
+    "sendgrid"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

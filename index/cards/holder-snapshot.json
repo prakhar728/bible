@@ -1,0 +1,27 @@
+{
+ "id": "holder-snapshot",
+ "topic": "onchain-data",
+ "name": "Holder snapshot",
+ "when": "later",
+ "say": "Who owned my token on that day?",
+ "what": "A list of every address and its balance at one chosen block, used for airdrops and votes. Pools, exchanges and vaults hold coins for many people, so one address is not one person.",
+ "tell": "Pick and publish the block number. Build balances from all transfers up to it (or read them at that block), decide in public how to treat contracts, pools and exchange wallets, and check the total against the supply.",
+ "words": "owners list all holders balances at height vote eligibility",
+ "image": "pictures/holder-snapshot.svg",
+ "url": "https://goldrush.dev/docs/api-reference/foundational-api/balances/get-token-holders-as-of-any-block-height-v2/",
+ "links": [
+  "token-balance-history",
+  "sybil-analysis"
+ ],
+ "next": [
+  {
+   "ask": "What is the list for?",
+   "of": [
+    "merkle-airdrop",
+    "snapshot-voting"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

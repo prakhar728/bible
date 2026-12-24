@@ -1,0 +1,56 @@
+{
+ "id": "juce",
+ "topic": "audio-dev",
+ "name": "JUCE",
+ "when": "either",
+ "say": "Build an audio plug-in for music software",
+ "what": "The widely used C++ framework for audio apps and plug-ins: one codebase, several systems and plug-in formats. It is AGPL or a paid commercial licence.",
+ "tell": "Start from a CMake plug-in project, keep sound processing in processBlock free of allocation and locks, and let the screen read values without blocking it. Read LICENSE.md early: closed-source products need a commercial licence, free only under a revenue limit.",
+ "words": "c++ vst framework audio unit daw instrument cross platform",
+ "image": "pictures/juce.svg",
+ "links": [
+  "plugin-testing",
+  "iplug2",
+  "nih-plug"
+ ],
+ "url": "https://juce.com/get-juce/",
+ "pick": "The usual choice: most guides and examples.",
+ "next": [
+  {
+   "ask": "Which plug-in format?",
+   "of": [
+    "vst3",
+    "audio-units"
+   ]
+  },
+  {
+   "ask": "Before you ship it?",
+   "of": [
+    "plugin-testing",
+    "installer",
+    "code-signing",
+    "notarization",
+    "licence-key"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you sell or share it?",
+   "of": [
+    "merchant-of-record",
+    "digital-download",
+    "open-source-licence"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "denormal",
+    "audio-aliasing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

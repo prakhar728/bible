@@ -1,0 +1,28 @@
+{
+ "id": "sybil-analysis",
+ "topic": "onchain-data",
+ "name": "Sybil analysis",
+ "when": "later",
+ "say": "Spot one person using hundreds of wallets",
+ "what": "Looks for wallets that behave like one owner: funded from the same place, acting in the same order at the same times. These are clues, not proof, and honest users can be caught.",
+ "tell": "Cluster by shared funding source, matching actions and timing, then review clusters by hand. Publish the rules where you can without helping attackers, keep the evidence, and offer an appeal before excluding anyone.",
+ "words": "fake wallets farmers bots clusters same owner detect cheaters",
+ "image": "pictures/sybil-analysis.svg",
+ "url": "https://en.wikipedia.org/wiki/Sybil_attack",
+ "links": [
+  "sybil-filter",
+  "sybil-attack",
+  "holder-snapshot"
+ ],
+ "next": [
+  {
+   "ask": "Where will you look for clusters?",
+   "of": [
+    "dune-analytics",
+    "public-chain-datasets"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

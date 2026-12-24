@@ -1,0 +1,32 @@
+{
+ "id": "wavesurfer",
+ "topic": "audio-dev",
+ "name": "wavesurfer.js",
+ "when": "either",
+ "say": "Show the wiggly shape of my audio file",
+ "what": "A JavaScript library that draws a clickable waveform for a recording and plays it. It decodes the whole file in the browser, so very long files can fail.",
+ "tell": "Give it a container and an audio URL. For long files, work out the peaks on the server and pass them in with the duration. If the drawing drifts from the sound, convert variable-bit-rate files to constant bit rate.",
+ "words": "waveform player podcast audio visual scrub seek regions trim",
+ "image": "pictures/wavesurfer.svg",
+ "try": {
+  "off": "pictures/wavesurfer-off.svg",
+  "on": "pictures/wavesurfer-on.svg",
+  "see": "The same clip playing. On, you can see the loud and quiet parts before you click."
+ },
+ "links": [
+  "waveform",
+  "web-audio-api"
+ ],
+ "url": "https://wavesurfer.xyz/",
+ "ready": [
+  {
+   "name": "wavesurfer.js",
+   "by": "katspaugh",
+   "url": "https://wavesurfer.xyz/",
+   "code": "https://github.com/katspaugh/wavesurfer.js",
+   "licence": "BSD-3-Clause",
+   "note": "Waveform player with plugins."
+  }
+ ],
+ "colour": "#a793f5"
+}

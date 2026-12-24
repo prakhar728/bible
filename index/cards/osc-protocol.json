@@ -1,0 +1,28 @@
+{
+ "id": "osc-protocol",
+ "topic": "audio-dev",
+ "name": "Open Sound Control",
+ "when": "either",
+ "say": "Control my synth from a phone over Wi-Fi",
+ "what": "OSC sends named messages with numbers, like /synth/freq 440, between apps and devices, usually over a network. Each app picks its own names, and it has no built-in password.",
+ "tell": "Agree on a clear list of address names, send over UDP on a local network, and treat incoming values as untrusted: check ranges. Don't expose the port to the internet. For plain keyboards and hardware, MIDI is often simpler.",
+ "words": "osc network messages touch controller lighting udp remote control sound",
+ "image": "pictures/osc-protocol.svg",
+ "links": [
+  "midi",
+  "supercollider",
+  "pure-data"
+ ],
+ "url": "https://opensoundcontrol.stanford.edu/spec-1_0.html",
+ "ready": [
+  {
+   "name": "python-osc",
+   "by": "attwad",
+   "url": "https://pypi.org/project/python-osc/",
+   "code": "https://github.com/attwad/python-osc",
+   "licence": "Unlicense",
+   "note": "Python client and server."
+  }
+ ],
+ "colour": "#a793f5"
+}

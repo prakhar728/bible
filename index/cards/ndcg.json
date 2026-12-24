@@ -1,0 +1,18 @@
+{
+ "id": "ndcg",
+ "topic": "recommendations",
+ "name": "NDCG",
+ "when": "later",
+ "say": "Score whether good results are near the top",
+ "what": "Normalised discounted cumulative gain: a 0 to 1 score that counts good results more the higher they sit. It doesn't punish bad items that add nothing, so read it next to other checks.",
+ "tell": "Give each result a relevance grade, add grade ÷ log2(position + 1) down the list, then divide by the same sum for the ideal order. Report it at the cut people see (such as NDCG@10) and compare only on the same test set.",
+ "words": "ranking metric discounted cumulative gain ndcg@10 quality score position",
+ "image": "pictures/ndcg.svg",
+ "url": "https://en.wikipedia.org/wiki/Discounted_cumulative_gain",
+ "links": [
+  "offline-replay",
+  "learning-to-rank",
+  "retrieval-eval"
+ ],
+ "colour": "#f5a25d"
+}

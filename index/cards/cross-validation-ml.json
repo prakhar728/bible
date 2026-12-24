@@ -1,0 +1,34 @@
+{
+ "id": "cross-validation-ml",
+ "topic": "ml-tools",
+ "name": "Cross-validation",
+ "when": "now",
+ "say": "Don’t trust one lucky test",
+ "what": "Splits the data into parts, then trains several times, each time testing on a different part. The average is steadier than one split. It takes longer, and the wrong kind of split still misleads.",
+ "tell": "Start with about 5 folds. Keep all rows from one person in the same fold (group folds); for time series, train only on the past. Fit preparation inside each fold, and keep a final test set untouched.",
+ "words": "k fold validation folds rotate test robust score evaluate several splits",
+ "image": "pictures/cross-validation-ml.svg",
+ "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+ "colour": "#56c7c0",
+ "ready": [
+  {
+   "name": "scikit-learn",
+   "by": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+   "code": "https://github.com/scikit-learn/scikit-learn",
+   "licence": "BSD-3-Clause",
+   "note": "Python. KFold, GroupKFold, time splits."
+  }
+ ],
+ "links": [
+  "train-test-split",
+  "hyperparameter-search",
+  "data-leakage"
+ ],
+ "try": {
+  "off": "pictures/cross-validation-ml-off.svg",
+  "on": "pictures/cross-validation-ml-on.svg",
+  "see": "Off, one test slice and one score. On, every slice gets a turn."
+ },
+ "pick": "Pick this when data is small and one split may mislead."
+}

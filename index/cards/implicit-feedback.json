@@ -1,0 +1,55 @@
+{
+ "id": "implicit-feedback",
+ "topic": "recommendations",
+ "name": "Implicit feedback",
+ "when": "now",
+ "say": "Learn what they like without asking",
+ "what": "Uses what people do (watching, buying, saving, skipping) as hints of taste. There is plenty of it, but it is noisy: a click can be a mistake, and not clicking may just mean not seen.",
+ "tell": "Record events such as views, plays, finishes, saves and purchases, with a time and what was on screen. Weigh strong actions above weak ones, treat unseen items as unknown rather than disliked, and say what you record and why. Consent and profiling rules differ by country.",
+ "words": "clicks watch time behaviour dwell events history without ratings",
+ "image": "pictures/implicit-feedback.svg",
+ "url": "https://developers.google.com/machine-learning/recommendation/collaborative/basics",
+ "links": [
+  "user-feedback-ai",
+  "implicit-library",
+  "not-interested"
+ ],
+ "pick": "Pick this when people come back and you log what they do.",
+ "next": [
+  {
+   "ask": "Which tool learns from this?",
+   "of": [
+    "implicit-library",
+    "gorse"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What about new people and items?",
+   "of": [
+    "trending-list",
+    "personalization-quiz",
+    "content-based-filter",
+    "exploration-exploitation"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "offline-replay",
+    "ab-test",
+    "interleaved-ranking-test"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "position-bias",
+    "popularity-bias",
+    "filter-bubble"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

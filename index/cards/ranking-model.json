@@ -1,0 +1,36 @@
+{
+ "id": "ranking-model",
+ "topic": "recommendations",
+ "name": "Ranking model",
+ "when": "later",
+ "say": "Put the ones they’ll like most on top",
+ "what": "A second model scores each short-listed item with richer clues and sorts them. Whatever you ask it to predict is what you get: chase clicks alone and you may get clickbait.",
+ "tell": "Score only the candidates, using features of the person, item and moment. Choose the target with care: a click is weak, so also use purchases, finishes, hides and returns. Log the position of everything shown. Compare against a simple popularity order before keeping the model.",
+ "words": "scoring sort order predict likelihood heavy ranker second stage",
+ "image": "pictures/ranking-model.svg",
+ "url": "https://developers.google.com/machine-learning/recommendation/dnn/scoring",
+ "links": [
+  "learning-to-rank",
+  "ndcg",
+  "re-ranking-rules"
+ ],
+ "next": [
+  {
+   "ask": "How will you judge the order?",
+   "of": [
+    "offline-replay",
+    "interleaved-ranking-test",
+    "ab-test"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "position-bias",
+    "popularity-bias"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "matrix-factorisation",
+ "topic": "recommendations",
+ "name": "Matrix factorisation",
+ "when": "either",
+ "say": "Fill in the blanks of who likes what",
+ "what": "Treats people and items as a huge mostly-empty table and learns a few hidden numbers for each, so the blanks can be predicted. It struggles with people or items it has never seen.",
+ "tell": "Weight observed actions by confidence, give empty cells a low weight rather than ignoring them, and fit with alternating least squares or SGD. Tune the number of factors on a time-based test set and keep a fallback for newcomers.",
+ "words": "latent factors svd als netflix prize user item table",
+ "image": "pictures/matrix-factorisation.svg",
+ "url": "https://developers.google.com/machine-learning/recommendation/collaborative/matrix",
+ "seen": "It became widely known through the Netflix Prize.",
+ "pick": "A strong, simple first model for behaviour data.",
+ "links": [
+  "collaborative-filtering",
+  "two-tower-model"
+ ],
+ "ready": [
+  {
+   "name": "implicit",
+   "by": "Ben Frederickson",
+   "url": "https://benfred.github.io/implicit/",
+   "code": "https://github.com/benfred/implicit",
+   "licence": "MIT",
+   "note": "Python. For clicks and purchases."
+  },
+  {
+   "name": "Surprise",
+   "by": "Nicolas Hug",
+   "url": "https://surpriselib.com/",
+   "code": "https://github.com/NicolasHug/Surprise",
+   "licence": "BSD-3-Clause",
+   "note": "Star ratings only. Bug fixes only now."
+  }
+ ],
+ "colour": "#f5a25d"
+}

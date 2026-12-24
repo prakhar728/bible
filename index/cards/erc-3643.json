@@ -1,0 +1,38 @@
+{
+ "id": "erc-3643",
+ "topic": "real-assets",
+ "name": "ERC-3643",
+ "when": "either",
+ "say": "A token only verified people can hold",
+ "what": "An Ethereum standard for regulated tokens. Before a transfer it checks both an identity registry and the issuer’s rules. Issuers can freeze, pause and move tokens. It takes real setup and someone to check identities.",
+ "tell": "Start from the reference T-REX contracts (GPL-3.0, so check that suits you) and do not rewrite them. Decide who issues identity claims, keep personal data off the chain and guard the agent keys with several signers. The standard does not make you compliant; the law where you sell does.",
+ "words": "t-rex permissioned token identity registry compliance security onchainid regulated",
+ "url": "https://eips.ethereum.org/EIPS/eip-3643",
+ "image": "pictures/erc-3643.svg",
+ "aka": [
+  "T-REX"
+ ],
+ "pick": "A full kit for securities, with identity checks built in.",
+ "links": [
+  "erc-1400-link",
+  "erc-20",
+  "security-token"
+ ],
+ "next": [
+  {
+   "ask": "How do you check holders?",
+   "of": [
+    "kyc",
+    "transaction-screening"
+   ]
+  },
+  {
+   "ask": "Who holds the admin keys?",
+   "of": [
+    "multisig",
+    "mpc-wallet"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

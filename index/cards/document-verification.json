@@ -1,0 +1,49 @@
+{
+ "id": "document-verification",
+ "topic": "digital-identity",
+ "name": "Document check",
+ "when": "later",
+ "say": "Is this ID photo real or edited?",
+ "what": "Checking that an identity document is genuine and still valid: its layout, security features, printed codes or chip. A photo of a document can be forged, and a real one can belong to someone else.",
+ "tell": "Use a specialist service or trained staff. Check expiry, data consistency and security features, read the chip when there is one, then match the person to the photo. Send unclear cases to a human, and keep the result rather than the images unless law requires them.",
+ "words": "fake id forged passport scan forgery kyc upload photo of licence fraud authentic",
+ "image": "pictures/document-verification.svg",
+ "url": "https://pages.nist.gov/800-63-4/sp800-63a/proofing/",
+ "links": [
+  "identity-verification",
+  "liveness-check",
+  "ocr"
+ ],
+ "pick": "Pick this when all they have is a physical card or paper.",
+ "try": {
+  "off": "pictures/document-verification-off.svg",
+  "on": "pictures/document-verification-on.svg",
+  "see": "The face was pasted on. Only the closer check catches it."
+ },
+ "next": [
+  {
+   "ask": "Can you read more than the picture?",
+   "of": [
+    "nfc-passport",
+    "passport-mrz"
+   ]
+  },
+  {
+   "ask": "What needs extra care?",
+   "of": [
+    "deepfake-scam",
+    "special-category-data"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What if someone can’t pass?",
+   "of": [
+    "no-document-user",
+    "human-review-ai"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

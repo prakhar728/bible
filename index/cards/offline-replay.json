@@ -1,0 +1,28 @@
+{
+ "id": "offline-replay",
+ "topic": "recommendations",
+ "name": "Offline test",
+ "when": "now",
+ "say": "Check it on old data before going live",
+ "what": "Hide the newest part of your history and see whether the model would have guessed it. Cheap and safe, but it only knows what people did with what the old system showed them.",
+ "tell": "Split by one point in time, not at random: train on everything before, test on everything after, so nothing leaks from the future. Compare with a popularity baseline using the same metric, then confirm winners with a live test.",
+ "words": "holdout historical logs evaluation time split before launch replay",
+ "image": "pictures/offline-replay.svg",
+ "url": "https://arxiv.org/abs/2010.11060",
+ "pick": "Start here: cheap, and no real users are affected.",
+ "links": [
+  "ndcg",
+  "data-leakage",
+  "ab-test"
+ ],
+ "next": [
+  {
+   "ask": "How do you check with real people?",
+   "of": [
+    "ab-test",
+    "interleaved-ranking-test"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "approval-card",
+ "topic": "ai-interface",
+ "name": "Approval card",
+ "when": "now",
+ "say": "Show me exactly what it wants to do first",
+ "what": "A card in the chat that stops and asks before the AI sends, pays or deletes, with the details and two clear buttons. If it asks about every little thing, people click yes without reading.",
+ "tell": "Before an irreversible step, show a card with the action in plain words and the real values (recipient, amount, files). Buttons: the verb (“Send email”) and “Cancel”, plus edit where useful. Check the approval on the server, and afterwards show what was decided.",
+ "words": "approve deny confirm prompt allow once accept reject before action yes no ai asks",
+ "image": "pictures/approval-card.svg",
+ "ready": [
+  {
+   "name": "shadcn Confirmation",
+   "by": "shadcn",
+   "url": "https://ui.shadcn.com/docs/ai-elements/base/confirmation",
+   "code": "https://github.com/shadcn-ui/ui",
+   "licence": "MIT",
+   "note": "React. Approve or deny a tool call"
+  }
+ ],
+ "links": [
+  "human-approval",
+  "confirmation-dialog",
+  "tool-call-display"
+ ],
+ "url": "https://www.shapeof.ai/patterns/verification",
+ "pick": "Pick this when the AI can send, pay or delete.",
+ "colour": "#a793f5"
+}

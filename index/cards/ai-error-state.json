@@ -1,0 +1,34 @@
+{
+ "id": "ai-error-state",
+ "topic": "ai-interface",
+ "name": "AI error message",
+ "when": "now",
+ "say": "When it fails, don’t just eat my message",
+ "what": "What people see when the model is busy, refuses, times out or breaks: what happened, in plain words, and what to do now. Losing the typed message or showing a raw error code is the worst version.",
+ "tell": "Put the error where the reply would be. Keep the person's message, say what happened plainly, and offer Retry. Tell apart busy, over limit, refused and offline, since the next step differs. Offer a way to do the task without AI.",
+ "words": "failed response something went wrong retry overloaded timeout red message generation failed",
+ "image": "pictures/ai-error-state.svg",
+ "try": {
+  "off": "pictures/ai-error-state-off.svg",
+  "on": "pictures/ai-error-state-on.svg",
+  "see": "The same failure. On, your message survives and Retry is there."
+ },
+ "links": [
+  "error-message",
+  "regenerate-answer",
+  "ai-off-switch"
+ ],
+ "url": "https://pair.withgoogle.com/chapter/errors-failing/",
+ "pick": "Needed in every AI feature: models do fail.",
+ "next": [
+  {
+   "ask": "What should happen when it fails?",
+   "of": [
+    "partial-result",
+    "model-fallback"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

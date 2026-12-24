@@ -1,0 +1,36 @@
+{
+ "id": "candidate-generation",
+ "topic": "recommendations",
+ "name": "Candidate generation",
+ "when": "later",
+ "say": "Quickly grab a few hundred maybes",
+ "what": "The fast first step: cut a huge catalogue down to a short list worth scoring properly. Anything it misses can never be shown, so use several sources.",
+ "tell": "Collect candidates from several sources (similar to recent items, liked by similar people, popular or trending, from people they follow), merge them and remove duplicates. Keep this step cheap; leave careful scoring to the next one. Measure how often the thing people picked was in the list.",
+ "words": "retrieval recall shortlist first stage narrow down sources nearest neighbours",
+ "image": "pictures/candidate-generation.svg",
+ "url": "https://developers.google.com/machine-learning/recommendation/overview/types",
+ "links": [
+  "ranking-model",
+  "recommendation-stages"
+ ],
+ "next": [
+  {
+   "ask": "Where do candidates come from?",
+   "of": [
+    "content-based-filter",
+    "collaborative-filtering",
+    "two-tower-model",
+    "trending-list"
+   ]
+  },
+  {
+   "ask": "Use a ready tool?",
+   "of": [
+    "implicit-library",
+    "gorse"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

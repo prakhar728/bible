@@ -1,0 +1,37 @@
+{
+ "id": "postmark",
+ "topic": "email-deep",
+ "name": "Postmark",
+ "when": "either",
+ "say": "I need password emails to arrive fast",
+ "what": "A hosted sending service known for transactional mail. It keeps receipts and broadcasts on separate “message streams”, so one can’t drag down the other. Owned by ActiveCampaign.",
+ "tell": "Send transactional mail on the default transactional stream and newsletters on a broadcast stream, never mixed. Use its suppression list and bounce webhooks. Try code with sandbox mode before sending to real people.",
+ "words": "email api transactional receipts password emails message streams service",
+ "image": "pictures/postmark.svg",
+ "url": "https://postmarkapp.com/developer",
+ "links": [
+  "subdomain-sending",
+  "email-service-provider",
+  "suppression-list"
+ ],
+ "pick": "Pick this when receipts and sign-in mail matter most.",
+ "next": [
+  {
+   "ask": "How will you build the email?",
+   "of": [
+    "react-email",
+    "mjml",
+    "email-template"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "mailpit",
+    "email-testing-inbox"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

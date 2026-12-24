@@ -1,0 +1,39 @@
+{
+ "id": "vst3",
+ "topic": "audio-dev",
+ "name": "VST3",
+ "when": "either",
+ "say": "Make my effect work in music programs",
+ "what": "Steinberg's plug-in format, loaded by many music programs. Since version 3.8 its kit is MIT licensed. Using the VST name or logo has trademark rules.",
+ "tell": "Build the plug-in with a framework rather than by hand, keep every adjustable value as a named parameter the host can automate, save and restore full state, and test in more than one music program.",
+ "words": "vst daw steinberg instrument format cubase reaper",
+ "image": "pictures/vst3.svg",
+ "links": [
+  "plugin-testing",
+  "audio-units",
+  "clap-plugin"
+ ],
+ "url": "https://steinbergmedia.github.io/vst3_dev_portal/pages/index.html",
+ "pick": "The usual first format on Windows, Mac and Linux.",
+ "ready": [
+  {
+   "name": "VST 3 SDK",
+   "by": "Steinberg",
+   "url": "https://steinbergmedia.github.io/vst3_dev_portal/pages/index.html",
+   "code": "https://github.com/steinbergmedia/vst3sdk",
+   "licence": "MIT",
+   "note": "Official kit with validator and examples."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which toolkit will you use?",
+   "of": [
+    "juce",
+    "iplug2",
+    "nih-plug"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

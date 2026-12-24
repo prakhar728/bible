@@ -1,0 +1,34 @@
+{
+ "id": "audio-worklet",
+ "topic": "audio-dev",
+ "name": "AudioWorklet",
+ "when": "either",
+ "say": "Run my own sound code without stutter",
+ "what": "The browser's way to run your sample-by-sample code on a separate audio thread, away from the page. It needs HTTPS, and you have to manage what you send between the two.",
+ "tell": "Put custom processing in an AudioWorkletProcessor, loaded with audioContext.audioWorklet.addModule. Read the block length from the arrays (128 frames today, which may change), allocate nothing inside process(), and send settings through parameters or the message port.",
+ "words": "web audio custom processor dsp browser crackle scriptprocessor replacement",
+ "image": "pictures/audio-worklet.svg",
+ "try": {
+  "off": "pictures/audio-worklet-off.svg",
+  "on": "pictures/audio-worklet-on.svg",
+  "see": "The page gets busy. Off, the sound breaks up. On, it has its own lane and carries on."
+ },
+ "links": [
+  "web-audio-api",
+  "audio-callback",
+  "audio-ring-buffer"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/AudioWorklet",
+ "pick": "Pick this to write your own sample code in a browser.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "denormal",
+    "audio-aliasing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

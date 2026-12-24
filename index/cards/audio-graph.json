@@ -1,0 +1,23 @@
+{
+ "id": "audio-graph",
+ "topic": "audio-dev",
+ "name": "Audio graph",
+ "when": "now",
+ "say": "Put an effect on my sound before it plays",
+ "what": "Sound built as connected boxes: a source feeds a filter, which feeds volume, which feeds the speakers. Changing the order can change the sound.",
+ "tell": "Model the sound as sources, processing nodes and one output, and draw the chain before coding it. Create nodes once where you can, disconnect finished ones, and keep a volume node last (Web Audio works this way).",
+ "words": "signal chain nodes effects chain patching pipeline mixer bus",
+ "image": "pictures/audio-graph.svg",
+ "links": [
+  "web-audio-api",
+  "biquad-filter",
+  "mixing"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Basic_concepts_behind_Web_Audio_API",
+ "try": {
+  "off": "pictures/audio-graph-off.svg",
+  "on": "pictures/audio-graph-on.svg",
+  "see": "Off, the harsh wave goes straight out. On, a filter rounds it and volume shrinks it."
+ },
+ "colour": "#a793f5"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "chain-reorg-handling",
+ "topic": "onchain-data",
+ "name": "Handling reorganisations",
+ "when": "now",
+ "say": "My records show a payment that got undone",
+ "what": "A chain can replace its newest blocks. Anything you saved from them must then be taken back and re-read, or your app keeps showing money that never arrived.",
+ "tell": "Store the block number and hash with every row. Before adding a block, check its parent hash matches the last one you saved; if not, delete back to the shared block and re-read. Act on money only after the block is safe or final.",
+ "words": "undo removed logs orphaned parent hash consistency wrong balance vanished",
+ "image": "pictures/chain-reorg-handling.svg",
+ "url": "https://envio.dev/blog/indexing-and-reorgs",
+ "try": {
+  "off": "pictures/chain-reorg-handling-off.svg",
+  "on": "pictures/chain-reorg-handling-on.svg",
+  "see": "A block is swapped out. Only one side removes its payment too."
+ },
+ "links": [
+  "chain-reorg",
+  "indexer",
+  "finality"
+ ],
+ "next": [
+  {
+   "ask": "When do you trust a block?",
+   "of": [
+    "block-tag",
+    "confirmations"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

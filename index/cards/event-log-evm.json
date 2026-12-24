@@ -1,0 +1,40 @@
+{
+ "id": "event-log-evm",
+ "topic": "onchain-data",
+ "name": "Event log",
+ "when": "now",
+ "say": "Find every time my contract said “paid”",
+ "what": "Each log records the contract that wrote it, up to four searchable “topics” and some data. You can filter by contract and topic, but not by what is in the data part. Contracts can’t read logs back.",
+ "tell": "Emit an event for every change that apps must follow. Mark up to three fields you will filter by as indexed (usually addresses and ids). Read them with a log query or subscription, and identify each log by block hash plus log index.",
+ "words": "logs topics emit receipt indexed filter contract history records",
+ "image": "pictures/event-log-evm.svg",
+ "url": "https://docs.soliditylang.org/en/latest/contracts.html#events",
+ "try": {
+  "off": "pictures/event-log-evm-off.svg",
+  "on": "pictures/event-log-evm-on.svg",
+  "see": "On, each payment leaves a tagged note that the app can pick out."
+ },
+ "links": [
+  "events-logs",
+  "abi-decoding"
+ ],
+ "next": [
+  {
+   "ask": "How will you read them?",
+   "of": [
+    "eth-getlogs",
+    "websocket-subscription-chain",
+    "indexer"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "chain-reorg",
+    "public-rpc-limits"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

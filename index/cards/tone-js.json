@@ -1,0 +1,50 @@
+{
+ "id": "tone-js",
+ "topic": "audio-dev",
+ "name": "Tone.js",
+ "when": "either",
+ "say": "Play notes and beats on a web page",
+ "what": "A JavaScript library for making music in the browser, with synths, effects and timing in bars and beats. It is more than you need for a single beep.",
+ "tell": "Call Tone.start() from a click or key press before any sound. Schedule notes against the Tone transport using the time passed to the callback, not setTimeout, and create synths once and reuse them.",
+ "words": "music library synth web browser notes tonejs",
+ "image": "pictures/tone-js.svg",
+ "links": [
+  "web-audio-api",
+  "adsr-envelope",
+  "audio-scheduling"
+ ],
+ "url": "https://tonejs.github.io/",
+ "pick": "Pick this for music: notes, synths and timing.",
+ "ready": [
+  {
+   "name": "Tone.js",
+   "by": "Tonejs",
+   "url": "https://tonejs.github.io/",
+   "code": "https://github.com/Tonejs/Tone.js",
+   "licence": "MIT",
+   "note": "Web Audio framework for music."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you shape the sound?",
+   "of": [
+    "adsr-envelope",
+    "audio-graph",
+    "biquad-filter",
+    "convolution-reverb"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "autoplay-blocking",
+    "buffer-size-latency",
+    "audio-aliasing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

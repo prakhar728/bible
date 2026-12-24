@@ -1,0 +1,28 @@
+{
+ "id": "fast-fourier",
+ "topic": "audio-dev",
+ "name": "Fourier transform",
+ "when": "either",
+ "say": "Which pitches are hiding in this sound?",
+ "what": "Splits a slice of sound into the strength of each pitch in it. The fast version is the FFT. Longer slices separate pitches better but blur when things happened.",
+ "tell": "Cut the audio into overlapping slices, apply a window such as Hann to each, then run an FFT from a tested library. Don't write your own. In a browser, use AnalyserNode. Start with about 2048 samples and adjust.",
+ "words": "fft frequency analysis spectrum dft bins analyser harmonics transform",
+ "image": "pictures/fast-fourier.svg",
+ "links": [
+  "spectrogram",
+  "pitch-detection",
+  "audio-visualizer"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Fast_Fourier_transform",
+ "ready": [
+  {
+   "name": "FFTW",
+   "by": "Matteo Frigo and Steven Johnson",
+   "url": "https://www.fftw.org/",
+   "code": "https://github.com/FFTW/fftw3",
+   "licence": "GPL-2.0",
+   "note": "Very fast C library. GPL."
+  }
+ ],
+ "colour": "#a793f5"
+}

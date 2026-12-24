@@ -1,0 +1,51 @@
+{
+ "id": "mobile-driving-licence",
+ "topic": "digital-identity",
+ "name": "Mobile driving licence",
+ "when": "later",
+ "say": "Keep my driving licence on my phone",
+ "what": "A licence held in a phone wallet, signed by the authority that issued it, so a reader can check it and ask for only some details. Catch: many places still need the plastic card, and support differs by country and state.",
+ "tell": "Read it with an ISO/IEC 18013-5 reader in person, or a wallet request online. Check the issuer’s signature against its published keys and that the phone holds the matching key. Ask only for the fields you need. Some national apps don’t follow this standard (Iceland’s and Denmark’s differ). Never accept a screenshot. Keep the signing algorithm easy to swap and check current guidance. Rules differ by country.",
+ "words": "mdl mobile id digital licence phone wallet 18013-5 mdoc bar check",
+ "image": "pictures/mobile-driving-licence.svg",
+ "url": "https://en.wikipedia.org/wiki/Mobile_driver%27s_license",
+ "links": [
+  "wallet-login",
+  "selective-disclosure",
+  "post-quantum"
+ ],
+ "aka": [
+  "mDL"
+ ],
+ "seen": "US airport security (TSA) accepts them from some states.",
+ "pick": "Pick this where the authority issues one, as some US states do.",
+ "ready": [
+  {
+   "name": "Multipaz",
+   "by": "OpenWallet Foundation",
+   "url": "https://verifier.multipaz.org/",
+   "code": "https://github.com/openwallet-foundation/multipaz",
+   "licence": "Apache-2.0",
+   "note": "Kotlin. Wallet and reader parts for mdoc."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you ask for it online?",
+   "of": [
+    "digital-credentials-api",
+    "openid4vp"
+   ]
+  },
+  {
+   "ask": "What will you check on arrival?",
+   "of": [
+    "trust-registry",
+    "holder-binding",
+    "credential-revocation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

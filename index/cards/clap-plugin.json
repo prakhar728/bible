@@ -1,0 +1,37 @@
+{
+ "id": "clap-plugin",
+ "topic": "audio-dev",
+ "name": "CLAP plugin",
+ "when": "either",
+ "say": "A free, open format for my plug-in",
+ "what": "CLever Audio Plug-in: an open, MIT-licensed standard between plug-ins and music programs. Not every program loads it yet, so most makers ship it beside other formats.",
+ "tell": "Offer CLAP as an extra format alongside whichever your users' music programs need. Check those programs support it, and run clap-validator on every build.",
+ "words": "clever audio open standard free-audio daw format vst alternative",
+ "image": "pictures/clap-plugin.svg",
+ "links": [
+  "vst3",
+  "plugin-testing"
+ ],
+ "url": "https://cleveraudio.org/",
+ "pick": "Add this when your users' software loads it.",
+ "ready": [
+  {
+   "name": "CLAP",
+   "by": "free-audio",
+   "url": "https://cleveraudio.org/",
+   "code": "https://github.com/free-audio/clap",
+   "licence": "MIT",
+   "note": "The standard itself, as C headers."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which toolkit will you use?",
+   "of": [
+    "iplug2",
+    "nih-plug"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

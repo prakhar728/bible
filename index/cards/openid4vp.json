@@ -1,0 +1,58 @@
+{
+ "id": "openid4vp",
+ "topic": "digital-identity",
+ "name": "OpenID for credentials",
+ "when": "either",
+ "say": "Ask their wallet to show me a credential",
+ "what": "A standard way for a website or app to request proof from a person’s digital wallet and receive it back. Its full name is OpenID for Verifiable Presentations. It carries the request; you still have to decide whom to trust.",
+ "tell": "Use OpenID4VP 1.0 through a maintained library. Request only the claims you need, send a fresh nonce, and check the audience, issuer signature, holder binding, expiry and revocation status on your server. Offer another route for people without a wallet.",
+ "words": "oid4vp openid verifiable presentations wallet request verifier qr login proof claims",
+ "image": "pictures/openid4vp.svg",
+ "url": "https://openid.net/specs/openid-4-verifiable-presentations-1_0.html",
+ "links": [
+  "wallet-login",
+  "digital-credentials-api",
+  "verifiable-credential"
+ ],
+ "aka": [
+  "OpenID4VP",
+  "OID4VP"
+ ],
+ "ready": [
+  {
+   "name": "Credo",
+   "by": "Digital Credential Frameworks",
+   "url": "https://credo.js.org/",
+   "code": "https://github.com/digital-credential-frameworks/credo-ts",
+   "licence": "Apache-2.0",
+   "note": "TypeScript. Has an OpenID4VC module."
+  },
+  {
+   "name": "Multipaz",
+   "by": "OpenWallet Foundation",
+   "url": "https://verifier.multipaz.org/",
+   "code": "https://github.com/openwallet-foundation/multipaz",
+   "licence": "Apache-2.0",
+   "note": "Kotlin. Includes a web verifier."
+  }
+ ],
+ "pick": "Pick this to ask a wallet in a standard, widely used way.",
+ "next": [
+  {
+   "ask": "What will the wallet send?",
+   "of": [
+    "sd-jwt",
+    "mobile-driving-licence"
+   ]
+  },
+  {
+   "ask": "What will you check on arrival?",
+   "of": [
+    "holder-binding",
+    "trust-registry",
+    "credential-revocation"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

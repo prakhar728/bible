@@ -1,0 +1,45 @@
+{
+ "id": "source-chips",
+ "topic": "ai-interface",
+ "name": "Source chips",
+ "when": "now",
+ "say": "Little tags showing where that came from",
+ "what": "Small numbered or named pills beside a claim that open the page or file behind it. They make checking one tap. A chip is no proof: the source may not say what the sentence says.",
+ "tell": "Put a chip right after the sentence it supports, showing the site or file name. Hover or tap previews the title and the quoted passage, and opens the source at that spot. Only show sources actually retrieved, never ones the model typed from memory.",
+ "words": "citation pill numbers reference links source cards perplexity style [1] verify",
+ "image": "pictures/source-chips.svg",
+ "try": {
+  "off": "pictures/source-chips-off.svg",
+  "on": "pictures/source-chips-on.svg",
+  "see": "The same answer. On, each claim carries its source."
+ },
+ "ready": [
+  {
+   "name": "shadcn Inline Citation",
+   "by": "shadcn",
+   "url": "https://ui.shadcn.com/docs/ai-elements/base/inline-citation",
+   "code": "https://github.com/shadcn-ui/ui",
+   "licence": "MIT",
+   "note": "React. A source inside the sentence"
+  }
+ ],
+ "links": [
+  "citations",
+  "rag",
+  "confidence-display"
+ ],
+ "url": "https://www.shapeof.ai/patterns/citations",
+ "pick": "Pick this when answers come from documents or the web.",
+ "next": [
+  {
+   "ask": "What if an answer is still wrong?",
+   "of": [
+    "regenerate-answer",
+    "user-feedback-ai",
+    "confidence-display"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

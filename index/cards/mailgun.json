@@ -1,0 +1,37 @@
+{
+ "id": "mailgun",
+ "topic": "email-deep",
+ "name": "Mailgun",
+ "when": "either",
+ "say": "Send email and catch the replies too",
+ "what": "A sending service from Sinch with an API and SMTP, and “routes” that forward incoming mail or post it to your app. Stored incoming mail is only kept for a while.",
+ "tell": "Verify a sending subdomain, pick the US or EU region on purpose and use its matching API address, and handle webhooks for failures, complaints and unsubscribes. For incoming mail, add its MX records on a domain or subdomain that has no other mailboxes.",
+ "words": "sinch email api routes inbound parse forwarding service",
+ "image": "pictures/mailgun.svg",
+ "url": "https://documentation.mailgun.com/docs/mailgun",
+ "links": [
+  "inbound-email",
+  "email-service-provider",
+  "subdomain-sending"
+ ],
+ "pick": "Pick this to sort incoming mail with rules, as well as send.",
+ "next": [
+  {
+   "ask": "How will you build the email?",
+   "of": [
+    "react-email",
+    "mjml",
+    "email-template"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "mailpit",
+    "email-testing-inbox"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

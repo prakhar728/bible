@@ -1,0 +1,28 @@
+{
+ "id": "web-midi",
+ "topic": "audio-dev",
+ "name": "Web MIDI",
+ "when": "either",
+ "say": "Plug my music keyboard into a website",
+ "what": "The browser API for talking to MIDI gear: keyboards, pads, synths. It needs HTTPS and the visitor's permission, and Safari doesn't support it.",
+ "tell": "Call navigator.requestMIDIAccess() after a button press, handle refusal and unsupported browsers with an on-screen keyboard, and listen for devices being plugged in or removed. Ask for SysEx only if you truly need it.",
+ "words": "keyboard browser controller usb piano webmidi",
+ "image": "pictures/web-midi.svg",
+ "links": [
+  "midi",
+  "midi-message",
+  "web-audio-api"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_MIDI_API",
+ "ready": [
+  {
+   "name": "WEBMIDI.js",
+   "by": "djipco",
+   "url": "https://webmidijs.org/",
+   "code": "https://github.com/djipco/webmidi",
+   "licence": "Apache-2.0",
+   "note": "Friendlier wrapper for browser or Node."
+  }
+ ],
+ "colour": "#a793f5"
+}

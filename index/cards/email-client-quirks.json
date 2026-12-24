@@ -1,0 +1,36 @@
+{
+ "id": "email-client-quirks",
+ "topic": "email-deep",
+ "name": "Email app differences",
+ "when": "now",
+ "say": "Why does my email look broken in Outlook?",
+ "what": "Every mail app shows HTML its own way. Classic Outlook for Windows draws it with Microsoft Word’s engine, so layouts that work in a browser can fall apart.",
+ "tell": "Lay out with tables or an email framework, keep it narrow (start with about 600px), inline key styles, give images width, height and alt text, and don’t rely on scripts, web fonts or new CSS. Look features up on caniemail.com and test in Gmail, Outlook and a phone.",
+ "words": "rendering broken layout outlook gmail apple mail compatibility can i email testing",
+ "image": "pictures/email-client-quirks.svg",
+ "url": "https://www.caniemail.com/",
+ "links": [
+  "email-template",
+  "css-inlining",
+  "email-dark-mode"
+ ],
+ "next": [
+  {
+   "ask": "How will you build it?",
+   "of": [
+    "react-email",
+    "mjml",
+    "email-template"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "gmail-clipping",
+    "email-dark-mode"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

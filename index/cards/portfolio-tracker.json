@@ -1,0 +1,39 @@
+{
+ "id": "portfolio-tracker",
+ "topic": "onchain-data",
+ "name": "Portfolio tracker",
+ "when": "either",
+ "say": "All my coins and their worth in one place",
+ "what": "Gathers balances from your addresses and accounts and prices them. Coins locked in apps, unusual tokens and spam are easy to miss or misprice. It should only ever need public addresses.",
+ "tell": "Ask only for public addresses, never a seed phrase or private key. Fetch native and token balances per chain, add positions in apps separately, hide unknown tokens by default, and show when each price was last updated.",
+ "words": "dashboard holdings balances across wallets defi positions my assets",
+ "image": "pictures/portfolio-tracker.svg",
+ "url": "https://rotki.com/",
+ "ready": [
+  {
+   "name": "rotki",
+   "by": "rotki",
+   "url": "https://rotki.com/",
+   "code": "https://github.com/rotki/rotki",
+   "licence": "AGPL-3.0",
+   "note": "Runs on your computer. AGPL; has paid tier."
+  }
+ ],
+ "links": [
+  "portfolio-view",
+  "price-feed-history",
+  "crypto-tax-export"
+ ],
+ "next": [
+  {
+   "ask": "Where do balances come from?",
+   "of": [
+    "subaccount-indexing",
+    "multicall",
+    "helius"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

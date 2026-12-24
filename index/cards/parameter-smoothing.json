@@ -1,0 +1,23 @@
+{
+ "id": "parameter-smoothing",
+ "topic": "audio-dev",
+ "name": "Parameter smoothing",
+ "when": "now",
+ "say": "Turning the knob makes a crackly zipper noise",
+ "what": "Glides a setting such as volume or cutoff to its new value over a few milliseconds instead of jumping. Too slow and the control feels mushy.",
+ "tell": "Never write a new gain or cutoff straight into the sound. Ramp to it: start with about 10 to 30 ms. Web Audio: setValueAtTime then linearRampToValueAtTime, or setTargetAtTime, whose time constant is about a third of the glide. Fade starts and stops too.",
+ "words": "zipper noise ramp glide volume de-zipper",
+ "image": "pictures/parameter-smoothing.svg",
+ "try": {
+  "off": "pictures/parameter-smoothing-off.svg",
+  "on": "pictures/parameter-smoothing-on.svg",
+  "see": "The volume goes up. Off, the wave jumps and clicks. On, it grows smoothly."
+ },
+ "links": [
+  "denormal",
+  "adsr-envelope",
+  "audio-graph"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/AudioParam/setTargetAtTime",
+ "colour": "#a793f5"
+}

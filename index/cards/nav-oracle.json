@@ -1,0 +1,37 @@
+{
+ "id": "nav-oracle",
+ "topic": "real-assets",
+ "name": "Fund value oracle",
+ "when": "later",
+ "say": "Tell the contract what a share is worth",
+ "what": "Puts a fund’s net asset value, the worth of one share, on chain. It often updates once a day and may rest on a single source such as the fund administrator, so it can be late or wrong.",
+ "tell": "Read the value with its timestamp and refuse to act if it is older than the fund’s normal schedule, including weekends. Reject jumps beyond a set band and pause. Name who supplies the number and what they are liable for, which depends on the country.",
+ "words": "nav net asset value per share price daily feed administrator navlink",
+ "url": "https://docs.chain.link/data-feeds/smartdata",
+ "image": "pictures/nav-oracle.svg",
+ "aka": [
+  "NAV feed"
+ ],
+ "links": [
+  "oracle-chain",
+  "tokenised-fund",
+  "stale-price-feed"
+ ],
+ "try": {
+  "off": "pictures/nav-oracle-off.svg",
+  "on": "pictures/nav-oracle-on.svg",
+  "see": "Off, the contract keeps yesterday’s number. On, the new value arrives."
+ },
+ "pick": "For a fund whose share value is set off chain.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "stale-price-feed",
+    "oracle-manipulation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

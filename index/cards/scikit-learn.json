@@ -1,0 +1,54 @@
+{
+ "id": "scikit-learn",
+ "topic": "ml-tools",
+ "name": "scikit-learn",
+ "when": "now",
+ "say": "The usual Python toolbox for predictions",
+ "what": "A Python library with most classic methods: predicting numbers, sorting into groups, clustering and scoring. All share the same fit and predict commands. It is not built for deep learning.",
+ "tell": "Put preparation steps and the model in one Pipeline, fit it on training data only, and score on held-back data. Save the whole pipeline with the library version; never load a pickle or joblib file you do not trust (skops.io is safer).",
+ "words": "sklearn machine learning library fit predict pipeline classic ml toolkit",
+ "image": "pictures/scikit-learn.svg",
+ "url": "https://scikit-learn.org/stable/",
+ "colour": "#56c7c0",
+ "ready": [
+  {
+   "name": "scikit-learn",
+   "by": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/",
+   "code": "https://github.com/scikit-learn/scikit-learn",
+   "licence": "BSD-3-Clause",
+   "note": "Python. The library itself."
+  }
+ ],
+ "links": [
+  "baseline-model",
+  "data-leakage",
+  "model-serving"
+ ],
+ "pick": "Start here: a Pipeline keeps data preparation the same live.",
+ "next": [
+  {
+   "ask": "Which model first?",
+   "of": [
+    "linear-regression-ml",
+    "logistic-regression",
+    "random-forest",
+    "k-means"
+   ]
+  },
+  {
+   "ask": "How will you test it honestly?",
+   "of": [
+    "train-test-split",
+    "cross-validation-ml"
+   ]
+  },
+  {
+   "ask": "How will you tune it?",
+   "of": [
+    "hyperparameter-search",
+    "optuna"
+   ]
+  }
+ ]
+}

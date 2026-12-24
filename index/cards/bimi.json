@@ -1,0 +1,23 @@
+{
+ "id": "bimi",
+ "topic": "email-deep",
+ "name": "BIMI",
+ "when": "later",
+ "say": "Show our logo next to our emails",
+ "what": "A DNS record that lets some mail apps show your logo beside your messages. It needs strict DMARC first, and Gmail also needs a paid certificate for the logo.",
+ "tell": "First get SPF, DKIM and DMARC aligned, with DMARC at quarantine or reject for 100% of mail. Make the logo a square SVG Tiny PS file, get a mark certificate (VMC or CMC) where the provider needs one, and publish the default._bimi record. Showing it is never guaranteed.",
+ "words": "brand logo inbox verified checkmark vmc cmc sender picture",
+ "image": "pictures/bimi.svg",
+ "url": "https://bimigroup.org/implementation-guide/",
+ "links": [
+  "email-authentication",
+  "dmarc",
+  "email-deliverability"
+ ],
+ "try": {
+  "off": "pictures/bimi-off.svg",
+  "on": "pictures/bimi-on.svg",
+  "see": "The sender’s circle in an inbox. On, it carries the company’s own mark."
+ },
+ "colour": "#74a9f7"
+}

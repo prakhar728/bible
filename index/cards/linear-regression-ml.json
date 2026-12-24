@@ -1,0 +1,38 @@
+{
+ "id": "linear-regression-ml",
+ "topic": "ml-tools",
+ "name": "Linear regression",
+ "when": "either",
+ "say": "Guess a number with a straight-line rule",
+ "what": "Predicts a number by giving each input a weight and adding them up. Quick and easy to read, so it makes a good first model. It misses curves and combined effects unless you add them as inputs.",
+ "tell": "Fit it first as the score to beat. Report the typical error in real units on held-back data and plot the leftovers for curves. If inputs overlap or there are many, use ridge or lasso, and put inputs on one scale first.",
+ "words": "least squares ols ridge lasso linear model weights coefficients predict price",
+ "image": "pictures/linear-regression-ml.svg",
+ "url": "https://developers.google.com/machine-learning/crash-course/linear-regression",
+ "colour": "#56c7c0",
+ "pick": "Pick this first for numbers: fast and easy to explain.",
+ "ready": [
+  {
+   "name": "scikit-learn",
+   "by": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+   "code": "https://github.com/scikit-learn/scikit-learn",
+   "licence": "BSD-3-Clause",
+   "note": "Python. LinearRegression, Ridge, Lasso."
+  }
+ ],
+ "links": [
+  "regression-model",
+  "regression-line",
+  "logistic-regression"
+ ],
+ "next": [
+  {
+   "ask": "How will you test it honestly?",
+   "of": [
+    "train-test-split",
+    "cross-validation-ml"
+   ]
+  }
+ ]
+}

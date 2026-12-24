@@ -1,0 +1,23 @@
+{
+ "id": "one-click-unsubscribe",
+ "topic": "email-deep",
+ "name": "One-click unsubscribe",
+ "when": "now",
+ "say": "Let the inbox show an Unsubscribe button",
+ "what": "Two hidden headers that let a mail app unsubscribe someone with one tap, no web page or login. Gmail and Yahoo expect it from bulk marketing senders.",
+ "tell": "Send List-Unsubscribe with an HTTPS address unique to that person and list, plus List-Unsubscribe-Post: List-Unsubscribe=One-Click, both covered by DKIM. On POST, unsubscribe at once: no login, cookies, redirect or confirm page. A GET, which link scanners may do, must not unsubscribe.",
+ "words": "list-unsubscribe header rfc 8058 gmail button one tap opt out",
+ "image": "pictures/one-click-unsubscribe.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc8058.html",
+ "links": [
+  "unsubscribe-link",
+  "suppression-list",
+  "bulk-sender-rules"
+ ],
+ "try": {
+  "off": "pictures/one-click-unsubscribe-off.svg",
+  "on": "pictures/one-click-unsubscribe-on.svg",
+  "see": "Someone wants out. Off, a login wall pushes them to the spam button."
+ },
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "buffer-size-latency",
+ "topic": "audio-dev",
+ "name": "Audio latency",
+ "when": "either",
+ "say": "I press a key and the sound comes late",
+ "what": "The delay between doing something and hearing it. Big buffers are a common cause, and Bluetooth headsets often add more that your code can't remove.",
+ "tell": "Ask the system for low-latency output, then make the buffer smaller step by step until you hear crackles, and go back up. Show or log the real figure (Web Audio: baseLatency and outputLatency). Test on wired output as well as wireless.",
+ "words": "lag slow response buffer size milliseconds monitoring bluetooth sluggish",
+ "image": "pictures/buffer-size-latency.svg",
+ "links": [
+  "audio-buffer",
+  "audio-callback",
+  "denormal"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Latency_(audio)",
+ "colour": "#a793f5"
+}

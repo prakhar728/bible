@@ -1,0 +1,18 @@
+{
+ "id": "token-balance-history",
+ "topic": "onchain-data",
+ "name": "Balance history",
+ "when": "later",
+ "say": "Chart how this wallet grew over time",
+ "what": "What an address held at each past moment. Chains store it only block by block, so you either ask an archive node about old blocks or add up every transfer. Tokens that change balances by themselves break the adding.",
+ "tell": "For a few points, read balances at chosen block numbers from an archive-capable node. For a chart, index all transfers and keep running totals; the chain’s own coin logs none, so add traces and fees. Check the total against the live balance.",
+ "words": "past balance over time graph wallet historical holdings worth chart",
+ "image": "pictures/token-balance-history.svg",
+ "url": "https://docs.etherscan.io/api-reference/endpoint/balancehistory",
+ "links": [
+  "archive-node",
+  "price-feed-history",
+  "bigint-units"
+ ],
+ "colour": "#56c7c0"
+}

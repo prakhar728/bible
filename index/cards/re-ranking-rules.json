@@ -1,0 +1,34 @@
+{
+ "id": "re-ranking-rules",
+ "topic": "recommendations",
+ "name": "Re-ranking rules",
+ "when": "now",
+ "say": "But never show things that are sold out",
+ "what": "Plain rules applied after scoring: drop what is sold out, seen or disliked, limit repeats, lift fresh things. They are easy to explain, but piles of them can fight each other.",
+ "tell": "After ranking, filter out unavailable, already bought, blocked and “not interested” items, cap how many in a row come from one seller or creator, then fill the gaps. Keep rules in one readable list and count how often each one fires.",
+ "words": "filter business rules boost bury hide seen items post processing final pass",
+ "image": "pictures/re-ranking-rules.svg",
+ "url": "https://developers.google.com/machine-learning/recommendation/dnn/re-ranking",
+ "links": [
+  "ranking-model",
+  "recommendation-stages"
+ ],
+ "try": {
+  "off": "pictures/re-ranking-rules-off.svg",
+  "on": "pictures/re-ranking-rules-on.svg",
+  "see": "The second item is sold out. On, it leaves and the rest move up."
+ },
+ "pick": "Pick this for hard limits, such as sold out or already seen.",
+ "next": [
+  {
+   "ask": "What should the rules look after?",
+   "of": [
+    "diversity-feed",
+    "not-interested",
+    "feed-wellbeing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

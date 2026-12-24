@@ -1,0 +1,44 @@
+{
+ "id": "model-monitoring",
+ "topic": "ml-tools",
+ "name": "Model monitoring",
+ "when": "later",
+ "say": "Tell me if the model starts going wrong",
+ "what": "Watches a live model: the inputs it gets, what it answers and, once the truth arrives, how often it was right. Truth can arrive weeks late, and too many alerts get ignored.",
+ "tell": "Log inputs, answers and model version. Alert on broken or shifted inputs straight away, score against real outcomes when they arrive, track model age, and give every alert an owner and a next step.",
+ "words": "ml monitoring data drift alerts production accuracy tracking live evidently",
+ "image": "pictures/model-monitoring.svg",
+ "url": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/monitoring",
+ "colour": "#56c7c0",
+ "ready": [
+  {
+   "name": "Evidently",
+   "by": "Evidently AI",
+   "url": "https://docs.evidentlyai.com",
+   "code": "https://github.com/evidentlyai/evidently",
+   "licence": "Apache-2.0",
+   "note": "Python. Sends usage data; can opt out."
+  }
+ ],
+ "links": [
+  "model-drift",
+  "training-serving-skew",
+  "model-serving"
+ ],
+ "try": {
+  "off": "pictures/model-monitoring-off.svg",
+  "on": "pictures/model-monitoring-on.svg",
+  "see": "Same slide in accuracy. On, an alarm rings when it crosses the line."
+ },
+ "pick": "Add this to notice trouble after release.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "model-drift",
+    "training-serving-skew"
+   ],
+   "maybe": true
+  }
+ ]
+}

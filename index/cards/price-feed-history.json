@@ -1,0 +1,18 @@
+{
+ "id": "price-feed-history",
+ "topic": "onchain-data",
+ "name": "Historical price",
+ "when": "later",
+ "say": "What was it worth on the day I bought it?",
+ "what": "The price of an asset at a past moment, from a market data service or an on-chain oracle’s old rounds. Sources disagree, thin tokens have poor prices, and “the price that day” depends on the time you choose.",
+ "tell": "Choose one source and time rule (such as 00:00 UTC), store the price with its source when first used, and never silently fill gaps. Check how far back your data plan reaches. For on-chain proof read old oracle rounds (Chainlink getRoundData) and handle gaps between them.",
+ "words": "old price past date value at time candles history rate lookup coingecko",
+ "image": "pictures/price-feed-history.svg",
+ "url": "https://docs.coingecko.com/reference/coins-id-history",
+ "links": [
+  "price-feed",
+  "twap-oracle",
+  "crypto-tax-export"
+ ],
+ "colour": "#56c7c0"
+}

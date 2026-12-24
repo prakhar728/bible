@@ -1,0 +1,29 @@
+{
+ "id": "content-based-filter",
+ "topic": "recommendations",
+ "name": "Content-based filter",
+ "when": "either",
+ "say": "More things like the ones I liked",
+ "what": "Suggests items whose own features (genre, ingredients, words) match what this person liked. It needs no other users, but rarely surprises and is only as good as the item details.",
+ "tell": "Describe each item with features (tags, category, price band, or a text embedding). Build each person's profile from the items they liked or bought, score unseen items by similarity, and show which shared feature caused each suggestion.",
+ "words": "same genre because you liked attributes tags features taste profile more like this",
+ "image": "pictures/content-based-filter.svg",
+ "url": "https://developers.google.com/machine-learning/recommendation/content-based/basics",
+ "pick": "Pick this with few users but well-described items.",
+ "links": [
+  "collaborative-filtering",
+  "similar-items",
+  "embeddings"
+ ],
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "offline-replay",
+    "ab-test",
+    "interleaved-ranking-test"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

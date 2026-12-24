@@ -1,0 +1,28 @@
+{
+ "id": "email-queue",
+ "topic": "email-deep",
+ "name": "Email queue",
+ "when": "now",
+ "say": "Don’t make the page wait while it sends",
+ "what": "The app writes “send this” to a list and a background worker does the sending, at a steady pace and with retries. Without care, a retry can send the same email twice.",
+ "tell": "On the event, save a job with its own unique key and return at once. A worker sends within your service’s rate limit, retries temporary errors with growing gaps, never retries permanent ones, and sets aside repeat failures for a person. Check the key before sending.",
+ "words": "send later rate limit retry slow signup async worker",
+ "image": "pictures/email-queue.svg",
+ "url": "https://laravel.com/docs/mail#queueing-mail",
+ "links": [
+  "job-queue",
+  "postgres-queue",
+  "idem"
+ ],
+ "next": [
+  {
+   "ask": "What if a send fails?",
+   "of": [
+    "retry-with-backoff",
+    "dead-letter-queue"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

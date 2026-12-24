@@ -1,0 +1,29 @@
+{
+ "id": "k-means",
+ "topic": "ml-tools",
+ "name": "k-means",
+ "when": "either",
+ "say": "Split my customers into 5 groups",
+ "what": "You choose a number, k. It places k centre points, gives each item to the nearest, moves the centres to the middle of their items and repeats. It favours round, similar-sized groups.",
+ "tell": "Scale the inputs first, try several values of k and run several starting points. Read real members of each group before naming it. For long, uneven or noisy shapes, use another method such as HDBSCAN.",
+ "words": "kmeans centroids customer segments unsupervised elbow group into k",
+ "image": "pictures/k-means.svg",
+ "url": "https://scikit-learn.org/stable/modules/clustering.html#k-means",
+ "colour": "#56c7c0",
+ "pick": "Pick this when you can guess how many groups there are.",
+ "ready": [
+  {
+   "name": "scikit-learn",
+   "by": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/clustering.html#k-means",
+   "code": "https://github.com/scikit-learn/scikit-learn",
+   "licence": "BSD-3-Clause",
+   "note": "Python. KMeans and MiniBatchKMeans."
+  }
+ ],
+ "links": [
+  "clustering",
+  "anomaly-detection",
+  "embeddings"
+ ]
+}

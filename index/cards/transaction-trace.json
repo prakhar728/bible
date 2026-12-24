@@ -1,0 +1,28 @@
+{
+ "id": "transaction-trace",
+ "topic": "onchain-data",
+ "name": "Transaction trace",
+ "when": "later",
+ "say": "Show every step inside this transaction",
+ "what": "A replay of one transaction showing each call one contract made to another, with inputs, value moved and where it failed. It finds transfers that leave no log. Nodes need extra settings, and often old state.",
+ "tell": "Request a trace with a call tracer (debug_traceTransaction, or your provider’s trace API), or replay it locally with Foundry’s cast run. Use it to debug failures and catch internal value transfers that logs and the transaction list miss.",
+ "words": "internal transactions calls debug tracer replay why did it fail opcodes",
+ "image": "pictures/transaction-trace.svg",
+ "url": "https://geth.ethereum.org/docs/developers/evm-tracing",
+ "ready": [
+  {
+   "name": "Foundry",
+   "by": "Foundry team",
+   "url": "https://getfoundry.sh/reference/cast/run",
+   "code": "https://github.com/foundry-rs/foundry",
+   "licence": "Apache-2.0",
+   "note": "cast run replays a mined transaction."
+  }
+ ],
+ "links": [
+  "blockscout",
+  "error-decoding",
+  "archive-node"
+ ],
+ "colour": "#56c7c0"
+}

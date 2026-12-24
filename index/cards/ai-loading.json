@@ -1,0 +1,24 @@
+{
+ "id": "ai-loading",
+ "topic": "ai-interface",
+ "name": "Waiting for AI",
+ "when": "now",
+ "say": "Show it’s working, not frozen",
+ "what": "What the screen shows between sending and the first words: a shimmer or a short line saying what is happening. A silent gap looks broken. A fake percentage is worse than none.",
+ "tell": "React at once when someone sends. Past about 1 second show a small animated line that names the real step (“Reading 3 files”). Past about 10 seconds add progress and a way to stop. Replace it with the reply without the layout jumping.",
+ "words": "loading indicator thinking dots generating processing wait feedback frozen blank",
+ "image": "pictures/ai-loading.svg",
+ "try": {
+  "off": "pictures/ai-loading-off.svg",
+  "on": "pictures/ai-loading-on.svg",
+  "see": "The same wait. On, a line says what it is doing."
+ },
+ "pick": "Pick this for the gap before the first words appear.",
+ "links": [
+  "spinner",
+  "skel",
+  "stop-generating"
+ ],
+ "url": "https://www.nngroup.com/articles/response-times-3-important-limits/",
+ "colour": "#a793f5"
+}

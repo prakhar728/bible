@@ -1,0 +1,54 @@
+{
+ "id": "xgboost",
+ "topic": "ml-tools",
+ "name": "XGBoost",
+ "when": "either",
+ "say": "A strong predictor for spreadsheet data",
+ "what": "A popular gradient boosting library: it adds small decision trees one by one, each fixing earlier mistakes. Usually very good on rows and columns. Untuned or unchecked, it can memorise flukes.",
+ "tell": "Start with a learning rate of about 0.1 and early stopping on a validation set. For text categories, use pandas category columns with enable_categorical=True. Save with save_model (JSON or UBJSON), not pickle.",
+ "words": "boosted trees gbm kaggle tabular library extreme",
+ "image": "pictures/xgboost.svg",
+ "url": "https://xgboost.readthedocs.io/en/stable/",
+ "colour": "#56c7c0",
+ "pick": "Pick this for the best-known boosting library, in many languages.",
+ "ready": [
+  {
+   "name": "XGBoost",
+   "by": "DMLC",
+   "url": "https://xgboost.readthedocs.io/en/stable/",
+   "code": "https://github.com/dmlc/xgboost",
+   "licence": "Apache-2.0",
+   "note": "Python, R, Java and more."
+  }
+ ],
+ "links": [
+  "shap",
+  "lightgbm",
+  "catboost"
+ ],
+ "next": [
+  {
+   "ask": "How will you test it honestly?",
+   "of": [
+    "train-test-split",
+    "cross-validation-ml"
+   ]
+  },
+  {
+   "ask": "How will you tune it?",
+   "of": [
+    "optuna",
+    "hyperparameter-search"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "overfitting",
+    "data-leakage",
+    "training-serving-skew"
+   ],
+   "maybe": true
+  }
+ ]
+}

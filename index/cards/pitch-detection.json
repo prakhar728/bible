@@ -1,0 +1,28 @@
+{
+ "id": "pitch-detection",
+ "topic": "audio-dev",
+ "name": "Pitch detection",
+ "when": "either",
+ "say": "Tell me what note I am singing",
+ "what": "Estimates the main frequency of a sound and so names the note. It works best on one voice or instrument; noise, chords and octave jumps fool it.",
+ "tell": "Use a tested method such as YIN or MPM on short overlapping slices, ignore frames that are silent or uncertain, and smooth the result over time. For chords or whole songs you need note transcription, which is a different tool.",
+ "words": "find note frequency fundamental f0 singing hum to yin",
+ "image": "pictures/pitch-detection.svg",
+ "links": [
+  "tuner",
+  "fast-fourier",
+  "librosa"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Pitch_detection_algorithm",
+ "ready": [
+  {
+   "name": "aubio",
+   "by": "Paul Brossier",
+   "url": "https://aubio.org/",
+   "code": "https://github.com/aubio/aubio",
+   "licence": "GPL-3.0",
+   "note": "C and Python. Old release (2019). GPL."
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "audio-ring-buffer",
+ "topic": "audio-dev",
+ "name": "Lock-free ring buffer",
+ "when": "either",
+ "say": "Pass data to the sound thread safely",
+ "what": "A fixed loop of slots where one side writes and the other reads, without either waiting. If it runs empty or full, you must decide what happens.",
+ "tell": "Use a tested single-producer single-consumer queue between the audio callback and everything else. Size it in advance, never block: on empty play silence, on full drop or report. In browsers this needs SharedArrayBuffer and its security headers.",
+ "words": "circular buffer fifo spsc producer consumer wait free",
+ "image": "pictures/audio-ring-buffer.svg",
+ "links": [
+  "audio-callback",
+  "audio-worklet",
+  "denormal"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Circular_buffer",
+ "colour": "#a793f5"
+}

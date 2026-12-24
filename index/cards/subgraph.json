@@ -1,0 +1,37 @@
+{
+ "id": "subgraph",
+ "topic": "onchain-data",
+ "name": "Subgraph",
+ "when": "either",
+ "say": "Describe what to save, get back an API",
+ "what": "A small project that says which contracts and events to watch and how to turn them into records, which you then query with GraphQL. A mistake in the handlers can stop it, and a fix usually means indexing again.",
+ "tell": "Write a manifest (contracts, start block, events), a GraphQL schema and handlers in AssemblyScript. Set the start block to the deploy block, make handlers cope with missing values, test locally on Graph Node, then deploy to a host.",
+ "words": "events api manifest graph node contract history query handlers",
+ "image": "pictures/subgraph.svg",
+ "url": "https://thegraph.com/docs/en/subgraphs/overview/",
+ "ready": [
+  {
+   "name": "Graph Node",
+   "by": "The Graph",
+   "url": "https://thegraph.com/docs/en/subgraphs/overview/",
+   "code": "https://github.com/graphprotocol/graph-node",
+   "licence": "Apache-2.0",
+   "note": "Runs subgraphs on your own server."
+  }
+ ],
+ "links": [
+  "indexer",
+  "event-log-evm",
+  "indexer-lag"
+ ],
+ "next": [
+  {
+   "ask": "Who will run it?",
+   "of": [
+    "the-graph",
+    "goldsky"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

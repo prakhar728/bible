@@ -1,0 +1,34 @@
+{
+ "id": "erc-1400-link",
+ "topic": "real-assets",
+ "name": "Transfer restriction",
+ "when": "now",
+ "say": "Stop tokens going to the wrong people",
+ "what": "A rule inside the token that checks a transfer before it happens: is the receiver approved, is the holding period over, is the limit reached? It can also trap tokens if the rules or the list are wrong.",
+ "tell": "Check the rule in the token itself, not only in your app, on every path that moves it. Give a clear reason when a transfer is refused and test pools and contracts as holders. ERC-1400 was never finalised: look at ERC-3643 or ERC-7943. Which limits apply differs by country.",
+ "words": "erc-1400 erc-7943 lock-up permissioned blocked send compliance check rwa",
+ "url": "https://eips.ethereum.org/EIPS/eip-7943",
+ "image": "pictures/erc-1400-link.svg",
+ "links": [
+  "whitelist-investor",
+  "erc-3643",
+  "transfer-hook"
+ ],
+ "try": {
+  "off": "pictures/erc-1400-link-off.svg",
+  "on": "pictures/erc-1400-link-on.svg",
+  "see": "Off, the token reaches a stranger. On, the token’s own rule sends it back."
+ },
+ "pick": "When only some wallets may receive the token.",
+ "next": [
+  {
+   "ask": "How do you build it?",
+   "of": [
+    "erc-3643",
+    "transfer-hook",
+    "trustline-asset"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

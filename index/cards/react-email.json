@@ -1,0 +1,49 @@
+{
+ "id": "react-email",
+ "topic": "email-deep",
+ "name": "React Email",
+ "when": "either",
+ "say": "Build my emails like my web pages",
+ "what": "Ready-made React components for writing emails, turned into the old-fashioned HTML that mail apps understand, with a live preview. You still need something to send them.",
+ "tell": "Write each email as a React component with sample props, render it to HTML and a plain-text copy, and hand both to your sending service. Add a Preview line, use absolute image addresses, and check the result in real Gmail and Outlook.",
+ "words": "jsx components templates html email tailwind preview",
+ "image": "pictures/react-email.svg",
+ "url": "https://react.email/docs/introduction",
+ "links": [
+  "plain-text-version",
+  "email-client-quirks",
+  "preheader-text"
+ ],
+ "pick": "Pick this if your app is already React or TypeScript.",
+ "ready": [
+  {
+   "name": "React Email",
+   "by": "Resend",
+   "url": "https://react.email/",
+   "code": "https://github.com/resend/react-email",
+   "licence": "MIT",
+   "note": "React components and a preview server."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What will send it?",
+   "of": [
+    "resend",
+    "postmark",
+    "amazon-ses",
+    "mailgun",
+    "sendgrid"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "mailpit",
+    "email-testing-inbox"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

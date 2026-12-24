@@ -1,0 +1,29 @@
+{
+ "id": "feature-store",
+ "topic": "ml-tools",
+ "name": "Feature store",
+ "when": "later",
+ "say": "One shared place for the model’s inputs",
+ "what": "Keeps computed inputs, such as “orders in 30 days”, so training and the live app read the same values, as they stood at the right moment. It is extra plumbing: most small projects don’t need it yet.",
+ "tell": "Add one only when several models reuse inputs or live answers need fresh ones. Define each feature once, join training rows by timestamp so no later values slip in, and check that online and offline values match.",
+ "words": "feature platform online offline store point in time feast shared features serving",
+ "image": "pictures/feature-store.svg",
+ "url": "https://docs.feast.dev/",
+ "colour": "#56c7c0",
+ "ready": [
+  {
+   "name": "Feast",
+   "by": "Feast community",
+   "url": "https://docs.feast.dev/",
+   "code": "https://github.com/feast-dev/feast",
+   "licence": "Apache-2.0",
+   "note": "Python. Use 0.67+: older had serious flaws."
+  }
+ ],
+ "links": [
+  "feature-engineering",
+  "training-serving-skew",
+  "data-pipeline"
+ ],
+ "pick": "Pick this when live answers need the same fresh inputs."
+}

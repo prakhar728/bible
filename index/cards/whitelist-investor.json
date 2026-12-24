@@ -1,0 +1,34 @@
+{
+ "id": "whitelist-investor",
+ "topic": "real-assets",
+ "name": "Investor allowlist",
+ "when": "now",
+ "say": "Only approved buyers may hold it",
+ "what": "A list of wallets that passed your checks. The token refuses anyone else. Someone must keep it current: people move wallets, documents expire and sanctions lists change.",
+ "tell": "Store only the wallet, a yes or no and an expiry on chain; keep identity papers off it. Recheck on a schedule, give a way to remove and restore, and guard the list’s admin key. Who may be approved differs by country.",
+ "words": "whitelist approved wallets registry gate verified holders permissioned list",
+ "url": "https://eips.ethereum.org/EIPS/eip-3643",
+ "image": "pictures/whitelist-investor.svg",
+ "links": [
+  "erc-1400-link",
+  "kyc",
+  "transaction-screening"
+ ],
+ "try": {
+  "off": "pictures/whitelist-investor-off.svg",
+  "on": "pictures/whitelist-investor-on.svg",
+  "see": "Off, any wallet walks in. On, only the one on the list does."
+ },
+ "pick": "When you decide yourself who is approved.",
+ "next": [
+  {
+   "ask": "How does the token enforce it?",
+   "of": [
+    "erc-3643",
+    "transfer-hook",
+    "trustline-asset"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

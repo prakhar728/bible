@@ -1,0 +1,43 @@
+{
+ "id": "abi-decoding",
+ "topic": "onchain-data",
+ "name": "ABI decoding",
+ "when": "now",
+ "say": "Turn this hex gibberish into words",
+ "what": "Uses a contract’s list of functions and events to turn raw call data and logs back into names and values. Without the right list you get bytes, and a wrong one can give believable nonsense.",
+ "tell": "Get the ABI from your build or from verified source, per contract and chain; for a proxy use the ABI of the contract behind it. Decode with your library (viem: decodeEventLog, decodeFunctionData) and show unknown items as raw, never guessed.",
+ "words": "decode call data hex bytes readable parse logs selector unreadable input",
+ "image": "pictures/abi-decoding.svg",
+ "url": "https://viem.sh/docs/contract/decodeEventLog",
+ "try": {
+  "off": "pictures/abi-decoding-off.svg",
+  "on": "pictures/abi-decoding-on.svg",
+  "see": "The same transaction: a wall of hex, or who sent what to whom."
+ },
+ "ready": [
+  {
+   "name": "viem",
+   "by": "wevm",
+   "url": "https://viem.sh/docs/contract/decodeEventLog",
+   "code": "https://github.com/wevm/viem",
+   "licence": "MIT",
+   "note": "TypeScript. Typed decoding from an ABI."
+  }
+ ],
+ "links": [
+  "abi",
+  "calldata",
+  "event-log-evm"
+ ],
+ "next": [
+  {
+   "ask": "No ABI to hand?",
+   "of": [
+    "source-verification",
+    "signature-lookup"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "partial-result",
+ "topic": "ai-interface",
+ "name": "Partial result",
+ "when": "later",
+ "say": "It got cut off, keep what there is",
+ "what": "When a reply ends early (length limit, dropped connection, a stopped task) the screen keeps what arrived, says it is unfinished and offers to carry on. A cut-off answer that looks complete can mislead.",
+ "tell": "Check why the reply ended. If it was cut off, keep the text, label it “Stopped early” with the reason in plain words, and offer Continue or Retry. Don't run half-written code or actions. For batch work, list what is done and what is left.",
+ "words": "truncated response cut off incomplete continue generating max tokens half finished resume",
+ "image": "pictures/partial-result.svg",
+ "try": {
+  "off": "pictures/partial-result-off.svg",
+  "on": "pictures/partial-result-on.svg",
+  "see": "The same cut-off reply. On, it says so and offers to go on."
+ },
+ "links": [
+  "ai-error-state",
+  "stop-generating",
+  "max-output-tokens"
+ ],
+ "url": "https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons",
+ "pick": "Pick this when replies are long and can be cut off.",
+ "colour": "#a793f5"
+}

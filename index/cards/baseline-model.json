@@ -1,0 +1,27 @@
+{
+ "id": "baseline-model",
+ "topic": "ml-tools",
+ "name": "Baseline model",
+ "when": "now",
+ "say": "Is it better than just guessing?",
+ "what": "The simplest thing that could work: always the most common answer, the average, or “same as last week”. It sets the score to beat. A fancy model that can’t beat it isn’t worth running.",
+ "tell": "Before any model, score a simple rule on the same test data with the same measure. Classification: always the most common class. Forecasting: last value, or same time last season. Keep it in every comparison.",
+ "words": "naive forecast dummy classifier score to beat heuristic simple rule first",
+ "image": "pictures/baseline-model.svg",
+ "url": "https://scikit-learn.org/stable/modules/model_evaluation.html#dummy-estimators",
+ "colour": "#56c7c0",
+ "ready": [
+  {
+   "name": "scikit-learn",
+   "by": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/model_evaluation.html#dummy-estimators",
+   "code": "https://github.com/scikit-learn/scikit-learn",
+   "licence": "BSD-3-Clause",
+   "note": "Python. DummyClassifier, DummyRegressor."
+  }
+ ],
+ "links": [
+  "train-test-split",
+  "statsforecast"
+ ]
+}

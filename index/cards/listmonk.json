@@ -1,0 +1,41 @@
+{
+ "id": "listmonk",
+ "topic": "email-deep",
+ "name": "Listmonk",
+ "when": "either",
+ "say": "Run my own newsletter list",
+ "what": "A free newsletter and mailing list manager you host yourself. It manages people and campaigns, but it doesn’t deliver mail: you plug in a sending server. It is AGPL licensed.",
+ "tell": "Run listmonk with its Postgres database behind HTTPS, connect an SMTP sending service, set up bounce processing and double opt-in lists, and back up the database. Keep it updated: it holds your subscribers’ addresses.",
+ "words": "self-hosted newsletter manager mailing list open source mailchimp alternative",
+ "image": "pictures/listmonk.svg",
+ "url": "https://listmonk.app/docs/",
+ "links": [
+  "marketing-email",
+  "double-opt-in",
+  "bounce-handling"
+ ],
+ "pick": "Pick this to own your list and pay only for sending.",
+ "ready": [
+  {
+   "name": "listmonk",
+   "by": "Kailash Nadh",
+   "url": "https://listmonk.app/",
+   "code": "https://github.com/knadh/listmonk",
+   "licence": "AGPL-3.0",
+   "note": "Self-hosted lists and campaigns. AGPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What will deliver its mail?",
+   "of": [
+    "amazon-ses",
+    "postmark",
+    "mailgun",
+    "resend",
+    "sendgrid"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

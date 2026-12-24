@@ -1,0 +1,28 @@
+{
+ "id": "shap",
+ "topic": "ml-tools",
+ "name": "SHAP",
+ "when": "later",
+ "say": "Show what pushed this one prediction",
+ "what": "Splits one prediction into the push each input gave it, up or down from the average. It explains the model, not the world: a big push does not mean changing that thing changes the outcome.",
+ "tell": "Explain single cases with a waterfall plot and the model overall with a summary of many. Use TreeExplainer for tree models. Read correlated inputs with care, and never present the values as causes.",
+ "words": "shapley values feature importance waterfall why this prediction explain model",
+ "image": "pictures/shap.svg",
+ "url": "https://shap.readthedocs.io/en/latest/",
+ "colour": "#56c7c0",
+ "ready": [
+  {
+   "name": "SHAP",
+   "by": "SHAP community",
+   "url": "https://shap.readthedocs.io/en/latest/",
+   "code": "https://github.com/shap/shap",
+   "licence": "MIT",
+   "note": "Python. Works with most models."
+  }
+ ],
+ "links": [
+  "explainability",
+  "xgboost",
+  "causal-inference"
+ ]
+}

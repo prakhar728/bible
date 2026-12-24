@@ -1,0 +1,37 @@
+{
+ "id": "resend",
+ "topic": "email-deep",
+ "name": "Resend",
+ "when": "either",
+ "say": "An easy way for my app to send email",
+ "what": "A hosted service that sends your app’s email from a few lines of code, from the team behind React Email. The free plan has a daily limit, and your bounce and spam rates must stay low.",
+ "tell": "Verify a sending subdomain, keep the API key on the server, and send with an Idempotency-Key so a retry can’t send twice (Resend remembers it for 24 hours). Handle bounce and complaint webhooks. Test with the delivered@resend.dev style addresses, not made-up ones.",
+ "words": "email api developer send from code transactional broadcasts service",
+ "image": "pictures/resend.svg",
+ "url": "https://resend.com/docs/introduction",
+ "links": [
+  "react-email",
+  "email-service-provider",
+  "suppression-list"
+ ],
+ "pick": "Pick this for a new JavaScript app or if you like React Email.",
+ "next": [
+  {
+   "ask": "How will you build the email?",
+   "of": [
+    "react-email",
+    "mjml",
+    "email-template"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "mailpit",
+    "email-testing-inbox"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

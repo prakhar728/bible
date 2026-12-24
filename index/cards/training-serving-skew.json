@@ -1,0 +1,28 @@
+{
+ "id": "training-serving-skew",
+ "topic": "ml-tools",
+ "name": "Training-serving skew",
+ "when": "later",
+ "say": "Great in testing, wrong in the live app",
+ "what": "The live app feeds the model different inputs from those it learned from: other units, other code, missing or late values. Nothing crashes, but the guesses quietly get worse.",
+ "tell": "Use one piece of code to prepare inputs for training and live use. Log the inputs the model actually receives, compare them with the training data, and alert on new columns, types, ranges or missing values.",
+ "words": "works offline fails in production mismatch different preprocessing live data bug skew",
+ "image": "pictures/training-serving-skew.svg",
+ "url": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/monitoring",
+ "colour": "#56c7c0",
+ "links": [
+  "data-leakage",
+  "model-drift"
+ ],
+ "next": [
+  {
+   "ask": "How do you prevent or catch it?",
+   "of": [
+    "scikit-learn",
+    "feature-store",
+    "model-monitoring"
+   ],
+   "maybe": true
+  }
+ ]
+}

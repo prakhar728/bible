@@ -1,0 +1,44 @@
+{
+ "id": "logistic-regression",
+ "topic": "ml-tools",
+ "name": "Logistic regression",
+ "when": "either",
+ "say": "Give me the odds of a yes",
+ "what": "A simple model that turns weighted inputs into a chance between 0 and 1, such as “will buy”. Despite the name it is used to sort, not to predict amounts. It draws only simple boundaries.",
+ "tell": "Use it as the first model for yes or no questions. Put inputs on one scale, keep the default regularisation, and choose the cut-off from the cost of each kind of mistake, not a fixed 0.5.",
+ "words": "logit probability yes no classifier sigmoid odds binary propensity score",
+ "image": "pictures/logistic-regression.svg",
+ "url": "https://developers.google.com/machine-learning/crash-course/logistic-regression",
+ "colour": "#56c7c0",
+ "pick": "Pick this first for yes or no: simple and explainable.",
+ "ready": [
+  {
+   "name": "scikit-learn",
+   "by": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression",
+   "code": "https://github.com/scikit-learn/scikit-learn",
+   "licence": "BSD-3-Clause",
+   "note": "Python. LogisticRegression."
+  }
+ ],
+ "links": [
+  "classification",
+  "linear-regression-ml"
+ ],
+ "next": [
+  {
+   "ask": "What will you do with its score?",
+   "of": [
+    "decision-threshold",
+    "calibration"
+   ]
+  },
+  {
+   "ask": "How will you test it honestly?",
+   "of": [
+    "train-test-split",
+    "cross-validation-ml"
+   ]
+  }
+ ]
+}

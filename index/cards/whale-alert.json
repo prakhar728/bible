@@ -1,0 +1,28 @@
+{
+ "id": "whale-alert",
+ "topic": "onchain-data",
+ "name": "Large transfer alert",
+ "when": "later",
+ "say": "Ping me when someone moves a huge amount",
+ "what": "A watcher that messages you when a transfer of a chosen coin passes a size you set. Big moves are often an exchange shuffling its own wallets, so it is not a buy or sell signal.",
+ "tell": "Watch transfer events for chosen tokens, compare amounts using the token’s decimals, and notify above a threshold. Label known exchange wallets, include the transaction link, group bursts and never present it as trading advice.",
+ "words": "whale watching big movement notification threshold monitor treasury drain warning",
+ "image": "pictures/whale-alert.svg",
+ "url": "https://docs.openzeppelin.com/monitor",
+ "links": [
+  "wallet-label",
+  "chat-alert",
+  "rate"
+ ],
+ "next": [
+  {
+   "ask": "How will you hear of it?",
+   "of": [
+    "address-webhook",
+    "websocket-subscription-chain",
+    "indexer"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

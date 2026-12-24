@@ -1,0 +1,33 @@
+{
+ "id": "nfc-passport",
+ "topic": "digital-identity",
+ "name": "Passport chip",
+ "when": "later",
+ "say": "Tap their passport with my phone",
+ "what": "Most new passports hold a chip with the holder’s data and photo, signed by the issuing country. A phone with NFC can read it, which is far harder to fake than a picture. A copied chip needs an extra check.",
+ "tell": "Read the printed MRZ to unlock the chip, then verify the data’s signature against trusted country certificates (passive authentication). Where the chip supports it, also check it is not a copy (chip or active authentication). Compare the chip photo with the person.",
+ "words": "epassport scan biometric passport icao 9303 read tap id contactless",
+ "image": "pictures/nfc-passport.svg",
+ "url": "https://en.wikipedia.org/wiki/Biometric_passport",
+ "links": [
+  "passport-mrz",
+  "liveness-check",
+  "document-verification"
+ ],
+ "aka": [
+  "Biometric passport",
+  "ePassport"
+ ],
+ "pick": "Pick this to check a passport without trusting a photo of it.",
+ "ready": [
+  {
+   "name": "NFCPassportReader",
+   "by": "Andy Qua",
+   "url": "https://github.com/AndyQ/NFCPassportReader",
+   "code": "https://github.com/AndyQ/NFCPassportReader",
+   "licence": "MIT",
+   "note": "Swift, iPhone. Bring your own certificates."
+  }
+ ],
+ "colour": "#74a9f7"
+}

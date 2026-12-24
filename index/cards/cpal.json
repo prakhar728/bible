@@ -1,0 +1,28 @@
+{
+ "id": "cpal",
+ "topic": "audio-dev",
+ "name": "CPAL",
+ "when": "either",
+ "say": "Use the mic and speakers from Rust",
+ "what": "The low-level Rust library for audio input and output on desktop, mobile and the web. It gives you raw streams; for simply playing files, Rodio sits on top of it.",
+ "tell": "List the device's supported settings and use one of them instead of assuming a sample rate or format. Fill the output in the stream callback without allocating or locking. On Linux, install the ALSA development files to build.",
+ "words": "audio library cross platform audio library stream device rodio",
+ "image": "pictures/cpal.svg",
+ "links": [
+  "audio-callback",
+  "nih-plug"
+ ],
+ "url": "https://github.com/RustAudio/cpal",
+ "pick": "Pick this if your app is written in Rust.",
+ "ready": [
+  {
+   "name": "CPAL",
+   "by": "RustAudio",
+   "url": "https://docs.rs/cpal",
+   "code": "https://github.com/RustAudio/cpal",
+   "licence": "Apache-2.0",
+   "note": "Rust. Raw input and output streams."
+  }
+ ],
+ "colour": "#a793f5"
+}

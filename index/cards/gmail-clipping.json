@@ -1,0 +1,23 @@
+{
+ "id": "gmail-clipping",
+ "topic": "email-deep",
+ "name": "Gmail clipping",
+ "when": "later",
+ "say": "Gmail cut the bottom off my email",
+ "what": "Gmail hides the end of a very large message behind “View entire message”. Your unsubscribe link and open-tracking pixel may be in the hidden part.",
+ "tell": "Keep the HTML code under about 100 KB (images don’t count). Sending services report that Gmail cuts at about 102 KB; Google doesn’t publish the limit. Remove repeated styles, comments and unused markup, minify, move long content to a web page, and check the size of the finished message, after tracking links are added.",
+ "words": "message clipped view entire message truncated cut off too large 102kb",
+ "image": "pictures/gmail-clipping.svg",
+ "url": "https://support.sendgrid.com/hc/en-us/articles/9298249378075--Message-clipped-Emails-Sent-to-Gmail-Inboxes",
+ "links": [
+  "css-inlining",
+  "unsubscribe-link",
+  "email-client-quirks"
+ ],
+ "try": {
+  "off": "pictures/gmail-clipping-off.svg",
+  "on": "pictures/gmail-clipping-on.svg",
+  "see": "A long email. On, it is slim enough that the footer still shows."
+ },
+ "colour": "#74a9f7"
+}

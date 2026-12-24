@@ -1,0 +1,42 @@
+{
+ "id": "scroll-to-latest",
+ "topic": "ai-interface",
+ "name": "Jump to latest",
+ "when": "now",
+ "say": "Don’t yank me down while I’m reading",
+ "what": "The chat follows new text while you are at the bottom, stays put once you scroll up, and shows a small arrow to jump back. Forced scrolling while text streams in is one of the most annoying chat bugs.",
+ "tell": "Auto-scroll only while the reader is already at the bottom. Stop as soon as they scroll up, and show a down-arrow button that returns and resumes following. When loading older messages, keep the view where it was.",
+ "words": "autoscroll stick to bottom scroll button down arrow follow streaming jumping chat scroll lock",
+ "image": "pictures/scroll-to-latest.svg",
+ "try": {
+  "off": "pictures/scroll-to-latest-off.svg",
+  "on": "pictures/scroll-to-latest-on.svg",
+  "see": "Scrolled up to re-read. On, the page stays put and offers a way down."
+ },
+ "ready": [
+  {
+   "name": "use-stick-to-bottom",
+   "by": "StackBlitz Labs",
+   "url": "https://github.com/stackblitz-labs/use-stick-to-bottom",
+   "code": "https://github.com/stackblitz-labs/use-stick-to-bottom",
+   "licence": "MIT",
+   "note": "Small React hook made for AI chats"
+  },
+  {
+   "name": "shadcn Message Scroller",
+   "by": "shadcn",
+   "url": "https://ui.shadcn.com/docs/components/base/message-scroller",
+   "code": "https://github.com/shadcn-ui/ui",
+   "licence": "MIT",
+   "note": "React. Also anchors and jumps"
+  }
+ ],
+ "links": [
+  "streaming",
+  "chat-interface",
+  "infinite-scroll"
+ ],
+ "url": "https://ui.shadcn.com/docs/components/base/message-scroller",
+ "pick": "Pick this for any chat with long replies.",
+ "colour": "#a793f5"
+}

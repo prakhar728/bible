@@ -1,0 +1,46 @@
+{
+ "id": "two-tower-model",
+ "topic": "recommendations",
+ "name": "Two-tower model",
+ "when": "later",
+ "say": "Match people to items across a huge shop",
+ "what": "Two small neural networks, one for the person and one for the item, turn each into numbers on the same map. Nearby means a likely match. It needs lots of logged behaviour to train.",
+ "tell": "Train a query tower and an item tower on interaction data, with negative examples so unrelated things don't drift together. Compute item vectors ahead of time, put them in a nearest-neighbour index, and compute only the person's vector per request. Refresh both after retraining. TensorFlow Recommenders needs Keras 2: set TF_USE_LEGACY_KERAS=1.",
+ "words": "dual tower neural retrieval user vector item vector deep learning recommender",
+ "image": "pictures/two-tower-model.svg",
+ "url": "https://www.tensorflow.org/recommenders/examples/basic_retrieval",
+ "pick": "Pick this with much traffic and useful details on people and items.",
+ "links": [
+  "candidate-generation",
+  "matrix-factorisation"
+ ],
+ "ready": [
+  {
+   "name": "TensorFlow Recommenders",
+   "by": "TensorFlow team",
+   "url": "https://www.tensorflow.org/recommenders",
+   "code": "https://github.com/tensorflow/recommenders",
+   "licence": "Apache-2.0",
+   "note": "Python, Keras 2 only. Tutorial: two towers."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where will the item vectors live?",
+   "of": [
+    "faiss",
+    "pgvector",
+    "qdrant"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "offline-replay",
+    "ab-test",
+    "interleaved-ranking-test"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

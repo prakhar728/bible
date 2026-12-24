@@ -1,0 +1,29 @@
+{
+ "id": "denormal",
+ "topic": "audio-dev",
+ "name": "Clicks and pops",
+ "when": "either",
+ "say": "Why does my sound crackle?",
+ "what": "Usually the next block arrived late, or the wave jumped suddenly. A sneaky cause of late blocks: fading tails become tiny 'denormal' numbers some processors handle very slowly.",
+ "tell": "Check the audio callback for allocation, locks and file work, fade every start, stop and value change, and turn on flush-to-zero for denormals (JUCE: ScopedNoDenormals). Then measure the worst block time, not the average.",
+ "words": "crackle glitch dropout xrun underrun denormals cpu spike buzzing distortion",
+ "image": "pictures/denormal.svg",
+ "links": [
+  "audio-callback",
+  "buffer-size-latency",
+  "plugin-testing"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Subnormal_number",
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "parameter-smoothing",
+    "adsr-envelope",
+    "crossfade",
+    "audio-ring-buffer"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

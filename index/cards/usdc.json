@@ -1,0 +1,50 @@
+{
+ "id": "usdc",
+ "topic": "real-assets",
+ "name": "USDC",
+ "when": "either",
+ "say": "The dollar coin lots of apps accept",
+ "what": "A dollar token issued by Circle, backed by cash and similar assets. Circle can block addresses. Approved business accounts can redeem with Circle; many others sell through an exchange or app.",
+ "tell": "Take the token address for each chain from Circle’s own list, never from a search or a user. Read decimals from the token. Treat copies bridged by others as a different token. Plan for a blocked address. What Circle and you may offer differs by country.",
+ "words": "circle digital dollar usd coin eurc payments native bridged token address",
+ "url": "https://developers.circle.com/stablecoins/what-is-usdc",
+ "image": "pictures/usdc.svg",
+ "aka": [
+  "USD Coin"
+ ],
+ "pick": "A common choice for dollar payments. Circle can block addresses.",
+ "ready": [
+  {
+   "name": "stablecoin-evm",
+   "by": "Circle",
+   "url": "https://developers.circle.com/stablecoins/what-is-usdc",
+   "code": "https://github.com/circlefin/stablecoin-evm",
+   "licence": "Apache-2.0",
+   "note": "The Solidity contracts behind USDC and EURC."
+  }
+ ],
+ "links": [
+  "cctp",
+  "fiat-backed-stablecoin",
+  "stablecoin-payment"
+ ],
+ "next": [
+  {
+   "ask": "How do you turn it into dollars?",
+   "of": [
+    "mint-redeem",
+    "off-ramp"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "blacklist-function",
+    "depeg",
+    "redemption-risk"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

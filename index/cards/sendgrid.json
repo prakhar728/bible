@@ -1,0 +1,37 @@
+{
+ "id": "sendgrid",
+ "topic": "email-deep",
+ "name": "SendGrid",
+ "when": "either",
+ "say": "One big service for app and news email",
+ "what": "Twilio’s email service: an API and SMTP for app mail, plus a separate marketing product. Its free plan was retired in 2025: new accounts get only a time-limited trial.",
+ "tell": "Authenticate your domain before sending, use a restricted API key kept on the server, turn on the event webhook for bounces and spam reports, and use unsubscribe groups for marketing. Don’t use settings that skip suppression lists for ordinary mail.",
+ "words": "email api marketing campaigns bulk service",
+ "image": "pictures/sendgrid.svg",
+ "url": "https://www.twilio.com/docs/sendgrid",
+ "links": [
+  "suppression-list",
+  "email-service-provider",
+  "complaint-rate"
+ ],
+ "pick": "Pick this if your team already uses Twilio or knows SendGrid.",
+ "next": [
+  {
+   "ask": "How will you build the email?",
+   "of": [
+    "react-email",
+    "mjml",
+    "email-template"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "mailpit",
+    "email-testing-inbox"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "recommendation-stages",
+ "topic": "recommendations",
+ "name": "Recommendation pipeline",
+ "when": "later",
+ "say": "Pick a few good things out of millions",
+ "what": "Most big suggestion systems work in stages: quickly gather a few hundred maybes, score those carefully, then apply last rules. A small catalogue may not need all three.",
+ "tell": "Build three separate steps: gather candidates from several simple sources, score them together with one ranking step, then re-rank with rules (seen, unavailable, disliked, variety). Log what was shown, not only what was clicked. Begin with simple rules before any model.",
+ "words": "funnel stages architecture for you feed suggest scale how netflix youtube works",
+ "image": "pictures/recommendation-stages.svg",
+ "url": "https://developers.google.com/machine-learning/recommendation/overview/types",
+ "links": [
+  "candidate-generation",
+  "ranking-model",
+  "cold-start-recommendation"
+ ],
+ "next": [
+  {
+   "ask": "Simplest version, with no AI?",
+   "of": [
+    "trending-list",
+    "chronological-feed",
+    "frequently-bought"
+   ]
+  },
+  {
+   "ask": "What do you know about people?",
+   "of": [
+    "implicit-feedback",
+    "session-based",
+    "personalization-quiz"
+   ]
+  },
+  {
+   "ask": "Which method?",
+   "of": [
+    "content-based-filter",
+    "collaborative-filtering",
+    "two-tower-model"
+   ]
+  },
+  {
+   "ask": "What controls do people get?",
+   "of": [
+    "not-interested",
+    "why-this",
+    "recommendation-opt-out"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

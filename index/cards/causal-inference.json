@@ -1,0 +1,27 @@
+{
+ "id": "causal-inference",
+ "topic": "ml-tools",
+ "name": "Causal inference",
+ "when": "later",
+ "say": "Did my change cause it, or just luck?",
+ "what": "Methods for estimating what an action really changes. A random experiment is the clearest way. From past data alone, you must assume nothing hidden drove both, and that can’t be proven.",
+ "tell": "Name the action and the outcome. Run a random A/B test if you can. If not, draw what affects what, adjust for common causes, try to disprove the result, and state the assumptions beside the number.",
+ "words": "cause uplift why confounder counterfactual treatment dowhy impact analysis",
+ "image": "pictures/causal-inference.svg",
+ "url": "https://en.wikipedia.org/wiki/Causal_inference",
+ "colour": "#56c7c0",
+ "ready": [
+  {
+   "name": "DoWhy",
+   "by": "PyWhy",
+   "url": "https://www.pywhy.org/dowhy/",
+   "code": "https://github.com/py-why/dowhy",
+   "licence": "MIT",
+   "note": "Python. Makes you state assumptions."
+  }
+ ],
+ "links": [
+  "correlation-vs-causation",
+  "ab-test"
+ ]
+}

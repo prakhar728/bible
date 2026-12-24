@@ -1,0 +1,33 @@
+{
+ "id": "address-webhook",
+ "topic": "onchain-data",
+ "name": "Address activity webhook",
+ "when": "either",
+ "say": "Tell my server when this wallet gets money",
+ "what": "A service watches addresses for you and sends a web request to your server when something happens. Messages can repeat, arrive late or be missed, and fake ones can be sent by anyone who knows the URL.",
+ "tell": "Register the addresses with your provider, verify each request’s signature or secret header, save the transaction id as a unique key, reply fast and process later. Re-check the result on chain, and run a catch-up job for gaps.",
+ "words": "notify incoming payment watch address push alchemy helius notification url",
+ "image": "pictures/address-webhook.svg",
+ "url": "https://www.helius.dev/docs/webhooks",
+ "pick": "Pick this to hear of payments without your own listener.",
+ "try": {
+  "off": "pictures/address-webhook-off.svg",
+  "on": "pictures/address-webhook-on.svg",
+  "see": "Without it you keep knocking to ask. With it the news comes to you."
+ },
+ "links": [
+  "webhook",
+  "websocket-subscription-chain"
+ ],
+ "next": [
+  {
+   "ask": "How do you make it safe?",
+   "of": [
+    "webhook-signature",
+    "idem",
+    "block-tag"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

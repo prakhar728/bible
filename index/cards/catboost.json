@@ -1,0 +1,54 @@
+{
+ "id": "catboost",
+ "topic": "ml-tools",
+ "name": "CatBoost",
+ "when": "either",
+ "say": "Predict from columns full of words",
+ "what": "A gradient boosting library that handles category columns, such as city or product, by itself. That saves fiddly preparation. Long free text and pictures still need other handling.",
+ "tell": "Pass category columns in cat_features as they are; do not one-hot encode them first, as CatBoost warns this hurts speed and quality. Use a validation set with early stopping, and give rows in time order with has_time=True when order matters.",
+ "words": "cat boost categorical features yandex boosted trees text columns",
+ "image": "pictures/catboost.svg",
+ "url": "https://catboost.ai/docs/en/features/categorical-features",
+ "colour": "#56c7c0",
+ "pick": "Pick this when many columns are names or categories.",
+ "ready": [
+  {
+   "name": "CatBoost",
+   "by": "Yandex",
+   "url": "https://catboost.ai/docs/en/",
+   "code": "https://github.com/catboost/catboost",
+   "licence": "Apache-2.0",
+   "note": "Python, R and command line."
+  }
+ ],
+ "links": [
+  "shap",
+  "xgboost",
+  "lightgbm"
+ ],
+ "next": [
+  {
+   "ask": "How will you test it honestly?",
+   "of": [
+    "train-test-split",
+    "cross-validation-ml"
+   ]
+  },
+  {
+   "ask": "How will you tune it?",
+   "of": [
+    "optuna",
+    "hyperparameter-search"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "overfitting",
+    "data-leakage",
+    "training-serving-skew"
+   ],
+   "maybe": true
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "bulk-sender-rules",
+ "topic": "email-deep",
+ "name": "Bulk sender rules",
+ "when": "now",
+ "say": "What do Gmail and Outlook demand of me?",
+ "what": "Entry rules big mailbox providers set for people who send a lot, around 5,000 a day for Gmail and Outlook.com. Break them and mail goes to spam or is refused.",
+ "tell": "Set SPF, DKIM and DMARC with the From domain aligned, use TLS and valid reverse DNS, offer one-click unsubscribe on marketing, act within 2 days, and keep spam reports under 0.3% (aim below 0.1%). Rules differ by provider and change: read their current pages.",
+ "words": "gmail yahoo outlook requirements 5000 a day sender guidelines rejected 550 5.7.515",
+ "image": "pictures/bulk-sender-rules.svg",
+ "url": "https://support.google.com/mail/answer/81126?hl=en",
+ "links": [
+  "anti-spam-law",
+  "complaint-rate",
+  "postmaster-tools"
+ ],
+ "next": [
+  {
+   "ask": "What must be in place?",
+   "of": [
+    "email-authentication",
+    "one-click-unsubscribe",
+    "postmaster-tools"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

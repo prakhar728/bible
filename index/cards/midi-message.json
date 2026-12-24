@@ -1,0 +1,18 @@
+{
+ "id": "midi-message",
+ "topic": "audio-dev",
+ "name": "MIDI message",
+ "when": "either",
+ "say": "What does my keyboard actually send?",
+ "what": "A few bytes saying what happened: note on, note off, a knob moved. Note messages carry a key number and how hard it was hit, each from 0 to 127. No sound travels.",
+ "tell": "Read the first byte for the message type and channel, then the data bytes. Treat a Note On with velocity 0 as Note Off, track which notes are held so none get stuck, and scale values before using them.",
+ "words": "note on note off control change cc pitch bend bytes channel",
+ "image": "pictures/midi-message.svg",
+ "links": [
+  "midi",
+  "web-midi",
+  "osc-protocol"
+ ],
+ "url": "https://midi.org/summary-of-midi-1-0-messages",
+ "colour": "#a793f5"
+}

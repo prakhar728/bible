@@ -1,0 +1,30 @@
+{
+ "id": "student-status",
+ "topic": "digital-identity",
+ "name": "Student status check",
+ "when": "later",
+ "say": "Give discounts only to real students",
+ "what": "Confirming someone is enrolled now. A school login or credential says so most directly; an email address or card photo is weaker, since former students may keep them. Every method misses some real students.",
+ "tell": "Prefer a sign-in through the school, or an education federation (eduGAIN links national ones) that releases the “student” affiliation, or a signed credential. Not every school releases it. Treat school email as weak, recheck (start with once a year), keep only the yes or no, and offer a manual route.",
+ "words": "student discount verify enrolled university school email edu pupil academic",
+ "image": "pictures/student-status.svg",
+ "url": "https://help.switch.ch/eduid/federation/attributes/spec/edupersonaffiliation/",
+ "links": [
+  "single-sign-on",
+  "email-verification",
+  "verifiable-credential"
+ ],
+ "pick": "Pick this for student-only prices or access.",
+ "next": [
+  {
+   "ask": "How will they prove it?",
+   "of": [
+    "single-sign-on",
+    "verifiable-credential",
+    "email-verification",
+    "document-verification"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

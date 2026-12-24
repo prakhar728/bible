@@ -1,0 +1,49 @@
+{
+ "id": "mjml",
+ "topic": "email-deep",
+ "name": "MJML",
+ "when": "either",
+ "say": "Make emails that fit phones without pain",
+ "what": "A small markup language for email: you write sections and columns, and it produces the long table-based HTML that adapts to phones. It limits you to what email can handle.",
+ "tell": "Write templates with MJML’s own tags (mj-section, mj-column, mj-button), add mj-preview, and compile to HTML at build or send time. Includes are switched off by default: only allow them for your own files, never for user input. Test the output in real mail apps.",
+ "words": "responsive email markup language template columns mailjet compile",
+ "image": "pictures/mjml.svg",
+ "url": "https://documentation.mjml.io/",
+ "links": [
+  "email-template",
+  "email-client-quirks",
+  "css-inlining"
+ ],
+ "pick": "Pick this for responsive layouts without using React.",
+ "ready": [
+  {
+   "name": "MJML",
+   "by": "MJML team (Mailjet)",
+   "url": "https://mjml.io/",
+   "code": "https://github.com/mjmlio/mjml",
+   "licence": "MIT",
+   "note": "Markup that compiles to responsive email."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What will send it?",
+   "of": [
+    "resend",
+    "postmark",
+    "amazon-ses",
+    "mailgun",
+    "sendgrid"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "mailpit",
+    "email-testing-inbox"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

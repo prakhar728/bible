@@ -1,0 +1,32 @@
+{
+ "id": "feature-engineering",
+ "topic": "ml-tools",
+ "name": "Feature engineering",
+ "when": "now",
+ "say": "Turn raw data into useful clues",
+ "what": "Reshaping raw data into inputs a model can use, such as “hour of day” from a timestamp or “orders this month”. Often helps more than a fancier model. A careless clue can leak the answer.",
+ "tell": "For each input, check it is known at the moment of the guess. Write each transformation once, as code used for both training and live requests. Keep a change only if the held-back score improves.",
+ "words": "features columns inputs preprocessing data preparation derive variables transform raw data",
+ "image": "pictures/feature-engineering.svg",
+ "url": "https://developers.google.com/machine-learning/crash-course/numerical-data/feature-vectors",
+ "colour": "#56c7c0",
+ "links": [
+  "categorical-encoding",
+  "feature-store"
+ ],
+ "try": {
+  "off": "pictures/feature-engineering-off.svg",
+  "on": "pictures/feature-engineering-on.svg",
+  "see": "Same orders. On, sorted by hour, two rush times appear."
+ },
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "data-leakage",
+    "training-serving-skew"
+   ],
+   "maybe": true
+  }
+ ]
+}

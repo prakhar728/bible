@@ -1,0 +1,36 @@
+{
+ "id": "custodian",
+ "topic": "real-assets",
+ "name": "Custodian",
+ "when": "now",
+ "say": "Who actually holds the real thing?",
+ "what": "A firm that keeps the assets, or the keys, on someone else’s behalf. A good one keeps client assets apart from its own. It can still be hacked, fail or freeze withdrawals.",
+ "tell": "Name the custodian, its regulator and whether client assets are kept separate, and ask what happens to them if it fails. Require more than one person to move anything. Licensing and protection differ by country; in the EU, MiCA sets duties for crypto custody.",
+ "words": "keeper vault safekeeping bank trustee holds assets for you segregated",
+ "url": "https://en.wikipedia.org/wiki/Custodian_bank",
+ "image": "pictures/custodian.svg",
+ "pick": "When the law or your buyers need a regulated keeper.",
+ "links": [
+  "custodial-wallet",
+  "reserve-attestation",
+  "legal-wrapper"
+ ],
+ "next": [
+  {
+   "ask": "How do people check the holdings?",
+   "of": [
+    "reserve-attestation",
+    "proof-of-reserves"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "key-compromise",
+    "redemption-risk"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

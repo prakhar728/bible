@@ -1,0 +1,29 @@
+{
+ "id": "rindexer",
+ "topic": "onchain-data",
+ "name": "rindexer",
+ "when": "either",
+ "say": "Index my contract without writing code",
+ "what": "An open-source indexer for EVM chains, written in Rust: list contracts and events in a YAML file and it fills a database and serves a GraphQL API. You run and watch the server yourself.",
+ "tell": "Create a project with rindexer new, put the contract address, ABI, start block and events in the YAML, and point it at a reliable RPC and Postgres. Add Rust handlers only if the no-code output is not enough.",
+ "words": "no code indexer declarative events postgres api self hosted",
+ "image": "pictures/rindexer.svg",
+ "url": "https://rindexer.xyz/docs/introduction/what-is-rindexer/",
+ "pick": "Pick this to index events from a YAML file, no code.",
+ "ready": [
+  {
+   "name": "rindexer",
+   "by": "joshstevens19",
+   "url": "https://rindexer.xyz/",
+   "code": "https://github.com/joshstevens19/rindexer",
+   "licence": "MIT",
+   "note": "EVM only. No-code or Rust."
+  }
+ ],
+ "links": [
+  "indexer",
+  "ponder",
+  "envio"
+ ],
+ "colour": "#56c7c0"
+}

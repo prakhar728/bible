@@ -1,0 +1,23 @@
+{
+ "id": "subdomain-sending",
+ "topic": "email-deep",
+ "name": "Sending subdomain",
+ "when": "now",
+ "say": "Don’t let newsletters sink my receipts",
+ "what": "Sending from addresses like news.yourname.com instead of the bare domain, one per kind of mail. It helps keep their reputations apart, though not perfectly.",
+ "tell": "Send marketing and transactional mail from different subdomains, each with its own SPF, DKIM and DMARC records and warm-up. Pick clear names on your own domain, never a look-alike domain. Don’t split volume across many subdomains to dodge limits.",
+ "words": "separate domain reputation news mail receipts isolate marketing transactional",
+ "image": "pictures/subdomain-sending.svg",
+ "url": "https://resend.com/docs/dashboard/domains/introduction",
+ "links": [
+  "email-warm-up",
+  "email-authentication",
+  "marketing-email"
+ ],
+ "try": {
+  "off": "pictures/subdomain-sending-off.svg",
+  "on": "pictures/subdomain-sending-on.svg",
+  "see": "A newsletter gets complaints. On, the receipts stay clean."
+ },
+ "colour": "#74a9f7"
+}

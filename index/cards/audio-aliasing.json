@@ -1,0 +1,18 @@
+{
+ "id": "audio-aliasing",
+ "topic": "audio-dev",
+ "name": "Audio aliasing",
+ "when": "either",
+ "say": "High notes sound wrong and metallic",
+ "what": "A frequency above half the sample rate can't be stored: it comes back as a different, lower one. Sharp waves and distortion in code create these easily.",
+ "tell": "Keep generated frequencies below half the sample rate: use band-limited oscillators or tables, run distortion at a higher rate (oversampling) with a low-pass before going back, and filter before reducing the sample rate.",
+ "words": "nyquist foldover harsh digital noise oversampling band limited ringing",
+ "image": "pictures/audio-aliasing.svg",
+ "links": [
+  "sample-rate",
+  "wavetable",
+  "low-pass-filter"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Aliasing",
+ "colour": "#a793f5"
+}

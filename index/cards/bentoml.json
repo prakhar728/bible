@@ -1,0 +1,28 @@
+{
+ "id": "bentoml",
+ "topic": "ml-tools",
+ "name": "BentoML",
+ "when": "either",
+ "say": "Wrap my Python model as a web service",
+ "what": "A Python library that turns model code into a web API and can package it as a Docker image. Modular, now part of Qualcomm, bought the company in 2026; the code stays open source. It sends anonymous usage data.",
+ "tell": "Put the model in a @bentoml.service class with typed @bentoml.api methods, pin package versions, and turn on batching only if requests arrive together. Set BENTOML_DO_NOT_TRACK=True to stop usage tracking. Use 1.4.39 or newer.",
+ "words": "bento model api docker deploy inference service packaging",
+ "image": "pictures/bentoml.svg",
+ "url": "https://github.com/bentoml/BentoML",
+ "colour": "#56c7c0",
+ "pick": "Pick this to serve Python models with custom code around them.",
+ "ready": [
+  {
+   "name": "BentoML",
+   "by": "BentoML (Modular)",
+   "url": "https://github.com/bentoml/BentoML",
+   "code": "https://github.com/bentoml/BentoML",
+   "licence": "Apache-2.0",
+   "note": "Python. Use 1.4.39+. Tracking can be off."
+  }
+ ],
+ "links": [
+  "model-serving",
+  "container"
+ ]
+}

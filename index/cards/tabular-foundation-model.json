@@ -1,0 +1,37 @@
+{
+ "id": "tabular-foundation-model",
+ "topic": "ml-tools",
+ "name": "Table foundation model",
+ "when": "either",
+ "say": "A ready-made AI that reads my spreadsheet",
+ "what": "A network already trained on huge numbers of tables. Show it your labelled rows and it predicts new ones with no tuning. A graphics card helps, and some downloadable weights forbid commercial use.",
+ "tell": "Compare it with gradient boosting on your own held-back data, and measure response time at your table size. Before shipping, read the licence of the exact weights, not only the code, and check whether rows leave your machine.",
+ "words": "tabpfn tabicl pretrained tables foundation model spreadsheet no training pre-trained",
+ "image": "pictures/tabular-foundation-model.svg",
+ "url": "https://tabicl.readthedocs.io/en/latest/",
+ "colour": "#56c7c0",
+ "pick": "Pick this to get a strong score without training or tuning.",
+ "ready": [
+  {
+   "name": "TabICL",
+   "by": "Soda team at Inria",
+   "url": "https://tabicl.readthedocs.io/en/latest/",
+   "code": "https://github.com/soda-inria/tabicl",
+   "licence": "BSD-3-Clause",
+   "note": "Code and weights allow commercial use."
+  },
+  {
+   "name": "TabPFN",
+   "by": "Prior Labs",
+   "url": "https://docs.priorlabs.ai/models",
+   "code": "https://github.com/PriorLabs/TabPFN",
+   "licence": "Apache-2.0",
+   "note": "Weights after v2 are non-commercial."
+  }
+ ],
+ "links": [
+  "transformer",
+  "xgboost",
+  "automl"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "audio-scheduling",
+ "topic": "audio-dev",
+ "name": "Lookahead scheduling",
+ "when": "now",
+ "say": "My beat keeps drifting out of time",
+ "what": "Timers in a web page wobble. Instead, a loose timer wakes often and books the next few notes on the audio clock, which is exact. Booked notes are harder to change.",
+ "tell": "Every 25 ms or so, schedule all notes falling within the next 100 ms using audioContext.currentTime, never play them straight from setTimeout. Widen the window if it stutters. Tone.js has a transport that does this for you.",
+ "words": "timing jitter settimeout audio clock uneven beat",
+ "image": "pictures/audio-scheduling.svg",
+ "try": {
+  "off": "pictures/audio-scheduling-off.svg",
+  "on": "pictures/audio-scheduling-on.svg",
+  "see": "Off, the beats land early or late. On, each sits on its line."
+ },
+ "links": [
+  "tone-js",
+  "web-audio-api",
+  "sequencer"
+ ],
+ "url": "https://web.dev/articles/audio-scheduling",
+ "colour": "#a793f5"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "position-bias",
+ "topic": "recommendations",
+ "name": "Position bias",
+ "when": "later",
+ "say": "Is it good, or just at the top?",
+ "what": "People click higher items more, whatever their quality. Train on raw clicks and the model learns that whatever was already on top is best.",
+ "tell": "Log the position of every impression. Correct for it in training and reports: feed position in during training and fix it at serving time, or estimate how often each slot is noticed, for example by shuffling a small share of traffic.",
+ "words": "top result first place debiasing inverse propensity presentation",
+ "image": "pictures/position-bias.svg",
+ "url": "https://developers.google.com/machine-learning/recommendation/dnn/scoring",
+ "links": [
+  "learning-to-rank",
+  "implicit-feedback",
+  "popularity-bias"
+ ],
+ "try": {
+  "off": "pictures/position-bias-off.svg",
+  "on": "pictures/position-bias-on.svg",
+  "see": "Off: raw clicks crown the top item. On: judged per look, the third wins."
+ },
+ "colour": "#f5a25d"
+}

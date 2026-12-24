@@ -1,0 +1,47 @@
+{
+ "id": "blacklist-function",
+ "topic": "real-assets",
+ "name": "Freeze function",
+ "when": "later",
+ "say": "Can they freeze my coins?",
+ "what": "A switch in the token that stops one address from sending or receiving. Many issuers keep it for court orders, sanctions and theft. It also means whoever holds that key, or steals it, can lock people out.",
+ "tell": "If you add it, give it its own role held by several people, log every freeze with its reason, offer a way to appeal and say so up front. If you only accept such a token, handle failed transfers cleanly. When you must freeze differs by country.",
+ "words": "blacklist blocklist banned address frozen wallet sanctions seize lock issuer control",
+ "url": "https://github.com/circlefin/stablecoin-evm/blob/master/doc/tokendesign.md",
+ "image": "pictures/blacklist-function.svg",
+ "aka": [
+  "Blocklist",
+  "Blacklisting"
+ ],
+ "seen": "USDC has one.",
+ "ready": [
+  {
+   "name": "stablecoin-evm",
+   "by": "Circle",
+   "url": "https://developers.circle.com/stablecoins/what-is-usdc",
+   "code": "https://github.com/circlefin/stablecoin-evm",
+   "licence": "Apache-2.0",
+   "note": "The Solidity contracts behind USDC and EURC."
+  }
+ ],
+ "links": [
+  "freeze-authority",
+  "forced-transfer",
+  "pausable"
+ ],
+ "try": {
+  "off": "pictures/blacklist-function-off.svg",
+  "on": "pictures/blacklist-function-on.svg",
+  "see": "The same send. On, the address is frozen and the coin stops at the ice."
+ },
+ "next": [
+  {
+   "ask": "How do you guard that key?",
+   "of": [
+    "multisig",
+    "access-control-contract"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

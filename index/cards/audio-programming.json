@@ -1,0 +1,59 @@
+{
+ "id": "audio-programming",
+ "topic": "audio-dev",
+ "name": "Audio programming",
+ "when": "either",
+ "say": "I want my code to make sound",
+ "what": "Writing software that creates, changes or analyses sound while it plays. Code has to hand over the next slice of sound on time, every time, or you hear a gap.",
+ "tell": "Decide first where the sound must run: web page, installed app, or plug-in inside music software. Keep the sound code separate from the screen code, never make it wait, and start the volume low while testing.",
+ "words": "synth make noise code music software dsp signal processing app developer",
+ "image": "pictures/audio-programming.svg",
+ "url": "https://en.wikipedia.org/wiki/Audio_signal_processing",
+ "next": [
+  {
+   "ask": "Where should it run?",
+   "of": [
+    "web-audio-api",
+    "juce",
+    "miniaudio",
+    "cpal"
+   ]
+  },
+  {
+   "ask": "Which library or language?",
+   "of": [
+    "tone-js",
+    "howler",
+    "fmod",
+    "strudel",
+    "supercollider",
+    "pure-data",
+    "max-msp",
+    "faust"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will the sound be built?",
+   "of": [
+    "audio-graph",
+    "adsr-envelope",
+    "wavetable",
+    "granular-synthesis",
+    "biquad-filter",
+    "convolution-reverb"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "denormal",
+    "buffer-size-latency",
+    "audio-aliasing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,53 @@
+{
+ "id": "generative-ui",
+ "topic": "ai-interface",
+ "name": "Generative UI",
+ "when": "later",
+ "say": "Let it answer with a chart, not a paragraph",
+ "what": "The reply can be a real widget (a weather card, a chart, a form) picked and filled by the AI from parts you built. Easier to read and use than text. The model can pick the wrong part or send bad data.",
+ "tell": "Define a small set of your own components, each with a typed schema. Let the model choose one through a tool call, check the data against the schema, and render it; fall back to text if it fails. Never execute markup or code the model wrote.",
+ "words": "genui dynamic components widgets in chat visual replies cards forms rendered by the model",
+ "image": "pictures/generative-ui.svg",
+ "try": {
+  "off": "pictures/generative-ui-off.svg",
+  "on": "pictures/generative-ui-on.svg",
+  "see": "The same question. On, the answer is a chart you can read at a glance."
+ },
+ "ready": [
+  {
+   "name": "A2UI",
+   "by": "A2UI project",
+   "url": "https://a2ui.org",
+   "code": "https://github.com/a2ui-project/a2ui",
+   "licence": "Apache-2.0",
+   "note": "Agents send UI data. Use web_core 0.10.2+"
+  },
+  {
+   "name": "OpenUI",
+   "by": "Thesys",
+   "url": "https://github.com/thesysdev/openui",
+   "code": "https://github.com/thesysdev/openui",
+   "licence": "MIT",
+   "note": "Compact UI language. CLI sends usage stats"
+  }
+ ],
+ "links": [
+  "tool-calling",
+  "structured-output-validation",
+  "ai-artifact-panel"
+ ],
+ "url": "https://ai-sdk.dev/docs/ai-sdk-ui/generative-user-interfaces",
+ "next": [
+  {
+   "ask": "What renders it?",
+   "of": [
+    "vercel-ai-sdk",
+    "assistant-ui",
+    "copilotkit",
+    "chatkit"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "decision-threshold",
+ "topic": "ml-tools",
+ "name": "Decision threshold",
+ "when": "now",
+ "say": "How sure before it raises the alarm?",
+ "what": "The cut-off that turns a score into yes or no. Lower it and you catch more real cases but get more false alarms. The usual 0.5 is only a default, rarely the right trade.",
+ "tell": "Ask which mistake costs more, then pick the cut-off on validation data to suit that. Show how many are missed and how many are false alarms at the chosen value, and keep the test set out of the choice.",
+ "words": "cutoff cut off score yes no false positives false negatives operating point sensitivity",
+ "image": "pictures/decision-threshold.svg",
+ "url": "https://scikit-learn.org/stable/modules/classification_threshold.html",
+ "colour": "#56c7c0",
+ "ready": [
+  {
+   "name": "scikit-learn",
+   "by": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/classification_threshold.html",
+   "code": "https://github.com/scikit-learn/scikit-learn",
+   "licence": "BSD-3-Clause",
+   "note": "Python. TunedThresholdClassifierCV."
+  }
+ ],
+ "links": [
+  "precision-recall",
+  "confusion-matrix",
+  "calibration"
+ ],
+ "try": {
+  "off": "pictures/decision-threshold-off.svg",
+  "on": "pictures/decision-threshold-on.svg",
+  "see": "Same scores. On, the lower line catches all, plus a false alarm."
+ },
+ "pick": "Pick this when you must turn the score into yes or no."
+}

@@ -1,0 +1,39 @@
+{
+ "id": "erc-7540",
+ "topic": "real-assets",
+ "name": "ERC-7540",
+ "when": "either",
+ "say": "Ask to take money out, collect it later",
+ "what": "An Ethereum vault standard for slow assets. You file a request to deposit or redeem, wait until it is ready, then claim. It extends ERC-4626, so apps that expect instant withdrawals will not work unchanged.",
+ "tell": "Use it when buying or selling the underlying takes time. Show pending, claimable and claimed, say who fulfils requests and how long it may take, and test a request that is never filled. Use reviewed code and check it is in a released version.",
+ "words": "async vault request claim delayed redemption rwa 4626 extension withdraw later",
+ "url": "https://eips.ethereum.org/EIPS/eip-7540",
+ "image": "pictures/erc-7540.svg",
+ "aka": [
+  "Asynchronous vault"
+ ],
+ "pick": "When deposits or withdrawals cannot be instant.",
+ "links": [
+  "erc-4626",
+  "tokenised-fund",
+  "nav-oracle"
+ ],
+ "next": [
+  {
+   "ask": "Where does the price come from?",
+   "of": [
+    "nav-oracle",
+    "price-feed"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "redemption-risk",
+    "first-depositor-attack"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

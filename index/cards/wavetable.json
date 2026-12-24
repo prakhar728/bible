@@ -1,0 +1,23 @@
+{
+ "id": "wavetable",
+ "topic": "audio-dev",
+ "name": "Wavetable",
+ "when": "either",
+ "say": "A synth tone that slowly changes shape",
+ "what": "A synth reads one stored cycle of a wave on a loop, and can glide between many stored shapes while a note holds. Bright shapes played high can alias.",
+ "tell": "Store single cycles in tables, step through them at a speed set by the pitch, and interpolate between samples and between tables. Keep filtered copies of each table for high notes to avoid aliasing (Web Audio: PeriodicWave for one custom shape).",
+ "words": "wavetable synthesis oscillator lookup table morph synth waveform scan",
+ "image": "pictures/wavetable.svg",
+ "links": [
+  "synthesizer",
+  "audio-aliasing",
+  "adsr-envelope"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Wavetable_synthesis",
+ "try": {
+  "off": "pictures/wavetable-off.svg",
+  "on": "pictures/wavetable-on.svg",
+  "see": "Off, one shape repeats. On, the tone moves through the stored shapes."
+ },
+ "colour": "#a793f5"
+}

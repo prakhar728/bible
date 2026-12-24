@@ -1,0 +1,74 @@
+{
+ "id": "chat-interface",
+ "topic": "ai-interface",
+ "name": "Chat interface",
+ "when": "either",
+ "say": "I want a screen like ChatGPT for my app",
+ "what": "A list of messages with a box to type in at the bottom. People know how to use it at once. The catch: a blank box hides what the thing can do, and a chat is a poor fit for jobs that a button or form does better.",
+ "tell": "Build one message list with the box pinned at the bottom: the person's messages on one side, the reply as full-width readable text. Enter sends, Shift+Enter adds a line. Show replies as they stream, keep the draft if sending fails, and label it clearly as AI.",
+ "words": "chat ui chatgpt app conversation screen assistant window message list bubbles front end",
+ "image": "pictures/chat-interface.svg",
+ "ready": [
+  {
+   "name": "LibreChat",
+   "by": "LibreChat team",
+   "url": "https://www.librechat.ai/docs/features/message_actions",
+   "code": "https://github.com/LibreChat-AI/LibreChat",
+   "licence": "MIT",
+   "note": "Full self-hosted chat app to run or fork"
+  }
+ ],
+ "links": [
+  "chat-bot",
+  "ai-empty-state",
+  "generative-ui"
+ ],
+ "url": "https://www.shapeof.ai/patterns/open-input",
+ "next": [
+  {
+   "ask": "Not a chat? Where else can AI live?",
+   "of": [
+    "inline-ai-edit",
+    "ghost-text",
+    "ai-command-menu",
+    "voice-mode-ui",
+    "image-prompt-ui",
+    "canvas-ai"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which ready-made kit builds it?",
+   "of": [
+    "assistant-ui",
+    "ai-elements",
+    "copilotkit",
+    "chatkit"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What happens while it answers?",
+   "of": [
+    "ai-loading",
+    "stop-generating",
+    "scroll-to-latest",
+    "thinking-display",
+    "tool-call-display"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do people stay in control?",
+   "of": [
+    "source-chips",
+    "approval-card",
+    "ai-error-state",
+    "message-actions",
+    "ai-off-switch"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

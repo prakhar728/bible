@@ -1,0 +1,41 @@
+{
+ "id": "categorical-encoding",
+ "topic": "ml-tools",
+ "name": "Categorical encoding",
+ "when": "now",
+ "say": "My data has words, the model wants numbers",
+ "what": "Turns labels such as colour or city into numbers. One-hot gives each label its own yes/no column. Numbering them 1, 2, 3 can suggest an order that isn’t there, and thousands of labels need another way.",
+ "tell": "Fit the encoder on training data only and decide what happens to a label never seen before. One-hot for a few labels; target encoding or a library with native category support for many. CatBoost: pass the columns as they are.",
+ "words": "one hot dummy variables target encoding label text to numbers categories nominal",
+ "image": "pictures/categorical-encoding.svg",
+ "url": "https://scikit-learn.org/stable/modules/preprocessing.html#encoding-categorical-features",
+ "colour": "#56c7c0",
+ "ready": [
+  {
+   "name": "scikit-learn",
+   "by": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/preprocessing.html#encoding-categorical-features",
+   "code": "https://github.com/scikit-learn/scikit-learn",
+   "licence": "BSD-3-Clause",
+   "note": "Python. OneHotEncoder, TargetEncoder."
+  },
+  {
+   "name": "Category Encoders",
+   "by": "scikit-learn-contrib",
+   "url": "https://contrib.scikit-learn.org/category_encoders/",
+   "code": "https://github.com/scikit-learn-contrib/category_encoders",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Many more encoding methods."
+  }
+ ],
+ "links": [
+  "feature-engineering",
+  "catboost",
+  "data-leakage"
+ ],
+ "try": {
+  "off": "pictures/categorical-encoding-off.svg",
+  "on": "pictures/categorical-encoding-on.svg",
+  "see": "Off, 1-2-3 makes a false ranking. On, each colour is just itself."
+ }
+}

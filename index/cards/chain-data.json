@@ -1,0 +1,60 @@
+{
+ "id": "chain-data",
+ "topic": "onchain-data",
+ "name": "Reading chain data",
+ "when": "now",
+ "say": "Show what happened on a blockchain",
+ "what": "Anyone can read what happens on a public chain, but a node answers only narrow questions. Looking up one thing, charting many and feeding an app take different tools, and privacy chains hide much of it.",
+ "tell": "First decide: look up one thing (block explorer), ask questions and chart them (SQL platform), or feed an app (indexer or API). Mark fresh data as pending until final, keep amounts in whole smallest units, and never use it to expose private people.",
+ "words": "history activity transactions onchain query records past lookup analytics",
+ "image": "pictures/chain-data.svg",
+ "url": "https://ethereum.org/developers/docs/data-and-analytics/",
+ "links": [
+  "indexer",
+  "block-explorer",
+  "rpc-provider"
+ ],
+ "next": [
+  {
+   "ask": "What do you want to do with it?",
+   "of": [
+    "block-explorer",
+    "dune-analytics",
+    "indexer",
+    "explorer-api"
+   ]
+  },
+  {
+   "ask": "Which chain?",
+   "of": [
+    "ethereum",
+    "base",
+    "solana",
+    "arbitrum",
+    "polygon",
+    "optimism",
+    "bnb-chain",
+    "avalanche"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "chain-reorg",
+    "indexer-lag",
+    "bigint-units",
+    "public-rpc-limits"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Need tax records or a money trail?",
+   "of": [
+    "crypto-tax-export",
+    "fund-tracing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "nih-plug",
+ "topic": "audio-dev",
+ "name": "NIH-plug",
+ "when": "either",
+ "say": "Write an audio plug-in in Rust",
+ "what": "A Rust framework that builds VST3 and CLAP plug-ins. Its author has it in maintenance mode, and the community fork, nice-plug, is looking for a new maintainer.",
+ "tell": "Before starting, check who maintains NIH-plug (GitHub) and its fork nice-plug (Codeberg). NIH-plug's own code is ISC, but its VST3 export uses GPLv3 bindings, so those builds must follow the GPL.",
+ "words": "crate framework nice-plug dsp daw",
+ "image": "pictures/nih-plug.svg",
+ "links": [
+  "cpal",
+  "plugin-testing"
+ ],
+ "url": "https://github.com/robbert-vdh/nih-plug",
+ "pick": "Only for Rust fans who can live with thin upkeep.",
+ "ready": [
+  {
+   "name": "NIH-plug",
+   "by": "Robbert van der Helm",
+   "url": "https://nih-plug.robbertvanderhelm.nl/",
+   "code": "https://github.com/robbert-vdh/nih-plug",
+   "licence": "ISC",
+   "note": "Maintenance mode. VST3 builds are GPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which plug-in format?",
+   "of": [
+    "clap-plugin",
+    "vst3"
+   ]
+  },
+  {
+   "ask": "How will you sell or share it?",
+   "of": [
+    "open-source-licence",
+    "merchant-of-record",
+    "digital-download"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

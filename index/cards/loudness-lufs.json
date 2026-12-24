@@ -1,0 +1,36 @@
+{
+ "id": "loudness-lufs",
+ "topic": "audio-dev",
+ "name": "Loudness meter",
+ "when": "either",
+ "say": "Measure how loud it sounds, in code",
+ "what": "Computes loudness in LUFS, which follows hearing better than peak level. Momentary, short-term and whole-programme readings differ, so say which one you mean.",
+ "tell": "Use a library that follows ITU-R BS.1770 rather than averaging samples yourself. Show momentary (400 ms), short-term (3 s) and integrated values, plus true peak. Targets differ by platform: broadcast EBU R 128 uses -23 LUFS.",
+ "words": "lufs meter lkfs bs1770 r128 measure volume integrated true peak",
+ "image": "pictures/loudness-lufs.svg",
+ "links": [
+  "loudness",
+  "compressor",
+  "limiter"
+ ],
+ "url": "https://en.wikipedia.org/wiki/EBU_R_128",
+ "ready": [
+  {
+   "name": "libebur128",
+   "by": "jiixyj",
+   "url": "https://github.com/jiixyj/libebur128",
+   "code": "https://github.com/jiixyj/libebur128",
+   "licence": "MIT",
+   "note": "C library for EBU R 128."
+  },
+  {
+   "name": "pyloudnorm",
+   "by": "csteinmetz1",
+   "url": "https://github.com/csteinmetz1/pyloudnorm",
+   "code": "https://github.com/csteinmetz1/pyloudnorm",
+   "licence": "MIT",
+   "note": "Python, BS.1770 measuring."
+  }
+ ],
+ "colour": "#a793f5"
+}

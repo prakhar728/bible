@@ -1,0 +1,28 @@
+{
+ "id": "learning-to-rank",
+ "topic": "recommendations",
+ "name": "Learning to rank",
+ "when": "later",
+ "say": "Let clicks teach the search order",
+ "what": "Trains a model to order a list correctly, from examples of which results were better. Click data is tempting but slanted: things at the top get clicked partly for being there.",
+ "tell": "Group training rows by query or request, use a ranking objective such as LambdaMART (XGBoost: XGBRanker with rank:ndcg and qid), correct for position bias, and split train and test by time. Compare with your hand-written ordering first.",
+ "words": "ltr lambdamart lambdarank pairwise listwise train ranking from clicks",
+ "image": "pictures/learning-to-rank.svg",
+ "url": "https://en.wikipedia.org/wiki/Learning_to_rank",
+ "links": [
+  "ndcg",
+  "position-bias",
+  "ranking-model"
+ ],
+ "ready": [
+  {
+   "name": "XGBoost",
+   "by": "DMLC community",
+   "url": "https://xgboost.readthedocs.io/en/stable/tutorials/learning_to_rank.html",
+   "code": "https://github.com/dmlc/xgboost",
+   "licence": "Apache-2.0",
+   "note": "Its ranking guide covers LambdaMART."
+  }
+ ],
+ "colour": "#f5a25d"
+}

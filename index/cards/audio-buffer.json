@@ -1,0 +1,18 @@
+{
+ "id": "audio-buffer",
+ "topic": "audio-dev",
+ "name": "Audio buffer",
+ "when": "now",
+ "say": "Where does the sound sit before it plays?",
+ "what": "A short run of numbers, each one a tiny step of the sound wave, handled as one block. Small blocks respond sooner but leave less time to work them out.",
+ "tell": "Treat audio as arrays of numbers, usually decimals from -1 to 1, with a sample rate and a channel count. Never assume the block size: read it every time. In a browser, keep AudioBuffer for short clips (MDN suggests under 45 seconds) and stream longer files.",
+ "words": "samples chunk of sound pcm frames audio data raw numbers",
+ "image": "pictures/audio-buffer.svg",
+ "links": [
+  "sample-rate",
+  "audio-callback",
+  "buffer-size-latency"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/AudioBuffer",
+ "colour": "#a793f5"
+}

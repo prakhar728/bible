@@ -1,0 +1,37 @@
+{
+ "id": "tokenised-stock",
+ "topic": "real-assets",
+ "name": "Tokenised stock",
+ "when": "either",
+ "say": "Buy a company share as a token",
+ "what": "A token tied to a company’s share. Some are the real share in a new record; many are only a promise from a middleman that tracks the price, with no vote and perhaps no dividend.",
+ "tell": "Tell buyers which kind it is, what they own, whether they get votes and dividends, and what happens if the provider fails. Never imply the company backs it if it does not. These are securities in many countries: get legal advice for each one you sell in.",
+ "words": "equity shares listed company price tracker synthetic dividend vote rwa",
+ "url": "https://www.esma.europa.eu/sites/default/files/2025-09/ESMA75-1322421554-607%5FNatasha%5FCazenave%5Fs%5FKeynote%5FSpeech%5Fat%5FCapital%5FMarkets%5Fin%5FDigital%5FAge%5F%5F1-2%5FSeptember%5F2025.pdf",
+ "image": "pictures/tokenised-stock.svg",
+ "pick": "For company shares. Check what rights come with the token.",
+ "links": [
+  "real-world-asset",
+  "security-token",
+  "corporate-action-onchain"
+ ],
+ "next": [
+  {
+   "ask": "Who may hold it?",
+   "of": [
+    "whitelist-investor",
+    "accredited-investor"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "oracle-manipulation",
+    "stale-price-feed",
+    "key-compromise"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

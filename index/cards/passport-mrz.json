@@ -1,0 +1,22 @@
+{
+ "id": "passport-mrz",
+ "topic": "digital-identity",
+ "name": "Machine readable zone",
+ "when": "either",
+ "say": "Read those <<<< lines on a passport",
+ "what": "The lines of letters, numbers and < marks at the bottom of a passport’s photo page, laid out to a world standard so software can read name, number and dates. It is printed text, so anyone can fake it.",
+ "tell": "Read it with OCR tuned for the MRZ, parse it by the ICAO 9303 layout and verify the check digits. Treat a pass only as a correct read, not proof the document is real. Names are shortened and lose accents, so let people correct the display name.",
+ "words": "mrz passport bottom lines ocr-b chevrons scan id number fill form icao check digit",
+ "image": "pictures/passport-mrz.svg",
+ "url": "https://en.wikipedia.org/wiki/Machine-readable_passport",
+ "links": [
+  "nfc-passport",
+  "ocr",
+  "document-verification"
+ ],
+ "aka": [
+  "MRZ"
+ ],
+ "pick": "Pick this to fill in a form from a passport photo page.",
+ "colour": "#74a9f7"
+}

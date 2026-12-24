@@ -1,0 +1,23 @@
+{
+ "id": "biquad-filter",
+ "topic": "audio-dev",
+ "name": "Biquad filter",
+ "when": "either",
+ "say": "Cut the highs or boost the bass in code",
+ "what": "A small, cheap filter that remembers a few past samples. The same formula gives low-pass, high-pass, peak and shelf shapes. One on its own cuts gently.",
+ "tell": "Use the built-in node or the Audio EQ Cookbook formulas for the coefficients instead of inventing them. Set frequency in hertz and Q, change them smoothly, and stack two or more for a steeper cut (Web Audio: BiquadFilterNode).",
+ "words": "eq low pass high pass band shelf coefficients iir resonance q cutoff",
+ "image": "pictures/biquad-filter.svg",
+ "try": {
+  "off": "pictures/biquad-filter-off.svg",
+  "on": "pictures/biquad-filter-on.svg",
+  "see": "The orange line is the filter. On, the high bars sink and a small bump rings out."
+ },
+ "links": [
+  "low-pass-filter",
+  "equalizer",
+  "parameter-smoothing"
+ ],
+ "url": "https://www.w3.org/TR/audio-eq-cookbook/",
+ "colour": "#a793f5"
+}

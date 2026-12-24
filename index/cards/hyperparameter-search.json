@@ -1,0 +1,28 @@
+{
+ "id": "hyperparameter-search",
+ "topic": "ml-tools",
+ "name": "Hyperparameter search",
+ "when": "later",
+ "say": "Try lots of settings and keep the best",
+ "what": "A model has dials set before training, such as tree depth. This tries many combinations and keeps the best scorer. It costs computer time, and picking the best of many flatters the score.",
+ "tell": "Get a default model working first. Tune with cross-validation on training data, using random or smarter search over a wide range and a fixed budget. Judge the winner once on data the search never saw.",
+ "words": "hyperparameter tuning grid search random search tune model settings knobs optimise",
+ "image": "pictures/hyperparameter-search.svg",
+ "url": "https://scikit-learn.org/stable/modules/grid_search.html",
+ "colour": "#56c7c0",
+ "links": [
+  "overfitting",
+  "cross-validation-ml"
+ ],
+ "pick": "Pick plain grid or random search when settings are few.",
+ "next": [
+  {
+   "ask": "Which tool runs it?",
+   "of": [
+    "optuna",
+    "scikit-learn",
+    "automl"
+   ]
+  }
+ ]
+}

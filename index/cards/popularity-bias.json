@@ -1,0 +1,32 @@
+{
+ "id": "popularity-bias",
+ "topic": "recommendations",
+ "name": "Popularity bias",
+ "when": "later",
+ "say": "Why does everyone see the same hits?",
+ "what": "A recommender tends to push what is already popular; being shown earns those items more clicks, so they grow further while good niche things stay unseen.",
+ "tell": "Track what share of all impressions goes to the top items and how much of the catalogue is ever shown. Damp very popular items in the score or in training samples, reserve some slots for less-seen items, and keep a popularity-only list as the baseline to beat.",
+ "words": "winners keep winning hits only niche invisible snowball superstar blockbuster",
+ "image": "pictures/popularity-bias.svg",
+ "url": "https://developers.google.com/machine-learning/recommendation/dnn/softmax",
+ "links": [
+  "position-bias",
+  "trending-list"
+ ],
+ "try": {
+  "off": "pictures/popularity-bias-off.svg",
+  "on": "pictures/popularity-bias-on.svg",
+  "see": "Six items’ views. Off, one swallows them; on, more get seen."
+ },
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "exploration-exploitation",
+    "diversity-feed",
+    "re-ranking-rules"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

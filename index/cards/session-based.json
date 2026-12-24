@@ -1,0 +1,28 @@
+{
+ "id": "session-based",
+ "topic": "recommendations",
+ "name": "Session-based suggestions",
+ "when": "later",
+ "say": "Guess from what I’m doing right now",
+ "what": "Uses only the last few actions in this visit to guess the next, so it works for visitors who aren't signed in. It forgets long-term taste and can be thrown off by one stray click.",
+ "tell": "Keep the recent items of the current visit and give newer ones more weight. Start with “items often viewed next” counts before training a sequence model. Forget the session after a period of inactivity.",
+ "words": "anonymous visitor recent clicks next item sequential right now this visit",
+ "image": "pictures/session-based.svg",
+ "url": "https://arxiv.org/abs/1511.06939",
+ "pick": "Pick this for visitors with no account or long history.",
+ "links": [
+  "cold-start-recommendation",
+  "similar-items"
+ ],
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "offline-replay",
+    "ab-test",
+    "interleaved-ranking-test"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

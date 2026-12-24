@@ -1,0 +1,27 @@
+{
+ "id": "plugin-testing",
+ "topic": "audio-dev",
+ "name": "Plugin testing",
+ "when": "either",
+ "say": "Will my plug-in crash their music program?",
+ "what": "Running a plug-in through automated checks that load it, change its settings and reopen it, to catch crashes before users do. Passing doesn't mean it sounds right.",
+ "tell": "Run pluginval on VST3 and Audio Unit builds in CI, clap-validator on CLAP and Apple's auval on Audio Units. Then try it by hand in the music programs your users have, including save and reload.",
+ "words": "pluginval auval clap-validator daw crash test ci qa",
+ "image": "pictures/plugin-testing.svg",
+ "links": [
+  "juce",
+  "vst3"
+ ],
+ "url": "https://github.com/Tracktion/pluginval",
+ "ready": [
+  {
+   "name": "pluginval",
+   "by": "Tracktion",
+   "url": "https://github.com/Tracktion/pluginval",
+   "code": "https://github.com/Tracktion/pluginval",
+   "licence": "GPL-3.0",
+   "note": "Stress-tests VST3 and AU. GPL."
+  }
+ ],
+ "colour": "#a793f5"
+}

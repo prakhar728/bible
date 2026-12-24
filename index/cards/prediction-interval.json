@@ -1,0 +1,33 @@
+{
+ "id": "prediction-interval",
+ "topic": "ml-tools",
+ "name": "Prediction interval",
+ "when": "later",
+ "say": "Give me a range, not just one number",
+ "what": "A low and high value that the real result should fall between a chosen share of the time, such as 90%. It grows wider when unsure. A sudden change in the world can push results outside it.",
+ "tell": "Show the range with the estimate and say its level. Check on held-back data that about that share of results land inside. For any model, conformal prediction adds ranges; time series need a time-aware method.",
+ "words": "uncertainty range forecast band conformal quantile best and worst case",
+ "image": "pictures/prediction-interval.svg",
+ "url": "https://otexts.com/fpp3/toolbox.html#sec-prediction-intervals",
+ "colour": "#56c7c0",
+ "ready": [
+  {
+   "name": "MAPIE",
+   "by": "scikit-learn-contrib",
+   "url": "https://mapie.readthedocs.io/en/stable/",
+   "code": "https://github.com/scikit-learn-contrib/MAPIE",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Conformal ranges for your model."
+  }
+ ],
+ "links": [
+  "confidence-interval",
+  "forecasting",
+  "regression-model"
+ ],
+ "try": {
+  "off": "pictures/prediction-interval-off.svg",
+  "on": "pictures/prediction-interval-on.svg",
+  "see": "Same guess. On, a band shows how far off it may be."
+ }
+}

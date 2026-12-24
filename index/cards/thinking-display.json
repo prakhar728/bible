@@ -1,0 +1,29 @@
+{
+ "id": "thinking-display",
+ "topic": "ai-interface",
+ "name": "Thinking display",
+ "when": "later",
+ "say": "Let me peek at how it worked that out",
+ "what": "A folded line saying “Thought for a while” that opens to show the model's reasoning or a summary of it. It builds trust and helps spot wrong turns, but it is not a sure record of why the model answered.",
+ "tell": "Show “Thinking” while reasoning streams, then fold it into one line the person can open. Keep it visually quieter than the answer. Use the summary your model provider returns, never invent steps, and don't put secrets or the system prompt in it.",
+ "words": "reasoning collapsible thought for seconds thinking box show work",
+ "image": "pictures/thinking-display.svg",
+ "pick": "Pick this when a reasoning model thinks before answering.",
+ "ready": [
+  {
+   "name": "shadcn Reasoning",
+   "by": "shadcn",
+   "url": "https://ui.shadcn.com/docs/ai-elements/base/reasoning",
+   "code": "https://github.com/shadcn-ui/ui",
+   "licence": "MIT",
+   "note": "React. Opens, then folds itself"
+  }
+ ],
+ "links": [
+  "reasoning-model",
+  "tool-call-display",
+  "reasoning-effort"
+ ],
+ "url": "https://www.shapeof.ai/patterns/stream-of-thought",
+ "colour": "#a793f5"
+}

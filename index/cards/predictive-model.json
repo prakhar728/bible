@@ -1,0 +1,54 @@
+{
+ "id": "predictive-model",
+ "topic": "ml-tools",
+ "name": "Predictive model",
+ "when": "either",
+ "say": "Guess what happens next, using my data",
+ "what": "A program that learns patterns from past rows, such as orders or visits, and guesses an unknown for a new one. It only knows what was in those rows, so a changed world can fool it.",
+ "tell": "Write down the one thing to guess, when the guess is needed and what will be done with it. Use only data that exists at that moment. Score a very simple rule first, then a model, on data held back from training.",
+ "words": "machine learning spreadsheet predict outcome future tabular ai from my data predictive analytics",
+ "image": "pictures/predictive-model.svg",
+ "url": "https://en.wikipedia.org/wiki/Predictive_modelling",
+ "colour": "#56c7c0",
+ "links": [
+  "baseline-model"
+ ],
+ "next": [
+  {
+   "ask": "What answer do you want?",
+   "of": [
+    "classification",
+    "regression-model",
+    "forecasting",
+    "clustering",
+    "survival-analysis"
+   ]
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "scikit-learn",
+    "automl",
+    "xgboost",
+    "tabular-foundation-model"
+   ]
+  },
+  {
+   "ask": "How will you test it honestly?",
+   "of": [
+    "train-test-split",
+    "cross-validation-ml"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "data-leakage",
+    "overfitting",
+    "training-serving-skew",
+    "model-drift"
+   ],
+   "maybe": true
+  }
+ ]
+}

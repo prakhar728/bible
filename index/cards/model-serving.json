@@ -1,0 +1,38 @@
+{
+ "id": "model-serving",
+ "topic": "ml-tools",
+ "name": "Model serving",
+ "when": "now",
+ "say": "Let my app ask the model for answers",
+ "what": "Puts a trained model where software can use it: behind a web address, inside the app, or run on a schedule. You now have to handle bad inputs, versions, speed and cost.",
+ "tell": "If answers can be a few hours old, compute them in a batch job; otherwise expose one typed endpoint. Load the model once, validate inputs, log the model version with each answer, and only load model files you trust.",
+ "words": "deploy model inference api endpoint prediction service production host model rest",
+ "image": "pictures/model-serving.svg",
+ "url": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/static-vs-dynamic-inference",
+ "colour": "#56c7c0",
+ "links": [
+  "model-monitoring",
+  "model-registry"
+ ],
+ "next": [
+  {
+   "ask": "How will it serve guesses?",
+   "of": [
+    "batch-processing",
+    "bentoml",
+    "fastapi",
+    "onnx-runtime",
+    "mlflow"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "training-serving-skew",
+    "pickle-risk",
+    "model-drift"
+   ],
+   "maybe": true
+  }
+ ]
+}
