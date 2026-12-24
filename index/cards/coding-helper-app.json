@@ -1,0 +1,65 @@
+{
+ "id": "coding-helper-app",
+ "topic": "ai-app-kinds",
+ "name": "Coding helper",
+ "when": "either",
+ "say": "A helper that knows my code and explains it",
+ "what": "A tool that reads a project and explains, suggests or changes code. Good at routine work, but it can invent functions or packages and break things that looked unrelated.",
+ "tell": "Build a coding helper for one codebase. Find the relevant files before answering, show changes as a diff the person accepts, run the tests after edits, and run commands only in a sandbox or after asking. Never send secrets to the model.",
+ "words": "code assistant copilot pair programmer explain repo developer tool ide",
+ "image": "pictures/coding-helper-app.svg",
+ "pick": "Pick this when your users write software.",
+ "links": [
+  "coding-agent",
+  "hallucinated-package",
+  "secret-in-prompt"
+ ],
+ "url": "https://code.claude.com/docs/en/overview",
+ "ready": [
+  {
+   "name": "Cline",
+   "by": "Cline",
+   "url": "https://docs.cline.bot/",
+   "code": "https://github.com/cline/cline",
+   "licence": "Apache-2.0",
+   "note": "Joining Replit. Bring your own model key."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "frontier-model",
+    "code-model",
+    "local-coding-model"
+   ]
+  },
+  {
+   "ask": "Where does its knowledge come from?",
+   "of": [
+    "code-search",
+    "tool-calling",
+    "mcp-server",
+    "long-context-vs-rag"
+   ]
+  },
+  {
+   "ask": "What may it do alone?",
+   "of": [
+    "agent-sandbox",
+    "human-approval",
+    "tool-permission"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "code-grader",
+    "agent-eval",
+    "eval-dataset",
+    "ai-generated-code-review"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

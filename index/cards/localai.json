@@ -1,0 +1,40 @@
+{
+ "id": "localai",
+ "topic": "local-ai-apps",
+ "name": "LocalAI",
+ "when": "either",
+ "say": "My own copy of the OpenAI API",
+ "what": "A self-hosted server that runs chat, image and speech models behind addresses shaped like the OpenAI and Anthropic APIs, so existing code can point at it. Features still differ between models and backends.",
+ "tell": "Install it or run it with Docker, change the base URL in your client, and test every call you rely on. Login is off until you turn it on: set LOCALAI_API_KEY or LOCALAI_AUTH=true before others can reach it.",
+ "words": "openai compatible drop in replacement self hosted server docker multimodal",
+ "image": "pictures/localai.svg",
+ "url": "https://localai.io/",
+ "links": [
+  "ollama-api",
+  "self-hosted-model",
+  "vllm"
+ ],
+ "pick": "Pick this for one server covering text, pictures and speech.",
+ "ready": [
+  {
+   "name": "LocalAI",
+   "by": "Ettore Di Giacinto",
+   "url": "https://localai.io",
+   "code": "https://github.com/mudler/LocalAI",
+   "licence": "MIT",
+   "note": "OpenAI-style API. Docker images."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which jobs will it do?",
+   "of": [
+    "local-embeddings",
+    "local-speech-model",
+    "local-image-model"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

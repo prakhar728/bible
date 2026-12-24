@@ -1,0 +1,36 @@
+{
+ "id": "gcp-cloud-sql",
+ "topic": "aws-google-azure",
+ "name": "Cloud SQL",
+ "when": "either",
+ "say": "Google looks after my SQL database",
+ "what": "Google Cloud’s managed MySQL, PostgreSQL or SQL Server. It handles backups, updates and failover when set up for them. An instance is a machine that keeps running, so it costs money even when nobody calls.",
+ "tell": "Choose PostgreSQL unless something needs another engine. Prefer a private IP; otherwise connect through the Cloud SQL Auth Proxy or connectors, never an open address list. Turn on backups and test a restore, and pool connections from serverless code.",
+ "words": "gcp managed postgres hosted database google relational tables",
+ "image": "pictures/gcp-cloud-sql.svg",
+ "url": "https://docs.cloud.google.com/sql/docs/introduction",
+ "links": [
+  "managed-database",
+  "google-cloud",
+  "firestore"
+ ],
+ "pick": "Pick this for SQL tables inside a Google Cloud app.",
+ "next": [
+  {
+   "ask": "Which database?",
+   "of": [
+    "postgresql",
+    "mysql"
+   ]
+  },
+  {
+   "ask": "What still needs doing?",
+   "of": [
+    "restore-test",
+    "connection-pool"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

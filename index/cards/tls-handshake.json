@@ -1,0 +1,30 @@
+{
+ "id": "tls-handshake",
+ "topic": "networking-basics",
+ "name": "TLS handshake",
+ "when": "later",
+ "say": "How do they agree on a secret in public?",
+ "what": "The short exchange before any private data moves: the two sides pick the rules, the server shows its certificate, and both work out a shared key that an onlooker can’t. It adds a wait to each new connection.",
+ "tell": "Use a current library’s defaults with TLS 1.3 (1.2 at oldest); never switch off certificate checks. Keep the hybrid X25519MLKEM768 key exchange on (OpenSSL 3.5 and Go 1.24 offer it by default) and keep algorithms easy to swap, checking current guidance. Reuse connections.",
+ "words": "tls 1.3 ssl negotiation secure setup client hello cipher",
+ "image": "pictures/tls-handshake.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security",
+ "links": [
+  "https-certificate",
+  "post-quantum",
+  "keep-alive"
+ ],
+ "next": [
+  {
+   "ask": "What else can you tighten?",
+   "of": [
+    "hsts",
+    "encrypted-client-hello",
+    "mutual-tls",
+    "certificate-pinning"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "azure-rbac",
+ "topic": "aws-google-azure",
+ "name": "Azure RBAC",
+ "when": "now",
+ "say": "Who can touch what on Microsoft’s cloud?",
+ "what": "Azure’s permission system: you assign a role to a person or app at a level (subscription, resource group or one resource), and everything below inherits it. A broad role such as Owner at the top opens far more than intended.",
+ "tell": "Give the narrowest built-in role at the smallest scope that works, preferably to groups. Keep very few subscription owners (Microsoft says at most 3). Let apps use a managed identity instead of passwords, and review role assignments now and then.",
+ "words": "permissions roles owner contributor reader access control microsoft iam",
+ "aka": [
+  "Azure role-based access control"
+ ],
+ "url": "https://learn.microsoft.com/en-us/azure/role-based-access-control/overview",
+ "links": [
+  "least-privilege",
+  "azure-entra",
+  "azure-start"
+ ],
+ "image": "pictures/azure-rbac.svg",
+ "next": [
+  {
+   "ask": "How do you keep it tight?",
+   "of": [
+    "access-review",
+    "cloud-posture"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "privilege-escalation",
+    "exposed-secrets"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

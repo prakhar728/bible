@@ -1,0 +1,35 @@
+{
+ "id": "cache-stampede",
+ "topic": "nosql-cache",
+ "name": "Cache stampede",
+ "when": "later",
+ "say": "One copy expires and the database gets mobbed",
+ "what": "A popular cached item runs out, and every request that misses rebuilds it at the same moment. The database is swamped, which can stop the copy ever being saved again.",
+ "tell": "For busy keys, let one request rebuild while the others get the old copy or wait. Take a short lock per key (SET key value NX PX …), or refresh in the background before expiry. Add a random spread to expiry times so keys don’t run out together.",
+ "words": "dogpile dog piling expired popular entry database overload miss storm",
+ "image": "pictures/cache-stampede.svg",
+ "url": "https://en.wikipedia.org/wiki/Cache_stampede",
+ "aka": [
+  "Dog-piling"
+ ],
+ "try": {
+  "off": "pictures/cache-stampede-off.svg",
+  "on": "pictures/cache-stampede-on.svg",
+  "see": "Off, everyone hits the database. On, one goes and the rest get the old copy."
+ },
+ "links": [
+  "thundering-herd",
+  "cache-aside",
+  "time-to-live"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "stale-while-revalidate",
+    "redis-lock"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

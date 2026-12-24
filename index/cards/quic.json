@@ -1,0 +1,49 @@
+{
+ "id": "quic",
+ "topic": "networking-basics",
+ "name": "QUIC",
+ "when": "later",
+ "say": "Don’t let one lost bit freeze everything",
+ "what": "A newer way to carry data, built on UDP. It encrypts from the start, keeps several streams apart so a loss in one doesn’t hold up the others, and can survive a switch from Wi-Fi to mobile. Some networks block it.",
+ "tell": "Don’t write your own: turn on HTTP/3 at your host or CDN, or use a maintained library for custom protocols. Allow UDP port 443 and keep a TCP fallback for networks that block it. Treat 0-RTT data as repeatable: use it only for requests that are safe to run twice.",
+ "words": "udp transport head of line blocking multiplexed streams 0-rtt wifi to mobile",
+ "image": "pictures/quic.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc9000.html",
+ "links": [
+  "http3",
+  "tcp-and-udp",
+  "tls-handshake"
+ ],
+ "try": {
+  "off": "pictures/quic-off.svg",
+  "on": "pictures/quic-on.svg",
+  "see": "One piece is lost. Off, every line turns red and stops. On, only its own line."
+ },
+ "ready": [
+  {
+   "name": "quic-go",
+   "by": "quic-go team",
+   "url": "https://quic-go.net",
+   "code": "https://github.com/quic-go/quic-go",
+   "licence": "MIT",
+   "note": "QUIC and HTTP/3 library for Go."
+  },
+  {
+   "name": "quiche",
+   "by": "Cloudflare",
+   "url": "https://github.com/cloudflare/quiche",
+   "code": "https://github.com/cloudflare/quiche",
+   "licence": "BSD-2-Clause",
+   "note": "Rust library, also callable from C."
+  },
+  {
+   "name": "MsQuic",
+   "by": "Microsoft",
+   "url": "https://github.com/microsoft/msquic",
+   "code": "https://github.com/microsoft/msquic",
+   "licence": "MIT",
+   "note": "C library, runs on several systems."
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "lm-studio",
+ "topic": "local-ai-apps",
+ "name": "LM Studio",
+ "when": "either",
+ "say": "An app where I just pick a model and chat",
+ "what": "A free desktop app for finding, downloading and chatting with local models, with a server for your code. It works offline once models are downloaded. It is not open source, and its maker’s newer app, Bionic, also offers cloud models.",
+ "tell": "Download a model that fits the machine, chat in the app, and start the local server only when code needs it (port 1234). It does not ask for a password by default: turn authentication on before serving a network.",
+ "words": "lmstudio desktop app download models beginner windows mac no commands",
+ "image": "pictures/lm-studio.svg",
+ "url": "https://lmstudio.ai/docs/app/offline",
+ "links": [
+  "ollama",
+  "jan-ai",
+  "gguf"
+ ],
+ "pick": "Pick this for a polished window and no commands.",
+ "ready": [
+  {
+   "name": "lms",
+   "by": "LM Studio",
+   "url": "https://lmstudio.ai/docs/app",
+   "code": "https://github.com/lmstudio-ai/lms",
+   "licence": "MIT",
+   "note": "Only the command tool. The app is closed."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which file do you download?",
+   "of": [
+    "quantisation-choice",
+    "local-model-choice"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "local-server-exposure",
+    "context-size-local",
+    "keep-model-loaded"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "anycast",
+ "topic": "networking-basics",
+ "name": "Anycast",
+ "when": "later",
+ "say": "One address, but the nearest one answers",
+ "what": "The same address is announced from many places, and the internet’s routing takes you to the closest one by its own measure, which isn’t always the closest on a map. Big name servers and delivery networks use it.",
+ "tell": "You normally get this from a provider rather than build it: choose a DNS host or CDN that uses anycast. Keep each location able to answer alone, with no memory of the visitor, because routes can shift mid-conversation. Test from several countries.",
+ "words": "same ip many locations closest copy global edge one address everywhere",
+ "image": "pictures/anycast.svg",
+ "url": "https://en.wikipedia.org/wiki/Anycast",
+ "links": [
+  "cdn",
+  "bgp",
+  "lb"
+ ],
+ "try": {
+  "off": "pictures/anycast-off.svg",
+  "on": "pictures/anycast-on.svg",
+  "see": "Off, every visitor crosses the world to one server. On, each reaches a near copy."
+ },
+ "seen": "The internet’s root name servers use it.",
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "delegated-account",
+ "topic": "wallet-kits",
+ "name": "Delegated account",
+ "when": "later",
+ "say": "Is my old address running someone's code?",
+ "what": "After EIP-7702, an ordinary Ethereum address can point to contract code. A wallet should show this clearly and offer to undo it, since bad code there can take everything.",
+ "tell": "Read the account's code on each chain: a value starting 0xef0100 means it is delegated to the address that follows. Name that contract, warn if it is not one you trust, and offer to clear it by delegating to the zero address. Never let a website choose what to delegate to.",
+ "words": "7702 delegation check upgraded eoa remove code authorisation status",
+ "image": "pictures/delegated-account.svg",
+ "links": [
+  "eip-7702",
+  "smart-account",
+  "wallet-drainer"
+ ],
+ "url": "https://ethereum.org/roadmap/pectra/7702/",
+ "colour": "#f5a25d"
+}

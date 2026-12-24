@@ -1,0 +1,31 @@
+{
+ "id": "verify-email-screen",
+ "topic": "forms-payments-ux",
+ "name": "Check your email",
+ "when": "now",
+ "say": "The “we sent you a link” page",
+ "what": "The waiting page after sign-up, while someone goes to their inbox. Show the address, let them fix a typo and send again. Without that, a mistyped letter is a dead end.",
+ "tell": "After sign-up, show the address the message went to, with Resend and Change email actions. Expire the link, and make it work once. Let people use the harmless parts before confirming if you can.",
+ "words": "confirm email verify inbox activation link sent again account pending",
+ "image": "pictures/verify-email-screen.svg",
+ "links": [
+  "email-verification",
+  "magic-link"
+ ],
+ "url": "https://design-system.service.gov.uk/patterns/confirm-an-email-address/",
+ "try": {
+  "off": "pictures/verify-email-screen-off.svg",
+  "on": "pictures/verify-email-screen-on.svg",
+  "see": "They mistyped their address. Off, they wait for ever. On, they can fix it."
+ },
+ "next": [
+  {
+   "ask": "What do they get in the email?",
+   "of": [
+    "magic-link",
+    "one-time-code-input"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

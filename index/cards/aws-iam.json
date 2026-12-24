@@ -1,0 +1,49 @@
+{
+ "id": "aws-iam",
+ "topic": "aws-google-azure",
+ "name": "AWS IAM",
+ "when": "now",
+ "say": "Who is allowed to touch what on Amazon?",
+ "what": "Identity and Access Management: Amazon’s rules for which person or program may do which action on which thing. Nothing is allowed until a policy says so. Broad “everything” policies are easy to write and hard to take back.",
+ "tell": "Give people temporary credentials through single sign-on (IAM Identity Center) and give programs IAM roles, not long-lived access keys. Start narrow and add only what an error shows is needed. Require multi-factor sign-in, and remove users, roles and keys that go unused.",
+ "words": "permissions policy role user access denied amazon identity access management keys",
+ "image": "pictures/aws-iam.svg",
+ "try": {
+  "off": "pictures/aws-iam-off.svg",
+  "on": "pictures/aws-iam-on.svg",
+  "see": "A program knocks on three doors. Off, all open. On, only the one it needs."
+ },
+ "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html",
+ "links": [
+  "least-privilege",
+  "aws-account-setup",
+  "workload-identity"
+ ],
+ "next": [
+  {
+   "ask": "How will your pipeline sign in?",
+   "of": [
+    "ci-oidc",
+    "secrets-manager"
+   ]
+  },
+  {
+   "ask": "How do you keep it tight?",
+   "of": [
+    "access-review",
+    "cloud-posture",
+    "iac-scanning"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "exposed-secrets",
+    "privilege-escalation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,55 @@
+{
+ "id": "local-ai-start",
+ "topic": "local-ai-apps",
+ "name": "AI on my own computer",
+ "when": "either",
+ "say": "I want a chatbot that runs on my computer",
+ "what": "You install a program, download a model once, then chat with the text staying on your machine. Small models are weaker than the big online ones, and some apps also offer cloud models, so check which you picked.",
+ "tell": "Pick a runner app, check the machine’s memory, and download a model that fits with room to spare. Keep cloud features off, then disconnect the network and confirm a chat still works.",
+ "words": "offline chatgpt private assistant self hosted llm desktop no internet getting started",
+ "image": "pictures/local-ai-start.svg",
+ "url": "https://huggingface.co/docs/hub/local-apps",
+ "links": [
+  "local-models",
+  "on-device-model",
+  "local-vs-cloud"
+ ],
+ "next": [
+  {
+   "ask": "Will your computer manage?",
+   "of": [
+    "gpu-memory-need",
+    "apple-silicon-ai",
+    "npu-inference"
+   ]
+  },
+  {
+   "ask": "Which app will you use?",
+   "of": [
+    "ollama",
+    "lm-studio",
+    "jan-ai",
+    "anythingllm",
+    "llamafile",
+    "koboldcpp",
+    "pocketpal"
+   ]
+  },
+  {
+   "ask": "Which model?",
+   "of": [
+    "local-model-choice",
+    "quantisation-choice"
+   ]
+  },
+  {
+   "ask": "What could still leak?",
+   "of": [
+    "local-ai-telemetry",
+    "local-server-exposure"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

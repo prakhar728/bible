@@ -1,0 +1,52 @@
+{
+ "id": "ai-form-filler",
+ "topic": "ai-app-kinds",
+ "name": "Form filler",
+ "when": "either",
+ "say": "Fill in these long boring forms for me",
+ "what": "Takes what it knows about you, or reads your papers, and fills the boxes of a form. A confident wrong entry can cost money or time, so you check before anything is submitted.",
+ "tell": "Build a form helper. Fill only from data the person gave or approved, leave unknown fields empty, never guess identity, money or health answers, mark what was filled by AI, and let the person review and submit. Store as little as possible.",
+ "words": "auto complete paperwork applications pdf form bot job application type it for me",
+ "image": "pictures/ai-form-filler.svg",
+ "pick": "Pick this when the same details get typed again and again.",
+ "links": [
+  "human-approval",
+  "browser-agent",
+  "data-minimisation"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Form_filler",
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "small-model",
+    "multimodal-model",
+    "local-models"
+   ]
+  },
+  {
+   "ask": "How does it reach the form?",
+   "of": [
+    "pdf-form-fill",
+    "browser-agent",
+    "tool-calling"
+   ]
+  },
+  {
+   "ask": "What may it do alone?",
+   "of": [
+    "human-approval",
+    "tool-permission"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "code-grader",
+    "golden-answers",
+    "human-review-ai"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "dns-lookup",
+ "topic": "networking-basics",
+ "name": "DNS lookup",
+ "when": "later",
+ "say": "How does a name turn into a server?",
+ "what": "Your device asks a resolver (a helper that does the asking), which checks what it has saved, or asks one name server after another until the site’s own one replies with the address.",
+ "tell": "When a name fails, test the lookup on its own before blaming the app: run dig example.com (or nslookup), compare with a second resolver such as dig @1.1.1.1 example.com, and use dig +trace to follow the chain from the root. In code, never save an address for ever.",
+ "words": "name resolution resolver nameserver dig nslookup cannot find server host not found",
+ "image": "pictures/dns-lookup.svg",
+ "url": "https://en.wikipedia.org/wiki/Domain_Name_System",
+ "links": [
+  "dns",
+  "dns-record",
+  "hosts-file"
+ ],
+ "aka": [
+  "DNS resolution",
+  "Name resolution"
+ ],
+ "next": [
+  {
+   "ask": "How do you protect the lookup?",
+   "of": [
+    "encrypted-dns",
+    "dnssec"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "llamafile",
+ "topic": "local-ai-apps",
+ "name": "llamafile",
+ "when": "either",
+ "say": "One file I double-click and it just runs",
+ "what": "Packs a model and the program to run it into one executable that works on several operating systems with no installation. Windows cannot run a single executable over 4 GB.",
+ "tell": "Download a llamafile from a publisher you trust, make it executable (add .exe on Windows) and run it. For larger models on Windows, run the llamafile program with a separate GGUF file.",
+ "words": "single file executable portable no install mozilla llama usb stick",
+ "image": "pictures/llamafile.svg",
+ "url": "https://docs.mozilla.ai/llamafile",
+ "links": [
+  "llama-cpp",
+  "gguf",
+  "koboldcpp"
+ ],
+ "pick": "Pick this to hand someone one file, with nothing to install.",
+ "ready": [
+  {
+   "name": "llamafile",
+   "by": "Mozilla.ai",
+   "url": "https://docs.mozilla.ai/llamafile",
+   "code": "https://github.com/mozilla-ai/llamafile",
+   "licence": "Apache-2.0",
+   "note": "Also has whisperfile for speech. MIT parts."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which model inside?",
+   "of": [
+    "local-model-choice",
+    "quantisation-choice"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

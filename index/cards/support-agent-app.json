@@ -1,0 +1,55 @@
+{
+ "id": "support-agent-app",
+ "topic": "ai-app-kinds",
+ "name": "Support agent",
+ "when": "either",
+ "say": "A bot that answers our customers at night",
+ "what": "A chat that answers customers from your help pages, can look up an order and passes hard cases to a person. It can promise things you never offered, so limit what it may say and do.",
+ "tell": "Build a support chat. Answer only from our help content and the signed-in customer’s own records. Say it is an AI. Hand over to a person when asked, when unsure, or for money and complaints, passing the whole chat along. Test with real past questions before launch.",
+ "words": "customer service bot helpdesk tickets support chat faq out of hours refunds",
+ "image": "pictures/support-agent-app.svg",
+ "pick": "Pick this when the same customer questions arrive all day.",
+ "links": [
+  "human-handoff",
+  "ai-disclosure",
+  "grounded-answer"
+ ],
+ "url": "https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat",
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "small-model",
+    "frontier-model",
+    "open-weight-model"
+   ]
+  },
+  {
+   "ask": "Where does its knowledge come from?",
+   "of": [
+    "rag",
+    "tool-calling",
+    "mcp-server",
+    "hybrid-search"
+   ]
+  },
+  {
+   "ask": "What may it do alone?",
+   "of": [
+    "human-handoff",
+    "human-approval",
+    "tool-permission"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "eval-dataset",
+    "llm-as-judge",
+    "llm-tracing",
+    "user-feedback-ai"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

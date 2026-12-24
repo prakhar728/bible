@@ -1,0 +1,32 @@
+{
+ "id": "local-ai-telemetry",
+ "topic": "local-ai-apps",
+ "name": "Does it phone home?",
+ "when": "later",
+ "say": "Is my offline AI secretly phoning home?",
+ "what": "A local model does not mean a silent app. Apps may send usage statistics, check for updates, fetch model lists or offer cloud models. Each has its own defaults and switches.",
+ "tell": "Read the app’s privacy page, turn off analytics and cloud features (Ollama: disable_ollama_cloud; AnythingLLM: DISABLE_TELEMETRY), then watch or block its network traffic. Recheck after updates.",
+ "words": "analytics usage data privacy tracking offline phone home leaking",
+ "image": "pictures/local-ai-telemetry.svg",
+ "url": "https://docs.ollama.com/faq",
+ "try": {
+  "off": "pictures/local-ai-telemetry-off.svg",
+  "on": "pictures/local-ai-telemetry-on.svg",
+  "see": "The chat is the same. Switched off, the usage data stops at the wall."
+ },
+ "links": [
+  "local-models",
+  "air-gapped-ai",
+  "prompt-logging"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "firewall",
+    "air-gapped-ai"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

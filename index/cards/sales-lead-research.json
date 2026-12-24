@@ -1,0 +1,53 @@
+{
+ "id": "sales-lead-research",
+ "topic": "ai-app-kinds",
+ "name": "Lead research",
+ "when": "either",
+ "say": "Look up a company before I email them",
+ "what": "Gathers public facts about a company and the right contact, then drafts a short brief or email. Facts go stale or get mixed up, and collecting people’s details is covered by privacy law.",
+ "tell": "Build a research brief: company facts with a source and date for each, respect site terms, keep only work details you need, and have a person write or approve the message. Privacy and marketing laws differ by country; under EU GDPR, tell people where you got their data and stop when they object.",
+ "words": "prospecting enrichment b2b outreach cold email account research",
+ "image": "pictures/sales-lead-research.svg",
+ "pick": "Pick this when each sales message deserves some homework.",
+ "links": [
+  "crm",
+  "lead-scoring",
+  "personal-data-scraping"
+ ],
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "small-model",
+    "frontier-model",
+    "reasoning-model"
+   ]
+  },
+  {
+   "ask": "Where does its knowledge come from?",
+   "of": [
+    "web-search-tool",
+    "firecrawl",
+    "tool-calling",
+    "mcp-server"
+   ]
+  },
+  {
+   "ask": "What may it do alone?",
+   "of": [
+    "human-approval",
+    "tool-permission",
+    "agent-audit-trail"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "human-review-ai",
+    "golden-answers",
+    "hallucination-check"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "local-image-model",
+ "topic": "local-ai-apps",
+ "name": "Local pictures",
+ "when": "either",
+ "say": "Make pictures on my own graphics card",
+ "what": "Image models run on your own machine with no per-picture fee. They are large downloads and want a good graphics chip; without one, each picture can take minutes. Licences differ a lot between models.",
+ "tell": "Check graphics memory first, choose a model whose licence allows your use, record the model, seed and settings with each picture, and download model files only from sources you trust.",
+ "words": "offline pictures own gpu art no subscription sdxl",
+ "image": "pictures/local-image-model.svg",
+ "url": "https://github.com/leejet/stable-diffusion.cpp",
+ "links": [
+  "image-generation",
+  "model-licence",
+  "model-supply-chain"
+ ],
+ "next": [
+  {
+   "ask": "What will you run it in?",
+   "of": [
+    "comfyui",
+    "invokeai",
+    "stable-diffusion-cpp",
+    "koboldcpp"
+   ]
+  },
+  {
+   "ask": "Which model family?",
+   "of": [
+    "flux-model",
+    "stable-diffusion"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

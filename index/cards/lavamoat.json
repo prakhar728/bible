@@ -1,0 +1,28 @@
+{
+ "id": "lavamoat",
+ "topic": "wallet-kits",
+ "name": "LavaMoat",
+ "when": "later",
+ "say": "Stop a bad package stealing the keys",
+ "what": "Tools that fence in JavaScript dependencies: install scripts are off unless allowed, and each package gets only the powers in a policy. It takes tuning and doesn't catch everything.",
+ "tell": "Start with @lavamoat/allow-scripts to block install scripts, then add runtime protection to the build and review the generated policy, especially anything granted network or storage access. Keep pinning and reviewing dependencies as well.",
+ "words": "supply chain protection dependencies sandbox poisoned library install scripts",
+ "image": "pictures/lavamoat.svg",
+ "links": [
+  "supply-chain-attack",
+  "dependency-pinning",
+  "wallet-audit"
+ ],
+ "url": "https://lavamoat.github.io/",
+ "ready": [
+  {
+   "name": "LavaMoat",
+   "by": "MetaMask",
+   "url": "https://lavamoat.github.io/",
+   "code": "https://github.com/LavaMoat/LavaMoat",
+   "licence": "MIT",
+   "note": "For JavaScript. lavamoat-viz unmaintained."
+  }
+ ],
+ "colour": "#f5a25d"
+}

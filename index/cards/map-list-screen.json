@@ -1,0 +1,41 @@
+{
+ "id": "map-list-screen",
+ "topic": "forms-payments-ux",
+ "name": "Map with a list",
+ "when": "either",
+ "say": "A map and a list of places together",
+ "what": "Pins on a map beside the same places as a list. The map shows where, the list compares. On a small screen a map alone is fiddly to tap and hard to scroll past.",
+ "tell": "Link the two: choosing a row highlights its pin and the reverse. On phones start with the list or a bottom sheet and let people switch to the map. Ask for location only when they tap Near me, and allow typing a place instead.",
+ "words": "store locator find nearby places pins listings search this area houses",
+ "image": "pictures/map-list-screen.svg",
+ "links": [
+  "embedded-map",
+  "geolocation"
+ ],
+ "url": "https://www.nngroup.com/articles/mobile-maps-locations/",
+ "next": [
+  {
+   "ask": "What goes on the map?",
+   "of": [
+    "map-marker",
+    "marker-clustering",
+    "map-popup"
+   ]
+  },
+  {
+   "ask": "Where does the list go on phones?",
+   "of": [
+    "bottom-sheet",
+    "tabs"
+   ]
+  },
+  {
+   "ask": "How do they find places nearby?",
+   "of": [
+    "geolocation",
+    "address-autocomplete"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

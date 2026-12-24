@@ -1,0 +1,23 @@
+{
+ "id": "fencing-token",
+ "topic": "nosql-cache",
+ "name": "Fencing token",
+ "when": "later",
+ "say": "Stop a slow worker overwriting newer work",
+ "what": "Each time the lock is handed out it comes with a bigger number. The storage remembers the highest it has seen and refuses anything older. The storage itself has to do the checking.",
+ "tell": "When a lock guards data that must stay correct, issue a number that only goes up with every grant and send it with each write. Make the storage reject a lower number, for example UPDATE … WHERE token < :token. A random lock value can’t do this: it has no order.",
+ "words": "stale lock holder paused process version number lease safety kleppmann",
+ "image": "pictures/fencing-token.svg",
+ "url": "https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html",
+ "try": {
+  "off": "pictures/fencing-token-off.svg",
+  "on": "pictures/fencing-token-on.svg",
+  "see": "Worker 1 wakes up late and writes. Off, old work wins. On, number 33 is turned away."
+ },
+ "links": [
+  "redis-lock",
+  "optimistic-locking",
+  "leader-election"
+ ],
+ "colour": "#f5a25d"
+}

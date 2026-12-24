@@ -1,0 +1,37 @@
+{
+ "id": "multisig-setup",
+ "topic": "wallet-kits",
+ "name": "Shared wallet setup",
+ "when": "later",
+ "say": "Set up who has to say yes in our wallet",
+ "what": "The screen where a group picks its owners and how many must approve, such as 2 of 3. Too few and one thief is enough; all of them and one lost key locks the money for good.",
+ "tell": "Ask for owner addresses and the number of approvals needed, with a sensible start of 2 of 3 on separate devices. Warn about 1 of N and N of N. Before creating it, show the owners, rule and network back, and have each owner confirm their address. Use an audited contract or program, not your own.",
+ "words": "create team wallet owners threshold 2 of 3 signers treasury onboarding",
+ "image": "pictures/multisig-setup.svg",
+ "links": [
+  "multisig",
+  "safe-treasury",
+  "squads-multisig"
+ ],
+ "url": "https://help.safe.global/articles/7267202833-creating-a-safe-on-a-web-browser",
+ "ready": [
+  {
+   "name": "Safe{Wallet}",
+   "by": "Safe",
+   "url": "https://app.safe.global",
+   "code": "https://github.com/safe-global/safe-wallet-monorepo",
+   "licence": "GPL-3.0",
+   "note": "EVM shared wallet app. GPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which one will hold the funds?",
+   "of": [
+    "safe-treasury",
+    "squads-multisig"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

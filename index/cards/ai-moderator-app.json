@@ -1,0 +1,58 @@
+{
+ "id": "ai-moderator-app",
+ "topic": "ai-app-kinds",
+ "name": "AI moderator",
+ "when": "either",
+ "say": "Catch nasty posts using our house rules",
+ "what": "A model reads each post against your written rules and allows, holds or removes it. It misjudges jokes, slang and other languages, so people need to review and appeals need an answer.",
+ "tell": "Build a moderator from written rules with examples. Return a category, a reason and a confidence; act alone only on clear cases, queue the rest for people, tell the author why, offer appeals, and check error rates by language and group. Legal duties differ by country.",
+ "words": "content moderation forum comments abuse filter trust safety community rules bot",
+ "image": "pictures/ai-moderator-app.svg",
+ "pick": "Pick this when the rules need judgement, not a word list.",
+ "links": [
+  "automated-moderation",
+  "community-guidelines",
+  "moderation-appeal"
+ ],
+ "try": {
+  "off": "pictures/ai-moderator-app-off.svg",
+  "on": "pictures/ai-moderator-app-on.svg",
+  "see": "The same thread. On, the insult is held back for a person to check."
+ },
+ "url": "https://platform.claude.com/docs/en/about-claude/use-case-guides/content-moderation",
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "small-model",
+    "llama-guard",
+    "open-weight-model"
+   ]
+  },
+  {
+   "ask": "What does it judge against?",
+   "of": [
+    "community-guidelines",
+    "system-prompt",
+    "few-shot"
+   ]
+  },
+  {
+   "ask": "Who checks its calls?",
+   "of": [
+    "human-review-ai",
+    "moderation-appeal"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "eval-dataset",
+    "golden-answers",
+    "error-analysis-ai",
+    "shadow-testing"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

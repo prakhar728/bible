@@ -1,0 +1,27 @@
+{
+ "id": "hardware-signing-flow",
+ "topic": "wallet-kits",
+ "name": "Hardware signing flow",
+ "when": "later",
+ "say": "Tell them to check the little gadget",
+ "what": "The steps when a key lives on a separate device: your app sends the request, the person reads it on the gadget and presses yes there. Cables, locked screens and old firmware interrupt it.",
+ "tell": "Show each step: connect, unlock, open the right app, check the details on the device, done. Tell people to compare address and amount on the device screen, not yours. Handle rejected, locked, disconnected and timed out with a plain message and a retry. Never ask for the device's recovery words.",
+ "words": "confirm on device cold signing steps usb bluetooth gadget approve screen",
+ "image": "pictures/hardware-signing-flow.svg",
+ "links": [
+  "hardware-wallet",
+  "clear-signing",
+  "air-gapped-signing"
+ ],
+ "url": "https://developers.ledger.com/docs/device-interaction/getting-started",
+ "next": [
+  {
+   "ask": "Which device will you support?",
+   "of": [
+    "ledger-device-kit",
+    "trezor-connect"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

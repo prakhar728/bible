@@ -1,0 +1,37 @@
+{
+ "id": "session-store",
+ "topic": "nosql-cache",
+ "name": "Session store",
+ "when": "later",
+ "say": "Stay logged in whichever server answers",
+ "what": "Login sessions kept in one shared, fast store, not inside each app server. The browser holds only an ID. Entries expire by themselves, and if the store is lost people are signed out.",
+ "tell": "With more than one app server, keep sessions in a shared store keyed by a long random ID, with an expiry that renews on use. Send the ID in a Secure, HttpOnly, SameSite cookie. Delete the entry on logout. Express: express-session with connect-redis.",
+ "words": "shared sessions logged out randomly several servers login",
+ "image": "pictures/session-store.svg",
+ "url": "https://redis.io/docs/latest/develop/use-cases/session-store/",
+ "ready": [
+  {
+   "name": "connect-redis",
+   "by": "TJ Holowaychuk and others",
+   "url": "https://github.com/tj/connect-redis",
+   "code": "https://github.com/tj/connect-redis",
+   "licence": "MIT",
+   "note": "Redis session storage for Express."
+  }
+ ],
+ "links": [
+  "sticky-session",
+  "session-revocation",
+  "stateless-server"
+ ],
+ "next": [
+  {
+   "ask": "Which store?",
+   "of": [
+    "redis",
+    "valkey"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

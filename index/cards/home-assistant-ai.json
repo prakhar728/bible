@@ -1,0 +1,67 @@
+{
+ "id": "home-assistant-ai",
+ "topic": "ai-app-kinds",
+ "name": "AI for the home",
+ "when": "either",
+ "say": "Say I’m cold and the heating sorts itself",
+ "what": "A model turns loose requests into actions on lights, heating and other devices. It can misunderstand or claim it did something it didn’t, so keep locks and alarms out of reach.",
+ "tell": "Connect a model to the home hub and expose only the devices it may control. Keep simple commands working without it, confirm risky actions, check the device state before saying done, and keep a manual switch. Never rely on it for fire or medical alarms.",
+ "words": "smart home voice control lights thermostat natural language assistant house",
+ "image": "pictures/home-assistant-ai.svg",
+ "pick": "Pick this when you already have smart devices and a hub.",
+ "links": [
+  "voice-assistant-local",
+  "tool-permission"
+ ],
+ "try": {
+  "off": "pictures/home-assistant-ai-off.svg",
+  "on": "pictures/home-assistant-ai-on.svg",
+  "see": "“I’m cold.” Off, nothing changes. On, the heating goes up."
+ },
+ "url": "https://www.home-assistant.io/voice_control/",
+ "ready": [
+  {
+   "name": "Home Assistant",
+   "by": "Open Home Foundation",
+   "url": "https://www.home-assistant.io",
+   "code": "https://github.com/home-assistant/core",
+   "licence": "Apache-2.0",
+   "note": "Hub with AI agents, local or cloud."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "local-models",
+    "small-model",
+    "model-provider"
+   ]
+  },
+  {
+   "ask": "How does it reach devices?",
+   "of": [
+    "home-assistant",
+    "matter",
+    "mqtt-broker",
+    "tool-calling"
+   ]
+  },
+  {
+   "ask": "What may it do alone?",
+   "of": [
+    "tool-permission",
+    "human-approval"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "eval-dataset",
+    "agent-trace",
+    "llm-tracing"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "dashboard-screen",
+ "topic": "forms-payments-ux",
+ "name": "Dashboard screen",
+ "when": "either",
+ "say": "The first page with all my numbers",
+ "what": "A home page that sums things up at a glance. Pick the few things someone acts on and make them big. A wall of equal-sized charts makes people hunt, and then stop looking.",
+ "tell": "Put the two or three numbers that lead to action at the top, large, each with a comparison such as last week. Use lengths and positions rather than pie slices or dials, and link each tile to its detail. Say when the data was last updated.",
+ "words": "home overview stats figures summary charts kpi at a glance",
+ "image": "pictures/dashboard-screen.svg",
+ "links": [
+  "dashboards-ops",
+  "admin-panel"
+ ],
+ "url": "https://www.nngroup.com/articles/dashboards-preattentive/",
+ "try": {
+  "off": "pictures/dashboard-screen-off.svg",
+  "on": "pictures/dashboard-screen-on.svg",
+  "see": "Same figures. Can you tell which one matters?"
+ },
+ "ready": [
+  {
+   "name": "shadcn/ui dashboard-01",
+   "by": "shadcn",
+   "url": "https://ui.shadcn.com/view/new-york-v4/dashboard-01",
+   "code": "https://github.com/shadcn-ui/ui",
+   "licence": "MIT",
+   "note": "React. Numbers with trends, chart, table"
+  }
+ ],
+ "next": [
+  {
+   "ask": "How are the tiles arranged?",
+   "of": [
+    "bento",
+    "card-grid"
+   ]
+  },
+  {
+   "ask": "What can they change?",
+   "of": [
+    "dashboard-filters",
+    "drag-to-reorder"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What if there's nothing yet?",
+   "of": [
+    "empty-state",
+    "sample-data"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

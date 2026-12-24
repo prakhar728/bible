@@ -1,0 +1,18 @@
+{
+ "id": "firestore-cost",
+ "topic": "nosql-cache",
+ "name": "Firestore read costs",
+ "when": "now",
+ "say": "Why is my Firebase bill so big?",
+ "what": "Firestore charges mainly by how many documents you read, write and delete. A screen that loads thousands, or a listener that restarts often, can use far more than you expect.",
+ "tell": "Limit every query and page with cursors, not offsets (skipped documents are billed). Keep a stored total instead of reading every document to count. Turn on offline persistence where it helps, detach unused listeners and set budget alerts.",
+ "words": "billing document reads expensive quota spike pricing listeners google",
+ "image": "pictures/firestore-cost.svg",
+ "url": "https://firebase.google.com/docs/firestore/pricing",
+ "links": [
+  "firestore",
+  "pagination",
+  "cache-aside"
+ ],
+ "colour": "#f5a25d"
+}

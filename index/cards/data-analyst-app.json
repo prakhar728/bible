@@ -1,0 +1,64 @@
+{
+ "id": "data-analyst-app",
+ "topic": "ai-app-kinds",
+ "name": "Data analyst",
+ "when": "either",
+ "say": "Ask my sales figures a question in words",
+ "what": "Turns a plain question into a database query or a bit of code, runs it and draws the answer. A wrong query still returns a neat chart, so show how the number was worked out.",
+ "tell": "Build a question box over our data. Connect with a read-only account limited to what that person may see. Describe tables and what each measure means, show the query beside every answer, cap rows and run time, and run generated code in a sandbox.",
+ "words": "chat with data ask database spreadsheet numbers charts bi dashboard database",
+ "image": "pictures/data-analyst-app.svg",
+ "pick": "Pick this when the answer is a number sitting in your data.",
+ "links": [
+  "text-to-sql",
+  "code-execution-sandbox"
+ ],
+ "ready": [
+  {
+   "name": "WrenAI",
+   "by": "Canner",
+   "url": "https://docs.getwren.ai/oss/introduction",
+   "code": "https://github.com/Canner/WrenAI",
+   "licence": "Apache-2.0",
+   "note": "Adds meaning to tables so SQL is right."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "frontier-model",
+    "code-model",
+    "reasoning-model",
+    "open-weight-model"
+   ]
+  },
+  {
+   "ask": "How does it get the numbers?",
+   "of": [
+    "text-to-sql",
+    "semantic-layer",
+    "tool-calling",
+    "mcp-server"
+   ]
+  },
+  {
+   "ask": "What stops it doing damage?",
+   "of": [
+    "tool-permission",
+    "agent-sandbox",
+    "code-execution-sandbox"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "golden-answers",
+    "code-grader",
+    "eval-dataset",
+    "llm-tracing"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

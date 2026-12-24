@@ -1,0 +1,27 @@
+{
+ "id": "hsts",
+ "topic": "networking-basics",
+ "name": "HSTS",
+ "when": "later",
+ "say": "Never let anyone visit the unlocked version",
+ "what": "A note from your site telling browsers to use only HTTPS for it from now on. It stops a snoop catching the first plain request. The very first visit is still open, and a broken certificate then locks people out.",
+ "tell": "Once every page and subdomain works on HTTPS, send Strict-Transport-Security. Start small (max-age=300), then a week, then a month, then a year or more. Add includeSubDomains only if all of them are ready. Preload is hard to undo and hstspreload.org no longer recommends it by default.",
+ "words": "http strict transport security force https ssl stripping preload padlock header",
+ "image": "pictures/hsts.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Strict-Transport-Security",
+ "links": [
+  "https-certificate",
+  "security-headers",
+  "tls-handshake"
+ ],
+ "try": {
+  "off": "pictures/hsts-off.svg",
+  "on": "pictures/hsts-on.svg",
+  "see": "Off, a snoop grabs the first plain request. On, the browser goes straight to the lock."
+ },
+ "pick": "Pick this once your whole site works on HTTPS.",
+ "aka": [
+  "HTTP Strict Transport Security"
+ ],
+ "colour": "#74a9f7"
+}

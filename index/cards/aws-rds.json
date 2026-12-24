@@ -1,0 +1,44 @@
+{
+ "id": "aws-rds",
+ "topic": "aws-google-azure",
+ "name": "RDS",
+ "when": "either",
+ "say": "Amazon looks after my SQL database",
+ "what": "Relational Database Service: Amazon sets up, patches and backs up a PostgreSQL, MySQL, MariaDB, SQL Server, Oracle or Db2 server. Your tables and queries stay your job, and an ordinary instance costs money while it sits idle.",
+ "tell": "Choose PostgreSQL unless something needs another engine. Keep the database private, with no public address, and let only the app’s security group connect. Turn on automated backups and deletion protection, then actually try a restore.",
+ "words": "amazon managed postgres hosted database relational aurora tables",
+ "image": "pictures/aws-rds.svg",
+ "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html",
+ "links": [
+  "managed-database",
+  "aws",
+  "dynamodb"
+ ],
+ "pick": "Pick this for SQL tables inside an AWS app.",
+ "next": [
+  {
+   "ask": "Which database?",
+   "of": [
+    "postgresql",
+    "mysql"
+   ]
+  },
+  {
+   "ask": "Who can reach it?",
+   "of": [
+    "private-subnet",
+    "security-group"
+   ]
+  },
+  {
+   "ask": "What still needs doing?",
+   "of": [
+    "restore-test",
+    "connection-pool",
+    "rds-proxy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

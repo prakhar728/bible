@@ -1,0 +1,55 @@
+{
+ "id": "content-repurposer",
+ "topic": "ai-app-kinds",
+ "name": "Content repurposer",
+ "when": "either",
+ "say": "Turn my one video into lots of posts",
+ "what": "Takes one talk, video or article and drafts clips, posts, a newsletter and captions from it. Drafts can sound bland or twist what was said, so edit before posting.",
+ "tell": "Build a tool that starts from the person’s own content, keeps quotes exact with timestamps, drafts each format to its own length, matches their examples of voice, and never posts without approval. Check rights to any music, faces and footage.",
+ "words": "repurpose clips shorts social posts newsletter creator podcast reuse",
+ "image": "pictures/content-repurposer.svg",
+ "pick": "Pick this if you make long things and need short ones.",
+ "links": [
+  "transcript",
+  "transcript-summary",
+  "show-notes"
+ ],
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "frontier-model",
+    "small-model",
+    "multimodal-model"
+   ]
+  },
+  {
+   "ask": "How does it take the original in?",
+   "of": [
+    "transcript",
+    "speaker-diarization",
+    "word-timestamps",
+    "document-parsing"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "human-review-ai",
+    "pairwise-comparison",
+    "rubric-scoring"
+   ]
+  },
+  {
+   "ask": "What keeps the bill down?",
+   "of": [
+    "llm-cost-estimate",
+    "batch-inference",
+    "prompt-caching",
+    "ai-spend-limit"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

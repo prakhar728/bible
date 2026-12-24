@@ -1,0 +1,32 @@
+{
+ "id": "offline-screen",
+ "topic": "forms-payments-ux",
+ "name": "No connection screen",
+ "when": "either",
+ "say": "What shows when there's no internet",
+ "what": "The screen for a dropped connection. Say so, keep showing whatever is already on the device and offer to try again. A blank page or endless spinner looks like your app broke.",
+ "tell": "Detect failed requests, not just the device's online flag. Keep cached content readable, show a small offline notice with Retry, reconnect by itself, and never throw away what was typed. On the web, a service worker can serve a fallback page.",
+ "words": "offline no internet signal network lost retry disconnected airplane mode",
+ "image": "pictures/offline-screen.svg",
+ "links": [
+  "offline-mode",
+  "auto-reconnect"
+ ],
+ "url": "https://web.dev/articles/offline-fallback-page",
+ "try": {
+  "off": "pictures/offline-screen-off.svg",
+  "on": "pictures/offline-screen-on.svg",
+  "see": "Signal drops. An endless wheel, or the saved list and a retry button."
+ },
+ "next": [
+  {
+   "ask": "How deep should offline go?",
+   "of": [
+    "service-worker",
+    "offline-mode",
+    "offline-queue"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "bufferbloat",
+ "topic": "networking-basics",
+ "name": "Bufferbloat",
+ "when": "later",
+ "say": "My call lags when someone uploads",
+ "what": "A router with a very long queue holds everything while one big transfer fills the line, so small urgent things wait at the back. Speed tests look great while calls and games lag.",
+ "tell": "Measure delay while the line is busy, with a speed test that shows latency under load. If it jumps, turn on SQM (cake or fq_codel) in the router, start at the measured speeds and lower them until delay stays low. A faster plan may not fix it. In your own app, limit upload speed or queue size.",
+ "words": "lag under load sqm cake fq_codel upload kills gaming slow ping",
+ "image": "pictures/bufferbloat.svg",
+ "url": "https://en.wikipedia.org/wiki/Bufferbloat",
+ "links": [
+  "bandwidth",
+  "jitter",
+  "latency-throughput"
+ ],
+ "try": {
+  "off": "pictures/bufferbloat-off.svg",
+  "on": "pictures/bufferbloat-on.svg",
+  "see": "Off, the small call waits behind a long upload. On, it gets its own turn."
+ },
+ "colour": "#74a9f7"
+}

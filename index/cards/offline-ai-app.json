@@ -1,0 +1,42 @@
+{
+ "id": "offline-ai-app",
+ "topic": "local-ai-apps",
+ "name": "Offline AI app",
+ "when": "either",
+ "say": "My app’s AI must work with no signal",
+ "what": "An app with the model on the device, so its AI features work on a plane or in a basement. The model adds a large download, runs differently on old hardware and must be updated by you.",
+ "tell": "Choose the smallest model that passes your tests, download it with a progress bar and checksum, check memory before loading, offer a non-AI path on weak devices, and test in airplane mode.",
+ "words": "on device ai app airplane mode no network embedded model ship mobile desktop",
+ "image": "pictures/offline-ai-app.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/foundry-local/what-is-foundry-local",
+ "try": {
+  "off": "pictures/offline-ai-app-off.svg",
+  "on": "pictures/offline-ai-app-on.svg",
+  "see": "No signal either way. Only the on-device model still answers."
+ },
+ "links": [
+  "on-device-model",
+  "offline-mode",
+  "model-licence"
+ ],
+ "next": [
+  {
+   "ask": "What runs the model?",
+   "of": [
+    "llama-cpp",
+    "litert-lm",
+    "apple-foundation-models",
+    "foundry-local",
+    "browser-inference"
+   ]
+  },
+  {
+   "ask": "Which model do you ship?",
+   "of": [
+    "small-model",
+    "open-weight-model"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

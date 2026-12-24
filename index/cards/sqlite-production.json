@@ -1,0 +1,35 @@
+{
+ "id": "sqlite-production",
+ "topic": "nosql-cache",
+ "name": "SQLite in production",
+ "when": "either",
+ "say": "Can I really run my website on one file?",
+ "what": "Using SQLite as the live database of a web app. It suits one server with modest writing well. Only one write happens at a time, and all processes must be on the same machine.",
+ "tell": "Keep the file on a local disk, never a network drive. Set PRAGMA journal_mode=WAL, busy_timeout=5000 and foreign_keys=ON, keep writes short, and use SQLite 3.51.3 or later (fixes a rare WAL corruption bug). Back it up off the machine.",
+ "words": "single server website wal mode busy database is locked small app deploy",
+ "image": "pictures/sqlite-production.svg",
+ "url": "https://sqlite.org/whentouse.html",
+ "links": [
+  "sqlite",
+  "write-ahead-log",
+  "virtual-private-server"
+ ],
+ "next": [
+  {
+   "ask": "How will you keep a spare copy?",
+   "of": [
+    "litestream",
+    "backup"
+   ]
+  },
+  {
+   "ask": "Outgrown one machine?",
+   "of": [
+    "postgresql",
+    "libsql-turso"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

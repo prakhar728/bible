@@ -1,0 +1,23 @@
+{
+ "id": "no-access-screen",
+ "topic": "forms-payments-ux",
+ "name": "No access page",
+ "when": "later",
+ "say": "Tell them why they can't open this",
+ "what": "For someone who is signed in but not allowed. Say so, show which account they're using and who can let them in. Sometimes it's safer to pretend the page doesn't exist.",
+ "tell": "When a signed-in user lacks rights, return 403 with the account in use, a Switch account button and who to ask. Return 404 instead if revealing that the item exists would leak something. Enforce the check on the server.",
+ "words": "403 forbidden denied not allowed permission locked request access restricted",
+ "image": "pictures/no-access-screen.svg",
+ "links": [
+  "roles-and-permissions",
+  "protected-route",
+  "404-page"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/403",
+ "try": {
+  "off": "pictures/no-access-screen-off.svg",
+  "on": "pictures/no-access-screen-on.svg",
+  "see": "The same locked door. One says who can open it."
+ },
+ "colour": "#ee8db6"
+}

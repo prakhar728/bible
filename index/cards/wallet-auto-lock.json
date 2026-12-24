@@ -1,0 +1,23 @@
+{
+ "id": "wallet-auto-lock",
+ "topic": "wallet-kits",
+ "name": "Auto-lock",
+ "when": "now",
+ "say": "Lock it if I walk away",
+ "what": "The wallet locks itself after a quiet spell or when the app is left, so someone picking up the device can't send anything. Lock too eagerly and people turn it off.",
+ "tell": "Lock after a few minutes without use (OWASP gives 2 to 5 for high-value apps), and after a while in the background, adjustable. On lock, clear decrypted keys from memory and hide balances. Ask to unlock again before showing recovery words or private keys.",
+ "words": "idle timeout lock screen inactivity sign out automatically timer",
+ "image": "pictures/wallet-auto-lock.svg",
+ "try": {
+  "off": "pictures/wallet-auto-lock-off.svg",
+  "on": "pictures/wallet-auto-lock-on.svg",
+  "see": "The same unattended screen: still open, or locked by itself."
+ },
+ "links": [
+  "encrypted-keystore",
+  "biometric-unlock",
+  "session-timeout-mobile"
+ ],
+ "url": "https://support.metamask.com/configure/wallet/how-do-i-log-out-of-lock-my-wallet/",
+ "colour": "#f5a25d"
+}

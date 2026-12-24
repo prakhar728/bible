@@ -1,0 +1,53 @@
+{
+ "id": "lets-encrypt",
+ "topic": "networking-basics",
+ "name": "Let’s Encrypt",
+ "when": "now",
+ "say": "Give me the padlock without paying",
+ "what": "A non-profit that gives out free HTTPS certificates to software that proves it controls the domain. Each one is short-lived, so renewal has to run by itself.",
+ "tell": "Use an ACME client that renews on its own and supports ARI, which tells it when. Don’t hard-code 60 or 90 days: the default lifetime is due to drop to 64 days in February 2027 and 45 in 2028. Test on the staging server. Keep the key type easy to change. Some clients still make P-256 keys: choose P-384 (see post-quantum).",
+ "words": "free ssl certbot acme https padlock renewal isrg wildcard",
+ "image": "pictures/lets-encrypt.svg",
+ "url": "https://letsencrypt.org/how-it-works/",
+ "links": [
+  "https-certificate",
+  "certificate-automation",
+  "post-quantum"
+ ],
+ "ready": [
+  {
+   "name": "Certbot",
+   "by": "EFF",
+   "url": "https://certbot.eff.org/",
+   "code": "https://github.com/certbot/certbot",
+   "licence": "Apache-2.0",
+   "note": "The usual client, for Apache and Nginx."
+  },
+  {
+   "name": "lego",
+   "by": "go-acme team",
+   "url": "https://go-acme.github.io/lego/",
+   "code": "https://github.com/go-acme/lego",
+   "licence": "MIT",
+   "note": "One Go program or library, many DNS hosts."
+  },
+  {
+   "name": "acme.sh",
+   "by": "acmesh-official",
+   "url": "https://github.com/acmesh-official/acme.sh",
+   "code": "https://github.com/acmesh-official/acme.sh",
+   "licence": "GPL-3.0",
+   "note": "Shell only. Defaults to ZeroSSL. GPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What will fetch and renew it?",
+   "of": [
+    "caddy",
+    "traefik"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

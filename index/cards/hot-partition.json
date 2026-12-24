@@ -1,0 +1,31 @@
+{
+ "id": "hot-partition",
+ "topic": "nosql-cache",
+ "name": "Hot partition",
+ "when": "later",
+ "say": "One key gets all the traffic and chokes",
+ "what": "Data is split by key across many machines. If most requests hit one key, such as today’s date, one machine does the work and starts refusing, while the rest sit idle.",
+ "tell": "Choose a partition key with many values and even traffic. For one very busy key, cache reads, or split writes across key suffixes and add them up on read. DynamoDB: a partition serves at most 3,000 read and 1,000 write units a second.",
+ "words": "hotkey throttling uneven load celebrity problem shard skew",
+ "image": "pictures/hot-partition.svg",
+ "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-partition-key-design.html",
+ "try": {
+  "off": "pictures/hot-partition-off.svg",
+  "on": "pictures/hot-partition-on.svg",
+  "see": "The same writes. Off, all land in one slice. On, they spread across three."
+ },
+ "links": [
+  "sharding",
+  "dynamodb"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "partition-key",
+    "cache-aside"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

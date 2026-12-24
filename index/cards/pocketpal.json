@@ -1,0 +1,38 @@
+{
+ "id": "pocketpal",
+ "topic": "local-ai-apps",
+ "name": "PocketPal AI",
+ "when": "either",
+ "say": "A chatbot on my phone with no internet",
+ "what": "An open-source app for iPhone and Android that runs small models on the phone itself. Chats stay there unless you switch on an online feature. Big models drain the battery or will not load.",
+ "tell": "Download a small model over Wi-Fi, leave web search and remote servers off if nothing should leave, and test in airplane mode on the oldest phone you care about.",
+ "words": "phone llm android iphone offline chat mobile app private",
+ "image": "pictures/pocketpal.svg",
+ "url": "https://pocketpal.dev/",
+ "links": [
+  "on-device-model",
+  "small-model",
+  "gguf"
+ ],
+ "pick": "Pick this to try local AI on a phone, no coding.",
+ "ready": [
+  {
+   "name": "PocketPal AI",
+   "by": "a-ghorbani",
+   "url": "https://pocketpal.dev/",
+   "code": "https://github.com/a-ghorbani/pocketpal-ai",
+   "licence": "MIT",
+   "note": "iOS and Android. Paid extra in the stores."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "small-model",
+    "quantisation-choice"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

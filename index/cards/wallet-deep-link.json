@@ -1,0 +1,28 @@
+{
+ "id": "wallet-deep-link",
+ "topic": "wallet-kits",
+ "name": "Wallet deep link",
+ "when": "later",
+ "say": "Jump from the website to my wallet app",
+ "what": "A link that opens the wallet app on a phone with a request ready to approve. A custom link scheme can be claimed by another app, so verified web links are safer.",
+ "tell": "Prefer Universal Links (iOS) and App Links (Android) tied to your domain over custom schemes. Treat everything in the link as untrusted, show the request for approval and never act on it silently. Put no secrets in links, and give a QR code or install page as a fallback.",
+ "words": "open wallet app mobile link redirect universal app link return to dapp",
+ "image": "pictures/wallet-deep-link.svg",
+ "links": [
+  "deep-link",
+  "deep-link-hijack",
+  "walletconnect"
+ ],
+ "url": "https://docs.phantom.com/phantom-deeplinks/deeplinks-ios-and-android",
+ "next": [
+  {
+   "ask": "How will sites reach the phone?",
+   "of": [
+    "walletconnect",
+    "universal-links",
+    "mobile-wallet-adapter"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

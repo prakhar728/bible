@@ -1,0 +1,42 @@
+{
+ "id": "media-gallery-screen",
+ "topic": "forms-payments-ux",
+ "name": "Gallery screen",
+ "when": "either",
+ "say": "A wall of photos I can tap",
+ "what": "A grid of small pictures that open large. Small versions should be truly small files, or the page crawls on a phone. Cropping every photo square can cut off the point of it.",
+ "tell": "Show a grid of resized thumbnails with set width and height so nothing jumps, load off-screen ones lazily, and open the large version on tap with next, previous and close. Give each a text description and keep the place on return.",
+ "words": "photo grid album pictures images thumbnails portfolio videos collection",
+ "image": "pictures/media-gallery-screen.svg",
+ "links": [
+  "lightbox",
+  "alt-text"
+ ],
+ "url": "https://ui-patterns.com/patterns/Gallery",
+ "next": [
+  {
+   "ask": "How are they laid out?",
+   "of": [
+    "card-grid",
+    "masonry-grid",
+    "carousel"
+   ]
+  },
+  {
+   "ask": "What happens on tap?",
+   "of": [
+    "lightbox",
+    "detail-page-screen"
+   ]
+  },
+  {
+   "ask": "How does it stay fast?",
+   "of": [
+    "lazy-loading",
+    "responsive-images",
+    "image-formats"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

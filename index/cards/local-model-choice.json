@@ -1,0 +1,47 @@
+{
+ "id": "local-model-choice",
+ "topic": "local-ai-apps",
+ "name": "Choosing a local model",
+ "when": "either",
+ "say": "Which free model should I actually use?",
+ "what": "Picking by job, size and licence: chat, code, pictures and search need different models. Leaderboards are only a starting point; the right one fits your memory and passes your own examples.",
+ "tell": "Write ten real examples of the job. Shortlist models that fit the memory, read each licence and model card, run the examples on all of them, and record the exact version chosen.",
+ "words": "best local llm which model qwen llama gemma mistral gpt-oss download",
+ "image": "pictures/local-model-choice.svg",
+ "url": "https://huggingface.co/docs/hub/local-apps",
+ "links": [
+  "open-weight-model",
+  "benchmark-model",
+  "quantisation-choice"
+ ],
+ "next": [
+  {
+   "ask": "What kind of job?",
+   "of": [
+    "small-model",
+    "local-coding-model",
+    "local-embeddings",
+    "local-speech-model",
+    "local-image-model"
+   ]
+  },
+  {
+   "ask": "What will you use it with?",
+   "of": [
+    "private-rag",
+    "ollama-api",
+    "home-ai-server"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What must you check first?",
+   "of": [
+    "model-licence",
+    "model-supply-chain"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,55 @@
+{
+ "id": "ai-search-site",
+ "topic": "ai-app-kinds",
+ "name": "AI search for a site",
+ "when": "either",
+ "say": "Search my site by asking a real question",
+ "what": "A search box that understands the question and can answer from your own pages with links. It needs a fresh index, and every answer costs more than a plain search.",
+ "tell": "Add question search to the site. Index our pages and refresh when they change, combine keyword and meaning search, show the links even when writing an answer, say when nothing matches, rate-limit it, and log failed searches.",
+ "words": "site search answer box docs search smart search bar ask this website",
+ "image": "pictures/ai-search-site.svg",
+ "pick": "Pick this when visitors can’t find what is already on your site.",
+ "links": [
+  "semantic-search",
+  "hybrid-search",
+  "index-freshness"
+ ],
+ "url": "https://developers.cloudflare.com/ai-search/",
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "small-model",
+    "model-provider",
+    "open-weight-model"
+   ]
+  },
+  {
+   "ask": "How does it find the pages?",
+   "of": [
+    "hybrid-search",
+    "web-crawler",
+    "meilisearch",
+    "docsearch"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "relevance-judgement",
+    "retrieval-eval",
+    "search-analytics"
+   ]
+  },
+  {
+   "ask": "What keeps the bill down?",
+   "of": [
+    "semantic-cache",
+    "prompt-caching",
+    "ai-spend-limit"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

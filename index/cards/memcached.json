@@ -1,0 +1,37 @@
+{
+ "id": "memcached",
+ "topic": "nosql-cache",
+ "name": "Memcached",
+ "when": "either",
+ "say": "Just a plain fast cache, nothing fancy",
+ "what": "A small, fast cache server: you put a value under a name and get it back, and that is about it. It drops old items when full and forgets everything on an ordinary restart.",
+ "tell": "Use Memcached only for copies you can rebuild. Set an expiry time on items and spread keys across servers with a client that uses consistent hashing. Never expose it to the internet. If you need lists, rankings or saved data, use Redis or Valkey instead.",
+ "words": "memcache simple ram caching server multithreaded lookup by name",
+ "image": "pictures/memcached.svg",
+ "url": "https://memcached.org/about",
+ "pick": "Pick this for a plain cache and nothing more.",
+ "ready": [
+  {
+   "name": "Memcached",
+   "by": "memcached project",
+   "url": "https://memcached.org/",
+   "code": "https://github.com/memcached/memcached",
+   "licence": "BSD-3-Clause",
+   "note": "The server itself. Multithreaded."
+  }
+ ],
+ "links": [
+  "cache",
+  "consistent-hashing"
+ ],
+ "next": [
+  {
+   "ask": "Who runs it?",
+   "of": [
+    "managed-database",
+    "self-hosted-database"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

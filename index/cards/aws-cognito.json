@@ -1,0 +1,35 @@
+{
+ "id": "aws-cognito",
+ "topic": "aws-google-azure",
+ "name": "Cognito",
+ "when": "either",
+ "say": "Add sign-up and login the Amazon way",
+ "what": "Amazon’s sign-in service for your app’s users. A user pool holds accounts and handles passwords, passkeys, one-time codes and “sign in with Google”. A separate identity pool hands out temporary AWS keys. Easy to mix up.",
+ "tell": "Use a user pool to sign people in; add an identity pool only if the app must call AWS services directly. Decide the sign-in attributes (email or phone) before launch, as some settings can’t be changed later. Check how you would move users out.",
+ "words": "amazon auth user pool login signup authentication identity pool accounts",
+ "image": "pictures/aws-cognito.svg",
+ "url": "https://docs.aws.amazon.com/cognito/latest/developerguide/what-is-amazon-cognito.html",
+ "links": [
+  "auth-library",
+  "customer-identity",
+  "aws"
+ ],
+ "pick": "Pick this for app sign-in that plugs into AWS services.",
+ "next": [
+  {
+   "ask": "How will people sign in?",
+   "of": [
+    "social-login",
+    "passkey"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "vendor-lock-in"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

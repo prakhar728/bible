@@ -1,0 +1,59 @@
+{
+ "id": "invoice-reader-app",
+ "topic": "ai-app-kinds",
+ "name": "Invoice reader",
+ "when": "either",
+ "say": "Stop me typing bills into a spreadsheet",
+ "what": "Reads supplier bills from scans, photos or PDFs, picks out who, when and how much, and lines them up for approval. It misreads digits, and fake invoices look real, so check before paying.",
+ "tell": "Build an invoice inbox. Extract supplier, number, date, lines, tax and total into a fixed shape. Check that the sums add up and the invoice is not a duplicate, flag changed bank details, send doubtful ones to a person, and never pay automatically.",
+ "words": "payables bills supplier bookkeeping scan pdf data entry automate",
+ "image": "pictures/invoice-reader-app.svg",
+ "pick": "Pick this when bills arrive faster than you can type them.",
+ "links": [
+  "receipt-extraction",
+  "structured-output-validation",
+  "approval-workflow"
+ ],
+ "try": {
+  "off": "pictures/invoice-reader-app-off.svg",
+  "on": "pictures/invoice-reader-app-on.svg",
+  "see": "Off, someone types each bill. On, the fields drop into place to be checked."
+ },
+ "url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/invoice?view=doc-intel-4.0.0",
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "multimodal-model",
+    "small-model",
+    "open-weight-model"
+   ]
+  },
+  {
+   "ask": "How does it read the page?",
+   "of": [
+    "receipt-extraction",
+    "document-parsing",
+    "ocr",
+    "vision-input"
+   ]
+  },
+  {
+   "ask": "What may it do alone?",
+   "of": [
+    "approval-workflow",
+    "human-approval"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "golden-answers",
+    "code-grader",
+    "eval-dataset",
+    "human-review-ai"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

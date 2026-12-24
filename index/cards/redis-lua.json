@@ -1,0 +1,21 @@
+{
+ "id": "redis-lua",
+ "topic": "nosql-cache",
+ "name": "Redis Lua script",
+ "when": "later",
+ "say": "Check and change it in one go, no gaps",
+ "what": "A small program sent to Redis and run there as one step: nothing else runs in the middle. That also means a slow script makes everyone else wait.",
+ "tell": "When a write depends on what you just read, do both in one Lua script with EVAL. Pass key names in KEYS and values in ARGV; never build the script text from input. Keep it very short. Be ready to reload it after a restart or failover.",
+ "words": "eval atomic script server side check and set custom command",
+ "image": "pictures/redis-lua.svg",
+ "url": "https://redis.io/docs/latest/develop/programmability/eval-intro/",
+ "aka": [
+  "EVAL script"
+ ],
+ "links": [
+  "atomic-operation",
+  "rate-limit-redis",
+  "redis-lock"
+ ],
+ "colour": "#f5a25d"
+}

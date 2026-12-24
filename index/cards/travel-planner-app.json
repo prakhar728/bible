@@ -1,0 +1,53 @@
+{
+ "id": "travel-planner-app",
+ "topic": "ai-app-kinds",
+ "name": "Travel planner",
+ "when": "either",
+ "say": "Plan our trip day by day for us",
+ "what": "Builds an itinerary from your dates, budget and tastes. Models can break a budget or timing limit and may invent places or opening hours, so check facts against live sources.",
+ "tell": "Build a trip planner. Gather dates, budget and must-dos first, look up places, hours and travel times with real tools, check the plan against the limits in code, show sources, let people swap items, and never book or pay without approval.",
+ "words": "trip plan holiday vacation trip ideas route days sightseeing plan",
+ "image": "pictures/travel-planner-app.svg",
+ "pick": "Pick this when many choices must fit dates and a budget.",
+ "links": [
+  "itinerary",
+  "tool-calling",
+  "human-approval"
+ ],
+ "url": "https://arxiv.org/abs/2402.01622",
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "reasoning-model",
+    "frontier-model",
+    "small-model"
+   ]
+  },
+  {
+   "ask": "Where does its knowledge come from?",
+   "of": [
+    "tool-calling",
+    "web-search-tool",
+    "mcp-server"
+   ]
+  },
+  {
+   "ask": "What may it do alone?",
+   "of": [
+    "human-approval",
+    "tool-permission"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "code-grader",
+    "eval-dataset",
+    "agent-eval",
+    "user-feedback-ai"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

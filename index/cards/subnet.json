@@ -1,0 +1,21 @@
+{
+ "id": "subnet",
+ "topic": "networking-basics",
+ "name": "Subnet range",
+ "when": "later",
+ "say": "What does /24 after an address mean?",
+ "what": "A slice of addresses written as a starting point and a size. The number after the slash says how much is fixed, so a bigger number means fewer addresses: /24 holds 256.",
+ "tell": "Pick private ranges (10.0.0.0/8, 172.16.0.0/12 or 192.168.0.0/16) that don’t overlap your office, home or other cloud networks, or they can’t be joined later. Leave room to grow. Some addresses in each range are reserved: AWS keeps 5 per subnet.",
+ "words": "cidr netmask 255.255.255.0 slash 24 address range notation ip",
+ "image": "pictures/subnet.svg",
+ "url": "https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing",
+ "links": [
+  "private-subnet",
+  "ip-address",
+  "network-segmentation"
+ ],
+ "aka": [
+  "CIDR block"
+ ],
+ "colour": "#74a9f7"
+}

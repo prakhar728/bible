@@ -1,0 +1,35 @@
+{
+ "id": "local-vs-cloud",
+ "topic": "local-ai-apps",
+ "name": "Local or cloud",
+ "when": "either",
+ "say": "Run it myself or pay for an API?",
+ "what": "Local keeps data with you, works offline and has no per-request bill, but you buy the hardware and get weaker or slower models. Cloud is stronger and easier, and your text goes to someone else.",
+ "tell": "Decide per feature: which data may leave, how good the answer must be, how many requests, and whether it must work offline. Test the same examples both ways, and keep the model behind one setting so you can switch.",
+ "words": "self host vs api cost privacy on premise compare openai local llm",
+ "image": "pictures/local-vs-cloud.svg",
+ "url": "https://huggingface.co/docs/hub/local-apps",
+ "links": [
+  "llm-cost-estimate",
+  "zero-data-retention",
+  "private-inference"
+ ],
+ "next": [
+  {
+   "ask": "If you run it yourself?",
+   "of": [
+    "local-ai-start",
+    "self-hosted-model",
+    "on-device-model"
+   ]
+  },
+  {
+   "ask": "If you rent it?",
+   "of": [
+    "inference-provider",
+    "private-inference"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

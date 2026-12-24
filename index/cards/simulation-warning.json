@@ -1,0 +1,34 @@
+{
+ "id": "simulation-warning",
+ "topic": "wallet-kits",
+ "name": "Simulation warning",
+ "when": "later",
+ "say": "Shout if this one would empty their wallet",
+ "what": "Tries the request on a copy of the chain or checks it against known scams, then shows a red warning if it looks harmful. It can miss things, so silence does not mean safe.",
+ "tell": "Before signing, simulate the request and check the site and addresses with a scanning service or block list. Put a red banner on the confirm screen that says what would leave the wallet, and require an extra deliberate step to continue. If the check fails or times out, say it wasn't checked.",
+ "words": "security alert red scam detection malicious drain risk popup",
+ "image": "pictures/simulation-warning.svg",
+ "try": {
+  "off": "pictures/simulation-warning-off.svg",
+  "on": "pictures/simulation-warning-on.svg",
+  "see": "The same harmless-looking claim button, with and without a check of what it does."
+ },
+ "links": [
+  "simulation-transaction",
+  "transaction-preview",
+  "wallet-drainer"
+ ],
+ "url": "https://support.metamask.com/configure/wallet/security-alerts/",
+ "next": [
+  {
+   "ask": "What is it watching for?",
+   "of": [
+    "wallet-drainer",
+    "approval-phishing",
+    "honeypot-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

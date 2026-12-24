@@ -1,0 +1,19 @@
+{
+ "id": "aws-route53",
+ "topic": "aws-google-azure",
+ "name": "Route 53",
+ "when": "later",
+ "say": "Point my domain name at my Amazon app",
+ "what": "Amazon’s DNS service: it answers where a name such as example.com should go. It can also register domains and check that your server is up. A wrong record can take the whole site or your email offline.",
+ "tell": "Create a hosted zone for the domain and use alias records to point the bare name at CloudFront or a load balancer. If the domain was bought elsewhere, copy every existing record, mail ones included, before changing name servers.",
+ "words": "amazon domain records hosted zone nameservers registrar name",
+ "image": "pictures/aws-route53.svg",
+ "url": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html",
+ "links": [
+  "dns",
+  "custom-domain",
+  "dns-record"
+ ],
+ "pick": "Pick this if the site it points to already runs on AWS.",
+ "colour": "#f5a25d"
+}

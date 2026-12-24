@@ -1,0 +1,40 @@
+{
+ "id": "cloud-vpc",
+ "topic": "aws-google-azure",
+ "name": "VPC",
+ "when": "later",
+ "say": "My own walled-off network in the cloud",
+ "what": "Virtual private cloud: your private slice of a cloud’s network, split into smaller subnets. You decide what can reach the internet and what stays inside. A VPC alone protects little if the rules inside it are open.",
+ "tell": "Put only the front door (load balancer) where the internet can reach it, and keep apps and databases in private subnets. Allow traffic by rule, narrowly. Choose address ranges that won’t clash with other networks you may join later.",
+ "words": "virtual private cloud network vnet isolate internal walled off",
+ "image": "pictures/cloud-vpc.svg",
+ "try": {
+  "off": "pictures/cloud-vpc-off.svg",
+  "on": "pictures/cloud-vpc-on.svg",
+  "see": "A stranger tries the database. Off, they walk in. On, only your app gets through."
+ },
+ "url": "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html",
+ "links": [
+  "subnet",
+  "private-subnet",
+  "security-group"
+ ],
+ "next": [
+  {
+   "ask": "How do you keep things private?",
+   "of": [
+    "private-subnet",
+    "security-group"
+   ]
+  },
+  {
+   "ask": "How will you get inside safely?",
+   "of": [
+    "mesh-vpn",
+    "bastion-host"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

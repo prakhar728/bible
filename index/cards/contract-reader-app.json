@@ -1,0 +1,55 @@
+{
+ "id": "contract-reader-app",
+ "topic": "ai-app-kinds",
+ "name": "Contract reader",
+ "when": "either",
+ "say": "Explain what I’m about to sign",
+ "what": "Summarises a contract in plain words and points to clauses such as renewal, notice and fees. It can miss or misread them, and it is not legal advice.",
+ "tell": "Build a reader that quotes the exact clause beside every point, lists what it looked for and did not find, and never says a contract is safe. Keep documents private. Tell people rules differ by country and a lawyer should check anything that matters.",
+ "words": "terms agreement lease legal summary clauses small print review",
+ "image": "pictures/contract-reader-app.svg",
+ "pick": "Pick this to find your way round a long document before signing.",
+ "links": [
+  "citations",
+  "pdf-text-extraction",
+  "zero-data-retention"
+ ],
+ "url": "https://platform.claude.com/docs/en/about-claude/use-case-guides/legal-summarization",
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "frontier-model",
+    "reasoning-model",
+    "local-models"
+   ]
+  },
+  {
+   "ask": "How does it read the pages?",
+   "of": [
+    "pdf-text-extraction",
+    "ocr",
+    "document-parsing",
+    "long-context-vs-rag"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "golden-answers",
+    "hallucination-check",
+    "human-review-ai"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "hallucination",
+    "prompt-logging",
+    "denial-of-wallet"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

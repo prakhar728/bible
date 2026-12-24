@@ -1,0 +1,19 @@
+{
+ "id": "azure-cosmos-db",
+ "topic": "aws-google-azure",
+ "name": "Azure Cosmos DB",
+ "when": "either",
+ "say": "A database spread around the world",
+ "what": "Microsoft’s managed NoSQL database, able to copy data to several regions for fast answers. You pay for throughput and storage. A poorly chosen partition key can make it slow and expensive, and is hard to change later.",
+ "tell": "Before creating a container, write down the main queries and choose a partition key that spreads load and that those queries know. Watch the request units each query uses, pick a consistency level on purpose, and use serverless for small or uneven traffic.",
+ "words": "azure nosql document global distributed cosmosdb request units",
+ "image": "pictures/azure-cosmos-db.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/overview",
+ "links": [
+  "document-database",
+  "dynamodb",
+  "firestore"
+ ],
+ "pick": "Pick this for NoSQL on Azure that must serve many places.",
+ "colour": "#f5a25d"
+}

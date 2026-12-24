@@ -1,0 +1,35 @@
+{
+ "id": "gcp-gke",
+ "topic": "aws-google-azure",
+ "name": "GKE",
+ "when": "later",
+ "say": "Let Google run my Kubernetes cluster",
+ "what": "Google Kubernetes Engine: managed Kubernetes from Google. In Autopilot mode Google also looks after the machines and many safety settings. You still need to understand Kubernetes, and a cluster is a lot for one small app.",
+ "tell": "For one or a few web containers, try Cloud Run first. If you need Kubernetes, start with an Autopilot cluster, set resource requests on every container, give workloads identity federation instead of keys, and follow a release channel for upgrades.",
+ "words": "gcp google k8s autopilot cluster managed pods containers",
+ "image": "pictures/gcp-gke.svg",
+ "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/kubernetes-engine-overview",
+ "links": [
+  "kubernetes",
+  "cloud-run",
+  "google-cloud"
+ ],
+ "pick": "Pick this if you need Kubernetes, especially on Google Cloud.",
+ "next": [
+  {
+   "ask": "How will you ship to it?",
+   "of": [
+    "argo-cd",
+    "helm"
+   ]
+  },
+  {
+   "ask": "How do you handle a rush?",
+   "of": [
+    "horizontal-autoscaler"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

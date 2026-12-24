@@ -1,0 +1,48 @@
+{
+ "id": "anythingllm",
+ "topic": "local-ai-apps",
+ "name": "AnythingLLM",
+ "when": "either",
+ "say": "Drop my files in and ask about them",
+ "what": "An app that lets you chat with your own documents using a local or cloud model. The desktop version is for one person. It sends anonymous usage events unless you turn that off.",
+ "tell": "Choose a local model and local embeddings, add the documents, and check answers against the cited passage. Turn telemetry off in Privacy settings, or set DISABLE_TELEMETRY=true on a server.",
+ "words": "anything llm chat with my pdf files folder workspace desktop",
+ "image": "pictures/anythingllm.svg",
+ "url": "https://docs.anythingllm.com/installation-desktop/overview",
+ "links": [
+  "private-rag",
+  "local-embeddings",
+  "chunking"
+ ],
+ "pick": "Pick this if asking about your files is the main job.",
+ "ready": [
+  {
+   "name": "AnythingLLM",
+   "by": "Mintplex Labs",
+   "url": "https://anythingllm.com",
+   "code": "https://github.com/Mintplex-Labs/anything-llm",
+   "licence": "MIT",
+   "note": "Telemetry is on until you turn it off."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What runs the model?",
+   "of": [
+    "ollama",
+    "lm-studio",
+    "localai"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "local-ai-telemetry",
+    "hallucination",
+    "prompt-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

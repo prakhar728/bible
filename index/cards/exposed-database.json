@@ -1,0 +1,27 @@
+{
+ "id": "exposed-database",
+ "topic": "nosql-cache",
+ "name": "Exposed database",
+ "when": "now",
+ "say": "Anyone on the internet can read my data",
+ "what": "A database reachable by strangers with no password, or with rules that allow everyone. Automated scanners look for these, and can read, wipe or hold the data for ransom.",
+ "tell": "Keep Redis, MongoDB and the like on a private network, bound to local or internal addresses, behind a firewall. Turn on authentication, use a separate least-privilege user per app, and use TLS between machines. Hosted: restrict allowed addresses and rules.",
+ "words": "open mongo no password publicly readable leak ransom unsecured server",
+ "image": "pictures/exposed-database.svg",
+ "url": "https://redis.io/docs/latest/operate/oss_and_stack/management/security/",
+ "links": [
+  "exposed-secrets",
+  "api-key"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "firewall",
+    "security-group",
+    "firestore-rules"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

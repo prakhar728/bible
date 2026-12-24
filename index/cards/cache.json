@@ -29,5 +29,26 @@
   "time-to-live",
   "browser-cache"
  ],
- "colour": "#a793f5"
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "Where will it live?",
+   "of": [
+    "cdn",
+    "redis",
+    "valkey",
+    "memcached"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What goes wrong?",
+   "of": [
+    "cache-stampede",
+    "cache-eviction",
+    "cache-invalidation"
+   ],
+   "maybe": true
+  }
+ ]
 }

@@ -1,0 +1,30 @@
+{
+ "id": "apple-silicon-ai",
+ "topic": "local-ai-apps",
+ "name": "AI on a Mac",
+ "when": "either",
+ "say": "Can my MacBook really run this?",
+ "what": "On Apple silicon the processor and graphics chip share one pool of memory, so a Mac can load models a small graphics card can’t. The same pool also serves macOS and your apps, and speed depends on the chip.",
+ "tell": "Check the Mac’s total memory and leave a good share for the system. Use a tool with Metal or MLX support, and measure speed with your own prompts before buying a bigger machine.",
+ "words": "macbook m1 m4 m5 unified memory metal mac mini studio run llm",
+ "image": "pictures/apple-silicon-ai.svg",
+ "url": "https://machinelearning.apple.com/research/exploring-llms-mlx-m5",
+ "links": [
+  "mlx",
+  "gpu-memory-need",
+  "quantisation-choice"
+ ],
+ "next": [
+  {
+   "ask": "What will run it?",
+   "of": [
+    "ollama",
+    "lm-studio",
+    "mlx-lm",
+    "llama-cpp",
+    "exo"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

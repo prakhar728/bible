@@ -1,0 +1,33 @@
+{
+ "id": "local-embeddings",
+ "topic": "local-ai-apps",
+ "name": "Local embeddings",
+ "when": "either",
+ "say": "Search my notes by meaning, all offline",
+ "what": "A small model turns each piece of text into numbers, so search finds similar meaning, not just matching letters. It runs on ordinary computers. Changing the model means indexing everything again.",
+ "tell": "Run an embedding model locally (Ollama: /api/embed, for example embeddinggemma), use the same model for the files and the questions, and store its name with the index.",
+ "words": "offline vectors find by meaning notes embeddinggemma nomic",
+ "image": "pictures/local-embeddings.svg",
+ "url": "https://docs.ollama.com/capabilities/embeddings",
+ "try": {
+  "off": "pictures/local-embeddings-off.svg",
+  "on": "pictures/local-embeddings-on.svg",
+  "see": "A search for “car”. Matching letters finds the wrong note; meaning finds the right one."
+ },
+ "links": [
+  "embeddings",
+  "chunking",
+  "private-rag"
+ ],
+ "next": [
+  {
+   "ask": "Where do the vectors go?",
+   "of": [
+    "lancedb",
+    "qdrant",
+    "pgvector"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

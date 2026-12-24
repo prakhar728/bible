@@ -1,0 +1,23 @@
+{
+ "id": "keep-model-loaded",
+ "topic": "local-ai-apps",
+ "name": "Keeping the model loaded",
+ "when": "later",
+ "say": "Why is the first answer always so slow?",
+ "what": "The model has to be read from disk into memory before it can answer. Tools unload it after a quiet spell to free that memory: Ollama after 5 minutes by default.",
+ "tell": "Load the model when your app starts and set how long it stays (Ollama: keep_alive, or OLLAMA_KEEP_ALIVE). Keep it loaded only if the machine can spare the memory.",
+ "words": "slow first response warm up keep_alive unload load time ram",
+ "image": "pictures/keep-model-loaded.svg",
+ "url": "https://docs.ollama.com/faq",
+ "try": {
+  "off": "pictures/keep-model-loaded-off.svg",
+  "on": "pictures/keep-model-loaded-on.svg",
+  "see": "The same question: one waits for the file to load, one is already in memory."
+ },
+ "links": [
+  "latency-first-token",
+  "cold-start",
+  "gpu-memory-need"
+ ],
+ "colour": "#78cc8f"
+}

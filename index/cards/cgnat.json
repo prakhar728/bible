@@ -1,0 +1,32 @@
+{
+ "id": "cgnat",
+ "topic": "networking-basics",
+ "name": "Carrier-grade NAT",
+ "when": "later",
+ "say": "Port forwarding is on, but nothing gets in",
+ "what": "Some internet companies put many customers behind one shared public address. Your router’s settings can’t open the way in, because the company has another router in front of it.",
+ "tell": "Compare the address on your router’s internet side with the one a what-is-my-IP site shows: if they differ, or it starts 100.64 to 100.127, you are likely behind it. Use a tunnel or private network that dials out, try IPv6, or ask the company for a public address.",
+ "words": "cgn double natting isp blocks incoming cannot host from home 100.64 mobile internet",
+ "image": "pictures/cgnat.svg",
+ "url": "https://en.wikipedia.org/wiki/Carrier-grade_NAT",
+ "links": [
+  "nat",
+  "port-forwarding",
+  "dynamic-dns"
+ ],
+ "aka": [
+  "CGNAT",
+  "Large-scale NAT"
+ ],
+ "next": [
+  {
+   "ask": "How will you get in anyway?",
+   "of": [
+    "cloudflare-tunnel",
+    "mesh-vpn",
+    "ipv6"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

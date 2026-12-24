@@ -1,0 +1,21 @@
+{
+ "id": "dynamodb-gsi",
+ "topic": "nosql-cache",
+ "name": "Global secondary index",
+ "when": "later",
+ "say": "Look it up by something else as well",
+ "what": "A second copy of chosen fields in DynamoDB, keyed another way, so you can find orders by email as well as by ID. It updates a moment later, and it costs extra writes and storage.",
+ "tell": "Add a global secondary index for each lookup the main key can’t serve. Project only the fields that query needs. Reads from it are eventually consistent only. Give it enough write capacity, or writes to the main table get throttled.",
+ "words": "gsi query by another field lookup by email projection secondary",
+ "image": "pictures/dynamodb-gsi.svg",
+ "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GSI.html",
+ "aka": [
+  "GSI"
+ ],
+ "links": [
+  "dynamodb",
+  "eventual-consistency",
+  "dynamodb-single-table"
+ ],
+ "colour": "#f5a25d"
+}

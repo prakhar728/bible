@@ -1,0 +1,71 @@
+{
+ "id": "ai-game-character",
+ "topic": "ai-app-kinds",
+ "name": "AI game character",
+ "when": "either",
+ "say": "Game characters that really talk back",
+ "what": "A character whose lines are written live by a model, within a role you set. It can break character, leak plot or say offensive things, and replies take a moment.",
+ "tell": "Give each character a short role, what they know and what they must not reveal. Keep quests and rules in game code, not in the model. Filter output, cap reply length, keep a written fallback line, and hide the wait with an animation.",
+ "words": "npc dialogue talking character llm ai villager chat in game",
+ "image": "pictures/ai-game-character.svg",
+ "pick": "Pick this when free talk is part of the fun.",
+ "links": [
+  "dialogue-system",
+  "ai-persona",
+  "jailbreak"
+ ],
+ "try": {
+  "off": "pictures/ai-game-character-off.svg",
+  "on": "pictures/ai-game-character-on.svg",
+  "see": "Off, a canned line. On, they answer the question you asked."
+ },
+ "url": "https://developer.nvidia.com/ace-for-games",
+ "ready": [
+  {
+   "name": "LLM for Unity",
+   "by": "UndreamAI",
+   "url": "https://github.com/undreamai/LLMUnity",
+   "code": "https://github.com/undreamai/LLMUnity",
+   "licence": "Apache-2.0",
+   "note": "Unity, local models. Check model licences."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "local-models",
+    "small-model",
+    "on-device-model",
+    "model-provider"
+   ]
+  },
+  {
+   "ask": "What does the character know?",
+   "of": [
+    "ai-persona",
+    "dialogue-system",
+    "conversation-memory",
+    "rag"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "ai-red-teaming",
+    "eval-dataset",
+    "playtesting"
+   ]
+  },
+  {
+   "ask": "What keeps the bill down?",
+   "of": [
+    "max-output-tokens",
+    "ai-spend-limit",
+    "prompt-caching"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

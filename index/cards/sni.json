@@ -1,0 +1,26 @@
+{
+ "id": "sni",
+ "topic": "networking-basics",
+ "name": "Server Name Indication",
+ "when": "later",
+ "say": "Many secure sites on one address",
+ "what": "When a secure connection starts, the browser says which site name it wants, so one server can show the right certificate. That name is normally sent in the clear, where the network can read it.",
+ "tell": "Send the server name in every TLS client (most libraries do when given a host name, not a bare address). Test with openssl s_client -connect host:443 -servername host. A wrong-certificate error often means SNI is missing. To hide the name, look at Encrypted Client Hello.",
+ "words": "virtual hosting wrong cert shared ip multiple domains one server tls",
+ "image": "pictures/sni.svg",
+ "url": "https://en.wikipedia.org/wiki/Server_Name_Indication",
+ "links": [
+  "tls-handshake",
+  "encrypted-client-hello",
+  "https-certificate"
+ ],
+ "try": {
+  "off": "pictures/sni-off.svg",
+  "on": "pictures/sni-on.svg",
+  "see": "Off, the server guesses a certificate and it doesn’t match. On, the name picks it."
+ },
+ "aka": [
+  "SNI"
+ ],
+ "colour": "#74a9f7"
+}

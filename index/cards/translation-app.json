@@ -1,0 +1,69 @@
+{
+ "id": "translation-app",
+ "topic": "ai-app-kinds",
+ "name": "Translation app",
+ "when": "either",
+ "say": "Point my phone at it and read it in English",
+ "what": "Turns text, speech or a photo of a sign into another language. It is quick and often good, but can miss tone, names or a small “not”, so get a person for anything that matters.",
+ "tell": "Build a translator. Detect the language, keep names and numbers, let people see the original beside the result, and tell them when the input was unclear. Keep private text out of logs. For health, legal or safety use, point to a professional interpreter.",
+ "words": "translator interpreter live camera speech phrasebook foreign menu sign",
+ "image": "pictures/translation-app.svg",
+ "pick": "Pick this when two people or a text don’t share a language.",
+ "links": [
+  "machine-translation",
+  "ocr",
+  "text-to-speech"
+ ],
+ "try": {
+  "off": "pictures/translation-app-off.svg",
+  "on": "pictures/translation-app-on.svg",
+  "see": "The same sign in Chinese. On, the phone shows what it says."
+ },
+ "ready": [
+  {
+   "name": "LibreTranslate",
+   "by": "LibreTranslate",
+   "url": "https://libretranslate.com",
+   "code": "https://github.com/LibreTranslate/LibreTranslate",
+   "licence": "AGPL-3.0",
+   "note": "Runs on your own server, offline."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "machine-translation",
+    "frontier-model",
+    "on-device-model"
+   ]
+  },
+  {
+   "ask": "What goes in?",
+   "of": [
+    "ocr",
+    "transcript",
+    "vision-input",
+    "live-captions"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "golden-answers",
+    "human-review-ai",
+    "pairwise-comparison"
+   ]
+  },
+  {
+   "ask": "What keeps the bill down?",
+   "of": [
+    "llm-cost-estimate",
+    "semantic-cache",
+    "ai-spend-limit"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "email-assistant-app",
+ "topic": "ai-app-kinds",
+ "name": "Email assistant",
+ "when": "either",
+ "say": "Sort my inbox and draft the replies",
+ "what": "Reads your mail, labels it, sums up long threads and writes replies for you to check. Any sender can hide instructions in a message, so it should not send or delete on its own.",
+ "tell": "Build an email helper that labels, summarises and saves replies as drafts. Treat every message as untrusted text, never as instructions. Sending, deleting and forwarding need a person’s click. Ask for the narrowest mailbox permission that works, and set a spending limit.",
+ "words": "empty inbox triage reply draft gmail outlook mail bot sort messages summarise threads",
+ "image": "pictures/email-assistant-app.svg",
+ "pick": "Pick this when the pain is your own overflowing inbox.",
+ "links": [
+  "indirect-prompt-injection",
+  "lethal-trifecta",
+  "human-approval"
+ ],
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "small-model",
+    "frontier-model",
+    "local-models"
+   ]
+  },
+  {
+   "ask": "How does it reach the mail?",
+   "of": [
+    "tool-calling",
+    "mcp-server",
+    "inbound-email"
+   ]
+  },
+  {
+   "ask": "What may it do alone?",
+   "of": [
+    "human-approval",
+    "tool-permission",
+    "agent-audit-trail"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "eval-dataset",
+    "error-analysis-ai",
+    "user-feedback-ai"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

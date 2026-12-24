@@ -1,0 +1,22 @@
+{
+ "id": "dnssec",
+ "topic": "networking-basics",
+ "name": "DNSSEC",
+ "when": "later",
+ "say": "Stop someone faking my domain’s address",
+ "what": "Signatures on your DNS records, so a checking resolver can tell a forged answer from yours. It doesn’t hide lookups, and a mistake with its keys can make your whole domain stop resolving.",
+ "tell": "Turn it on where your DNS is hosted, then add the DS record it gives you at the registrar. If you move DNS host, remove the DS record first and wait for its TTL, or plan a key handover. Monitor that the domain still validates. Not every resolver checks it.",
+ "words": "signed records spoofing forged answers ds chain of trust tamper",
+ "image": "pictures/dnssec.svg",
+ "url": "https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions",
+ "links": [
+  "dns-record",
+  "dns-lookup",
+  "encrypted-dns"
+ ],
+ "pick": "Pick this to stop forged answers. It does not hide lookups.",
+ "aka": [
+  "DNS Security Extensions"
+ ],
+ "colour": "#74a9f7"
+}

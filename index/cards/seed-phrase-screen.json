@@ -1,0 +1,33 @@
+{
+ "id": "seed-phrase-screen",
+ "topic": "wallet-kits",
+ "name": "Seed phrase screen",
+ "when": "now",
+ "say": "The screen that shows the secret words",
+ "what": "Shows the recovery words at setup, on the person's own device, hidden until they ask. Anyone who sees or copies them can take everything.",
+ "tell": "Show the words only after unlock, numbered, behind tap to reveal, with no copy button, and tell people not to screenshot or photograph them. Android: set FLAG_SECURE. iOS can't block screenshots: hide while recording and cover before the app switcher. Never send or log them.",
+ "words": "recovery phrase reveal words mnemonic screen twelve words hide blur",
+ "image": "pictures/seed-phrase-screen.svg",
+ "pick": "The usual way back in. Simple, but all the care falls on the person.",
+ "try": {
+  "off": "pictures/seed-phrase-screen-off.svg",
+  "on": "pictures/seed-phrase-screen-on.svg",
+  "see": "The words stay covered until asked for, so a glance or screen share gets nothing."
+ },
+ "links": [
+  "seed-phrase",
+  "seed-backup-check",
+  "screenshot-blocking"
+ ],
+ "url": "https://support.metamask.com/start/user-guide-secret-recovery-phrase-password-and-private-keys/",
+ "next": [
+  {
+   "ask": "Where will the key be kept?",
+   "of": [
+    "encrypted-keystore",
+    "secure-storage-mobile"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

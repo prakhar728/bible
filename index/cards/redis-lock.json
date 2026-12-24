@@ -1,0 +1,61 @@
+{
+ "id": "redis-lock",
+ "topic": "nosql-cache",
+ "name": "Redis lock",
+ "when": "later",
+ "say": "Only one server should do this job at a time",
+ "what": "A key that only one server can create, with a timer so a crash can’t hold it for ever. Others see it and back off. If the work outlasts the timer, two can run at once.",
+ "tell": "Acquire with SET name random-value NX PX ttl. Release only if the value is still yours: a Lua script, or DELEX name IFEQ value (Redis 8.4+, Valkey 9.2+). Keep the work shorter than the timer or extend it. If a double run would corrupt data, don’t rely on this alone.",
+ "words": "distributed lock setnx redlock mutual exclusion across servers lease",
+ "image": "pictures/redis-lock.svg",
+ "url": "https://redis.io/docs/latest/develop/clients/patterns/distributed-locks/",
+ "aka": [
+  "Distributed lock"
+ ],
+ "pick": "Use it when only one server should rebuild or run something.",
+ "try": {
+  "off": "pictures/redis-lock-off.svg",
+  "on": "pictures/redis-lock-on.svg",
+  "see": "Two servers reach for one job. Off, both do it. On, one holds the key and the other waits."
+ },
+ "ready": [
+  {
+   "name": "Redsync",
+   "by": "go-redsync",
+   "url": "https://github.com/go-redsync/redsync",
+   "code": "https://github.com/go-redsync/redsync",
+   "licence": "BSD-3-Clause",
+   "note": "Go. Implements the Redlock method."
+  },
+  {
+   "name": "Redisson",
+   "by": "Redisson",
+   "url": "https://redisson.pro/docs/data-and-services/locks-and-synchronizers",
+   "code": "https://github.com/redisson/redisson",
+   "licence": "Apache-2.0",
+   "note": "Java. A paid PRO edition also exists."
+  }
+ ],
+ "links": [
+  "fencing-token",
+  "race",
+  "scheduled-job-lock"
+ ],
+ "next": [
+  {
+   "ask": "Which store holds the lock?",
+   "of": [
+    "redis",
+    "valkey"
+   ]
+  },
+  {
+   "ask": "What if the lock runs out?",
+   "of": [
+    "fencing-token"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

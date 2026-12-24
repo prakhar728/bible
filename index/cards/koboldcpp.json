@@ -1,0 +1,46 @@
+{
+ "id": "koboldcpp",
+ "topic": "local-ai-apps",
+ "name": "KoboldCpp",
+ "when": "either",
+ "say": "One program for stories, chat and pictures",
+ "what": "One program that runs GGUF models with a built-in web page, plus images, speech and music. Popular for story writing. By default it is open to your whole network with no password, and fake download sites imitate it.",
+ "tell": "Download only from its GitHub releases or koboldcpp.net and load a GGUF model that fits. Start it with --host 127.0.0.1, or set --password if other devices need it, then open localhost:5001. It is AGPL-3.0: check that before building it into a product.",
+ "words": "kobold cpp role play story writing one exe portable webui",
+ "image": "pictures/koboldcpp.svg",
+ "url": "https://koboldcpp.net",
+ "links": [
+  "llama-cpp",
+  "gguf",
+  "llamafile"
+ ],
+ "pick": "Pick this for writing and role-play with many dials.",
+ "ready": [
+  {
+   "name": "KoboldCpp",
+   "by": "LostRuins",
+   "url": "https://koboldcpp.net",
+   "code": "https://github.com/LostRuins/koboldcpp",
+   "licence": "AGPL-3.0",
+   "note": "One file, built on llama.cpp. AGPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which model file?",
+   "of": [
+    "quantisation-choice",
+    "local-model-choice"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "local-server-exposure",
+    "context-size-local"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

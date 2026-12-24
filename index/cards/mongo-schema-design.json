@@ -1,0 +1,30 @@
+{
+ "id": "mongo-schema-design",
+ "topic": "nosql-cache",
+ "name": "Embed or link",
+ "when": "now",
+ "say": "One big document, or several small ones?",
+ "what": "The main MongoDB design choice: put related data inside one document, or keep it apart and point to it by ID. Inside is quick to read; apart avoids copies and endless growth.",
+ "tell": "List how the app reads and writes first. Embed data that is read together, belongs to one parent and stays small. Reference data that grows without limit, changes often or is shared. MongoDB doesn’t enforce references, so your code must keep them right.",
+ "words": "mongo data modelling embedding referencing nested documents one to many",
+ "image": "pictures/mongo-schema-design.svg",
+ "url": "https://www.mongodb.com/docs/manual/data-modeling/",
+ "aka": [
+  "Embedding vs referencing"
+ ],
+ "links": [
+  "normalization",
+  "mongo-schema-validation"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "mongo-unbounded-array",
+    "n-plus-1-query"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "product-listing-writer",
+ "topic": "ai-app-kinds",
+ "name": "Listing writer",
+ "when": "either",
+ "say": "Write the shop text for all my products",
+ "what": "Turns a product’s photo and facts into a title, description and tags. It can claim features the item lacks, which misleads buyers and can get listings removed.",
+ "tell": "Build a listing helper. Write only from the facts and photos supplied, leave gaps instead of inventing size or material, let the seller approve each one, and follow each marketplace’s rules. Google Merchant Center requires AI-written titles and descriptions to be marked as such.",
+ "words": "product description title ecommerce seller catalogue seo copy bulk",
+ "image": "pictures/product-listing-writer.svg",
+ "pick": "Pick this when you have many products and little text.",
+ "links": [
+  "product-photo-ai",
+  "batch-inference",
+  "human-review-ai"
+ ],
+ "url": "https://support.google.com/merchants/answer/14743464",
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "multimodal-model",
+    "small-model",
+    "open-weight-model"
+   ]
+  },
+  {
+   "ask": "Where do the facts come from?",
+   "of": [
+    "vision-input",
+    "tool-calling",
+    "structured-output"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "code-grader",
+    "rubric-scoring",
+    "human-review-ai",
+    "eval-dataset"
+   ]
+  },
+  {
+   "ask": "What keeps the bill down?",
+   "of": [
+    "llm-cost-estimate",
+    "batch-inference",
+    "prompt-caching",
+    "ai-spend-limit"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

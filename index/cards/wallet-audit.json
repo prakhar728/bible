@@ -1,0 +1,38 @@
+{
+ "id": "wallet-audit",
+ "topic": "wallet-kits",
+ "name": "Wallet security review",
+ "when": "now",
+ "say": "Have someone try to break my wallet",
+ "what": "Outside specialists check how keys are made, stored and used, what pages can ask for, and your dependencies. It finds some problems, not all, and covers only the version reviewed.",
+ "tell": "Before real funds, have an independent firm review key generation, storage, signing, the confirm screen, how websites talk to the wallet, updates and dependencies. Fix findings, have the fixes checked, and review again after changes. Publish a way to report bugs privately.",
+ "words": "audit pentest assessment check before launch keys safety",
+ "image": "pictures/wallet-audit.svg",
+ "links": [
+  "security-check",
+  "lavamoat",
+  "synpress"
+ ],
+ "url": "https://cryptoconsortium.org/standards-2/",
+ "next": [
+  {
+   "ask": "Who will check it?",
+   "of": [
+    "independent-audit",
+    "secure-code-review",
+    "bug-bounty"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "supply-chain-attack",
+    "wallet-drainer",
+    "key-compromise",
+    "address-poisoning"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,58 @@
+{
+ "id": "writing-assistant-app",
+ "topic": "ai-app-kinds",
+ "name": "Writing helper",
+ "when": "either",
+ "say": "Make this sound better, but still like me",
+ "what": "Suggests fixes and rewrites while you write. It tends to flatten your voice and can change the meaning, so show every change and let the writer accept it.",
+ "tell": "Build a writing helper that shows suggestions as tracked changes, never rewrites silently, keeps names, numbers and meaning, learns tone from the writer’s own samples, and does not store drafts longer than needed.",
+ "words": "rewrite proofread spelling tone polish email wording editor assistant",
+ "image": "pictures/writing-assistant-app.svg",
+ "pick": "Pick this when people already write and want it to read well.",
+ "links": [
+  "content-style-guide",
+  "system-prompt",
+  "streaming"
+ ],
+ "aka": [
+  "Writing assistant"
+ ],
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "small-model",
+    "on-device-model",
+    "frontier-model"
+   ]
+  },
+  {
+   "ask": "How does it learn your voice?",
+   "of": [
+    "few-shot",
+    "system-prompt",
+    "conversation-memory",
+    "fine-tuning"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "pairwise-comparison",
+    "human-review-ai",
+    "user-feedback-ai"
+   ]
+  },
+  {
+   "ask": "What keeps the bill down?",
+   "of": [
+    "llm-cost-estimate",
+    "max-output-tokens",
+    "prompt-caching",
+    "ai-spend-limit"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

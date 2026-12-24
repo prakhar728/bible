@@ -1,0 +1,38 @@
+{
+ "id": "azure-start",
+ "topic": "aws-google-azure",
+ "name": "Azure subscription",
+ "when": "now",
+ "say": "What do I set up first on Microsoft’s?",
+ "what": "On Azure, everything you create sits in a resource group inside a subscription, which is where the bill goes. A company may already have one for you. Free credit and its spending limit apply only to certain kinds.",
+ "tell": "Ask whether your organisation already has a subscription and rules for it. Make one resource group per app and environment so it can be deleted together. Turn on multi-factor sign-in and create a budget with alerts. A budget only warns; a free or credit subscription also has a spending limit that switches services off, which pay-as-you-go doesn’t have.",
+ "words": "microsoft resource group account billing tenant first steps free credit start",
+ "image": "pictures/azure-start.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/overview",
+ "links": [
+  "azure",
+  "azure-rbac",
+  "billing-alert"
+ ],
+ "next": [
+  {
+   "ask": "What will run your code?",
+   "of": [
+    "azure-app-service",
+    "azure-container-apps",
+    "azure-functions",
+    "azure-static-web-apps",
+    "azure-vm",
+    "azure-aks"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "serverless-cost-trap"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

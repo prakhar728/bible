@@ -1,0 +1,21 @@
+{
+ "id": "dns-propagation",
+ "topic": "networking-basics",
+ "name": "Waiting for DNS",
+ "when": "now",
+ "say": "I changed it, but the old site still shows",
+ "what": "Computers around the world remember your old record until its timer (the TTL) runs out. Nothing is being pushed out: you wait for saved copies to expire.",
+ "tell": "A day before a move, lower the record’s TTL (start with about 300 seconds) so old copies die fast, then raise it again after. Check the domain’s own name server first: if that is right, only caches are behind. Keep the old server running until traffic stops arriving.",
+ "words": "ttl expiry not updated yet cached old address moving host old site still up",
+ "image": "pictures/dns-propagation.svg",
+ "url": "https://en.wikipedia.org/wiki/Domain_Name_System",
+ "links": [
+  "dns-record",
+  "dns-lookup",
+  "zero-downtime-migration"
+ ],
+ "aka": [
+  "DNS propagation"
+ ],
+ "colour": "#74a9f7"
+}

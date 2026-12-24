@@ -1,0 +1,31 @@
+{
+ "id": "sorted-set",
+ "topic": "nosql-cache",
+ "name": "Sorted set",
+ "when": "either",
+ "say": "Keep a top ten that stays in order",
+ "what": "A Redis collection of unique names, each with a score, kept in order as scores change. Ask for the top few or for someone’s place without sorting everything again. It all sits in memory.",
+ "tell": "Use ZADD to set a score and ZINCRBY to add to it. Read the top ten with ZRANGE key 0 9 REV WITHSCORES, and a person’s place with ZREVRANK (0 means first). Keep the lasting scores in your main database, and check scores on the server.",
+ "words": "zset zadd ranking top scores zrange priority by score",
+ "image": "pictures/sorted-set.svg",
+ "url": "https://redis.io/docs/latest/develop/data-types/sorted-sets/",
+ "try": {
+  "off": "pictures/sorted-set-off.svg",
+  "on": "pictures/sorted-set-on.svg",
+  "see": "Cat earns points. Off, the list stays as it was added. On, Cat climbs to the top."
+ },
+ "links": [
+  "leaderboard",
+  "trending-list"
+ ],
+ "next": [
+  {
+   "ask": "Which store?",
+   "of": [
+    "redis",
+    "valkey"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,70 @@
+{
+ "id": "build-a-wallet",
+ "topic": "wallet-kits",
+ "name": "Build a wallet",
+ "when": "now",
+ "say": "I want to make my own crypto wallet",
+ "what": "An app that keeps people's keys and signs what they approve. The drawing is the easy part: one mistake with keys can lose everything they own, so reuse audited libraries and get it reviewed.",
+ "tell": "Start on a test network. Use audited libraries for keys and signing, never your own cryptography. Encrypt keys on the device, never send or log a recovery phrase, show every request in plain words and get an independent review before real money. Keep the signing method easy to swap and check current guidance.",
+ "words": "own wallet app development from scratch keys sign coins holding software",
+ "image": "pictures/build-a-wallet.svg",
+ "links": [
+  "transaction-preview",
+  "encrypted-keystore",
+  "wallet-audit"
+ ],
+ "url": "https://ethereum.org/developers/docs/accounts/",
+ "ready": [
+  {
+   "name": "Rabby",
+   "by": "DeBank team",
+   "url": "https://rabby.io",
+   "code": "https://github.com/RabbyHub/Rabby",
+   "licence": "MIT",
+   "note": "EVM browser wallet. Name and logo reserved."
+  },
+  {
+   "name": "Rainbow",
+   "by": "Rainbow",
+   "url": "https://rainbow.me",
+   "code": "https://github.com/rainbow-me/rainbow",
+   "licence": "GPL-3.0",
+   "note": "Mobile wallet to read. GPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Who will hold the key?",
+   "of": [
+    "self-custody",
+    "embedded-wallet",
+    "custodial-wallet",
+    "mpc-wallet"
+   ]
+  },
+  {
+   "ask": "Where will it live?",
+   "of": [
+    "browser-extension-wallet",
+    "mobile-wallet",
+    "embedded-wallet"
+   ]
+  },
+  {
+   "ask": "Which chain first?",
+   "of": [
+    "ethereum",
+    "solana",
+    "bitcoin"
+   ]
+  },
+  {
+   "ask": "How will people get back in?",
+   "of": [
+    "seed-phrase-screen",
+    "social-recovery"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

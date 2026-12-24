@@ -1,0 +1,32 @@
+{
+ "id": "azure-entra",
+ "topic": "aws-google-azure",
+ "name": "Microsoft Entra ID",
+ "aka": [
+  "Azure Active Directory",
+  "Azure AD"
+ ],
+ "when": "either",
+ "say": "Sign staff in with their work account",
+ "what": "Microsoft’s cloud directory of people, groups and apps, once called Azure Active Directory. It controls sign-in to Azure, Microsoft 365 and your own apps. For customers, Microsoft offers Entra External ID instead.",
+ "tell": "Register the app, use a tested sign-in library with OpenID Connect, and ask only for the permissions you use. Require multi-factor sign-in, give rights through groups, and keep few administrators. Azure AD B2C is closed to new customers.",
+ "words": "azure active directory aad microsoft work login sso office 365 tenant",
+ "image": "pictures/azure-entra.svg",
+ "url": "https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra",
+ "links": [
+  "single-sign-on",
+  "auth-library",
+  "customer-identity"
+ ],
+ "pick": "Pick this if the users already have Microsoft work accounts.",
+ "next": [
+  {
+   "ask": "How will you harden sign-in?",
+   "of": [
+    "phishing-resistant-mfa",
+    "two-factor"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

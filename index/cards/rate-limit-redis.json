@@ -1,0 +1,58 @@
+{
+ "id": "rate-limit-redis",
+ "topic": "nosql-cache",
+ "name": "Rate limit in Redis",
+ "when": "now",
+ "say": "Count requests the same way on every server",
+ "what": "All your servers add to one counter per person in Redis, and the counter expires by itself. So moving to another server doesn’t reset the count.",
+ "tell": "Key the counter by user or IP and time window. Run INCR and set the expiry atomically in one Lua script (or use INCREX: Redis 8.8+, Valkey 9.2+). Answer 429 over the limit. Decide whether to allow or refuse requests if Redis is down.",
+ "words": "api quota distributed counter 429 incr expire per user limit",
+ "image": "pictures/rate-limit-redis.svg",
+ "url": "https://redis.io/docs/latest/develop/use-cases/rate-limiter/",
+ "try": {
+  "off": "pictures/rate-limit-redis-off.svg",
+  "on": "pictures/rate-limit-redis-on.svg",
+  "see": "One person, two servers, a limit of 3. Off, each counts alone. On, they share one count."
+ },
+ "ready": [
+  {
+   "name": "rate-limiter-flexible",
+   "by": "animir",
+   "url": "https://github.com/animir/node-rate-limiter-flexible",
+   "code": "https://github.com/animir/node-rate-limiter-flexible",
+   "licence": "ISC",
+   "note": "Node.js. Redis, Valkey and more."
+  },
+  {
+   "name": "limits",
+   "by": "Ali-Akber Saifee",
+   "url": "https://github.com/alisaifee/limits",
+   "code": "https://github.com/alisaifee/limits",
+   "licence": "MIT",
+   "note": "Python. Several counting strategies."
+  },
+  {
+   "name": "Ratelimit",
+   "by": "Upstash",
+   "url": "https://github.com/upstash/ratelimit-js",
+   "code": "https://github.com/upstash/ratelimit-js",
+   "licence": "MIT",
+   "note": "For Upstash Redis. Telemetry can be off."
+  }
+ ],
+ "links": [
+  "rate",
+  "redis-lua"
+ ],
+ "next": [
+  {
+   "ask": "Which store counts?",
+   "of": [
+    "redis",
+    "valkey",
+    "upstash"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

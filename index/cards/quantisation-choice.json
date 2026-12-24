@@ -1,0 +1,42 @@
+{
+ "id": "quantisation-choice",
+ "topic": "local-ai-apps",
+ "name": "Which size to download",
+ "when": "either",
+ "say": "Which of these twenty files do I download?",
+ "what": "The same model is offered in several squeeze levels, such as Q4, Q6 and Q8. Smaller files need less memory and lose some quality. The number is roughly bits per weight.",
+ "tell": "Estimate size in GB as billions of parameters × bits ÷ 8, then leave room for running and the conversation. Q4_K_M averages about 5 bits (an 8 billion model is about 4.9 GB). Start there, and go to Q6 or Q8 if it fits comfortably.",
+ "words": "q4_k_m q8 file list which version quant level download size",
+ "image": "pictures/quantisation-choice.svg",
+ "url": "https://huggingface.co/docs/hub/gguf",
+ "try": {
+  "off": "pictures/quantisation-choice-off.svg",
+  "on": "pictures/quantisation-choice-on.svg",
+  "see": "The biggest file overflows memory. A smaller one fits with room to talk."
+ },
+ "links": [
+  "quantisation",
+  "gguf",
+  "gpu-memory-need"
+ ],
+ "next": [
+  {
+   "ask": "Will it fit your machine?",
+   "of": [
+    "gpu-memory-need",
+    "apple-silicon-ai"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What is going wrong?",
+   "of": [
+    "context-size-local",
+    "keep-model-loaded",
+    "model-offloading"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

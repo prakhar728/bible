@@ -1,0 +1,46 @@
+{
+ "id": "jan-ai",
+ "topic": "local-ai-apps",
+ "name": "Jan",
+ "when": "either",
+ "say": "Like ChatGPT, but open and on my desktop",
+ "what": "An open-source desktop chat app that downloads models and runs them locally, and can also connect to cloud providers. It asks whether to send anonymous usage analytics.",
+ "tell": "Use version 0.8.8 or newer, since older ones had serious security holes. Choose a local model, not a cloud provider, decline analytics if nothing should leave, and use the OpenAI-style server at localhost:1337 when another app needs it.",
+ "words": "jan.ai desktop chatgpt alternative open source offline gui menlo",
+ "image": "pictures/jan-ai.svg",
+ "url": "https://docs.jan.ai/desktop/privacy",
+ "links": [
+  "lm-studio",
+  "ollama",
+  "gguf"
+ ],
+ "pick": "Pick this for an open-source desktop chat app.",
+ "ready": [
+  {
+   "name": "Jan",
+   "by": "Menlo Research",
+   "url": "https://jan.ai",
+   "code": "https://github.com/janhq/jan",
+   "licence": "Apache-2.0",
+   "note": "Mac, Windows, Linux. Asks about analytics."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "local-model-choice",
+    "quantisation-choice"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "local-ai-telemetry",
+    "local-server-exposure"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

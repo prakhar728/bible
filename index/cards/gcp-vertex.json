@@ -1,0 +1,46 @@
+{
+ "id": "gcp-vertex",
+ "topic": "aws-google-azure",
+ "name": "Vertex AI (Agent Platform)",
+ "aka": [
+  "Gemini Enterprise Agent Platform",
+  "Vertex AI"
+ ],
+ "when": "either",
+ "say": "Use Gemini and other models on Google",
+ "what": "Google Cloud’s platform for using, tuning and running AI models and agents. Google renamed it Gemini Enterprise Agent Platform in 2026, so older guides say Vertex AI. Bigger and more complex than a single API key.",
+ "tell": "For production on Google Cloud, call models from your server with a service account, not a key in the app. Check which models your region offers and where data is processed, set a budget or spend cap, and pin model versions you have tested.",
+ "words": "gemini enterprise google ai platform llm api model garden vertex gcp",
+ "image": "pictures/gcp-vertex.svg",
+ "url": "https://docs.cloud.google.com/gemini/platform/overview",
+ "links": [
+  "model-gateway",
+  "google-cloud",
+  "data-residency"
+ ],
+ "pick": "Pick this for AI models with Google Cloud’s controls.",
+ "next": [
+  {
+   "ask": "Will it read your documents?",
+   "of": [
+    "rag"
+   ]
+  },
+  {
+   "ask": "How do you control the bill?",
+   "of": [
+    "spend-limit",
+    "ai-spend-limit"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "prompt-injection",
+    "denial-of-wallet"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

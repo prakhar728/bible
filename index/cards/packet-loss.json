@@ -1,0 +1,28 @@
+{
+ "id": "packet-loss",
+ "topic": "networking-basics",
+ "name": "Packet loss",
+ "when": "later",
+ "say": "Bits of the call keep going missing",
+ "what": "Some pieces sent over a network never arrive, often because a link is crowded or the Wi-Fi is weak. Downloads slow down while they resend; live calls and games skip instead.",
+ "tell": "Measure loss as a percentage, over minutes, from more than one network. Try a cable to rule out Wi-Fi. In live audio or video, hide gaps or add spare data instead of waiting for resends; elsewhere let TCP resend. Test your app with loss added on purpose.",
+ "words": "dropped packets choppy lag stutter lost data bad wifi network drops",
+ "image": "pictures/packet-loss.svg",
+ "url": "https://en.wikipedia.org/wiki/Packet_loss",
+ "links": [
+  "packet",
+  "jitter",
+  "tcp-and-udp"
+ ],
+ "next": [
+  {
+   "ask": "How will you find where?",
+   "of": [
+    "ping-and-traceroute",
+    "wireshark"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

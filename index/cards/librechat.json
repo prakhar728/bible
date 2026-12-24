@@ -1,0 +1,39 @@
+{
+ "id": "librechat",
+ "topic": "local-ai-apps",
+ "name": "LibreChat",
+ "when": "either",
+ "say": "One chat screen for the team, any model",
+ "what": "A self-hosted chat site that connects to many cloud providers and to local servers such as Ollama, with user accounts. Only the local models keep text on your machines.",
+ "tell": "Deploy it with Docker, add your local server as an endpoint, set up sign-in, keep it updated, and label clearly which models send text to an outside company.",
+ "words": "self hosted chatgpt copy multi user team many providers",
+ "image": "pictures/librechat.svg",
+ "url": "https://www.librechat.ai/docs",
+ "links": [
+  "open-webui",
+  "api-key",
+  "model-gateway"
+ ],
+ "pick": "Pick this to mix cloud and local models for a team.",
+ "ready": [
+  {
+   "name": "LibreChat",
+   "by": "LibreChat",
+   "url": "https://www.librechat.ai",
+   "code": "https://github.com/LibreChat-AI/LibreChat",
+   "licence": "MIT",
+   "note": "Multi-user. Now joining ClickHouse."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What runs the local models?",
+   "of": [
+    "ollama",
+    "vllm",
+    "lemonade"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

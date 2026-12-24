@@ -1,0 +1,29 @@
+{
+ "id": "azure-container-apps",
+ "topic": "aws-google-azure",
+ "name": "Azure Container Apps",
+ "when": "either",
+ "say": "Run my container on Azure, no cluster",
+ "what": "Microsoft’s serverless home for containers: it runs web services, workers and jobs, and adds or removes copies with demand, often down to none. Apps that scale on processor or memory can’t drop to zero.",
+ "tell": "Give it your image, set minimum and maximum copies, and scale on web requests or queue length. Use internal ingress for services that shouldn’t be public and a managed identity for access. Expect a slower first request after scaling to zero.",
+ "words": "azure serverless containers keda background workers jobs aca autoscale",
+ "image": "pictures/azure-container-apps.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/container-apps/overview",
+ "links": [
+  "container",
+  "cloud-run",
+  "scale-to-zero"
+ ],
+ "pick": "Pick this if you have containers and don’t want Kubernetes.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "cold-start",
+    "serverless-cost-trap"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

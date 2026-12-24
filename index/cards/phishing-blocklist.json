@@ -1,0 +1,23 @@
+{
+ "id": "phishing-blocklist",
+ "topic": "wallet-kits",
+ "name": "Phishing site warning",
+ "when": "later",
+ "say": "Stop them landing on a fake site",
+ "what": "The wallet checks each site against a list of known scams and blocks the page with a warning. New fake sites aren't on any list yet, so it is one layer only.",
+ "tell": "Check the site's domain against a maintained list before loading or connecting, refresh the list often, and show a full warning page with a way back. Let people report false alarms. Don't send their browsing history to your server to do the check.",
+ "words": "scam domain denylist fake website warning malicious url protection",
+ "image": "pictures/phishing-blocklist.svg",
+ "try": {
+  "off": "pictures/phishing-blocklist-off.svg",
+  "on": "pictures/phishing-blocklist-on.svg",
+  "see": "The same fake address: the page loads, or a barrier comes down first."
+ },
+ "links": [
+  "phishing",
+  "wallet-drainer",
+  "simulation-warning"
+ ],
+ "url": "https://github.com/MetaMask/eth-phishing-detect",
+ "colour": "#f5a25d"
+}

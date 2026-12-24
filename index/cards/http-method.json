@@ -1,0 +1,22 @@
+{
+ "id": "http-method",
+ "topic": "networking-basics",
+ "name": "HTTP method",
+ "when": "now",
+ "say": "Is it asking, adding or deleting?",
+ "what": "The first word of a web request, saying what you want done. GET reads, POST adds or does something, PUT replaces, PATCH changes part, DELETE removes. The server decides what really happens.",
+ "tell": "Use GET only to read: it must change nothing, since browsers and crawlers call it freely. PUT and DELETE should give the same result if repeated. POST may not, so send an idempotency key before retrying it. If a page doesn’t take a method, answer 405 with an Allow header.",
+ "words": "get post put patch delete head options verb crud idempotent",
+ "image": "pictures/http-method.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods",
+ "links": [
+  "http-request",
+  "rest-api",
+  "retry-with-backoff"
+ ],
+ "aka": [
+  "HTTP verb",
+  "Request method"
+ ],
+ "colour": "#74a9f7"
+}

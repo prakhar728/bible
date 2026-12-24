@@ -1,0 +1,29 @@
+{
+ "id": "ollama-api",
+ "topic": "local-ai-apps",
+ "name": "Ollama API",
+ "when": "either",
+ "say": "Let my own code talk to the model",
+ "what": "Ollama answers requests at localhost:11434, in its own format or a partial copy of OpenAI’s. The local address needs no key. A model name ending in :cloud is sent to Ollama’s servers.",
+ "tell": "Call http://localhost:11434/api/chat, or point an OpenAI client at /v1 and test the features you need. Keep the address and model name in settings. If data must stay, turn cloud off (OLLAMA_NO_CLOUD=1).",
+ "words": "11434 openai compatible endpoint call local model from code",
+ "image": "pictures/ollama-api.svg",
+ "url": "https://docs.ollama.com/api/introduction",
+ "links": [
+  "ollama",
+  "localai",
+  "api-key"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "context-size-local",
+    "keep-model-loaded",
+    "local-server-exposure"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

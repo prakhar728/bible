@@ -1,0 +1,32 @@
+{
+ "id": "error-page-screen",
+ "topic": "forms-payments-ux",
+ "name": "Something-broke page",
+ "when": "now",
+ "say": "What people see when it crashes",
+ "what": "The page for when your side fails. Admit it's your fault in plain words, say what happens to their work and offer a way onward. Code and error dumps frighten people and can leak secrets.",
+ "tell": "Serve a plain page (web: with status 500) that loads without your database or scripts: say something went wrong, whether their work was saved, Try again, and another way to get help. Log the details privately; never show stack traces.",
+ "words": "500 internal server error crash page went wrong oops fault white screen",
+ "image": "pictures/error-page-screen.svg",
+ "links": [
+  "404-page",
+  "status-page",
+  "error-boundary"
+ ],
+ "url": "https://design-system.service.gov.uk/patterns/problem-with-the-service-pages/",
+ "try": {
+  "off": "pictures/error-page-screen-off.svg",
+  "on": "pictures/error-page-screen-on.svg",
+  "see": "The same crash. One shows the insides, one shows a way forward."
+ },
+ "next": [
+  {
+   "ask": "How will you hear about it?",
+   "of": [
+    "error-tracking",
+    "uptime-monitoring"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

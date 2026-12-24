@@ -1,0 +1,59 @@
+{
+ "id": "transaction-preview",
+ "topic": "wallet-kits",
+ "name": "Transaction preview",
+ "when": "now",
+ "say": "Show what this button will do, before OK",
+ "what": "The confirm screen: who gets what, on which network, and the fee, in plain words. People approve what they can't read, so this screen is their last chance to stop.",
+ "tell": "Before every signature show the action, amount, recipient, network, fee and which site asked. Turn contract calls into words, and say plainly when you can't decode one. Make Reject as easy as Confirm, and sign exactly what was shown.",
+ "words": "confirm screen sign popup review before sending approve dialog readable",
+ "image": "pictures/transaction-preview.svg",
+ "try": {
+  "off": "pictures/transaction-preview-off.svg",
+  "on": "pictures/transaction-preview-on.svg",
+  "see": "The same request: a string of code, or a sentence a person can refuse."
+ },
+ "links": [
+  "clear-signing",
+  "simulation-transaction",
+  "typed-data-signing"
+ ],
+ "url": "https://support.metamask.com/manage-crypto/transactions/simulations/",
+ "next": [
+  {
+   "ask": "What else should that screen show?",
+   "of": [
+    "clear-signing",
+    "first-send-warning",
+    "fee-picker"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you stop scams?",
+   "of": [
+    "simulation-warning",
+    "phishing-blocklist",
+    "approval-manager",
+    "spam-token-hiding"
+   ]
+  },
+  {
+   "ask": "How will apps and devices connect?",
+   "of": [
+    "eip-1193",
+    "wallet-kit-reown",
+    "hardware-signing-flow",
+    "mobile-wallet-adapter"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "synpress",
+    "wallet-audit"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

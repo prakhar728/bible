@@ -1,0 +1,39 @@
+{
+ "id": "docker-model-runner",
+ "topic": "local-ai-apps",
+ "name": "Docker Model Runner",
+ "when": "later",
+ "say": "Run the model next to my containers",
+ "what": "A Docker feature that pulls and serves models with OpenAI and Ollama style APIs, so apps in containers can use them. Its API has no authentication.",
+ "tell": "Enable Model Runner in Docker, pull a small model, point the app at its API, and keep that API unreachable from outside. Check the Send usage statistics setting if nothing should be reported.",
+ "words": "docker desktop models compose containers local llm developers",
+ "image": "pictures/docker-model-runner.svg",
+ "url": "https://docs.docker.com/ai/model-runner/",
+ "links": [
+  "container",
+  "llama-cpp",
+  "vllm"
+ ],
+ "pick": "Pick this if your project already runs on Docker.",
+ "ready": [
+  {
+   "name": "Model Runner",
+   "by": "Docker",
+   "url": "https://docs.docker.com/ai/model-runner/",
+   "code": "https://github.com/docker/model-runner",
+   "licence": "Apache-2.0",
+   "note": "Engines: llama.cpp, vLLM, Diffusers."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "local-server-exposure",
+    "local-ai-telemetry"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

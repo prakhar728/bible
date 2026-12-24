@@ -1,0 +1,43 @@
+{
+ "id": "gcp-iam",
+ "topic": "aws-google-azure",
+ "name": "Google Cloud IAM",
+ "when": "now",
+ "say": "Who may do what in my Google project?",
+ "what": "Google Cloud’s permission system: you give a person or a program a role on a resource, and lower levels inherit it. Broad roles such as Owner or Editor are quick to hand out and far bigger than almost anyone needs.",
+ "tell": "Grant narrow predefined roles on the smallest resource that works, to groups instead of single people where you can. Give each program its own service account, and avoid downloading service account keys: attach the account or use workload identity federation.",
+ "words": "gcp permissions roles principal policy access denied owner editor",
+ "image": "pictures/gcp-iam.svg",
+ "url": "https://docs.cloud.google.com/iam/docs/overview",
+ "links": [
+  "least-privilege",
+  "gcp-observability",
+  "gcp-project"
+ ],
+ "next": [
+  {
+   "ask": "How will programs sign in?",
+   "of": [
+    "service-account",
+    "workload-identity"
+   ]
+  },
+  {
+   "ask": "How do you keep it tight?",
+   "of": [
+    "access-review",
+    "cloud-posture"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "exposed-secrets",
+    "privilege-escalation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

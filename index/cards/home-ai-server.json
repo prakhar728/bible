@@ -1,0 +1,53 @@
+{
+ "id": "home-ai-server",
+ "topic": "local-ai-apps",
+ "name": "Home AI server",
+ "when": "later",
+ "say": "One strong box serves AI to the whole house",
+ "what": "One computer with plenty of memory runs the models, and laptops and phones use it over the home network. It costs power and upkeep, and answers slow down when several people ask at once.",
+ "tell": "Run a model server and a web chat on one always-on machine, give people their own accounts, reach it from outside through a private network, and never forward the model port to the internet.",
+ "words": "self host llm family homelab gpu box whole house network",
+ "image": "pictures/home-ai-server.svg",
+ "url": "https://docs.openwebui.com/",
+ "links": [
+  "home-server",
+  "self-hosted-model",
+  "mesh-vpn"
+ ],
+ "next": [
+  {
+   "ask": "What runs the models?",
+   "of": [
+    "ollama",
+    "llama-cpp",
+    "localai",
+    "lemonade",
+    "vllm"
+   ]
+  },
+  {
+   "ask": "What do people chat in?",
+   "of": [
+    "open-webui",
+    "librechat"
+   ]
+  },
+  {
+   "ask": "How do you reach it away?",
+   "of": [
+    "mesh-vpn",
+    "wireguard"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "local-server-exposure",
+    "local-ai-telemetry",
+    "keep-model-loaded"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "mongo-schema-validation",
+ "topic": "nosql-cache",
+ "name": "Schema validation",
+ "when": "later",
+ "say": "Stop junk getting into my flexible database",
+ "what": "Rules stored on a MongoDB collection that say which fields are allowed and of what type. Writes that break them are refused, or only logged. Old records aren’t fixed for you.",
+ "tell": "Add a $jsonSchema validator to each collection for required fields and types. For existing data, first find the documents that fail, and consider warning mode or moderate level while you clean them. Keep checking input in the app too.",
+ "words": "jsonschema mongo rules required fields bad data types collection",
+ "image": "pictures/mongo-schema-validation.svg",
+ "url": "https://www.mongodb.com/docs/manual/core/schema-validation/",
+ "links": [
+  "json-schema",
+  "check-constraint",
+  "schema-drift"
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "mtu",
+ "topic": "networking-basics",
+ "name": "MTU",
+ "when": "later",
+ "say": "Small things load, big ones just hang",
+ "what": "The largest piece a network link can carry, usually 1500 bytes on home cable. Tunnels and VPNs leave less room. If the warning about that gets blocked, big pieces vanish while small ones pass.",
+ "tell": "Find the limit by pinging with fragmenting forbidden and shrinking the size: ping -M do -s 1472 host (Linux), ping -D -s 1472 host (macOS), ping -f -l 1472 host (Windows). Then lower the tunnel’s MTU to fit. Don’t block the ICMP messages that report it.",
+ "words": "maximum transmission unit fragmentation tunnel hangs 1500 too big black hole",
+ "image": "pictures/mtu.svg",
+ "url": "https://en.wikipedia.org/wiki/Maximum_transmission_unit",
+ "links": [
+  "packet",
+  "vpn",
+  "ping-and-traceroute"
+ ],
+ "try": {
+  "off": "pictures/mtu-off.svg",
+  "on": "pictures/mtu-on.svg",
+  "see": "Off, the big box sticks at the narrow tunnel. On, it’s cut to fit and gets through."
+ },
+ "aka": [
+  "Maximum transmission unit"
+ ],
+ "colour": "#74a9f7"
+}

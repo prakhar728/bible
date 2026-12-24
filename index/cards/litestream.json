@@ -1,0 +1,29 @@
+{
+ "id": "litestream",
+ "topic": "nosql-cache",
+ "name": "Litestream",
+ "when": "either",
+ "say": "Back up my SQLite file all the time",
+ "what": "A free tool that runs beside your app and copies SQLite changes to other storage, such as S3, about every second. It copies afterwards, so a crash can lose the last moments.",
+ "tell": "Run litestream replicate beside the app, pointing at storage off the server. Set busy_timeout in the app. Try litestream restore regularly, on a fresh machine. It is for recovery, not a second server taking writes.",
+ "words": "streaming copy of database file s3 wal continuous restore ben johnson",
+ "image": "pictures/litestream.svg",
+ "url": "https://litestream.io/how-it-works/",
+ "pick": "Pick this to lose seconds, not a day, if the server dies.",
+ "ready": [
+  {
+   "name": "Litestream",
+   "by": "Ben Johnson and others",
+   "url": "https://litestream.io/",
+   "code": "https://github.com/benbjohnson/litestream",
+   "licence": "Apache-2.0",
+   "note": "Copies to S3 and other storage."
+  }
+ ],
+ "links": [
+  "point-in-time-recovery",
+  "restore-test",
+  "sqlite-production"
+ ],
+ "colour": "#f5a25d"
+}

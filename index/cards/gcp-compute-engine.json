@@ -1,0 +1,37 @@
+{
+ "id": "gcp-compute-engine",
+ "topic": "aws-google-azure",
+ "name": "Compute Engine",
+ "when": "either",
+ "say": "Rent a whole computer from Google",
+ "what": "Google Cloud’s virtual machines, running Linux or Windows. You control the whole system, so you also patch it, guard it and back it up. A server left running is billed whether or not anyone uses it.",
+ "tell": "Start with a small general-purpose machine and resize from measurements. Allow only the needed ports with firewall rules, give the machine a service account with few rights, snapshot its disks, and keep the setup as code.",
+ "words": "gcp vm instance virtual server google linux box gce rent",
+ "image": "pictures/gcp-compute-engine.svg",
+ "url": "https://docs.cloud.google.com/compute/docs/overview",
+ "links": [
+  "virtual-private-server",
+  "cloud-run",
+  "google-cloud"
+ ],
+ "pick": "Pick this if you need a whole machine on Google Cloud.",
+ "next": [
+  {
+   "ask": "How will you set it up again?",
+   "of": [
+    "terraform",
+    "opentofu",
+    "ansible"
+   ]
+  },
+  {
+   "ask": "How do you handle a rush?",
+   "of": [
+    "autoscaling",
+    "lb"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

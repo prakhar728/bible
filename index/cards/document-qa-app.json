@@ -1,0 +1,73 @@
+{
+ "id": "document-qa-app",
+ "topic": "ai-app-kinds",
+ "name": "Ask my documents",
+ "when": "either",
+ "say": "A chat box for my big pile of PDFs",
+ "what": "People upload files and ask questions; the app answers and points to the page. Scans and tables are easy to misread, and an answer can still be wrong, so the source has to be one click away.",
+ "tell": "Build an app where people add their own files and ask questions. Read text out properly (OCR for scans), answer only from those files, link each claim to its page, and say when the files do not cover it. Each person sees only files they are allowed to open.",
+ "words": "chat with pdf upload files doc bot ask a manual handbook knowledge assistant",
+ "image": "pictures/document-qa-app.svg",
+ "pick": "Pick this when the answers are already written down in files.",
+ "links": [
+  "rag",
+  "citations",
+  "permission-aware-rag"
+ ],
+ "try": {
+  "off": "pictures/document-qa-app-off.svg",
+  "on": "pictures/document-qa-app-on.svg",
+  "see": "Off, you leaf through pages. On, the answer comes back with its page."
+ },
+ "url": "https://platform.claude.com/docs/en/build-with-claude/pdf-support",
+ "ready": [
+  {
+   "name": "AnythingLLM",
+   "by": "Mintplex Labs",
+   "url": "https://docs.anythingllm.com/",
+   "code": "https://github.com/Mintplex-Labs/anything-llm",
+   "licence": "MIT",
+   "note": "Desktop or server. Turn telemetry off."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "small-model",
+    "frontier-model",
+    "open-weight-model",
+    "local-models"
+   ]
+  },
+  {
+   "ask": "Where does its knowledge come from?",
+   "of": [
+    "rag",
+    "long-context-vs-rag",
+    "document-parsing",
+    "ocr"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "golden-answers",
+    "retrieval-eval",
+    "ragas",
+    "human-review-ai"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "hallucination",
+    "idor",
+    "indirect-prompt-injection",
+    "denial-of-wallet"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

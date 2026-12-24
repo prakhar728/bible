@@ -1,0 +1,43 @@
+{
+ "id": "aws-account-setup",
+ "topic": "aws-google-azure",
+ "name": "First AWS account",
+ "when": "now",
+ "say": "I just signed up to Amazon. Now what?",
+ "what": "The first jobs: protect the sign-in and watch the money. Some new customers get a simpler sign-up with projects, no root user and an optional spend limit on the paid plan; the classic kind has a root user that owns everything.",
+ "tell": "Turn on multi-factor sign-in first (a passkey or security key is best). Classic sign-up: create no access keys for the root user, do daily work as a different user (IAM Identity Center), and create a budget with alerts. New sign-up with projects: on the paid plan, set a spend limit, which pauses the project when reached. A free plan closes when its time or credits run out.",
+ "words": "new account root user sign up mfa getting started billing amazon first steps credits",
+ "image": "pictures/aws-account-setup.svg",
+ "url": "https://docs.aws.amazon.com/accounts/latest/reference/sign-up-for-aws.html",
+ "links": [
+  "aws",
+  "aws-iam",
+  "free-tier"
+ ],
+ "next": [
+  {
+   "ask": "How will you protect the sign-in?",
+   "of": [
+    "passkey",
+    "security-key",
+    "totp"
+   ]
+  },
+  {
+   "ask": "How will you watch the money?",
+   "of": [
+    "billing-alert",
+    "spend-limit"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "serverless-cost-trap",
+    "exposed-secrets"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

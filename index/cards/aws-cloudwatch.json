@@ -1,0 +1,42 @@
+{
+ "id": "aws-cloudwatch",
+ "topic": "aws-google-azure",
+ "name": "CloudWatch",
+ "when": "now",
+ "say": "Show me what my Amazon app is doing",
+ "what": "Amazon’s built-in monitoring: it gathers numbers, logs and traces from AWS services and your code, draws them and raises alarms. Logs are kept for ever unless you set a limit, and you pay to keep them.",
+ "tell": "Set a retention period on every log group. Write logs as structured fields, without passwords or personal data. Add alarms for errors, slowness and a full disk or queue, send them somewhere a person will see, and test that one actually arrives.",
+ "words": "amazon logs alarms dashboard monitoring traces graphs",
+ "image": "pictures/aws-cloudwatch.svg",
+ "try": {
+  "off": "pictures/aws-cloudwatch-off.svg",
+  "on": "pictures/aws-cloudwatch-on.svg",
+  "see": "Errors spike. Off, nobody notices. On, an alarm rings."
+ },
+ "url": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html",
+ "links": [
+  "logging",
+  "alert-rule",
+  "aws"
+ ],
+ "pick": "Start here on AWS: most services already report to it.",
+ "next": [
+  {
+   "ask": "What should wake you?",
+   "of": [
+    "alert-rule",
+    "uptime-monitoring"
+   ]
+  },
+  {
+   "ask": "How do you keep logs useful?",
+   "of": [
+    "structured-logging",
+    "log-level",
+    "log-retention"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

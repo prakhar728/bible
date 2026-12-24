@@ -1,0 +1,43 @@
+{
+ "id": "local-coding-model",
+ "topic": "local-ai-apps",
+ "name": "Local coding model",
+ "when": "either",
+ "say": "A code helper that never sends my code out",
+ "what": "A coding model on your own machine, plugged into an editor or agent. Your code stays put, but models that fit a laptop are weaker than large hosted ones, especially on long multi-step tasks.",
+ "tell": "Serve the model locally, set a long context (Ollama suggests at least 64000 for coding tools), point the tool at localhost, and review and test everything it writes.",
+ "words": "offline copilot local ai pair programmer private code assistant agent",
+ "image": "pictures/local-coding-model.svg",
+ "url": "https://docs.cline.bot/running-models-locally/overview",
+ "links": [
+  "code-model",
+  "context-size-local",
+  "ai-generated-code-review"
+ ],
+ "next": [
+  {
+   "ask": "Which tool will use it?",
+   "of": [
+    "cline",
+    "opencode"
+   ]
+  },
+  {
+   "ask": "What serves the model?",
+   "of": [
+    "ollama",
+    "lm-studio",
+    "llama-cpp"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "hallucination",
+    "prompt-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

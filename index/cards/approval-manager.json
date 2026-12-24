@@ -1,0 +1,28 @@
+{
+ "id": "approval-manager",
+ "topic": "wallet-kits",
+ "name": "Approval manager",
+ "when": "later",
+ "say": "See who can still spend my tokens",
+ "what": "A list of every app allowed to move this person's tokens, with a button to take that permission back. Revoking costs a fee and can't return anything already taken.",
+ "tell": "List token and NFT approvals per chain with spender, amount (flag unlimited) and date, riskiest first. Offer revoke: an allowance of zero for tokens, approval off for NFT operators; it costs a fee. Include signature-based ones such as Permit2, which plain lists can miss.",
+ "words": "revoke allowances permissions list unlimited spend connected contracts cleanup",
+ "image": "pictures/approval-manager.svg",
+ "links": [
+  "token-approval",
+  "permit2",
+  "approval-phishing"
+ ],
+ "url": "https://revoke.cash/learn/approvals/what-are-token-approvals",
+ "ready": [
+  {
+   "name": "Revoke.cash",
+   "by": "Rosco Kalis",
+   "url": "https://revoke.cash",
+   "code": "https://github.com/RevokeCash/revoke.cash",
+   "licence": "MIT",
+   "note": "Many EVM chains. A working example."
+  }
+ ],
+ "colour": "#f5a25d"
+}

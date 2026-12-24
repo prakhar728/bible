@@ -1,0 +1,40 @@
+{
+ "id": "gcp-observability",
+ "topic": "aws-google-azure",
+ "name": "Google Cloud Observability",
+ "when": "now",
+ "say": "Show me what my Google app is doing",
+ "what": "Google Cloud’s built-in logs, metrics, traces and alerts, known as Cloud Logging, Cloud Monitoring and so on. Much arrives by itself. Logs are deleted after a set time, and large volumes cost money.",
+ "tell": "Write logs as structured JSON without passwords or personal data. Check how long each log bucket keeps entries and change it on purpose, filter out noise you pay for, and add alerts on errors and slowness that reach a real person. Test that one arrives.",
+ "words": "cloud monitoring stackdriver logs alerts dashboard gcp traces",
+ "aka": [
+  "Stackdriver"
+ ],
+ "url": "https://docs.cloud.google.com/stackdriver/docs",
+ "links": [
+  "logging",
+  "alert-rule",
+  "google-cloud"
+ ],
+ "pick": "Start here on Google Cloud: much is collected already.",
+ "image": "pictures/gcp-observability.svg",
+ "next": [
+  {
+   "ask": "What should wake you?",
+   "of": [
+    "alert-rule",
+    "uptime-monitoring"
+   ]
+  },
+  {
+   "ask": "How do you keep logs useful?",
+   "of": [
+    "structured-logging",
+    "log-level",
+    "log-retention"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

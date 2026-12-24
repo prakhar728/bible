@@ -1,0 +1,45 @@
+{
+ "id": "open-webui",
+ "topic": "local-ai-apps",
+ "name": "Open WebUI",
+ "when": "either",
+ "say": "A chat website for my own models",
+ "what": "A self-hosted web page for chatting with local models, such as those served by Ollama, with accounts for several people. Cloud APIs you add still send text out. Its licence limits removing its branding.",
+ "tell": "Run it next to your model server. It listens on your whole network, so sign up first (the first account is the admin) and keep it updated. OFFLINE_MODE=true stops update checks and downloads; fetch the embedding model first. Read the licence before rebranding it for over 50 users.",
+ "words": "openwebui browser chat front end self hosted family team",
+ "image": "pictures/open-webui.svg",
+ "url": "https://docs.openwebui.com/",
+ "links": [
+  "ollama",
+  "librechat",
+  "anythingllm"
+ ],
+ "pick": "Pick this for a browser chat that several people share.",
+ "next": [
+  {
+   "ask": "What runs the models?",
+   "of": [
+    "ollama",
+    "llama-cpp",
+    "vllm",
+    "lemonade"
+   ]
+  },
+  {
+   "ask": "Where does it live?",
+   "of": [
+    "home-ai-server",
+    "self-hosted-model"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "local-server-exposure",
+    "local-ai-telemetry"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

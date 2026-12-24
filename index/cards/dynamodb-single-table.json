@@ -1,0 +1,36 @@
+{
+ "id": "dynamodb-single-table",
+ "topic": "nosql-cache",
+ "name": "Single-table design",
+ "when": "later",
+ "say": "Put customers and orders in one table",
+ "what": "A DynamoDB habit: several kinds of item share one table, arranged so one query returns things used together. Fast, but harder to learn, to change later and to analyse.",
+ "tell": "Write down every access pattern first. Give items generic keys such as PK and SK (CUSTOMER#42, ORDER#2026-001) so related ones share a partition. If the patterns are still changing or you need analytics, separate tables are a fair choice.",
+ "words": "dynamo data modelling one table item collection pk sk access patterns",
+ "image": "pictures/dynamodb-single-table.svg",
+ "url": "https://www.alexdebrie.com/posts/dynamodb-single-table/",
+ "ready": [
+  {
+   "name": "ElectroDB",
+   "by": "Tyler W. Walch",
+   "url": "https://github.com/tywalch/electrodb",
+   "code": "https://github.com/tywalch/electrodb",
+   "licence": "MIT",
+   "note": "TypeScript and JavaScript."
+  },
+  {
+   "name": "DynamoDB Toolbox",
+   "by": "Jeremy Daly and others",
+   "url": "https://github.com/dynamodb-toolbox/dynamodb-toolbox",
+   "code": "https://github.com/dynamodb-toolbox/dynamodb-toolbox",
+   "licence": "MIT",
+   "note": "TypeScript. Typed entities and tables."
+  }
+ ],
+ "links": [
+  "dynamodb",
+  "dynamodb-gsi",
+  "hot-partition"
+ ],
+ "colour": "#f5a25d"
+}

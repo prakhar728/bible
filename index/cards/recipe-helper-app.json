@@ -1,0 +1,63 @@
+{
+ "id": "recipe-helper-app",
+ "topic": "ai-app-kinds",
+ "name": "Recipe helper",
+ "when": "either",
+ "say": "What can I cook with what’s in the fridge?",
+ "what": "Suggests dishes from the food you have, saves recipes from links or photos and scales them. It can invent quantities and miss allergens, so cooks must check.",
+ "tell": "Build a cooking helper. Prefer real saved recipes over invented ones and say which is which. Respect diets as hard filters, never promise a dish is allergen-free, tell people to check labels and safe cooking temperatures, and let them edit everything.",
+ "words": "cooking meals fridge ingredients dinner ideas pantry what to eat",
+ "image": "pictures/recipe-helper-app.svg",
+ "pick": "Pick this when the question is “what’s for dinner?”.",
+ "links": [
+  "recipe-import",
+  "recipe-scaling",
+  "meal-plan"
+ ],
+ "ready": [
+  {
+   "name": "Mealie",
+   "by": "Mealie team",
+   "url": "https://mealie.io",
+   "code": "https://github.com/mealie-recipes/mealie",
+   "licence": "AGPL-3.0",
+   "note": "Self-hosted recipes. AI import is optional."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "small-model",
+    "multimodal-model",
+    "on-device-model"
+   ]
+  },
+  {
+   "ask": "Where does its knowledge come from?",
+   "of": [
+    "recipe-import",
+    "rag",
+    "vision-input"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "code-grader",
+    "human-review-ai",
+    "user-feedback-ai"
+   ]
+  },
+  {
+   "ask": "What keeps the bill down?",
+   "of": [
+    "llm-cost-estimate",
+    "semantic-cache",
+    "ai-spend-limit"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

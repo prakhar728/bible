@@ -1,0 +1,22 @@
+{
+ "id": "redis-pipelining",
+ "topic": "nosql-cache",
+ "name": "Redis pipelining",
+ "when": "later",
+ "say": "Stop waiting for each reply one by one",
+ "what": "Send many commands together and read all the answers afterwards, so you pay the network delay once, not once per command. It is not a transaction: others can slip in between.",
+ "tell": "Where code calls Redis in a loop, send the commands as one pipeline. Cut very large jobs into batches (Redis’s docs suggest around 10,000 commands), since replies pile up in server memory. Use MULTI or a Lua script if they must happen together.",
+ "words": "batch commands round trip latency faster bulk many calls rtt",
+ "image": "pictures/redis-pipelining.svg",
+ "url": "https://redis.io/docs/latest/develop/using-commands/pipelining/",
+ "try": {
+  "off": "pictures/redis-pipelining-off.svg",
+  "on": "pictures/redis-pipelining-on.svg",
+  "see": "Six commands. Off, one trip each. On, all six travel together."
+ },
+ "links": [
+  "batch-endpoint",
+  "redis-lua"
+ ],
+ "colour": "#f5a25d"
+}

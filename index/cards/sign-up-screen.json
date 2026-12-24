@@ -1,0 +1,48 @@
+{
+ "id": "sign-up-screen",
+ "topic": "forms-payments-ux",
+ "name": "Sign-up screen",
+ "when": "now",
+ "say": "The page where new people join",
+ "what": "Where someone makes an account. Ask only for what you need to get them started: every extra box is another chance to give up. Better still, let people look around first.",
+ "tell": "Ask for the fewest fields possible, link clearly to log in, allow paste everywhere and show errors beside the field that caused them. Web: set autocomplete=\"email\" and autocomplete=\"new-password\".",
+ "words": "register create account registration enrol form new user signup",
+ "image": "pictures/sign-up-screen.svg",
+ "links": [
+  "login-screen",
+  "anonymous-sign-in"
+ ],
+ "url": "https://web.dev/articles/sign-up-form-best-practices",
+ "try": {
+  "off": "pictures/sign-up-screen-off.svg",
+  "on": "pictures/sign-up-screen-on.svg",
+  "see": "The same person joining. Count the boxes they have to get through."
+ },
+ "next": [
+  {
+   "ask": "How can they sign up?",
+   "of": [
+    "social-login",
+    "magic-link",
+    "passkey",
+    "password-rules-screen"
+   ]
+  },
+  {
+   "ask": "How do you know the email is theirs?",
+   "of": [
+    "verify-email-screen",
+    "magic-link"
+   ]
+  },
+  {
+   "ask": "How do you keep robots out?",
+   "of": [
+    "honeypot-field",
+    "captcha"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

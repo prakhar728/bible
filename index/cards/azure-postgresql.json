@@ -1,0 +1,32 @@
+{
+ "id": "azure-postgresql",
+ "topic": "aws-google-azure",
+ "name": "Azure PostgreSQL",
+ "when": "either",
+ "say": "Run Postgres for me on Azure",
+ "what": "Azure Database for PostgreSQL: Microsoft runs a real PostgreSQL server, with backups and patching. It is billed while it runs. You can stop it, but it starts itself again after seven days.",
+ "tell": "Use the flexible server. Start on a Burstable tier for small or test work and move up from measurements. Keep it on a private network or behind a tight firewall, sign apps in with a managed identity, pool connections, and practise a point-in-time restore.",
+ "words": "microsoft managed postgres database flexible server tables relational",
+ "aka": [
+  "Azure Database for PostgreSQL"
+ ],
+ "url": "https://learn.microsoft.com/en-us/azure/postgresql/overview",
+ "links": [
+  "postgresql",
+  "managed-database",
+  "azure-sql"
+ ],
+ "pick": "Pick this for Postgres inside an Azure app.",
+ "image": "pictures/azure-postgresql.svg",
+ "next": [
+  {
+   "ask": "What still needs doing?",
+   "of": [
+    "restore-test",
+    "connection-pool"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

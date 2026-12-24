@@ -1,0 +1,35 @@
+{
+ "id": "security-settings-screen",
+ "topic": "forms-payments-ux",
+ "name": "Security settings",
+ "when": "later",
+ "say": "Show me where I'm signed in",
+ "what": "One page for locking down an account: password or passkey, a second step, and the devices signed in now. It only helps if people can recognise each device and throw one out.",
+ "tell": "Offer password or passkey changes, a second sign-in step with recovery codes, and a list of active sessions with device and last-used time, each with Sign out. Ask them to sign in again before changing the password or email, and email them when either changes.",
+ "words": "security page devices sessions logged in two factor account protection sign out",
+ "image": "pictures/security-settings-screen.svg",
+ "links": [
+  "account-takeover",
+  "step-up-auth",
+  "settings-screen"
+ ],
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+ "next": [
+  {
+   "ask": "What protects the account?",
+   "of": [
+    "two-factor",
+    "passkey",
+    "recovery-codes"
+   ]
+  },
+  {
+   "ask": "How do they throw someone out?",
+   "of": [
+    "session-revocation",
+    "password-reset"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

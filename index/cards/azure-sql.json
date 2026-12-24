@@ -1,0 +1,29 @@
+{
+ "id": "azure-sql",
+ "topic": "aws-google-azure",
+ "name": "Azure SQL Database",
+ "when": "either",
+ "say": "Microsoft’s SQL Server, looked after",
+ "what": "A managed database built on the SQL Server engine: Microsoft handles patching, backups and much of the upkeep. It is not quite a full SQL Server, so check that features an old app relies on are there.",
+ "tell": "Choose the serverless option for on-and-off use and provisioned for steady load. Sign in with Microsoft Entra and a managed identity, restrict the firewall or use a private endpoint, and practise a point-in-time restore.",
+ "words": "azure mssql managed hosted t-sql microsoft relational tables",
+ "image": "pictures/azure-sql.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview",
+ "links": [
+  "managed-database",
+  "azure",
+  "azure-cosmos-db"
+ ],
+ "pick": "Pick this for .NET apps or anything built on SQL Server.",
+ "next": [
+  {
+   "ask": "What still needs doing?",
+   "of": [
+    "restore-test",
+    "connection-pool"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

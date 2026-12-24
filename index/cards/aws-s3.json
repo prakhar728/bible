@@ -1,0 +1,36 @@
+{
+ "id": "aws-s3",
+ "topic": "aws-google-azure",
+ "name": "S3",
+ "when": "either",
+ "say": "Amazon’s bottomless box for my files",
+ "what": "Simple Storage Service: files kept as objects in named “buckets”, fetched by their key. New buckets block public access unless you change it. Downloads to the internet and requests are billed as well as storage.",
+ "tell": "Keep Block Public Access on. Let users upload and download with short-lived presigned URLs, and put CloudFront in front of public files. Turn on versioning if an overwrite or delete must be undoable, and add lifecycle rules to clear old files.",
+ "words": "bucket amazon file storage uploads photos backups simple storage service blob",
+ "image": "pictures/aws-s3.svg",
+ "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
+ "links": [
+  "object-storage",
+  "aws-cloudfront",
+  "public-bucket"
+ ],
+ "pick": "Pick this if your app already lives on AWS.",
+ "next": [
+  {
+   "ask": "How do users send and fetch files?",
+   "of": [
+    "presigned-url",
+    "aws-cloudfront"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "public-bucket",
+    "egress-fee"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "cache-aside",
+ "topic": "nosql-cache",
+ "name": "Cache-aside",
+ "when": "now",
+ "say": "Check the quick copy first, then the real one",
+ "what": "Your code looks in the cache. On a miss it reads the database and saves a copy for next time. When data changes, it updates the database, then deletes the copy. Old data can still slip through.",
+ "tell": "Read from the cache first. On a miss, read the database, store the result with an expiry time and return it. On a write, save to the database, then delete the cached key. Treat a cache error as a miss so the app still works. Don’t cache data used for permission checks.",
+ "words": "miss hit on demand pattern speed up slow queries",
+ "image": "pictures/cache-aside.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside",
+ "try": {
+  "off": "pictures/cache-aside-off.svg",
+  "on": "pictures/cache-aside-on.svg",
+  "see": "The same requests. On, only the first one has to go all the way to the database."
+ },
+ "links": [
+  "cache",
+  "write-through-cache"
+ ],
+ "next": [
+  {
+   "ask": "Where will the copies live?",
+   "of": [
+    "redis",
+    "valkey",
+    "memcached"
+   ]
+  },
+  {
+   "ask": "How does a copy stay fresh?",
+   "of": [
+    "time-to-live",
+    "cache-invalidation",
+    "stale-while-revalidate"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "cache-stampede",
+    "thundering-herd"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

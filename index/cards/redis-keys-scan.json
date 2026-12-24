@@ -1,0 +1,17 @@
+{
+ "id": "redis-keys-scan",
+ "topic": "nosql-cache",
+ "name": "SCAN instead of KEYS",
+ "when": "later",
+ "say": "One search froze my whole Redis",
+ "what": "KEYS looks through every key in one go and makes other clients wait while it does. SCAN walks through in small steps, so others get turns. SCAN may show the same key twice.",
+ "tell": "Never call KEYS in application code on a live server. Loop with SCAN, using MATCH and COUNT, until the cursor returns 0, and handle repeats. If you often need “all keys of a kind”, keep their names in a set as you write them.",
+ "words": "blocking command slow log find keys pattern cursor freeze latency spike",
+ "image": "pictures/redis-keys-scan.svg",
+ "url": "https://redis.io/docs/latest/commands/keys/",
+ "links": [
+  "pagination",
+  "redis"
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "change-stream",
+ "topic": "nosql-cache",
+ "name": "Change streams",
+ "when": "later",
+ "say": "Tell me the moment a record changes",
+ "what": "MongoDB can send your program each insert, update and delete as it happens, so you needn’t keep asking. It needs a replica set or sharded cluster, not a lone server.",
+ "tell": "Open watch() on the collection from a long-running server process. Save each event’s resume token after handling it and resume from it on restart. Make handlers safe to repeat. The token is lost if you stay away longer than the oplog keeps history.",
+ "words": "watch realtime events mongo triggers listen for updates oplog resume token",
+ "image": "pictures/change-stream.svg",
+ "url": "https://www.mongodb.com/docs/manual/changestreams/",
+ "links": [
+  "change-data-capture",
+  "realtime-database",
+  "webhook"
+ ],
+ "colour": "#f5a25d"
+}

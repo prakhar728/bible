@@ -1,0 +1,22 @@
+{
+ "id": "bgp",
+ "topic": "networking-basics",
+ "name": "BGP",
+ "when": "later",
+ "say": "How do networks tell each other the way?",
+ "what": "The system that big networks use to announce which addresses they can reach, so traffic finds a path across the world. Much of it runs on trust: one wrong announcement can send traffic astray.",
+ "tell": "You rarely run this yourself; your host or provider does. If you do hold your own addresses, publish RPKI route origin records (ROAs) for them, filter what you accept and announce, and monitor for others announcing your range. When a whole service vanishes worldwide, check public route monitors.",
+ "words": "border gateway protocol autonomous system isp announcement leak hijack worldwide outage",
+ "image": "pictures/bgp.svg",
+ "url": "https://en.wikipedia.org/wiki/Border_Gateway_Protocol",
+ "links": [
+  "anycast",
+  "ping-and-traceroute",
+  "dns"
+ ],
+ "seen": "Facebook vanished for hours in 2021 when its routes were withdrawn.",
+ "aka": [
+  "Border Gateway Protocol"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "http-header",
+ "topic": "networking-basics",
+ "name": "HTTP header",
+ "when": "later",
+ "say": "The extra notes sent along with a request",
+ "what": "Labelled lines that travel with every web request and reply: what kind of data this is, who is asking, how long to keep it. You don’t see them, but browsers and servers act on them.",
+ "tell": "Set Content-Type on everything you send and Cache-Control on everything you serve. Send sign-in tokens in Authorization, never in the address. Names ignore capitals. Don’t trust a header a caller can fake, and don’t start new custom names with X-.",
+ "words": "content-type authorization user-agent cache-control request response fields",
+ "image": "pictures/http-header.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers",
+ "links": [
+  "http-request",
+  "security-headers",
+  "conditional-request"
+ ],
+ "next": [
+  {
+   "ask": "Which ones protect your visitors?",
+   "of": [
+    "security-headers",
+    "content-security-policy",
+    "hsts"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

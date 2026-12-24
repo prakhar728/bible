@@ -1,0 +1,28 @@
+{
+ "id": "duckdb-wasm",
+ "topic": "nosql-cache",
+ "name": "DuckDB-Wasm",
+ "when": "either",
+ "say": "Crunch a big file right in the browser",
+ "what": "The DuckDB query engine running inside a web page, so charts and filters work on CSV or Parquet files with no database server. Memory is limited by the browser.",
+ "tell": "Run DuckDB-Wasm in a web worker and load it only on pages that need it. Prefer Parquet, which can be read in parts if the file server allows it (check CORS). It uses one thread by default and at most 4 GB of memory.",
+ "words": "query engine in the browser client side analytics dashboard csv files",
+ "image": "pictures/duckdb-wasm.svg",
+ "url": "https://duckdb.org/docs/2.0/clients/wasm/overview",
+ "ready": [
+  {
+   "name": "DuckDB-Wasm",
+   "by": "DuckDB",
+   "url": "https://duckdb.org/docs/2.0/clients/wasm/overview",
+   "code": "https://github.com/duckdb/duckdb-wasm",
+   "licence": "MIT",
+   "note": "JavaScript and TypeScript."
+  }
+ ],
+ "links": [
+  "duckdb",
+  "webassembly",
+  "web-worker"
+ ],
+ "colour": "#f5a25d"
+}

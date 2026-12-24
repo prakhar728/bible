@@ -1,0 +1,21 @@
+{
+ "id": "eip-1193",
+ "topic": "wallet-kits",
+ "name": "EIP-1193",
+ "when": "either",
+ "say": "How does a website talk to a wallet?",
+ "what": "The standard JavaScript object an Ethereum wallet gives a web page: one request method for asking, plus events when the account or chain changes. The page never gets the key.",
+ "tell": "Expose a provider with request({ method, params }) and emit accountsChanged and chainChanged. Return the standard error codes, such as 4001 when the person says no. Treat every page as untrusted: check the origin, and ask before sharing an address or signing. Announce it with EIP-6963 rather than claiming window.ethereum.",
+ "words": "provider api window request method injected dapp browser object",
+ "image": "pictures/eip-1193.svg",
+ "aka": [
+  "Ethereum Provider JavaScript API"
+ ],
+ "links": [
+  "eip-6963",
+  "wallet-connection",
+  "connected-sites"
+ ],
+ "url": "https://eips.ethereum.org/EIPS/eip-1193",
+ "colour": "#f5a25d"
+}

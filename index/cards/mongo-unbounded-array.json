@@ -1,0 +1,17 @@
+{
+ "id": "mongo-unbounded-array",
+ "topic": "nosql-cache",
+ "name": "Unbounded array",
+ "when": "now",
+ "say": "The list inside one record keeps growing",
+ "what": "A list inside a document that keeps getting longer, such as every comment on a post. The document gets slow to use and can hit MongoDB’s 16 MiB size limit, where writes fail.",
+ "tell": "If a list can grow for as long as the app lives, store each item as its own document with the parent’s ID. To show a few quickly, also keep a small fixed set in the parent (the latest five, say). Index the parent ID.",
+ "words": "growing list document too large 16mb bson antipattern comments embedded",
+ "image": "pictures/mongo-unbounded-array.svg",
+ "url": "https://www.mongodb.com/docs/manual/data-modeling/design-antipatterns/unbounded-arrays/",
+ "links": [
+  "mongo-schema-design",
+  "pagination"
+ ],
+ "colour": "#f5a25d"
+}

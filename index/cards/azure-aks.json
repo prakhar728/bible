@@ -1,0 +1,35 @@
+{
+ "id": "azure-aks",
+ "topic": "aws-google-azure",
+ "name": "Azure Kubernetes Service",
+ "when": "later",
+ "say": "Kubernetes on Azure, mostly managed",
+ "what": "AKS: Microsoft runs the Kubernetes control plane. AKS Automatic also handles the machines, scaling, security and upgrades; Standard leaves you more to set up. Either way your team needs to know Kubernetes.",
+ "tell": "For a few containers, look at Azure Container Apps first. If you need Kubernetes, start with AKS Automatic, sign workloads in with workload identity, set resource requests and limits, and plan how upgrades are tested.",
+ "words": "aks microsoft k8s cluster managed automatic pods containers",
+ "image": "pictures/azure-aks.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/aks/what-is-aks",
+ "links": [
+  "kubernetes",
+  "azure-container-apps",
+  "azure"
+ ],
+ "pick": "Pick this if your team runs Kubernetes and uses Azure.",
+ "next": [
+  {
+   "ask": "How will you ship to it?",
+   "of": [
+    "argo-cd",
+    "helm"
+   ]
+  },
+  {
+   "ask": "How do you handle a rush?",
+   "of": [
+    "horizontal-autoscaler"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

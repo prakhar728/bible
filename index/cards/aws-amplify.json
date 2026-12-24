@@ -1,0 +1,29 @@
+{
+ "id": "aws-amplify",
+ "topic": "aws-google-azure",
+ "name": "AWS Amplify",
+ "when": "either",
+ "say": "Put my web app on Amazon, the easy way",
+ "what": "Amazon’s hosting for web apps: deploy from Git or your terminal and add a Postgres database and sign-in. It was rebuilt in late 2026 (Gen 3), so many tutorials describe the older kind. On the free plan an unused backend is paused.",
+ "tell": "Follow the current AWS Amplify (Gen 3) docs and check which generation a tutorial means: Gen 2 backends work differently, and Gen 1 reaches end of life on 1 May 2027. Keep database changes as SQL migrations with row-level security rules, try them in preview, and read what your plan pauses when an allowance runs out.",
+ "words": "amazon web hosting deploy git frontend full-stack backend preview",
+ "image": "pictures/aws-amplify.svg",
+ "url": "https://docs.aws.amazon.com/amplify/latest/userguide/welcome.html",
+ "links": [
+  "aws",
+  "row-level-security",
+  "preview-deployment"
+ ],
+ "pick": "Pick this for a web app on AWS with little setup.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "vendor-lock-in",
+    "serverless-cost-trap"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

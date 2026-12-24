@@ -1,0 +1,42 @@
+{
+ "id": "aws-bedrock",
+ "topic": "aws-google-azure",
+ "name": "Bedrock",
+ "when": "either",
+ "say": "Use Claude and other AI through Amazon",
+ "what": "Amazon’s service for calling AI models from many makers, billed through your AWS account and controlled with IAM. Which models exist depends on the region, and some need extra access.",
+ "tell": "Call models from your server with an IAM role, never with keys in the app. Check the model is offered in your region and whether a cross-region route would send data elsewhere. Set a budget alert, cap output length, and test models on your own examples.",
+ "words": "amazon ai models llm api claude foundation generative gateway",
+ "image": "pictures/aws-bedrock.svg",
+ "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html",
+ "links": [
+  "model-gateway",
+  "aws",
+  "data-residency"
+ ],
+ "pick": "Pick this if your data and permissions already live in AWS.",
+ "next": [
+  {
+   "ask": "Will it read your documents?",
+   "of": [
+    "rag"
+   ]
+  },
+  {
+   "ask": "How do you control the bill?",
+   "of": [
+    "ai-spend-limit",
+    "billing-alert"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "prompt-injection",
+    "denial-of-wallet"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

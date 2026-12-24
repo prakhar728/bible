@@ -1,0 +1,40 @@
+{
+ "id": "cookie-basics",
+ "topic": "networking-basics",
+ "name": "Cookie",
+ "when": "now",
+ "say": "How does the site remember me?",
+ "what": "A small note a website asks your browser to keep, which the browser then sends back with each later request to that site. Good for staying signed in or a basket. People can see and change their own, so don’t trust what’s in one.",
+ "tell": "Set cookies from the server with Secure, HttpOnly and SameSite=Lax unless you need otherwise. Keep them small (about 4 KB each at most) and never store secrets or prices you trust. Chrome caps lifetime at 400 days. Consent rules for tracking cookies differ by country.",
+ "words": "set-cookie browser storage stay signed in tracking first third basket",
+ "image": "pictures/cookie-basics.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies",
+ "links": [
+  "session-cookie",
+  "cookie-consent",
+  "local-storage"
+ ],
+ "aka": [
+  "HTTP cookie",
+  "Browser cookie"
+ ],
+ "next": [
+  {
+   "ask": "Which protections?",
+   "of": [
+    "httponly-cookie",
+    "samesite-cookie"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "session-hijacking",
+    "csrf"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

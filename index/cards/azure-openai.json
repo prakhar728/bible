@@ -1,0 +1,46 @@
+{
+ "id": "azure-openai",
+ "topic": "aws-google-azure",
+ "name": "Microsoft Foundry Models",
+ "aka": [
+  "Azure OpenAI",
+  "Azure AI Foundry"
+ ],
+ "when": "either",
+ "say": "Use OpenAI and other models through Azure",
+ "what": "Azure’s catalogue for running AI models from OpenAI, Anthropic, Meta and others. It grew out of Azure OpenAI. The deployment type you choose decides where prompts are processed and how you pay.",
+ "tell": "Read the deployment type before creating it: Global may process requests in any Azure region, Data Zone or regional types keep them narrower. Prefer keyless sign-in with Microsoft Entra ID to API keys, set quotas and a budget alert, and test on your own examples.",
+ "words": "azure openai ai gpt llm api models studio microsoft",
+ "image": "pictures/azure-openai.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/foundry-models-overview",
+ "links": [
+  "model-gateway",
+  "azure",
+  "data-residency"
+ ],
+ "pick": "Pick this if AI must sit under your company’s Azure rules.",
+ "next": [
+  {
+   "ask": "Will it read your documents?",
+   "of": [
+    "rag"
+   ]
+  },
+  {
+   "ask": "How do you control the bill?",
+   "of": [
+    "ai-spend-limit",
+    "billing-alert"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "prompt-injection",
+    "denial-of-wallet"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

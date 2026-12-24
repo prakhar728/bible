@@ -1,0 +1,18 @@
+{
+ "id": "mongo-aggregation",
+ "topic": "nosql-cache",
+ "name": "Aggregation pipeline",
+ "when": "later",
+ "say": "Total it up inside the database",
+ "what": "A MongoDB query made of steps: filter the documents, group them, add them up, sort. Each step feeds the next. Big sorts and groups are slower once they spill to disk.",
+ "tell": "Put $match first so an index can cut the data down early, then $group, then $sort and $limit. A stage needing over 100 MB of memory writes to disk or errors, depending on settings. Check slow ones with explain.",
+ "words": "group by sum match stages report totals lookup mongo query",
+ "image": "pictures/mongo-aggregation.svg",
+ "url": "https://www.mongodb.com/docs/manual/core/aggregation-pipeline/",
+ "links": [
+  "mongo-index-order",
+  "oltp-vs-olap",
+  "materialized-view"
+ ],
+ "colour": "#f5a25d"
+}

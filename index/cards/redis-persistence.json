@@ -1,0 +1,21 @@
+{
+ "id": "redis-persistence",
+ "topic": "nosql-cache",
+ "name": "Redis persistence",
+ "when": "now",
+ "say": "Will my data still be there after a restart?",
+ "what": "Redis works from memory. Snapshots (RDB) save everything now and then; the append-only file (AOF) records each write. With the usual every-second saving, a crash can lose about a second.",
+ "tell": "Decide what losing data would cost. Pure cache: persistence can be off. Sessions or queues: turn on the append-only file (appendonly yes, appendfsync everysec), keep snapshots too, copy backups off the machine and test a restore.",
+ "words": "aof rdb durability append only file lost data reboot save to disk",
+ "image": "pictures/redis-persistence.svg",
+ "url": "https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/",
+ "aka": [
+  "RDB and AOF"
+ ],
+ "links": [
+  "write-ahead-log",
+  "restore-test",
+  "redis"
+ ],
+ "colour": "#f5a25d"
+}

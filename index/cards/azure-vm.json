@@ -1,0 +1,42 @@
+{
+ "id": "azure-vm",
+ "topic": "aws-google-azure",
+ "name": "Azure Virtual Machines",
+ "when": "either",
+ "say": "Rent a whole computer from Microsoft",
+ "what": "Linux or Windows servers you control and therefore patch yourself. One catch: shutting down from inside the machine leaves it “Stopped”, which is still billed. It has to be “Deallocated” to stop the compute charge.",
+ "tell": "Stop machines from the portal or CLI and check the state says Deallocated; disks and addresses still cost. Don’t leave remote desktop or SSH open to the internet, turn on backups, and keep the setup as code.",
+ "words": "azure vm virtual server windows linux box rdp microsoft compute",
+ "image": "pictures/azure-vm.svg",
+ "try": {
+  "off": "pictures/azure-vm-off.svg",
+  "on": "pictures/azure-vm-on.svg",
+  "see": "The machine is shut down. Off, the meter runs on. On, deallocated, it stops."
+ },
+ "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/overview",
+ "links": [
+  "virtual-private-server",
+  "azure",
+  "security-group"
+ ],
+ "pick": "Pick this for Windows software or full control on Azure.",
+ "next": [
+  {
+   "ask": "How will you set it up again?",
+   "of": [
+    "terraform",
+    "opentofu",
+    "ansible"
+   ]
+  },
+  {
+   "ask": "How will you get in to fix it?",
+   "of": [
+    "bastion-host",
+    "mesh-vpn"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

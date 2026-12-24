@@ -1,0 +1,54 @@
+{
+ "id": "ai-journal-app",
+ "topic": "ai-app-kinds",
+ "name": "AI journal",
+ "when": "either",
+ "say": "A diary that notices how my weeks go",
+ "what": "A private diary that asks gentle questions and points out patterns. It holds very personal writing, its guesses can be wrong, and it is not therapy.",
+ "tell": "Build a journal that stores entries encrypted, says plainly where text is sent, offers an on-device option, and gives export and delete. Reflect back and ask; do not diagnose. Show crisis help when entries suggest risk. No training on entries without consent.",
+ "words": "diary reflection mood feelings prompts private writing patterns self",
+ "image": "pictures/ai-journal-app.svg",
+ "pick": "Pick this when writing is for yourself and privacy comes first.",
+ "links": [
+  "mood-check-in",
+  "crisis-referral",
+  "encrypted-notes"
+ ],
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "local-models",
+    "on-device-model",
+    "small-model",
+    "model-provider"
+   ]
+  },
+  {
+   "ask": "What can it look back on?",
+   "of": [
+    "conversation-memory",
+    "semantic-search",
+    "daily-note"
+   ]
+  },
+  {
+   "ask": "What must it get right?",
+   "of": [
+    "crisis-referral",
+    "no-training-optout",
+    "zero-data-retention",
+    "encryption-at-rest"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "human-review-ai",
+    "eval-dataset",
+    "user-feedback-ai"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

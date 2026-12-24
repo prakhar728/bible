@@ -1,0 +1,35 @@
+{
+ "id": "aws-eks",
+ "topic": "aws-google-azure",
+ "name": "Amazon EKS",
+ "when": "later",
+ "say": "Run Kubernetes without building it myself",
+ "what": "Elastic Kubernetes Service: Amazon runs the control centre of a Kubernetes cluster. In Auto Mode it manages the worker machines too. It is still Kubernetes, with much to learn, and a cluster costs money even when quiet.",
+ "tell": "Use it only if you need Kubernetes itself; for a few containers, ECS with Fargate is simpler. Start with Auto Mode, give each workload its own IAM role, plan version upgrades, and set resource requests and limits on every container.",
+ "words": "amazon k8s cluster managed elastic pods containers",
+ "image": "pictures/aws-eks.svg",
+ "url": "https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html",
+ "links": [
+  "kubernetes",
+  "ecs-fargate",
+  "aws"
+ ],
+ "pick": "Pick this if your team already runs on Kubernetes and AWS.",
+ "next": [
+  {
+   "ask": "How will you ship to it?",
+   "of": [
+    "argo-cd",
+    "helm"
+   ]
+  },
+  {
+   "ask": "How do you handle a rush?",
+   "of": [
+    "horizontal-autoscaler"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "keep-alive",
+ "topic": "networking-basics",
+ "name": "Keep-alive",
+ "when": "later",
+ "say": "Don’t ring again for every little question",
+ "what": "Keeping one connection open and sending many requests down it, instead of setting up a new one each time. It saves the hello steps. Idle ones still use memory and get closed eventually.",
+ "tell": "Reuse one client or connection pool for the whole program, not a new one per request. Always read or close each reply so the connection is freed. Set an idle timeout shorter than the server’s or load balancer’s, and if a reused one has just closed, retry only requests that are safe to repeat.",
+ "words": "persistent connection reuse connection handshake overhead idle timeout",
+ "image": "pictures/keep-alive.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Connection_management_in_HTTP_1.x",
+ "links": [
+  "tls-handshake",
+  "connection-pool",
+  "http2"
+ ],
+ "try": {
+  "off": "pictures/keep-alive-off.svg",
+  "on": "pictures/keep-alive-on.svg",
+  "see": "Off, it says hello again before every request. On, one hello, then just requests."
+ },
+ "aka": [
+  "Persistent connection",
+  "HTTP keep-alive"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "mongo-index-order",
+ "topic": "nosql-cache",
+ "name": "ESR index rule",
+ "when": "later",
+ "say": "Which field goes first in my index?",
+ "what": "A guide for one index over several fields: exact matches first, then what you sort by, then ranges such as “over 50”. A very narrow range can be worth putting before the sort.",
+ "tell": "Order compound index fields as Equality, Sort, Range, for example { status: 1, createdAt: -1, total: 1 }. Run the query with explain and look for a collection scan or an in-memory sort. Don’t add indexes nobody uses: each one slows writes.",
+ "words": "equality sort range mongo slow query field order",
+ "image": "pictures/mongo-index-order.svg",
+ "url": "https://www.mongodb.com/docs/manual/tutorial/equality-sort-range-guideline/",
+ "aka": [
+  "Equality, Sort, Range"
+ ],
+ "try": {
+  "off": "pictures/mongo-index-order-off.svg",
+  "on": "pictures/mongo-index-order-on.svg",
+  "see": "Find open orders by date. Off, it reads every row. On, it goes straight to the block."
+ },
+ "links": [
+  "index",
+  "profiler",
+  "mongo-aggregation"
+ ],
+ "colour": "#f5a25d"
+}

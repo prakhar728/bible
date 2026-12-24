@@ -1,0 +1,37 @@
+{
+ "id": "azure-monitor",
+ "topic": "aws-google-azure",
+ "name": "Azure Monitor",
+ "when": "now",
+ "say": "Show me what my Azure app is doing",
+ "what": "Microsoft’s monitoring for Azure and beyond: metrics, logs and traces in one place, with alerts; Application Insights is its part for your own code. Logs sent in and kept are billed, so a chatty app gets costly.",
+ "tell": "Turn on Application Insights for the app and send the logs you need from each service to one workspace. Set retention and a daily cap on purpose, keep secrets and personal data out, and add alerts that reach a real person.",
+ "words": "azure application insights log analytics telemetry alerts monitoring",
+ "image": "pictures/azure-monitor.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/overview",
+ "links": [
+  "logging",
+  "alert-rule",
+  "azure"
+ ],
+ "pick": "Start here on Azure: much of it is collected already.",
+ "next": [
+  {
+   "ask": "What should wake you?",
+   "of": [
+    "alert-rule",
+    "uptime-monitoring"
+   ]
+  },
+  {
+   "ask": "How do you keep logs useful?",
+   "of": [
+    "structured-logging",
+    "log-level",
+    "log-retention"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "study-buddy-app",
+ "topic": "ai-app-kinds",
+ "name": "Study buddy",
+ "when": "either",
+ "say": "Quiz me on my own class notes",
+ "what": "Turns your notes or a textbook into questions, flashcards and simple explanations. It can write wrong answers into a card, and handing over answers too fast teaches little.",
+ "tell": "Build a study helper from the learner’s own material. Ask before telling, make them answer first, show where each answer comes from, bring missed items back later, and let them edit cards. Follow the school’s rules and the age rules for children.",
+ "words": "revision exam flashcards homework helper self test learn notes test me",
+ "image": "pictures/study-buddy-app.svg",
+ "pick": "Pick this when you have material and an exam to pass.",
+ "links": [
+  "active-recall",
+  "spaced-repetition",
+  "ai-tutor"
+ ],
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "small-model",
+    "frontier-model",
+    "on-device-model"
+   ]
+  },
+  {
+   "ask": "Where does its knowledge come from?",
+   "of": [
+    "rag",
+    "document-parsing",
+    "long-context-vs-rag"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "golden-answers",
+    "human-review-ai",
+    "hallucination-check"
+   ]
+  },
+  {
+   "ask": "What keeps the bill down?",
+   "of": [
+    "llm-cost-estimate",
+    "batch-inference",
+    "prompt-caching",
+    "ai-spend-limit"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

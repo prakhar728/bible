@@ -1,0 +1,53 @@
+{
+ "id": "aws-ec2",
+ "topic": "aws-google-azure",
+ "name": "EC2",
+ "when": "either",
+ "say": "Rent a whole computer from Amazon",
+ "what": "Elastic Compute Cloud: virtual servers you start, size and stop yourself. You get full control, and with it the patching, firewall and backups. A stopped server isn’t billed for running, but its disks still cost money.",
+ "tell": "Pick a small instance type first and measure. Open only the ports you need in its security group and never leave remote login open to the whole internet. Keep the setup as code so the server can be rebuilt, back up its disks, and terminate what you no longer use.",
+ "words": "instance virtual server amazon compute vm linux box elastic cloud machine rent",
+ "image": "pictures/aws-ec2.svg",
+ "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html",
+ "links": [
+  "virtual-private-server",
+  "security-group",
+  "aws"
+ ],
+ "pick": "Pick this if you need a whole machine under your control.",
+ "next": [
+  {
+   "ask": "How will you set it up again?",
+   "of": [
+    "terraform",
+    "opentofu",
+    "aws-cdk",
+    "ansible"
+   ]
+  },
+  {
+   "ask": "How do you handle a rush?",
+   "of": [
+    "autoscaling",
+    "lb"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you get in to fix it?",
+   "of": [
+    "bastion-host",
+    "mesh-vpn"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Whose network is it on?",
+   "of": [
+    "cloud-vpc"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

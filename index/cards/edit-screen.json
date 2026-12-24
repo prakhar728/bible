@@ -1,0 +1,32 @@
+{
+ "id": "edit-screen",
+ "topic": "forms-payments-ux",
+ "name": "Edit screen",
+ "when": "now",
+ "say": "Don't let me lose my changes by leaving",
+ "what": "A form for changing something that already exists, with Save and Cancel. People press Back or close the tab by accident, so either save as they go or warn them first.",
+ "tell": "Prefill current values, keep Save and Cancel visible, and keep input after an error. Either autosave and show “Saved”, or warn on leaving only when something changed. Web: beforeunload is unreliable on phones, so also save a draft.",
+ "words": "form change update save cancel unsaved changes leave page warning draft",
+ "image": "pictures/edit-screen.svg",
+ "links": [
+  "autosave",
+  "version-history"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/beforeunload_event",
+ "try": {
+  "off": "pictures/edit-screen-off.svg",
+  "on": "pictures/edit-screen-on.svg",
+  "see": "They press Back by mistake. Watch the words they wrote."
+ },
+ "next": [
+  {
+   "ask": "What if two people edit it?",
+   "of": [
+    "edit-lock",
+    "version-history"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

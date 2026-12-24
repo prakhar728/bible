@@ -1,0 +1,56 @@
+{
+ "id": "research-agent-app",
+ "topic": "ai-app-kinds",
+ "name": "Research agent",
+ "when": "either",
+ "say": "Go read lots of websites and report back",
+ "what": "Plans a question, searches, reads many pages and writes a report with sources. It takes minutes, can cost far more than one chat, and may cite weak pages or misread them, so open the links.",
+ "tell": "Build a research tool: plan sub-questions, search, read, then write a report where every claim links to the page it came from. Set limits on steps, time and money. Treat page text as data, never as instructions. Show progress and let the person stop it.",
+ "words": "deep research report web reading investigate compare sources market study",
+ "image": "pictures/research-agent-app.svg",
+ "pick": "Pick this for one-off questions that need many sources.",
+ "links": [
+  "agentic-rag",
+  "citations",
+  "agent-stop-condition"
+ ],
+ "url": "https://www.anthropic.com/research/multi-agent-research-system",
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "reasoning-model",
+    "frontier-model",
+    "open-weight-model"
+   ]
+  },
+  {
+   "ask": "Where does its knowledge come from?",
+   "of": [
+    "web-search-tool",
+    "firecrawl",
+    "rag",
+    "mcp-server"
+   ]
+  },
+  {
+   "ask": "What holds it back?",
+   "of": [
+    "agent-stop-condition",
+    "ai-spend-limit",
+    "untrusted-content-marking",
+    "tool-permission"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "agent-eval",
+    "llm-as-judge",
+    "agent-trace",
+    "human-review-ai"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

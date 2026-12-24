@@ -1,0 +1,35 @@
+{
+ "id": "gcp-project",
+ "topic": "aws-google-azure",
+ "name": "Google Cloud project",
+ "when": "now",
+ "say": "Where does my stuff live on Google?",
+ "what": "Every Google Cloud resource sits in a project, which has its own permissions, switched-on services and billing link. Its ID can’t be changed or reused. Deleting a project takes what is inside with it.",
+ "tell": "Make one project per app and environment (test and live apart). Choose the ID carefully, with nothing secret in it. Link billing and set a budget with alerts: it only warns. Spend caps pause just a few services (such as Cloud Run and Gemini), not virtual machines, databases or storage. Enable only what you use and delete experiments.",
+ "words": "gcp project id billing account resources enable api folder start",
+ "image": "pictures/gcp-project.svg",
+ "url": "https://docs.cloud.google.com/resource-manager/docs/creating-managing-projects",
+ "links": [
+  "google-cloud",
+  "gcp-iam",
+  "billing-alert"
+ ],
+ "next": [
+  {
+   "ask": "What will run your code?",
+   "of": [
+    "cloud-run",
+    "gcp-compute-engine",
+    "gcp-gke"
+   ]
+  },
+  {
+   "ask": "How will you watch the money?",
+   "of": [
+    "billing-alert",
+    "spend-limit"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

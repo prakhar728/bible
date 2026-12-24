@@ -1,0 +1,52 @@
+{
+ "id": "voice-receptionist",
+ "topic": "ai-app-kinds",
+ "name": "Voice receptionist",
+ "when": "either",
+ "say": "Answer the shop phone when we’re too busy",
+ "what": "An AI that picks up calls, answers common questions, books a time and passes the rest on. Noise, accents and names trip it up, and some callers will just want a person.",
+ "tell": "Build a phone receptionist. Say at the start that it is AI, repeat back names, numbers and times, book only into real free slots, transfer to a person on request or after confusion, and settle call recording consent for your country first.",
+ "words": "answer phone calls booking assistant front desk missed calls after hours",
+ "image": "pictures/voice-receptionist.svg",
+ "pick": "Pick this when calls go unanswered and most are simple.",
+ "links": [
+  "voice-agent",
+  "call-transfer",
+  "ai-disclosure-call"
+ ],
+ "url": "https://docs.livekit.io/telephony/",
+ "next": [
+  {
+   "ask": "Which voice setup?",
+   "of": [
+    "voice-pipeline",
+    "realtime-speech-model"
+   ]
+  },
+  {
+   "ask": "How do calls arrive and get booked?",
+   "of": [
+    "twilio-voice",
+    "sip-trunk",
+    "tool-calling"
+   ]
+  },
+  {
+   "ask": "What may it do alone?",
+   "of": [
+    "tool-permission",
+    "human-approval",
+    "call-transfer"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "voice-eval",
+    "agent-eval",
+    "llm-tracing"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "cache-eviction",
+ "topic": "nosql-cache",
+ "name": "Eviction policy",
+ "when": "now",
+ "say": "My cache is full, what gets thrown out?",
+ "what": "The rule for what to delete when memory runs out: often whatever was used longest ago. With the rule called noeviction, new writes get errors instead.",
+ "tell": "Set maxmemory and maxmemory-policy on purpose. For a cache, start with allkeys-lru. If the same server holds data you can’t lose, give it its own instance, or use a volatile policy, which only removes keys that have an expiry.",
+ "words": "lru lfu maxmemory out of memory oom full evicted keys disappearing",
+ "image": "pictures/cache-eviction.svg",
+ "url": "https://redis.io/docs/latest/develop/reference/eviction/",
+ "aka": [
+  "Key eviction"
+ ],
+ "links": [
+  "time-to-live",
+  "cache",
+  "memory-leak"
+ ],
+ "colour": "#f5a25d"
+}

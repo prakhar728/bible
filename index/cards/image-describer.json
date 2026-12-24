@@ -1,0 +1,59 @@
+{
+ "id": "image-describer",
+ "topic": "ai-app-kinds",
+ "name": "Picture describer",
+ "when": "either",
+ "say": "Tell me what’s in this picture, out loud",
+ "what": "Says what a photo shows, for blind and low-vision people or for writing alt text. It can miss what matters or invent details, so don’t rely on it for medicine labels or road safety.",
+ "tell": "Build a describer. Lead with what matters, read any text in the image exactly, say when unsure or the picture is blurry, allow follow-up questions, and make the app work with a screen reader. Do not guess who people are or private traits.",
+ "words": "describe photo alternative text blind low vision read aloud caption camera seeing",
+ "image": "pictures/image-describer.svg",
+ "pick": "Pick this when someone cannot see the picture.",
+ "links": [
+  "alt-text",
+  "screen-reader",
+  "vision-input"
+ ],
+ "try": {
+  "off": "pictures/image-describer-off.svg",
+  "on": "pictures/image-describer-on.svg",
+  "see": "Off, the screen reader only says “image”. On, it says what is there."
+ },
+ "url": "https://www.w3.org/WAI/tutorials/images/decision-tree/",
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "multimodal-model",
+    "on-device-model",
+    "open-weight-model"
+   ]
+  },
+  {
+   "ask": "What reads and speaks it?",
+   "of": [
+    "vision-input",
+    "ocr",
+    "text-to-speech"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "human-review-ai",
+    "golden-answers",
+    "eval-dataset"
+   ]
+  },
+  {
+   "ask": "What keeps the bill down?",
+   "of": [
+    "llm-cost-estimate",
+    "ai-spend-limit",
+    "on-device-model"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

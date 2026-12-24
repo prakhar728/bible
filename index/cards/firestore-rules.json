@@ -1,0 +1,27 @@
+{
+ "id": "firestore-rules",
+ "topic": "nosql-cache",
+ "name": "Firestore Security Rules",
+ "when": "now",
+ "say": "Who is allowed to read and write what?",
+ "what": "Checks that Firebase runs on every request from a phone or web page. Code on your server skips them. Rules don’t filter: a query that could return a forbidden document is refused whole.",
+ "tell": "Deny by default. Allow each collection only what it needs, usually checking request.auth.uid against the owner, and validate new data. Never ship allow read, write: if true. Test with the Local Emulator Suite, as a stranger too.",
+ "words": "access control permissions locked down allow read write if true auth",
+ "image": "pictures/firestore-rules.svg",
+ "url": "https://firebase.google.com/docs/firestore/security/get-started",
+ "links": [
+  "firestore",
+  "row-level-security"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "exposed-database",
+    "broken-access-control"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

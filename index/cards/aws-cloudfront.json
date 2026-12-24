@@ -1,0 +1,41 @@
+{
+ "id": "aws-cloudfront",
+ "topic": "aws-google-azure",
+ "name": "CloudFront",
+ "when": "later",
+ "say": "Make my Amazon site load fast worldwide",
+ "what": "Amazon’s content delivery network. It keeps copies of files in edge locations near visitors and fetches from your bucket or server only when it has no good copy. An old copy can linger after you change a file.",
+ "tell": "Put it in front of static files and, if useful, your app. For a private S3 origin use origin access control, so files can only come through CloudFront. Give changed files new names or invalidate them, and set cache headers on purpose.",
+ "words": "amazon content delivery edge locations speed up distribution worldwide",
+ "image": "pictures/aws-cloudfront.svg",
+ "try": {
+  "off": "pictures/aws-cloudfront-off.svg",
+  "on": "pictures/aws-cloudfront-on.svg",
+  "see": "Far visitors ask for a picture. Off, each trip crosses the world. On, a short hop."
+ },
+ "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html",
+ "links": [
+  "cdn",
+  "aws-s3",
+  "cache-invalidation"
+ ],
+ "pick": "Pick this to serve files from AWS to people far away.",
+ "next": [
+  {
+   "ask": "Where do the files come from?",
+   "of": [
+    "aws-s3",
+    "lb"
+   ]
+  },
+  {
+   "ask": "What blocks attacks at the edge?",
+   "of": [
+    "web-application-firewall",
+    "ddos-protection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

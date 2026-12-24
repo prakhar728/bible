@@ -1,0 +1,43 @@
+{
+ "id": "azure-app-service",
+ "topic": "aws-google-azure",
+ "name": "App Service",
+ "when": "either",
+ "say": "Just host my web app, Microsoft",
+ "what": "Azure’s managed hosting for websites and APIs in .NET, Java, Node.js, Python or PHP, or your own container. No servers to patch. You pay for the plan the app runs on, and features depend on its tier.",
+ "tell": "Deploy from a pipeline, keep secrets in app settings or Key Vault, and give the app a managed identity instead of passwords. On Standard tier or higher, release to a deployment slot, check it, then swap it into production.",
+ "words": "azure web app hosting paas websites api dotnet deploy swap",
+ "image": "pictures/azure-app-service.svg",
+ "try": {
+  "off": "pictures/azure-app-service-off.svg",
+  "on": "pictures/azure-app-service-on.svg",
+  "see": "A new version goes out. Off, visitors hit a gap. On, a ready copy swaps in."
+ },
+ "url": "https://learn.microsoft.com/en-us/azure/app-service/overview",
+ "links": [
+  "azure",
+  "platform-as-a-service",
+  "azure-container-apps"
+ ],
+ "pick": "Pick this first for an ordinary web app or API on Azure.",
+ "next": [
+  {
+   "ask": "Where will the data live?",
+   "of": [
+    "azure-postgresql",
+    "azure-sql",
+    "azure-cosmos-db",
+    "object-storage"
+   ]
+  },
+  {
+   "ask": "How will you release safely?",
+   "of": [
+    "blue-green-deployment",
+    "rollback"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

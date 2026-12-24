@@ -1,0 +1,35 @@
+{
+ "id": "azure-blob",
+ "topic": "aws-google-azure",
+ "name": "Azure Blob Storage",
+ "when": "either",
+ "say": "Microsoft’s bottomless box for my files",
+ "what": "Azure’s object storage: files (“blobs”) sit in containers inside a storage account. Anonymous public reading is off by default on new accounts. Access keys open the entire account, so guard them.",
+ "tell": "Leave anonymous access disallowed. Let apps sign in with a managed identity, and give users short-lived shared access signatures instead of account keys. Turn on soft delete or versioning, and add lifecycle rules to move or delete old files.",
+ "words": "azure storage account container uploads files microsoft sas object",
+ "image": "pictures/azure-blob.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction",
+ "links": [
+  "object-storage",
+  "public-bucket",
+  "presigned-url"
+ ],
+ "pick": "Pick this if your app already lives on Azure.",
+ "next": [
+  {
+   "ask": "How do users send files?",
+   "of": [
+    "presigned-url"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "public-bucket",
+    "egress-fee"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

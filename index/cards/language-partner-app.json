@@ -1,0 +1,56 @@
+{
+ "id": "language-partner-app",
+ "topic": "ai-app-kinds",
+ "name": "Language partner",
+ "when": "either",
+ "say": "Someone patient to practise my Spanish with",
+ "what": "A chat or voice partner that talks at your level and gently corrects you. It can approve wrong sentences or correct right ones, and speech recognition may misjudge your accent.",
+ "tell": "Build a conversation partner for one target language. Let the learner pick level and topic, keep replies short, reply first and correct briefly after, save mistakes for later review, and test corrections with a fluent speaker.",
+ "words": "practice speaking tutor conversation learn vocabulary fluency roleplay",
+ "image": "pictures/language-partner-app.svg",
+ "pick": "Pick this when people need to talk, not just memorise words.",
+ "links": [
+  "spaced-repetition",
+  "ai-persona",
+  "accent-robustness"
+ ],
+ "url": "https://arxiv.org/abs/2011.07901",
+ "next": [
+  {
+   "ask": "Which model?",
+   "of": [
+    "frontier-model",
+    "small-model",
+    "realtime-speech-model",
+    "voice-pipeline"
+   ]
+  },
+  {
+   "ask": "What does it remember about you?",
+   "of": [
+    "conversation-memory",
+    "spaced-repetition",
+    "ai-persona"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "human-review-ai",
+    "eval-dataset",
+    "user-feedback-ai"
+   ]
+  },
+  {
+   "ask": "What keeps the bill down?",
+   "of": [
+    "llm-cost-estimate",
+    "ai-spend-limit",
+    "prompt-caching",
+    "max-output-tokens"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

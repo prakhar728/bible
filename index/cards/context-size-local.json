@@ -1,0 +1,35 @@
+{
+ "id": "context-size-local",
+ "topic": "local-ai-apps",
+ "name": "Context on small machines",
+ "when": "later",
+ "say": "It forgets the start of my long file",
+ "what": "Local tools often load a model with a much shorter memory than it can handle, to save RAM. Text that does not fit is cut or ignored. Making the window longer needs more memory and can slow things.",
+ "tell": "Check the length actually in use (Ollama: ollama ps; under 24 GB of graphics memory it defaults to 4k). Raise it for documents or agents, such as 64000 for coding tools, if memory allows.",
+ "words": "num_ctx forgets truncated ollama_context_length long file window too short",
+ "image": "pictures/context-size-local.svg",
+ "url": "https://docs.ollama.com/context-length",
+ "try": {
+  "off": "pictures/context-size-local-off.svg",
+  "on": "pictures/context-size-local-on.svg",
+  "see": "Same question. Only the longer window still holds the name at the top."
+ },
+ "links": [
+  "context-window",
+  "kv-cache",
+  "gpu-memory-need"
+ ],
+ "next": [
+  {
+   "ask": "No room for a longer window?",
+   "of": [
+    "quantisation-choice",
+    "small-model",
+    "chunking",
+    "model-offloading"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

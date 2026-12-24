@@ -1,0 +1,54 @@
+{
+ "id": "checkout-screen",
+ "topic": "forms-payments-ux",
+ "name": "Checkout screen",
+ "when": "now",
+ "say": "The page where they pay",
+ "what": "The last stretch of a purchase: what they're buying, where it goes, how they pay. Show the full total early. A forced account or a fee that appears at the end makes people leave.",
+ "tell": "Show the items and the full total, with delivery and tax, before payment details. Let guests buy, ask only for what the order needs, use autocomplete on address and card fields, and disable the pay button after one tap.",
+ "words": "pay order payment form buy purchase total till shipping delivery",
+ "image": "pictures/checkout-screen.svg",
+ "links": [
+  "shopping-cart",
+  "result-page"
+ ],
+ "url": "https://web.dev/articles/payment-and-address-form-best-practices",
+ "try": {
+  "off": "pictures/checkout-screen-off.svg",
+  "on": "pictures/checkout-screen-on.svg",
+  "see": "Watch the total. A fee sneaks in at the end, or it is there from the start."
+ },
+ "next": [
+  {
+   "ask": "Who takes the card?",
+   "of": [
+    "hosted-checkout",
+    "payment-element",
+    "wallet-button"
+   ]
+  },
+  {
+   "ask": "Must they make an account?",
+   "of": [
+    "guest-checkout",
+    "sign-up-screen"
+   ]
+  },
+  {
+   "ask": "One page or several?",
+   "of": [
+    "one-page-checkout",
+    "multi-step-form"
+   ]
+  },
+  {
+   "ask": "How do they know it went through?",
+   "of": [
+    "result-page",
+    "transactional-email",
+    "order-tracking"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "chat-screen",
+ "topic": "forms-payments-ux",
+ "name": "Chat screen",
+ "when": "either",
+ "say": "The screen with the speech bubbles",
+ "what": "Messages stacked oldest to newest, with a box to type at the bottom. Show whether yours has gone. The fiddly bit is not yanking people down while they read old ones.",
+ "tell": "Put the composer at the bottom above the keyboard. Show sending, sent and failed with Retry. Scroll to new messages only if already at the bottom, otherwise show a jump button. Mark the message list role=\"log\" so new ones are announced.",
+ "words": "messages bubbles conversation messenger dm inbox text reply talk",
+ "image": "pictures/chat-screen.svg",
+ "links": [
+  "chat-room",
+  "streaming"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles/log_role",
+ "next": [
+  {
+   "ask": "What shows the other person is there?",
+   "of": [
+    "typing-indicator",
+    "presence",
+    "read-receipts"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What if the signal drops?",
+   "of": [
+    "offline-queue",
+    "auto-reconnect"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

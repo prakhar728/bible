@@ -1,0 +1,48 @@
+{
+ "id": "login-screen",
+ "topic": "forms-payments-ux",
+ "name": "Login screen",
+ "when": "now",
+ "say": "Where people sign back in",
+ "what": "The way back into an existing account. It needs a way out for a forgotten password, and must work with password managers. A message such as “no such email” tells strangers who has an account.",
+ "tell": "Offer a Forgot password link and a Show password button, allow paste, and give one vague error for a wrong email or password. Web: set autocomplete=\"username\" and autocomplete=\"current-password\" so password managers can fill it.",
+ "words": "sign in log in signin credentials password email account enter",
+ "image": "pictures/login-screen.svg",
+ "links": [
+  "sign-up-screen",
+  "account-enumeration"
+ ],
+ "url": "https://web.dev/articles/sign-in-form-best-practices",
+ "next": [
+  {
+   "ask": "How do they get in?",
+   "of": [
+    "social-login",
+    "passkey",
+    "magic-link"
+   ]
+  },
+  {
+   "ask": "What if they forget?",
+   "of": [
+    "password-reset",
+    "magic-link"
+   ]
+  },
+  {
+   "ask": "How do you stop password guessing?",
+   "of": [
+    "brute-force-lockout",
+    "captcha"
+   ]
+  },
+  {
+   "ask": "Do they stay signed in?",
+   "of": [
+    "remember-me",
+    "session-cookie"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

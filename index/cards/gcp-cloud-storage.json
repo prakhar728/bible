@@ -1,0 +1,35 @@
+{
+ "id": "gcp-cloud-storage",
+ "topic": "aws-google-azure",
+ "name": "Cloud Storage",
+ "when": "either",
+ "say": "Google’s bottomless box for my files",
+ "what": "Google Cloud’s object storage: files go in named buckets inside a project. A bucket can be opened to the whole internet with one permission. Reading data out and each request can cost money too.",
+ "tell": "Turn on public access prevention for anything private and use uniform bucket-level access, so IAM alone decides. Let users upload with short-lived signed URLs, pick a location near users, and add lifecycle rules for old files.",
+ "words": "gcp bucket google file storage gcs uploads blob backups signed url",
+ "image": "pictures/gcp-cloud-storage.svg",
+ "url": "https://docs.cloud.google.com/storage/docs/introduction",
+ "links": [
+  "object-storage",
+  "public-bucket",
+  "presigned-url"
+ ],
+ "pick": "Pick this if your app already lives on Google Cloud.",
+ "next": [
+  {
+   "ask": "How do users send files?",
+   "of": [
+    "presigned-url"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "public-bucket",
+    "egress-fee"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

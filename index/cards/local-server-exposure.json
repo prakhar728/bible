@@ -1,0 +1,35 @@
+{
+ "id": "local-server-exposure",
+ "topic": "local-ai-apps",
+ "name": "Exposed local server",
+ "when": "now",
+ "say": "Can strangers use my AI over the internet?",
+ "what": "A model server opened to the network often has no password, so anyone who finds it can run models on your hardware, see what you have and more. Researchers have found many Ollama servers left open to the internet.",
+ "tell": "Keep the server on 127.0.0.1. If other devices need it, use a private network or an authenticated proxy, never a plain port forward. Then test from outside, and keep the software updated.",
+ "words": "open 11434 public unauthenticated OLLAMA_HOST 0.0.0.0 llmjacking",
+ "image": "pictures/local-server-exposure.svg",
+ "url": "https://docs.ollama.com/faq",
+ "try": {
+  "off": "pictures/local-server-exposure-off.svg",
+  "on": "pictures/local-server-exposure-on.svg",
+  "see": "With no lock, the stranger reaches your AI. With one, the request stops outside."
+ },
+ "links": [
+  "port",
+  "localhost",
+  "api-key"
+ ],
+ "seen": "Cisco researchers found over 1,100 open Ollama servers.",
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "mesh-vpn",
+    "reverse-proxy",
+    "firewall",
+    "api-key"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

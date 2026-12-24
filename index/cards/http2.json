@@ -1,0 +1,23 @@
+{
+ "id": "http2",
+ "topic": "networking-basics",
+ "name": "HTTP/2",
+ "when": "later",
+ "say": "Send all the files down one pipe at once",
+ "what": "A faster version of the web’s protocol that mixes many requests on one connection, so one slow reply needn’t block the rest. A lost packet still stalls them all, which HTTP/3 fixes.",
+ "tell": "Turn it on at your web server, host or CDN; with browsers this means HTTPS. Stop old tricks made for HTTP/1.1, such as splitting files across many hostnames. Don’t use server push: most browsers removed it. Check the Protocol column in the Network panel.",
+ "words": "h2 multiplexing streams one socket head of line web protocol",
+ "image": "pictures/http2.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Glossary/HTTP_2",
+ "links": [
+  "http3",
+  "keep-alive",
+  "request-waterfall"
+ ],
+ "try": {
+  "off": "pictures/http2-off.svg",
+  "on": "pictures/http2-on.svg",
+  "see": "Off, a big file holds up the small ones. On, they share the pipe and finish early."
+ },
+ "colour": "#74a9f7"
+}

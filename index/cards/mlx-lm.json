@@ -1,0 +1,38 @@
+{
+ "id": "mlx-lm",
+ "topic": "local-ai-apps",
+ "name": "MLX LM",
+ "when": "either",
+ "say": "Run and tune models on my Mac with Python",
+ "what": "A Python package from Apple’s MLX project for running, compressing and fine-tuning language models on Apple silicon. It is for people comfortable in a terminal, and it needs a Mac with Apple silicon.",
+ "tell": "pip install mlx-lm, try mlx_lm.chat, then pick a ready 4-bit model from the mlx-community pages. Leave memory free for long chats, and check each model’s licence.",
+ "words": "apple silicon mac fine tune quantize command line package",
+ "image": "pictures/mlx-lm.svg",
+ "url": "https://github.com/ml-explore/mlx-lm",
+ "links": [
+  "mlx",
+  "apple-silicon-ai",
+  "lora"
+ ],
+ "pick": "Pick this to script or fine-tune on a Mac.",
+ "ready": [
+  {
+   "name": "MLX LM",
+   "by": "Apple ML Explore",
+   "url": "https://github.com/ml-explore/mlx-lm",
+   "code": "https://github.com/ml-explore/mlx-lm",
+   "licence": "MIT",
+   "note": "Apple silicon only."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which size of model?",
+   "of": [
+    "quantisation-choice",
+    "gpu-memory-need"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

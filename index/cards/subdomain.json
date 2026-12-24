@@ -1,0 +1,27 @@
+{
+ "id": "subdomain",
+ "topic": "networking-basics",
+ "name": "Subdomain",
+ "when": "now",
+ "say": "I want blog. in front of my domain",
+ "what": "An extra name in front of your domain, such as blog.example.com, that can point somewhere completely different. You make as many as you like, with no extra rent.",
+ "tell": "Add a DNS record for the new name (CNAME to a host, or A to an address) and give it a certificate. Delete the record when you shut the service down, or a stranger may claim it. Don’t put user content on a subdomain of the site that holds your sign-in cookies.",
+ "words": "sub domain prefix app. api. blog. second site same domain",
+ "image": "pictures/subdomain.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name",
+ "links": [
+  "dns-record",
+  "subdomain-takeover",
+  "https-certificate"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "subdomain-takeover"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

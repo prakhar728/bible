@@ -1,0 +1,23 @@
+{
+ "id": "first-send-warning",
+ "topic": "wallet-kits",
+ "name": "First-time recipient check",
+ "when": "later",
+ "say": "Warn me if I've never sent there before",
+ "what": "A pause when the address is new to this wallet, especially if it resembles one used before. It helps against look-alikes, but can't say whether a new address is honest.",
+ "tell": "When the recipient is new, say so on the confirm screen and show the whole address. If it matches the start and end of a known address but differs in the middle, warn loudly and show both. Suggest a small test send for large amounts.",
+ "words": "new address warning unknown recipient lookalike check before send",
+ "image": "pictures/first-send-warning.svg",
+ "try": {
+  "off": "pictures/first-send-warning-off.svg",
+  "on": "pictures/first-send-warning-on.svg",
+  "see": "A look-alike address: it slips through, or the difference is pointed out."
+ },
+ "links": [
+  "address-poisoning",
+  "address-book",
+  "transaction-preview"
+ ],
+ "url": "https://support.metamask.com/stay-safe/protect-yourself/wallet-and-hardware/address-poisoning-scams/",
+ "colour": "#f5a25d"
+}
