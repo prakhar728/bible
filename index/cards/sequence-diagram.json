@@ -1,0 +1,35 @@
+{
+ "id": "sequence-diagram",
+ "topic": "code-design",
+ "name": "Sequence diagram",
+ "when": "either",
+ "say": "Draw who calls who, and in what order",
+ "what": "A picture with one line per person or system and arrows between them, read from top to bottom in time. Great for one flow, such as sign-in. Crowded if you draw every case.",
+ "tell": "Draw one scenario per diagram: a lifeline for each actor or service, arrows in time order labelled with the request or reply, and only the branches that matter. Keep it as text (Mermaid sequenceDiagram) next to the code so it can be updated.",
+ "words": "uml flow of messages lifelines interaction timeline api calls chart between services",
+ "image": "pictures/sequence-diagram.svg",
+ "url": "https://en.wikipedia.org/wiki/Sequence_diagram",
+ "ready": [
+  {
+   "name": "Mermaid",
+   "by": "Mermaid team",
+   "url": "https://mermaid.js.org",
+   "code": "https://github.com/mermaid-js/mermaid",
+   "licence": "MIT",
+   "note": "Type text, get the drawing."
+  },
+  {
+   "name": "PlantUML",
+   "by": "PlantUML team",
+   "url": "https://plantuml.com/sequence-diagram",
+   "code": "https://github.com/plantuml/plantuml",
+   "licence": "LGPL-3.0",
+   "note": "More diagram types. Java. Also MIT, GPL etc."
+  }
+ ],
+ "links": [
+  "er-diagram",
+  "architecture-decision-record"
+ ],
+ "colour": "#56c7c0"
+}

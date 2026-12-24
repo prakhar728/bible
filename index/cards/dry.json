@@ -1,0 +1,36 @@
+{
+ "id": "dry",
+ "topic": "code-design",
+ "name": "DRY",
+ "aka": [
+  "Don’t repeat yourself"
+ ],
+ "when": "either",
+ "say": "I keep copy-pasting the same code",
+ "what": "Short for “don’t repeat yourself”: each rule or fact is written once, so a fix happens once. Merging things that only look alike, or too early, ties them together wrongly.",
+ "tell": "When the same rule or knowledge is written in several places, move it into one function, constant or template and use that. Wait for about the third copy before building an abstraction, and leave code apart if it may change for different reasons.",
+ "words": "don’t repeat yourself duplicate code reuse copy paste refactor wet aha rule of three",
+ "image": "pictures/dry.svg",
+ "try": {
+  "off": "pictures/dry-off.svg",
+  "on": "pictures/dry-on.svg",
+  "see": "Fix the red bug. Off, one copy gets it. On, everyone who uses it does."
+ },
+ "url": "https://en.wikipedia.org/wiki/Don%27t_repeat_yourself",
+ "ready": [
+  {
+   "name": "jscpd",
+   "by": "Andrey Kucherenko",
+   "url": "https://jscpd.dev",
+   "code": "https://github.com/kucherenko/jscpd",
+   "licence": "MIT",
+   "note": "Finds copy-pasted code in many languages."
+  }
+ ],
+ "links": [
+  "single-source-of-truth",
+  "component",
+  "custom-hook"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "plugin-architecture",
+ "topic": "code-design",
+ "name": "Plugin architecture",
+ "aka": [
+  "Plug-in system",
+  "Extension system"
+ ],
+ "when": "later",
+ "say": "Let others add features without my code",
+ "what": "The core app offers fixed connection points, and extra features snap into them without rebuilding it. Once others depend on those points, changing them breaks their plugins.",
+ "tell": "Define a small, documented interface for plugins: what they can register, which events they get and what they may touch. Build two of your own features on it first. Catch errors from each plugin so one cannot crash the app, and treat third-party code as untrusted.",
+ "words": "plug-in extensions addons modules mods extensible third party hooks marketplace",
+ "image": "pictures/plugin-architecture.svg",
+ "url": "https://en.wikipedia.org/wiki/Plug-in_(computing)",
+ "links": [
+  "browser-extension",
+  "strategy-pattern"
+ ],
+ "colour": "#56c7c0"
+}

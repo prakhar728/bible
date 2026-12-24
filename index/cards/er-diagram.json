@@ -1,0 +1,40 @@
+{
+ "id": "er-diagram",
+ "topic": "code-design",
+ "name": "ER diagram",
+ "aka": [
+  "Entity relationship diagram",
+  "ERD"
+ ],
+ "when": "now",
+ "say": "Draw my tables and how they connect",
+ "what": "Boxes for the things you store and lines showing how they relate, such as one user having many orders. It is a plan, so it drifts from the real database unless updated or generated.",
+ "tell": "List the things the app must remember, give each its key fields, and connect them with lines marked one-to-one, one-to-many or many-to-many. Resolve many-to-many with a joining table. Keep it as text in the repository (Mermaid erDiagram) or generate it from the schema.",
+ "words": "erd entity relationship database design chart tables relations crow’s foot data model",
+ "image": "pictures/er-diagram.svg",
+ "url": "https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model",
+ "ready": [
+  {
+   "name": "drawDB",
+   "by": "drawDB team",
+   "url": "https://drawdb.app",
+   "code": "https://github.com/drawdb-io/drawdb",
+   "licence": "AGPL-3.0",
+   "note": "Draw in the browser, export SQL. AGPL."
+  },
+  {
+   "name": "Mermaid",
+   "by": "Mermaid team",
+   "url": "https://mermaid.js.org",
+   "code": "https://github.com/mermaid-js/mermaid",
+   "licence": "MIT",
+   "note": "Type text, get the drawing."
+  }
+ ],
+ "links": [
+  "schema",
+  "normalization",
+  "sequence-diagram"
+ ],
+ "colour": "#56c7c0"
+}

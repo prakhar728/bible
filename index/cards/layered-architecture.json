@@ -1,0 +1,21 @@
+{
+ "id": "layered-architecture",
+ "topic": "code-design",
+ "name": "Layered architecture",
+ "aka": [
+  "Presentation-domain-data"
+ ],
+ "when": "either",
+ "say": "Screen talks to logic, logic to database",
+ "what": "Stacks the code in levels, usually screen, business rules and data, where each talks to the one next to it. Tidy and familiar, though one small change can touch all of them.",
+ "tell": "Split into presentation, domain logic and data access. Screens call the rules, and the rules call data access; screens never query the database directly, and the rules know nothing about the screen. In a small app, separate files are enough.",
+ "words": "layers three tier n-tier presentation domain data business logic structure folders",
+ "image": "pictures/layered-architecture.svg",
+ "url": "https://martinfowler.com/bliki/PresentationDomainDataLayering.html",
+ "links": [
+  "separation-of-concerns",
+  "repository-pattern",
+  "model-view-controller"
+ ],
+ "colour": "#56c7c0"
+}

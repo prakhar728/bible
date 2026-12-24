@@ -1,0 +1,23 @@
+{
+ "id": "observer-pattern",
+ "topic": "code-design",
+ "name": "Observer pattern",
+ "when": "either",
+ "say": "When this changes, update those too",
+ "what": "One thing keeps a list of followers and tells each of them when it changes, without knowing what they do with the news. Followers you forget to remove can pile up in memory.",
+ "tell": "Let the source keep a list of listeners, with a way to subscribe that returns a way to unsubscribe, and call every listener when its data changes. Unsubscribe when the listener goes away. Use a built-in event or signal system if the platform has one.",
+ "words": "subscribe listener callback notify watch follow on change reactive events emitter",
+ "image": "pictures/observer-pattern.svg",
+ "try": {
+  "off": "pictures/observer-pattern-off.svg",
+  "on": "pictures/observer-pattern-on.svg",
+  "see": "The bottom follower is new. On, it has signed up, so it hears the change too."
+ },
+ "url": "https://en.wikipedia.org/wiki/Observer_pattern",
+ "links": [
+  "pubsub",
+  "event-bus",
+  "state-management"
+ ],
+ "colour": "#56c7c0"
+}

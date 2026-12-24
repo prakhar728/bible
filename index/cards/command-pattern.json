@@ -1,0 +1,22 @@
+{
+ "id": "command-pattern",
+ "topic": "code-design",
+ "name": "Command pattern",
+ "when": "later",
+ "say": "Save each action so I can undo or replay it",
+ "what": "Turns an action into a thing that holds everything needed to do it, so it can be queued, logged or run later. Undo also needs each one to know how to reverse itself.",
+ "tell": "Represent each user action as an object or record with a name and its inputs, run them all through one place, and keep a history. For undo, give every command a reverse step or save what it replaced. Let buttons, menus and shortcuts run the same command.",
+ "words": "action object history redo macro queue operations replay editor",
+ "image": "pictures/command-pattern.svg",
+ "try": {
+  "off": "pictures/command-pattern-off.svg",
+  "on": "pictures/command-pattern-on.svg",
+  "see": "Press Undo. Off, nothing remembers the last step. On, it comes off."
+ },
+ "url": "https://en.wikipedia.org/wiki/Command_pattern",
+ "links": [
+  "undo-redo",
+  "job-queue"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "custom-hook",
+ "topic": "code-design",
+ "name": "Custom hook",
+ "when": "later",
+ "say": "Share the same React logic between screens",
+ "what": "Your own React function, named use-something, that bundles state and effects so many components can reuse them. It shares the logic, not the data: each caller gets its own copy.",
+ "tell": "React: when two components repeat the same state and effect code, move it into a function whose name starts with “use” and return only what callers need. Call it at the top level of a component or hook. Do not make one for tiny bits of repetition.",
+ "words": "hooks useSomething reuse stateful logic useEffect useState extract duplicate",
+ "image": "pictures/custom-hook.svg",
+ "url": "https://react.dev/learn/reusing-logic-with-custom-hooks",
+ "ready": [
+  {
+   "name": "usehooks-ts",
+   "by": "Julien Caron",
+   "url": "https://usehooks-ts.com",
+   "code": "https://github.com/juliencrn/usehooks-ts",
+   "licence": "MIT",
+   "note": "Ready React hooks in TypeScript."
+  }
+ ],
+ "links": [
+  "component",
+  "props-and-state",
+  "dry"
+ ],
+ "colour": "#56c7c0"
+}

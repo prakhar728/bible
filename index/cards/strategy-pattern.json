@@ -1,0 +1,20 @@
+{
+ "id": "strategy-pattern",
+ "topic": "code-design",
+ "name": "Strategy pattern",
+ "aka": [
+  "Policy pattern"
+ ],
+ "when": "later",
+ "say": "Switch how it works without a giant if",
+ "what": "Each way of doing a job is its own piece with the same shape, and the app picks one while running. Worth it when the choices keep growing; for two, an if is simpler.",
+ "tell": "Give every variant (payment method, sort order, export format) the same function signature, keep them in a lookup by name, and have the caller pick one and call it. Adding a variant should not mean editing the caller. In most languages plain functions will do.",
+ "words": "swap algorithm interchangeable options if else switch chain policy pluggable behaviour",
+ "image": "pictures/strategy-pattern.svg",
+ "url": "https://en.wikipedia.org/wiki/Strategy_pattern",
+ "links": [
+  "plugin-architecture",
+  "command-pattern"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "pure-function",
+ "topic": "code-design",
+ "name": "Pure function",
+ "when": "either",
+ "say": "Same input, same answer, every time",
+ "what": "A function whose result depends only on what you pass in, and that changes nothing outside itself. Easy to test and reuse, but an app still has to read and save things somewhere.",
+ "tell": "Write calculations as pure functions: take everything as arguments, return the result, and do not change the arguments, read globals, the clock or random numbers, or write anywhere. Keep network, disk and screen updates in a thin layer that calls them.",
+ "words": "side effects predictable deterministic testable functional no surprises referential transparency",
+ "image": "pictures/pure-function.svg",
+ "try": {
+  "off": "pictures/pure-function-off.svg",
+  "on": "pictures/pure-function-on.svg",
+  "see": "Put in 3 again and again. Off, an outside value leaks in and answers change."
+ },
+ "url": "https://en.wikipedia.org/wiki/Pure_function",
+ "links": [
+  "memoization",
+  "immutable-data"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "middleware",
+ "topic": "code-design",
+ "name": "Middleware",
+ "when": "now",
+ "say": "Check every request before it gets in",
+ "what": "Steps that every request passes through on its way to your code, such as logging or a login check. Each can pass it on or stop it. Order matters, and a step that does neither leaves it hanging.",
+ "seen": "Express apps are built as a chain of these.",
+ "tell": "Put checks every route needs (logging, sign-in, rate limits, error handling) in middleware instead of repeating them in each handler. Order them deliberately. Each must either pass the request on or send a response. Express: app.use(fn), then call next().",
+ "words": "express before every route filter interceptor pipeline auth check next server chain",
+ "image": "pictures/middleware.svg",
+ "try": {
+  "off": "pictures/middleware-off.svg",
+  "on": "pictures/middleware-on.svg",
+  "see": "The red request is not signed in. On, it stops at the login gate."
+ },
+ "url": "https://expressjs.com/en/guide/using-middleware/",
+ "links": [
+  "protected-route"
+ ],
+ "colour": "#56c7c0"
+}

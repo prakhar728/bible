@@ -1,0 +1,27 @@
+{
+ "id": "single-source-of-truth",
+ "topic": "code-design",
+ "name": "Single source of truth",
+ "aka": [
+  "SSOT",
+  "Single point of truth"
+ ],
+ "when": "now",
+ "say": "Two places disagree about the same thing",
+ "what": "Each fact is stored and edited in only one place, and everything else reads it from there. Copies kept for speed need a clear rule for how they get refreshed.",
+ "tell": "For every piece of data, pick the one place that owns it. Have screens and services read from there or compute from it, and send every edit there. Do not store values you can work out. If you must cache a copy, say when it is refreshed or thrown away.",
+ "words": "ssot spot out of sync duplicate data mismatch conflicting copies master record",
+ "image": "pictures/single-source-of-truth.svg",
+ "try": {
+  "off": "pictures/single-source-of-truth-off.svg",
+  "on": "pictures/single-source-of-truth-on.svg",
+  "see": "The name is edited on the left. Off, the right one stays old. On, both change."
+ },
+ "url": "https://en.wikipedia.org/wiki/Single_source_of_truth",
+ "links": [
+  "state-management",
+  "dry",
+  "normalization"
+ ],
+ "colour": "#56c7c0"
+}

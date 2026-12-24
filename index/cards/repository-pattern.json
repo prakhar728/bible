@@ -1,0 +1,23 @@
+{
+ "id": "repository-pattern",
+ "topic": "code-design",
+ "name": "Repository pattern",
+ "when": "later",
+ "say": "Keep all the database code in one place",
+ "what": "The rest of the app asks one object to find and save things, as if they were a list, and only it knows how the database works. In a small app it can be a layer too many.",
+ "tell": "Make one module per main kind of record with plainly named methods, such as findById, listOverdue and save. Put queries only there, and return your app’s own objects, not raw rows. Skip it if the app is small and your ORM calls are already short.",
+ "words": "data access layer dao queries scattered sql storage persistence swap database",
+ "image": "pictures/repository-pattern.svg",
+ "try": {
+  "off": "pictures/repository-pattern-off.svg",
+  "on": "pictures/repository-pattern-on.svg",
+  "see": "The database changes. Off, every screen breaks. On, one place to fix."
+ },
+ "url": "https://martinfowler.com/eaaCatalog/repository.html",
+ "links": [
+  "orm",
+  "adapter-pattern",
+  "layered-architecture"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "config-file",
+ "topic": "code-design",
+ "name": "Config file",
+ "aka": [
+  "Configuration file"
+ ],
+ "when": "now",
+ "say": "Change settings without editing the code",
+ "what": "A file of settings the program reads, often JSON, YAML or TOML, so behaviour can change without touching code. A typo can stop the app, and secrets do not belong in one you share.",
+ "tell": "Move values that differ between uses or machines into one config file with sensible defaults. Check it when the app starts and fail with a message naming the bad field. Keep passwords and keys out of the repository, in environment variables or a secrets store.",
+ "words": "configuration settings options ini hardcoded values rc",
+ "image": "pictures/config-file.svg",
+ "url": "https://en.wikipedia.org/wiki/Configuration_file",
+ "links": [
+  "environment-variables",
+  "feature-flag"
+ ],
+ "colour": "#56c7c0"
+}

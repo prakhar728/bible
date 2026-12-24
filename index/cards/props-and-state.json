@@ -1,0 +1,18 @@
+{
+ "id": "props-and-state",
+ "topic": "code-design",
+ "name": "Props and state",
+ "when": "now",
+ "say": "What gets passed in vs what it remembers",
+ "what": "In React and similar tools, props are settings a parent hands to a piece of screen, which it must not change. State is its own memory, and changing it redraws the piece.",
+ "tell": "Pass data down as props and treat them as read-only. Use state only for values that change over time and cannot be worked out from props or other state. Put it in the closest parent that needs it, and pass a function down so children can ask for a change.",
+ "words": "parameters properties useState parent child data flow not updating rerender",
+ "image": "pictures/props-and-state.svg",
+ "url": "https://react.dev/learn/thinking-in-react",
+ "links": [
+  "component",
+  "state-management",
+  "custom-hook"
+ ],
+ "colour": "#56c7c0"
+}

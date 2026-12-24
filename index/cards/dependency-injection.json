@@ -1,0 +1,40 @@
+{
+ "id": "dependency-injection",
+ "topic": "code-design",
+ "name": "Dependency injection",
+ "when": "later",
+ "say": "Let me swap in a fake one for testing",
+ "what": "A part is handed the things it needs, such as a database or a mail sender, instead of creating them itself. That makes them easy to swap, but the wiring can become hard to follow.",
+ "tell": "Pass outside services (database, mail, clock, payment) into the function or constructor that uses them, and create the real ones in one place at startup. Tests pass fakes. Plain arguments are enough to begin with; add a container library only if wiring gets long.",
+ "words": "di inversion of control ioc container stub swap service testable constructor",
+ "image": "pictures/dependency-injection.svg",
+ "try": {
+  "off": "pictures/dependency-injection-off.svg",
+  "on": "pictures/dependency-injection-on.svg",
+  "see": "A test run. Off, real emails go out. On, a fake mailer is plugged in."
+ },
+ "url": "https://martinfowler.com/articles/injection.html",
+ "ready": [
+  {
+   "name": "TSyringe",
+   "by": "Microsoft",
+   "url": "https://github.com/microsoft/tsyringe",
+   "code": "https://github.com/microsoft/tsyringe",
+   "licence": "MIT",
+   "note": "TS. Needs legacy decorators. Few updates."
+  },
+  {
+   "name": "Dependency Injector",
+   "by": "ETS Labs",
+   "url": "https://python-dependency-injector.ets-labs.org/",
+   "code": "https://github.com/ets-labs/python-dependency-injector",
+   "licence": "BSD-3-Clause",
+   "note": "Container for Python."
+  }
+ ],
+ "links": [
+  "mocking",
+  "adapter-pattern"
+ ],
+ "colour": "#56c7c0"
+}
