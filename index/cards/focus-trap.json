@@ -1,0 +1,33 @@
+{
+ "id": "focus-trap",
+ "topic": "accessibility",
+ "name": "Focus trap",
+ "when": "now",
+ "say": "Tab keeps going behind my popup",
+ "what": "Keeps keyboard focus inside an open dialog, looping from the last control back to the first. Always give a way out, or it becomes a real trap.",
+ "tell": "While a modal dialog is open, move focus into it, keep Tab and Shift+Tab inside, close on Escape, and return focus to the button that opened it. The HTML dialog element opened with showModal() makes the page behind inert.",
+ "words": "popup overlay keyboard stuck inside loop tab escape inert",
+ "image": "pictures/focus-trap.svg",
+ "try": {
+  "off": "pictures/focus-trap-off.svg",
+  "on": "pictures/focus-trap-on.svg",
+  "see": "Watch where Tab goes after the last button in the dialog."
+ },
+ "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/",
+ "links": [
+  "modal",
+  "focus-ring",
+  "keyboard-navigation"
+ ],
+ "colour": "#74a9f7",
+ "ready": [
+  {
+   "name": "focus-trap",
+   "by": "focus-trap team",
+   "url": "https://focus-trap.github.io/focus-trap/",
+   "code": "https://github.com/focus-trap/focus-trap",
+   "licence": "MIT",
+   "note": "Plain JavaScript. Traps focus in any box."
+  }
+ ]
+}

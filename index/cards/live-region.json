@@ -1,0 +1,27 @@
+{
+ "id": "live-region",
+ "topic": "accessibility",
+ "name": "Live region",
+ "when": "now",
+ "say": "Read out the message that just popped up",
+ "what": "A part of the page that screen readers announce when it changes, such as “Saved” or “3 results”. Without it, a blind user never learns that anything happened.",
+ "tell": "Put an empty element with role=\"status\" (polite) in the page from the start, then change its text to announce it. Keep role=\"alert\" for urgent errors, which interrupt. Do not move focus just to announce something.",
+ "words": "aria-live announce status message dynamic update announcement speak change",
+ "image": "pictures/live-region.svg",
+ "try": {
+  "off": "pictures/live-region-off.svg",
+  "on": "pictures/live-region-on.svg",
+  "see": "Both show “Saved”. Only one is heard."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Live_regions",
+ "links": [
+  "toast",
+  "screen-reader",
+  "aria"
+ ],
+ "colour": "#74a9f7",
+ "aka": [
+  "ARIA live region",
+  "Status message"
+ ]
+}
