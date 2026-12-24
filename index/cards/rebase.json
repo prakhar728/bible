@@ -1,0 +1,33 @@
+{
+ "id": "rebase",
+ "topic": "git",
+ "name": "Rebase",
+ "when": "either",
+ "say": "Move my work on top of the newest code",
+ "what": "Replays your commits one by one on top of another branch, giving a straight history. They become new commits, so doing it to work others already have causes a mess.",
+ "tell": "Commit first. On a branch only you use: git fetch, then git rebase origin/main. Fix conflicts commit by commit (git rebase --continue), or git rebase --abort. If it was already pushed, use git push --force-with-lease --force-if-includes. Never rebase a shared branch.",
+ "words": "replay commits linear history straight line update onto interactive",
+ "image": "pictures/rebase.svg",
+ "try": {
+  "off": "pictures/rebase-off.svg",
+  "on": "pictures/rebase-on.svg",
+  "see": "Same work. Off leaves a fork and a knot; on, one straight line."
+ },
+ "url": "https://git-scm.com/docs/git-rebase",
+ "ready": [
+  {
+   "name": "lazygit",
+   "by": "Jesse Duffield",
+   "url": "https://github.com/jesseduffield/lazygit",
+   "code": "https://github.com/jesseduffield/lazygit",
+   "licence": "MIT",
+   "note": "Terminal app. Reorder commits with keys."
+  }
+ ],
+ "links": [
+  "merge",
+  "squash",
+  "reflog"
+ ],
+ "colour": "#f5a25d"
+}

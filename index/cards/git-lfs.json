@@ -1,0 +1,36 @@
+{
+ "id": "git-lfs",
+ "topic": "git",
+ "name": "Git LFS",
+ "aka": [
+  "Git Large File Storage"
+ ],
+ "when": "later",
+ "say": "My videos are too big to push",
+ "what": "Keeps big files like video or design files outside the normal history, leaving a small pointer in their place. Everyone needs it installed, and hosts may limit or charge for it.",
+ "tell": "Run git lfs install, then git lfs track \"*.psd\" and commit .gitattributes before adding big files. Already committed ones need git lfs migrate import, which rewrites history: agree with your team, then force push. GitHub warns above 50 MiB and blocks above 100 MiB.",
+ "words": "large files big assets video psd 100mb limit push rejected large file storage",
+ "image": "pictures/git-lfs.svg",
+ "try": {
+  "off": "pictures/git-lfs-off.svg",
+  "on": "pictures/git-lfs-on.svg",
+  "see": "Old versions of the video pile into the project, or small tickets do."
+ },
+ "url": "https://git-lfs.com/",
+ "ready": [
+  {
+   "name": "Git LFS",
+   "by": "Git LFS contributors",
+   "url": "https://git-lfs.com",
+   "code": "https://github.com/git-lfs/git-lfs",
+   "licence": "MIT",
+   "note": "Official. Use 3.8.1 or newer."
+  }
+ ],
+ "links": [
+  "gitignore",
+  "repository",
+  "object-storage"
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "cherry-pick",
+ "topic": "git",
+ "name": "Cherry-pick",
+ "when": "later",
+ "say": "Take just that one fix, not the rest",
+ "what": "Copies the change from one commit onto your branch, leaving the others where they are. The same change now exists twice, which can confuse a later merge.",
+ "tell": "Switch to the branch that needs the fix and run git cherry-pick -x <commit>; -x notes where it came from (only when there is no conflict). If it conflicts, fix and git cherry-pick --continue, or --abort. Run the tests. If you keep needing this, merge instead.",
+ "words": "copy one change pick single fix hotfix backport move over",
+ "image": "pictures/cherry-pick.svg",
+ "url": "https://git-scm.com/docs/git-cherry-pick",
+ "ready": [
+  {
+   "name": "lazygit",
+   "by": "Jesse Duffield",
+   "url": "https://github.com/jesseduffield/lazygit",
+   "code": "https://github.com/jesseduffield/lazygit",
+   "licence": "MIT",
+   "note": "Copy and paste commits between branches."
+  },
+  {
+   "name": "GitHub Desktop",
+   "by": "GitHub",
+   "url": "https://github.com/apps/desktop",
+   "code": "https://github.com/desktop/desktop",
+   "licence": "MIT",
+   "note": "Drag a commit onto another branch."
+  }
+ ],
+ "links": [
+  "merge",
+  "branch",
+  "revert"
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "staging-area",
+ "topic": "git",
+ "name": "Staging area",
+ "aka": [
+  "Index"
+ ],
+ "when": "either",
+ "say": "Only save some of my changes",
+ "what": "A waiting room for the next commit. You put in just the changes that belong together, then save only those. What you left out stays in your files, unsaved.",
+ "tell": "Stage files by name, or pick single hunks with git add -p, so each commit holds one change. Look at git diff --staged before committing. Avoid git add . when the folder holds unrelated edits or secrets.",
+ "words": "git add stage hunk partial choose files select changes",
+ "image": "pictures/staging-area.svg",
+ "url": "https://git-scm.com/docs/git-add",
+ "ready": [
+  {
+   "name": "lazygit",
+   "by": "Jesse Duffield",
+   "url": "https://github.com/jesseduffield/lazygit",
+   "code": "https://github.com/jesseduffield/lazygit",
+   "licence": "MIT",
+   "note": "Terminal app. Stage single lines with keys."
+  }
+ ],
+ "links": [
+  "commit",
+  "gitignore",
+  "stash"
+ ],
+ "colour": "#f5a25d"
+}

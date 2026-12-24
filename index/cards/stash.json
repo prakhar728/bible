@@ -1,0 +1,28 @@
+{
+ "id": "stash",
+ "topic": "git",
+ "name": "Stash",
+ "when": "later",
+ "say": "Put my half-done work aside for a minute",
+ "what": "Shelves your uncommitted changes and gives you a clean folder, to bring them back later. New files are left behind unless you ask, and old stashes are easy to forget.",
+ "tell": "Run git stash push -u -m \"what this is\" (-u takes new files too, not ignored ones), do the urgent thing, then git stash pop. If pop hits a conflict, the stash is kept: fix the files before you git stash drop it. For work that will sit, commit on a branch.",
+ "words": "shelve set aside temporary uncommitted changes switch pop shelf park",
+ "image": "pictures/stash.svg",
+ "url": "https://git-scm.com/docs/git-stash",
+ "ready": [
+  {
+   "name": "GitHub Desktop",
+   "by": "GitHub",
+   "url": "https://github.com/apps/desktop",
+   "code": "https://github.com/desktop/desktop",
+   "licence": "MIT",
+   "note": "Stash changes with a button."
+  }
+ ],
+ "links": [
+  "branch",
+  "commit",
+  "staging-area"
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "conventional-commits",
+ "topic": "git",
+ "name": "Conventional commits",
+ "when": "later",
+ "say": "Make my save messages follow one pattern",
+ "what": "A simple format for commit messages: a type, then what changed, like “fix: stop double charge”. Tools can build release notes from it. The messages still need to make sense.",
+ "tell": "Write messages as type(optional scope): description. Use feat: for a new feature and fix: for a bug fix; mark breaking changes with ! before the colon or a BREAKING CHANGE: footer. Check the format automatically in a commit hook or CI.",
+ "words": "message format feat fix chore prefix naming style release notes",
+ "image": "pictures/conventional-commits.svg",
+ "try": {
+  "off": "pictures/conventional-commits-off.svg",
+  "on": "pictures/conventional-commits-on.svg",
+  "see": "Same five changes. One list you can read at a glance."
+ },
+ "url": "https://www.conventionalcommits.org/en/v1.0.0/",
+ "ready": [
+  {
+   "name": "commitlint",
+   "by": "conventional-changelog",
+   "url": "https://commitlint.js.org",
+   "code": "https://github.com/conventional-changelog/commitlint",
+   "licence": "MIT",
+   "note": "Rejects messages that break the pattern."
+  },
+  {
+   "name": "Commitizen",
+   "by": "Commitizen",
+   "url": "https://commitizen.github.io/cz-cli/",
+   "code": "https://github.com/commitizen/cz-cli",
+   "licence": "MIT",
+   "note": "Asks questions and writes the message."
+  }
+ ],
+ "links": [
+  "commit",
+  "semantic-versioning",
+  "release-tag"
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "protected-branch",
+ "topic": "git",
+ "name": "Protected branch",
+ "aka": [
+  "Branch protection"
+ ],
+ "when": "later",
+ "say": "Stop anyone pushing straight to live code",
+ "what": "A rule on the hosting site that guards an important branch: no deleting or force pushing, and if you choose, changes only after review and passing tests. Admins may be able to skip it.",
+ "tell": "Protect the main branch in the host's settings: require a pull request and passing status checks, and block force pushes and deletion. Apply it to admins too if you mean it. On GitHub, private repositories need a paid plan for this.",
+ "words": "lock main rules require review block force push ruleset guard",
+ "image": "pictures/protected-branch.svg",
+ "try": {
+  "off": "pictures/protected-branch-off.svg",
+  "on": "pictures/protected-branch-on.svg",
+  "see": "A broken change heads for live. The rule stops it at the door."
+ },
+ "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+ "links": [
+  "pull-request",
+  "continuous-integration",
+  "code-review"
+ ],
+ "colour": "#f5a25d"
+}

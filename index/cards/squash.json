@@ -1,0 +1,41 @@
+{
+ "id": "squash",
+ "topic": "git",
+ "name": "Squash",
+ "when": "either",
+ "say": "Turn my messy little saves into one",
+ "what": "Combines several commits into one, so the history reads as one clear change instead of “fix”, “fix again”. You lose the small steps in between.",
+ "tell": "Before merging a branch full of work-in-progress commits, use Squash and merge on the pull request, then delete the branch. Or, on a branch only you use: git rebase -i main, keep the first line as pick, change the rest to squash, and write one clear message.",
+ "words": "combine commits clean up history fixup tidy interactive wip one",
+ "image": "pictures/squash.svg",
+ "try": {
+  "off": "pictures/squash-off.svg",
+  "on": "pictures/squash-on.svg",
+  "see": "The main line gets five scrappy dots, or one tidy block."
+ },
+ "url": "https://docs.github.com/en/pull-requests/reference/pull-request-merges",
+ "ready": [
+  {
+   "name": "lazygit",
+   "by": "Jesse Duffield",
+   "url": "https://github.com/jesseduffield/lazygit",
+   "code": "https://github.com/jesseduffield/lazygit",
+   "licence": "MIT",
+   "note": "Terminal app. Squash a commit with a key."
+  },
+  {
+   "name": "GitHub Desktop",
+   "by": "GitHub",
+   "url": "https://github.com/apps/desktop",
+   "code": "https://github.com/desktop/desktop",
+   "licence": "MIT",
+   "note": "Drag commits together to squash them."
+  }
+ ],
+ "links": [
+  "rebase",
+  "commit",
+  "pull-request"
+ ],
+ "colour": "#f5a25d"
+}

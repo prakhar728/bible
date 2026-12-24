@@ -1,0 +1,18 @@
+{
+ "id": "merge-conflict",
+ "topic": "git",
+ "name": "Merge conflict",
+ "when": "either",
+ "say": "My file is full of <<<<<<< and >>>>>>>",
+ "what": "Both sides changed the same lines, so Git can't choose. It puts both versions in the file between those marks and waits for you to decide.",
+ "tell": "Open each conflicted file, write the final text (one side, the other, or a mix) and delete the <<<<<<<, ======= and >>>>>>> lines. Test, git add, then git merge --continue (or git rebase --continue). In a rebase, “theirs” is your own work. Never pick blindly.",
+ "words": "conflict markers both changed clash resolve automatic failed theirs ours",
+ "image": "pictures/merge-conflict.svg",
+ "url": "https://docs.github.com/en/pull-requests/reference/merge-conflicts",
+ "links": [
+  "merge",
+  "rebase",
+  "conflict-resolution"
+ ],
+ "colour": "#f5a25d"
+}

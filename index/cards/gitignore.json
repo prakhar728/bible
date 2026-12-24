@@ -1,0 +1,34 @@
+{
+ "id": "gitignore",
+ "topic": "git",
+ "name": ".gitignore",
+ "when": "now",
+ "say": "Keep junk and secrets out of my uploads",
+ "what": "A list of files Git should leave alone: passwords, installed packages, build output. It does nothing for a file Git is already tracking.",
+ "seen": "GitHub keeps ready-made ones for many languages.",
+ "tell": "Before the first commit, list environment files (.env), dependency folders (node_modules/), build output and system files. To stop tracking one: git rm --cached <file> (add -r for a folder); it gets deleted for others when they pull. A leaked key must be replaced.",
+ "words": "ignore files exclude env node_modules secrets passwords untracked hide",
+ "image": "pictures/gitignore.svg",
+ "try": {
+  "off": "pictures/gitignore-off.svg",
+  "on": "pictures/gitignore-on.svg",
+  "see": "Only your real code should reach the shared copy."
+ },
+ "url": "https://git-scm.com/docs/gitignore",
+ "ready": [
+  {
+   "name": "github/gitignore",
+   "by": "GitHub",
+   "url": "https://github.com/github/gitignore",
+   "code": "https://github.com/github/gitignore",
+   "licence": "CC0-1.0",
+   "note": "Ready-made lists for many languages."
+  }
+ ],
+ "links": [
+  "environment-variables",
+  "secret-scanning",
+  "commit"
+ ],
+ "colour": "#f5a25d"
+}

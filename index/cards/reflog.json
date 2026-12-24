@@ -1,0 +1,21 @@
+{
+ "id": "reflog",
+ "topic": "git",
+ "name": "Reflog",
+ "aka": [
+  "Reference log"
+ ],
+ "when": "later",
+ "say": "I lost my commits. Can I get them back?",
+ "what": "Git's private diary of where your branch has been, even after a reset or rebase. It can find lost commits, not edits you never committed, and it expires.",
+ "tell": "Run git reflog, find the line from before the mistake, and save it with git branch rescue <commit>. Look before changing anything else. By default entries last 90 days, or 30 for commits no longer on that branch, and they exist only on this computer.",
+ "words": "recover lost commits deleted by accident undo restore get work back",
+ "image": "pictures/reflog.svg",
+ "url": "https://git-scm.com/docs/git-reflog",
+ "links": [
+  "reset",
+  "rebase",
+  "commit"
+ ],
+ "colour": "#f5a25d"
+}

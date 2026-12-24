@@ -1,0 +1,32 @@
+{
+ "id": "release-tag",
+ "topic": "git",
+ "name": "Release and tag",
+ "aka": [
+  "GitHub release",
+  "Git tag"
+ ],
+ "when": "later",
+ "say": "Mark this one as the version people get",
+ "what": "A tag is a name pinned to one commit, such as v1.0. A release, on sites like GitHub, adds notes and downloads to it. Tags aren't uploaded by a plain push.",
+ "tell": "On the tested commit, run git tag -a v1.0.0 -m \"…\" and git push origin v1.0.0. Then create a release from the tag with notes saying what changed for users. Don't move a published tag; make a new version.",
+ "words": "version label mark v1.0 publish ship download release notes git tag",
+ "image": "pictures/release-tag.svg",
+ "url": "https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases",
+ "ready": [
+  {
+   "name": "semantic-release",
+   "by": "semantic-release team",
+   "url": "https://semantic-release.org",
+   "code": "https://github.com/semantic-release/semantic-release",
+   "licence": "MIT",
+   "note": "Releases by itself from commit messages."
+  }
+ ],
+ "links": [
+  "semantic-versioning",
+  "changelog-page",
+  "commit"
+ ],
+ "colour": "#f5a25d"
+}

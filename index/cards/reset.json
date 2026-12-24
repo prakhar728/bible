@@ -1,0 +1,21 @@
+{
+ "id": "reset",
+ "topic": "git",
+ "name": "Reset",
+ "aka": [
+  "git reset"
+ ],
+ "when": "either",
+ "say": "Throw away my last few saves",
+ "what": "Moves your branch back to an earlier commit. It can keep your edits, or wipe them with --hard. Uncommitted work wiped that way is usually gone for good.",
+ "tell": "Use only on commits you have not pushed. git reset --soft HEAD~1 undoes the last commit and keeps its changes staged; --mixed (the default) keeps them unstaged; --hard throws them away, along with all uncommitted edits to tracked files. Run git status and ask before --hard.",
+ "words": "undo commits go back uncommit hard soft mixed discard delete history",
+ "image": "pictures/reset.svg",
+ "url": "https://git-scm.com/docs/git-reset",
+ "links": [
+  "revert",
+  "reflog",
+  "commit"
+ ],
+ "colour": "#f5a25d"
+}

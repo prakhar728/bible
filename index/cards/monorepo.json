@@ -1,0 +1,43 @@
+{
+ "id": "monorepo",
+ "topic": "git",
+ "name": "Monorepo",
+ "aka": [
+  "Monorepository"
+ ],
+ "when": "either",
+ "say": "Keep the app and website in one place",
+ "what": "One repository holding several projects that share code, so one change can update them all together. As it grows, builds and tests need tools to stay fast.",
+ "tell": "Put each project in its own folder (apps/web, apps/mobile, packages/shared) in one repository, using your package manager's workspaces. Share code through the packages folder. Add a build tool only when builds get slow, and run only what changed.",
+ "words": "one repo multiple projects workspaces shared code packages apps together turborepo",
+ "image": "pictures/monorepo.svg",
+ "try": {
+  "off": "pictures/monorepo-off.svg",
+  "on": "pictures/monorepo-on.svg",
+  "see": "Change the shared button. Two repos drift apart; one stays matched."
+ },
+ "url": "https://en.wikipedia.org/wiki/Monorepo",
+ "ready": [
+  {
+   "name": "Turborepo",
+   "by": "Vercel",
+   "url": "https://turborepo.dev",
+   "code": "https://github.com/vercel/turborepo",
+   "licence": "MIT",
+   "note": "For JS/TS. Sends usage data; can be off."
+  },
+  {
+   "name": "Nx",
+   "by": "Nrwl",
+   "url": "https://nx.dev",
+   "code": "https://github.com/nrwl/nx",
+   "licence": "MIT",
+   "note": "TS and more. Has an optional cloud add-on."
+  }
+ ],
+ "links": [
+  "repository",
+  "continuous-integration"
+ ],
+ "colour": "#f5a25d"
+}
