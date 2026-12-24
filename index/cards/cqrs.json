@@ -1,0 +1,32 @@
+{
+ "id": "cqrs",
+ "topic": "event-streaming",
+ "name": "CQRS",
+ "when": "later",
+ "say": "Use one model to save and another to read",
+ "what": "Command Query Responsibility Segregation: the code that changes data is kept apart from the code that reads it, each shaped for its job. It adds moving parts; simple screens do not need it.",
+ "tell": "Apply it only to the part of the system that needs it. Keep commands and queries in separate models first; add a separate read store only if reads demand it, and then show users that it may lag behind.",
+ "words": "command query separation read model write model projection ddd architecture",
+ "image": "pictures/cqrs.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs",
+ "aka": [
+  "Command Query Responsibility Segregation"
+ ],
+ "links": [
+  "elog",
+  "eventual-consistency",
+  "read-replica"
+ ],
+ "next": [
+  {
+   "ask": "What keeps the read copy up to date?",
+   "of": [
+    "transactional-outbox",
+    "change-data-capture",
+    "elog"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

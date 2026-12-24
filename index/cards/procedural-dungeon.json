@@ -1,0 +1,38 @@
+{
+ "id": "procedural-dungeon",
+ "topic": "game-systems",
+ "name": "Procedural dungeon",
+ "when": "either",
+ "say": "A new maze of rooms every time",
+ "what": "Code lays out rooms and corridors afresh from random numbers, so each visit differs. Without checks you get unreachable rooms or the same bland shape again and again.",
+ "tell": "Generate from a seed: place rooms without overlap, join each to the next with corridors, then check every room and the exit can be reached. Keep some hand-made rooms for set pieces.",
+ "words": "random map rooms corridors random level maze cave",
+ "image": "pictures/procedural-dungeon.svg",
+ "url": "https://rogueliketutorials.com/tutorials/tcod/v2/part-3/",
+ "ready": [
+  {
+   "name": "rot.js",
+   "by": "Ondřej Žára",
+   "url": "https://ondras.github.io/rot.js/hp/",
+   "code": "https://github.com/ondras/rot.js",
+   "licence": "BSD-3-Clause",
+   "note": "JavaScript. Dungeon and cave makers."
+  }
+ ],
+ "links": [
+  "procedural-generation",
+  "wave-function-collapse",
+  "tilemap"
+ ],
+ "next": [
+  {
+   "ask": "How do enemies find their way in it?",
+   "of": [
+    "pathfinding",
+    "navmesh"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

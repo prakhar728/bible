@@ -1,0 +1,58 @@
+{
+ "id": "lora",
+ "topic": "ai-training",
+ "name": "LoRA",
+ "aka": [
+  "Low-rank adaptation"
+ ],
+ "when": "either",
+ "say": "Teach it my style without a huge computer",
+ "what": "Low-rank adaptation: the original model is frozen and only small add-on layers are trained. The result is a small file you can swap in and out. A very large change in behaviour may need more than this.",
+ "tell": "Fine-tune with LoRA: keep the base model frozen and train small adapters. Start with about rank 16 and scale (alpha) equal to the rank or twice it. Save the adapter with the exact base model name and version, and compare against the base model on held-out examples.",
+ "words": "low rank adaptation adapter cheap finetune small file addon parameter efficient",
+ "image": "pictures/lora.svg",
+ "url": "https://arxiv.org/abs/2106.09685",
+ "ready": [
+  {
+   "name": "PEFT",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/docs/peft/index",
+   "code": "https://github.com/huggingface/peft",
+   "licence": "Apache-2.0",
+   "note": "Python. LoRA and other adapters."
+  },
+  {
+   "name": "Unsloth",
+   "by": "Unsloth",
+   "url": "https://unsloth.ai/docs",
+   "code": "https://github.com/unslothai/unsloth",
+   "licence": "Apache-2.0",
+   "note": "Low memory use. Its web UI is AGPL."
+  }
+ ],
+ "links": [
+  "qlora",
+  "full-fine-tuning",
+  "adapter-serving"
+ ],
+ "pick": "The usual first choice when the base model already does most of it.",
+ "next": [
+  {
+   "ask": "Which tool will train it?",
+   "of": [
+    "unsloth",
+    "peft",
+    "axolotl",
+    "hugging-face-trl"
+   ]
+  },
+  {
+   "ask": "How will you run it?",
+   "of": [
+    "adapter-serving",
+    "model-merging"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

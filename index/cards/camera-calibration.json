@@ -1,0 +1,27 @@
+{
+ "id": "camera-calibration",
+ "topic": "computer-vision",
+ "name": "Camera calibration",
+ "when": "either",
+ "say": "My wide lens bends straight lines",
+ "what": "Measures your camera’s focal length and lens bend, so pictures can be straightened and used for measuring. Change the zoom, focus or resolution and you may need to redo it.",
+ "tell": "Photograph a printed chessboard many times at different angles and positions, including near the corners, then compute the camera matrix and distortion values. Save them per camera and settings, and undistort frames before measuring.",
+ "words": "lens distortion fisheye undistort chessboard straighten intrinsics measure from photo",
+ "image": "pictures/camera-calibration.svg",
+ "url": "https://en.wikipedia.org/wiki/Camera_resectioning",
+ "aka": [
+  "Camera resectioning"
+ ],
+ "try": {
+  "off": "pictures/camera-calibration-off.svg",
+  "on": "pictures/camera-calibration-on.svg",
+  "see": "The same grid through a wide lens: bent, then straightened."
+ },
+ "links": [
+  "depth-estimation",
+  "opencv",
+  "feature-matching"
+ ],
+ "pick": "Pick this before measuring real sizes from a camera.",
+ "colour": "#74a9f7"
+}

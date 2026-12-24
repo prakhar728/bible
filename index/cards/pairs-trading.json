@@ -1,0 +1,37 @@
+{
+ "id": "pairs-trading",
+ "topic": "quant-trading",
+ "name": "Pairs trading",
+ "when": "either",
+ "say": "Two things move together, trade the gap",
+ "what": "Find two prices that usually move together. When the gap widens, buy the laggard and sell the other short, hoping it closes. The link can break for good, and short selling has its own costs and rules.",
+ "tell": "Choose pairs using only earlier data, measure the spread and its usual range, and set an exit for when it keeps widening. Include borrowing fees and both sets of trading costs, and check that short selling is allowed for you.",
+ "words": "stat arb spread two stocks cointegration long short",
+ "image": "pictures/pairs-trading.svg",
+ "url": "https://en.wikipedia.org/wiki/Pairs_trade",
+ "pick": "Pick this to test how one price moves against another.",
+ "links": [
+  "mean-reversion",
+  "correlation-vs-causation",
+  "arbitrage"
+ ],
+ "next": [
+  {
+   "ask": "How will you test it on old data?",
+   "of": [
+    "event-driven-backtest",
+    "vectorised-backtest"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "partial-fill",
+    "transaction-costs",
+    "overfitting-strategy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

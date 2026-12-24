@@ -1,0 +1,23 @@
+{
+ "id": "adc",
+ "topic": "microcontrollers",
+ "name": "Analogue input",
+ "when": "now",
+ "say": "Read a knob, not just on or off",
+ "what": "An analogue-to-digital converter turns a voltage into a number, so a pin can read a knob or a light sensor. Readings wobble and aren't perfectly accurate, and each board has its own voltage limit.",
+ "tell": "Never exceed the pin's voltage limit; scale bigger signals with a voltage divider. Average several readings and calibrate against known values. ESP32: use the calibration functions, and avoid ADC2 pins while Wi-Fi is on.",
+ "words": "analog to digital converter analogread potentiometer voltage sensor pin reading",
+ "image": "pictures/adc.svg",
+ "try": {
+  "off": "pictures/adc-off.svg",
+  "on": "pictures/adc-on.svg",
+  "see": "The knob turns slowly. Off, you only get 0 or 1. On, a number follows it."
+ },
+ "links": [
+  "voltage-divider",
+  "gpio",
+  "soil-moisture-sensor"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Analog-to-digital_converter",
+ "colour": "#56c7c0"
+}

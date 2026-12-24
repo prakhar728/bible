@@ -1,0 +1,24 @@
+{
+ "id": "web-mercator",
+ "topic": "geospatial",
+ "name": "Web Mercator",
+ "when": "either",
+ "say": "Why does my map stretch near the poles?",
+ "what": "The flat layout most online street maps use. Zoomed-in streets keep their shape, but areas swell the further you go from the equator, and the poles are cut off.",
+ "tell": "Display zoomable street maps in Web Mercator (EPSG:3857), but store coordinates as WGS 84 longitude and latitude. Never measure distance or area on Web Mercator units: use geodesic maths or a local projected system. The map stops at about 85.05 degrees north and south.",
+ "words": "3857 900913 spherical mercator pseudo mercator slippy distortion google maps",
+ "image": "pictures/web-mercator.svg",
+ "try": {
+  "off": "pictures/web-mercator-off.svg",
+  "on": "pictures/web-mercator-on.svg",
+  "see": "The same round dots on the ground. On, the flat sheet swells them far from the middle."
+ },
+ "url": "https://en.wikipedia.org/wiki/Web_Mercator_projection",
+ "seen": "OpenStreetMap, Bing Maps and Mapbox use it.",
+ "links": [
+  "map-projection",
+  "wgs84",
+  "epsg-code"
+ ],
+ "colour": "#78cc8f"
+}

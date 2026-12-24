@@ -1,0 +1,39 @@
+{
+ "id": "image-embedding",
+ "topic": "computer-vision",
+ "name": "Image embedding",
+ "when": "either",
+ "say": "Turn each picture into numbers to compare",
+ "what": "A model turns a picture into a list of numbers, so look-alike pictures land close together. Change the model and every picture must be processed again.",
+ "tell": "Embed every picture once, store the numbers with the file id and model name, then compare a new picture by cosine similarity. A CLIP-style model also lets people search pictures by typing words. Sentence Transformers: use 5.6.0 or newer.",
+ "words": "clip vector picture similarity numbers features representation siglip nearest match",
+ "image": "pictures/image-embedding.svg",
+ "url": "https://sbert.net/examples/sentence_transformer/applications/image-search/README.html",
+ "links": [
+  "embeddings",
+  "visual-search",
+  "perceptual-hash"
+ ],
+ "ready": [
+  {
+   "name": "Sentence Transformers",
+   "by": "Hugging Face",
+   "url": "https://sbert.net/examples/sentence_transformer/applications/image-search/README.html",
+   "code": "https://github.com/huggingface/sentence-transformers",
+   "licence": "Apache-2.0",
+   "note": "Python. CLIP models for pictures and text."
+  }
+ ],
+ "pick": "Pick this to match by meaning: any red chair finds red chairs.",
+ "next": [
+  {
+   "ask": "Where will the numbers be kept?",
+   "of": [
+    "vector-db",
+    "pgvector",
+    "qdrant"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

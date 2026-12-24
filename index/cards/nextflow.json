@@ -1,0 +1,37 @@
+{
+ "id": "nextflow",
+ "topic": "science-computing",
+ "name": "Nextflow",
+ "when": "later",
+ "say": "Chain my analysis steps, on any computer",
+ "what": "A language for pipelines: steps pass files along, run in parallel and can resume after a failure. It runs on a laptop, cluster or cloud. You have to learn its own language.",
+ "tell": "Nextflow: write one process per step, give each its own container or environment, keep settings in config files, and rerun with -resume after a failure. Check nf-core for a reviewed pipeline before writing your own.",
+ "words": "pipeline workflow manager bioinformatics steps resume cluster cloud dsl",
+ "image": "pictures/nextflow.svg",
+ "url": "https://docs.seqera.io/nextflow/",
+ "links": [
+  "snakemake",
+  "hpc-cluster",
+  "container"
+ ],
+ "pick": "Pick this for big pipelines, or to reuse nf-core ones.",
+ "ready": [
+  {
+   "name": "Nextflow",
+   "by": "Seqera and community",
+   "url": "https://nextflow.io",
+   "code": "https://github.com/nextflow-io/nextflow",
+   "licence": "Apache-2.0",
+   "note": "Runs on Slurm, Kubernetes and clouds."
+  },
+  {
+   "name": "nf-core/rnaseq",
+   "by": "nf-core community",
+   "url": "https://nf-co.re/rnaseq",
+   "code": "https://github.com/nf-core/rnaseq",
+   "licence": "MIT",
+   "note": "A finished RNA pipeline to read or run."
+  }
+ ],
+ "colour": "#a793f5"
+}

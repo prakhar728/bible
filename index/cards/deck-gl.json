@@ -1,0 +1,29 @@
+{
+ "id": "deck-gl",
+ "topic": "geospatial",
+ "name": "deck.gl",
+ "when": "either",
+ "say": "Plot a huge pile of points without lag",
+ "what": "A library that uses the graphics chip to draw large datasets on maps, such as arcs, hexagon bins and 3D columns. It can sit on top of a base map. More than you need for a few pins.",
+ "tell": "Use deck.gl layers for large data: pass the data array, set getPosition as longitude and latitude, and turn on picking only where needed. For a base map use its MapLibre overlay. For very large sets, aggregate or load tiles rather than one giant file.",
+ "words": "deck gl webgl webgpu large data visualisation arcs hexagon layer 3d columns vis.gl",
+ "image": "pictures/deck-gl.svg",
+ "url": "https://deck.gl/docs",
+ "pick": "Pick this when the data, not the map, is the show.",
+ "ready": [
+  {
+   "name": "deck.gl",
+   "by": "vis.gl",
+   "url": "https://deck.gl/examples",
+   "code": "https://github.com/visgl/deck.gl",
+   "licence": "MIT",
+   "note": "Works with MapLibre and React."
+  }
+ ],
+ "links": [
+  "maplibre",
+  "h3-hexagons",
+  "heatmap-layer"
+ ],
+ "colour": "#78cc8f"
+}

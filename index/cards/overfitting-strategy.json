@@ -1,0 +1,33 @@
+{
+ "id": "overfitting-strategy",
+ "topic": "quant-trading",
+ "name": "Curve fitting",
+ "when": "now",
+ "say": "Great on old prices, useless on new ones",
+ "what": "Tuning a rule so closely to past prices that it learns their random noise, not anything that will happen again. The more settings and versions you try, the easier it is to fool yourself.",
+ "tell": "Keep the rule simple, write down every variant you tried, and keep a stretch of data that you look at only once. Be suspicious if a tiny change to a setting changes the result a lot.",
+ "words": "overfit over optimised parameter tuning data snooping noise p hacking",
+ "image": "pictures/overfitting-strategy.svg",
+ "url": "https://en.wikipedia.org/wiki/Overfitting",
+ "links": [
+  "look-ahead-bias",
+  "sharpe-ratio"
+ ],
+ "try": {
+  "off": "pictures/overfitting-strategy-off.svg",
+  "on": "pictures/overfitting-strategy.svg",
+  "see": "Off, a simple line. On, a line that hits every old dot and misses the new ones."
+ },
+ "next": [
+  {
+   "ask": "How do you catch it?",
+   "of": [
+    "out-of-sample",
+    "walk-forward",
+    "paper-trading"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "vectorised-backtest",
+ "topic": "quant-trading",
+ "name": "Vectorised backtest",
+ "when": "either",
+ "say": "Test thousands of settings in seconds",
+ "what": "Works out signals and results for the whole history at once, on columns of numbers. Very fast for first ideas, but it simplifies orders, and using tomorrow’s data by mistake takes only one wrong shift.",
+ "tell": "Compute signals on arrays, then shift them by at least one bar before applying returns. Subtract costs on every change of position, and confirm anything promising in an event-driven test.",
+ "words": "vectorized columns fast parameter sweep optimise vectorbt",
+ "image": "pictures/vectorised-backtest.svg",
+ "url": "https://vectorbt.dev/",
+ "pick": "Pick this to sift rough ideas quickly, not to trust them.",
+ "links": [
+  "event-driven-backtest",
+  "pandas",
+  "numpy"
+ ],
+ "next": [
+  {
+   "ask": "How do you test on unseen data?",
+   "of": [
+    "out-of-sample",
+    "walk-forward"
+   ]
+  },
+  {
+   "ask": "What will you measure?",
+   "of": [
+    "max-drawdown",
+    "sharpe-ratio",
+    "benchmark-strategy"
+   ]
+  },
+  {
+   "ask": "What could fool you?",
+   "of": [
+    "look-ahead-bias",
+    "overfitting-strategy",
+    "survivorship-bias",
+    "transaction-costs"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

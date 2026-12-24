@@ -1,0 +1,31 @@
+{
+ "id": "dvc",
+ "topic": "ai-training",
+ "name": "Data version control",
+ "aka": [
+  "DVC"
+ ],
+ "when": "later",
+ "say": "Which data did we train that one on?",
+ "what": "Keeps big datasets and model files in step with your code: Git stores a small pointer, the file itself lives in separate storage. Forget to push the storage and others get only pointers.",
+ "tell": "Track datasets and weights with DVC, commit the .dvc pointer files with the code, and configure remote storage. Push data and code together. The DVC project is now looked after by lakeFS.",
+ "words": "dataset versions git for data large files reproducible pointer",
+ "image": "pictures/dvc.svg",
+ "url": "https://doc.dvc.org/start",
+ "ready": [
+  {
+   "name": "DVC",
+   "by": "lakeFS and community",
+   "url": "https://doc.dvc.org/start",
+   "code": "https://github.com/treeverse/dvc",
+   "licence": "Apache-2.0",
+   "note": "Command line, works beside Git."
+  }
+ ],
+ "links": [
+  "model-registry",
+  "weights-and-biases",
+  "training-data"
+ ],
+ "colour": "#f5a25d"
+}

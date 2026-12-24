@@ -1,0 +1,44 @@
+{
+ "id": "photogrammetry",
+ "topic": "geospatial",
+ "name": "Photogrammetry",
+ "when": "either",
+ "say": "Make a 3D model from my drone photos",
+ "what": "Builds measurable 3D shapes and straightened overhead maps from many overlapping photos. Plain walls, water, glass and moving things come out badly, and processing takes a powerful computer.",
+ "tell": "Shoot sharp, evenly lit photos from many positions with high overlap (for drones start with about 70 percent), every part seen in at least 3. Add measured ground points if scale and position matter. Check local drone and privacy rules before flying.",
+ "words": "drone mapping orthophoto structure from motion 3d scan from photos point cloud",
+ "image": "pictures/photogrammetry.svg",
+ "url": "https://en.wikipedia.org/wiki/Photogrammetry",
+ "ready": [
+  {
+   "name": "WebODM",
+   "by": "Piero Toffanin and others",
+   "url": "https://docs.webodm.org/",
+   "code": "https://github.com/WebODM/WebODM",
+   "licence": "AGPL-3.0",
+   "note": "AGPL. Drone photos to maps in a browser."
+  },
+  {
+   "name": "COLMAP",
+   "by": "COLMAP contributors",
+   "url": "https://colmap.github.io",
+   "code": "https://github.com/colmap/colmap",
+   "licence": "BSD-3-Clause",
+   "note": "Any photos to 3D. Command line or app."
+  },
+  {
+   "name": "Meshroom",
+   "by": "AliceVision",
+   "url": "https://alicevision.org",
+   "code": "https://github.com/alicevision/Meshroom",
+   "licence": "MPL-2.0",
+   "note": "Node-based app for 3D from photos."
+  }
+ ],
+ "links": [
+  "lidar",
+  "gaussian-splatting",
+  "digital-elevation-model"
+ ],
+ "colour": "#78cc8f"
+}

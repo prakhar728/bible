@@ -1,0 +1,48 @@
+{
+ "id": "peft",
+ "topic": "ai-training",
+ "name": "PEFT",
+ "aka": [
+  "Parameter-efficient fine-tuning"
+ ],
+ "when": "either",
+ "say": "Add small trainable parts to a frozen model",
+ "what": "Hugging Face’s library for LoRA and other add-on methods: wrap a model, train only the new parts, save them as a small folder. It provides the adapters, not the whole training recipe.",
+ "tell": "Wrap the model with get_peft_model and a LoraConfig, print the trainable parameter count to confirm the base is frozen, and save only the adapter. To remove serving overhead use merge_and_unload().",
+ "words": "parameter efficient fine tuning adapter library loraconfig huggingface",
+ "image": "pictures/peft.svg",
+ "url": "https://huggingface.co/docs/peft/index",
+ "ready": [
+  {
+   "name": "PEFT",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/docs/peft/index",
+   "code": "https://github.com/huggingface/peft",
+   "licence": "Apache-2.0",
+   "note": "Python. LoRA and other adapters."
+  }
+ ],
+ "links": [
+  "lora",
+  "hugging-face-trl",
+  "adapter-serving"
+ ],
+ "pick": "Pick this to add LoRA inside your own PyTorch code.",
+ "next": [
+  {
+   "ask": "Which adapter method?",
+   "of": [
+    "lora",
+    "qlora"
+   ]
+  },
+  {
+   "ask": "How will you run it?",
+   "of": [
+    "adapter-serving",
+    "model-merging"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

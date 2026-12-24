@@ -1,0 +1,23 @@
+{
+ "id": "log-compaction",
+ "topic": "event-streaming",
+ "name": "Log compaction",
+ "when": "later",
+ "say": "Keep only the latest value for each thing",
+ "what": "The log is cleaned in the background so that, for each key, at least the newest value stays and older ones go. Good for rebuilding current state. It loses the history.",
+ "tell": "Use it for topics that mean “current value of X”, and give every message a key. Delete a key by sending a null value (a tombstone). Cleaning is not instant, so readers must still cope with several versions.",
+ "words": "compacted latest value per key tombstone changelog cleanup",
+ "image": "pictures/log-compaction.svg",
+ "url": "https://kafka.apache.org/41/design/design/",
+ "links": [
+  "retention-log",
+  "partition-key",
+  "elog"
+ ],
+ "try": {
+  "off": "pictures/log-compaction-off.svg",
+  "on": "pictures/log-compaction-on.svg",
+  "see": "Off, every old price stays. On, only the newest of each colour is left."
+ },
+ "colour": "#f98b74"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "google-pubsub",
+ "topic": "event-streaming",
+ "name": "Google Pub/Sub",
+ "when": "either",
+ "say": "Send events on Google Cloud, no servers",
+ "what": "Google’s hosted messaging. You publish to a topic, and every subscription gets its own copy. Messages can arrive twice or out of order unless you turn on extra settings.",
+ "tell": "Create one subscription per consuming service, acknowledge after the work is done, and make handlers safe to run twice. Add a dead-letter topic. Use ordering keys only where order matters. Retention is 7 days by default, 31 at most.",
+ "words": "gcp pubsub managed google messaging push pull topics",
+ "image": "pictures/google-pubsub.svg",
+ "url": "https://docs.cloud.google.com/pubsub/docs/pubsub-basics",
+ "pick": "The default if your app already lives on Google Cloud.",
+ "links": [
+  "pubsub",
+  "fan-out",
+  "at-least-once-delivery"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "poison-message",
+    "message-ordering",
+    "consumer-lag"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

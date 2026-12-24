@@ -1,0 +1,40 @@
+{
+ "id": "flink",
+ "topic": "event-streaming",
+ "name": "Apache Flink",
+ "when": "later",
+ "say": "Work out totals while events are flowing",
+ "what": "An engine that keeps running over streams of events, remembering totals as it goes and coping with ones that arrive late. It is powerful, and a serious system to operate.",
+ "tell": "Count by event time, set a watermark for how late events may be, and turn on checkpoints to durable storage so it can resume. Give each step a stable ID before upgrading, and watch checkpoint duration and backpressure.",
+ "words": "processing engine stateful real time analytics apache checkpoints",
+ "image": "pictures/flink.svg",
+ "url": "https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/",
+ "pick": "Continuous, stateful results with careful handling of late events.",
+ "ready": [
+  {
+   "name": "Apache Flink",
+   "by": "Apache",
+   "url": "https://flink.apache.org/",
+   "code": "https://github.com/apache/flink",
+   "licence": "Apache-2.0",
+   "note": "Java, SQL and Python APIs."
+  }
+ ],
+ "links": [
+  "stream-processing",
+  "exactly-once-processing",
+  "tumbling-window"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "watermark-stream",
+    "consumer-lag",
+    "press"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

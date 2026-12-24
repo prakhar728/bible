@@ -1,0 +1,24 @@
+{
+ "id": "colour-thresholding",
+ "topic": "computer-vision",
+ "name": "Colour threshold",
+ "when": "either",
+ "say": "Pick out only the orange ball",
+ "what": "Keeps only the pixels inside a chosen colour range. Very fast and needs no training, but a change of light or a second orange thing breaks it.",
+ "tell": "Convert the frame to HSV, keep pixels inside a hue, saturation and value range, then remove small specks. Give people sliders to set the range under their own lighting.",
+ "words": "hsv colour mask green screen keying filter by hue binary blob",
+ "image": "pictures/colour-thresholding.svg",
+ "url": "https://en.wikipedia.org/wiki/Thresholding_(image_processing)",
+ "try": {
+  "off": "pictures/colour-thresholding-off.svg",
+  "on": "pictures/colour-thresholding-on.svg",
+  "see": "Three balls. Only the orange one stays."
+ },
+ "links": [
+  "edge-detection",
+  "background-subtraction",
+  "chroma-key"
+ ],
+ "pick": "Pick this when colour alone tells the thing apart.",
+ "colour": "#74a9f7"
+}

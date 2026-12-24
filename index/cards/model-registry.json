@@ -1,0 +1,28 @@
+{
+ "id": "model-registry",
+ "topic": "ai-training",
+ "name": "Model registry",
+ "when": "later",
+ "say": "Which model is the one in use right now?",
+ "what": "A catalogue of trained models with version numbers, where each came from and which one is live. It only helps if every release goes through it.",
+ "tell": "Register each candidate with its base model, data version, code, scores and licence. Point production at an alias or tag, not a file path, so rolling back means moving the alias.",
+ "words": "model versions catalogue promote production champion lineage",
+ "image": "pictures/model-registry.svg",
+ "url": "https://mlflow.org/docs/latest/ml/model-registry/",
+ "ready": [
+  {
+   "name": "MLflow",
+   "by": "MLflow project",
+   "url": "https://mlflow.org/docs/latest/ml/model-registry/",
+   "code": "https://github.com/mlflow/mlflow",
+   "licence": "Apache-2.0",
+   "note": "Aliases and lineage. Keep it updated."
+  }
+ ],
+ "links": [
+  "model-card",
+  "mlflow",
+  "dvc"
+ ],
+ "colour": "#f5a25d"
+}

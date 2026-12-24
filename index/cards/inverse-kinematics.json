@@ -1,0 +1,28 @@
+{
+ "id": "inverse-kinematics",
+ "topic": "robotics",
+ "name": "Inverse kinematics",
+ "when": "now",
+ "say": "Move the hand there, you work out the joints",
+ "what": "Finding the joint angles that put a robot’s hand at a target. There may be several answers or none, and near some poses (singularities) joints want to spin very fast.",
+ "tell": "Use an established solver rather than your own maths. Reject targets out of reach, enforce joint limits and collisions, start the search from the current pose so the arm doesn’t flip, and slow or stop near singularities.",
+ "words": "ik solve reach target joint angles singularity end effector jacobian",
+ "image": "pictures/inverse-kinematics.svg",
+ "url": "https://en.wikipedia.org/wiki/Inverse_kinematics",
+ "ready": [
+  {
+   "name": "IKPy",
+   "by": "Phylliade",
+   "url": "https://github.com/Phylliade/ikpy",
+   "code": "https://github.com/Phylliade/ikpy",
+   "licence": "Apache-2.0",
+   "note": "Python. Reads URDF files."
+  }
+ ],
+ "links": [
+  "kinematics-forward",
+  "moveit",
+  "robot-arm"
+ ],
+ "colour": "#74a9f7"
+}

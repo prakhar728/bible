@@ -1,0 +1,40 @@
+{
+ "id": "gdal",
+ "topic": "geospatial",
+ "name": "GDAL",
+ "when": "either",
+ "say": "Convert my map file into another format",
+ "what": "The command-line toolbox and library that reads and writes most map formats, for both pictures and shapes, and reprojects them. Many other map tools use it underneath. Options take some learning.",
+ "tell": "Use GDAL tools to convert and reproject: ogr2ogr for vector files, gdal_translate and gdalwarp for rasters. State source and target coordinate systems, write to a new file and check the result. For files from strangers use 3.13.1 or newer. Some formats, such as GeoParquet, depend on how GDAL was built.",
+ "words": "ogr2ogr gdalwarp gdal_translate convert reproject command line raster vector library",
+ "image": "pictures/gdal.svg",
+ "url": "https://gdal.org/en/stable/",
+ "pick": "Pick this for converting files in scripts.",
+ "ready": [
+  {
+   "name": "GDAL",
+   "by": "OSGeo and contributors",
+   "url": "https://gdal.org/en/stable/programs/index.html",
+   "code": "https://github.com/OSGeo/gdal",
+   "licence": "MIT",
+   "note": "Some bundled parts have other terms."
+  }
+ ],
+ "links": [
+  "epsg-code",
+  "shapefile",
+  "geopandas"
+ ],
+ "next": [
+  {
+   "ask": "What do you convert to?",
+   "of": [
+    "geopackage",
+    "cloud-optimized-geotiff",
+    "geojson",
+    "geoparquet"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

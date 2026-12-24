@@ -1,0 +1,38 @@
+{
+ "id": "execution-algorithm",
+ "topic": "quant-trading",
+ "name": "Execution algorithm",
+ "when": "later",
+ "say": "Buy a lot without pushing the price up",
+ "what": "Code that splits a big order into small ones and sends them over time or along with trading volume. It lowers your own impact, but the price can move away while you wait.",
+ "tell": "Take a total size, a time window and a worst price. Send small child orders, never exceed a chosen share of traded volume, track filled and waiting amounts, and stop cleanly on cancel. Check what your broker already offers.",
+ "words": "slice big order parent child orders algo execution participation impact",
+ "image": "pictures/execution-algorithm.svg",
+ "url": "https://en.wikipedia.org/wiki/Algorithmic_trading",
+ "links": [
+  "slippage",
+  "liquidity"
+ ],
+ "try": {
+  "off": "pictures/execution-algorithm-off.svg",
+  "on": "pictures/execution-algorithm.svg",
+  "see": "Off, one big order makes a splash. On, small slices barely ripple."
+ },
+ "next": [
+  {
+   "ask": "Which way of splitting?",
+   "of": [
+    "vwap-twap",
+    "iceberg-order"
+   ]
+  },
+  {
+   "ask": "How will you send orders?",
+   "of": [
+    "broker-api",
+    "fix-protocol"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

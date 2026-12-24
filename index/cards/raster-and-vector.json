@@ -1,0 +1,59 @@
+{
+ "id": "raster-and-vector",
+ "topic": "geospatial",
+ "name": "Raster and vector data",
+ "when": "now",
+ "say": "Is my map data pictures or shapes?",
+ "what": "Vector data is points, lines and areas with exact outlines. Raster data is a grid of cells, each holding a value, such as a photo or a height. Each needs different tools.",
+ "tell": "Decide for each layer: vector for things with edges and attributes (roads, parcels, shops), raster for values that cover the ground (imagery, height, temperature). Pick the file format to match, and record the raster cell size. Converting between them loses detail.",
+ "words": "put data on a map pixels grid polygons shapes gis data types",
+ "image": "pictures/raster-and-vector.svg",
+ "url": "https://docs.qgis.org/latest/en/docs/gentle_gis_introduction/raster_data.html",
+ "links": [
+  "geojson",
+  "cloud-optimized-geotiff",
+  "geopackage"
+ ],
+ "next": [
+  {
+   "ask": "Where will the data live?",
+   "of": [
+    "geojson",
+    "postgis",
+    "geopackage",
+    "geoparquet",
+    "cloud-optimized-geotiff"
+   ]
+  },
+  {
+   "ask": "What do you work on it with?",
+   "of": [
+    "qgis",
+    "geopandas",
+    "gdal",
+    "turf-js"
+   ]
+  },
+  {
+   "ask": "What draws the map?",
+   "of": [
+    "leaflet",
+    "maplibre",
+    "openlayers",
+    "deck-gl",
+    "cesium"
+   ]
+  },
+  {
+   "ask": "What should you check first?",
+   "of": [
+    "wgs84",
+    "epsg-code",
+    "web-mercator",
+    "map-attribution"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

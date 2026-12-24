@@ -1,0 +1,26 @@
+{
+ "id": "non-max-suppression",
+ "topic": "computer-vision",
+ "name": "Non-max suppression",
+ "when": "either",
+ "say": "Why are there five boxes on one dog?",
+ "what": "Keeps the most confident box and throws away others that overlap it too much. Set it too strict and two people standing close become one.",
+ "tell": "Sort boxes by score, keep the best, drop boxes of the same class that overlap it by more than a limit (start with about 0.5), and repeat. Some newer models are end-to-end and need no such step: check yours.",
+ "words": "nms duplicate boxes overlapping detections cleanup one box per object",
+ "image": "pictures/non-max-suppression.svg",
+ "url": "https://docs.pytorch.org/vision/main/generated/torchvision.ops.nms.html",
+ "aka": [
+  "NMS"
+ ],
+ "try": {
+  "off": "pictures/non-max-suppression-off.svg",
+  "on": "pictures/non-max-suppression-on.svg",
+  "see": "One dog, many guesses. On, only the best box stays."
+ },
+ "links": [
+  "iou",
+  "yolo",
+  "object-detection"
+ ],
+ "colour": "#74a9f7"
+}

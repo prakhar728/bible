@@ -1,0 +1,38 @@
+{
+ "id": "synthetic-training-data",
+ "topic": "ai-training",
+ "name": "Synthetic training data",
+ "when": "either",
+ "say": "Make me more examples to train on",
+ "what": "Training examples written by a model or a program instead of collected from people. Quick and cheap, but it repeats the writer’s habits and mistakes, and some model licences restrict this use.",
+ "tell": "Generate from varied real seeds, not one prompt. Check every row with rules, remove near-copies, hand-read a random sample and test only on real data. Check the terms of the model doing the writing before training on its output.",
+ "words": "generate fake data self instruct llm made dataset augment",
+ "image": "pictures/synthetic-training-data.svg",
+ "url": "https://arxiv.org/abs/2212.10560",
+ "ready": [
+  {
+   "name": "Data Designer",
+   "by": "NVIDIA",
+   "url": "https://docs.nvidia.com/nemo/datadesigner/getting-started/welcome",
+   "code": "https://github.com/NVIDIA-NeMo/DataDesigner",
+   "licence": "Apache-2.0",
+   "note": "Python. Needs a model. Opt-out telemetry."
+  }
+ ],
+ "links": [
+  "training-data",
+  "data-augmentation",
+  "distillation"
+ ],
+ "next": [
+  {
+   "ask": "What do you run on it next?",
+   "of": [
+    "data-deduplication",
+    "data-cleaning-ml"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

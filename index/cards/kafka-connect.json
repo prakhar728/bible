@@ -1,0 +1,29 @@
+{
+ "id": "kafka-connect",
+ "topic": "event-streaming",
+ "name": "Kafka Connect",
+ "when": "later",
+ "say": "Plug Kafka into my database without code",
+ "what": "Part of Kafka that runs ready-made connectors: they copy data in from a system, or out to one, from a settings file. Each connector differs in quality and licence.",
+ "tell": "Use distributed mode for anything that must stay up. Check each connector’s licence and upkeep before relying on it, send records that fail to a dead-letter topic on sink connectors, pin the message format, and watch task status.",
+ "words": "connectors source sink integration etl copy data into kafka",
+ "image": "pictures/kafka-connect.svg",
+ "url": "https://kafka.apache.org/41/kafka-connect/overview/",
+ "links": [
+  "kafka",
+  "debezium",
+  "schema-registry"
+ ],
+ "next": [
+  {
+   "ask": "What format are the messages?",
+   "of": [
+    "json",
+    "avro",
+    "protobuf"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "dagster",
+ "topic": "event-streaming",
+ "name": "Dagster",
+ "when": "either",
+ "say": "Show which tables are stale and why",
+ "what": "A data orchestrator that thinks in terms of the things you produce, such as tables, and how each depends on others. You model your work that way. Prefect announced in 2026 that it was buying its maker, and says Dagster carries on.",
+ "tell": "Declare each table or file as an asset with its inputs, so lineage is visible. Partition by date for reruns, add checks on the data itself, and keep connections in resources so tests can swap them.",
+ "words": "data assets lineage orchestrator pipelines software defined assets tables stale",
+ "image": "pictures/dagster.svg",
+ "url": "https://dagster.io/docs",
+ "pick": "When you care about the tables produced more than the tasks.",
+ "ready": [
+  {
+   "name": "Dagster",
+   "by": "Dagster Labs (now Prefect)",
+   "url": "https://dagster.io/",
+   "code": "https://github.com/dagster-io/dagster",
+   "licence": "Apache-2.0",
+   "note": "Python, with a local web UI."
+  }
+ ],
+ "links": [
+  "workflow-orchestrator",
+  "data-lineage",
+  "dbt"
+ ],
+ "colour": "#f98b74"
+}

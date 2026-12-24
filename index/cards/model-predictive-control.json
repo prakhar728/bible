@@ -1,0 +1,41 @@
+{
+ "id": "model-predictive-control",
+ "topic": "robotics",
+ "name": "Model predictive control",
+ "when": "either",
+ "say": "Look ahead before you steer",
+ "what": "At every step it uses a model to predict the next moments, picks the best sequence of commands within limits, applies only the first, then repeats. It needs a decent model and far more computing than PID.",
+ "tell": "Use it when limits and what is coming matter. Write the model, the cost and the hard limits, pick a short horizon, and check the solver finishes well inside one control period. Keep a fallback for when it fails to solve.",
+ "words": "mpc receding horizon optimal control lookahead constraints trajectory mppi",
+ "image": "pictures/model-predictive-control.svg",
+ "try": {
+  "off": "pictures/model-predictive-control-off.svg",
+  "on": "pictures/model-predictive-control-on.svg",
+  "see": "Watch the bend. Off, it turns late and swings wide. On, it plans ahead."
+ },
+ "url": "https://en.wikipedia.org/wiki/Model_predictive_control",
+ "pick": "Pick when you have hard limits and a model, and CPU to spare.",
+ "ready": [
+  {
+   "name": "acados",
+   "by": "acados authors",
+   "url": "https://github.com/acados/acados",
+   "code": "https://github.com/acados/acados",
+   "licence": "BSD-2-Clause",
+   "note": "Fast solvers in C, with Python."
+  },
+  {
+   "name": "do-mpc",
+   "by": "do-mpc team",
+   "url": "https://github.com/do-mpc/do-mpc",
+   "code": "https://github.com/do-mpc/do-mpc",
+   "licence": "LGPL-3.0",
+   "note": "Python, easier to start. LGPL."
+  }
+ ],
+ "links": [
+  "pid-controller",
+  "path-planning"
+ ],
+ "colour": "#74a9f7"
+}

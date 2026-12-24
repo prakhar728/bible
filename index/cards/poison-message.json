@@ -1,0 +1,35 @@
+{
+ "id": "poison-message",
+ "topic": "event-streaming",
+ "name": "Poison message",
+ "when": "now",
+ "say": "One bad message keeps crashing my worker",
+ "what": "A message the reader can never handle, often broken or in an old shape. It fails, comes back, fails again, and can block everything behind it.",
+ "tell": "Count attempts and, after a few, move the message to a dead-letter queue with the error, then alert someone. Don’t retry bad data. RabbitMQ quorum queues default to 20; from 4.3, fail with basic.reject, since a basic.nack requeue isn’t counted.",
+ "words": "poison pill stuck redelivery crash bad data retry forever",
+ "image": "pictures/poison-message.svg",
+ "url": "https://www.rabbitmq.com/docs/quorum-queues",
+ "aka": [
+  "Poison pill"
+ ],
+ "links": [
+  "dead-letter-queue",
+  "message-acknowledgement",
+  "retry-with-backoff"
+ ],
+ "try": {
+  "off": "pictures/poison-message-off.svg",
+  "on": "pictures/poison-message-on.svg",
+  "see": "Off, the bad message goes round for ever. On, it is set aside and the rest get through."
+ },
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "dead-letter-queue",
+    "schema-registry"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "watershed",
+ "topic": "geospatial",
+ "name": "Watershed",
+ "when": "later",
+ "say": "Where does the rain on this hill end up?",
+ "what": "All the land that drains to one outlet, bounded by ridges. Computing it from a height grid shows what feeds a stream or a flood spot, but drains, culverts and flat ground can fool it.",
+ "tell": "From a terrain model: fill pits, compute flow direction and accumulation, snap the outlet to a stream cell, then trace the contributing area. Check against known streams, and let a hydrologist confirm anything used for flood or safety decisions.",
+ "words": "catchment drainage basin rainfall runoff hydrology flood pour point",
+ "image": "pictures/watershed.svg",
+ "try": {
+  "off": "pictures/watershed-off.svg",
+  "on": "pictures/watershed-on.svg",
+  "see": "The same streams. On, all the land draining to the bottom point is outlined."
+ },
+ "url": "https://en.wikipedia.org/wiki/Drainage_basin",
+ "aka": [
+  "Drainage basin",
+  "Catchment"
+ ],
+ "ready": [
+  {
+   "name": "pysheds",
+   "by": "pysheds team",
+   "url": "https://github.com/pysheds/pysheds",
+   "code": "https://github.com/pysheds/pysheds",
+   "licence": "GPL-3.0",
+   "note": "GPL. Python, traces basins from heights."
+  }
+ ],
+ "links": [
+  "digital-elevation-model",
+  "contour-lines",
+  "qgis"
+ ],
+ "colour": "#78cc8f"
+}

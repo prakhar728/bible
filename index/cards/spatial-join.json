@@ -1,0 +1,34 @@
+{
+ "id": "spatial-join",
+ "topic": "geospatial",
+ "name": "Spatial join",
+ "when": "either",
+ "say": "Which district is each point in?",
+ "what": "Combines two sets of map data by where things are, not by a shared ID: each shop gets the district around it. Points on borders, and shapes in different coordinate systems, give surprises.",
+ "tell": "Put both layers in the same coordinate system, choose the rule (intersects, within, nearest) and check the row count afterwards: a point on a shared border can match twice, and some match nothing. Use a spatial index for large sets.",
+ "words": "sjoin points in areas count per tag overlay by location district",
+ "image": "pictures/spatial-join.svg",
+ "try": {
+  "off": "pictures/spatial-join-off.svg",
+  "on": "pictures/spatial-join-on.svg",
+  "see": "The same points and areas. On, each point takes its area and each area gets a count."
+ },
+ "url": "https://geopandas.org/en/stable/docs/user_guide/mergingdata.html",
+ "links": [
+  "point-in-polygon",
+  "spatial-index",
+  "choropleth-map"
+ ],
+ "next": [
+  {
+   "ask": "What runs the join?",
+   "of": [
+    "postgis",
+    "geopandas",
+    "qgis",
+    "turf-js"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

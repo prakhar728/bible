@@ -1,0 +1,43 @@
+{
+ "id": "opencv",
+ "topic": "computer-vision",
+ "name": "OpenCV",
+ "when": "either",
+ "say": "Do stuff to pictures with code",
+ "what": "The big open-source toolbox for working with images and video: resizing, filtering, cameras, shapes and running models. It is low-level, so you assemble the steps yourself.",
+ "tell": "Install one OpenCV package only (the headless one on servers). Remember it loads colour as blue, green, red. Follow the docs for the major version you install, since 4 and 5 differ.",
+ "words": "cv2 image processing c++ webcam filters open source library",
+ "image": "pictures/opencv.svg",
+ "url": "https://github.com/opencv/opencv",
+ "links": [
+  "supervision-roboflow",
+  "mediapipe-tool",
+  "onnx-runtime"
+ ],
+ "ready": [
+  {
+   "name": "OpenCV",
+   "by": "OpenCV team",
+   "url": "https://github.com/opencv/opencv",
+   "code": "https://github.com/opencv/opencv",
+   "licence": "Apache-2.0",
+   "note": "C++, Python and more. Huge toolbox."
+  }
+ ],
+ "pick": "Pick this for classic image work and camera plumbing.",
+ "next": [
+  {
+   "ask": "What do you need it to do?",
+   "of": [
+    "colour-thresholding",
+    "edge-detection",
+    "background-subtraction",
+    "feature-matching",
+    "camera-calibration",
+    "optical-flow"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

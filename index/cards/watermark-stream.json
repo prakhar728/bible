@@ -1,0 +1,21 @@
+{
+ "id": "watermark-stream",
+ "topic": "event-streaming",
+ "name": "Late data",
+ "when": "later",
+ "say": "What if an event turns up late?",
+ "what": "Events can arrive after their time, say from a phone that was offline. A watermark is the engine’s running guess that nothing older is coming. Waiting longer catches more but delays results.",
+ "tell": "Count by the time the event happened, not when it arrived. Set how late an event may be from your real delays, decide what happens to later ones (drop, side list or correct the total), and count them. Flink drops late events by default.",
+ "words": "out of order delayed offline allowed lateness timestamps",
+ "image": "pictures/watermark-stream.svg",
+ "url": "https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/",
+ "aka": [
+  "Watermark"
+ ],
+ "links": [
+  "tumbling-window",
+  "stream-processing",
+  "flink"
+ ],
+ "colour": "#f98b74"
+}

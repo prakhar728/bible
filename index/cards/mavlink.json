@@ -1,0 +1,18 @@
+{
+ "id": "mavlink",
+ "topic": "robotics",
+ "name": "MAVLink",
+ "when": "later",
+ "say": "How the drone talks to my laptop",
+ "what": "A compact message protocol between drones, their parts and ground stations, used by PX4 and ArduPilot. It is not secret or authenticated by itself unless you turn signing on.",
+ "tell": "Use an existing MAVLink library rather than writing a parser. Check the heartbeat to notice a lost link, wait for command acknowledgements and retry, and turn on message signing on links others could reach. Signing does not encrypt.",
+ "words": "protocol telemetry ground station mavsdk pymavlink radio messages",
+ "image": "pictures/mavlink.svg",
+ "url": "https://mavlink.io/en/",
+ "links": [
+  "px4",
+  "ardupilot",
+  "mqtt"
+ ],
+ "colour": "#74a9f7"
+}

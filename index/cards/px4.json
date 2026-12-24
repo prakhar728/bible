@@ -1,0 +1,46 @@
+{
+ "id": "px4",
+ "topic": "robotics",
+ "name": "PX4",
+ "when": "either",
+ "say": "Autopilot software for flying missions",
+ "what": "Open-source flight software for drones, planes and rovers, with missions, safety failsafes and simulation. Permissive BSD licence, and it connects to ROS 2.",
+ "tell": "Install it on a supported flight controller, set up and calibrate with QGroundControl, and configure failsafes for lost link and low battery. Rehearse the mission in the simulator (software in the loop) before flying it.",
+ "words": "autopilot pixhawk dronecode missions waypoints uav open source firmware",
+ "image": "pictures/px4.svg",
+ "url": "https://docs.px4.io/main/en/getting_started/px4_basic_concepts",
+ "pick": "Pick for research, ROS 2 work or a closed product (BSD licence).",
+ "ready": [
+  {
+   "name": "PX4 Autopilot",
+   "by": "PX4 and Dronecode",
+   "url": "https://px4.io",
+   "code": "https://github.com/PX4/PX4-Autopilot",
+   "licence": "BSD-3-Clause",
+   "note": "Multirotors, planes, VTOL, rovers."
+  },
+  {
+   "name": "QGroundControl",
+   "by": "Dronecode and community",
+   "url": "https://qgroundcontrol.com",
+   "code": "https://github.com/mavlink/qgroundcontrol",
+   "licence": "Apache-2.0",
+   "note": "Setup and missions. Apache or GPL (Qt)."
+  }
+ ],
+ "links": [
+  "mavlink",
+  "gazebo",
+  "geofence-drone"
+ ],
+ "next": [
+  {
+   "ask": "How do you talk to it?",
+   "of": [
+    "mavlink"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,55 @@
+{
+ "id": "pmtiles",
+ "topic": "geospatial",
+ "name": "PMTiles",
+ "when": "either",
+ "say": "Host my own map with no map server",
+ "what": "All the tiles of a map packed into one file. The browser asks for just the pieces it needs from ordinary file storage. To change anything you usually rebuild the whole file.",
+ "tell": "Build or download a .pmtiles archive, put it on storage that supports HTTP range requests with CORS, and load it with the pmtiles library. Leaflet draws raster archives only; for vector ones use MapLibre (inside Leaflet: maplibre-gl-leaflet). Extract only your region. Show the data credit (OpenStreetMap for its basemaps).",
+ "words": "single file tiles protomaps self host basemap serverless s3 offline cheap maps",
+ "image": "pictures/pmtiles.svg",
+ "url": "https://docs.protomaps.com/pmtiles/",
+ "pick": "Pick this when the map data changes rarely.",
+ "ready": [
+  {
+   "name": "PMTiles",
+   "by": "Protomaps",
+   "url": "https://pmtiles.io",
+   "code": "https://github.com/protomaps/PMTiles",
+   "licence": "BSD-3-Clause",
+   "note": "Readers, a viewer and a command tool."
+  },
+  {
+   "name": "Planetiler",
+   "by": "onthegomap",
+   "url": "https://onthegomap.github.io/planetiler-demo/",
+   "code": "https://github.com/onthegomap/planetiler",
+   "licence": "Apache-2.0",
+   "note": "Builds tile files from OpenStreetMap."
+  },
+  {
+   "name": "tippecanoe",
+   "by": "Felt",
+   "url": "https://github.com/felt/tippecanoe",
+   "code": "https://github.com/felt/tippecanoe",
+   "licence": "BSD-2-Clause",
+   "note": "Turns your GeoJSON into tiles."
+  }
+ ],
+ "links": [
+  "map-tiles",
+  "tile-server",
+  "vector-tiles"
+ ],
+ "next": [
+  {
+   "ask": "What draws the map?",
+   "of": [
+    "maplibre",
+    "openlayers",
+    "leaflet"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

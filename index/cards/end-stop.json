@@ -1,0 +1,26 @@
+{
+ "id": "end-stop",
+ "topic": "robotics",
+ "name": "Limit switch",
+ "when": "now",
+ "say": "Stop when it reaches the end",
+ "what": "A switch pressed by a moving part when it arrives somewhere. Machines use it to find their home position and to stop travel before crashing. It can fail or be missed at high speed.",
+ "tell": "Wire it normally closed so a broken wire reads as triggered, debounce it, and approach slowly when homing. Back off and touch again for accuracy. Where a crash would hurt someone, do not rely on software alone.",
+ "words": "endstop end switch homing microswitch travel limit reed printer cnc",
+ "image": "pictures/end-stop.svg",
+ "try": {
+  "off": "pictures/end-stop-off.svg",
+  "on": "pictures/end-stop-on.svg",
+  "see": "Off, the carriage rams the end and grinds. On, the switch stops it."
+ },
+ "url": "https://en.wikipedia.org/wiki/Limit_switch",
+ "aka": [
+  "End stop"
+ ],
+ "links": [
+  "button-debouncing",
+  "emergency-stop",
+  "stepper-motor"
+ ],
+ "colour": "#74a9f7"
+}

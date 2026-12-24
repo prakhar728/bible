@@ -1,0 +1,28 @@
+{
+ "id": "mqtt-broker",
+ "topic": "event-streaming",
+ "name": "MQTT broker",
+ "when": "either",
+ "say": "The hub all my gadgets talk through",
+ "what": "The server in the middle of MQTT. Devices send readings to it on named topics, and it passes them to whoever subscribed. If it is down, nobody hears anything.",
+ "tell": "Run a broker such as Mosquitto (small, open source) or a managed one. Require logins and TLS, limit which topics each device may use, and never leave it open to the internet. EMQX since 5.9 uses the Business Source License, so check it.",
+ "words": "mosquitto emqx nanomq iot server sensors smart home hub",
+ "image": "pictures/mqtt-broker.svg",
+ "url": "https://mosquitto.org/",
+ "ready": [
+  {
+   "name": "NanoMQ",
+   "by": "NanoMQ team",
+   "url": "https://github.com/nanomq/nanomq",
+   "code": "https://github.com/nanomq/nanomq",
+   "licence": "MIT",
+   "note": "Small broker for edge devices."
+  }
+ ],
+ "links": [
+  "mqtt",
+  "home-assistant",
+  "esp32"
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "grid-trading",
+ "topic": "quant-trading",
+ "name": "Grid bot",
+ "when": "either",
+ "say": "Buy and sell at set steps up and down",
+ "what": "Buy orders placed at steps below the price and sells at steps above, repeated as it swings. If the price leaves the range and keeps going, you are left holding losses or nothing.",
+ "tell": "Set the range, step, size per level, total cap and what happens outside the range before starting. Make each step wider than both fees together, and test on falling periods as well as sideways ones with pretend money.",
+ "words": "ladder orders range trading levels grid strategy sideways",
+ "image": "pictures/grid-trading.svg",
+ "url": "https://hummingbot.org/strategies/v2-strategies/executors/gridexecutor/",
+ "pick": "Pick this to study price swinging inside a range.",
+ "links": [
+  "limit",
+  "market-making-bot"
+ ],
+ "ready": [
+  {
+   "name": "Hummingbot",
+   "by": "Hummingbot",
+   "url": "https://hummingbot.org",
+   "code": "https://github.com/hummingbot/hummingbot",
+   "licence": "Apache-2.0",
+   "note": "Has a grid executor to build on"
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you send orders?",
+   "of": [
+    "broker-api",
+    "ccxt"
+   ]
+  },
+  {
+   "ask": "How will you limit the damage?",
+   "of": [
+    "risk-limit",
+    "kill-switch-trading",
+    "position-sizing"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "transaction-costs",
+    "partial-fill",
+    "slippage"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

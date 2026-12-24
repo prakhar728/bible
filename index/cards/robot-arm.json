@@ -1,0 +1,63 @@
+{
+ "id": "robot-arm",
+ "topic": "robotics",
+ "name": "Robot arm",
+ "when": "now",
+ "say": "An arm that picks things up and moves them",
+ "what": "Links joined by motorised joints with a tool at the end. More joints allow more poses but cost more and are harder to control. It can pinch or strike: treat even small arms with care.",
+ "tell": "Fix the reach, payload (including the gripper) and repeatability you need first. Set joint and speed limits in software, fit an emergency stop, and keep people out of reach unless the arm and whole setup are assessed for working beside them.",
+ "words": "manipulator joints axis dof cobot pick and place industrial arm payload",
+ "image": "pictures/robot-arm.svg",
+ "url": "https://en.wikipedia.org/wiki/Robotic_arm",
+ "ready": [
+  {
+   "name": "SO-101 arm",
+   "by": "TheRobotStudio",
+   "url": "https://github.com/TheRobotStudio/SO-ARM100",
+   "code": "https://github.com/TheRobotStudio/SO-ARM100",
+   "licence": "Apache-2.0",
+   "note": "3D-printed arm that works with LeRobot."
+  }
+ ],
+ "links": [
+  "gripper",
+  "harmonic-drive",
+  "emergency-stop"
+ ],
+ "pick": "Pick to move things from one spot to another.",
+ "next": [
+  {
+   "ask": "Which motors move the joints?",
+   "of": [
+    "servo-motor",
+    "stepper-motor",
+    "brushless-motor"
+   ]
+  },
+  {
+   "ask": "How will you tell it what to do?",
+   "of": [
+    "inverse-kinematics",
+    "teleoperation",
+    "imitation-learning"
+   ]
+  },
+  {
+   "ask": "Which software drives it?",
+   "of": [
+    "lerobot",
+    "ros-2"
+   ]
+  },
+  {
+   "ask": "Where will you practise first?",
+   "of": [
+    "mujoco",
+    "gazebo",
+    "isaac-sim"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

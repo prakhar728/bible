@@ -1,0 +1,37 @@
+{
+ "id": "hdf5",
+ "topic": "science-computing",
+ "name": "HDF5",
+ "when": "either",
+ "say": "One file holding lots of big number grids",
+ "what": "A file format that keeps many arrays in a folder-like tree, with notes attached, and lets you read a slice without loading it all. Several programs writing at once needs care.",
+ "tell": "Use a library such as h5py. Organise data into named groups, store units and settings as attributes, chunk large datasets and close files properly. Use one writer unless you have set up parallel HDF5.",
+ "words": "h5 file hierarchical data format groups datasets arrays binary h5py netcdf",
+ "image": "pictures/hdf5.svg",
+ "url": "https://docs.h5py.org/en/stable/quick.html",
+ "links": [
+  "zarr",
+  "xarray",
+  "parquet"
+ ],
+ "pick": "Pick this for one self-contained file that many tools open.",
+ "ready": [
+  {
+   "name": "HDF5",
+   "by": "The HDF Group",
+   "url": "https://www.hdfgroup.org/solutions/hdf5/",
+   "code": "https://github.com/HDFGroup/hdf5",
+   "licence": "BSD-3-Clause",
+   "note": "The C library and tools."
+  },
+  {
+   "name": "h5py",
+   "by": "h5py developers",
+   "url": "https://www.h5py.org",
+   "code": "https://github.com/h5py/h5py",
+   "licence": "BSD-3-Clause",
+   "note": "Python, with NumPy-style slicing."
+  }
+ ],
+ "colour": "#a793f5"
+}

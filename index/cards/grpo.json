@@ -1,0 +1,66 @@
+{
+ "id": "grpo",
+ "topic": "ai-training",
+ "name": "GRPO",
+ "aka": [
+  "Group relative policy optimization"
+ ],
+ "when": "either",
+ "say": "Reward it when it gets the answer right",
+ "what": "The model writes several answers to one prompt, each gets a score, and those above the group’s average are reinforced. Good for tasks you can check, such as maths or code. A sloppy score gets exploited.",
+ "tell": "Write a reward function that checks the result, not the look of the answer, and test it on good, bad and cheating answers first. Start from a model that already sometimes succeeds, and read samples during training to catch tricks.",
+ "words": "reinforcement fine tuning reward scoring rft rl",
+ "image": "pictures/grpo.svg",
+ "url": "https://huggingface.co/docs/trl/grpo_trainer",
+ "ready": [
+  {
+   "name": "TRL",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/docs/trl/index",
+   "code": "https://github.com/huggingface/trl",
+   "licence": "Apache-2.0",
+   "note": "Python. SFT, DPO, GRPO and reward models."
+  },
+  {
+   "name": "verl",
+   "by": "verl team",
+   "url": "https://verl.readthedocs.io/en/latest/",
+   "code": "https://github.com/verl-project/verl",
+   "licence": "Apache-2.0",
+   "note": "RL training across many GPUs."
+  }
+ ],
+ "links": [
+  "reward-model",
+  "reasoning-model",
+  "rlhf"
+ ],
+ "pick": "Pick this when code can check whether an answer is right.",
+ "next": [
+  {
+   "ask": "How is each answer scored?",
+   "of": [
+    "golden-answers",
+    "reward-model",
+    "llm-as-judge"
+   ]
+  },
+  {
+   "ask": "Which tool will train it?",
+   "of": [
+    "unsloth",
+    "hugging-face-trl",
+    "axolotl"
+   ]
+  },
+  {
+   "ask": "How will you know it worked?",
+   "of": [
+    "golden-answers",
+    "regression-eval",
+    "loss-curve"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

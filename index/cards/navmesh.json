@@ -1,0 +1,39 @@
+{
+ "id": "navmesh",
+ "topic": "game-systems",
+ "name": "Navigation mesh",
+ "when": "either",
+ "say": "Show enemies where they can walk",
+ "what": "A simplified map of the walkable floor made of joined flat shapes. Characters find routes across it, even in big open areas. It must be rebuilt or patched when walls move.",
+ "tell": "Bake a navigation mesh from the level, shrunk by the character's radius, and path across it, then follow the corner points. Re-bake only the parts that change. Godot: NavigationRegion and NavigationAgent nodes.",
+ "words": "walkable area navigation floor ai path 3d level bake",
+ "image": "pictures/navmesh.svg",
+ "aka": [
+  "Navmesh"
+ ],
+ "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationmeshes.html",
+ "ready": [
+  {
+   "name": "Recast Navigation",
+   "by": "recastnavigation",
+   "url": "https://recastnav.com/",
+   "code": "https://github.com/recastnavigation/recastnavigation",
+   "licence": "Zlib",
+   "note": "C++. Builds navmeshes and finds paths."
+  },
+  {
+   "name": "recast-navigation-js",
+   "by": "Isaac Mason",
+   "url": "https://recast-navigation-js.isaacmason.com",
+   "code": "https://github.com/isaac-mason/recast-navigation-js",
+   "licence": "MIT",
+   "note": "Recast for JavaScript, via WebAssembly."
+  }
+ ],
+ "links": [
+  "pathfinding",
+  "steering-behaviour"
+ ],
+ "pick": "Pick this for free movement in 3D or large open maps, over a grid.",
+ "colour": "#f98b74"
+}

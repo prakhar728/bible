@@ -1,0 +1,23 @@
+{
+ "id": "partition-key",
+ "topic": "event-streaming",
+ "name": "Partition key",
+ "when": "now",
+ "say": "Keep one customer’s events in order",
+ "what": "A value on each message that decides which slice of a stream it goes to. Messages with the same key land together and stay in order. One very busy key can overload its slice.",
+ "tell": "Key by the thing whose order matters, such as an order or account ID, with many different values. Don’t key by country or status. Choose the partition count early: in Kafka, adding partitions later changes where keys land.",
+ "words": "message key shard ordering hot kafka same lane",
+ "image": "pictures/partition-key.svg",
+ "url": "https://kafka.apache.org/intro/",
+ "links": [
+  "message-ordering",
+  "consumer-group",
+  "sharding"
+ ],
+ "try": {
+  "off": "pictures/partition-key-off.svg",
+  "on": "pictures/partition-key-on.svg",
+  "see": "Watch the coral events. Off, they scatter and overtake. On, one lane, in order."
+ },
+ "colour": "#f98b74"
+}

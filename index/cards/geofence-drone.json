@@ -1,0 +1,23 @@
+{
+ "id": "geofence-drone",
+ "topic": "robotics",
+ "name": "Drone geofence",
+ "when": "now",
+ "say": "Don’t let the drone fly past this line",
+ "what": "A virtual boundary in the flight software: cross it and the drone warns, stops, lands or comes home. It depends on good satellite positioning, and it does not make a flight legal.",
+ "tell": "Set a maximum distance and height plus any keep-in or keep-out areas, choose the breach action on purpose, and test it in simulation and then in open space. Some makers’ fences only warn, so check yours, and check the local airspace rules yourself.",
+ "words": "geofencing virtual fence boundary no fly zone max altitude return to home",
+ "image": "pictures/geofence-drone.svg",
+ "try": {
+  "off": "pictures/geofence-drone-off.svg",
+  "on": "pictures/geofence-drone-on.svg",
+  "see": "Off, the drone flies into the no-fly area. On, it stops at the edge."
+ },
+ "url": "https://docs.px4.io/main/en/flying/geofence",
+ "links": [
+  "geofence",
+  "drone-rules",
+  "gps-module"
+ ],
+ "colour": "#74a9f7"
+}

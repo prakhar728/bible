@@ -1,0 +1,26 @@
+{
+ "id": "numerical-integration",
+ "topic": "science-computing",
+ "name": "Numerical integration",
+ "aka": [
+  "Quadrature"
+ ],
+ "when": "either",
+ "say": "Find the area under a curve by computer",
+ "what": "Adds up many small slices to estimate an integral, or takes many small time steps to follow something that changes. Steps that are too big give answers that look fine but are wrong.",
+ "tell": "Use a library routine with error control, such as scipy.integrate.quad for areas or solve_ivp for change over time. Set tolerances on purpose, halve the step or tighten them to see if the answer moves, and use a stiff solver for stiff problems.",
+ "words": "area under curve quadrature ode runge kutta differential equations simpson",
+ "image": "pictures/numerical-integration.svg",
+ "try": {
+  "off": "pictures/numerical-integration-off.svg",
+  "on": "pictures/numerical-integration-on.svg",
+  "see": "The same hill. Few wide slices miss the curve; many thin ones hug it."
+ },
+ "url": "https://en.wikipedia.org/wiki/Numerical_integration",
+ "links": [
+  "scipy",
+  "finite-element",
+  "error-propagation"
+ ],
+ "colour": "#a793f5"
+}

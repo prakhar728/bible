@@ -1,0 +1,36 @@
+{
+ "id": "hosted-fine-tuning",
+ "topic": "ai-training",
+ "name": "Hosted fine-tuning",
+ "when": "either",
+ "say": "Train it for me, I have no graphics card",
+ "what": "You upload example chats and a company trains the model on its machines. Easy to start, but your data leaves you, and providers do stop offering it: OpenAI closed its self-serve service in December 2026.",
+ "tell": "First check the provider still takes new jobs: some stopped in 2026. Prefer one that lets you download the trained weights. Keep your training file and test set yourself so you can move. Check where data is stored and what the base model licence allows. Start with a LoRA job on a small model.",
+ "words": "managed finetuning api cloud training service no gpu upload jsonl together bedrock vertex",
+ "image": "pictures/hosted-fine-tuning.svg",
+ "url": "https://docs.together.ai/docs/fine-tuning/overview",
+ "links": [
+  "lora",
+  "gpu-rental",
+  "model-licence"
+ ],
+ "pick": "Pick this to get a first model without running any hardware.",
+ "next": [
+  {
+   "ask": "What should training teach?",
+   "of": [
+    "instruction-tuning",
+    "direct-preference-optimisation"
+   ]
+  },
+  {
+   "ask": "How will you know it worked?",
+   "of": [
+    "golden-answers",
+    "regression-eval",
+    "loss-curve"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

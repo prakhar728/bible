@@ -1,0 +1,37 @@
+{
+ "id": "arbitrage",
+ "topic": "quant-trading",
+ "name": "Arbitrage",
+ "when": "either",
+ "say": "Same thing, two prices, in two places",
+ "what": "Buying something in one market and selling it in another at the same moment to take the price difference. In practice one side can fail or move first, and fees or transfer delays can exceed the gap.",
+ "tell": "Count the gap only after both sides’ fees, the sizes really on offer and any transfer time. Handle one side filling and the other not, and record how long each gap lasted before assuming you could catch it.",
+ "words": "price difference between exchanges cross exchange buy cheap sell dear",
+ "image": "pictures/arbitrage.svg",
+ "url": "https://en.wikipedia.org/wiki/Arbitrage",
+ "pick": "Pick this only if you can act on both sides at once.",
+ "links": [
+  "spread",
+  "latency-arbitrage",
+  "pairs-trading"
+ ],
+ "next": [
+  {
+   "ask": "How will you try it without money?",
+   "of": [
+    "paper-trading",
+    "event-driven-backtest"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "partial-fill",
+    "transaction-costs",
+    "slippage"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

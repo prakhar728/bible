@@ -1,0 +1,36 @@
+{
+ "id": "gpu-computing",
+ "topic": "science-computing",
+ "name": "GPU computing",
+ "aka": [
+  "GPGPU"
+ ],
+ "when": "later",
+ "say": "Use the graphics card to crunch numbers",
+ "what": "Runs the same calculation on thousands of items at once on a graphics processor. Great for big grids and matrices; poor for branching logic or when data keeps moving back and forth.",
+ "tell": "Profile first. Use a library that already runs on GPUs, such as CuPy for NumPy-style code, before writing kernels. Keep data on the card between steps, check numeric precision, and compare results with the CPU version.",
+ "words": "cuda graphics parallel acceleration gpgpu rocm speed up maths",
+ "image": "pictures/gpu-computing.svg",
+ "try": {
+  "off": "pictures/gpu-computing-off.svg",
+  "on": "pictures/gpu-computing-on.svg",
+  "see": "The same sixteen sums. One at a time, or all together."
+ },
+ "url": "https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units",
+ "links": [
+  "numpy",
+  "hpc-cluster",
+  "mixed-precision"
+ ],
+ "ready": [
+  {
+   "name": "CuPy",
+   "by": "Preferred Networks and others",
+   "url": "https://cupy.dev",
+   "code": "https://github.com/cupy/cupy",
+   "licence": "MIT",
+   "note": "NumPy-style. NVIDIA; AMD is experimental."
+  }
+ ],
+ "colour": "#a793f5"
+}

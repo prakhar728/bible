@@ -1,0 +1,52 @@
+{
+ "id": "debezium",
+ "topic": "event-streaming",
+ "name": "Debezium",
+ "when": "either",
+ "say": "Turn every database change into an event",
+ "what": "A tool that reads a database’s own change log and sends each insert, update and delete onward as a message. No changes to your app. It needs care when tables change shape.",
+ "tell": "Run it on Kafka Connect, or as Debezium Server to send to other systems. Use a database user with only the replication rights it needs, expect the same change twice, and monitor lag: an unread Postgres replication slot can fill the disk.",
+ "words": "cdc connector binlog wal database stream rows commonhaus",
+ "image": "pictures/debezium.svg",
+ "url": "https://debezium.io/documentation/reference/stable/architecture.html",
+ "pick": "The usual open-source tool for streaming database changes.",
+ "ready": [
+  {
+   "name": "Debezium",
+   "by": "Debezium community",
+   "url": "https://debezium.io/",
+   "code": "https://github.com/debezium/debezium",
+   "licence": "Apache-2.0",
+   "note": "Postgres, MySQL, SQL Server and more."
+  }
+ ],
+ "links": [
+  "change-data-capture",
+  "kafka-connect",
+  "transactional-outbox"
+ ],
+ "next": [
+  {
+   "ask": "Where should the changes go?",
+   "of": [
+    "kafka",
+    "google-pubsub",
+    "amazon-kinesis",
+    "pulsar",
+    "redis-streams",
+    "nats",
+    "rabbitmq"
+   ]
+  },
+  {
+   "ask": "What format are the messages?",
+   "of": [
+    "json",
+    "avro",
+    "protobuf"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

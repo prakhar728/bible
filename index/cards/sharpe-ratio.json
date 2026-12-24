@@ -1,0 +1,29 @@
+{
+ "id": "sharpe-ratio",
+ "topic": "quant-trading",
+ "name": "Sharpe ratio",
+ "when": "later",
+ "say": "How bumpy was the ride for that return?",
+ "what": "Return above a safe rate, divided by how much the returns swing. Higher means less wobble for the same result. It treats up and down swings alike and can badly miss rare, large losses.",
+ "tell": "Report the Sharpe ratio with the period, how often returns were measured, the risk-free rate and whether costs are included. Never judge on it alone: show the largest fall and the number of trades beside it.",
+ "words": "risk adjusted return volatility score reward to variability",
+ "image": "pictures/sharpe-ratio.svg",
+ "url": "https://en.wikipedia.org/wiki/Sharpe_ratio",
+ "pick": "Pick this to compare wobble. Never use it alone.",
+ "links": [
+  "max-drawdown",
+  "standard-deviation",
+  "benchmark-strategy"
+ ],
+ "ready": [
+  {
+   "name": "QuantStats",
+   "by": "Ran Aroussi",
+   "url": "https://github.com/ranaroussi/quantstats",
+   "code": "https://github.com/ranaroussi/quantstats",
+   "licence": "Apache-2.0",
+   "note": "Python reports from a list of returns"
+  }
+ ],
+ "colour": "#78cc8f"
+}

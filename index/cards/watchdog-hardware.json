@@ -1,0 +1,18 @@
+{
+ "id": "watchdog-hardware",
+ "topic": "microcontrollers",
+ "name": "Brownout",
+ "when": "later",
+ "say": "It restarts when the motor starts",
+ "what": "The supply voltage dips for a moment and the chip misbehaves or resets, often when a motor, radio or relay switches on. A brownout detector resets it cleanly, but the real fix is better power.",
+ "tell": "Log the reset reason. Give motors and radios a supply that can deliver their peak current, add capacitors close to the load, use short thick wires and a shared ground. Don't just turn the detector off.",
+ "words": "random reboot voltage drop power dip restarting weak supply usb detector",
+ "image": "pictures/watchdog-hardware.svg",
+ "links": [
+  "watchdog",
+  "flyback-diode",
+  "current-sensor"
+ ],
+ "url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/fatal-errors.html",
+ "colour": "#56c7c0"
+}

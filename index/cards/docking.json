@@ -1,0 +1,28 @@
+{
+ "id": "docking",
+ "topic": "science-computing",
+ "name": "Molecular docking",
+ "when": "either",
+ "say": "Will this small molecule fit that protein?",
+ "what": "Tries many poses of a small molecule in a protein’s pocket and scores each one. It helps rank ideas, but a good score doesn’t show that it binds, works or is safe.",
+ "tell": "Prepare both structures with care, set the search box on purpose, repeat with several seeds, and first check that the method recovers a known pose. Treat scores as rough ranking only. Experts and lab tests must confirm anything.",
+ "words": "ligand binding pocket drug discovery pose score virtual screening fit",
+ "image": "pictures/docking.svg",
+ "url": "https://en.wikipedia.org/wiki/Docking_(molecular)",
+ "links": [
+  "protein-structure",
+  "smiles",
+  "rdkit"
+ ],
+ "ready": [
+  {
+   "name": "AutoDock Vina",
+   "by": "Forli lab, Scripps",
+   "url": "https://autodock-vina.readthedocs.io/en/latest/",
+   "code": "https://github.com/forlilab/AutoDock-Vina",
+   "licence": "Apache-2.0",
+   "note": "Command line and Python."
+  }
+ ],
+ "colour": "#a793f5"
+}

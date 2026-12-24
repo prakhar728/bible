@@ -1,0 +1,39 @@
+{
+ "id": "spark",
+ "topic": "event-streaming",
+ "name": "Apache Spark",
+ "when": "later",
+ "say": "Crunch far more data than one laptop holds",
+ "what": "An engine that splits big data jobs across many machines, for batches and for streams. For data that fits on one computer it is usually more trouble than it is worth.",
+ "tell": "Try a single-machine tool first. In Spark, use DataFrames or SQL, read columnar files such as Parquet, avoid pulling everything back to the driver, and for live data use Structured Streaming with a checkpoint location.",
+ "words": "big data cluster pyspark distributed processing databricks batch structured streaming",
+ "image": "pictures/spark.svg",
+ "url": "https://spark.apache.org/docs/latest/streaming/index.html",
+ "pick": "Huge batch jobs, with streaming in the same code if needed.",
+ "ready": [
+  {
+   "name": "Apache Spark",
+   "by": "Apache",
+   "url": "https://spark.apache.org/",
+   "code": "https://github.com/apache/spark",
+   "licence": "Apache-2.0",
+   "note": "Python, SQL, Scala and Java."
+  }
+ ],
+ "links": [
+  "batch-processing",
+  "parquet",
+  "data-warehouse"
+ ],
+ "next": [
+  {
+   "ask": "Which file format does it read?",
+   "of": [
+    "parquet",
+    "avro"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

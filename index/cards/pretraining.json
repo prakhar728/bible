@@ -1,0 +1,45 @@
+{
+ "id": "pretraining",
+ "topic": "ai-training",
+ "name": "Pretraining",
+ "when": "later",
+ "say": "Build a language model from nothing",
+ "what": "The first, huge training stage: a model starts blank and learns by predicting text from a very large pile of it. It costs far more than tuning, so most projects start from a model someone else pretrained.",
+ "tell": "Unless the goal is to learn or your language or field has no usable model, do not pretrain: tune an open model. To learn how it works, pretrain a tiny one first and budget data, compute and evaluation before scaling.",
+ "words": "from scratch foundation train own llm corpus",
+ "image": "pictures/pretraining.svg",
+ "url": "https://huggingface.co/learn/llm-course/chapter1/4",
+ "ready": [
+  {
+   "name": "nanochat",
+   "by": "Andrej Karpathy",
+   "url": "https://github.com/karpathy/nanochat",
+   "code": "https://github.com/karpathy/nanochat",
+   "licence": "MIT",
+   "note": "Small model, whole pipeline, readable."
+  }
+ ],
+ "links": [
+  "transfer-learning",
+  "open-weight-model",
+  "tokenizer"
+ ],
+ "next": [
+  {
+   "ask": "Which framework?",
+   "of": [
+    "pytorch",
+    "jax"
+   ]
+  },
+  {
+   "ask": "How will you make it fit?",
+   "of": [
+    "distributed-training",
+    "mixed-precision",
+    "gradient-accumulation"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

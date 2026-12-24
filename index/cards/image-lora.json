@@ -1,0 +1,45 @@
+{
+ "id": "image-lora",
+ "topic": "ai-training",
+ "name": "Image model LoRA",
+ "when": "either",
+ "say": "Make the picture AI draw in our look",
+ "what": "A small add-on trained on a set of pictures, so an image model can draw that style, character or product. Only train on images and faces you have the right to use.",
+ "tell": "Gather a varied set of clear images of the one thing, caption each, and train a LoRA on a chosen base model. Test with prompts unlike the training set and save checkpoints to pick the best. Check the base model’s licence.",
+ "words": "stable diffusion style training custom character art pictures",
+ "image": "pictures/image-lora.svg",
+ "url": "https://huggingface.co/docs/diffusers/training/lora",
+ "ready": [
+  {
+   "name": "AI Toolkit",
+   "by": "Ostris",
+   "url": "https://github.com/ostris/ai-toolkit",
+   "code": "https://github.com/ostris/ai-toolkit",
+   "licence": "MIT",
+   "note": "UI or command line. Check model licences."
+  },
+  {
+   "name": "sd-scripts",
+   "by": "kohya-ss",
+   "url": "https://github.com/kohya-ss/sd-scripts",
+   "code": "https://github.com/kohya-ss/sd-scripts",
+   "licence": "Apache-2.0",
+   "note": "Command-line scripts for image LoRAs."
+  },
+  {
+   "name": "Diffusers",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/docs/diffusers/training/lora",
+   "code": "https://github.com/huggingface/diffusers",
+   "licence": "Apache-2.0",
+   "note": "Python training scripts, to adapt."
+  }
+ ],
+ "links": [
+  "dreambooth",
+  "diffusers",
+  "comfyui"
+ ],
+ "pick": "Pick this for a look or character you can swap on and off.",
+ "colour": "#f5a25d"
+}

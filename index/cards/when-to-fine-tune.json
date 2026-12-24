@@ -1,0 +1,52 @@
+{
+ "id": "when-to-fine-tune",
+ "topic": "ai-training",
+ "name": "Fine-tune or prompt",
+ "when": "now",
+ "say": "Do I need to train it, or just ask better?",
+ "what": "Choosing whether to teach a model with your own examples or only improve what you send it. Better instructions, examples and document lookup are cheaper and easier to change, so try them first.",
+ "tell": "Before any training, write a test set of real inputs with good answers. Try a clearer prompt, a few examples and document lookup, and score each. Train only if a repeatable gap in behaviour, format or tone remains, then score the trained model on the same set. Do not train in facts that change often.",
+ "words": "should i train my own model finetune vs retrieval vs prompting worth it custom ai teach",
+ "image": "pictures/when-to-fine-tune.svg",
+ "url": "https://developers.openai.com/api/docs/guides/optimizing-llm-accuracy",
+ "links": [
+  "fine-tuning",
+  "evals",
+  "rag"
+ ],
+ "next": [
+  {
+   "ask": "What should you try first?",
+   "of": [
+    "system-prompt",
+    "few-shot",
+    "rag"
+   ]
+  },
+  {
+   "ask": "If you train, where?",
+   "of": [
+    "hosted-fine-tuning",
+    "unsloth",
+    "axolotl",
+    "hugging-face-trl"
+   ]
+  },
+  {
+   "ask": "What should training teach?",
+   "of": [
+    "instruction-tuning",
+    "direct-preference-optimisation",
+    "grpo"
+   ]
+  },
+  {
+   "ask": "Where do the examples come from?",
+   "of": [
+    "training-data",
+    "synthetic-training-data"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

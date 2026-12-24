@@ -1,0 +1,39 @@
+{
+ "id": "micropython",
+ "topic": "microcontrollers",
+ "name": "MicroPython",
+ "when": "either",
+ "say": "Can I write Python on the little board?",
+ "what": "A slimmed-down Python 3 that runs on microcontrollers. Change a line and run it straight away, with no compile step. Slower and hungrier for memory than C, and not every Python library works.",
+ "tell": "Flash the MicroPython build for the exact board, put startup code in main.py, and use the machine module for pins, timers and buses. Check memory use early and avoid creating objects inside interrupt handlers.",
+ "words": "microcontroller scripts repl scripting beginner main.py machine",
+ "image": "pictures/micropython.svg",
+ "pick": "Pick this to use Python and try things live.",
+ "ready": [
+  {
+   "name": "MicroPython",
+   "by": "Damien George and others",
+   "url": "https://micropython.org",
+   "code": "https://github.com/micropython/micropython",
+   "licence": "MIT",
+   "note": "Builds for many boards."
+  }
+ ],
+ "links": [
+  "circuitpython",
+  "raspberry-pi-pico",
+  "esp32"
+ ],
+ "url": "https://micropython.org/",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "wokwi",
+    "hardware-in-the-loop"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

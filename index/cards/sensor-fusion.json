@@ -1,0 +1,33 @@
+{
+ "id": "sensor-fusion",
+ "topic": "robotics",
+ "name": "Sensor fusion",
+ "when": "either",
+ "say": "Combine sensors so the guess is better",
+ "what": "Merging readings from several sensors, such as wheels, motion sensor and GPS, into one estimate with less uncertainty than any alone. Bad timing or a wrong mounting angle can make it worse.",
+ "tell": "Time-stamp everything, give each sensor its own frame and a realistic uncertainty, and drop readings that disagree wildly. Fuse with a Kalman-family filter (ROS: robot_localization). Log raw data so you can replay and tune.",
+ "words": "combine imu gps wheel encoders estimate fusion robot_localization",
+ "image": "pictures/sensor-fusion.svg",
+ "try": {
+  "off": "pictures/sensor-fusion-off.svg",
+  "on": "pictures/sensor-fusion-on.svg",
+  "see": "Two rough guesses wander. Combined, they pin one tighter spot."
+ },
+ "url": "https://en.wikipedia.org/wiki/Sensor_fusion",
+ "ready": [
+  {
+   "name": "robot_localization",
+   "by": "Charles River Analytics, T. Moore",
+   "url": "https://github.com/cra-ros-pkg/robot_localization",
+   "code": "https://github.com/cra-ros-pkg/robot_localization",
+   "licence": "BSD-3-Clause",
+   "note": "ROS 2 state estimation nodes."
+  }
+ ],
+ "links": [
+  "kalman-filter",
+  "imu",
+  "odometry"
+ ],
+ "colour": "#74a9f7"
+}

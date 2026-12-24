@@ -1,0 +1,38 @@
+{
+ "id": "maplibre",
+ "topic": "geospatial",
+ "name": "MapLibre",
+ "when": "either",
+ "say": "A smooth map I can restyle and tilt",
+ "what": "An open-source library that draws vector map tiles in the browser using the graphics chip, with tilt, rotation and a globe view. It brings no map data: you supply a tile source and style.",
+ "tell": "Use MapLibre GL JS with a style file that points to your tile source. Import its CSS, give the container a height, keep the attribution control and test on a weak phone. Coordinates are longitude then latitude. Use 5.24.1 or newer (on 6.x, 6.4.1 or newer): older releases have a serious script-injection hole.",
+ "words": "maplibre gl js mapbox alternative webgl vector map library 3d tilt native mobile",
+ "image": "pictures/maplibre.svg",
+ "url": "https://maplibre.org/maplibre-gl-js/docs/",
+ "pick": "Pick this for styled vector maps with smooth zoom.",
+ "ready": [
+  {
+   "name": "MapLibre GL JS",
+   "by": "MapLibre",
+   "url": "https://maplibre.org/maplibre-gl-js/docs/",
+   "code": "https://github.com/maplibre/maplibre-gl-js",
+   "licence": "BSD-3-Clause",
+   "note": "For browsers. No API key of its own."
+  }
+ ],
+ "links": [
+  "vector-tiles",
+  "deck-gl",
+  "map-attribution"
+ ],
+ "next": [
+  {
+   "ask": "Where do the tiles come from?",
+   "of": [
+    "pmtiles",
+    "tile-server"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "rabbitmq",
+ "topic": "event-streaming",
+ "name": "RabbitMQ",
+ "when": "either",
+ "say": "Hand out jobs to workers, with smart routing",
+ "what": "A broker that routes each message into the right queues and pushes it to workers. A message is removed once a worker confirms it. It is not built to keep a long history.",
+ "tell": "Use durable quorum queues for work that must not be lost, confirm publishes, and acknowledge only after the job succeeds. Send repeated failures to a dead-letter exchange. Use a supported release, and do not build delays on the old delayed-exchange plugin.",
+ "words": "amqp broker exchange rabbit worker jobs confirms",
+ "image": "pictures/rabbitmq.svg",
+ "url": "https://www.rabbitmq.com/docs/queues",
+ "pick": "A proven job broker when messages need routing to different queues.",
+ "ready": [
+  {
+   "name": "pika",
+   "by": "Pika team",
+   "url": "https://github.com/pika/pika",
+   "code": "https://github.com/pika/pika",
+   "licence": "BSD-3-Clause",
+   "note": "Python client."
+  },
+  {
+   "name": "amqplib",
+   "by": "amqp-node team",
+   "url": "https://github.com/amqp-node/amqplib",
+   "code": "https://github.com/amqp-node/amqplib",
+   "licence": "MIT",
+   "note": "Node.js client."
+  }
+ ],
+ "links": [
+  "message-broker",
+  "dead-letter-queue",
+  "priority-queue-jobs"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "poison-message",
+    "message-ordering"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

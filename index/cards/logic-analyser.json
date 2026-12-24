@@ -1,0 +1,33 @@
+{
+ "id": "logic-analyser",
+ "topic": "microcontrollers",
+ "name": "Logic analyser",
+ "when": "later",
+ "say": "Show me what is really on the wires",
+ "what": "A tool that records the on and off signals on several wires and shows them as a timeline, often decoding I2C, SPI or UART. It shows timing, not the exact voltage or noise: that needs an oscilloscope.",
+ "tell": "Join grounds, clip onto the signal lines within the analyser's voltage limit, sample several times faster than the signal, trigger on the start of a transfer and use the protocol decoder to compare with the datasheet.",
+ "words": "debug timing diagram sigrok pulseview probe protocol decode oscilloscope",
+ "image": "pictures/logic-analyser.svg",
+ "try": {
+  "off": "pictures/logic-analyser-off.svg",
+  "on": "pictures/logic-analyser-on.svg",
+  "see": "A sensor stays silent. Off, you only guess. On, you see the missing reply."
+ },
+ "ready": [
+  {
+   "name": "PulseView",
+   "by": "sigrok project",
+   "url": "https://sigrok.org/wiki/PulseView",
+   "code": "https://github.com/sigrokproject/pulseview",
+   "licence": "GPL-3.0",
+   "note": "Free viewer for many analysers. GPL."
+  }
+ ],
+ "links": [
+  "uart",
+  "spi",
+  "i2c"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Logic_analyzer",
+ "colour": "#56c7c0"
+}

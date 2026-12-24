@@ -1,0 +1,23 @@
+{
+ "id": "chat-template",
+ "topic": "ai-training",
+ "name": "Chat template",
+ "when": "now",
+ "say": "It talks nonsense after I trained it",
+ "what": "The exact markers that show a model where each message starts, ends and who said it. Train with one layout and run with another, and answers can turn rambling or wrong.",
+ "tell": "Format training and serving data with the same template. Transformers: tokenizer.apply_chat_template, with add_generation_prompt=True when asking for a reply. Do not add the special tokens twice. Print one full example and read it.",
+ "words": "prompt format special tokens roles eos never stops gibberish chatml",
+ "image": "pictures/chat-template.svg",
+ "try": {
+  "off": "pictures/chat-template-off.svg",
+  "on": "pictures/chat-template-on.svg",
+  "see": "Same two messages. On, each has a start, an end and a speaker."
+ },
+ "url": "https://huggingface.co/docs/transformers/chat_templating",
+ "links": [
+  "tokenizer",
+  "instruction-tuning",
+  "stop-sequence"
+ ],
+ "colour": "#f5a25d"
+}

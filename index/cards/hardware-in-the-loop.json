@@ -1,0 +1,29 @@
+{
+ "id": "hardware-in-the-loop",
+ "topic": "microcontrollers",
+ "name": "Hardware-in-the-loop test",
+ "when": "later",
+ "say": "Test the real board automatically",
+ "what": "The real device runs while a computer fakes its surroundings, pressing its inputs and checking its outputs, so every change is tested the same way. The rig takes work to build and keep alive.",
+ "tell": "Put a board on the test machine, flash each build automatically, drive inputs and read serial and pins from a script, and reset power between runs. Keep fast logic tests on the computer and run these on a schedule or per merge.",
+ "words": "hil test rig automated firmware testing real device bench ci flash",
+ "image": "pictures/hardware-in-the-loop.svg",
+ "pick": "The honest test for real chips. Costs a rig to maintain.",
+ "ready": [
+  {
+   "name": "labgrid",
+   "by": "labgrid project",
+   "url": "https://labgrid.readthedocs.io",
+   "code": "https://github.com/labgrid-project/labgrid",
+   "licence": "LGPL-2.1",
+   "note": "Python. Controls boards in a lab. LGPL."
+  }
+ ],
+ "links": [
+  "wokwi",
+  "unit-test",
+  "continuous-integration"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Hardware-in-the-loop_simulation",
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "woocommerce",
+ "topic": "online-shop",
+ "name": "WooCommerce",
+ "when": "either",
+ "say": "Add a shop to my WordPress site",
+ "what": "A free plugin that turns a WordPress site into a shop. You own the data and can change almost anything, but hosting, updates, security and backups are your job.",
+ "tell": "Add WooCommerce to WordPress on hosting that someone maintains. Use its cart and checkout blocks and as few extra plugins as you can. Update on a test copy first and back up the database. It is GPL-2.0, and some extensions cost money.",
+ "words": "woo woocommerce wp self hosted store web shop",
+ "image": "pictures/woocommerce.svg",
+ "url": "https://developer.woocommerce.com/docs/",
+ "pick": "Pick this if your site already runs on WordPress.",
+ "links": [
+  "wordpress",
+  "shop-platform",
+  "shopify"
+ ],
+ "ready": [
+  {
+   "name": "WooCommerce",
+   "by": "Automattic",
+   "url": "https://woocommerce.com",
+   "code": "https://github.com/woocommerce/woocommerce",
+   "licence": "GPL-2.0",
+   "note": "A shop inside WordPress. GPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Who takes the card money?",
+   "of": [
+    "stripe",
+    "paypal",
+    "mollie"
+   ]
+  },
+  {
+   "ask": "Who packs and sends the orders?",
+   "of": [
+    "third-party-fulfilment",
+    "dropshipping",
+    "print-on-demand"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

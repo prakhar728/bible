@@ -1,0 +1,31 @@
+{
+ "id": "depth-estimation",
+ "topic": "computer-vision",
+ "name": "Depth estimation",
+ "when": "either",
+ "say": "How far away is everything in this photo?",
+ "what": "Guesses a distance for every pixel, even from a single photo. From one camera it usually tells nearer from farther, not metres, and glass and mirrors fool it.",
+ "tell": "Decide whether you need order (what is in front) or real distance. For real distance use a depth sensor, two cameras or a model trained for metric depth, and check it against a tape measure. Depth Anything V2: only the Small model is Apache-2.0.",
+ "words": "distance map monocular closer farther 3d from one photo portrait blur",
+ "image": "pictures/depth-estimation.svg",
+ "url": "https://huggingface.co/docs/transformers/tasks/monocular_depth_estimation",
+ "aka": [
+  "Monocular depth estimation"
+ ],
+ "links": [
+  "depth-of-field",
+  "camera-calibration",
+  "lidar"
+ ],
+ "ready": [
+  {
+   "name": "Depth Anything V2",
+   "by": "Depth Anything",
+   "url": "https://github.com/DepthAnything/Depth-Anything-V2",
+   "code": "https://github.com/DepthAnything/Depth-Anything-V2",
+   "licence": "Apache-2.0",
+   "note": "Small model only; larger are non-commercial."
+  }
+ ],
+ "colour": "#74a9f7"
+}

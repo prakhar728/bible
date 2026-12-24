@@ -1,0 +1,39 @@
+{
+ "id": "zephyr",
+ "topic": "microcontrollers",
+ "name": "Zephyr",
+ "when": "either",
+ "say": "One system for many chips and radios",
+ "what": "An open-source real-time operating system with drivers, Bluetooth and networking for a very wide range of boards. Powerful for products, but its device descriptions and build settings take time to learn.",
+ "tell": "Check your board is supported, start from a sample, describe hardware in devicetree overlays and switch features in Kconfig (prj.conf). Build with west, pin the Zephyr version, and run tests with Twister, including on the native simulator.",
+ "words": "rtos real time operating system devicetree west kconfig linux foundation firmware",
+ "image": "pictures/zephyr.svg",
+ "pick": "Pick this for products that may move between chips.",
+ "ready": [
+  {
+   "name": "Zephyr",
+   "by": "Zephyr Project",
+   "url": "https://zephyrproject.org",
+   "code": "https://github.com/zephyrproject-rtos/zephyr",
+   "licence": "Apache-2.0",
+   "note": "1,000+ boards."
+  }
+ ],
+ "links": [
+  "freertos",
+  "nrf52",
+  "stm32"
+ ],
+ "url": "https://docs.zephyrproject.org/latest/introduction/index.html",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "unit-test",
+    "hardware-in-the-loop"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

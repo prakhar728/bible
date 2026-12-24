@@ -1,0 +1,56 @@
+{
+ "id": "full-fine-tuning",
+ "topic": "ai-training",
+ "name": "Full fine-tuning",
+ "when": "either",
+ "say": "Change the whole model, not just an add-on",
+ "what": "Every weight in the model is updated with your examples. It can shift behaviour further than an add-on, but needs much more memory, leaves a full-size copy to store, and can wear away old skills.",
+ "tell": "Only do full fine-tuning after a LoRA run has been measured and found short. Use a much smaller learning rate than for LoRA, keep the original weights, and score old skills as well as the new task.",
+ "words": "train all weights whole model finetune every parameter expensive full ft",
+ "image": "pictures/full-fine-tuning.svg",
+ "url": "https://docs.together.ai/docs/fine-tuning/lora-vs-full",
+ "ready": [
+  {
+   "name": "LlamaFactory",
+   "by": "hiyouga",
+   "url": "https://llamafactory.readthedocs.io/en/latest/",
+   "code": "https://github.com/hiyouga/LlamaFactory",
+   "licence": "Apache-2.0",
+   "note": "Web UI or command line, many models."
+  }
+ ],
+ "links": [
+  "lora",
+  "model-registry",
+  "gpu-memory-need"
+ ],
+ "pick": "When adapters were tried and the behaviour still will not shift.",
+ "next": [
+  {
+   "ask": "Which tool will train it?",
+   "of": [
+    "axolotl",
+    "hugging-face-trl",
+    "unsloth"
+   ]
+  },
+  {
+   "ask": "It will not fit. What helps?",
+   "of": [
+    "gradient-checkpointing",
+    "mixed-precision",
+    "distributed-training"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "catastrophic-forgetting",
+    "overfitting"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

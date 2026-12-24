@@ -1,0 +1,22 @@
+{
+ "id": "adjusted-price",
+ "topic": "quant-trading",
+ "name": "Adjusted price",
+ "when": "now",
+ "say": "Why did the price halve overnight?",
+ "what": "Past prices rewritten to take out share splits and dividends, so a split does not look like a crash. The catch: the old adjusted numbers change after each new event, and are not the prices people really paid.",
+ "tell": "For testing on shares, use prices adjusted for splits and dividends, keep the raw prices too, and record when the data was downloaded. Size orders and check fills against raw prices.",
+ "words": "adjusted close stock split dividend corporate action chart cliff",
+ "image": "pictures/adjusted-price.svg",
+ "url": "https://help.yahoo.com/kb/SLN28256.html",
+ "links": [
+  "market-data-feed",
+  "look-ahead-bias"
+ ],
+ "try": {
+  "off": "pictures/adjusted-price-off.svg",
+  "on": "pictures/adjusted-price.svg",
+  "see": "A 2-for-1 split. Off, it looks like a crash. On, the line carries on."
+ },
+ "colour": "#78cc8f"
+}

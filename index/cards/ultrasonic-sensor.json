@@ -1,0 +1,19 @@
+{
+ "id": "ultrasonic-sensor",
+ "topic": "microcontrollers",
+ "name": "Distance sensor",
+ "when": "either",
+ "say": "How far away is the wall?",
+ "what": "An ultrasonic sensor chirps above human hearing and times the echo. Cheap and handy for robots and tank levels, but soft or slanted surfaces can swallow or bounce the sound away.",
+ "tell": "HC-SR04: send a short trigger pulse and time the echo; it is rated about 2 to 400 cm, best in the middle. Its echo pin is 5 V, so divide it down for 3.3 V boards. Take the median of several readings and set a timeout.",
+ "words": "ultrasonic sonar hc-sr04 range finder proximity robot obstacle tank level",
+ "image": "pictures/ultrasonic-sensor.svg",
+ "pick": "Cheap distance to hard, flat things. Lasers suit small targets.",
+ "links": [
+  "voltage-divider",
+  "level-shifter",
+  "lidar"
+ ],
+ "url": "https://learn.adafruit.com/ultrasonic-sonar-distance-sensors/overview",
+ "colour": "#56c7c0"
+}

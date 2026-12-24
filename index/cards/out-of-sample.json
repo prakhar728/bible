@@ -1,0 +1,29 @@
+{
+ "id": "out-of-sample",
+ "topic": "quant-trading",
+ "name": "Out-of-sample test",
+ "when": "now",
+ "say": "Keep some history hidden until the end",
+ "what": "Set part of the data aside, build the rule without it, then run it there once. It is the simplest check against fooling yourself. Once you peek and adjust, that data is no longer unseen.",
+ "tell": "Hold back the most recent stretch of history before any work starts. Run the finished rule on it once. If you change the rule afterwards, say so: you now need new data or forward practice with pretend money.",
+ "words": "holdout unseen data train test split in sample validation",
+ "image": "pictures/out-of-sample.svg",
+ "url": "https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets",
+ "pick": "Start here: one locked stretch of data, opened once.",
+ "links": [
+  "walk-forward",
+  "overfitting-strategy",
+  "paper-trading"
+ ],
+ "next": [
+  {
+   "ask": "What will you measure?",
+   "of": [
+    "max-drawdown",
+    "sharpe-ratio",
+    "benchmark-strategy"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

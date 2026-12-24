@@ -1,0 +1,45 @@
+{
+ "id": "differential-drive",
+ "topic": "robotics",
+ "name": "Differential drive",
+ "when": "either",
+ "say": "Steer by spinning the two wheels differently",
+ "what": "Two powered wheels side by side, plus a free caster. Equal speeds go straight, unequal speeds curve, opposite speeds turn on the spot. It cannot slide sideways.",
+ "tell": "Convert the wanted forward and turning speed to left = v − ω·width/2 and right = v + ω·width/2, then control each wheel’s speed with encoder feedback. Measure wheel radius and width between wheels carefully.",
+ "words": "two wheel tank steering skid turn in place caster",
+ "image": "pictures/differential-drive.svg",
+ "url": "https://en.wikipedia.org/wiki/Differential_wheeled_robot",
+ "pick": "The simple default: two motors, turns on the spot.",
+ "links": [
+  "ros-2",
+  "mecanum-wheel",
+  "line-follower"
+ ],
+ "next": [
+  {
+   "ask": "How does it know where it is?",
+   "of": [
+    "odometry",
+    "slam",
+    "sensor-fusion"
+   ]
+  },
+  {
+   "ask": "How will it get somewhere?",
+   "of": [
+    "nav2",
+    "path-planning"
+   ]
+  },
+  {
+   "ask": "Where will you practise first?",
+   "of": [
+    "gazebo",
+    "webots",
+    "isaac-sim"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

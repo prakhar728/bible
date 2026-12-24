@@ -1,0 +1,19 @@
+{
+ "id": "feature-matching",
+ "topic": "computer-vision",
+ "name": "Feature matching",
+ "when": "either",
+ "say": "Is this the same poster, from another angle?",
+ "what": "Finds distinctive corners in two pictures and pairs them up, so it can locate a known flat thing, or stitch photos. Plain or repetitive surfaces give it little to grip.",
+ "tell": "Detect keypoints in both pictures (ORB is a free, fast start), match them, keep only clearly best matches, then fit a transform with RANSAC and count the inliers before trusting it.",
+ "words": "keypoints orb sift corners match two photos stitching panorama homography",
+ "image": "pictures/feature-matching.svg",
+ "url": "https://en.wikipedia.org/wiki/Feature_(computer_vision)",
+ "links": [
+  "visual-search",
+  "camera-calibration",
+  "image-tracking"
+ ],
+ "pick": "Pick this to find one exact flat object again.",
+ "colour": "#74a9f7"
+}

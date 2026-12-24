@@ -1,0 +1,24 @@
+{
+ "id": "steering-behaviour",
+ "topic": "game-systems",
+ "name": "Steering behaviour",
+ "when": "either",
+ "say": "Make it turn smoothly as it chases",
+ "what": "Small rules such as seek, flee, arrive and wander push a moving thing each frame, so it curves and slows like it has weight. They don't find a way through a maze by themselves.",
+ "tell": "Move characters with velocity and a limited steering force: each frame, aim for a desired velocity and turn towards it a little. Combine seek, arrive and obstacle avoidance, and leave route finding to pathfinding.",
+ "words": "seek flee arrive wander chase smooth enemy movement reynolds",
+ "image": "pictures/steering-behaviour.svg",
+ "try": {
+  "off": "pictures/steering-behaviour-off.svg",
+  "on": "pictures/steering-behaviour-on.svg",
+  "see": "Off, it snaps straight at the target. On, it swings round in a curve."
+ },
+ "url": "https://natureofcode.com/autonomous-agents/",
+ "links": [
+  "flocking",
+  "pathfinding",
+  "navmesh"
+ ],
+ "pick": "Pick this for open space and smooth, living movement.",
+ "colour": "#f98b74"
+}

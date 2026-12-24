@@ -1,0 +1,24 @@
+{
+ "id": "edge-detection",
+ "topic": "computer-vision",
+ "name": "Edge detection",
+ "when": "either",
+ "say": "Just give me the outlines",
+ "what": "Marks the places where brightness changes sharply, leaving a line drawing. It does not know which lines belong to what, and noise or texture adds clutter.",
+ "tell": "Turn the picture grey, blur it a little, then run a Canny detector. Tune its two thresholds on your own pictures, ideally with sliders, rather than copying numbers.",
+ "words": "canny sobel outlines line drawing contours borders find shapes",
+ "image": "pictures/edge-detection.svg",
+ "url": "https://en.wikipedia.org/wiki/Canny_edge_detector",
+ "try": {
+  "off": "pictures/edge-detection-off.svg",
+  "on": "pictures/edge-detection-on.svg",
+  "see": "The same mug, as a photo and as its edges."
+ },
+ "links": [
+  "colour-thresholding",
+  "document-scanner",
+  "opencv"
+ ],
+ "pick": "Pick this to find borders and shapes with no training.",
+ "colour": "#74a9f7"
+}

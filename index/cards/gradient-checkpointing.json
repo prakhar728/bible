@@ -1,0 +1,26 @@
+{
+ "id": "gradient-checkpointing",
+ "topic": "ai-training",
+ "name": "Gradient checkpointing",
+ "aka": [
+  "Activation checkpointing"
+ ],
+ "when": "later",
+ "say": "I’m running out of memory while training",
+ "what": "Keeps only some of the in-between results while training and works the rest out again when needed. Saves a lot of memory, at the price of slower steps.",
+ "tell": "Turn it on when training runs out of memory. Transformers: gradient_checkpointing=True in the training arguments. PyTorch: torch.utils.checkpoint with use_reentrant=False. Turn off the generation cache while training.",
+ "words": "activation recompute save vram oom memory trick",
+ "image": "pictures/gradient-checkpointing.svg",
+ "try": {
+  "off": "pictures/gradient-checkpointing-off.svg",
+  "on": "pictures/gradient-checkpointing-on.svg",
+  "see": "Off, every result is kept and memory overflows. On, only a few stay."
+ },
+ "url": "https://docs.pytorch.org/docs/2.16/utils/checkpoint.html",
+ "links": [
+  "mixed-precision",
+  "gradient-accumulation",
+  "gpu-memory-need"
+ ],
+ "colour": "#f5a25d"
+}

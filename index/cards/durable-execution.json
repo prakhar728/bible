@@ -1,0 +1,42 @@
+{
+ "id": "durable-execution",
+ "topic": "event-streaming",
+ "name": "Durable execution",
+ "when": "later",
+ "say": "Carry on from where it crashed",
+ "what": "A way of running code that records each finished step, so after a crash or restart it resumes from there instead of starting again. Your code must follow the engine’s rules.",
+ "tell": "Use it for long, multi-step work that must finish, such as sign-up or payment flows. Put each outside call in its own step, make steps safe to repeat, keep workflow code deterministic, and plan how to change it while runs are in progress.",
+ "words": "resume after crash workflow as code long running replay reliable steps restate dbos",
+ "image": "pictures/durable-execution.svg",
+ "url": "https://docs.temporal.io/temporal",
+ "ready": [
+  {
+   "name": "DBOS Transact",
+   "by": "DBOS",
+   "url": "https://github.com/dbos-inc/dbos-transact-py",
+   "code": "https://github.com/dbos-inc/dbos-transact-py",
+   "licence": "MIT",
+   "note": "Python library that saves steps in Postgres."
+  }
+ ],
+ "links": [
+  "saga",
+  "workflow-orchestrator",
+  "retry-with-backoff"
+ ],
+ "try": {
+  "off": "pictures/durable-execution-off.svg",
+  "on": "pictures/durable-execution-on.svg",
+  "see": "The power blips. Off, it starts over from step one. On, it carries on at step three."
+ },
+ "next": [
+  {
+   "ask": "Which tool runs it?",
+   "of": [
+    "temporal",
+    "inngest"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

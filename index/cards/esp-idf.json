@@ -1,0 +1,47 @@
+{
+ "id": "esp-idf",
+ "topic": "microcontrollers",
+ "name": "ESP-IDF",
+ "when": "either",
+ "say": "Use everything the ESP32 can really do",
+ "what": "Espressif's own framework for its chips, in C and C++, built on FreeRTOS. Full control of Wi-Fi, power, security and updates, with much more to learn than Arduino.",
+ "tell": "Start from an official example, set the target chip, configure with menuconfig and flash with idf.py. Pin the IDF version, check every error code, use the calibration APIs for analogue readings, and plan over-the-air updates and secure boot before shipping.",
+ "words": "espressif framework idf.py menuconfig official c c++ firmware professional",
+ "image": "pictures/esp-idf.svg",
+ "pick": "Pick this for ESP32 products. Arduino is easier for a first try.",
+ "ready": [
+  {
+   "name": "ESP-IDF",
+   "by": "Espressif",
+   "url": "https://github.com/espressif/esp-idf",
+   "code": "https://github.com/espressif/esp-idf",
+   "licence": "Apache-2.0",
+   "note": "Official kit for Espressif chips."
+  }
+ ],
+ "links": [
+  "esp32",
+  "freertos",
+  "ota-update"
+ ],
+ "url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/get-started/index.html",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "wokwi",
+    "hardware-in-the-loop"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Many jobs at once?",
+   "of": [
+    "freertos",
+    "interrupt"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

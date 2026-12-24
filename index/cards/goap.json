@@ -1,0 +1,28 @@
+{
+ "id": "goap",
+ "topic": "game-systems",
+ "name": "GOAP",
+ "when": "either",
+ "say": "Give them a goal and let them work it out",
+ "what": "A character has goals and a set of actions, each with what it needs and what it changes. The game searches for a chain of actions that reaches the goal. Clever, but costly and hard to debug.",
+ "tell": "Describe each action by what must be true first, what it makes true and a cost. Plan the cheapest chain to the current goal, and re-plan when a step fails. Keep the action list small and log every plan.",
+ "words": "goap planner npc ai goals actions plan steps smart enemy",
+ "image": "pictures/goap.svg",
+ "url": "https://goap.crashkonijn.com/readme/theory",
+ "ready": [
+  {
+   "name": "GOAP",
+   "by": "crashkonijn",
+   "url": "https://goap.crashkonijn.com/",
+   "code": "https://github.com/crashkonijn/GOAP",
+   "licence": "Apache-2.0",
+   "note": "For Unity. Planner with debugging tools."
+  }
+ ],
+ "links": [
+  "pathfinding",
+  "behaviour-tree"
+ ],
+ "pick": "Pick this so characters chain actions you never scripted.",
+ "colour": "#f98b74"
+}

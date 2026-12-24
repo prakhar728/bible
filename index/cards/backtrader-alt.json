@@ -1,0 +1,65 @@
+{
+ "id": "backtrader-alt",
+ "topic": "quant-trading",
+ "name": "Backtesting library",
+ "when": "either",
+ "say": "Something ready-made to test my rule with",
+ "what": "Code that does the replaying, order keeping and reporting for you. Check it is still maintained and what its licence allows: the once popular Backtrader has changed little in years.",
+ "tell": "Pick a maintained library that supports your market and order types. Before trusting it, run a tiny rule you can check by hand, and confirm how it handles fees, fill prices and the order of signal and trade.",
+ "words": "backtrader backtesting.py zipline lean framework tool",
+ "image": "pictures/backtrader-alt.svg",
+ "url": "https://kernc.github.io/backtesting.py/",
+ "pick": "Pick this for a first test without building your own replay.",
+ "links": [
+  "event-driven-backtest",
+  "nautilus-trader",
+  "freqtrade"
+ ],
+ "ready": [
+  {
+   "name": "Lean",
+   "by": "QuantConnect",
+   "url": "https://www.lean.io/",
+   "code": "https://github.com/QuantConnect/Lean",
+   "licence": "Apache-2.0",
+   "note": "Large engine; rules in Python or C#"
+  },
+  {
+   "name": "backtesting.py",
+   "by": "kernc",
+   "url": "https://kernc.github.io/backtesting.py/",
+   "code": "https://github.com/kernc/backtesting.py",
+   "licence": "AGPL-3.0",
+   "note": "Small Python library. AGPL."
+  },
+  {
+   "name": "Zipline Reloaded",
+   "by": "Stefan Jansen",
+   "url": "https://zipline.ml4trading.io",
+   "code": "https://github.com/stefan-jansen/zipline-reloaded",
+   "licence": "Apache-2.0",
+   "note": "Fixes only; new work is in another library"
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you check it honestly?",
+   "of": [
+    "out-of-sample",
+    "walk-forward",
+    "paper-trading"
+   ]
+  },
+  {
+   "ask": "What could fool you?",
+   "of": [
+    "look-ahead-bias",
+    "overfitting-strategy",
+    "survivorship-bias",
+    "transaction-costs"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

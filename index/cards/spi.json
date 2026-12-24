@@ -1,0 +1,19 @@
+{
+ "id": "spi",
+ "topic": "microcontrollers",
+ "name": "SPI",
+ "when": "later",
+ "say": "A fast wire link for screens and SD cards",
+ "what": "A way for a chip to swap data quickly with parts on the same board: a clock, one line each way, and a separate select wire for every part. Faster than I2C, but uses more pins and only works over short distances.",
+ "tell": "Connect clock, data out, data in and one chip-select pin per device, with a common ground and matching voltage. Set the clock speed and mode from each datasheet, keep wires short, and keep unused devices deselected.",
+ "words": "serial peripheral interface mosi miso sck cs select fast bus wires",
+ "image": "pictures/spi.svg",
+ "pick": "Pick this when speed matters: screens, memory cards, radios.",
+ "links": [
+  "i2c",
+  "uart",
+  "tft-touchscreen"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Serial_Peripheral_Interface",
+ "colour": "#56c7c0"
+}

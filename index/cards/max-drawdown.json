@@ -1,0 +1,29 @@
+{
+ "id": "max-drawdown",
+ "topic": "quant-trading",
+ "name": "Maximum drawdown",
+ "when": "now",
+ "say": "What was the worst fall from a high?",
+ "what": "The biggest drop from a peak to the low that followed, usually as a percentage. It shows the pain you would have sat through. The next one can be worse than any in your test.",
+ "tell": "Track the running peak of account value and report the largest percentage fall below it, and how long recovery took. Decide before going live how large a fall stops the bot.",
+ "words": "worst loss peak to trough dip biggest fall underwater",
+ "image": "pictures/max-drawdown.svg",
+ "url": "https://en.wikipedia.org/wiki/Drawdown_(economics)",
+ "pick": "Pick this to see the worst stretch in your test.",
+ "links": [
+  "sharpe-ratio",
+  "risk-limit",
+  "kill-switch-trading"
+ ],
+ "ready": [
+  {
+   "name": "QuantStats",
+   "by": "Ran Aroussi",
+   "url": "https://github.com/ranaroussi/quantstats",
+   "code": "https://github.com/ranaroussi/quantstats",
+   "licence": "Apache-2.0",
+   "note": "Python drawdown figures and charts"
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "partial-fill",
+ "topic": "quant-trading",
+ "name": "Partial fill",
+ "when": "now",
+ "say": "I asked for 10 and only got 6",
+ "what": "Only part of an order trades because there was not enough on the other side at your price. The rest may wait, or be cancelled. Code that assumes all or nothing ends up holding the wrong amount.",
+ "tell": "Always read the filled quantity, never assume the ordered one. Update holdings from each fill, decide what happens to the remainder, and test one order filled in several pieces and one cancelled halfway.",
+ "words": "partly filled remaining quantity incomplete order some shares",
+ "image": "pictures/partial-fill.svg",
+ "url": "https://en.wikipedia.org/wiki/Order_(exchange)",
+ "links": [
+  "order-state",
+  "limit",
+  "time-in-force"
+ ],
+ "colour": "#78cc8f"
+}

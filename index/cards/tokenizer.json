@@ -1,0 +1,36 @@
+{
+ "id": "tokenizer",
+ "topic": "ai-training",
+ "name": "Tokenizer",
+ "when": "now",
+ "say": "How does text get turned into numbers?",
+ "what": "The part that cuts text into pieces and gives each a number the model understands. A model only works with its own tokenizer, and some languages get cut into many more pieces.",
+ "tell": "Always load the tokenizer that ships with the model. When adding special tokens, resize the model’s embeddings. Count lengths in tokens, not words, and print a few decoded examples to check them.",
+ "words": "split text into pieces bpe sentencepiece subword vocabulary encode decode",
+ "image": "pictures/tokenizer.svg",
+ "url": "https://huggingface.co/docs/transformers/tokenizer_summary",
+ "ready": [
+  {
+   "name": "Tokenizers",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/docs/tokenizers",
+   "code": "https://github.com/huggingface/tokenizers",
+   "licence": "Apache-2.0",
+   "note": "Fast training and use; Python and Rust."
+  },
+  {
+   "name": "SentencePiece",
+   "by": "Google",
+   "url": "https://github.com/google/sentencepiece",
+   "code": "https://github.com/google/sentencepiece",
+   "licence": "Apache-2.0",
+   "note": "Works on raw text, many languages."
+  }
+ ],
+ "links": [
+  "llm-tokens",
+  "chat-template",
+  "transformers"
+ ],
+ "colour": "#f5a25d"
+}

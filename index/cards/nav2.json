@@ -1,0 +1,27 @@
+{
+ "id": "nav2",
+ "topic": "robotics",
+ "name": "Nav2",
+ "when": "later",
+ "say": "Drive to that spot and avoid things",
+ "what": "The ROS 2 navigation stack: give it a goal and it plans a route, follows it, avoids obstacles and recovers when stuck. It needs working odometry, frames and sensor data first, and it is not a safety system.",
+ "tell": "Get the frames (map, odom, base_link) and odometry right first. Set the robot’s real footprint and speed limits, choose planner and controller plugins that fit your drive type, and tune in simulation before driving near people.",
+ "words": "ros navigation autonomous goal waypoint planner controller costmap recovery",
+ "image": "pictures/nav2.svg",
+ "url": "https://docs.nav2.org/rolling/",
+ "links": [
+  "slam",
+  "path-planning",
+  "behaviour-tree-robot"
+ ],
+ "next": [
+  {
+   "ask": "How does the base drive?",
+   "of": [
+    "differential-drive",
+    "mecanum-wheel"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "object-tracking",
+ "topic": "computer-vision",
+ "name": "Object tracking",
+ "when": "either",
+ "say": "Follow that car and don’t lose it",
+ "what": "Gives each thing a number and keeps the same number as it moves from frame to frame. When things cross or hide, numbers can swap or restart, so counts drift.",
+ "tell": "Run a detector on each frame and pass its boxes to a tracker (ByteTrack is a good start). Keep a lost track for a short while before dropping it, and test on footage where things cross and hide.",
+ "words": "follow moving things track id across video frames bytetrack sort keep identity",
+ "image": "pictures/object-tracking.svg",
+ "url": "https://en.wikipedia.org/wiki/Video_tracking",
+ "try": {
+  "off": "pictures/object-tracking-off.svg",
+  "on": "pictures/object-tracking-on.svg",
+  "see": "Two cars pass behind a pole. Watch whether their numbers survive."
+ },
+ "links": [
+  "optical-flow",
+  "counting-people",
+  "non-max-suppression"
+ ],
+ "ready": [
+  {
+   "name": "Trackers",
+   "by": "Roboflow",
+   "url": "https://trackers.roboflow.com/latest/",
+   "code": "https://github.com/roboflow/trackers",
+   "licence": "Apache-2.0",
+   "note": "Python. ByteTrack and others, any detector."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What finds the things to follow?",
+   "of": [
+    "object-detection",
+    "rf-detr",
+    "yolo",
+    "open-vocabulary-detection",
+    "background-subtraction",
+    "colour-thresholding"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

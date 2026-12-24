@@ -1,0 +1,44 @@
+{
+ "id": "tiled-inference",
+ "topic": "computer-vision",
+ "name": "Tiled inference",
+ "when": "either",
+ "say": "It misses the tiny things far away",
+ "what": "Cuts a big picture into overlapping pieces, runs the detector on each, then joins the results. Small things show up better, at the price of several times the work.",
+ "tell": "Slice with some overlap so nothing is lost on a seam, run each slice and also the whole picture, then merge duplicate boxes. Use it only when small objects matter, and measure the speed cost.",
+ "words": "sahi slicing small far things tiles large image aerial drone crops",
+ "image": "pictures/tiled-inference.svg",
+ "url": "https://obss.github.io/sahi/",
+ "aka": [
+  "Sliced inference"
+ ],
+ "try": {
+  "off": "pictures/tiled-inference-off.svg",
+  "on": "pictures/tiled-inference-on.svg",
+  "see": "Far-off birds. Whole picture misses them; tiles find them."
+ },
+ "links": [
+  "non-max-suppression",
+  "supervision-roboflow",
+  "object-detection"
+ ],
+ "ready": [
+  {
+   "name": "SAHI",
+   "by": "OBSS",
+   "url": "https://obss.github.io/sahi/",
+   "code": "https://github.com/obss/sahi",
+   "licence": "MIT",
+   "note": "Python. Wraps many detectors."
+  },
+  {
+   "name": "Supervision",
+   "by": "Roboflow",
+   "url": "https://supervision.roboflow.com/latest/",
+   "code": "https://github.com/roboflow/supervision",
+   "licence": "MIT",
+   "note": "Python. Lines, zones, drawing, slicing."
+  }
+ ],
+ "colour": "#74a9f7"
+}

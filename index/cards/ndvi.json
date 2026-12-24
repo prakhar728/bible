@@ -1,0 +1,23 @@
+{
+ "id": "ndvi",
+ "topic": "geospatial",
+ "name": "NDVI",
+ "when": "either",
+ "say": "See which parts of the field are unhealthy",
+ "what": "A score made from red and near-infrared light that shows how much green, growing plant cover there is. It hints at trouble but not the cause, and clouds, water and bare soil distort the picture.",
+ "tell": "Compute (NIR - Red) / (NIR + Red) from surface reflectance (Sentinel-2: bands 8 and 4). Apply the product's scale and offset, mask clouds, and compare the same place over time. Roughly, 0.1 and below is bare or snow, 0.2 to 0.3 shrub or grass, 0.6 and up dense forest. Confirm on the ground.",
+ "words": "vegetation crop health greenness infrared drought farming remote sensing",
+ "image": "pictures/ndvi.svg",
+ "try": {
+  "off": "pictures/ndvi-off.svg",
+  "on": "pictures/ndvi-on.svg",
+  "see": "The same field. On, the colour score exposes a weak patch the eye misses."
+ },
+ "url": "https://en.wikipedia.org/wiki/Normalized_difference_vegetation_index",
+ "links": [
+  "sentinel-2",
+  "heatmap",
+  "colour-scale"
+ ],
+ "colour": "#78cc8f"
+}

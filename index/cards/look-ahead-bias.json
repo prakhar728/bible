@@ -1,0 +1,32 @@
+{
+ "id": "look-ahead-bias",
+ "topic": "quant-trading",
+ "name": "Look-ahead bias",
+ "when": "now",
+ "say": "My test is cheating by seeing the future",
+ "what": "A test that uses something not yet known at that moment, such as today’s closing price to buy this morning. Results look wonderful and cannot be repeated live. It is easy to add by accident.",
+ "tell": "At each step let the rule see only data that existed by then, and place orders no earlier than the next price after the signal. Check by cutting off later data: past decisions must not change. freqtrade: run lookahead-analysis.",
+ "words": "future leak peeking forward bias repaint too good to be true cheating",
+ "image": "pictures/look-ahead-bias.svg",
+ "url": "https://www.freqtrade.io/en/stable/lookahead-analysis/",
+ "links": [
+  "overfitting-strategy",
+  "survivorship-bias"
+ ],
+ "try": {
+  "off": "pictures/look-ahead-bias-off.svg",
+  "on": "pictures/look-ahead-bias.svg",
+  "see": "Off, the future is covered. On, the rule peeks and picks every low perfectly."
+ },
+ "next": [
+  {
+   "ask": "How do you catch it?",
+   "of": [
+    "event-driven-backtest",
+    "paper-trading"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "batch-size",
+ "topic": "ai-training",
+ "name": "Batch size",
+ "when": "now",
+ "say": "How many examples should it see at once?",
+ "what": "The number of examples the model looks at before it adjusts itself once. Bigger batches give steadier steps and use the hardware better, but need more memory.",
+ "tell": "Use the largest batch that fits without running out of memory, then recheck the learning rate. If the wanted batch does not fit, keep it small and add up several with gradient accumulation.",
+ "words": "mini batch per step examples at once out of memory hyperparameter",
+ "image": "pictures/batch-size.svg",
+ "url": "https://developers.google.com/machine-learning/crash-course/linear-regression/hyperparameters",
+ "links": [
+  "gradient-accumulation",
+  "learning-rate",
+  "epoch"
+ ],
+ "colour": "#f5a25d"
+}

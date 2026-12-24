@@ -1,0 +1,41 @@
+{
+ "id": "data-deduplication",
+ "topic": "ai-training",
+ "name": "Dataset deduplication",
+ "when": "either",
+ "say": "The same example is in there a hundred times",
+ "what": "Removing exact and near copies from training data, so the model does not memorise them or count them extra. Repeats shared with your test set also make scores look better than they are.",
+ "tell": "Remove exact copies with a hash of normalised text, then near copies with MinHash or embedding similarity. Read some matched pairs to set the threshold. Also remove anything that appears in the test set.",
+ "words": "almost duplicate minhash repeated rows copies corpus memorisation contamination",
+ "image": "pictures/data-deduplication.svg",
+ "try": {
+  "off": "pictures/data-deduplication-off.svg",
+  "on": "pictures/data-deduplication-on.svg",
+  "see": "Off, one repeated example swamps the pile. On, the copies fold into one."
+ },
+ "url": "https://arxiv.org/abs/2107.06499",
+ "ready": [
+  {
+   "name": "datasketch",
+   "by": "Eric Zhu",
+   "url": "https://ekzhu.com/datasketch/",
+   "code": "https://github.com/ekzhu/datasketch",
+   "licence": "MIT",
+   "note": "Python. MinHash for near copies."
+  },
+  {
+   "name": "DataTrove",
+   "by": "Hugging Face",
+   "url": "https://github.com/huggingface/datatrove",
+   "code": "https://github.com/huggingface/datatrove",
+   "licence": "Apache-2.0",
+   "note": "MinHash pipeline for huge text sets."
+  }
+ ],
+ "links": [
+  "data-cleaning-ml",
+  "train-test-split",
+  "data-leakage"
+ ],
+ "colour": "#f5a25d"
+}

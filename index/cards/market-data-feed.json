@@ -1,0 +1,35 @@
+{
+ "id": "market-data-feed",
+ "topic": "quant-trading",
+ "name": "Market data feed",
+ "when": "now",
+ "say": "Send me the prices as they change",
+ "what": "A stream or download of prices and trades from an exchange, broker or data seller. Live and historical data can differ, arrive late or have holes, and many feeds limit how you may use or share them.",
+ "tell": "Get prices from an official exchange, broker or data-vendor feed and read its terms first. Keep every message with its exchange time and the time you received it, detect gaps and reconnects, and stop making decisions when the data is stale.",
+ "words": "live prices stream quotes ticks real time ticker historical data api",
+ "image": "pictures/market-data-feed.svg",
+ "url": "https://en.wikipedia.org/wiki/Market_data",
+ "links": [
+  "ohlcv",
+  "adjusted-price",
+  "ws"
+ ],
+ "next": [
+  {
+   "ask": "How will you test a rule on it?",
+   "of": [
+    "event-driven-backtest",
+    "vectorised-backtest"
+   ]
+  },
+  {
+   "ask": "What can go wrong with the data?",
+   "of": [
+    "look-ahead-bias",
+    "survivorship-bias"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

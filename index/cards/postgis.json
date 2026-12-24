@@ -1,0 +1,56 @@
+{
+ "id": "postgis",
+ "topic": "geospatial",
+ "name": "PostGIS",
+ "when": "either",
+ "say": "Ask my database what is nearby",
+ "what": "An add-on that teaches PostgreSQL about places: store points and areas, then ask what is within reach, inside or overlapping. It is very capable, and you have to run PostgreSQL.",
+ "tell": "Enable the postgis extension. Store points longitude first, as geography for distances in metres, or as geometry in a suitable projected system for heavy analysis. Add a GiST index and search with ST_DWithin, not by comparing ST_Distance.",
+ "words": "postgres spatial st_dwithin geography geometry gist nearby query database extension radius",
+ "image": "pictures/postgis.svg",
+ "url": "https://postgis.net/",
+ "pick": "Pick this when an app stores and searches places.",
+ "ready": [
+  {
+   "name": "PostGIS",
+   "by": "PostGIS team",
+   "url": "https://postgis.net",
+   "code": "https://github.com/postgis/postgis",
+   "licence": "GPL-2.0",
+   "note": "GPL. Most hosted Postgres can enable it."
+  }
+ ],
+ "links": [
+  "postgresql",
+  "spatial-index",
+  "point-in-polygon"
+ ],
+ "next": [
+  {
+   "ask": "How do you load files in?",
+   "of": [
+    "gdal",
+    "geopandas",
+    "qgis"
+   ]
+  },
+  {
+   "ask": "How does the data reach the map?",
+   "of": [
+    "geojson",
+    "tile-server"
+   ]
+  },
+  {
+   "ask": "What can you ask it?",
+   "of": [
+    "spatial-join",
+    "geohash",
+    "h3-hexagons",
+    "line-simplification"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

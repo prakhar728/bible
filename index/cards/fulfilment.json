@@ -1,0 +1,38 @@
+{
+ "id": "fulfilment",
+ "topic": "online-shop",
+ "name": "Fulfilment",
+ "when": "now",
+ "say": "What happens after someone orders?",
+ "what": "Everything that gets an order to the buyer: take stock, pick, pack, label, send and handle returns. Do it yourself at first, or pay others to do some or all of it.",
+ "tell": "Give every order clear states (paid, picked, packed, sent, delivered, returned), print a packing list and label, reduce stock once, and send the tracking link when it ships. Decide early who does each step and what happens when an item is missing or damaged.",
+ "words": "order fulfillment pick pack ship warehouse dispatch shipping",
+ "image": "pictures/fulfilment.svg",
+ "url": "https://en.wikipedia.org/wiki/Order_fulfillment",
+ "links": [
+  "order-management",
+  "shipping-rates",
+  "return-authorisation"
+ ],
+ "pick": "Pick this if you sell goods that must be sent.",
+ "next": [
+  {
+   "ask": "Who packs and sends the orders?",
+   "of": [
+    "third-party-fulfilment",
+    "dropshipping",
+    "print-on-demand"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How does it reach the buyer?",
+   "of": [
+    "shipping-label",
+    "local-delivery",
+    "click-and-collect"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

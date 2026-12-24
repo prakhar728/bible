@@ -1,0 +1,47 @@
+{
+ "id": "nats",
+ "topic": "event-streaming",
+ "name": "NATS",
+ "when": "either",
+ "say": "Very light, fast messages between services",
+ "what": "A small message server. Plain NATS only reaches whoever is listening right now; its built-in JetStream saves messages so they survive restarts and can be replayed.",
+ "tell": "Decide per subject: plain NATS for messages that may be lost, JetStream for ones that may not. With JetStream, use a named consumer, acknowledge after the work is done, set how long the stream keeps data, and make handlers safe to run twice.",
+ "words": "jetstream lightweight subjects request reply edge cncf fast",
+ "image": "pictures/nats.svg",
+ "url": "https://docs.nats.io/concepts/jetstream",
+ "pick": "Small and simple to run, for service messages and edge devices.",
+ "ready": [
+  {
+   "name": "nats.go",
+   "by": "NATS authors",
+   "url": "https://github.com/nats-io/nats.go",
+   "code": "https://github.com/nats-io/nats.go",
+   "licence": "Apache-2.0",
+   "note": "Go client, with JetStream."
+  },
+  {
+   "name": "nats.py",
+   "by": "NATS authors",
+   "url": "https://github.com/nats-io/nats.py",
+   "code": "https://github.com/nats-io/nats.py",
+   "licence": "Apache-2.0",
+   "note": "Python client."
+  }
+ ],
+ "links": [
+  "pubsub",
+  "message-broker",
+  "at-least-once-delivery"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "consumer-lag",
+    "poison-message"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

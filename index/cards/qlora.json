@@ -1,0 +1,53 @@
+{
+ "id": "qlora",
+ "topic": "ai-training",
+ "name": "QLoRA",
+ "when": "either",
+ "say": "My graphics card is too small to train this",
+ "what": "LoRA on a base model that has been squeezed to 4 bits, so training needs far less video memory. Usually a little slower and slightly less accurate than plain LoRA.",
+ "tell": "Use QLoRA when LoRA runs out of memory: load the base model in 4-bit (bitsandbytes NF4) and train LoRA adapters on top. Test the result at the same precision you will serve it in, not only as trained.",
+ "words": "4-bit finetune low vram out of memory cuda oom single gpu nf4 bitsandbytes quantized adapter",
+ "image": "pictures/qlora.svg",
+ "try": {
+  "off": "pictures/qlora-off.svg",
+  "on": "pictures/qlora-on.svg",
+  "see": "Off, the model is too big for the card. On, it is packed to 4 bits and fits."
+ },
+ "url": "https://arxiv.org/abs/2305.14314",
+ "ready": [
+  {
+   "name": "PEFT",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/docs/peft/index",
+   "code": "https://github.com/huggingface/peft",
+   "licence": "Apache-2.0",
+   "note": "Python. LoRA and other adapters."
+  },
+  {
+   "name": "Unsloth",
+   "by": "Unsloth",
+   "url": "https://unsloth.ai/docs",
+   "code": "https://github.com/unslothai/unsloth",
+   "licence": "Apache-2.0",
+   "note": "Low memory use. Its web UI is AGPL."
+  }
+ ],
+ "links": [
+  "lora",
+  "quantisation",
+  "gpu-memory-need"
+ ],
+ "pick": "Pick this when plain LoRA will not fit on your card.",
+ "next": [
+  {
+   "ask": "Which tool will train it?",
+   "of": [
+    "unsloth",
+    "peft",
+    "axolotl",
+    "hugging-face-trl"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

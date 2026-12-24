@@ -1,0 +1,44 @@
+{
+ "id": "cloud-optimized-geotiff",
+ "topic": "geospatial",
+ "name": "Cloud Optimized GeoTIFF",
+ "when": "either",
+ "say": "Show a giant aerial image without loading it",
+ "what": "A normal GeoTIFF picture of the ground, arranged in small squares with smaller preview copies, so software can fetch only the part on screen from ordinary web storage.",
+ "tell": "Save large rasters as Cloud Optimized GeoTIFF (GDAL: the COG driver), with internal tiles and overviews. Host it where HTTP range requests work, allow them in CORS, and check the file with a COG validator.",
+ "words": "cog geotiff raster imagery range overviews tif big satellite file streaming",
+ "image": "pictures/cloud-optimized-geotiff.svg",
+ "try": {
+  "off": "pictures/cloud-optimized-geotiff-off.svg",
+  "on": "pictures/cloud-optimized-geotiff-on.svg",
+  "see": "The same view of a big image. On, only the squares in the box are sent."
+ },
+ "url": "https://cogeo.org/",
+ "aka": [
+  "COG"
+ ],
+ "ready": [
+  {
+   "name": "rio-cogeo",
+   "by": "Cloud Optimized GeoTIFF group",
+   "url": "https://cogeotiff.github.io/rio-cogeo/",
+   "code": "https://github.com/cogeotiff/rio-cogeo",
+   "licence": "BSD-3-Clause",
+   "note": "Makes and checks them from Python."
+  },
+  {
+   "name": "geotiff.js",
+   "by": "geotiff.js team",
+   "url": "https://geotiffjs.github.io/geotiff.js/",
+   "code": "https://github.com/geotiffjs/geotiff.js",
+   "licence": "MIT",
+   "note": "Reads them in JavaScript."
+  }
+ ],
+ "links": [
+  "sentinel-2",
+  "gdal",
+  "pmtiles"
+ ],
+ "colour": "#78cc8f"
+}

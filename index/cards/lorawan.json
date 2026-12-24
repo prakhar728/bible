@@ -1,0 +1,36 @@
+{
+ "id": "lorawan",
+ "topic": "microcontrollers",
+ "name": "LoRaWAN",
+ "when": "either",
+ "say": "Sensors all over town, one network",
+ "what": "A network standard on top of LoRa: sensors send to shared gateways, which pass readings to a server over the internet. You need gateway coverage, your own or someone's, and messages must stay small and rare.",
+ "tell": "Check for coverage or install a gateway, use the right regional band, give each device its own keys and join over the air. Send compact payloads at long intervals within the network's air-time limits.",
+ "words": "gateway network server iot wide area the things network chirpstack city sensors",
+ "image": "pictures/lorawan.svg",
+ "ready": [
+  {
+   "name": "ChirpStack",
+   "by": "Orne Brocaar",
+   "url": "https://www.chirpstack.io",
+   "code": "https://github.com/chirpstack/chirpstack",
+   "licence": "MIT",
+   "note": "Run your own network server."
+  },
+  {
+   "name": "The Things Stack",
+   "by": "The Things Industries",
+   "url": "https://www.thethingsindustries.com/stack/",
+   "code": "https://github.com/TheThingsNetwork/lorawan-stack",
+   "licence": "Apache-2.0",
+   "note": "Network server. Open source edition."
+  }
+ ],
+ "links": [
+  "lora-radio",
+  "mqtt",
+  "deep-sleep"
+ ],
+ "url": "https://www.thethingsnetwork.org/docs/lorawan/what-is-lorawan/",
+ "colour": "#56c7c0"
+}

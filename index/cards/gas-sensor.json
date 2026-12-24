@@ -1,0 +1,19 @@
+{
+ "id": "gas-sensor",
+ "topic": "microcontrollers",
+ "name": "Air quality sensor",
+ "when": "either",
+ "say": "Is the air in this room stuffy?",
+ "what": "Sensors for what is in the air. Some measure real CO2; cheaper gas chips only sense a mix of vapours and guess. They need warm-up and drift. A hobby build is not a safety alarm.",
+ "tell": "Decide what you need: a true CO2 sensor (such as SCD4x) for ventilation, a gas resistance chip (such as BME680) only for trends. Allow the datasheet's burn-in and warm-up. For smoke or carbon monoxide, buy a certified alarm.",
+ "words": "co2 voc bme680 scd40 mq sensor smell ventilation stuffy indoor",
+ "image": "pictures/gas-sensor.svg",
+ "pick": "For air trends and CO2. Never your only smoke or CO alarm.",
+ "links": [
+  "temperature-sensor",
+  "oled-display",
+  "i2c"
+ ],
+ "url": "https://learn.adafruit.com/adafruit-scd-40-and-scd-41",
+ "colour": "#56c7c0"
+}

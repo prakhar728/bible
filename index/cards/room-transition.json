@@ -1,0 +1,22 @@
+{
+ "id": "room-transition",
+ "topic": "game-systems",
+ "name": "Room transition",
+ "when": "now",
+ "say": "Slide to the next room, don't just jump",
+ "what": "A short slide, fade or wipe when you go through a door, so you keep your sense of where you are. It can hide loading, but a slow one grates after the hundredth door.",
+ "tell": "When the player crosses a door, pause control, slide or fade to the new room, place them just inside the matching door, then hand control back. Start with about half a second and honour reduced motion.",
+ "words": "door screen change fade wipe scroll next level loading",
+ "image": "pictures/room-transition.svg",
+ "try": {
+  "off": "pictures/room-transition-off.svg",
+  "on": "pictures/room-transition-on.svg",
+  "see": "Off, the room swaps in a blink. On, it slides, so you know which way you went."
+ },
+ "links": [
+  "camera-follow",
+  "checkpoint",
+  "tilemap"
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "slam",
+ "topic": "robotics",
+ "name": "SLAM",
+ "when": "either",
+ "say": "Make a map while working out where I am",
+ "what": "Simultaneous localisation and mapping: the robot builds a map of an unknown place and places itself in it at the same time. Recognising a spot it has seen before fixes built-up drift.",
+ "tell": "Feed it time-synchronised sensor data and odometry with correct frames. Drive slowly, revisit places so it can close loops, save the finished map, then switch to localisation only. ROS 2 with a 2D laser: slam_toolbox.",
+ "words": "simultaneous localization and mapping closing loops unknown mapping",
+ "image": "pictures/slam.svg",
+ "try": {
+  "off": "pictures/slam-off.svg",
+  "on": "pictures/slam-on.svg",
+  "see": "Off, drift draws the walls twice. On, it spots the start again and they line up."
+ },
+ "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
+ "ready": [
+  {
+   "name": "SLAM Toolbox",
+   "by": "Steve Macenski and others",
+   "url": "https://github.com/SteveMacenski/slam_toolbox",
+   "code": "https://github.com/SteveMacenski/slam_toolbox",
+   "licence": "LGPL-2.1",
+   "note": "ROS 2, 2D laser. LGPL."
+  }
+ ],
+ "links": [
+  "lidar",
+  "occupancy-grid",
+  "odometry"
+ ],
+ "next": [
+  {
+   "ask": "What does it build on?",
+   "of": [
+    "occupancy-grid",
+    "kalman-filter"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

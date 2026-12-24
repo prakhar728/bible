@@ -1,0 +1,36 @@
+{
+ "id": "momentum-strategy",
+ "topic": "quant-trading",
+ "name": "Momentum strategy",
+ "when": "either",
+ "say": "Follow whatever has been going up",
+ "what": "A rule that buys what has risen over some past period and sells what has fallen. It can turn sharply and lose a lot when the direction flips, and frequent switching adds costs.",
+ "tell": "Define the look-back, the holding period and the exit as written rules before testing. Include costs, test on many names including ones that later vanished, and run it with pretend money first. Make no claim that it earns.",
+ "words": "trend following buy winners relative strength rising chase",
+ "image": "pictures/momentum-strategy.svg",
+ "url": "https://en.wikipedia.org/wiki/Momentum_investing",
+ "pick": "Pick this to test whether moves tend to carry on.",
+ "links": [
+  "mean-reversion",
+  "moving-average"
+ ],
+ "next": [
+  {
+   "ask": "How will you test it on old data?",
+   "of": [
+    "event-driven-backtest",
+    "vectorised-backtest"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "overfitting-strategy",
+    "transaction-costs",
+    "survivorship-bias"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

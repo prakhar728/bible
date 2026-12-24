@@ -1,0 +1,33 @@
+{
+ "id": "scheduled-job-lock",
+ "topic": "event-streaming",
+ "name": "Scheduler lock",
+ "when": "later",
+ "say": "My nightly email got sent three times",
+ "what": "With several copies of an app, each one’s timer fires, so the job runs several times. A shared lock lets only one copy take each run. A lock can expire while a slow job is still going.",
+ "tell": "Before a scheduled job runs, take a lock in a shared store such as your database, and skip the run if it is taken. Give it an expiry longer than the job, and still make the job safe to run twice. Kubernetes CronJob: concurrencyPolicy Forbid stops overlaps.",
+ "words": "cron runs twice duplicate multiple instances distributed shedlock mutex overlap",
+ "image": "pictures/scheduled-job-lock.svg",
+ "url": "https://github.com/lukas-krecan/ShedLock",
+ "ready": [
+  {
+   "name": "ShedLock",
+   "by": "Lukáš Křečan",
+   "url": "https://github.com/lukas-krecan/ShedLock",
+   "code": "https://github.com/lukas-krecan/ShedLock",
+   "licence": "Apache-2.0",
+   "note": "Java. A lock, not a scheduler."
+  }
+ ],
+ "links": [
+  "cron-job",
+  "leader-election",
+  "idem"
+ ],
+ "try": {
+  "off": "pictures/scheduled-job-lock-off.svg",
+  "on": "pictures/scheduled-job-lock-on.svg",
+  "see": "The clock strikes. Off, all three servers send the email. On, only one does."
+ },
+ "colour": "#f98b74"
+}

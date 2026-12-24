@@ -1,0 +1,48 @@
+{
+ "id": "rf-detr",
+ "topic": "computer-vision",
+ "name": "RF-DETR",
+ "when": "either",
+ "say": "A fast detector I can use in a closed app",
+ "what": "Roboflow’s real-time models that box or cut out objects. The main ones are Apache-2.0, so closed apps can use them. The extra Plus detection models have a different licence with limits.",
+ "tell": "Start with the Small model and go bigger only if it misses things. Train it on your own labelled photos, then measure on pictures it never saw. The plain rfdetr package has only Apache-2.0 code and models; read the licence before adding the plus extra.",
+ "words": "roboflow detr real time detector commercial licence boxes masks",
+ "image": "pictures/rf-detr.svg",
+ "url": "https://rfdetr.roboflow.com/latest/",
+ "ready": [
+  {
+   "name": "RF-DETR",
+   "by": "Roboflow",
+   "url": "https://rfdetr.roboflow.com/latest/",
+   "code": "https://github.com/roboflow/rf-detr",
+   "licence": "Apache-2.0",
+   "note": "Python. Plus models have another licence."
+  }
+ ],
+ "links": [
+  "object-detection",
+  "yolo",
+  "instance-segmentation"
+ ],
+ "pick": "Pick this for closed apps: the main models are Apache-2.0.",
+ "next": [
+  {
+   "ask": "Where will the model run?",
+   "of": [
+    "onnx-runtime",
+    "tflite",
+    "coreml",
+    "edge-ai-camera"
+   ]
+  },
+  {
+   "ask": "How will you label your own photos?",
+   "of": [
+    "cvat",
+    "label-studio"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

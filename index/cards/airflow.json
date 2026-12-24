@@ -1,0 +1,29 @@
+{
+ "id": "airflow",
+ "topic": "event-streaming",
+ "name": "Apache Airflow",
+ "when": "either",
+ "say": "Run my nightly data steps in the right order",
+ "what": "A scheduler for data jobs written as Python graphs of steps, with retries and a web page showing what failed. It is made for batches, not for reacting to each event instantly.",
+ "tell": "Write each pipeline as a DAG of small tasks that are safe to rerun, pass the date being processed in as a value, set retries and timeouts, and keep heavy work outside the scheduler. Start new projects on Airflow 3.",
+ "words": "dag orchestrator etl schedule pipelines apache data engineering cron",
+ "image": "pictures/airflow.svg",
+ "url": "https://airflow.apache.org/docs/apache-airflow/stable/index.html",
+ "pick": "The safe default for scheduled data pipelines in batches.",
+ "ready": [
+  {
+   "name": "Apache Airflow",
+   "by": "Apache",
+   "url": "https://airflow.apache.org/",
+   "code": "https://github.com/apache/airflow",
+   "licence": "Apache-2.0",
+   "note": "Python. Self-run or managed."
+  }
+ ],
+ "links": [
+  "workflow-orchestrator",
+  "backfill",
+  "cron-job"
+ ],
+ "colour": "#f98b74"
+}

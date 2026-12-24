@@ -32,5 +32,38 @@
   "pubsub",
   "topic"
  ],
- "colour": "#56c7c0"
+ "colour": "#56c7c0",
+ "next": [
+  {
+   "ask": "How much, and must it be replayed?",
+   "of": [
+    "postgres-queue",
+    "rabbitmq",
+    "nats",
+    "kafka",
+    "redis-streams",
+    "amazon-sqs",
+    "google-pubsub"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "poison-message",
+    "consumer-lag"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What should you know first?",
+   "of": [
+    "broker-or-log",
+    "partition-key",
+    "consumer-offset",
+    "retention-log",
+    "schema-registry"
+   ],
+   "maybe": true
+  }
+ ]
 }

@@ -1,0 +1,36 @@
+{
+ "id": "drone-flight-controller",
+ "topic": "robotics",
+ "name": "Flight controller",
+ "when": "now",
+ "say": "The little brain that keeps a drone level",
+ "what": "The board and firmware on a drone that reads its motion sensors and adjusts motor speeds hundreds of times a second or more, and runs flight modes. A wrong setup can flip or lose the aircraft.",
+ "tell": "Pick a board your chosen firmware supports. Calibrate sensors and radio, check motor order and spin direction with propellers removed, set what happens on lost signal and low battery, and first fly in an open, permitted place.",
+ "words": "autopilot fc board pixhawk stabilise quadcopter firmware gyro",
+ "image": "pictures/drone-flight-controller.svg",
+ "url": "https://docs.px4.io/main/en/getting_started/px4_basic_concepts",
+ "links": [
+  "drone-rules",
+  "imu",
+  "mavlink"
+ ],
+ "pick": "Pick to fly. Check the rules before you do.",
+ "next": [
+  {
+   "ask": "Which firmware?",
+   "of": [
+    "ardupilot",
+    "px4",
+    "betaflight"
+   ]
+  },
+  {
+   "ask": "How do you fly safely?",
+   "of": [
+    "drone-rules",
+    "geofence-drone"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,72 @@
+{
+ "id": "development-board",
+ "topic": "microcontrollers",
+ "name": "Development board",
+ "when": "now",
+ "say": "I want to build a gadget. What do I buy?",
+ "what": "A small circuit board with a chip, pins and usually a USB socket, ready for your code. Great for trying ideas. A finished product often needs its own smaller board, and pins can't power big things.",
+ "tell": "First write down what it must do, what it senses, how it sends data and whether it runs on a battery or a wall supply. Then name the exact board and check its pin voltage (often 3.3 V). Lithium batteries can catch fire and mains can kill: use protected cells and certified power supplies.",
+ "words": "dev board maker electronics devkit which to buy diy hardware",
+ "image": "pictures/development-board.svg",
+ "links": [
+  "breadboard",
+  "gpio",
+  "lipo-battery"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Microprocessor_development_board",
+ "next": [
+  {
+   "ask": "Which board?",
+   "of": [
+    "esp32",
+    "arduino",
+    "raspberry-pi-pico",
+    "raspberry-pi",
+    "stm32",
+    "nrf52",
+    "micro-bit",
+    "teensy",
+    "attiny",
+    "jetson"
+   ]
+  },
+  {
+   "ask": "What should it sense?",
+   "of": [
+    "temperature-sensor",
+    "motion-sensor",
+    "ultrasonic-sensor",
+    "soil-moisture-sensor",
+    "gas-sensor",
+    "load-cell",
+    "current-sensor",
+    "imu",
+    "gps-module",
+    "rfid"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How does it send data?",
+   "of": [
+    "mqtt",
+    "bluetooth-low-energy",
+    "lora-radio",
+    "thread-network",
+    "zigbee",
+    "can-bus"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will it be powered?",
+   "of": [
+    "usb-power",
+    "aa-batteries",
+    "lipo-battery",
+    "solar-charging"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

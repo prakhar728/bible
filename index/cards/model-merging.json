@@ -1,0 +1,37 @@
+{
+ "id": "model-merging",
+ "topic": "ai-training",
+ "name": "Model merging",
+ "when": "either",
+ "say": "Blend two models into one, no training",
+ "what": "Combines the weights of models that share a design, or folds a LoRA add-on into its base. No training run needed, but results are unpredictable and must be tested.",
+ "tell": "Merge only models with compatible architecture and the same base. To fold in one adapter use PEFT merge_and_unload(); to blend models use mergekit with a saved config. Test the result like a new model and check every source licence.",
+ "words": "combine weights frankenmerge model soup slerp fold adapter into model",
+ "image": "pictures/model-merging.svg",
+ "url": "https://github.com/arcee-ai/mergekit",
+ "ready": [
+  {
+   "name": "mergekit",
+   "by": "Arcee AI",
+   "url": "https://github.com/arcee-ai/mergekit",
+   "code": "https://github.com/arcee-ai/mergekit",
+   "licence": "LGPL-3.0",
+   "note": "Blend recipes in YAML. LGPL."
+  },
+  {
+   "name": "PEFT",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/docs/peft/index",
+   "code": "https://github.com/huggingface/peft",
+   "licence": "Apache-2.0",
+   "note": "Python. LoRA and other adapters."
+  }
+ ],
+ "links": [
+  "lora",
+  "peft",
+  "model-licence"
+ ],
+ "pick": "Pick this to serve one adapter with no extra step.",
+ "colour": "#f5a25d"
+}

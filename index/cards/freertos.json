@@ -1,0 +1,34 @@
+{
+ "id": "freertos",
+ "topic": "microcontrollers",
+ "name": "FreeRTOS",
+ "when": "later",
+ "say": "Blink, read and send, all at once",
+ "what": "A small real-time kernel that runs several tasks on one microcontroller, switching by priority. Sharing data between tasks needs queues or locks, or you get bugs that appear only sometimes.",
+ "tell": "Give each job its own task with a sensible priority and stack size, pass data through queues, wait with vTaskDelay instead of busy loops, and check for stack overflow. ESP-IDF already includes it.",
+ "words": "rtos multitasking tasks scheduler priorities threads real time kernel",
+ "image": "pictures/freertos.svg",
+ "try": {
+  "off": "pictures/freertos-off.svg",
+  "on": "pictures/freertos-on.svg",
+  "see": "One light blinks while another job waits. Off, it freezes. On, it keeps going."
+ },
+ "pick": "A light scheduler inside your own project. Built into ESP-IDF.",
+ "ready": [
+  {
+   "name": "FreeRTOS Kernel",
+   "by": "Amazon Web Services and others",
+   "url": "https://www.freertos.org",
+   "code": "https://github.com/FreeRTOS/FreeRTOS-Kernel",
+   "licence": "MIT",
+   "note": "Small C kernel for many chips."
+  }
+ ],
+ "links": [
+  "zephyr",
+  "interrupt",
+  "mutex"
+ ],
+ "url": "https://www.freertos.org/",
+ "colour": "#56c7c0"
+}

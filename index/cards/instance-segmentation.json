@@ -1,0 +1,44 @@
+{
+ "id": "instance-segmentation",
+ "topic": "computer-vision",
+ "name": "Instance segmentation",
+ "when": "either",
+ "say": "Cut out each one, even if they overlap",
+ "what": "Gives every object its own pixel-exact shape, so two overlapping cats stay two cats. It needs slower models and far more careful labelling than drawing boxes.",
+ "tell": "Return one mask, class name and score per object. Use it only when the outline matters, such as measuring area or picking things up; otherwise use boxes. Start from a pretrained model and check thin parts and overlaps on your own photos.",
+ "words": "masks outline each object separate pixels cutout mask rcnn silhouette per item",
+ "image": "pictures/instance-segmentation.svg",
+ "url": "https://en.wikipedia.org/wiki/Image_segmentation",
+ "try": {
+  "off": "pictures/instance-segmentation-off.svg",
+  "on": "pictures/instance-segmentation-on.svg",
+  "see": "Two cats overlap. Boxes blur them together; masks keep them apart."
+ },
+ "links": [
+  "segment-anything",
+  "object-detection",
+  "segmentation-mask"
+ ],
+ "ready": [
+  {
+   "name": "RF-DETR",
+   "by": "Roboflow",
+   "url": "https://github.com/roboflow/rf-detr",
+   "code": "https://github.com/roboflow/rf-detr",
+   "licence": "Apache-2.0",
+   "note": "Boxes and masks. Some XL models differ."
+  }
+ ],
+ "pick": "Pick this when you need each shape, not just a box.",
+ "next": [
+  {
+   "ask": "Which model cuts them out?",
+   "of": [
+    "rf-detr",
+    "yolo",
+    "segment-anything"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "broker-api",
+ "topic": "quant-trading",
+ "name": "Broker API",
+ "when": "now",
+ "say": "Let my code place real orders",
+ "what": "A broker’s official way for programs to read your account and send orders. Many also offer a practice mode. Rules, limits, fees and who may use it differ by broker and country.",
+ "tell": "Use the official API and its practice account first. Keep keys out of the code, give each order your own unique ID, obey rate limits, and after a timeout ask what happened before sending again.",
+ "words": "place orders programmatically trading api brokerage keys sandbox",
+ "image": "pictures/broker-api.svg",
+ "url": "https://docs.alpaca.markets/us/docs/orders-at-alpaca",
+ "pick": "Start here: your broker’s own API and practice account.",
+ "links": [
+  "api-key",
+  "idem",
+  "paper-trading"
+ ],
+ "next": [
+  {
+   "ask": "What must your order code handle?",
+   "of": [
+    "order-state",
+    "partial-fill",
+    "position-reconciliation"
+   ]
+  },
+  {
+   "ask": "How will you limit the damage?",
+   "of": [
+    "risk-limit",
+    "kill-switch-trading",
+    "position-sizing"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

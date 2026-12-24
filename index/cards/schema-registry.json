@@ -1,0 +1,50 @@
+{
+ "id": "schema-registry",
+ "topic": "event-streaming",
+ "name": "Schema registry",
+ "when": "later",
+ "say": "Stop one team breaking another’s messages",
+ "what": "A service that stores the agreed shape of each message and can refuse a change that would break readers. Writers and readers look shapes up there, so it must stay available.",
+ "tell": "Register each message schema and set a compatibility rule, such as backward, before the second team joins. Check changes in the build, add new fields with defaults, and back up the registry. Licences differ between registries: read yours.",
+ "words": "data contract compatibility evolution message format apicurio karapace confluent",
+ "image": "pictures/schema-registry.svg",
+ "url": "https://docs.confluent.io/platform/current/schema-registry/fundamentals/schema-evolution.html",
+ "ready": [
+  {
+   "name": "Apicurio Registry",
+   "by": "Apicurio",
+   "url": "https://github.com/Apicurio/apicurio-registry",
+   "code": "https://github.com/Apicurio/apicurio-registry",
+   "licence": "Apache-2.0",
+   "note": "Avro, Protobuf, JSON Schema."
+  },
+  {
+   "name": "Karapace",
+   "by": "Aiven",
+   "url": "https://github.com/Aiven-Open/karapace",
+   "code": "https://github.com/Aiven-Open/karapace",
+   "licence": "Apache-2.0",
+   "note": "Open registry with a Confluent-like API."
+  }
+ ],
+ "links": [
+  "poison-message",
+  "avro",
+  "protobuf"
+ ],
+ "try": {
+  "off": "pictures/schema-registry-off.svg",
+  "on": "pictures/schema-registry-on.svg",
+  "see": "A wrong-shaped message arrives. Off, it breaks the reader. On, it is stopped at the gate."
+ },
+ "next": [
+  {
+   "ask": "Which message format?",
+   "of": [
+    "avro",
+    "protobuf"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

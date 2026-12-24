@@ -1,0 +1,23 @@
+{
+ "id": "flyback-diode",
+ "topic": "microcontrollers",
+ "name": "Flyback diode",
+ "when": "later",
+ "say": "My board resets when the motor stops",
+ "what": "Motors, relays and solenoids kick back with a sharp voltage spike when switched off. A diode across them gives that energy a safe loop, protecting the switch and the board.",
+ "tell": "Put a diode across every inductive load, reverse-biased in normal running: the striped end to the positive side. Rate it for the load current and supply voltage. Many driver and relay modules already include one. This is for DC coils only: never fit it across an AC or mains load.",
+ "words": "back emf voltage spike coil motor solenoid protection freewheeling snubber",
+ "image": "pictures/flyback-diode.svg",
+ "try": {
+  "off": "pictures/flyback-diode-off.svg",
+  "on": "pictures/flyback-diode-on.svg",
+  "see": "The motor is switched off. Off, a spike hits the board. On, it loops through the diode."
+ },
+ "links": [
+  "mosfet",
+  "relay",
+  "motor-driver"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Flyback_diode",
+ "colour": "#56c7c0"
+}

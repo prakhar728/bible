@@ -1,0 +1,33 @@
+{
+ "id": "rebalancing",
+ "topic": "quant-trading",
+ "name": "Rebalancing",
+ "when": "either",
+ "say": "Bring my mix back to the plan",
+ "what": "When some holdings grow faster, the mix drifts. Rebalancing sells some and buys others to restore the chosen shares. Each time can cost fees and, in many countries, tax.",
+ "tell": "Store the target shares, check on a schedule or when drift passes a set band, and compute the smallest set of orders that restores it. Show a preview, count costs and taxes, and ask a person to confirm.",
+ "words": "portfolio drift target allocation restore weights asset mix",
+ "image": "pictures/rebalancing.svg",
+ "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/rebalancing",
+ "pick": "Pick this to keep a chosen mix, not to predict prices.",
+ "links": [
+  "portfolio-view",
+  "dollar-cost-averaging",
+  "transaction-costs"
+ ],
+ "try": {
+  "off": "pictures/rebalancing-off.svg",
+  "on": "pictures/rebalancing.svg",
+  "see": "One part grows. Off, the mix stays lopsided. On, it is brought back."
+ },
+ "next": [
+  {
+   "ask": "How will you send orders?",
+   "of": [
+    "broker-api",
+    "ccxt"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

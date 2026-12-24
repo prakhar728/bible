@@ -1,0 +1,28 @@
+{
+ "id": "kinematics-forward",
+ "topic": "robotics",
+ "name": "Forward kinematics",
+ "when": "now",
+ "say": "Where does the hand end up at these angles?",
+ "what": "Working out the position of a robot’s tool from the angle of every joint. For an ordinary jointed arm there is exactly one answer, so it is the easy direction. It is only as accurate as your link lengths and joint zeros.",
+ "tell": "Compute the tool pose by chaining one transform per joint from the base, using the lengths and axes in the robot description rather than hand-typed numbers. Check a few poses against a ruler on the real robot and fix each joint’s zero position.",
+ "words": "fk joint angles end effector pose chain transforms denavit hartenberg",
+ "image": "pictures/kinematics-forward.svg",
+ "url": "https://en.wikipedia.org/wiki/Forward_kinematics",
+ "ready": [
+  {
+   "name": "Robotics Toolbox",
+   "by": "Peter Corke and others",
+   "url": "https://github.com/petercorke/robotics-toolbox-python",
+   "code": "https://github.com/petercorke/robotics-toolbox-python",
+   "licence": "MIT",
+   "note": "Python. Kinematics for many robot models."
+  }
+ ],
+ "links": [
+  "inverse-kinematics",
+  "robot-arm",
+  "coordinate-frames"
+ ],
+ "colour": "#74a9f7"
+}

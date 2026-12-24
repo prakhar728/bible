@@ -1,0 +1,44 @@
+{
+ "id": "weights-and-biases",
+ "topic": "ai-training",
+ "name": "Experiment tracking",
+ "when": "now",
+ "say": "Which run was the good one again?",
+ "what": "Logs every training run’s settings, charts and files in one place, so you can compare and repeat them. Hosted services receive whatever you log, which may include your data.",
+ "tell": "Log from the first run: code version, data version, base model, settings, seed, loss and sample outputs. Never log secrets or personal data. Weights & Biases (now part of CoreWeave) is mostly used hosted; MLflow and Trackio can run on your own machine.",
+ "words": "wandb weights biases log runs compare hyperparameters dashboard",
+ "image": "pictures/weights-and-biases.svg",
+ "url": "https://docs.coreweave.com/products/wandb/track",
+ "ready": [
+  {
+   "name": "MLflow",
+   "by": "MLflow project",
+   "url": "https://mlflow.org/",
+   "code": "https://github.com/mlflow/mlflow",
+   "licence": "Apache-2.0",
+   "note": "Self-host; keep it updated and private."
+  },
+  {
+   "name": "Trackio",
+   "by": "Hugging Face (Gradio)",
+   "url": "https://huggingface.co/docs/trackio/index",
+   "code": "https://github.com/gradio-app/trackio",
+   "licence": "MIT",
+   "note": "Python. Local dashboard, wandb-like."
+  },
+  {
+   "name": "W&B SDK",
+   "by": "CoreWeave",
+   "url": "https://docs.coreweave.com/products/wandb/track",
+   "code": "https://github.com/wandb/wandb",
+   "licence": "MIT",
+   "note": "Client for the hosted service."
+  }
+ ],
+ "links": [
+  "mlflow",
+  "loss-curve",
+  "dvc"
+ ],
+ "colour": "#f5a25d"
+}

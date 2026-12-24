@@ -1,0 +1,37 @@
+{
+ "id": "overpass-api",
+ "topic": "geospatial",
+ "name": "Overpass API",
+ "when": "either",
+ "say": "Get every bench or cafe in this area",
+ "what": "A read-only query service over OpenStreetMap: ask for things with a tag inside an area and get just those back. Public servers are shared and can be busy, so apps should not lean on them.",
+ "tell": "Write an Overpass QL query by tag and area, try it in overpass turbo, and cache the answer. On the main public server stay under about 10,000 requests and 1 GB a day, back off when it refuses, and run your own instance for heavier use. Credit OpenStreetMap.",
+ "words": "overpass turbo osm query download pois extract tags amenity",
+ "image": "pictures/overpass-api.svg",
+ "url": "https://wiki.openstreetmap.org/wiki/Overpass_API",
+ "pick": "Pick this to pull certain features, not whole countries.",
+ "ready": [
+  {
+   "name": "overpass turbo",
+   "by": "Martin Raifer",
+   "url": "https://overpass-turbo.eu",
+   "code": "https://github.com/tyrasd/overpass-turbo",
+   "licence": "MIT",
+   "note": "Try queries and see them on a map."
+  },
+  {
+   "name": "Overpass API",
+   "by": "Roland Olbricht",
+   "url": "https://dev.overpass-api.de/overpass-doc/en/",
+   "code": "https://github.com/drolbr/Overpass-API",
+   "licence": "AGPL-3.0",
+   "note": "AGPL. Run your own server."
+  }
+ ],
+ "links": [
+  "openstreetmap",
+  "points-of-interest",
+  "map-attribution"
+ ],
+ "colour": "#78cc8f"
+}

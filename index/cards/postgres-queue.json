@@ -1,0 +1,63 @@
+{
+ "id": "postgres-queue",
+ "topic": "event-streaming",
+ "name": "Postgres as a queue",
+ "when": "now",
+ "say": "Use my database as the to-do list",
+ "what": "Jobs are rows in a table. Workers each grab a different row, skipping ones already taken. One less system to run, and a job is saved together with your data. Very heavy load will strain it.",
+ "tell": "Keep a jobs table. In a transaction, select waiting rows with FOR UPDATE SKIP LOCKED, so workers never take the same one. Return stuck jobs to the queue, cap retries, delete or archive finished rows, and index the columns you search on.",
+ "words": "skip locked jobs table no broker worker database rows",
+ "image": "pictures/postgres-queue.svg",
+ "url": "https://www.postgresql.org/docs/current/sql-select.html",
+ "pick": "Start here if you have Postgres and a modest load.",
+ "ready": [
+  {
+   "name": "pg-boss",
+   "by": "Tim Jones",
+   "url": "https://github.com/timgit/pg-boss",
+   "code": "https://github.com/timgit/pg-boss",
+   "licence": "MIT",
+   "note": "Node.js job queue on Postgres."
+  },
+  {
+   "name": "River",
+   "by": "River team",
+   "url": "https://github.com/riverqueue/river",
+   "code": "https://github.com/riverqueue/river",
+   "licence": "MPL-2.0",
+   "note": "Go job queue on Postgres."
+  },
+  {
+   "name": "Graphile Worker",
+   "by": "Graphile",
+   "url": "https://github.com/graphile/worker",
+   "code": "https://github.com/graphile/worker",
+   "licence": "MIT",
+   "note": "Node.js; jobs can start from SQL."
+  }
+ ],
+ "links": [
+  "queue",
+  "transactional-outbox",
+  "postgresql"
+ ],
+ "next": [
+  {
+   "ask": "Which ready-made helper?",
+   "of": [
+    "pgmq",
+    "oban"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "poison-message",
+    "message-ordering"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

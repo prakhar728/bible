@@ -1,0 +1,39 @@
+{
+ "id": "axolotl",
+ "topic": "ai-training",
+ "name": "Axolotl",
+ "when": "either",
+ "say": "Set up a whole training run in one file",
+ "what": "A fine-tuning tool driven by a settings file: model, data and method in YAML, then one command. Easy to repeat and share, but the many options take reading.",
+ "tell": "Start from the example YAML closest to your model, change the data path and run the preprocess step to inspect what the model will see. Keep the YAML in version control. It sends anonymous usage data unless you set AXOLOTL_DO_NOT_TRACK=1.",
+ "words": "settings file finetuning framework multi gpu recipe command line trainer",
+ "image": "pictures/axolotl.svg",
+ "url": "https://docs.axolotl.ai/",
+ "ready": [
+  {
+   "name": "Axolotl",
+   "by": "Axolotl AI",
+   "url": "https://docs.axolotl.ai/",
+   "code": "https://github.com/axolotl-ai-cloud/axolotl",
+   "licence": "Apache-2.0",
+   "note": "One YAML file. Opt-out telemetry."
+  }
+ ],
+ "links": [
+  "unsloth",
+  "distributed-training",
+  "hugging-face-trl"
+ ],
+ "pick": "Pick this for repeatable runs from config, also on many GPUs.",
+ "next": [
+  {
+   "ask": "How will you run the result?",
+   "of": [
+    "adapter-serving",
+    "model-merging",
+    "local-models"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

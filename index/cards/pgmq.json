@@ -1,0 +1,29 @@
+{
+ "id": "pgmq",
+ "topic": "event-streaming",
+ "name": "PGMQ",
+ "when": "either",
+ "say": "Give my Postgres real queue commands",
+ "what": "Adds message queues to Postgres, worked with plain SQL: send, read, delete, archive. A read message is hidden for a while, then returns if nobody removes it. It adds no broker to run.",
+ "tell": "Install PGMQ in your Postgres (check your host allows it, or run its SQL script), create a queue, and read with a visibility timeout longer than the job. Delete or archive only after success. Make handlers safe to run twice.",
+ "words": "postgres extension send read archive visibility timeout tembo functions",
+ "image": "pictures/pgmq.svg",
+ "url": "https://pgmq.github.io/pgmq/latest/",
+ "pick": "Queue functions inside Postgres, callable from any language.",
+ "ready": [
+  {
+   "name": "PGMQ",
+   "by": "PGMQ contributors",
+   "url": "https://github.com/pgmq/pgmq",
+   "code": "https://github.com/pgmq/pgmq",
+   "licence": "PostgreSQL",
+   "note": "SQL functions plus client libraries."
+  }
+ ],
+ "links": [
+  "postgresql",
+  "message-acknowledgement",
+  "supabase"
+ ],
+ "colour": "#f98b74"
+}

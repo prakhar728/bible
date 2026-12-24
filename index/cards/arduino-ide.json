@@ -1,0 +1,63 @@
+{
+ "id": "arduino-ide",
+ "topic": "microcontrollers",
+ "name": "Arduino IDE",
+ "when": "either",
+ "say": "The simple app that uploads my code",
+ "what": "Arduino's free editor for writing a sketch and sending it to a board. It also supports many non-Arduino boards through add-on packages. Simple to start, thin for big projects.",
+ "tell": "Install the board package for the exact board, pick the board and port, then verify and upload. Keep each sketch in its own folder, note library versions, and use Serial.print with the Serial Monitor to see what happens.",
+ "words": "sketch upload editor serial monitor beginner ino boards manager library manager",
+ "image": "pictures/arduino-ide.svg",
+ "pick": "The easy default for a first project.",
+ "ready": [
+  {
+   "name": "Arduino IDE 2",
+   "by": "Arduino",
+   "url": "https://docs.arduino.cc/software/ide/",
+   "code": "https://github.com/arduino/arduino-ide",
+   "licence": "AGPL-3.0",
+   "note": "Official app. AGPL."
+  }
+ ],
+ "links": [
+  "arduino",
+  "platformio",
+  "uart"
+ ],
+ "url": "https://docs.arduino.cc/software/ide/",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "wokwi",
+    "hardware-in-the-loop"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you see what it is doing?",
+   "of": [
+    "uart",
+    "oled-display",
+    "tft-touchscreen"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Reading a knob or a button?",
+   "of": [
+    "adc",
+    "interrupt"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Need sound?",
+   "of": [
+    "speaker-i2s"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

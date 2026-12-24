@@ -27,15 +27,39 @@
  ],
  "next": [
   {
-   "ask": "Which language?",
+   "ask": "Which language or tool?",
    "of": [
-    "cpp"
+    "arduino-ide",
+    "platformio"
    ]
   },
   {
    "ask": "Which sensor?",
    "of": [
-    "motion-sensor"
+    "temperature-sensor",
+    "ultrasonic-sensor",
+    "imu",
+    "motion-sensor",
+    "soil-moisture-sensor"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "hardware-in-the-loop",
+    "logic-analyser",
+    "wokwi"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What stops it breaking?",
+   "of": [
+    "flyback-diode",
+    "mosfet",
+    "level-shifter",
+    "motor-driver"
    ],
    "maybe": true
   }

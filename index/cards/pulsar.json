@@ -1,0 +1,46 @@
+{
+ "id": "pulsar",
+ "topic": "event-streaming",
+ "name": "Apache Pulsar",
+ "when": "either",
+ "say": "Queues and replay in one, for many teams",
+ "what": "A messaging system that does both work queues and replayable streams, with separate teams kept apart. Storage runs in its own layer, so there are more parts to look after.",
+ "tell": "Model teams as tenants and namespaces, pick the subscription type for each reader (exclusive, failover, shared or key_shared), and set retention on purpose. Plan to run brokers, BookKeeper storage and a metadata store, or use a managed service.",
+ "words": "multi tenant streaming bookkeeper yahoo subscriptions geo apache",
+ "image": "pictures/pulsar.svg",
+ "url": "https://pulsar.apache.org/docs/next/concepts-overview/",
+ "pick": "Many teams on one system, needing both queues and streams.",
+ "ready": [
+  {
+   "name": "pulsar-client-go",
+   "by": "Apache",
+   "url": "https://github.com/apache/pulsar-client-go",
+   "code": "https://github.com/apache/pulsar-client-go",
+   "licence": "Apache-2.0",
+   "note": "Go client."
+  }
+ ],
+ "links": [
+  "kafka",
+  "consumer-group",
+  "pubsub"
+ ],
+ "next": [
+  {
+   "ask": "How long do you keep messages?",
+   "of": [
+    "retention-log",
+    "log-compaction"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "consumer-lag",
+    "poison-message"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

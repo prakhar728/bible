@@ -1,0 +1,41 @@
+{
+ "id": "data-cleaning-ml",
+ "topic": "ai-training",
+ "name": "Training data cleaning",
+ "when": "now",
+ "say": "Throw out the junk before it learns it",
+ "what": "Removing broken, wrong, repeated or private examples before training. A model learns mistakes as faithfully as facts. Cleaning too hard can also cut out the rare cases you needed.",
+ "tell": "Write the rules as code so the run can be repeated: drop empty, garbled and truncated rows, fix or remove wrong labels, remove near-copies and personal data. Log what was dropped, read a sample of it, and keep the raw data.",
+ "words": "filter bad examples dataset quality garbage in out noisy data curation",
+ "image": "pictures/data-cleaning-ml.svg",
+ "try": {
+  "off": "pictures/data-cleaning-ml-off.svg",
+  "on": "pictures/data-cleaning-ml-on.svg",
+  "see": "Off, garbled rows go straight into the model. On, a sieve drops them."
+ },
+ "url": "https://developers.google.com/machine-learning/crash-course/overfitting/data-characteristics",
+ "ready": [
+  {
+   "name": "DataTrove",
+   "by": "Hugging Face",
+   "url": "https://github.com/huggingface/datatrove",
+   "code": "https://github.com/huggingface/datatrove",
+   "licence": "Apache-2.0",
+   "note": "Python. Filters text at large scale."
+  },
+  {
+   "name": "NeMo Curator",
+   "by": "NVIDIA",
+   "url": "https://docs.nvidia.com/nemo/curator/",
+   "code": "https://github.com/NVIDIA-NeMo/Curator",
+   "licence": "Apache-2.0",
+   "note": "Large text, image and video sets."
+  }
+ ],
+ "links": [
+  "data-deduplication",
+  "labels",
+  "data-leakage"
+ ],
+ "colour": "#f5a25d"
+}

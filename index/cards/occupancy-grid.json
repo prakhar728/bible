@@ -1,0 +1,18 @@
+{
+ "id": "occupancy-grid",
+ "topic": "robotics",
+ "name": "Occupancy grid",
+ "when": "either",
+ "say": "A map made of free and blocked squares",
+ "what": "The floor cut into small cells, each marked free, occupied or unknown, often with a probability. Simple to plan on, but memory grows with area and fineness, and it is flat unless made 3D.",
+ "tell": "Store cells with three states (or a probability), starting as unknown. Update along each sensor ray: free up to the hit, occupied at the hit. Pick a cell size (start with about 5 cm indoors) and grow obstacles by the robot’s radius before planning.",
+ "words": "grid map costmap cells free unknown inflation map",
+ "image": "pictures/occupancy-grid.svg",
+ "url": "https://en.wikipedia.org/wiki/Occupancy_grid_mapping",
+ "links": [
+  "slam",
+  "path-planning",
+  "pathfinding"
+ ],
+ "colour": "#74a9f7"
+}

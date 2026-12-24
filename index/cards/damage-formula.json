@@ -1,0 +1,27 @@
+{
+ "id": "damage-formula",
+ "topic": "game-systems",
+ "name": "Damage formula",
+ "when": "now",
+ "say": "Work out how much each hit hurts",
+ "what": "The sum that turns attack, armour and weapon into a number. Simple subtraction is clear but can block everything; dividing by armour never quite reaches zero. Small changes ripple everywhere.",
+ "tell": "Put the whole calculation in one function with its numbers in a data file, always deal at least 1 unless immune, and test it at the lowest and highest levels before tuning.",
+ "words": "attack defence armour calculation stats balance combat maths rpg",
+ "image": "pictures/damage-formula.svg",
+ "links": [
+  "health-system",
+  "difficulty-curve"
+ ],
+ "next": [
+  {
+   "ask": "What can a hit add on top?",
+   "of": [
+    "critical-hit",
+    "status-effect",
+    "knockback"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "avro",
+ "topic": "event-streaming",
+ "name": "Avro",
+ "when": "either",
+ "say": "Pack my data small, with the shape attached",
+ "what": "A compact binary data format with its schema written in JSON. The reader needs the writer’s schema, so you ship it in the file or look it up. You cannot read the bytes by eye.",
+ "tell": "Define records in .avsc schemas. Give new fields a default so old data still reads, keep the writer’s schema with the data or in a schema registry, and test old readers against new data before releasing.",
+ "words": "binary serialization evolution hadoop records apache format",
+ "image": "pictures/avro.svg",
+ "url": "https://avro.apache.org/docs/++version++/specification/",
+ "pick": "Common with Kafka and data tools; schemas are plain JSON.",
+ "ready": [
+  {
+   "name": "Apache Avro",
+   "by": "Apache",
+   "url": "https://avro.apache.org/",
+   "code": "https://github.com/apache/avro",
+   "licence": "Apache-2.0",
+   "note": "Libraries for Java, Python, C and more."
+  }
+ ],
+ "links": [
+  "schema-registry",
+  "parquet",
+  "protobuf"
+ ],
+ "colour": "#f98b74"
+}

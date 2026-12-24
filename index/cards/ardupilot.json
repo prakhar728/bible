@@ -1,0 +1,47 @@
+{
+ "id": "ardupilot",
+ "topic": "robotics",
+ "name": "ArduPilot",
+ "when": "either",
+ "say": "One autopilot for planes, boats and rovers",
+ "what": "Long-running open-source autopilot with separate versions for copters, planes, rovers, boats and submarines. Very many settings. It is GPL licensed, which matters if you ship a product.",
+ "tell": "Flash the version matching your vehicle, calibrate with a ground station, set failsafes and a fence, and try it in the SITL simulator first. Change one tuning setting at a time and keep the flight logs.",
+ "words": "arducopter arduplane rover autopilot mission planner uav open source",
+ "image": "pictures/ardupilot.svg",
+ "url": "https://github.com/ArduPilot/ardupilot",
+ "pick": "Pick for many vehicle types and hobby missions. GPL licence.",
+ "ready": [
+  {
+   "name": "ArduPilot",
+   "by": "ArduPilot team",
+   "url": "https://ardupilot.org",
+   "code": "https://github.com/ArduPilot/ardupilot",
+   "licence": "GPL-3.0",
+   "note": "Copter, plane, rover, sub. GPL."
+  },
+  {
+   "name": "QGroundControl",
+   "by": "Dronecode and community",
+   "url": "https://qgroundcontrol.com",
+   "code": "https://github.com/mavlink/qgroundcontrol",
+   "licence": "Apache-2.0",
+   "note": "Setup and missions. Apache or GPL (Qt)."
+  }
+ ],
+ "links": [
+  "mavlink",
+  "gazebo",
+  "geofence-drone"
+ ],
+ "next": [
+  {
+   "ask": "Where will you practise first?",
+   "of": [
+    "gazebo",
+    "webots"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

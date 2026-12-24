@@ -1,0 +1,47 @@
+{
+ "id": "ccxt",
+ "topic": "quant-trading",
+ "name": "CCXT",
+ "when": "either",
+ "say": "One library for many crypto exchanges",
+ "what": "An open-source library that gives over a hundred crypto exchanges a similar set of calls, in several languages. They still differ in features and limits, and it does not make an exchange safe.",
+ "tell": "Use CCXT with its rate limiter on, check what each exchange supports before calling it, try its sandbox where there is one, use keys without withdrawal permission, and check that the service is legal where you are.",
+ "words": "crypto exchange api wrapper unified binance kraken library",
+ "image": "pictures/ccxt.svg",
+ "url": "https://docs.ccxt.com/",
+ "pick": "Pick this for crypto exchanges through one interface.",
+ "links": [
+  "broker-api",
+  "api-key",
+  "freqtrade"
+ ],
+ "ready": [
+  {
+   "name": "CCXT",
+   "by": "CCXT team",
+   "url": "https://docs.ccxt.com/",
+   "code": "https://github.com/ccxt/ccxt",
+   "licence": "MIT",
+   "note": "Python, JavaScript, Go and more"
+  }
+ ],
+ "next": [
+  {
+   "ask": "What must your order code handle?",
+   "of": [
+    "order-state",
+    "partial-fill",
+    "position-reconciliation"
+   ]
+  },
+  {
+   "ask": "How will you limit the damage?",
+   "of": [
+    "risk-limit",
+    "kill-switch-trading",
+    "position-sizing"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

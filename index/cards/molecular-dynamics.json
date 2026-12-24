@@ -1,0 +1,35 @@
+{
+ "id": "molecular-dynamics",
+ "topic": "science-computing",
+ "name": "Molecular dynamics",
+ "when": "either",
+ "say": "Watch molecules jiggle and move",
+ "what": "Moves every atom in tiny time steps under approximate forces to see how a system behaves. It is a model: the force field and the short time covered limit what you can claim.",
+ "tell": "Choose a force field that suits your molecules, equilibrate before measuring, run several independent repeats and check that results have settled. Record every setting and seed. A specialist must check any lab or medical conclusion.",
+ "words": "md atoms simulation force field trajectory protein motion time steps",
+ "image": "pictures/molecular-dynamics.svg",
+ "url": "https://en.wikipedia.org/wiki/Molecular_dynamics",
+ "links": [
+  "protein-structure",
+  "hpc-cluster",
+  "gpu-computing"
+ ],
+ "next": [
+  {
+   "ask": "Which engine?",
+   "of": [
+    "gromacs",
+    "openmm"
+   ]
+  },
+  {
+   "ask": "Need more computing power?",
+   "of": [
+    "gpu-computing",
+    "hpc-cluster"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

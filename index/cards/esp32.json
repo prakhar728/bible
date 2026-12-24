@@ -27,9 +27,16 @@
  ],
  "next": [
   {
-   "ask": "Which language?",
+   "ask": "Which language or tool?",
    "of": [
-    "cpp"
+    "arduino-ide",
+    "esp-idf",
+    "platformio",
+    "micropython",
+    "circuitpython",
+    "esphome",
+    "embedded-rust",
+    "zephyr"
    ]
   },
   {
@@ -37,13 +44,27 @@
    "of": [
     "wifi-provisioning",
     "bluetooth-low-energy",
-    "mqtt"
+    "mqtt",
+    "thread-network"
    ]
   },
   {
    "ask": "What will power it?",
    "of": [
+    "usb-power",
+    "aa-batteries",
+    "lipo-battery",
+    "solar-charging",
     "deep-sleep"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "wokwi",
+    "hardware-in-the-loop",
+    "logic-analyser"
    ],
    "maybe": true
   }

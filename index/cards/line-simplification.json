@@ -1,0 +1,47 @@
+{
+ "id": "line-simplification",
+ "topic": "geospatial",
+ "name": "Line simplification",
+ "when": "later",
+ "say": "My borders file is huge and slow to draw",
+ "what": "Removes points that barely change the shape of a line or outline, so maps load and draw faster. Push it too far and coastlines turn blocky or neighbouring areas stop meeting.",
+ "tell": "Simplify a copy for display and keep the original for measuring. Set the tolerance by the zoom level you show, and simplify shared borders together so no gaps or overlaps open (mapshaper does this; simplifying each polygon alone may not).",
+ "words": "simplify geometry douglas peucker reduce points generalisation smaller file coastline tolerance",
+ "image": "pictures/line-simplification.svg",
+ "try": {
+  "off": "pictures/line-simplification-off.svg",
+  "on": "pictures/line-simplification-on.svg",
+  "see": "The same coast. On, far fewer points draw nearly the same line."
+ },
+ "url": "https://en.wikipedia.org/wiki/Ramer%E2%80%93Douglas%E2%80%93Peucker_algorithm",
+ "aka": [
+  "Geometry simplification"
+ ],
+ "ready": [
+  {
+   "name": "mapshaper",
+   "by": "Matthew Bloch",
+   "url": "https://mapshaper.org",
+   "code": "https://github.com/mbloch/mapshaper",
+   "licence": "MPL-2.0",
+   "note": "Drag a file in and slide to simplify."
+  }
+ ],
+ "links": [
+  "geojson",
+  "vector-tiles",
+  "map-tiles"
+ ],
+ "next": [
+  {
+   "ask": "What does the thinning?",
+   "of": [
+    "turf-js",
+    "postgis",
+    "geopandas",
+    "qgis"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

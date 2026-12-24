@@ -32,5 +32,42 @@
    "note": "One config file. Telemetry on by default."
   }
  ],
- "colour": "#78cc8f"
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Do you need it at all?",
+   "of": [
+    "when-to-fine-tune"
+   ]
+  },
+  {
+   "ask": "Which method?",
+   "of": [
+    "lora",
+    "qlora",
+    "hosted-fine-tuning"
+   ]
+  },
+  {
+   "ask": "Which tool?",
+   "of": [
+    "unsloth",
+    "axolotl",
+    "hugging-face-trl"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What will you set?",
+   "of": [
+    "batch-size",
+    "learning-rate",
+    "epoch",
+    "early-stopping",
+    "chat-template",
+    "tokenizer"
+   ],
+   "maybe": true
+  }
+ ]
 }

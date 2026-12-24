@@ -1,0 +1,42 @@
+{
+ "id": "protein-structure",
+ "topic": "science-computing",
+ "name": "Structure prediction",
+ "aka": [
+  "Protein structure prediction"
+ ],
+ "when": "either",
+ "say": "Guess a protein’s 3D shape from its letters",
+ "what": "AI models such as AlphaFold predict how a protein’s chain folds from its sequence. It is a prediction, not a measurement, and some parts are far less certain than others.",
+ "tell": "Read the confidence scores with every model: in AlphaFold, pLDDT below 50 is very low. Check the licence of the model weights, and whether your sequence goes to a public server. An expert must check before any lab or medical use.",
+ "words": "alphafold folding 3d shape amino acids model confidence plddt",
+ "image": "pictures/protein-structure.svg",
+ "url": "https://en.wikipedia.org/wiki/Protein_structure_prediction",
+ "links": [
+  "sequence-alignment",
+  "docking",
+  "fasta-fastq"
+ ],
+ "seen": "AlphaFold is the best-known example.",
+ "ready": [
+  {
+   "name": "ColabFold",
+   "by": "Sergey Ovchinnikov and others",
+   "url": "https://github.com/sokrypton/ColabFold#readme",
+   "code": "https://github.com/sokrypton/ColabFold",
+   "licence": "MIT",
+   "note": "Notebooks. Uses a shared public server."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What comes next?",
+   "of": [
+    "docking",
+    "molecular-dynamics"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "mujoco",
+ "topic": "robotics",
+ "name": "MuJoCo",
+ "when": "either",
+ "say": "Fast, accurate physics for robot joints",
+ "what": "A physics engine for jointed bodies that touch things: arms, legs, hands. Open source from Google DeepMind, much used to train and test control. It is not a full robot app with ROS built in.",
+ "tell": "Describe the model in MJCF (it can also load URDF). pip install mujoco, step the simulation at a small fixed time step and check contacts in the viewer. For training many robots at once use MuJoCo Warp or MJX, and check which features each supports.",
+ "words": "deepmind mjcf mjx warp contact dynamics legged rl training",
+ "image": "pictures/mujoco.svg",
+ "url": "https://mujoco.readthedocs.io/en/stable/overview.html",
+ "pick": "Pick for arms, legs and training policies: light and quick.",
+ "ready": [
+  {
+   "name": "MuJoCo",
+   "by": "Google DeepMind",
+   "url": "https://mujoco.org",
+   "code": "https://github.com/google-deepmind/mujoco",
+   "licence": "Apache-2.0",
+   "note": "C API, Python bindings and a viewer."
+  }
+ ],
+ "links": [
+  "sim-to-real",
+  "reinforcement-learning",
+  "isaac-sim"
+ ],
+ "colour": "#74a9f7"
+}

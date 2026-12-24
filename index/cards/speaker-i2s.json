@@ -1,0 +1,36 @@
+{
+ "id": "speaker-i2s",
+ "topic": "microcontrollers",
+ "name": "I2S audio",
+ "when": "either",
+ "say": "Make my board play real sound",
+ "what": "I2S is a few wires that carry digital sound between chips. Add a small amplifier board and speaker and you can play recordings or speech; a microphone works the same way in reverse.",
+ "tell": "Use a board with I2S, connect bit clock, word select and data to an amplifier such as the MAX98357A, and power it separately if it is loud. Feed audio from a buffer so it never runs dry.",
+ "words": "speaker sound mp3 amplifier max98357 microphone dac digital music voice",
+ "image": "pictures/speaker-i2s.svg",
+ "ready": [
+  {
+   "name": "Arduino Audio Tools",
+   "by": "pschatzmann",
+   "url": "https://github.com/pschatzmann/arduino-audio-tools",
+   "code": "https://github.com/pschatzmann/arduino-audio-tools",
+   "licence": "GPL-3.0",
+   "note": "Play, record and stream. GPL."
+  },
+  {
+   "name": "ESP32-audioI2S",
+   "by": "schreibfaul1",
+   "url": "https://github.com/schreibfaul1/ESP32-audioI2S",
+   "code": "https://github.com/schreibfaul1/ESP32-audioI2S",
+   "licence": "GPL-3.0",
+   "note": "Multi-core ESP32s with PSRAM. GPL."
+  }
+ ],
+ "links": [
+  "teensy",
+  "esp32",
+  "sample-rate"
+ ],
+ "url": "https://learn.adafruit.com/adafruit-max98357-i2s-class-d-mono-amp",
+ "colour": "#56c7c0"
+}

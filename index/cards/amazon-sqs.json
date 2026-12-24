@@ -1,0 +1,29 @@
+{
+ "id": "amazon-sqs",
+ "topic": "event-streaming",
+ "name": "Amazon SQS",
+ "when": "either",
+ "say": "A queue on AWS that I don’t have to run",
+ "what": "Amazon’s hosted queue. A worker takes a message, which hides for a while, then deletes it. If the worker dies, it comes back. It is not a log: deleted messages are gone.",
+ "tell": "Delete a message only after the job succeeds, and set the visibility timeout (default 30 seconds) longer than the job. Add a dead-letter queue. Messages are kept 4 days by default, 14 at most. Use a FIFO queue only when order matters.",
+ "words": "amazon serverless managed visibility timeout cloud simple queuing hosted jobs",
+ "image": "pictures/amazon-sqs.svg",
+ "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html",
+ "pick": "The default job queue if you are already on AWS.",
+ "links": [
+  "queue",
+  "dead-letter-queue",
+  "message-acknowledgement"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "poison-message",
+    "message-ordering"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "redpanda",
+ "topic": "event-streaming",
+ "name": "Redpanda",
+ "when": "either",
+ "say": "I want Kafka with less to set up",
+ "what": "A server that speaks Kafka’s protocol, so Kafka clients work with it, shipped as a single program. It is no longer open source: from version 26.3 its code is closed, and the free edition has a core limit.",
+ "tell": "Point ordinary Kafka clients at it and test the features you rely on. Read its licence first: the Community Edition is free up to 50 cores in total across your organisation; more needs a paid key. Versions since 26.3 ship without source code.",
+ "words": "kafka compatible streaming single binary c++ no jvm vectorized",
+ "image": "pictures/redpanda.svg",
+ "url": "https://docs.redpanda.com/streaming/current/get-started/intro-to-events/",
+ "pick": "Kafka clients, simpler to run, and you accept its licence limits.",
+ "links": [
+  "kafka",
+  "schema-registry"
+ ],
+ "next": [
+  {
+   "ask": "What format are the messages?",
+   "of": [
+    "json",
+    "avro",
+    "protobuf"
+   ]
+  },
+  {
+   "ask": "How long do you keep them?",
+   "of": [
+    "retention-log",
+    "log-compaction"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "consumer-lag",
+    "poison-message",
+    "message-ordering"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

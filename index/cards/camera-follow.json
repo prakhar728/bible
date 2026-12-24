@@ -1,0 +1,43 @@
+{
+ "id": "camera-follow",
+ "topic": "game-systems",
+ "name": "Camera follow",
+ "when": "now",
+ "say": "Keep the screen on my character",
+ "what": "The view moves with the player through a world bigger than the screen. Locked rigidly it can feel jerky; too lazy and you can't see where you're heading.",
+ "tell": "Ease the camera towards the player using frame time, keep it inside the level's edges, and update it after the player has moved. Godot: Camera2D with position smoothing and limits.",
+ "words": "scrolling camera tracking view smooth screen moves with player",
+ "image": "pictures/camera-follow.svg",
+ "try": {
+  "off": "pictures/camera-follow-off.svg",
+  "on": "pictures/camera-follow-on.svg",
+  "see": "Off, the hero walks out of view. On, the view goes with them."
+ },
+ "url": "https://www.gamedeveloper.com/design/scroll-back-the-theory-and-practice-of-cameras-in-side-scrollers",
+ "ready": [
+  {
+   "name": "Phantom Camera",
+   "by": "ramokz",
+   "url": "https://phantom-camera.dev/",
+   "code": "https://github.com/ramokz/phantom-camera",
+   "licence": "MIT",
+   "note": "Godot 4. Follow and smoothing modes."
+  }
+ ],
+ "links": [
+  "camera-dead-zone",
+  "camera-look-ahead",
+  "screen-shake"
+ ],
+ "next": [
+  {
+   "ask": "How should it move?",
+   "of": [
+    "camera-dead-zone",
+    "camera-look-ahead"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

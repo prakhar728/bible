@@ -1,0 +1,32 @@
+{
+ "id": "amazon-kinesis",
+ "topic": "event-streaming",
+ "name": "Amazon Kinesis",
+ "when": "either",
+ "say": "A replayable stream on AWS, run for me",
+ "what": "AWS’s hosted event log, called Kinesis Data Streams. Records are spread over shards and stay readable for a set time. It does not speak Kafka’s protocol.",
+ "tell": "Pick a partition key with many different values so the load spreads. Records are kept 24 hours by default and can be kept up to 365 days, at extra cost. Choose on-demand or provisioned capacity, and track how far behind each reader is.",
+ "words": "amazon data streams shards clickstream managed ingestion",
+ "image": "pictures/amazon-kinesis.svg",
+ "url": "https://docs.aws.amazon.com/streams/latest/dev/key-concepts.html",
+ "aka": [
+  "Kinesis Data Streams"
+ ],
+ "pick": "Replayable streams on AWS without running Kafka.",
+ "links": [
+  "kafka",
+  "partition-key",
+  "consumer-lag"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "consumer-lag",
+    "poison-message"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

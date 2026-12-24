@@ -1,0 +1,34 @@
+{
+ "id": "delayed-job",
+ "topic": "event-streaming",
+ "name": "Delayed job",
+ "when": "either",
+ "say": "Send this in two days, not now",
+ "what": "A job put in the queue with a time on it, and not handed to a worker before then. It may run a bit late, never exactly on the second, and the thing it refers to may have changed.",
+ "tell": "Store the run time in UTC and re-check at run time that the action is still wanted. Keep a way to cancel. Check your tool’s limit: Amazon SQS delays at most 15 minutes, Celery advises minutes only, and Pulsar delays only shared or key_shared subscriptions.",
+ "words": "schedule later run at time deferred scheduled message eta",
+ "image": "pictures/delayed-job.svg",
+ "url": "https://docs.bullmq.io/guide/jobs/delayed",
+ "links": [
+  "cron-job",
+  "queue",
+  "cancel-job"
+ ],
+ "next": [
+  {
+   "ask": "Which tool holds it until then?",
+   "of": [
+    "bullmq",
+    "celery",
+    "sidekiq",
+    "oban",
+    "hangfire",
+    "postgres-queue",
+    "azure-service-bus",
+    "pulsar",
+    "amazon-sqs"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

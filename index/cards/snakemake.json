@@ -1,0 +1,34 @@
+{
+ "id": "snakemake",
+ "topic": "science-computing",
+ "name": "Snakemake",
+ "when": "later",
+ "say": "Only redo the steps that changed",
+ "what": "A workflow tool where each rule says which files go in and come out, written in a Python-based language. It works out the order and skips work that is already up to date.",
+ "tell": "Snakemake: one rule per step with explicit inputs and outputs, a config file for settings and a conda or container environment per rule. Do a dry run with -n first, and use a cluster plugin instead of submitting jobs by hand.",
+ "words": "pipeline workflow rules python make files dependencies rerun",
+ "image": "pictures/snakemake.svg",
+ "try": {
+  "off": "pictures/snakemake-off.svg",
+  "on": "pictures/snakemake-on.svg",
+  "see": "One input changes. Off, every step reruns. On, only the steps after it."
+ },
+ "url": "https://snakemake.readthedocs.io/en/stable/",
+ "links": [
+  "nextflow",
+  "reproducible-research",
+  "workflow-orchestrator"
+ ],
+ "pick": "Pick this if you know Python and think in files.",
+ "ready": [
+  {
+   "name": "Snakemake",
+   "by": "Snakemake team",
+   "url": "https://snakemake.github.io",
+   "code": "https://github.com/snakemake/snakemake",
+   "licence": "MIT",
+   "note": "Python-based. Laptop to cluster."
+  }
+ ],
+ "colour": "#a793f5"
+}

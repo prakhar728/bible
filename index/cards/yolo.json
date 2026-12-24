@@ -1,0 +1,62 @@
+{
+ "id": "yolo",
+ "topic": "computer-vision",
+ "name": "YOLO",
+ "when": "either",
+ "say": "Spot things in live video, fast",
+ "what": "A family of models that finds every object in a picture in one quick pass, so it can keep up with video. Several popular versions are AGPL, which can bind your whole app to the same licence.",
+ "tell": "Use a small YOLO model first and go bigger only if it misses things. Before writing code, check the licence of that exact version: Ultralytics versions are AGPL-3.0 or paid, and some others are GPL. For a closed app without a paid licence, pick an Apache-licensed detector such as RF-DETR.",
+ "words": "you only look once real time detector live camera boxes ultralytics darknet",
+ "image": "pictures/yolo.svg",
+ "url": "https://en.wikipedia.org/wiki/You_Only_Look_Once",
+ "aka": [
+  "You Only Look Once"
+ ],
+ "links": [
+  "object-detection",
+  "non-max-suppression",
+  "instance-segmentation"
+ ],
+ "ready": [
+  {
+   "name": "Ultralytics YOLO",
+   "by": "Ultralytics",
+   "url": "https://docs.ultralytics.com/",
+   "code": "https://github.com/ultralytics/ultralytics",
+   "licence": "AGPL-3.0",
+   "note": "AGPL, or paid licence. Python."
+  }
+ ],
+ "pick": "Pick this for fast boxes on video, after checking the licence.",
+ "next": [
+  {
+   "ask": "Where will the model run?",
+   "of": [
+    "onnx-runtime",
+    "tflite",
+    "coreml",
+    "edge-ai-camera"
+   ]
+  },
+  {
+   "ask": "How will you label your own photos?",
+   "of": [
+    "cvat",
+    "label-studio"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "vision-bias",
+    "overfitting",
+    "class-imbalance",
+    "model-drift",
+    "data-leakage"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

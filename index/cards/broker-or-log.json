@@ -1,0 +1,36 @@
+{
+ "id": "broker-or-log",
+ "topic": "event-streaming",
+ "name": "Queue or log",
+ "when": "now",
+ "say": "Which queue thing should I actually use?",
+ "what": "A queue hands each job to a worker and forgets it once done. A log keeps every message for a set time, so it can be read again. Pick by how much arrives and whether you need the past.",
+ "tell": "Before choosing, write down the messages per second at peak and whether anyone must re-read old ones. If the app already has Postgres and the load is modest, start there. Add a broker for many services or heavy load, and a log only if replay matters.",
+ "words": "which broker to choose compare messaging pick technology high volume decide",
+ "image": "pictures/broker-or-log.svg",
+ "url": "https://kafka.apache.org/intro/",
+ "links": [
+  "message-broker",
+  "queue",
+  "event-replay"
+ ],
+ "next": [
+  {
+   "ask": "How much, and must it be replayed?",
+   "of": [
+    "postgres-queue",
+    "rabbitmq",
+    "amazon-sqs",
+    "kafka",
+    "redis-streams",
+    "nats",
+    "google-pubsub",
+    "azure-service-bus",
+    "amazon-kinesis",
+    "pulsar",
+    "redpanda"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

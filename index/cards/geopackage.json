@@ -1,0 +1,19 @@
+{
+ "id": "geopackage",
+ "topic": "geospatial",
+ "name": "GeoPackage",
+ "when": "either",
+ "say": "Put all my map layers in one file",
+ "what": "One file, really an SQLite database, that holds many layers of shapes or map tiles with their coordinate systems. Handy offline, but it is not built for many people writing at once.",
+ "tell": "Use GeoPackage (.gpkg) for exchanging or carrying GIS data: one layer per table, with a spatial index and a declared coordinate system. Open it with GDAL, QGIS or GeoPandas. For shared live editing use a database server such as PostGIS.",
+ "words": "gpkg single database file offline layers ogc gis format",
+ "image": "pictures/geopackage.svg",
+ "url": "https://www.geopackage.org/",
+ "pick": "Pick this as the safe default for a file people open in GIS.",
+ "links": [
+  "shapefile",
+  "sqlite",
+  "postgis"
+ ],
+ "colour": "#78cc8f"
+}

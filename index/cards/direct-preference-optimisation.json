@@ -1,0 +1,48 @@
+{
+ "id": "direct-preference-optimisation",
+ "topic": "ai-training",
+ "name": "DPO",
+ "aka": [
+  "Direct preference optimisation"
+ ],
+ "when": "either",
+ "say": "Show it which answer I like better",
+ "what": "Direct preference optimisation: you give pairs of a better and a worse answer to the same prompt, and the model learns to lean towards the better one. No separate judge model is needed.",
+ "tell": "Collect rows of prompt, chosen and rejected. Keep the two answers different in the thing you care about, not just in length. Usually run it after instruction tuning, and check that answers did not simply get longer or more flattering.",
+ "words": "preference tuning chosen rejected pairs thumbs up down ab better answer",
+ "image": "pictures/direct-preference-optimisation.svg",
+ "url": "https://huggingface.co/docs/trl/dpo_trainer",
+ "links": [
+  "rlhf",
+  "instruction-tuning",
+  "pairwise-comparison"
+ ],
+ "pick": "Pick this if you have better-versus-worse pairs, not one right answer.",
+ "next": [
+  {
+   "ask": "Which tool will train it?",
+   "of": [
+    "hugging-face-trl",
+    "unsloth",
+    "axolotl"
+   ]
+  },
+  {
+   "ask": "How much of the model should change?",
+   "of": [
+    "lora",
+    "qlora",
+    "full-fine-tuning"
+   ]
+  },
+  {
+   "ask": "How will you know it worked?",
+   "of": [
+    "golden-answers",
+    "regression-eval",
+    "loss-curve"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

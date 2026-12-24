@@ -1,0 +1,29 @@
+{
+ "id": "polars",
+ "topic": "science-computing",
+ "name": "Polars",
+ "when": "either",
+ "say": "Pandas is too slow for my big table",
+ "what": "A fast table library for Python, Rust and more that uses all your cores and can plan a whole query before running it. Its style differs from pandas, so code needs rewriting.",
+ "tell": "Polars: start big reads with scan_csv or scan_parquet, chain filter, group_by and select as expressions, then call collect() once. There is no row index as in pandas, so keep keys as ordinary columns.",
+ "words": "dataframe fast csv rust lazy query alternative multicore large file",
+ "image": "pictures/polars.svg",
+ "url": "https://docs.pola.rs/",
+ "links": [
+  "pandas",
+  "dask",
+  "duckdb"
+ ],
+ "pick": "Pick this for one machine and big tables, if rewriting is fine.",
+ "ready": [
+  {
+   "name": "Polars",
+   "by": "Polars team",
+   "url": "https://pola.rs",
+   "code": "https://github.com/pola-rs/polars",
+   "licence": "MIT",
+   "note": "Python, Rust, R and Node.js."
+  }
+ ],
+ "colour": "#a793f5"
+}

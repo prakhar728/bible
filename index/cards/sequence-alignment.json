@@ -1,0 +1,49 @@
+{
+ "id": "sequence-alignment",
+ "topic": "science-computing",
+ "name": "Sequence alignment",
+ "when": "either",
+ "say": "Line up two DNA strings and spot changes",
+ "what": "Arranges DNA, RNA or protein sequences so matching parts sit together, with gaps where letters were added or lost. A good score doesn’t by itself prove two things are related.",
+ "tell": "Decide whether you need the whole length (global), the best matching stretch (local) or short reads mapped to a genome, then use a tool made for that. Record the tool, version and scoring settings. An expert must check conclusions.",
+ "words": "align dna compare genes gaps match mismatch mapping reads genome",
+ "image": "pictures/sequence-alignment.svg",
+ "try": {
+  "off": "pictures/sequence-alignment-off.svg",
+  "on": "pictures/sequence-alignment-on.svg",
+  "see": "The same two strings. A gap slides the letters into step."
+ },
+ "url": "https://en.wikipedia.org/wiki/Sequence_alignment",
+ "links": [
+  "edit-distance",
+  "fasta-fastq",
+  "dynamic-programming"
+ ],
+ "ready": [
+  {
+   "name": "minimap2",
+   "by": "Heng Li",
+   "url": "https://github.com/lh3/minimap2#readme",
+   "code": "https://github.com/lh3/minimap2",
+   "licence": "MIT",
+   "note": "Maps DNA or mRNA reads. Command line."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "biopython",
+    "blast-search"
+   ]
+  },
+  {
+   "ask": "What files will you meet?",
+   "of": [
+    "fasta-fastq"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

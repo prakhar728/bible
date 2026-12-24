@@ -1,0 +1,18 @@
+{
+ "id": "encoder",
+ "topic": "robotics",
+ "name": "Encoder",
+ "when": "now",
+ "say": "Count how far the wheel has turned",
+ "what": "A sensor on a shaft that reports rotation. Incremental ones send pulses you count from a starting point; absolute ones know the angle as soon as power comes on.",
+ "tell": "For speed and distance use a quadrature encoder (two signals, so direction is known) and count with hardware interrupts or a counter peripheral so pulses are not missed. Use an absolute encoder where the angle must be known at power-up.",
+ "words": "rotary shaft quadrature pulses ticks absolute incremental hall sensor wheel counter",
+ "image": "pictures/encoder.svg",
+ "url": "https://en.wikipedia.org/wiki/Rotary_encoder",
+ "links": [
+  "odometry",
+  "pid-controller",
+  "interrupt"
+ ],
+ "colour": "#74a9f7"
+}

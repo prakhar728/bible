@@ -1,0 +1,32 @@
+{
+ "id": "rlhf",
+ "topic": "ai-training",
+ "name": "RLHF",
+ "aka": [
+  "Reinforcement learning from human feedback"
+ ],
+ "when": "either",
+ "say": "Let people’s ratings steer how it behaves",
+ "what": "Reinforcement learning from human feedback: people rank answers, a second model learns those tastes, then the main model is trained to score well with it. Powerful, but fiddly and easy to game.",
+ "tell": "Unless you have many ranked answers and time to tune, try DPO first. For RLHF: instruction-tune, collect rankings, train a reward model and test it on unseen rankings, then optimise against it and read samples for reward hacking.",
+ "words": "human feedback ratings ppo chatgpt alignment rank answers",
+ "image": "pictures/rlhf.svg",
+ "url": "https://huggingface.co/blog/rlhf",
+ "ready": [
+  {
+   "name": "OpenRLHF",
+   "by": "OpenRLHF team",
+   "url": "https://openrlhf.readthedocs.io/",
+   "code": "https://github.com/OpenRLHF/OpenRLHF",
+   "licence": "Apache-2.0",
+   "note": "Built on Ray and vLLM, for many GPUs."
+  }
+ ],
+ "links": [
+  "reward-model",
+  "direct-preference-optimisation",
+  "reinforcement-learning"
+ ],
+ "pick": "For teams with lots of rankings who need more than DPO gives.",
+ "colour": "#f5a25d"
+}

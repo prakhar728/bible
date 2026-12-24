@@ -1,0 +1,37 @@
+{
+ "id": "mean-reversion",
+ "topic": "quant-trading",
+ "name": "Mean reversion",
+ "when": "either",
+ "say": "Bet that it drifts back to normal",
+ "what": "A rule built on the idea that a price far from its recent average tends to come back. Sometimes it does not: the average itself moves, and losses can grow while the rule waits.",
+ "tell": "Say what “normal” is (which average, over how long), how far counts as far, and when to give up. Test it including the cases where the price never comes back, with costs.",
+ "words": "snap back to average buy the dip range bound reverting oversold",
+ "image": "pictures/mean-reversion.svg",
+ "url": "https://en.wikipedia.org/wiki/Mean_reversion_(finance)",
+ "pick": "Pick this to test whether big moves tend to undo.",
+ "links": [
+  "momentum-strategy",
+  "moving-average",
+  "pairs-trading"
+ ],
+ "next": [
+  {
+   "ask": "How will you test it on old data?",
+   "of": [
+    "event-driven-backtest",
+    "vectorised-backtest"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "overfitting-strategy",
+    "transaction-costs",
+    "slippage"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

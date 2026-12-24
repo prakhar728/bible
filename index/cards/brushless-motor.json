@@ -1,0 +1,28 @@
+{
+ "id": "brushless-motor",
+ "topic": "robotics",
+ "name": "Brushless motor",
+ "when": "either",
+ "say": "A small motor that spins fast and lasts",
+ "what": "A motor with magnets on the turning part and coils switched by electronics instead of brushes. Efficient and powerful for its size, but it cannot run from a plain battery: it needs a controller.",
+ "tell": "Match voltage, current and the speed rating (KV) to the load and battery. Drive it with an ESC for propellers, or a field-oriented control driver with a position sensor when you need smooth slow motion. Fuse the power and remove propellers while testing.",
+ "words": "bldc esc drone motor foc kv outrunner",
+ "image": "pictures/brushless-motor.svg",
+ "url": "https://en.wikipedia.org/wiki/Brushless_DC_electric_motor",
+ "ready": [
+  {
+   "name": "SimpleFOC",
+   "by": "SimpleFOC community",
+   "url": "https://simplefoc.com",
+   "code": "https://github.com/simplefoc/Arduino-FOC",
+   "licence": "MIT",
+   "note": "Arduino library for smooth BLDC control."
+  }
+ ],
+ "links": [
+  "motor-driver",
+  "servo-motor",
+  "drone-flight-controller"
+ ],
+ "colour": "#74a9f7"
+}

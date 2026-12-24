@@ -1,0 +1,42 @@
+{
+ "id": "can-bus",
+ "topic": "microcontrollers",
+ "name": "CAN bus",
+ "when": "either",
+ "say": "Many boards chatting in a noisy machine",
+ "what": "A two-wire network where many controllers share messages, built for cars and machines where electrical noise is heavy. It needs a transceiver chip and a resistor at each end, and has no built-in security.",
+ "tell": "Use a CAN controller plus a transceiver, run the pair as a twisted bus with a 120 ohm resistor at each end, and give every message a unique ID (lower wins). Don't send on a real vehicle's bus without expert checks: it can affect safety.",
+ "words": "controller area network car obd vehicle robot canh canl transceiver automotive",
+ "image": "pictures/can-bus.svg",
+ "try": {
+  "off": "pictures/can-bus-off.svg",
+  "on": "pictures/can-bus-on.svg",
+  "see": "Noise hits the wire. Off, one wire garbles. On, the two-wire pair gets through."
+ },
+ "ready": [
+  {
+   "name": "python-can",
+   "by": "Brian Thorne and others",
+   "url": "https://python-can.readthedocs.io",
+   "code": "https://github.com/hardbyte/python-can",
+   "licence": "LGPL-3.0",
+   "note": "Python on a computer. LGPL."
+  },
+  {
+   "name": "arduino-mcp2515",
+   "by": "autowp",
+   "url": "https://github.com/autowp/arduino-mcp2515",
+   "code": "https://github.com/autowp/arduino-mcp2515",
+   "licence": "MIT",
+   "note": "Arduino, for MCP2515 modules."
+  }
+ ],
+ "links": [
+  "uart",
+  "stm32",
+  "i2c"
+ ],
+ "url": "https://en.wikipedia.org/wiki/CAN_bus",
+ "pick": "Pick this for wired links in cars and noisy machines.",
+ "colour": "#56c7c0"
+}

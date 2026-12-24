@@ -1,0 +1,47 @@
+{
+ "id": "tile-server",
+ "topic": "geospatial",
+ "name": "Tile server",
+ "when": "later",
+ "say": "Serve map squares from my own data",
+ "what": "A program that hands out map tiles to apps, from a database or tile files. It gives you control and live data, and in return you run, cache and update it.",
+ "tell": "Serve tiles from your own data (Martin: PostGIS, PMTiles or MBTiles; TileServer GL: MBTiles with styles). Martin makes vector tiles, which Leaflet cannot draw without a plugin. Put a cache or CDN in front, limit which tables are public, and set CORS. If the data rarely changes, consider a static PMTiles file instead.",
+ "words": "martin tileserver gl mbtiles self host map server mvt serve tiles",
+ "image": "pictures/tile-server.svg",
+ "url": "https://maplibre.org/martin/",
+ "pick": "Pick this when map data changes often.",
+ "ready": [
+  {
+   "name": "Martin",
+   "by": "MapLibre",
+   "url": "https://maplibre.org/martin/",
+   "code": "https://github.com/maplibre/martin",
+   "licence": "Apache-2.0",
+   "note": "Vector tiles from PostGIS or files."
+  },
+  {
+   "name": "TileServer GL",
+   "by": "MapTiler",
+   "url": "https://tileserver.readthedocs.io/en/latest/",
+   "code": "https://github.com/maptiler/tileserver-gl",
+   "licence": "BSD-2-Clause",
+   "note": "Vector and drawn tiles from MBTiles."
+  }
+ ],
+ "links": [
+  "pmtiles",
+  "map-tiles",
+  "vector-tiles"
+ ],
+ "next": [
+  {
+   "ask": "What draws the map?",
+   "of": [
+    "maplibre",
+    "openlayers",
+    "leaflet"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,79 @@
+{
+ "id": "kafka",
+ "topic": "event-streaming",
+ "name": "Apache Kafka",
+ "when": "either",
+ "say": "Keep every event so I can replay it",
+ "what": "A log spread over several servers. Events are added at the end and stay for a set time, so many apps can read them, each at its own pace. It is a lot to run for a small job.",
+ "tell": "Use Kafka 4 or later (no ZooKeeper). Choose a key so related events share a partition, set retention per topic (default 7 days), keep copies on separate servers, and make consumers safe to run twice. For plain job queues, 4.2 and later has share groups.",
+ "words": "log broker streaming firehose distributed apache brokers ingestion",
+ "image": "pictures/kafka.svg",
+ "url": "https://kafka.apache.org/intro/",
+ "pick": "The usual choice for heavy event streams that must be replayed.",
+ "ready": [
+  {
+   "name": "confluent-kafka-python",
+   "by": "Confluent",
+   "url": "https://github.com/confluentinc/confluent-kafka-python",
+   "code": "https://github.com/confluentinc/confluent-kafka-python",
+   "licence": "Apache-2.0",
+   "note": "Python client."
+  },
+  {
+   "name": "confluent-kafka-javascript",
+   "by": "Confluent",
+   "url": "https://github.com/confluentinc/confluent-kafka-javascript",
+   "code": "https://github.com/confluentinc/confluent-kafka-javascript",
+   "licence": "MIT",
+   "note": "Node: @confluentinc/kafka-javascript."
+  },
+  {
+   "name": "franz-go",
+   "by": "Travis Bischel",
+   "url": "https://github.com/twmb/franz-go",
+   "code": "https://github.com/twmb/franz-go",
+   "licence": "BSD-3-Clause",
+   "note": "Go client, pure Go."
+  }
+ ],
+ "links": [
+  "consumer-group",
+  "kafka-connect",
+  "redpanda"
+ ],
+ "next": [
+  {
+   "ask": "What format are the messages?",
+   "of": [
+    "json",
+    "avro",
+    "protobuf"
+   ]
+  },
+  {
+   "ask": "How long do you keep them?",
+   "of": [
+    "retention-log",
+    "log-compaction"
+   ]
+  },
+  {
+   "ask": "How does data get in and out?",
+   "of": [
+    "kafka-connect",
+    "debezium"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "consumer-lag",
+    "poison-message",
+    "message-ordering"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

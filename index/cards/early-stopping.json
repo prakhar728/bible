@@ -1,0 +1,23 @@
+{
+ "id": "early-stopping",
+ "topic": "ai-training",
+ "name": "Early stopping",
+ "when": "now",
+ "say": "Stop before it starts memorising",
+ "what": "Training is halted when the score on unseen examples stops improving, and the best saved version is kept. Stop on too short a wobble and you quit early.",
+ "tell": "Evaluate on a validation set at regular intervals, save a checkpoint each time it improves, and stop after several checks with no improvement. Keep a separate final test set that played no part in choosing.",
+ "words": "stop training early patience best saved model overtraining validation",
+ "image": "pictures/early-stopping.svg",
+ "try": {
+  "off": "pictures/early-stopping-off.svg",
+  "on": "pictures/early-stopping-on.svg",
+  "see": "Off, unseen error climbs again. On, training stops at the bottom."
+ },
+ "url": "https://en.wikipedia.org/wiki/Early_stopping",
+ "links": [
+  "loss-curve",
+  "overfitting",
+  "train-test-split"
+ ],
+ "colour": "#f5a25d"
+}

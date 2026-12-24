@@ -1,0 +1,43 @@
+{
+ "id": "esphome",
+ "topic": "microcontrollers",
+ "name": "ESPHome",
+ "when": "either",
+ "say": "Make smart home sensors without coding",
+ "what": "You describe the board and its sensors in a short text file, and ESPHome builds and installs the firmware. Works closely with Home Assistant. Unusual logic is harder than in real code.",
+ "tell": "Write one YAML file per device, keep Wi-Fi and API secrets in secrets.yaml, enable encryption on the API and a password for updates, and check the component's page for the exact sensor and pins. Don't wire mains yourself: use certified devices. Keep ESPHome up to date, and never expose a device's web page to the internet.",
+ "words": "no code smart home sensor firmware text settings diy wifi switch",
+ "image": "pictures/esphome.svg",
+ "pick": "Pick this for home sensors and switches with little or no code.",
+ "ready": [
+  {
+   "name": "ESPHome",
+   "by": "Open Home Foundation",
+   "url": "https://esphome.io",
+   "code": "https://github.com/esphome/esphome",
+   "licence": "GPL-3.0",
+   "note": "GPL C++; Python parts are MIT."
+  }
+ ],
+ "links": [
+  "home-assistant",
+  "esp32",
+  "wifi-provisioning"
+ ],
+ "url": "https://esphome.io/",
+ "next": [
+  {
+   "ask": "What should it sense?",
+   "of": [
+    "temperature-sensor",
+    "motion-sensor",
+    "ultrasonic-sensor",
+    "soil-moisture-sensor",
+    "gas-sensor",
+    "load-cell",
+    "current-sensor"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

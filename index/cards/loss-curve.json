@@ -1,0 +1,28 @@
+{
+ "id": "loss-curve",
+ "topic": "ai-training",
+ "name": "Loss curve",
+ "when": "now",
+ "say": "Is the training actually working?",
+ "what": "A chart of how wrong the model is as training goes on. Falling is good. If it keeps falling on your examples but rises on unseen ones, the model is memorising.",
+ "tell": "Plot training loss and held-out (validation) loss on one chart for every run. Look for: flat (not learning), jagged or exploding (rate too high, bad data), gap widening (overfitting). Also read real outputs: low loss is not proof of good answers.",
+ "words": "training graph validation loss chart going down plateau spikes",
+ "image": "pictures/loss-curve.svg",
+ "url": "https://developers.google.com/machine-learning/crash-course/overfitting/interpreting-loss-curves",
+ "ready": [
+  {
+   "name": "TensorBoard",
+   "by": "Google",
+   "url": "https://www.tensorflow.org/tensorboard",
+   "code": "https://github.com/tensorflow/tensorboard",
+   "licence": "Apache-2.0",
+   "note": "Local charts; works with PyTorch too."
+  }
+ ],
+ "links": [
+  "weights-and-biases",
+  "overfitting",
+  "early-stopping"
+ ],
+ "colour": "#f5a25d"
+}

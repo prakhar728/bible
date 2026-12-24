@@ -1,0 +1,34 @@
+{
+ "id": "priority-queue-jobs",
+ "topic": "event-streaming",
+ "name": "Job priority",
+ "when": "later",
+ "say": "Let urgent jobs skip the line",
+ "what": "Waiting jobs carry a rank, and workers take higher ranks first. A job already running is not interrupted, and with a steady stream of urgent work the low ones may wait for ever.",
+ "tell": "Use a few levels. Check which number wins: higher in RabbitMQ, lower in BullMQ and Oban, and in Celery it depends on the broker. RabbitMQ quorum queues need 4.3 for strict priority. Don’t let prefetched jobs block urgent ones, or low ones starve.",
+ "words": "vip jobs first urgent jump the line high low starvation",
+ "image": "pictures/priority-queue-jobs.svg",
+ "url": "https://www.rabbitmq.com/docs/priority",
+ "links": [
+  "priority-queue",
+  "queue",
+  "priority-levels"
+ ],
+ "try": {
+  "off": "pictures/priority-queue-jobs-off.svg",
+  "on": "pictures/priority-queue-jobs-on.svg",
+  "see": "Off, the urgent job waits at the back. On, it goes to the front."
+ },
+ "next": [
+  {
+   "ask": "Which tool does the ranking?",
+   "of": [
+    "bullmq",
+    "rabbitmq",
+    "celery",
+    "oban"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

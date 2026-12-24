@@ -1,0 +1,32 @@
+{
+ "id": "map-matching",
+ "topic": "geospatial",
+ "name": "Map matching",
+ "when": "later",
+ "say": "Snap a wobbly GPS track to the road",
+ "what": "Works out which roads a noisy trail of GPS points most likely followed. Great for trip logs and distance, but it can pick a parallel road, and it fails where roads are missing from the map.",
+ "tell": "Send the trace with timestamps in order to a map-matching service (OSRM match, Valhalla trace_route) with the right travel mode. Keep the raw points, split at long gaps, check confidence or unmatched points, and do not force walks across parks onto roads.",
+ "words": "snap to road gps trace cleanup trip track noisy trajectory",
+ "image": "pictures/map-matching.svg",
+ "try": {
+  "off": "pictures/map-matching-off.svg",
+  "on": "pictures/map-matching-on.svg",
+  "see": "The same drive. On, the zigzag points settle onto the road actually taken."
+ },
+ "url": "https://en.wikipedia.org/wiki/Map_matching",
+ "links": [
+  "gnss-accuracy",
+  "route-recording",
+  "live-location-tracking"
+ ],
+ "next": [
+  {
+   "ask": "What matches the trace?",
+   "of": [
+    "osrm",
+    "valhalla"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

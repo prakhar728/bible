@@ -1,0 +1,23 @@
+{
+ "id": "interrupt",
+ "topic": "microcontrollers",
+ "name": "Interrupt",
+ "when": "later",
+ "say": "React the instant the button is pressed",
+ "what": "A signal that makes the chip drop what it's doing, run a short function, then carry on. It catches quick events a busy loop would miss. Long or careless handlers cause strange bugs.",
+ "tell": "Keep the handler tiny: record that it happened and return. Do the real work in the main loop or a task, mark shared variables volatile (or use a queue), and never wait, print or allocate memory inside it. Debounce buttons.",
+ "words": "isr attachinterrupt pin instantly missed press handler irq edge triggered",
+ "image": "pictures/interrupt.svg",
+ "try": {
+  "off": "pictures/interrupt-off.svg",
+  "on": "pictures/interrupt-on.svg",
+  "see": "A ball crosses the gate mid-task. Off, it is missed. On, the counter catches it."
+ },
+ "links": [
+  "button-debouncing",
+  "freertos",
+  "deep-sleep"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Interrupt",
+ "colour": "#56c7c0"
+}

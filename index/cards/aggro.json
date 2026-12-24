@@ -1,0 +1,44 @@
+{
+ "id": "aggro",
+ "topic": "game-systems",
+ "name": "Aggro range",
+ "when": "now",
+ "say": "Enemies ignore me until I get close",
+ "what": "The distance at which an enemy notices you and starts chasing. It lets players choose their fights. Without a way to give up, enemies follow forever or pile up.",
+ "tell": "Give each enemy a detection radius that starts a chase, and a larger give-up distance or time after which it walks home, so it doesn't flicker at the edge. Show a clear reaction when it notices the player.",
+ "words": "aggression detection radius enemy notice chase pull mmo threat",
+ "image": "pictures/aggro.svg",
+ "aka": [
+  "Aggro"
+ ],
+ "try": {
+  "off": "pictures/aggro-off.svg",
+  "on": "pictures/aggro-on.svg",
+  "see": "Off, every enemy rushes you at once. On, only the one you walk up to."
+ },
+ "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms#aggro",
+ "links": [
+  "telegraphing",
+  "stealth-system"
+ ],
+ "next": [
+  {
+   "ask": "How does it decide what to do?",
+   "of": [
+    "finite-state-machine",
+    "behaviour-tree",
+    "utility-ai",
+    "goap"
+   ]
+  },
+  {
+   "ask": "How does it get to the player?",
+   "of": [
+    "pathfinding",
+    "steering-behaviour",
+    "navmesh"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

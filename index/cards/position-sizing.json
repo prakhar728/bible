@@ -1,0 +1,24 @@
+{
+ "id": "position-sizing",
+ "topic": "quant-trading",
+ "name": "Position sizing",
+ "when": "now",
+ "say": "How much should each trade be?",
+ "what": "A fixed rule for how big each trade is, for example by the share of the account you could lose on it. It cannot make a bad rule good, and price jumps can make the loss bigger than planned.",
+ "tell": "Work out the size in code from account value, a preset maximum loss per trade and the distance to the exit. Round down to the allowed step and refuse the order if it is below the minimum or above a cap.",
+ "words": "trade size how many shares lot size stake amount sizing bet",
+ "image": "pictures/position-sizing.svg",
+ "pick": "Pick this to cap what any one trade can cost.",
+ "links": [
+  "risk-limit",
+  "stop-loss",
+  "max-drawdown"
+ ],
+ "try": {
+  "off": "pictures/position-sizing-off.svg",
+  "on": "pictures/position-sizing.svg",
+  "see": "One bad trade. Off, everything was in it. On, only a small scoop."
+ },
+ "url": "https://www.quantconnect.com/docs/v2/writing-algorithms/trading-and-orders/position-sizing",
+ "colour": "#78cc8f"
+}

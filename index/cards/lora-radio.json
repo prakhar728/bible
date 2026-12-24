@@ -1,0 +1,51 @@
+{
+ "id": "lora-radio",
+ "topic": "microcontrollers",
+ "name": "LoRa radio",
+ "when": "either",
+ "say": "Send a tiny message across the farm",
+ "what": "A radio technique that carries very small messages a long way on little power. Range depends heavily on hills, buildings and antennas, and it is far too slow for audio or pictures.",
+ "tell": "Use a module for your region's frequency band and always attach the antenna before transmitting. Send a few bytes, rarely, respect local limits on air time and power, and encrypt anything private. Radio rules differ by country.",
+ "words": "long range radio low power sx1262 sx1276 868 915 mhz farm remote chirp",
+ "image": "pictures/lora-radio.svg",
+ "try": {
+  "off": "pictures/lora-radio-off.svg",
+  "on": "pictures/lora-radio-on.svg",
+  "see": "The sensor is far from the house. Off, the short radio fades out. On, it arrives."
+ },
+ "pick": "Kilometres on a battery, a few bytes at a time. No Wi-Fi needed.",
+ "ready": [
+  {
+   "name": "RadioLib",
+   "by": "jgromes",
+   "url": "https://jgromes.github.io/RadioLib/",
+   "code": "https://github.com/jgromes/RadioLib",
+   "licence": "MIT",
+   "note": "Drives many radio modules."
+  },
+  {
+   "name": "Meshtastic",
+   "by": "Meshtastic",
+   "url": "https://meshtastic.org",
+   "code": "https://github.com/meshtastic/firmware",
+   "licence": "GPL-3.0",
+   "note": "Off-grid text messaging mesh. GPL."
+  }
+ ],
+ "links": [
+  "lorawan",
+  "bluetooth-low-energy",
+  "deep-sleep"
+ ],
+ "url": "https://en.wikipedia.org/wiki/LoRa",
+ "next": [
+  {
+   "ask": "Many sensors, one network?",
+   "of": [
+    "lorawan"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

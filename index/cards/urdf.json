@@ -1,0 +1,29 @@
+{
+ "id": "urdf",
+ "topic": "robotics",
+ "name": "URDF",
+ "when": "now",
+ "say": "A file that describes my robot’s body",
+ "what": "An XML file listing a robot’s rigid parts and the joints between them, with shapes, weights and limits. Simulators and planners read it. It can’t describe closed loops of joints.",
+ "tell": "Describe the robot as links and joints in URDF. Give every moving link a collision shape and realistic inertia, not only a visual mesh, or the simulation behaves oddly. Set joint limits, use xacro to avoid copy-paste, and check the model in RViz.",
+ "words": "description links joints model file xacro unified description format sdf mjcf",
+ "image": "pictures/urdf.svg",
+ "url": "https://docs.ros.org/en/lyrical/Capabilities/Simulation/URDF/URDF-Main.html",
+ "links": [
+  "rviz",
+  "coordinate-frames",
+  "kinematics-forward"
+ ],
+ "next": [
+  {
+   "ask": "Which simulator will load it?",
+   "of": [
+    "gazebo",
+    "mujoco",
+    "isaac-sim"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

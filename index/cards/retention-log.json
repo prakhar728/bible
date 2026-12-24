@@ -1,0 +1,18 @@
+{
+ "id": "retention-log",
+ "topic": "event-streaming",
+ "name": "Message retention",
+ "when": "now",
+ "say": "How long are old messages kept?",
+ "what": "A rule for when a queue or log throws messages away, by age or by size. Too short and a slow or new reader misses data; too long costs disk and keeps personal data around.",
+ "tell": "Set retention on purpose for every topic or queue, longer than your longest outage plus recovery. Defaults differ: Kafka 7 days, SQS 4, Pub/Sub 7, Kinesis 24 hours. Treat it as part of your data-deletion rules.",
+ "words": "ttl expiry how long kept delete old messages disk full replay window",
+ "image": "pictures/retention-log.svg",
+ "url": "https://kafka.apache.org/41/configuration/topic-configs/",
+ "links": [
+  "log-compaction",
+  "data-retention",
+  "event-replay"
+ ],
+ "colour": "#f98b74"
+}

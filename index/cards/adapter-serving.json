@@ -1,0 +1,46 @@
+{
+ "id": "adapter-serving",
+ "topic": "ai-training",
+ "name": "Serving adapters",
+ "aka": [
+  "Multi-LoRA serving"
+ ],
+ "when": "later",
+ "say": "One model, a different add-on per customer",
+ "what": "Runs one base model in memory and applies whichever small LoRA each request asks for. Far cheaper than a full copy per variant, but every adapter must match that base.",
+ "tell": "Load the base once with adapters enabled and name the adapter in each request (vLLM: --enable-lora and --lora-modules). Check that a user may use the adapter they name. Keep the server updated and off the public internet. Test speed with many adapters at once.",
+ "words": "multi adapter many finetunes one gpu per tenant hot swap adapters inference",
+ "image": "pictures/adapter-serving.svg",
+ "try": {
+  "off": "pictures/adapter-serving-off.svg",
+  "on": "pictures/adapter-serving-on.svg",
+  "see": "Off, three full copies overflow. On, one base swaps small add-ons."
+ },
+ "url": "https://docs.vllm.ai/en/latest/features/lora/",
+ "ready": [
+  {
+   "name": "vLLM",
+   "by": "vLLM project",
+   "url": "https://docs.vllm.ai/en/latest/features/lora/",
+   "code": "https://github.com/vllm-project/vllm",
+   "licence": "Apache-2.0",
+   "note": "Per-request LoRA. Keep it updated."
+  }
+ ],
+ "links": [
+  "lora",
+  "model-merging",
+  "continuous-batching"
+ ],
+ "pick": "Pick this when you have several adapters on one base.",
+ "next": [
+  {
+   "ask": "Which server?",
+   "of": [
+    "vllm",
+    "sglang"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "dreambooth",
+ "topic": "ai-training",
+ "name": "DreamBooth",
+ "when": "either",
+ "say": "Put my dog into any picture I describe",
+ "what": "Teaches an image model one particular subject from a handful of photos, tied to a made-up word you then use in prompts. It overfits easily, copying the photos’ backgrounds and poses.",
+ "tell": "Use a few clear photos (the paper used 3 to 5) with varied backgrounds and angles, pick a rare trigger word, and use prior preservation. A LoRA version keeps the file small. Get consent before training on anyone’s face.",
+ "words": "personalize image model my face subject few photos custom portraits",
+ "image": "pictures/dreambooth.svg",
+ "url": "https://dreambooth.github.io/",
+ "ready": [
+  {
+   "name": "Diffusers",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/docs/diffusers/training/dreambooth",
+   "code": "https://github.com/huggingface/diffusers",
+   "licence": "Apache-2.0",
+   "note": "DreamBooth scripts, with LoRA option."
+  }
+ ],
+ "links": [
+  "image-lora",
+  "character-consistency",
+  "likeness-rights"
+ ],
+ "pick": "Pick this to learn one exact person, pet or object.",
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "kill-switch-trading",
+ "topic": "quant-trading",
+ "name": "Trading kill switch",
+ "when": "now",
+ "say": "Stop the bot right now",
+ "what": "One control that stops new orders and cancels waiting ones. It does not by itself close what you already hold, and it is useless if it lives inside the program that has just hung.",
+ "tell": "Add a stop that works from outside the bot: block new orders, cancel all open ones, then report what is still held. Trigger it by hand and automatically on loss or error limits, require a person to restart, and rehearse it with pretend money.",
+ "words": "emergency stop panic button cancel all orders runaway algorithm",
+ "image": "pictures/kill-switch-trading.svg",
+ "pick": "Pick this so a person can stop new orders at once.",
+ "links": [
+  "risk-limit",
+  "watchdog",
+  "trading-halt"
+ ],
+ "try": {
+  "off": "pictures/kill-switch-trading-off.svg",
+  "on": "pictures/kill-switch-trading.svg",
+  "see": "Orders keep flying out. On, the button stops them."
+ },
+ "url": "https://fia.org/sites/default/files/2024-07/FIA_WP_AUTOMATED%20TRADING%20RISK%20CONTROLS_FINAL_0.pdf",
+ "colour": "#78cc8f"
+}

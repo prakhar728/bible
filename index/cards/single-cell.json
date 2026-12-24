@@ -1,0 +1,32 @@
+{
+ "id": "single-cell",
+ "topic": "science-computing",
+ "name": "Single-cell analysis",
+ "when": "either",
+ "say": "See what each cell is doing, one by one",
+ "what": "Studies measurements from thousands of separate cells, often which genes are active, and groups similar ones. An average would hide these groups. Data is noisy and clusters depend on settings.",
+ "tell": "Do quality control first, keep raw counts, then normalise, reduce dimensions and cluster. Record every threshold, treat cluster labels as proposals and compare samples, not just cells. A biologist must check the interpretation.",
+ "words": "scrna-seq cells genes clusters umap expression sequencing rna",
+ "image": "pictures/single-cell.svg",
+ "try": {
+  "off": "pictures/single-cell-off.svg",
+  "on": "pictures/single-cell-on.svg",
+  "see": "The same sample. Mixed together it is one average; cell by cell, groups appear."
+ },
+ "url": "https://www.sc-best-practices.org/",
+ "links": [
+  "scanpy",
+  "hdf5",
+  "p-hacking"
+ ],
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "scanpy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "current-sensor",
+ "topic": "microcontrollers",
+ "name": "Current sensor",
+ "when": "either",
+ "say": "How much power is my gadget using?",
+ "what": "Measures the current flowing in a wire, by the small voltage across a known resistor or by the magnetic field around it. Modules have fixed voltage and current limits.",
+ "tell": "For low-voltage DC use a module such as the INA219 (up to 26 V and 3.2 A): wire it in series on the supply and read amps and volts over I2C. Never connect such a module to mains: use a certified plug-in meter or an electrician.",
+ "words": "amps power meter ina219 shunt hall energy monitoring battery drain",
+ "image": "pictures/current-sensor.svg",
+ "pick": "For power use and battery drain. Low-voltage DC only.",
+ "links": [
+  "i2c",
+  "deep-sleep",
+  "smart-plug"
+ ],
+ "url": "https://learn.adafruit.com/adafruit-ina219-current-sensor-breakout",
+ "colour": "#56c7c0"
+}

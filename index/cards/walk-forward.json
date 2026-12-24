@@ -1,0 +1,28 @@
+{
+ "id": "walk-forward",
+ "topic": "quant-trading",
+ "name": "Walk-forward test",
+ "when": "later",
+ "say": "Retune it, then try the next months, repeat",
+ "what": "Tune the rule on one stretch of time, test it on the stretch just after, then slide both forward and do it again. It copies how you would really use it, but you can still overfit by rerunning the whole thing.",
+ "tell": "Split history into rolling windows: fit on one, record results only on the following unseen one, and join those results. Fix the window lengths before looking, with enough trades in each to mean something.",
+ "words": "rolling window retrain walk forward optimisation validation time series",
+ "image": "pictures/walk-forward.svg",
+ "url": "https://en.wikipedia.org/wiki/Walk_forward_optimization",
+ "pick": "Pick this if you will retune the rule from time to time.",
+ "links": [
+  "out-of-sample",
+  "overfitting-strategy"
+ ],
+ "next": [
+  {
+   "ask": "What will you measure?",
+   "of": [
+    "max-drawdown",
+    "sharpe-ratio",
+    "benchmark-strategy"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

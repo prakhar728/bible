@@ -1,0 +1,49 @@
+{
+ "id": "ros-2",
+ "topic": "robotics",
+ "name": "ROS 2",
+ "when": "now",
+ "say": "I want my robot’s parts to talk to each other",
+ "what": "The common open framework for robot software: small programs pass messages, with ready packages for maps, arms and sensors. It is not an operating system despite the name, and it takes a while to learn.",
+ "tell": "Use a supported long-term release of ROS 2 (check the Releases page; ROS 1 is no longer maintained) on an OS it lists as well tested. Keep each job in its own node, pass data over topics, describe the robot in URDF and publish its frames with tf2. Test in a simulator before real hardware.",
+ "words": "ros operating system robotics framework lyrical jazzy colcon packages ros2",
+ "image": "pictures/ros-2.svg",
+ "url": "https://en.wikipedia.org/wiki/Robot_Operating_System",
+ "links": [
+  "ros-node",
+  "urdf",
+  "rviz"
+ ],
+ "pick": "Pick for several parts working together, on a real computer.",
+ "next": [
+  {
+   "ask": "Which simulator to try it in?",
+   "of": [
+    "gazebo",
+    "webots",
+    "mujoco",
+    "isaac-sim"
+   ]
+  },
+  {
+   "ask": "Should it drive or reach?",
+   "of": [
+    "nav2",
+    "moveit"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What will you meet inside?",
+   "of": [
+    "ros-node",
+    "coordinate-frames",
+    "urdf",
+    "rviz",
+    "behaviour-tree-robot"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

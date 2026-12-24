@@ -1,0 +1,21 @@
+{
+ "id": "catastrophic-forgetting",
+ "topic": "ai-training",
+ "name": "Catastrophic forgetting",
+ "aka": [
+  "Catastrophic interference"
+ ],
+ "when": "later",
+ "say": "It learned my task and forgot everything else",
+ "what": "When a model is trained on something new, the changes overwrite what it knew before, sometimes sharply. Narrow data and long, aggressive training make it worse.",
+ "tell": "Keep a test set of general skills and run it before and after training. If scores drop: mix some general examples into the training data, lower the learning rate, train fewer epochs, or use LoRA and keep the base model untouched.",
+ "words": "forgot old skills got worse at other things after training catastrophic interference",
+ "image": "pictures/catastrophic-forgetting.svg",
+ "url": "https://en.wikipedia.org/wiki/Catastrophic_interference",
+ "links": [
+  "lora",
+  "regression-eval",
+  "early-stopping"
+ ],
+ "colour": "#f5a25d"
+}

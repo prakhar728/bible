@@ -1,0 +1,58 @@
+{
+ "id": "path-planning",
+ "topic": "robotics",
+ "name": "Path planning",
+ "when": "now",
+ "say": "Find a way from here to there",
+ "what": "Computing a route or motion that reaches the goal without hitting anything. Grid searches suit floor maps; sampling methods suit arms with many joints. The shortest path is often not the safest.",
+ "tell": "Plan in the space the robot really moves in, include its size by padding obstacles, and check the path is drivable within speed and turning limits. Replan when the world changes, and stop safely if no path exists.",
+ "words": "motion planning route obstacle avoidance rrt sampling trajectory planner",
+ "image": "pictures/path-planning.svg",
+ "try": {
+  "off": "pictures/path-planning-off.svg",
+  "on": "pictures/path-planning-on.svg",
+  "see": "Off, it drives straight at the goal. On, it finds the gaps."
+ },
+ "url": "https://en.wikipedia.org/wiki/Motion_planning",
+ "ready": [
+  {
+   "name": "OMPL",
+   "by": "Kavraki Lab, Rice University",
+   "url": "https://ompl.kavrakilab.org/",
+   "code": "https://github.com/ompl/ompl",
+   "licence": "BSD-3-Clause",
+   "note": "Sampling planners. C++ and Python."
+  },
+  {
+   "name": "PythonRobotics",
+   "by": "Atsushi Sakai and others",
+   "url": "https://atsushisakai.github.io/PythonRobotics/index.html",
+   "code": "https://github.com/AtsushiSakai/PythonRobotics",
+   "licence": "MIT",
+   "note": "Readable planner examples to learn from."
+  }
+ ],
+ "links": [
+  "pathfinding",
+  "occupancy-grid",
+  "dijkstra"
+ ],
+ "next": [
+  {
+   "ask": "Which tool plans for your robot?",
+   "of": [
+    "nav2",
+    "moveit"
+   ]
+  },
+  {
+   "ask": "How will it follow the path?",
+   "of": [
+    "pid-controller",
+    "model-predictive-control"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

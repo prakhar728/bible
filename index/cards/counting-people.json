@@ -1,0 +1,40 @@
+{
+ "id": "counting-people",
+ "topic": "computer-vision",
+ "name": "People counting",
+ "when": "either",
+ "say": "How many people came through the door?",
+ "what": "Counts people crossing a line or standing in an area, using a camera. Crowds, shadows and people hiding each other cause miscounts, and filming people brings privacy duties.",
+ "tell": "Detect people, track them, and count each track once as it crosses a drawn line, separately for in and out. Keep only the numbers, not the video, unless you must. Put up a notice and check the rules where the camera is. Compare against a hand count.",
+ "words": "footfall visitor counter crowd occupancy doorway headcount waiting time shop traffic",
+ "image": "pictures/counting-people.svg",
+ "url": "https://en.wikipedia.org/wiki/People_counter",
+ "links": [
+  "object-tracking",
+  "personal-data",
+  "edge-ai-camera"
+ ],
+ "ready": [
+  {
+   "name": "Supervision",
+   "by": "Roboflow",
+   "url": "https://supervision.roboflow.com/latest/",
+   "code": "https://github.com/roboflow/supervision",
+   "licence": "MIT",
+   "note": "Python. Lines, zones, drawing, slicing."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What finds the people?",
+   "of": [
+    "object-detection",
+    "rf-detr",
+    "yolo",
+    "instance-segmentation",
+    "background-subtraction"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

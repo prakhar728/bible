@@ -1,0 +1,21 @@
+{
+ "id": "vwap-twap",
+ "topic": "quant-trading",
+ "name": "VWAP",
+ "when": "either",
+ "say": "The average price, counting how much traded",
+ "what": "Volume-weighted average price: busy moments count for more. It is used to judge fills, and as a target for splitting orders. Its cousin TWAP just spreads by clock time. Neither promises a good price.",
+ "tell": "VWAP = sum of price × quantity ÷ total quantity, over a stated session. To trade towards it, size each slice by the expected volume pattern; for TWAP, use equal slices at equal times.",
+ "words": "twap volume weighted time weighted price fill quality",
+ "image": "pictures/vwap-twap.svg",
+ "url": "https://en.wikipedia.org/wiki/Volume-weighted_average_price",
+ "aka": [
+  "Volume-weighted average price"
+ ],
+ "pick": "Pick this to follow volume; TWAP if volume data is poor.",
+ "links": [
+  "execution-algorithm",
+  "mean-median-mode"
+ ],
+ "colour": "#78cc8f"
+}

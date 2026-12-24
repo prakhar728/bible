@@ -1,0 +1,54 @@
+{
+ "id": "self-hosted-shop",
+ "topic": "online-shop",
+ "name": "Self-hosted shop",
+ "when": "either",
+ "say": "Run the shop on my own server",
+ "what": "Shop software you install on hosting you choose. You can change much more and own the database, but updates, security patches, backups and outages become your job.",
+ "tell": "Choose it only if someone will patch it and test backups. Use a payment provider's checkout so card numbers never touch your server. Count hosting, paid add-ons and people's time, not just the free download.",
+ "words": "own hosting open source store install myself full control vps",
+ "links": [
+  "shop-platform",
+  "hosted-shop",
+  "backup"
+ ],
+ "pick": "Pick this if a developer will look after it.",
+ "image": "pictures/self-hosted-shop.svg",
+ "next": [
+  {
+   "ask": "Which one?",
+   "of": [
+    "woocommerce",
+    "prestashop",
+    "shopware",
+    "medusa-commerce",
+    "saleor",
+    "vendure",
+    "bagisto",
+    "magento-shop"
+   ]
+  },
+  {
+   "ask": "What would help it sell more?",
+   "of": [
+    "product-page",
+    "one-page-checkout",
+    "product-feed",
+    "conversion-rate-shop",
+    "back-in-stock",
+    "cross-sell",
+    "upsell",
+    "wishlist"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Your own front end?",
+   "of": [
+    "headless-commerce"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

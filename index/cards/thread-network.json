@@ -1,0 +1,34 @@
+{
+ "id": "thread-network",
+ "topic": "microcontrollers",
+ "name": "Thread",
+ "when": "either",
+ "say": "Smart home gadgets that relay for each other",
+ "what": "A low-power mesh network for home devices: powered ones pass messages on, so coverage grows. It uses internet-style addresses and often carries Matter. You need a border router to reach Wi-Fi and phones.",
+ "tell": "Use a chip with an 802.15.4 radio and a certified stack such as OpenThread. Plan where the border router sits and which mains-powered devices will relay; battery devices should sleep as end devices.",
+ "words": "802.15.4 openthread ipv6 low power home iot self healing hop",
+ "image": "pictures/thread-network.svg",
+ "try": {
+  "off": "pictures/thread-network-off.svg",
+  "on": "pictures/thread-network-on.svg",
+  "see": "The far bulb is out of reach. Off, the message dies. On, other bulbs pass it on."
+ },
+ "ready": [
+  {
+   "name": "OpenThread",
+   "by": "Google and others",
+   "url": "https://openthread.io",
+   "code": "https://github.com/openthread/openthread",
+   "licence": "BSD-3-Clause",
+   "note": "Open version of the Thread protocol."
+  }
+ ],
+ "links": [
+  "matter",
+  "zigbee",
+  "nrf52"
+ ],
+ "url": "https://openthread.io/guides/thread-primer",
+ "pick": "For mains and battery smart home gadgets in a mesh.",
+ "colour": "#56c7c0"
+}

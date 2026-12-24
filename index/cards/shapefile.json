@@ -1,0 +1,37 @@
+{
+ "id": "shapefile",
+ "topic": "geospatial",
+ "name": "Shapefile",
+ "when": "either",
+ "say": "Someone sent me .shp and .dbf files",
+ "what": "An old, very widely supported map format made of several files that must travel together. It cuts field names to 10 characters and has a size limit of about 2 GB per file.",
+ "tell": "Accept Shapefiles as a zip holding at least .shp, .shx and .dbf, plus .prj for the coordinate system and .cpg for text encoding. Convert to GeoPackage or GeoJSON on import. Do not choose it for new data.",
+ "words": "shp shx dbf prj esri arcgis zipped map layer gis file old format",
+ "image": "pictures/shapefile.svg",
+ "url": "https://en.wikipedia.org/wiki/Shapefile",
+ "pick": "Pick this only when someone asks for it or sends it.",
+ "ready": [
+  {
+   "name": "mapshaper",
+   "by": "Matthew Bloch",
+   "url": "https://mapshaper.org",
+   "code": "https://github.com/mbloch/mapshaper",
+   "licence": "MPL-2.0",
+   "note": "Opens and converts it in the browser."
+  },
+  {
+   "name": "shapefile-js",
+   "by": "Calvin Metcalf",
+   "url": "https://leaflet.calvinmetcalf.com",
+   "code": "https://github.com/calvinmetcalf/shapefile-js",
+   "licence": "MIT",
+   "note": "Turns a zipped Shapefile into GeoJSON."
+  }
+ ],
+ "links": [
+  "geopackage",
+  "geojson",
+  "gdal"
+ ],
+ "colour": "#78cc8f"
+}

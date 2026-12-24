@@ -1,0 +1,46 @@
+{
+ "id": "oled-display",
+ "topic": "microcontrollers",
+ "name": "OLED display",
+ "when": "either",
+ "say": "A tiny bright screen for my readings",
+ "what": "A small screen where each pixel makes its own light, so blacks are truly black and it needs no backlight. Common ones are about one inch. Text left in one place for months can burn in.",
+ "tell": "Check the controller chip (often SSD1306) and size, pick a matching library and draw to a buffer, then send it. Move or blank the screen when idle to avoid burn-in.",
+ "words": "small screen ssd1306 128x64 display readout pixels monochrome",
+ "image": "pictures/oled-display.svg",
+ "pick": "Small, sharp and simple for a few numbers.",
+ "ready": [
+  {
+   "name": "U8g2",
+   "by": "olikraus",
+   "url": "https://github.com/olikraus/u8g2",
+   "code": "https://github.com/olikraus/u8g2",
+   "licence": "BSD-2-Clause",
+   "note": "Many screens. Fonts vary in licence."
+  },
+  {
+   "name": "Adafruit SSD1306",
+   "by": "Adafruit",
+   "url": "https://github.com/adafruit/Adafruit_SSD1306",
+   "code": "https://github.com/adafruit/Adafruit_SSD1306",
+   "licence": "BSD-3-Clause",
+   "note": "Arduino, for SSD1306 screens."
+  }
+ ],
+ "links": [
+  "tft-touchscreen",
+  "e-ink-display",
+  "i2c"
+ ],
+ "url": "https://learn.adafruit.com/monochrome-oled-breakouts",
+ "next": [
+  {
+   "ask": "Which wires will drive it?",
+   "of": [
+    "i2c",
+    "spi"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,53 @@
+{
+ "id": "marketplace-two-sided",
+ "topic": "online-shop",
+ "name": "Two-sided marketplace",
+ "when": "now",
+ "say": "Let other people sell on my site",
+ "what": "A site where sellers list and buyers purchase, and you take a share. The hard part is getting both sides at once, then handling payments, disputes, taxes and bad sellers.",
+ "tell": "Start narrow, in one place or category, and recruit sellers by hand. Use a payment provider’s marketplace product, not your own money handling. Write rules for listings, refunds and removal. Platform duties and tax differ by country: get advice.",
+ "words": "multi vendor platform sellers buyers etsy like listings",
+ "image": "pictures/marketplace-two-sided.svg",
+ "url": "https://en.wikipedia.org/wiki/Two-sided_market",
+ "links": [
+  "seller-onboarding",
+  "seller-payout",
+  "commission-fee"
+ ],
+ "ready": [
+  {
+   "name": "Mercur",
+   "by": "Mercur",
+   "url": "https://www.mercurjs.com",
+   "code": "https://github.com/mercurjs/mercur",
+   "licence": "MIT",
+   "note": "On Medusa. Some modules are paid."
+  }
+ ],
+ "pick": "Pick this if other people do the selling.",
+ "next": [
+  {
+   "ask": "How is each payment handled?",
+   "of": [
+    "split-payments",
+    "escrow"
+   ]
+  },
+  {
+   "ask": "How does the site earn?",
+   "of": [
+    "commission-fee",
+    "subscription"
+   ]
+  },
+  {
+   "ask": "How do sellers join and get paid?",
+   "of": [
+    "seller-onboarding",
+    "seller-payout"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

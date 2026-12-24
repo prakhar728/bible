@@ -1,0 +1,40 @@
+{
+ "id": "health-system",
+ "topic": "game-systems",
+ "name": "Health system",
+ "when": "now",
+ "say": "How many hits can I take?",
+ "what": "Rules for how damage adds up, how it is healed and what happens at zero. A few hearts are easy to read; a big number allows finer tuning but each hit means less.",
+ "tell": "Keep current and maximum health on anything that can be hurt, change it through one damage function and one heal function, and clamp it between 0 and the maximum. Fire an event at zero and show changes at once.",
+ "words": "hp hit points hearts life bar healing damage lives",
+ "image": "pictures/health-system.svg",
+ "aka": [
+  "Hit points",
+  "HP"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Health_(game_terminology)",
+ "links": [
+  "invincibility-frames",
+  "knockback",
+  "damage-formula"
+ ],
+ "next": [
+  {
+   "ask": "What happens at zero?",
+   "of": [
+    "respawn",
+    "checkpoint",
+    "permadeath"
+   ]
+  },
+  {
+   "ask": "What happens right after a hit?",
+   "of": [
+    "invincibility-frames",
+    "knockback"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

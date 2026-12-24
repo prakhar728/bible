@@ -1,0 +1,29 @@
+{
+ "id": "digital-elevation-model",
+ "topic": "geospatial",
+ "name": "Digital elevation model",
+ "when": "either",
+ "say": "How high is the ground at this spot?",
+ "what": "A grid where each cell holds a height. Some show bare earth, others include roofs and treetops, and mixing them up spoils slope and flood work. Cell size limits what you can see.",
+ "tell": "Choose a terrain model (bare ground) or surface model (with trees and buildings) on purpose. Note cell size, height units, vertical reference and licence. Interpolate between cells for point lookups, and do not rely on free global data for engineering.",
+ "words": "dem dtm dsm height data terrain altitude srtm grid slope",
+ "image": "pictures/digital-elevation-model.svg",
+ "url": "https://en.wikipedia.org/wiki/Digital_elevation_model",
+ "links": [
+  "hillshade",
+  "lidar",
+  "elevation-profile"
+ ],
+ "next": [
+  {
+   "ask": "What do you make from the heights?",
+   "of": [
+    "hillshade",
+    "contour-lines",
+    "watershed",
+    "elevation-profile"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

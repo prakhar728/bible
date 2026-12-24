@@ -1,0 +1,40 @@
+{
+ "id": "protobuf",
+ "topic": "event-streaming",
+ "name": "Protocol Buffers",
+ "when": "either",
+ "say": "Small typed messages in any language",
+ "what": "Google’s compact binary format. You describe messages in a .proto file and generate code from it. Each field is known by its number, so numbers must never be reused.",
+ "tell": "Write .proto files and generate code instead of parsing by hand. Never change or reuse a field number; mark removed ones reserved. Check for breaking changes in the build, and keep the .proto files somewhere every team can reach.",
+ "words": "proto3 binary serialization code generation google wire format",
+ "image": "pictures/protobuf.svg",
+ "url": "https://protobuf.dev/programming-guides/proto3/",
+ "aka": [
+  "Protobuf"
+ ],
+ "pick": "The usual choice for typed messages between services.",
+ "ready": [
+  {
+   "name": "Protocol Buffers",
+   "by": "Google",
+   "url": "https://protobuf.dev/",
+   "code": "https://github.com/protocolbuffers/protobuf",
+   "licence": "BSD-3-Clause",
+   "note": "Compiler and runtimes."
+  },
+  {
+   "name": "Buf",
+   "by": "Buf",
+   "url": "https://buf.build",
+   "code": "https://github.com/bufbuild/buf",
+   "licence": "Apache-2.0",
+   "note": "Lints and catches breaking changes."
+  }
+ ],
+ "links": [
+  "grpc",
+  "schema-registry",
+  "avro"
+ ],
+ "colour": "#f98b74"
+}

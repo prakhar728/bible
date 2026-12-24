@@ -1,0 +1,50 @@
+{
+ "id": "document-ai",
+ "topic": "computer-vision",
+ "name": "Form reading",
+ "when": "either",
+ "say": "Type up the filled-in forms for me",
+ "what": "Reads a filled-in form and returns each answer with the question it belongs to, ticks included. To pull only the shop and total off receipts, use document data extraction. Handwriting and odd layouts trip it up.",
+ "tell": "Define the fields you want and return them as structured data with a confidence and the spot on the page each came from. Show low-confidence fields to a person beside the picture. Test on real, messy, filled-in forms. Docling: use 2.132.0 or newer, as older releases had security holes.",
+ "words": "document understanding key value extraction tick boxes table handwriting data entry paperwork",
+ "image": "pictures/document-ai.svg",
+ "url": "https://en.wikipedia.org/wiki/Document_AI",
+ "aka": [
+  "Document AI",
+  "Document Intelligence"
+ ],
+ "links": [
+  "receipt-extraction",
+  "human-review-ai",
+  "structured-output"
+ ],
+ "ready": [
+  {
+   "name": "PaddleOCR",
+   "by": "PaddlePaddle",
+   "url": "https://www.paddleocr.ai/latest/en/index.html",
+   "code": "https://github.com/PaddlePaddle/PaddleOCR",
+   "licence": "Apache-2.0",
+   "note": "Reads text, layout and tables."
+  },
+  {
+   "name": "Docling",
+   "by": "Docling project",
+   "url": "https://docling-project.github.io/docling/",
+   "code": "https://github.com/docling-project/docling",
+   "licence": "MIT",
+   "note": "Layout, order, tables. Models vary."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What reads the page?",
+   "of": [
+    "ocr",
+    "vision-input",
+    "layout-detection"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "raspberry-pi-pico",
+ "topic": "microcontrollers",
+ "name": "Raspberry Pi Pico",
+ "when": "either",
+ "say": "A tiny, cheap board I can learn on",
+ "what": "A small microcontroller board from Raspberry Pi. Unlike the bigger Raspberry Pi, it runs one program and no Linux. Only the W models have Wi-Fi and Bluetooth.",
+ "tell": "Name the exact model: Pico (RP2040), Pico 2 (RP2350), and the W versions for wireless. Keep signals at 3.3 V. To load firmware, hold BOOTSEL while plugging in USB and copy the file to the drive that appears.",
+ "words": "rp2040 rp2350 pico w pico 2 small cheap board bootsel drag and drop",
+ "image": "pictures/raspberry-pi-pico.svg",
+ "pick": "Cheap, well documented, and good for MicroPython. W models add Wi-Fi.",
+ "ready": [
+  {
+   "name": "Pico SDK",
+   "by": "Raspberry Pi",
+   "url": "https://github.com/raspberrypi/pico-sdk",
+   "code": "https://github.com/raspberrypi/pico-sdk",
+   "licence": "BSD-3-Clause",
+   "note": "Official C and C++ kit for Pico."
+  }
+ ],
+ "links": [
+  "raspberry-pi",
+  "development-board",
+  "gpio"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Raspberry_Pi#Pico_series",
+ "next": [
+  {
+   "ask": "Which language or tool?",
+   "of": [
+    "micropython",
+    "circuitpython",
+    "arduino-ide",
+    "embedded-rust",
+    "zephyr"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "wokwi",
+    "hardware-in-the-loop"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

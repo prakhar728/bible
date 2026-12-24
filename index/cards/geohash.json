@@ -1,0 +1,29 @@
+{
+ "id": "geohash",
+ "topic": "geospatial",
+ "name": "Geohash",
+ "when": "either",
+ "say": "Turn a location into a short text code",
+ "what": "Encodes latitude and longitude as a short string. Longer means a smaller box, and nearby places often share a beginning. Two neighbours across a box edge can look completely different.",
+ "tell": "Store a geohash at one precision for cheap prefix searches, and always search the neighbouring cells too, then filter by real distance. As a guide, 6 characters is within about 0.6 km and 8 within about 20 m. If you have a spatial database, use its index instead.",
+ "words": "location short code base32 prefix search grid nearby grid cell",
+ "image": "pictures/geohash.svg",
+ "url": "https://en.wikipedia.org/wiki/Geohash",
+ "pick": "Pick this when your database can only search text.",
+ "ready": [
+  {
+   "name": "node-geohash",
+   "by": "Ning Sun",
+   "url": "https://github.com/sunng87/node-geohash",
+   "code": "https://github.com/sunng87/node-geohash",
+   "licence": "MIT",
+   "note": "Encode, decode and find neighbours."
+  }
+ ],
+ "links": [
+  "spatial-index",
+  "h3-hexagons",
+  "haversine-distance"
+ ],
+ "colour": "#78cc8f"
+}

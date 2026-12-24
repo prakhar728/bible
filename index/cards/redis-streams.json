@@ -1,0 +1,39 @@
+{
+ "id": "redis-streams",
+ "topic": "event-streaming",
+ "name": "Redis Streams",
+ "when": "either",
+ "say": "I already have Redis, use it for events",
+ "what": "A list inside Redis that only grows, with groups of workers that share it. Simple and quick. It lives in memory, so unless trimmed it fills up, and persistence settings decide what survives.",
+ "tell": "Add with XADD, read with a consumer group, and XACK after the work succeeds. Cap the length with MAXLEN, reclaim messages left by dead workers, and turn on persistence if loss matters. Check the licence of your version; Valkey is a BSD-licensed fork.",
+ "words": "xadd xreadgroup in memory stream consumer lightweight events",
+ "image": "pictures/redis-streams.svg",
+ "url": "https://redis.io/docs/latest/develop/data-types/streams/",
+ "pick": "Light streaming when Redis or Valkey is already running.",
+ "ready": [
+  {
+   "name": "redis-py",
+   "by": "Redis",
+   "url": "https://github.com/redis/redis-py",
+   "code": "https://github.com/redis/redis-py",
+   "licence": "MIT",
+   "note": "Python client with stream commands."
+  }
+ ],
+ "links": [
+  "redis",
+  "valkey",
+  "consumer-group"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "consumer-lag",
+    "poison-message"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

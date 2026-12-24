@@ -1,0 +1,45 @@
+{
+ "id": "nautilus-trader",
+ "topic": "quant-trading",
+ "name": "NautilusTrader",
+ "when": "either",
+ "say": "Test and run the same code, seriously",
+ "what": "An open-source trading engine with a Rust core and Python control, using the same strategy code for tests and live runs. Powerful but a lot to learn, and live behaviour can still differ from the test.",
+ "tell": "Use NautilusTrader’s current documentation, pin the version since the API can change, start with a backtest, then a sandbox or testnet, and read its page on backtest and live differences before connecting money.",
+ "words": "nautilus engine live trading platform open source",
+ "image": "pictures/nautilus-trader.svg",
+ "url": "https://nautilustrader.io/docs/latest/concepts/live/",
+ "pick": "Pick this to use one engine from test to live.",
+ "links": [
+  "event-driven-backtest",
+  "freqtrade"
+ ],
+ "ready": [
+  {
+   "name": "NautilusTrader",
+   "by": "Nautech Systems",
+   "url": "https://nautilustrader.io",
+   "code": "https://github.com/nautechsystems/nautilus_trader",
+   "licence": "LGPL-3.0",
+   "note": "Rust core, Python control. LGPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you limit the damage?",
+   "of": [
+    "risk-limit",
+    "kill-switch-trading",
+    "position-sizing"
+   ]
+  },
+  {
+   "ask": "How do you test on unseen data?",
+   "of": [
+    "out-of-sample",
+    "walk-forward"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

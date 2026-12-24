@@ -1,0 +1,37 @@
+{
+ "id": "temperature-sensor",
+ "topic": "microcontrollers",
+ "name": "Temperature sensor",
+ "when": "either",
+ "say": "How hot is it in my greenhouse?",
+ "what": "A part that reports temperature, some also humidity or pressure. Cheap ones can be off by a degree or two, and heat from the board or sunlight skews readings.",
+ "tell": "Choose by range, accuracy and place: a sealed DS18B20 probe for liquids, a BME280 for room air. Mount it away from the chip and sun, read no faster than the datasheet allows, and compare with a trusted thermometer.",
+ "words": "thermometer humidity dht22 dht11 ds18b20 bme280 weather heat probe",
+ "image": "pictures/temperature-sensor.svg",
+ "pick": "For heat and humidity. Check accuracy, not just price.",
+ "ready": [
+  {
+   "name": "Arduino Temperature Control",
+   "by": "Miles Burton",
+   "url": "https://github.com/milesburton/Arduino-Temperature-Control-Library",
+   "code": "https://github.com/milesburton/Arduino-Temperature-Control-Library",
+   "licence": "MIT",
+   "note": "For DS18B20 probes."
+  },
+  {
+   "name": "DHT sensor library",
+   "by": "Adafruit",
+   "url": "https://github.com/adafruit/DHT-sensor-library",
+   "code": "https://github.com/adafruit/DHT-sensor-library",
+   "licence": "MIT",
+   "note": "For DHT11 and DHT22."
+  }
+ ],
+ "links": [
+  "gas-sensor",
+  "i2c",
+  "hysteresis"
+ ],
+ "url": "https://learn.adafruit.com/dht/overview",
+ "colour": "#56c7c0"
+}

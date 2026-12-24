@@ -1,0 +1,23 @@
+{
+ "id": "sim-to-real",
+ "topic": "robotics",
+ "name": "Sim to real",
+ "when": "later",
+ "say": "It works in the simulator but not for real",
+ "what": "Moving what you built in simulation onto a real robot. It often breaks because friction, delays, motors and camera images differ from the model: the “reality gap”.",
+ "tell": "Measure the real robot (mass, friction, motor limits, delay) and put those in the model. During training, randomise textures, lighting, weights, friction and latency (domain randomisation). Test on hardware slowly, with limits and an emergency stop.",
+ "words": "reality gap domain randomisation randomization transfer simulation fails real world sim2real",
+ "image": "pictures/sim-to-real.svg",
+ "try": {
+  "off": "pictures/sim-to-real-off.svg",
+  "on": "pictures/sim-to-real-on.svg",
+  "see": "Trained on one tidy floor it trips. Trained on many odd floors it copes."
+ },
+ "url": "https://arxiv.org/abs/1703.06907",
+ "links": [
+  "mujoco",
+  "isaac-sim",
+  "emergency-stop"
+ ],
+ "colour": "#74a9f7"
+}

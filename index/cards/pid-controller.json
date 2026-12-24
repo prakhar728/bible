@@ -1,0 +1,24 @@
+{
+ "id": "pid-controller",
+ "topic": "robotics",
+ "name": "PID controller",
+ "when": "now",
+ "say": "Hold it steady at the number I set",
+ "what": "A loop that compares where you are with where you want to be, and corrects using the error now, its build-up over time and how fast it is changing. It needs tuning, and can oscillate if set badly.",
+ "tell": "Run the loop at a fixed rate. Tune from P first, add D to damp overshoot and a little I to remove the leftover offset. Clamp the output and stop the integral growing while clamped (windup), and filter noisy measurements before D.",
+ "words": "proportional integral derivative feedback control tuning wobble oscillation setpoint hold height speed",
+ "image": "pictures/pid-controller.svg",
+ "try": {
+  "off": "pictures/pid-controller-off.svg",
+  "on": "pictures/pid-controller-on.svg",
+  "see": "Same drone. Off, full power or cut: it bounces. On, PID settles it on the line."
+ },
+ "url": "https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller",
+ "pick": "The first thing to try: cheap, small, no model needed.",
+ "links": [
+  "model-predictive-control",
+  "hysteresis",
+  "encoder"
+ ],
+ "colour": "#74a9f7"
+}

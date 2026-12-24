@@ -1,0 +1,23 @@
+{
+ "id": "level-shifter",
+ "topic": "microcontrollers",
+ "name": "Level shifter",
+ "when": "later",
+ "say": "My 5 V sensor and 3.3 V board must talk",
+ "what": "A small circuit that translates signals between parts that use different voltages. Without it a 5 V signal can damage a 3.3 V pin. Power and signal voltage are separate questions: check both.",
+ "tell": "Read both datasheets. If a 5 V output meets a pin that is not 5 V tolerant, shift it: a divider for slow one-way signals, a level shifter board for buses. Match the shifter type to the bus and speed.",
+ "words": "logic level converter 5v 3.3v voltage translator fried pin tolerant",
+ "image": "pictures/level-shifter.svg",
+ "try": {
+  "off": "pictures/level-shifter-off.svg",
+  "on": "pictures/level-shifter-on.svg",
+  "see": "A 5 V signal heads for a 3.3 V pin. Off, it burns. On, it arrives stepped down."
+ },
+ "links": [
+  "voltage-divider",
+  "gpio",
+  "i2c"
+ ],
+ "url": "https://learn.sparkfun.com/tutorials/bi-directional-logic-level-converter-hookup-guide",
+ "colour": "#56c7c0"
+}

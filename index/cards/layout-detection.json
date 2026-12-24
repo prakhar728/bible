@@ -1,0 +1,39 @@
+{
+ "id": "layout-detection",
+ "topic": "computer-vision",
+ "name": "Page layout detection",
+ "when": "either",
+ "say": "Which bit is the title, which is the table?",
+ "what": "Marks the blocks on a page, such as headings, text, tables and figures, and puts them in reading order. It reads no words itself, and odd or multi-column pages get muddled.",
+ "tell": "Detect blocks first, then read each one, keeping its type, page number and box. Join them in reading order, and keep tables as rows and cells rather than one run of text. Check two-column pages by eye. Docling: use 2.132.0 or newer, as older releases had security holes.",
+ "words": "document structure analysis reading order columns headings tables figures pdf parsing blocks",
+ "image": "pictures/layout-detection.svg",
+ "url": "https://en.wikipedia.org/wiki/Document_layout_analysis",
+ "aka": [
+  "Document layout analysis"
+ ],
+ "links": [
+  "ocr",
+  "document-ai",
+  "chunking"
+ ],
+ "ready": [
+  {
+   "name": "Docling",
+   "by": "Docling project",
+   "url": "https://docling-project.github.io/docling/",
+   "code": "https://github.com/docling-project/docling",
+   "licence": "MIT",
+   "note": "Layout, order, tables. Models vary."
+  },
+  {
+   "name": "PaddleOCR",
+   "by": "PaddlePaddle",
+   "url": "https://www.paddleocr.ai/latest/en/index.html",
+   "code": "https://github.com/PaddlePaddle/PaddleOCR",
+   "licence": "Apache-2.0",
+   "note": "Reads text, layout and tables."
+  }
+ ],
+ "colour": "#74a9f7"
+}

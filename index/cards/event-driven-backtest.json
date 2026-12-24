@@ -1,0 +1,53 @@
+{
+ "id": "event-driven-backtest",
+ "topic": "quant-trading",
+ "name": "Event-driven backtest",
+ "when": "either",
+ "say": "Replay history one moment at a time",
+ "what": "The test feeds prices, orders and fills to your rule one by one, much as live trading would. Slower and more code, but harder to cheat by accident. Fills are still a guess.",
+ "tell": "Feed events in time order, let the strategy see only the past, simulate delays, fees, partial fills and unfilled limit orders, and keep the strategy code the same as the one you will run with pretend money.",
+ "words": "bar by bar replay simulation realistic fills tick level",
+ "image": "pictures/event-driven-backtest.svg",
+ "url": "https://nautilustrader.io/docs/latest/concepts/backtesting/",
+ "pick": "Pick this when fills, timing and order types matter.",
+ "links": [
+  "vectorised-backtest",
+  "backtest",
+  "paper-trading"
+ ],
+ "next": [
+  {
+   "ask": "Which tool will you use?",
+   "of": [
+    "backtrader-alt",
+    "nautilus-trader"
+   ]
+  },
+  {
+   "ask": "How do you test on unseen data?",
+   "of": [
+    "out-of-sample",
+    "walk-forward"
+   ]
+  },
+  {
+   "ask": "What will you measure?",
+   "of": [
+    "max-drawdown",
+    "sharpe-ratio",
+    "benchmark-strategy"
+   ]
+  },
+  {
+   "ask": "What could fool you?",
+   "of": [
+    "look-ahead-bias",
+    "overfitting-strategy",
+    "survivorship-bias",
+    "transaction-costs"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

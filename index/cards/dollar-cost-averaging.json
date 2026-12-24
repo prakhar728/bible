@@ -1,0 +1,31 @@
+{
+ "id": "dollar-cost-averaging",
+ "topic": "quant-trading",
+ "name": "Recurring buy",
+ "when": "either",
+ "say": "Buy a fixed amount every month",
+ "what": "The same sum is invested at regular times whatever the price, so you get more units when it is cheap and fewer when dear. It does not protect against loss. Also called dollar-cost averaging.",
+ "tell": "Schedule the order, give each run a unique ID so a restart cannot buy twice, check the market is open and funds are there, record the fill price and fees, and alert on a missed run.",
+ "words": "dca sip systematic investment plan auto invest regular monthly",
+ "image": "pictures/dollar-cost-averaging.svg",
+ "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/dollar-cost-averaging",
+ "aka": [
+  "Dollar-cost averaging"
+ ],
+ "pick": "Pick this for a plain schedule with no price guessing.",
+ "links": [
+  "cron-job",
+  "idem",
+  "rebalancing"
+ ],
+ "next": [
+  {
+   "ask": "How will you send orders?",
+   "of": [
+    "broker-api",
+    "ccxt"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

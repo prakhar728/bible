@@ -1,0 +1,41 @@
+{
+ "id": "face-recognition",
+ "topic": "computer-vision",
+ "name": "Face recognition",
+ "when": "either",
+ "say": "Open the door when it sees my face",
+ "what": "Compares a face with ones you enrolled and says whose it is, not just which photos look alike (that is face grouping). It makes false matches, more for some groups than others, and face data is tightly regulated.",
+ "tell": "To unlock a phone or laptop, use its built-in biometrics instead. Otherwise get clear consent first, offer a way in without a face, encrypt face data and delete it when no longer needed, add a liveness check against photos, and test errors on different people. Laws differ by country and some uses are banned: check yours before building.",
+ "words": "face id verification identify who is this person match faces door entry attendance",
+ "image": "pictures/face-recognition.svg",
+ "url": "https://en.wikipedia.org/wiki/Facial_recognition_system",
+ "aka": [
+  "Facial recognition"
+ ],
+ "links": [
+  "biometric-unlock",
+  "face-grouping",
+  "liveness-check"
+ ],
+ "ready": [
+  {
+   "name": "DeepFace",
+   "by": "serengil",
+   "url": "https://github.com/serengil/deepface",
+   "code": "https://github.com/serengil/deepface",
+   "licence": "MIT",
+   "note": "Python. Its models have their own terms."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "vision-bias",
+    "adversarial-example"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

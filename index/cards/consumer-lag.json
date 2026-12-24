@@ -1,0 +1,50 @@
+{
+ "id": "consumer-lag",
+ "topic": "event-streaming",
+ "name": "Consumer lag",
+ "when": "later",
+ "say": "Why is my worker falling behind?",
+ "what": "How many messages are waiting that a reader has not handled yet. A short spike is normal. Lag that keeps growing means reading is slower than writing, and old data may expire unread.",
+ "tell": "Measure lag per partition and the age of the oldest unhandled message, and alert when it keeps rising. Then find the slow step, add consumers up to the number of partitions, batch writes, or slow the sender.",
+ "words": "behind unprocessed depth monitoring burrow slow consumer piling up",
+ "image": "pictures/consumer-lag.svg",
+ "url": "https://kafka.apache.org/41/operations/basic-kafka-operations/",
+ "ready": [
+  {
+   "name": "Burrow",
+   "by": "LinkedIn",
+   "url": "https://github.com/linkedin/Burrow",
+   "code": "https://github.com/linkedin/Burrow",
+   "licence": "Apache-2.0",
+   "note": "Checks Kafka consumer lag."
+  },
+  {
+   "name": "Kafbat UI",
+   "by": "Kafbat",
+   "url": "https://github.com/kafbat/kafka-ui",
+   "code": "https://github.com/kafbat/kafka-ui",
+   "licence": "Apache-2.0",
+   "note": "Web view of topics and groups."
+  }
+ ],
+ "links": [
+  "consumer-group",
+  "press",
+  "logging"
+ ],
+ "try": {
+  "off": "pictures/consumer-lag-off.svg",
+  "on": "pictures/consumer-lag-on.svg",
+  "see": "Off, one worker and the pile grows. On, three workers keep it short."
+ },
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "consumer-group",
+    "press"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

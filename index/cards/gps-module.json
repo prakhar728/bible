@@ -1,0 +1,19 @@
+{
+ "id": "gps-module",
+ "topic": "microcontrollers",
+ "name": "GPS module",
+ "when": "either",
+ "say": "Know where my gadget is outdoors",
+ "what": "A small receiver that works out position from satellites and usually reports it as lines of text. It needs a view of the sky: indoors it may get no fix, and the first fix can take a while.",
+ "tell": "Wire its TX to your RX, read the NMEA sentences with a parser library, and use a position only when the fix is valid. Put the antenna facing the sky, handle no-signal, and tell people if you record where they go.",
+ "words": "location satellite tracker neo-6m nmea latitude longitude antenna fix outdoors",
+ "image": "pictures/gps-module.svg",
+ "pick": "For position outdoors. Poor indoors.",
+ "links": [
+  "gnss-accuracy",
+  "uart",
+  "live-location-tracking"
+ ],
+ "url": "https://learn.adafruit.com/adafruit-ultimate-gps/overview",
+ "colour": "#56c7c0"
+}

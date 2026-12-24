@@ -1,0 +1,29 @@
+{
+ "id": "valhalla",
+ "topic": "geospatial",
+ "name": "Valhalla",
+ "when": "either",
+ "say": "Routes that respect each traveller",
+ "what": "An open-source routing engine on OpenStreetMap that weighs roads at request time, so you can change preferences per trip. It also does reachable areas, distance tables and GPS trace matching.",
+ "tell": "Self-host Valhalla: build its tiles from a map extract, then send requests with a costing model (auto, bicycle, pedestrian, truck and more) and costing options per user. Measure speed on your own region before choosing it.",
+ "words": "engine truck car bike costing options meili self host directions",
+ "image": "pictures/valhalla.svg",
+ "url": "https://valhalla.github.io/valhalla/",
+ "pick": "Pick this when each user needs different route rules.",
+ "ready": [
+  {
+   "name": "Valhalla",
+   "by": "Valhalla team",
+   "url": "https://valhalla.github.io/valhalla/api/",
+   "code": "https://github.com/valhalla/valhalla",
+   "licence": "MIT",
+   "note": "C++ engine with an HTTP API."
+  }
+ ],
+ "links": [
+  "routing",
+  "isochrone",
+  "map-matching"
+ ],
+ "colour": "#78cc8f"
+}

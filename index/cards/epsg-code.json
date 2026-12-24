@@ -1,0 +1,36 @@
+{
+ "id": "epsg-code",
+ "topic": "geospatial",
+ "name": "EPSG code",
+ "when": "either",
+ "say": "My points landed in the wrong country",
+ "what": "A short number that names exactly which coordinate system your data uses, such as 4326 or 3857. If it is missing or wrong, shapes land in the wrong place or vanish off the map.",
+ "tell": "Record the coordinate reference system of every layer as an EPSG code. Convert with a projection library (PROJ, or GDAL and GeoPandas on top of it), never by relabelling: setting a code does not move any coordinates. Watch axis order, latitude or longitude first.",
+ "words": "srid crs coordinate reference system 4326 3857 projection number datum srs reproject",
+ "image": "pictures/epsg-code.svg",
+ "url": "https://epsg.org/home.html",
+ "ready": [
+  {
+   "name": "PROJ",
+   "by": "PROJ team",
+   "url": "https://proj.org",
+   "code": "https://github.com/OSGeo/PROJ",
+   "licence": "MIT",
+   "note": "Converts between coordinate systems."
+  },
+  {
+   "name": "epsg.io",
+   "by": "MapTiler",
+   "url": "https://epsg.io",
+   "code": "https://github.com/maptiler/epsg.io",
+   "licence": "BSD-2-Clause",
+   "note": "Look up a code and test a point."
+  }
+ ],
+ "links": [
+  "wgs84",
+  "web-mercator",
+  "gdal"
+ ],
+ "colour": "#78cc8f"
+}

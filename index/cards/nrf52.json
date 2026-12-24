@@ -1,0 +1,39 @@
+{
+ "id": "nrf52",
+ "topic": "microcontrollers",
+ "name": "nRF52",
+ "when": "either",
+ "say": "A Bluetooth gadget on a tiny battery",
+ "what": "A family of low-power wireless chips from Nordic, used in wearables, beacons and keyboards. Bluetooth Low Energy is built in; no Wi-Fi. Nordic's newer nRF54 family is worth a look for new designs.",
+ "tell": "Name the exact chip and board: features differ (for Thread use one with an 802.15.4 radio, such as nRF52840). Let the chip sleep between events and measure the whole board's current. Compare the newer nRF54 parts before starting a new product.",
+ "words": "nordic bluetooth soc wearable beacon low power ble nrf52840 wireless keyboard",
+ "image": "pictures/nrf52.svg",
+ "pick": "Pick this for battery-powered Bluetooth or Thread. No Wi-Fi.",
+ "links": [
+  "bluetooth-low-energy",
+  "deep-sleep",
+  "micro-bit"
+ ],
+ "url": "https://docs.zephyrproject.org/latest/boards/nordic/nrf52840dk/doc/index.html",
+ "next": [
+  {
+   "ask": "Which language or tool?",
+   "of": [
+    "zephyr",
+    "arduino-ide",
+    "circuitpython",
+    "embedded-rust",
+    "platformio"
+   ]
+  },
+  {
+   "ask": "Which radio will it use?",
+   "of": [
+    "bluetooth-low-energy",
+    "thread-network"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "position-reconciliation",
+ "topic": "quant-trading",
+ "name": "Position reconciliation",
+ "when": "now",
+ "say": "Check my bot agrees with the broker",
+ "what": "Comparing what your program thinks it holds and has waiting with what the broker or exchange says. Crashes, missed messages and manual trades make them drift apart.",
+ "tell": "On start, after reconnecting and on a schedule, fetch open orders, fills and holdings from the broker and compare. If they differ, stop new orders, trust the broker’s records, and alert a person.",
+ "words": "reconcile holdings mismatch sync drift recover after restart",
+ "image": "pictures/position-reconciliation.svg",
+ "url": "https://nautilustrader.io/docs/latest/concepts/live/",
+ "links": [
+  "order-state",
+  "kill-switch-trading"
+ ],
+ "try": {
+  "off": "pictures/position-reconciliation-off.svg",
+  "on": "pictures/position-reconciliation.svg",
+  "see": "Two books disagree. On, the gap is spotted and new orders wait."
+ },
+ "colour": "#78cc8f"
+}

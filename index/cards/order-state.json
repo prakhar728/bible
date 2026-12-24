@@ -1,0 +1,18 @@
+{
+ "id": "order-state",
+ "topic": "quant-trading",
+ "name": "Order state",
+ "when": "now",
+ "say": "Did my order go through or not?",
+ "what": "An order passes through stages such as new, partly filled, filled, cancelled, rejected or expired. Replies can be late or lost, so sending it is not the same as knowing it happened.",
+ "tell": "Keep a state machine per order, driven by the broker’s updates. Treat silence as unknown, not failed: query by your own order ID before retrying. Log every change and handle a fill that arrives after a cancel request.",
+ "words": "status new open filled rejected cancelled pending lifecycle tracking",
+ "image": "pictures/order-state.svg",
+ "url": "https://docs.alpaca.markets/us/docs/orders-at-alpaca",
+ "links": [
+  "partial-fill",
+  "idem",
+  "position-reconciliation"
+ ],
+ "colour": "#78cc8f"
+}

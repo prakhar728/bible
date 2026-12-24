@@ -1,0 +1,29 @@
+{
+ "id": "tft-touchscreen",
+ "topic": "microcontrollers",
+ "name": "Touchscreen module",
+ "when": "either",
+ "say": "A little colour screen I can tap",
+ "what": "A small colour LCD with a touch layer for buttons and menus. Resistive ones need a press and work with a stylus; capacitive ones respond to a light finger. Drawing on it takes memory and speed.",
+ "tell": "Note the display and touch controller chips, wire the display over SPI or as the board requires, and calibrate touch. Make buttons big, redraw only what changed, and use a UI library for menus.",
+ "words": "tft lcd colour screen touch panel menu ili9341 resistive capacitive gui",
+ "image": "pictures/tft-touchscreen.svg",
+ "pick": "Colour menus and buttons. Needs more pins and memory.",
+ "ready": [
+  {
+   "name": "LVGL",
+   "by": "LVGL",
+   "url": "https://lvgl.io",
+   "code": "https://github.com/lvgl/lvgl",
+   "licence": "MIT",
+   "note": "Buttons, lists and charts on small chips."
+  }
+ ],
+ "links": [
+  "spi",
+  "oled-display",
+  "touch-target"
+ ],
+ "url": "https://learn.adafruit.com/adafruit-2-8-tft-touch-shield-v2",
+ "colour": "#56c7c0"
+}

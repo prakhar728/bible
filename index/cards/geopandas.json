@@ -1,0 +1,40 @@
+{
+ "id": "geopandas",
+ "topic": "geospatial",
+ "name": "GeoPandas",
+ "when": "either",
+ "say": "Work with map data in Python",
+ "what": "A Python library that adds a shape column to pandas tables, so you can filter, join, measure and plot places. It works in memory, so very large datasets need something else.",
+ "tell": "Load with read_file or read_parquet, check gdf.crs, and use to_crs to a projected system before measuring distance or area. Set a missing CRS only when you know what it is: set_crs labels, to_crs converts. Use 1.1.2 or newer (older to_postgis allows SQL injection).",
+ "words": "geodataframe shapely spatial analysis notebook data frame jupyter",
+ "image": "pictures/geopandas.svg",
+ "url": "https://geopandas.org/en/stable/",
+ "pick": "Pick this for analysis in Python or a notebook.",
+ "ready": [
+  {
+   "name": "GeoPandas",
+   "by": "GeoPandas team",
+   "url": "https://geopandas.org/en/stable/gallery/index.html",
+   "code": "https://github.com/geopandas/geopandas",
+   "licence": "BSD-3-Clause",
+   "note": "Built on pandas and Shapely."
+  }
+ ],
+ "links": [
+  "gdal",
+  "data-cleaning",
+  "epsg-code"
+ ],
+ "next": [
+  {
+   "ask": "Which file do you save to?",
+   "of": [
+    "geopackage",
+    "geoparquet",
+    "geojson",
+    "shapefile"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

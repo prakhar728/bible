@@ -1,0 +1,40 @@
+{
+ "id": "platformio",
+ "topic": "microcontrollers",
+ "name": "PlatformIO",
+ "when": "either",
+ "say": "One tool for all my boards, in my editor",
+ "what": "A toolset, often used inside VS Code, that builds, uploads and tests firmware for many boards from one project file, with library versions written down. A new chip release can take a while to arrive.",
+ "tell": "Keep platformio.ini in version control with the board, framework and platform and library versions pinned. Build with pio run, upload with pio run -t upload, and put tests in test/ for pio test. Install it from platformio.org or as the VS Code extension: the npm package called platformio is malware. Its official Raspberry Pi platform has no Pico 2 or Pico W board.",
+ "words": "vs code embedded build upload libraries platformio.ini firmware ide toolchain",
+ "image": "pictures/platformio.svg",
+ "pick": "Pick this once a project has libraries, several boards or tests.",
+ "ready": [
+  {
+   "name": "PlatformIO Core",
+   "by": "PlatformIO",
+   "url": "https://platformio.org",
+   "code": "https://github.com/platformio/platformio-core",
+   "licence": "Apache-2.0",
+   "note": "Command line. Also a VS Code extension."
+  }
+ ],
+ "links": [
+  "arduino-ide",
+  "continuous-integration",
+  "esp32"
+ ],
+ "url": "https://docs.piolabs.com/get-started/what-is-platformio",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "wokwi",
+    "unit-test",
+    "hardware-in-the-loop"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

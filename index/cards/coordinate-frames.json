@@ -1,0 +1,18 @@
+{
+ "id": "coordinate-frames",
+ "topic": "robotics",
+ "name": "Coordinate frames (tf2)",
+ "when": "now",
+ "say": "Camera sees it. Where is it for the arm?",
+ "what": "Every sensor and joint measures from its own starting point. A frame tree converts a position from one to another over time. One wrong offset or axis and the arm reaches to the wrong place.",
+ "tell": "Give every sensor and joint a named frame and publish the transforms between them (ROS: tf2), with metres and radians. Follow the usual chain map, odom, base_link for a mobile robot. Timestamp data and look up the transform for that time, and measure camera offsets carefully.",
+ "words": "transform tf base_link frame of reference hand eye calibration pose offset map odom",
+ "image": "pictures/coordinate-frames.svg",
+ "url": "https://docs.ros.org/en/lyrical/ROS-Framework/interfaces/Working-with-interfaces/About-Tf2/About-Tf2.html",
+ "links": [
+  "urdf",
+  "rviz",
+  "odometry"
+ ],
+ "colour": "#74a9f7"
+}

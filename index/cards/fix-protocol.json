@@ -1,0 +1,28 @@
+{
+ "id": "fix-protocol",
+ "topic": "quant-trading",
+ "name": "FIX protocol",
+ "when": "later",
+ "say": "The language banks use to send orders",
+ "what": "Financial Information eXchange: an old, widely used standard for messages about orders and trades, mostly between firms. Each venue has its own variations and tests you before letting you connect.",
+ "tell": "Use a maintained FIX engine rather than parsing messages yourself. Follow the venue’s specification, keep sequence numbers across restarts, send heartbeats, and pass its test environment before production.",
+ "words": "financial information exchange tag value messages institutional quickfix",
+ "image": "pictures/fix-protocol.svg",
+ "url": "https://fixtrading.org/",
+ "pick": "Pick this only if your broker or exchange offers it to you.",
+ "links": [
+  "broker-api",
+  "heartbeat"
+ ],
+ "next": [
+  {
+   "ask": "What must your order code handle?",
+   "of": [
+    "order-state",
+    "partial-fill",
+    "position-reconciliation"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

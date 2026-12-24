@@ -1,0 +1,39 @@
+{
+ "id": "osrm",
+ "topic": "geospatial",
+ "name": "OSRM",
+ "when": "either",
+ "say": "My own routing that answers instantly",
+ "what": "An open-source routing engine for OpenStreetMap roads that prepares the network in advance so routes and distance tables come back very fast. Travel profiles are set when you prepare the data.",
+ "tell": "Self-host OSRM: extract a regional map with the profile you need (car, bike, foot), prepare it with MLD (CH for very large distance tables), then call route, table or match. The demo server is for light non-commercial use, at most 1 request a second.",
+ "words": "directions travel times table self host fast engine",
+ "image": "pictures/osrm.svg",
+ "url": "https://project-osrm.org/docs/v26.6.1/http.html",
+ "pick": "Pick this for speed with fixed travel rules.",
+ "ready": [
+  {
+   "name": "OSRM",
+   "by": "Project OSRM",
+   "url": "https://map.project-osrm.org",
+   "code": "https://github.com/Project-OSRM/osrm-backend",
+   "licence": "BSD-2-Clause",
+   "note": "C++ engine with an HTTP API."
+  }
+ ],
+ "links": [
+  "routing",
+  "distance-matrix",
+  "map-matching"
+ ],
+ "next": [
+  {
+   "ask": "What cleans up the track?",
+   "of": [
+    "map-matching",
+    "gnss-accuracy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

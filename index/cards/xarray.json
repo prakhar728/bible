@@ -1,0 +1,37 @@
+{
+ "id": "xarray",
+ "topic": "science-computing",
+ "name": "xarray",
+ "when": "either",
+ "say": "My data has time, place and height at once",
+ "what": "Python arrays with names on every side, so you ask for a date or a latitude instead of counting columns. Made for gridded data. An ordinary table is easier in pandas.",
+ "tell": "xarray: load the data into a Dataset with named dimensions and coordinates, select with .sel by label and reduce with .mean(dim=\"time\") instead of axis numbers. Keep units in attributes. For data bigger than memory, open it in chunks.",
+ "words": "labelled arrays netcdf climate grids dimensions latitude longitude multidimensional weather data",
+ "image": "pictures/xarray.svg",
+ "url": "https://docs.xarray.dev/en/stable/getting-started-guide/why-xarray.html",
+ "links": [
+  "numpy",
+  "dask",
+  "zarr"
+ ],
+ "ready": [
+  {
+   "name": "xarray",
+   "by": "xarray developers",
+   "url": "https://xarray.dev",
+   "code": "https://github.com/pydata/xarray",
+   "licence": "Apache-2.0",
+   "note": "Python. Reads netCDF, HDF5 and Zarr."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What file do the grids go in?",
+   "of": [
+    "zarr",
+    "hdf5"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

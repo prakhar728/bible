@@ -1,0 +1,41 @@
+{
+ "id": "distributed-training",
+ "topic": "ai-training",
+ "name": "Distributed training",
+ "when": "later",
+ "say": "One graphics card is too slow or too small",
+ "what": "Splitting training across several cards or machines. Either each card gets different examples, or the model itself is cut into pieces. Setup and network traffic add trouble of their own.",
+ "tell": "First make it run on one card. PyTorch: use DistributedDataParallel if the model fits on one GPU, FSDP when it does not, launched with torchrun. Save checkpoints often and test resuming from one.",
+ "words": "multi gpu cluster parallel ddp fsdp deepspeed split model training across machines",
+ "image": "pictures/distributed-training.svg",
+ "try": {
+  "off": "pictures/distributed-training-off.svg",
+  "on": "pictures/distributed-training-on.svg",
+  "see": "Off, one card carries the whole pile. On, four share it and finish sooner."
+ },
+ "url": "https://docs.pytorch.org/tutorials/beginner/dist_overview.html",
+ "ready": [
+  {
+   "name": "Accelerate",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/docs/accelerate",
+   "code": "https://github.com/huggingface/accelerate",
+   "licence": "Apache-2.0",
+   "note": "Same PyTorch script on one or many GPUs."
+  },
+  {
+   "name": "DeepSpeed",
+   "by": "DeepSpeed team",
+   "url": "https://www.deepspeed.ai/",
+   "code": "https://github.com/deepspeedai/DeepSpeed",
+   "licence": "Apache-2.0",
+   "note": "Splits big models over PyTorch GPUs."
+  }
+ ],
+ "links": [
+  "gpu-rental",
+  "gradient-accumulation",
+  "pretraining"
+ ],
+ "colour": "#f5a25d"
+}

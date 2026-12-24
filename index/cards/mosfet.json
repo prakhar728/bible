@@ -1,0 +1,23 @@
+{
+ "id": "mosfet",
+ "topic": "microcontrollers",
+ "name": "MOSFET",
+ "when": "either",
+ "say": "Switch a motor or lamp from one pin",
+ "what": "A transistor used as an electronic switch: a small pin voltage turns a much bigger current on and off, silently and fast. The wrong one only half turns on and gets hot.",
+ "tell": "Choose a logic-level MOSFET whose datasheet shows low resistance at your pin voltage, with margin on current and voltage. Add a resistor from gate to ground, share grounds, and use a flyback diode on motors and coils. Switch low-voltage DC only: never mains, which can kill.",
+ "words": "transistor switch motor driver logic level gate drain source dimming high current",
+ "image": "pictures/mosfet.svg",
+ "try": {
+  "off": "pictures/mosfet-off.svg",
+  "on": "pictures/mosfet-on.svg",
+  "see": "The same motor. Off, wired to the pin, it barely stirs. On, the switch spins it."
+ },
+ "links": [
+  "flyback-diode",
+  "relay",
+  "pwm"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Power_MOSFET",
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "azure-service-bus",
+ "topic": "event-streaming",
+ "name": "Azure Service Bus",
+ "when": "either",
+ "say": "A queue on Azure that I don’t have to run",
+ "what": "Microsoft’s hosted broker, with queues for jobs and topics for copies to many readers. Ordered handling needs sessions turned on.",
+ "tell": "Use a queue for one kind of worker and a topic with subscriptions for several. Complete a message only after the work succeeds, watch the dead-letter subqueue, and use sessions where order matters. Size limits differ by tier: check yours.",
+ "words": "microsoft managed enterprise messaging sessions topics",
+ "image": "pictures/azure-service-bus.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-messaging-overview",
+ "pick": "The default business-message queue if you are on Azure.",
+ "links": [
+  "dead-letter-queue",
+  "pubsub",
+  "delayed-job"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "poison-message",
+    "message-ordering"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

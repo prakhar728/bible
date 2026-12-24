@@ -1,0 +1,27 @@
+{
+ "id": "background-subtraction",
+ "topic": "computer-vision",
+ "name": "Background subtraction",
+ "when": "either",
+ "say": "Only show me what moved",
+ "what": "Learns what the still scene looks like and keeps only what differs. Cheap and fast, but it needs a fixed camera, and shadows, leaves and light changes count as movement.",
+ "tell": "Keep the camera still. Feed frames to a background model (OpenCV has MOG2 and KNN), clean the mask of specks, ignore areas like trees, and run the heavy detector only where something moved.",
+ "words": "motion detection foreground mask moving objects static camera mog2 cctv",
+ "image": "pictures/background-subtraction.svg",
+ "url": "https://en.wikipedia.org/wiki/Foreground_detection",
+ "aka": [
+  "Foreground detection"
+ ],
+ "try": {
+  "off": "pictures/background-subtraction-off.svg",
+  "on": "pictures/background-subtraction-on.svg",
+  "see": "A still room. On, only the walking person is left."
+ },
+ "links": [
+  "optical-flow",
+  "colour-thresholding",
+  "frame-sampling"
+ ],
+ "pick": "Pick this for a fixed camera where anything new matters.",
+ "colour": "#74a9f7"
+}

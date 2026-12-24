@@ -1,0 +1,32 @@
+{
+ "id": "kalman-filter",
+ "topic": "robotics",
+ "name": "Kalman filter",
+ "when": "either",
+ "say": "Smooth out a jumpy sensor reading",
+ "what": "It predicts the next value from a model, then corrects the prediction with each new measurement, trusting whichever is less uncertain. The classic form assumes roughly linear motion and well-behaved noise.",
+ "tell": "Choose the state (such as position and speed), a motion model, and honest noise values for the model and each sensor; wrong values make it sluggish or jumpy. For curved motion use an extended or unscented version. Reject wild outliers before the update.",
+ "words": "noise filter estimate predict update ekf ukf smoothing jitter estimator",
+ "image": "pictures/kalman-filter.svg",
+ "try": {
+  "off": "pictures/kalman-filter-off.svg",
+  "on": "pictures/kalman-filter-on.svg",
+  "see": "Same noisy readings. Off, the drone jumps with each one. On, it glides."
+ },
+ "url": "https://en.wikipedia.org/wiki/Kalman_filter",
+ "ready": [
+  {
+   "name": "PythonRobotics",
+   "by": "Atsushi Sakai and others",
+   "url": "https://atsushisakai.github.io/PythonRobotics/index.html",
+   "code": "https://github.com/AtsushiSakai/PythonRobotics",
+   "licence": "MIT",
+   "note": "Readable Python examples to learn from."
+  }
+ ],
+ "links": [
+  "sensor-fusion",
+  "odometry"
+ ],
+ "colour": "#74a9f7"
+}

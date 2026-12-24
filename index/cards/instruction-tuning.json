@@ -1,0 +1,62 @@
+{
+ "id": "instruction-tuning",
+ "topic": "ai-training",
+ "name": "Instruction tuning",
+ "aka": [
+  "Supervised fine-tuning",
+  "SFT"
+ ],
+ "when": "either",
+ "say": "Make it answer me, not just keep writing",
+ "what": "Training on pairs of a request and a good reply, so a raw text-predicting model learns to follow instructions. The model copies the habits in your examples, including the bad ones.",
+ "tell": "Prepare examples as chat messages with roles, in the same shape real users will send. Use the model’s own chat template. Cover hard cases and refusals you want, hold some examples back for testing, and read a sample by hand before training.",
+ "words": "supervised fine tuning sft chat examples follow instructions raw to instruct prompt response pairs",
+ "image": "pictures/instruction-tuning.svg",
+ "try": {
+  "off": "pictures/instruction-tuning-off.svg",
+  "on": "pictures/instruction-tuning-on.svg",
+  "see": "Off, the raw model just writes more questions. On, it answers."
+ },
+ "url": "https://huggingface.co/docs/trl/sft_trainer",
+ "links": [
+  "chat-template",
+  "fine-tuning",
+  "data-cleaning-ml"
+ ],
+ "pick": "Start here: it teaches by showing the right answer.",
+ "next": [
+  {
+   "ask": "How much of the model should change?",
+   "of": [
+    "lora",
+    "qlora",
+    "full-fine-tuning"
+   ]
+  },
+  {
+   "ask": "Which tool will train it?",
+   "of": [
+    "unsloth",
+    "axolotl",
+    "hugging-face-trl"
+   ]
+  },
+  {
+   "ask": "How will you know it worked?",
+   "of": [
+    "golden-answers",
+    "regression-eval",
+    "loss-curve"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "catastrophic-forgetting",
+    "overfitting"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

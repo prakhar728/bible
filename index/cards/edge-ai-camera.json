@@ -1,0 +1,41 @@
+{
+ "id": "edge-ai-camera",
+ "topic": "computer-vision",
+ "name": "Edge AI camera",
+ "when": "either",
+ "say": "A camera that thinks for itself",
+ "what": "The model runs on the camera or a small box beside it, so only results need to leave. It is private and quick, but power, heat and memory limit the model.",
+ "tell": "Pick the model to fit the chip, not the other way round. Send events and small crops, not all the video. Plan how to update and secure each device, and measure speed after it has run hot for an hour. Frigate: use 0.18.4 or newer and do not expose it to the open internet.",
+ "words": "smart camera on device vision no cloud nvr box local detection",
+ "image": "pictures/edge-ai-camera.svg",
+ "url": "https://en.wikipedia.org/wiki/Smart_camera",
+ "aka": [
+  "Smart camera"
+ ],
+ "links": [
+  "jetson",
+  "on-device-model",
+  "frame-sampling"
+ ],
+ "ready": [
+  {
+   "name": "Frigate",
+   "by": "Frigate team",
+   "url": "https://docs.frigate.video/",
+   "code": "https://github.com/blakeblackshear/frigate",
+   "licence": "MIT",
+   "note": "Local camera recorder with detection."
+  }
+ ],
+ "pick": "Pick this when video must stay on site or the link is poor.",
+ "next": [
+  {
+   "ask": "What runs the model on it?",
+   "of": [
+    "onnx-runtime",
+    "tflite"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

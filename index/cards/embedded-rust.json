@@ -1,0 +1,55 @@
+{
+ "id": "embedded-rust",
+ "topic": "microcontrollers",
+ "name": "Embedded Rust",
+ "when": "either",
+ "say": "Catch crashes before the chip runs them",
+ "what": "Writing firmware in Rust, usually without an operating system. The compiler stops many memory and sharing mistakes. Chip support varies and there are fewer ready examples than in C.",
+ "tell": "Check the chip has a maintained HAL first. Use embassy for async tasks where it supports your chip (esp-hal for ESP32), flash and debug with probe-rs or the vendor's flasher, and keep unsafe blocks small and explained.",
+ "words": "no_std bare metal firmware embassy async memory safety microcontroller",
+ "image": "pictures/embedded-rust.svg",
+ "pick": "Pick this if you know some Rust and your chip is supported.",
+ "ready": [
+  {
+   "name": "Embassy",
+   "by": "Embassy project",
+   "url": "https://embassy.dev",
+   "code": "https://github.com/embassy-rs/embassy",
+   "licence": "Apache-2.0",
+   "note": "Async tasks for many chips."
+  },
+  {
+   "name": "esp-hal",
+   "by": "esp-rs and Espressif",
+   "url": "https://github.com/esp-rs/esp-hal",
+   "code": "https://github.com/esp-rs/esp-hal",
+   "licence": "Apache-2.0",
+   "note": "Rust for ESP32 chips."
+  },
+  {
+   "name": "probe-rs",
+   "by": "probe-rs team",
+   "url": "https://probe.rs",
+   "code": "https://github.com/probe-rs/probe-rs",
+   "licence": "Apache-2.0",
+   "note": "Flash and debug ARM and RISC-V."
+  }
+ ],
+ "links": [
+  "stm32",
+  "nrf52",
+  "raspberry-pi-pico"
+ ],
+ "url": "https://docs.rust-embedded.org/book/intro/index.html",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "wokwi",
+    "hardware-in-the-loop"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

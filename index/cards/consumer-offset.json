@@ -1,0 +1,21 @@
+{
+ "id": "consumer-offset",
+ "topic": "event-streaming",
+ "name": "Consumer offset",
+ "when": "now",
+ "say": "Remember where I had read up to",
+ "what": "The bookmark a reader keeps in a log: the number of the next message to read. Move it back to replay. Save it at the wrong moment and you skip messages or repeat them.",
+ "tell": "Commit the offset after the work is done, so a crash repeats rather than loses, and make handlers safe to repeat. In Kafka, auto-commit is on by default: check that it suits you, and decide where a brand-new group starts (auto.offset.reset).",
+ "words": "bookmark position cursor rewind reread kafka resume",
+ "image": "pictures/consumer-offset.svg",
+ "url": "https://kafka.apache.org/41/design/design/",
+ "aka": [
+  "Offset"
+ ],
+ "links": [
+  "consumer-group",
+  "event-replay",
+  "consumer-lag"
+ ],
+ "colour": "#f98b74"
+}

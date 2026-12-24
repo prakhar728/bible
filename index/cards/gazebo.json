@@ -1,0 +1,38 @@
+{
+ "id": "gazebo",
+ "topic": "robotics",
+ "name": "Gazebo",
+ "when": "either",
+ "say": "Try the robot in a virtual world first",
+ "what": "An open-source robot simulator with physics, sensors and worlds, closely used with ROS. The old “Gazebo Classic” reached end of life in January 2025, and many old tutorials still use it.",
+ "tell": "Use the current Gazebo, not Gazebo Classic. Install the Gazebo release paired with your ROS 2 release (see the Gazebo ROS installation page) and bridge topics with ros_gz. Start with an empty world, check the robot falls and drives sensibly, then add sensors.",
+ "words": "simulation ignition gz sim virtual sdf world ros_gz",
+ "image": "pictures/gazebo.svg",
+ "url": "https://gazebosim.org/docs/latest/getstarted/",
+ "pick": "The usual default with ROS 2, and works with PX4 and ArduPilot.",
+ "ready": [
+  {
+   "name": "Gazebo Sim",
+   "by": "Open Robotics and community",
+   "url": "https://gazebosim.org/docs/latest/getstarted/",
+   "code": "https://github.com/gazebosim/gz-sim",
+   "licence": "Apache-2.0",
+   "note": "Worlds, physics and sensors."
+  }
+ ],
+ "links": [
+  "sim-to-real",
+  "urdf",
+  "webots"
+ ],
+ "next": [
+  {
+   "ask": "Will it work for real?",
+   "of": [
+    "sim-to-real"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

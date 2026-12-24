@@ -1,0 +1,33 @@
+{
+ "id": "frame-sampling",
+ "topic": "computer-vision",
+ "name": "Frame sampling",
+ "when": "either",
+ "say": "Do I really need to check every frame?",
+ "what": "Looking at only some video frames, such as a few a second, to save time and money. Sample too rarely and quick events happen in the gap.",
+ "tell": "Start with about 1 to 5 frames a second and raise it while motion is detected. Choose the rate from the shortest event you must not miss. Ultralytics: vid_stride skips frames. Trackers need frames close enough to match things up.",
+ "words": "skip frames every nth frame per second sample video save compute cost",
+ "image": "pictures/frame-sampling.svg",
+ "url": "https://docs.ultralytics.com/modes/predict/",
+ "try": {
+  "off": "pictures/frame-sampling-off.svg",
+  "on": "pictures/frame-sampling-on.svg",
+  "see": "A bird flies past. Few looks miss it; more catch it."
+ },
+ "links": [
+  "optical-flow",
+  "edge-ai-camera",
+  "video-keyframe"
+ ],
+ "ready": [
+  {
+   "name": "PySceneDetect",
+   "by": "Brandon Castellano",
+   "url": "https://www.scenedetect.com/docs/latest/",
+   "code": "https://github.com/Breakthrough/PySceneDetect",
+   "licence": "BSD-3-Clause",
+   "note": "Finds scene cuts and saves those frames."
+  }
+ ],
+ "colour": "#74a9f7"
+}

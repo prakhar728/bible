@@ -1,0 +1,18 @@
+{
+ "id": "learning-rate",
+ "topic": "ai-training",
+ "name": "Learning rate",
+ "when": "now",
+ "say": "How big a step should each correction be?",
+ "what": "A number that sets how far the model’s weights move after each mistake. Too high and it bounces around or blows up; too low and it crawls and may never get there.",
+ "tell": "Start from the rate in the model or tool’s own fine-tuning guide (for LoRA on language models, about 0.0002 is a common start). Warm up gently, then decay. Change only this and compare loss on held-out data.",
+ "words": "step size lr hyperparameter warmup scheduler loss exploding nan too high",
+ "image": "pictures/learning-rate.svg",
+ "url": "https://developers.google.com/machine-learning/crash-course/linear-regression/hyperparameters",
+ "links": [
+  "loss-curve",
+  "batch-size",
+  "epoch"
+ ],
+ "colour": "#f5a25d"
+}

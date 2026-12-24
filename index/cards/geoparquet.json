@@ -1,0 +1,29 @@
+{
+ "id": "geoparquet",
+ "topic": "geospatial",
+ "name": "GeoParquet",
+ "when": "either",
+ "say": "My map table has millions of rows",
+ "what": "Parquet, the column-by-column data file, with map shapes in it. Tools can read only the columns they need, so big datasets load fast. You cannot open it in a text editor.",
+ "tell": "Write large analysis datasets as GeoParquet and state the coordinate system (without one, readers assume WGS 84 longitude and latitude). Check that every reader supports the version you write. Keep GeoJSON for small files that go to browsers.",
+ "words": "columnar big data analytics arrow cloud native vector file",
+ "image": "pictures/geoparquet.svg",
+ "url": "https://geoparquet.org/",
+ "pick": "Pick this for big tables you analyse, not for hand editing.",
+ "ready": [
+  {
+   "name": "DuckDB spatial",
+   "by": "DuckDB",
+   "url": "https://duckdb.org/docs/current/core_extensions/spatial/overview",
+   "code": "https://github.com/duckdb/duckdb-spatial",
+   "licence": "MIT",
+   "note": "SQL over map data files on your computer."
+  }
+ ],
+ "links": [
+  "geopandas",
+  "geojson",
+  "geopackage"
+ ],
+ "colour": "#78cc8f"
+}

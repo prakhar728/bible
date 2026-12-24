@@ -1,0 +1,32 @@
+{
+ "id": "open-vocabulary-detection",
+ "topic": "computer-vision",
+ "name": "Open-vocabulary detection",
+ "when": "either",
+ "say": "Find things just by typing their names",
+ "what": "A detector you prompt with words, such as “red mug”, without training on it first. Handy for trying ideas and pre-labelling, but slower and less reliable than a trained detector.",
+ "tell": "Send the picture with short, concrete names, keep a score threshold you tune on your own photos, and check what it misses. If the list of things never changes, label some and train a smaller detector.",
+ "words": "zero shot text prompt detector grounding dino owl vit describe to find",
+ "image": "pictures/open-vocabulary-detection.svg",
+ "url": "https://huggingface.co/docs/transformers/tasks/zero_shot_object_detection",
+ "aka": [
+  "Zero-shot object detection"
+ ],
+ "links": [
+  "object-detection",
+  "yolo",
+  "segment-anything"
+ ],
+ "ready": [
+  {
+   "name": "Grounding DINO",
+   "by": "IDEA Research",
+   "url": "https://github.com/IDEA-Research/GroundingDINO",
+   "code": "https://github.com/IDEA-Research/GroundingDINO",
+   "licence": "Apache-2.0",
+   "note": "Python. Little code change since 2024."
+  }
+ ],
+ "pick": "Pick this when you have no labelled photos yet.",
+ "colour": "#74a9f7"
+}

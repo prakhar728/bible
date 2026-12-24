@@ -1,0 +1,40 @@
+{
+ "id": "reward-model",
+ "topic": "ai-training",
+ "name": "Reward model",
+ "aka": [
+  "Preference model"
+ ],
+ "when": "later",
+ "say": "A judge that scores the model’s answers",
+ "what": "A model trained to give an answer a score, usually from examples people ranked or marked. Training then chases that score, so any flaw in the judge gets learned too.",
+ "tell": "Train it on answers from the kind of model it will judge, and test it on rankings it has not seen. Where a plain check works (tests pass, number matches), use code instead. Spot-check high-scoring answers by hand.",
+ "words": "scorer preference model rater grader judge score alignment",
+ "image": "pictures/reward-model.svg",
+ "url": "https://huggingface.co/docs/trl/reward_trainer",
+ "ready": [
+  {
+   "name": "TRL",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/docs/trl/index",
+   "code": "https://github.com/huggingface/trl",
+   "licence": "Apache-2.0",
+   "note": "Python. SFT, DPO, GRPO and reward models."
+  }
+ ],
+ "links": [
+  "rlhf",
+  "grpo",
+  "llm-as-judge"
+ ],
+ "next": [
+  {
+   "ask": "Where is it used?",
+   "of": [
+    "rlhf"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "hugging-face-trl",
+ "topic": "ai-training",
+ "name": "TRL",
+ "when": "either",
+ "say": "Ready-made code for the training recipes",
+ "what": "Hugging Face’s library of trainers for tuning language models: supervised examples, preference pairs, rewards and reward models. You write a short Python script and it runs the loop.",
+ "tell": "Use TRL with PEFT for adapters. Pick the trainer that matches your data: SFTTrainer for examples, DPOTrainer for pairs, GRPOTrainer for reward functions. Pin versions; the API moves.",
+ "words": "sfttrainer dpotrainer grpotrainer transformers post training library hf",
+ "image": "pictures/hugging-face-trl.svg",
+ "url": "https://huggingface.co/docs/trl/index",
+ "ready": [
+  {
+   "name": "TRL",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/docs/trl/index",
+   "code": "https://github.com/huggingface/trl",
+   "licence": "Apache-2.0",
+   "note": "Python. SFT, DPO, GRPO and reward models."
+  }
+ ],
+ "links": [
+  "peft",
+  "transformers",
+  "weights-and-biases"
+ ],
+ "pick": "Pick this if you want to stay in plain Hugging Face Python.",
+ "next": [
+  {
+   "ask": "How will you run the result?",
+   "of": [
+    "adapter-serving",
+    "model-merging",
+    "local-models"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "risk-limit",
+ "topic": "quant-trading",
+ "name": "Risk limit",
+ "when": "now",
+ "say": "Never let the bot bet more than this",
+ "what": "Hard caps checked before an order leaves: biggest order, biggest holding, orders per minute, loss in a day. It catches bugs and typos, but only if the strategy cannot bypass it.",
+ "tell": "Put a separate check between strategy and broker that rejects any order over preset limits for size, price distance, total exposure, order rate or daily loss, and rejects duplicates. Log each rejection and test that it fires.",
+ "words": "max loss cap pre trade check guardrail fat finger daily limit",
+ "image": "pictures/risk-limit.svg",
+ "url": "https://www.law.cornell.edu/cfr/text/17/240.15c3-5",
+ "pick": "Pick this to block a bad order before it leaves.",
+ "links": [
+  "kill-switch-trading",
+  "position-sizing",
+  "algo-rules"
+ ],
+ "try": {
+  "off": "pictures/risk-limit-off.svg",
+  "on": "pictures/risk-limit.svg",
+  "see": "A far too big order heads out. On, the limit turns it back."
+ },
+ "colour": "#78cc8f"
+}

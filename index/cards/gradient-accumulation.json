@@ -1,0 +1,23 @@
+{
+ "id": "gradient-accumulation",
+ "topic": "ai-training",
+ "name": "Gradient accumulation",
+ "when": "later",
+ "say": "I want a big batch but it won’t fit",
+ "what": "Works through several small batches, adds up what they suggest, then adjusts the model once. It behaves much like one big batch without needing the memory, but each update takes longer.",
+ "tell": "Set the small batch to what fits, and accumulation steps so that batch × steps equals the batch you want. Count learning-rate schedules and logging in updates, not small batches.",
+ "words": "accumulate gradients effective larger batches small gpu simulate",
+ "image": "pictures/gradient-accumulation.svg",
+ "try": {
+  "off": "pictures/gradient-accumulation-off.svg",
+  "on": "pictures/gradient-accumulation-on.svg",
+  "see": "Off, the model changes after every small cup. On, after a full bucket."
+ },
+ "url": "https://huggingface.co/docs/transformers/grad_accumulation",
+ "links": [
+  "batch-size",
+  "gradient-checkpointing",
+  "mixed-precision"
+ ],
+ "colour": "#f5a25d"
+}

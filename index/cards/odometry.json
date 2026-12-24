@@ -1,0 +1,27 @@
+{
+ "id": "odometry",
+ "topic": "robotics",
+ "name": "Odometry",
+ "when": "now",
+ "say": "Guess where I am from how far I rolled",
+ "what": "Adding up wheel turns or motion readings to estimate how far the robot has moved from the start. It is smooth and quick, but small errors and wheel slip pile up, so it drifts.",
+ "tell": "Compute pose change from wheel encoders using measured wheel size and track width, and calibrate by driving a known distance and turn. Publish it as the odom to base_link transform. Never treat it as the true position over long runs.",
+ "words": "dead reckoning drift wheel encoders distance travelled position estimate",
+ "image": "pictures/odometry.svg",
+ "url": "https://en.wikipedia.org/wiki/Odometry",
+ "links": [
+  "encoder",
+  "differential-drive",
+  "coordinate-frames"
+ ],
+ "next": [
+  {
+   "ask": "How will you correct the drift?",
+   "of": [
+    "sensor-fusion",
+    "slam"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

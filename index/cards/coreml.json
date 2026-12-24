@@ -1,0 +1,29 @@
+{
+ "id": "coreml",
+ "topic": "computer-vision",
+ "name": "Core ML",
+ "when": "either",
+ "say": "Run my model on the iPhone’s own chip",
+ "what": "Apple’s way to run models inside its apps, on the processor, graphics chip or Neural Engine, with no network. Apple devices only. For newer kinds of model on iOS 27 and later, Apple points to its newer Core AI.",
+ "tell": "If you target only iOS 27 or newer and run a recent neural or language model, look at Apple’s Core AI first. Otherwise convert with Core ML Tools, add the model to Xcode, compare its outputs with the original, and profile on your oldest device. For plain jobs, check whether Apple’s Vision framework already does it.",
+ "words": "apple ios neural engine mlmodel core ai mac ipad on device iphone",
+ "image": "pictures/coreml.svg",
+ "url": "https://apple.github.io/coremltools/docs-guides/source/overview-coremltools.html",
+ "links": [
+  "on-device-model",
+  "swift-ui-ios",
+  "quantisation"
+ ],
+ "ready": [
+  {
+   "name": "Core ML Tools",
+   "by": "Apple",
+   "url": "https://apple.github.io/coremltools/docs-guides/",
+   "code": "https://github.com/apple/coremltools",
+   "licence": "BSD-3-Clause",
+   "note": "Converts PyTorch and others to Core ML."
+  }
+ ],
+ "pick": "Pick this when your app is for Apple devices only.",
+ "colour": "#74a9f7"
+}

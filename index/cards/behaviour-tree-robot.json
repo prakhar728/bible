@@ -1,0 +1,36 @@
+{
+ "id": "behaviour-tree-robot",
+ "topic": "robotics",
+ "name": "Robot behaviour tree",
+ "when": "later",
+ "say": "Decide what the robot does next",
+ "what": "A tree of checks and actions that is re-run many times a second: try this, if it fails do that. Easier to extend than a tangle of states, but shared data between steps needs care.",
+ "tell": "Write actions as small non-blocking steps that report running, success or failure and can be cancelled. Use sequences for steps in order and fallbacks for alternatives, with safety checks first. Log each tick’s status for debugging.",
+ "words": "behavior bt tick sequencing selector task logic decisions",
+ "image": "pictures/behaviour-tree-robot.svg",
+ "url": "https://en.wikipedia.org/wiki/Behavior_tree_(artificial_intelligence,_robotics_and_control)",
+ "ready": [
+  {
+   "name": "BehaviorTree.CPP",
+   "by": "BehaviorTree.CPP team",
+   "url": "https://www.behaviortree.dev",
+   "code": "https://github.com/BehaviorTree/BehaviorTree.CPP",
+   "licence": "MIT",
+   "note": "C++ library, trees written in XML."
+  },
+  {
+   "name": "py_trees",
+   "by": "Daniel Stonier and others",
+   "url": "https://github.com/splintered-reality/py_trees",
+   "code": "https://github.com/splintered-reality/py_trees",
+   "licence": "BSD-3-Clause",
+   "note": "Python behaviour trees."
+  }
+ ],
+ "links": [
+  "behaviour-tree",
+  "finite-state-machine",
+  "nav2"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "unsloth",
+ "topic": "ai-training",
+ "name": "Unsloth",
+ "when": "either",
+ "say": "Fine-tune on the one graphics card I have",
+ "what": "A tool that makes fine-tuning faster and lighter on memory, with ready notebooks. Good on a single modest card. Its speed tricks follow particular model families, so check yours is listed.",
+ "tell": "Use Unsloth’s notebook for your exact model family, start with a LoRA or 4-bit LoRA run, then export the adapter or a GGUF file. Its core is Apache-2.0; the web UI parts are AGPL.",
+ "words": "fast finetune colab notebook low vram easy llm training export",
+ "image": "pictures/unsloth.svg",
+ "url": "https://unsloth.ai/docs",
+ "ready": [
+  {
+   "name": "Unsloth",
+   "by": "Unsloth",
+   "url": "https://unsloth.ai/docs",
+   "code": "https://github.com/unslothai/unsloth",
+   "licence": "Apache-2.0",
+   "note": "Low memory use. Its web UI is AGPL."
+  }
+ ],
+ "links": [
+  "qlora",
+  "lora",
+  "peft"
+ ],
+ "pick": "Pick this for a single GPU or a free notebook.",
+ "next": [
+  {
+   "ask": "How will you run the result?",
+   "of": [
+    "local-models",
+    "adapter-serving",
+    "model-merging"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

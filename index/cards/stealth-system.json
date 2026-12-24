@@ -1,0 +1,35 @@
+{
+ "id": "stealth-system",
+ "topic": "game-systems",
+ "name": "Stealth detection",
+ "when": "either",
+ "say": "Let me sneak past the guards",
+ "what": "Guards notice you by sight and sound, with a meter that fills before the alarm. Hiding becomes a game. If players can't tell what guards see, getting caught feels like cheating.",
+ "tell": "Check distance, view angle and a ray for blocking walls, fill a suspicion meter faster when close or lit, and let it drain. Give guards calm, searching and alert states, each with a clear cue.",
+ "words": "sneaking vision cone line of sight hide guards noise detection meter",
+ "image": "pictures/stealth-system.svg",
+ "url": "https://en.wikipedia.org/wiki/Stealth_game",
+ "links": [
+  "aggro",
+  "telegraphing",
+  "stalker-enemy"
+ ],
+ "next": [
+  {
+   "ask": "How do the guards decide what to do?",
+   "of": [
+    "finite-state-machine",
+    "behaviour-tree"
+   ]
+  },
+  {
+   "ask": "How do they walk their rounds?",
+   "of": [
+    "pathfinding",
+    "navmesh"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

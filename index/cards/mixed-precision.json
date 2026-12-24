@@ -1,0 +1,27 @@
+{
+ "id": "mixed-precision",
+ "topic": "ai-training",
+ "name": "Mixed precision",
+ "aka": [
+  "Automatic mixed precision",
+  "AMP"
+ ],
+ "when": "later",
+ "say": "Train faster using smaller numbers",
+ "what": "Does most of the maths with 16-bit numbers and keeps the sensitive parts in 32-bit. Often faster and lighter, but tiny values can vanish or overflow.",
+ "tell": "Use bf16 where the hardware supports it. With fp16 add loss scaling (PyTorch: torch.autocast with torch.amp.GradScaler). If loss turns into NaN, check this first.",
+ "words": "fp16 bf16 half precision amp autocast faster training less memory nan",
+ "image": "pictures/mixed-precision.svg",
+ "try": {
+  "off": "pictures/mixed-precision-off.svg",
+  "on": "pictures/mixed-precision-on.svg",
+  "see": "Off, every number takes a long slot. On, most take half."
+ },
+ "url": "https://docs.pytorch.org/docs/2.16/amp.html",
+ "links": [
+  "gradient-checkpointing",
+  "quantisation",
+  "pytorch"
+ ],
+ "colour": "#f5a25d"
+}

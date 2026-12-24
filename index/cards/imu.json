@@ -1,0 +1,19 @@
+{
+ "id": "imu",
+ "topic": "microcontrollers",
+ "name": "Motion sensor chip",
+ "when": "either",
+ "say": "Know which way it is tilted or shaken",
+ "what": "An inertial measurement unit: tiny accelerometers and gyroscopes, sometimes a compass, that sense tilt, turning and shaking. Angles drift if you only add up the gyroscope, and it can't find position by itself.",
+ "tell": "Calibrate at rest, set the ranges, and read at a steady rate. Combine gyroscope and accelerometer with a filter (complementary, Madgwick or Kalman), or use a chip that does fusion on board.",
+ "words": "imu accelerometer gyroscope mpu6050 bno085 tilt angle shake orientation",
+ "image": "pictures/imu.svg",
+ "pick": "For tilt, turning and shaking. Not for spotting people.",
+ "links": [
+  "sensor-fusion",
+  "kalman-filter",
+  "device-motion"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Inertial_measurement_unit",
+ "colour": "#56c7c0"
+}

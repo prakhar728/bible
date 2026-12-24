@@ -1,0 +1,34 @@
+{
+ "id": "zarr",
+ "topic": "science-computing",
+ "name": "Zarr",
+ "when": "either",
+ "say": "Huge arrays in the cloud, read in pieces",
+ "what": "Stores big arrays as many compressed chunks, so programs fetch only the parts they need and can write in parallel, locally or in object storage. Tiny chunks make too many files.",
+ "tell": "Choose chunks to match how you read the data, often at least 1 MB uncompressed. Use sharding if there are too many small files. Check that every tool that must read it supports your Zarr format version.",
+ "words": "chunked compressed arrays cloud storage n-dimensional parallel write object store",
+ "image": "pictures/zarr.svg",
+ "try": {
+  "off": "pictures/zarr-off.svg",
+  "on": "pictures/zarr-on.svg",
+  "see": "You need one corner. Off, the whole array is fetched. On, one chunk."
+ },
+ "url": "https://zarr.readthedocs.io/en/stable/",
+ "links": [
+  "hdf5",
+  "xarray",
+  "dask"
+ ],
+ "pick": "Pick this for cloud storage and many workers at once.",
+ "ready": [
+  {
+   "name": "Zarr-Python",
+   "by": "Zarr developers",
+   "url": "https://zarr.dev",
+   "code": "https://github.com/zarr-developers/zarr-python",
+   "licence": "MIT",
+   "note": "Python. Local disk or cloud stores."
+  }
+ ],
+ "colour": "#a793f5"
+}

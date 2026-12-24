@@ -1,0 +1,32 @@
+{
+ "id": "licence-plate",
+ "topic": "computer-vision",
+ "name": "Number plate reading",
+ "when": "either",
+ "say": "Read the car’s number plate at the gate",
+ "what": "Finds the plate in a picture, then reads its letters. Night, speed, angle and dirt cause wrong reads, and a plate can be personal data, so laws limit who may collect it.",
+ "tell": "Find the plate first, crop it, then read it. Vote across several frames, and send low-confidence reads to a person. Delete reads you do not need. Check the law where you operate, and check the licence of the models a library downloads. FastALPR’s default plate finder is a YOLOv9 model, and YOLOv9’s own code is GPL-3.0.",
+ "words": "anpr alpr car registration reader parking barrier vehicle tag camera",
+ "image": "pictures/licence-plate.svg",
+ "url": "https://en.wikipedia.org/wiki/Automatic_number-plate_recognition",
+ "aka": [
+  "ANPR",
+  "ALPR"
+ ],
+ "links": [
+  "ocr",
+  "personal-data",
+  "data-retention"
+ ],
+ "ready": [
+  {
+   "name": "FastALPR",
+   "by": "ankandrew",
+   "url": "https://github.com/ankandrew/fast-alpr",
+   "code": "https://github.com/ankandrew/fast-alpr",
+   "licence": "MIT",
+   "note": "Python. Uses YOLOv9 models: check licence."
+  }
+ ],
+ "colour": "#74a9f7"
+}

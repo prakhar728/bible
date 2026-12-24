@@ -1,0 +1,56 @@
+{
+ "id": "freqtrade",
+ "topic": "quant-trading",
+ "name": "Freqtrade",
+ "when": "either",
+ "say": "A ready-made open-source crypto bot",
+ "what": "A Python bot for crypto exchanges with testing on old data, a pretend-money mode and remote control. You write the rule; it promises no profit. Its own docs say its tests assume fills with no slippage.",
+ "tell": "Keep freqtrade in dry-run mode until you understand every trade. Backtest, run lookahead-analysis, turn on protections, use exchange keys without withdrawal rights, and check crypto rules where you live.",
+ "words": "crypto trading bot telegram open source strategy",
+ "image": "pictures/freqtrade.svg",
+ "url": "https://www.freqtrade.io/en/stable/backtesting/",
+ "pick": "Pick this if you want a whole crypto bot, not a library.",
+ "links": [
+  "ccxt",
+  "paper-trading",
+  "look-ahead-bias"
+ ],
+ "ready": [
+  {
+   "name": "Freqtrade",
+   "by": "Freqtrade team",
+   "url": "https://www.freqtrade.io/en/stable/",
+   "code": "https://github.com/freqtrade/freqtrade",
+   "licence": "GPL-3.0",
+   "note": "Crypto only. GPL, Python."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you check it honestly?",
+   "of": [
+    "out-of-sample",
+    "paper-trading"
+   ]
+  },
+  {
+   "ask": "What could fool you?",
+   "of": [
+    "look-ahead-bias",
+    "overfitting-strategy",
+    "survivorship-bias",
+    "transaction-costs"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you limit the damage?",
+   "of": [
+    "risk-limit",
+    "kill-switch-trading",
+    "position-sizing"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

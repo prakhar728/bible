@@ -1,0 +1,47 @@
+{
+ "id": "market-making-bot",
+ "topic": "quant-trading",
+ "name": "Market making bot",
+ "when": "either",
+ "say": "A bot that keeps quoting both sides",
+ "what": "A program that keeps a buy order below and a sell order above the price, and replaces them as it moves. It can end up holding more and more of something that is falling, faster than the small gaps pay.",
+ "tell": "Quote around a reference price with a set gap, cap how much may be held and lean quotes to reduce it, pull quotes when data is stale or prices jump, and begin in a simulator. Check the venue’s rules on automated quoting.",
+ "words": "two sided quotes bid ask provider pmm quoting",
+ "image": "pictures/market-making-bot.svg",
+ "url": "https://hummingbot.org/strategies/v1-strategies/pure-market-making/",
+ "pick": "Pick this to study quoting; it needs fast, careful risk code.",
+ "links": [
+  "market-maker",
+  "spread"
+ ],
+ "ready": [
+  {
+   "name": "Hummingbot",
+   "by": "Hummingbot",
+   "url": "https://hummingbot.org",
+   "code": "https://github.com/hummingbot/hummingbot",
+   "licence": "Apache-2.0",
+   "note": "Has paper trading and market-making scripts"
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you limit the damage?",
+   "of": [
+    "risk-limit",
+    "kill-switch-trading",
+    "position-sizing"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "partial-fill",
+    "slippage",
+    "transaction-costs"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

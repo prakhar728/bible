@@ -1,0 +1,41 @@
+{
+ "id": "defect-detection",
+ "topic": "computer-vision",
+ "name": "Defect detection",
+ "when": "either",
+ "say": "Spot the scratched one on the line",
+ "what": "A camera checks each product for scratches, gaps or wrong parts. It depends heavily on steady lighting and position, and rare faults are hard to teach.",
+ "tell": "Fix the camera, light and position before choosing a model. Collect real good and bad parts. Measure missed faults and false rejects separately, send doubtful ones to a person, and re-test when the lighting or product changes.",
+ "words": "quality control inspection scratches faulty parts factory line reject aoi",
+ "image": "pictures/defect-detection.svg",
+ "url": "https://en.wikipedia.org/wiki/Automated_optical_inspection",
+ "aka": [
+  "Automated optical inspection"
+ ],
+ "links": [
+  "edge-ai-camera",
+  "class-imbalance",
+  "human-review-ai"
+ ],
+ "ready": [
+  {
+   "name": "Anomalib",
+   "by": "Open Edge Platform",
+   "url": "https://anomalib.readthedocs.io/en/latest/",
+   "code": "https://github.com/open-edge-platform/anomalib",
+   "licence": "Apache-2.0",
+   "note": "Python. Learns mostly from good examples."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How should it spot faults?",
+   "of": [
+    "anomaly-detection",
+    "object-detection",
+    "instance-segmentation"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

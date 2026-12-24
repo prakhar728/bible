@@ -1,0 +1,42 @@
+{
+ "id": "h3-hexagons",
+ "topic": "geospatial",
+ "name": "H3",
+ "when": "either",
+ "say": "Group map points into hexagons",
+ "what": "A system from Uber that splits the whole world into numbered hexagon cells at several sizes. Neighbours are evenly spaced, but a few cells are pentagons and small cells only roughly nest inside big ones.",
+ "tell": "Turn each point into an H3 cell ID at one chosen resolution (0 is coarsest, 15 finest), then count or join by that ID. Get neighbours with the library grid functions. Do not assume a child cell lies wholly inside its parent.",
+ "words": "hexagons hexbin uber cells aggregate density area ids discrete global grid",
+ "image": "pictures/h3-hexagons.svg",
+ "try": {
+  "off": "pictures/h3-hexagons-off.svg",
+  "on": "pictures/h3-hexagons-on.svg",
+  "see": "Lines to touching cells. Squares give two lengths; hexagons give one."
+ },
+ "url": "https://h3geo.org/",
+ "pick": "Pick this for counting and comparing areas evenly.",
+ "ready": [
+  {
+   "name": "H3",
+   "by": "Uber",
+   "url": "https://h3geo.org",
+   "code": "https://github.com/uber/h3",
+   "licence": "Apache-2.0",
+   "note": "Core library in C."
+  },
+  {
+   "name": "h3-js",
+   "by": "Uber",
+   "url": "https://github.com/uber/h3-js",
+   "code": "https://github.com/uber/h3-js",
+   "licence": "Apache-2.0",
+   "note": "The JavaScript version."
+  }
+ ],
+ "links": [
+  "spatial-index",
+  "geohash",
+  "deck-gl"
+ ],
+ "colour": "#78cc8f"
+}
