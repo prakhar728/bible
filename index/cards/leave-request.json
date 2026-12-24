@@ -1,0 +1,33 @@
+{
+ "id": "leave-request",
+ "topic": "work",
+ "name": "Leave request",
+ "when": "either",
+ "say": "Ask my boss for a few days off",
+ "what": "A form to ask for time off, which a manager approves or declines. Both should see the days left and who else is away, or clashes turn up too late.",
+ "tell": "Take dates and leave type, skip non-working days and holidays when counting, show the balance and teammates already away, and notify both sides of the decision. Don't show others why someone is off. Entitlements differ by country and contract.",
+ "words": "time off holiday request vacation pto annual leave sick day booking days off approve",
+ "image": "pictures/leave-request.svg",
+ "try": {
+  "off": "pictures/leave-request-off.svg",
+  "on": "pictures/leave-request-on.svg",
+  "see": "Two people want the same day. Can you see it before saying yes?"
+ },
+ "url": "https://www.gov.uk/holiday-entitlement-rights/booking-time-off",
+ "ready": [
+  {
+   "name": "Frappe HR",
+   "by": "Frappe",
+   "url": "https://frappe.io/hr",
+   "code": "https://github.com/frappe/hrms",
+   "licence": "GPL-3.0",
+   "note": "Full HR and payroll app. GPL."
+  }
+ ],
+ "links": [
+  "approval-workflow",
+  "rota",
+  "shift-swap"
+ ],
+ "colour": "#74a9f7"
+}
