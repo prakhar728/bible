@@ -1,0 +1,39 @@
+{
+ "id": "chrome-built-in-ai",
+ "topic": "on-device-ai",
+ "name": "Chrome’s built-in AI",
+ "when": "either",
+ "say": "Use the AI that already sits in the browser",
+ "what": "Chrome can translate, summarise and answer prompts with models it downloads once and shares between sites. The prompt and summary tools need a fairly strong desktop, not phones, and other browsers may not have them.",
+ "tell": "Call availability() first, then create() after a click with a monitor that shows download progress. Check each API’s status: some are still trials. Do not require it: fall back to your own model or a server, and tell people if text then leaves the device.",
+ "words": "summarizer translator window ai browser built in model",
+ "image": "pictures/chrome-built-in-ai.svg",
+ "url": "https://developer.chrome.com/docs/ai/get-started",
+ "links": [
+  "browser-inference",
+  "gemini-nano-android",
+  "model-download-ux"
+ ],
+ "pick": "Nothing to host, if desktop Chrome users are enough.",
+ "ready": [
+  {
+   "name": "Web AI demos",
+   "by": "Chrome team",
+   "url": "https://github.com/GoogleChromeLabs/web-ai-demos",
+   "code": "https://github.com/GoogleChromeLabs/web-ai-demos",
+   "licence": "Apache-2.0",
+   "note": "Google’s samples. Some also call servers."
+  }
+ ],
+ "seen": "Chrome asks for 22 GB of free disk before fetching its model.",
+ "next": [
+  {
+   "ask": "What if it isn’t there?",
+   "of": [
+    "browser-inference",
+    "fallback-to-cloud"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

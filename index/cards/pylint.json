@@ -1,0 +1,29 @@
+{
+ "id": "pylint",
+ "topic": "python-tools",
+ "name": "Pylint",
+ "when": "later",
+ "say": "Nitpick my code harder",
+ "what": "A thorough linter that reads your code without running it and works out what values are, so it can catch things that lighter linters miss. It is slow and chatty until you tune it.",
+ "tell": "Run Pylint in CI, commit a config under [tool.pylint] and switch off the message types the team won’t act on. On an old codebase, start with errors only (--errors-only) and widen later. If a fast linter already runs, keep that for the editor.",
+ "words": "static analysis code smells warnings lint quality refactor suggestions strict",
+ "image": "pictures/pylint.svg",
+ "links": [
+  "linter",
+  "ruff",
+  "static-analysis"
+ ],
+ "pick": "Pick this for deeper checks when speed matters less.",
+ "url": "https://pylint.readthedocs.io/en/stable/",
+ "ready": [
+  {
+   "name": "Pylint",
+   "by": "Pylint team",
+   "url": "https://pylint.readthedocs.io",
+   "code": "https://github.com/pylint-dev/pylint",
+   "licence": "GPL-2.0",
+   "note": "Deep checks. GPL, used as a dev tool."
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "uvicorn",
+ "topic": "python-tools",
+ "name": "Uvicorn",
+ "when": "now",
+ "say": "What actually runs my FastAPI app?",
+ "what": "A server that listens for web requests and hands them to an async Python app such as FastAPI. The app is your code; this is the program that keeps it answering.",
+ "tell": "Run with uvicorn main:app --reload only while developing. In production drop --reload, set --workers to suit the machine, and put a proxy or platform in front for HTTPS. The old uvicorn.workers module is deprecated: use the uvicorn-worker package with Gunicorn.",
+ "words": "asgi server run serve starlette async web app production",
+ "image": "pictures/uvicorn.svg",
+ "links": [
+  "fastapi",
+  "gunicorn",
+  "reverse-proxy"
+ ],
+ "pick": "Pick this as the usual server for async apps.",
+ "url": "https://uvicorn.dev/deployment/",
+ "ready": [
+  {
+   "name": "Uvicorn",
+   "by": "Tom Christie, Marcelo Trylesinski",
+   "url": "https://uvicorn.dev",
+   "code": "https://github.com/Kludex/uvicorn",
+   "licence": "BSD-3-Clause",
+   "note": "ASGI server with reload for development."
+  }
+ ],
+ "colour": "#74a9f7"
+}

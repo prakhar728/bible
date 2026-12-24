@@ -1,0 +1,22 @@
+{
+ "id": "dataset-streaming",
+ "topic": "data-labelling",
+ "name": "Dataset streaming",
+ "when": "later",
+ "say": "It is too big to download first",
+ "what": "Reads a huge dataset piece by piece while you use it, instead of saving all of it first. You can start at once and need little disk. Jumping straight to row one million is slow, and a weak network stalls training.",
+ "tell": "Stream the dataset instead of downloading it (Hugging Face: load_dataset(..., streaming=True), then iterate; shuffle with a buffer). Download it fully if you need random access or will pass over it many times, and pin a revision so reruns see the same data.",
+ "words": "large huge terabyte disk full load bit by bit on the fly iterable",
+ "image": "pictures/dataset-streaming.svg",
+ "try": {
+  "off": "pictures/dataset-streaming-off.svg",
+  "on": "pictures/dataset-streaming-on.svg",
+  "see": "Off, you wait for the whole pile. On, work starts with the first piece."
+ },
+ "url": "https://huggingface.co/docs/datasets/stream",
+ "links": [
+  "hugging-face-datasets",
+  "batch-size"
+ ],
+ "colour": "#78cc8f"
+}

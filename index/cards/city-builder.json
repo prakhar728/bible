@@ -1,0 +1,51 @@
+{
+ "id": "city-builder",
+ "topic": "game-kinds",
+ "name": "City builder",
+ "when": "either",
+ "say": "Lay roads and watch a town grow",
+ "what": "You place roads and buildings and manage money and services while the town grows by itself. Rich, but the simulation behind it gets slow and hard to read as cities grow.",
+ "tell": "Make a city builder. Keep the first version small, for example: a grid, roads, houses, one workplace and money in and out. Update the simulation in small steps apart from drawing, and show why a building is unhappy. Watch out for: simulating every person from day one and problems with no visible cause.",
+ "words": "town management simulation building tycoon strategy roads",
+ "image": "pictures/city-builder.svg",
+ "try": {
+  "off": "pictures/city-builder-off.svg",
+  "on": "pictures/city-builder-on.svg",
+  "see": "The same street. Without a road, the lots stay empty."
+ },
+ "pick": "Pick this if you enjoy systems and numbers more than action.",
+ "url": "https://en.wikipedia.org/wiki/City-building_game",
+ "links": [
+  "game-economy",
+  "feedback-loop",
+  "pathfinding"
+ ],
+ "next": [
+  {
+   "ask": "Which engine?",
+   "of": [
+    "godot",
+    "unity",
+    "unreal-engine",
+    "gamemaker"
+   ]
+  },
+  {
+   "ask": "What does it need first?",
+   "of": [
+    "pathfinding",
+    "game-economy",
+    "hud"
+   ]
+  },
+  {
+   "ask": "How do you run the crowd?",
+   "of": [
+    "entity-component-system",
+    "agent-based-model"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

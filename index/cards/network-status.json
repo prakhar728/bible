@@ -1,0 +1,23 @@
+{
+ "id": "network-status",
+ "topic": "offline-apps",
+ "name": "Online or offline",
+ "when": "now",
+ "say": "Tell people when they lose the signal",
+ "what": "The browser can say whether the device has a network, and tell you when that changes. “Online” can be wrong: you may be on Wi-Fi with no internet behind it.",
+ "tell": "Use navigator.onLine and the online and offline events only as hints: show a small notice and say what is saved on the device. Decide success by the request itself, with a time limit, and don't disable features just because onLine is false.",
+ "words": "navigator.online connectivity detection no internet lie-fi connected indicator",
+ "image": "pictures/network-status.svg",
+ "try": {
+  "off": "pictures/network-status-off.svg",
+  "on": "pictures/network-status-on.svg",
+  "see": "The signal goes. Off, a spinner and silence. On, a notice says so."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Navigator/onLine",
+ "links": [
+  "offline-mode",
+  "connection-state",
+  "offline-queue"
+ ],
+ "colour": "#56c7c0"
+}

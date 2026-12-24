@@ -1,0 +1,19 @@
+{
+ "id": "sysmon",
+ "topic": "network-defence",
+ "name": "Sysmon",
+ "when": "either",
+ "say": "See which programs ran on a Windows PC",
+ "what": "A Windows service that logs process starts, with full command lines, network connections and more to the event log. It records only; something else must read and judge it.",
+ "tell": "On Windows 11 and Server 2025, you can enable the built-in optional feature; elsewhere install it from Sysinternals, never both. Load a reviewed configuration file and forward the events to your log store.",
+ "words": "system monitor windows process creation sysinternals command line telemetry",
+ "image": "pictures/sysmon.svg",
+ "url": "https://learn.microsoft.com/en-us/windows/security/operating-system-security/sysmon/overview",
+ "pick": "Pick this for detailed records from Windows machines.",
+ "links": [
+  "sigma-rules",
+  "endpoint-detection",
+  "siem"
+ ],
+ "colour": "#f5a25d"
+}

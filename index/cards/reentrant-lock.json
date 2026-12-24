@@ -1,0 +1,21 @@
+{
+ "id": "reentrant-lock",
+ "topic": "many-at-once",
+ "name": "Reentrant lock",
+ "when": "later",
+ "say": "Let the same thread lock it twice",
+ "what": "A lock its current owner can take again without freezing itself, useful when one locked function calls another. It must be released as many times as it was taken. It can hide muddled design.",
+ "tell": "Use a reentrant lock only when the same thread really must re-enter (Python: threading.RLock). Otherwise prefer a plain mutex and split out an inner function that expects the lock to be held.",
+ "words": "recursive mutex rlock lock self nested synchronized",
+ "image": "pictures/reentrant-lock.svg",
+ "aka": [
+  "Recursive mutex",
+  "Recursive lock"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Reentrant_mutex",
+ "links": [
+  "mutex",
+  "deadlock"
+ ],
+ "colour": "#ee8db6"
+}

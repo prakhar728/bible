@@ -1,0 +1,19 @@
+{
+ "id": "channel",
+ "topic": "many-at-once",
+ "name": "Channel",
+ "when": "either",
+ "say": "A pipe for handing things between tasks",
+ "what": "One task puts items in one end and another takes them out the other, so they needn’t share variables. A full or empty channel can make a task wait, and a wrong wait can stick for ever.",
+ "tell": "Pass work between tasks through a channel with a bounded size. Decide who closes it, handle the closed case, and make sure every send has a receiver or a way to give up.",
+ "words": "send receive message passing mpsc buffered unbuffered between tasks sender receiver",
+ "image": "pictures/channel.svg",
+ "url": "https://en.wikipedia.org/wiki/Channel_(programming)",
+ "links": [
+  "press",
+  "goroutine",
+  "fifo-queue"
+ ],
+ "pick": "Pick this to hand work over instead of sharing it.",
+ "colour": "#ee8db6"
+}

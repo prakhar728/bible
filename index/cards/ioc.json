@@ -1,0 +1,31 @@
+{
+ "id": "ioc",
+ "topic": "network-defence",
+ "name": "Indicator of compromise",
+ "when": "later",
+ "say": "Clues that say a machine was broken into",
+ "what": "A clue that an attack may have happened or be under way, such as a known bad file fingerprint, address or domain. Attackers change these often, so old lists go stale.",
+ "tell": "Keep each indicator with its source, date and confidence, and expire old ones. Check past logs as well as new ones. Treat a match as a lead to investigate, not proof.",
+ "words": "ioc indicators file hash bad ip domain signature clues hacked",
+ "image": "pictures/ioc.svg",
+ "url": "https://csrc.nist.gov/glossary/term/indicator_of_compromise",
+ "next": [
+  {
+   "ask": "Where do you get them?",
+   "of": [
+    "threat-intelligence",
+    "misp"
+   ]
+  },
+  {
+   "ask": "What searches for them?",
+   "of": [
+    "velociraptor",
+    "yara",
+    "osquery",
+    "zeek"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

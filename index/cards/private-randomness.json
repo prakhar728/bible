@@ -1,0 +1,27 @@
+{
+ "id": "private-randomness",
+ "topic": "contract-patterns",
+ "name": "Private random draw",
+ "when": "now",
+ "say": "Don’t let them re-roll until they win",
+ "what": "A function that rolls dice on Sui or Aptos is kept private, so no other contract can look at the result and cancel when they lose. Gas-limit tricks still need care.",
+ "tell": "Sui: take Random only in a private entry function and create the generator inside it. Aptos: make it a private entry function marked #[randomness]. On both, make winning and losing cost about the same gas, or split the draw from the payout, so nobody can set a budget that fails only when they lose.",
+ "words": "test and abort attack reroll lottery dice random entry undergasing fair",
+ "image": "pictures/private-randomness.svg",
+ "url": "https://docs.sui.io/sui-stack/on-chain-primitives/randomness-onchain",
+ "links": [
+  "lottery-vrf",
+  "weak-randomness"
+ ],
+ "next": [
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "sui-move-test",
+    "aptos-move-test"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "fail2ban",
+ "topic": "network-defence",
+ "name": "Fail2ban",
+ "when": "either",
+ "say": "Block whoever keeps guessing my password",
+ "what": "Reads a server’s log files and, after too many failed sign-ins from one address, tells the firewall to block it for a while. Guesses spread over many addresses can slip past.",
+ "tell": "Turn on the SSH jail, put your own overrides in jail.local, and add your own address to ignoreip. Its shipped defaults are 5 failures in 10 minutes for a 10 minute ban. Still use keys or two-factor sign-in.",
+ "words": "ban ip brute force login attempts jail password guessing bot",
+ "image": "pictures/fail2ban.svg",
+ "url": "https://github.com/fail2ban/fail2ban",
+ "pick": "Pick this for one Linux server with noisy login attempts.",
+ "ready": [
+  {
+   "name": "Fail2ban",
+   "by": "Fail2ban project",
+   "url": "https://github.com/fail2ban/fail2ban",
+   "code": "https://github.com/fail2ban/fail2ban",
+   "licence": "GPL-2.0",
+   "note": "Linux. Already packaged by most distros."
+  }
+ ],
+ "links": [
+  "crowdsec",
+  "ufw",
+  "server-hardening"
+ ],
+ "try": {
+  "off": "pictures/fail2ban-off.svg",
+  "on": "pictures/fail2ban-on.svg",
+  "see": "The same guesser. On, the door shuts after a few wrong tries."
+ },
+ "colour": "#f5a25d"
+}

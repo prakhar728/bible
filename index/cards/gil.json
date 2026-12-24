@@ -1,0 +1,32 @@
+{
+ "id": "gil",
+ "topic": "python-tools",
+ "name": "GIL",
+ "when": "either",
+ "say": "Why do my threads not speed anything up?",
+ "what": "The global interpreter lock lets only one thread run Python code at a time in standard Python. Threads still help while waiting on files or the network, but not with heavy sums in pure Python.",
+ "tell": "Match the tool to the work. Waiting on network or disk: threads or asyncio. Heavy pure-Python sums: several processes, or a free-threaded build. Keep locks around shared data even with the lock in place, because it does not make your code thread-safe.",
+ "words": "global interpreter lock threads multithreading parallel one core cpu bound concurrency",
+ "image": "pictures/gil.svg",
+ "aka": [
+  "Global interpreter lock"
+ ],
+ "links": [
+  "aio",
+  "free-threaded-python",
+  "concurrency-model"
+ ],
+ "url": "https://docs.python.org/3/library/threading.html#gil-and-performance-considerations",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How will you use more cores?",
+   "of": [
+    "multiprocessing",
+    "free-threaded-python",
+    "numba"
+   ],
+   "maybe": true
+  }
+ ]
+}

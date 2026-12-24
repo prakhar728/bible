@@ -1,0 +1,61 @@
+{
+ "id": "concurrency",
+ "topic": "many-at-once",
+ "name": "Concurrency",
+ "when": "either",
+ "say": "Juggle lots of jobs without waiting on each",
+ "what": "Several jobs are under way at once, taking turns or truly side by side. It is how one app serves many people. Anything they share can get muddled.",
+ "tell": "List what is mostly waiting (network, disk) and what is mostly calculating. Use async tasks for waiting, extra cores for calculating. Decide up front what data is shared and how it is protected.",
+ "words": "multitasking juggling tasks overlapping jobs at the same time multiple things responsive",
+ "image": "pictures/concurrency.svg",
+ "url": "https://go.dev/blog/waza-talk",
+ "links": [
+  "parallelism",
+  "concurrency-model",
+  "asynchronous-code"
+ ],
+ "next": [
+  {
+   "ask": "How will the jobs take turns?",
+   "of": [
+    "async-await",
+    "code-thread",
+    "goroutine",
+    "ton-actor-model",
+    "process"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "race",
+    "data-race",
+    "deadlock",
+    "livelock",
+    "starvation"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which way?",
+   "of": [
+    "coroutine",
+    "thread-pool",
+    "actor-model",
+    "virtual-thread",
+    "work-stealing"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Will more help?",
+   "of": [
+    "amdahls-law",
+    "context-switch",
+    "shared-memory"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

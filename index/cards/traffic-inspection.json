@@ -1,0 +1,35 @@
+{
+ "id": "traffic-inspection",
+ "topic": "privacy-testing",
+ "name": "Traffic inspection",
+ "when": "now",
+ "say": "What is my app secretly sending out?",
+ "what": "Reading what your own app sends over the network, to which servers and with what inside. Encrypted traffic needs a test certificate, some apps refuse it, and a quiet run only covers the screens you tried.",
+ "tell": "On a test device with a made-up account, route traffic through an intercepting proxy, trust its certificate only there, use every screen, and list each domain and field sent. Check anything unexplained. Android apps targeting 7 or later need a debug setting to trust it. Test only your own app or with permission.",
+ "words": "sniff network capture what data leaves phone home https decrypt mitm",
+ "image": "pictures/traffic-inspection.svg",
+ "url": "https://mas.owasp.org/MASTG/tests/android/MASVS-PRIVACY/MASTG-TEST-0206/",
+ "links": [
+  "canary-data",
+  "certificate-pinning",
+  "third-party-scripts"
+ ],
+ "try": {
+  "off": "pictures/traffic-inspection-off.svg",
+  "on": "pictures/traffic-inspection-on.svg",
+  "see": "The same sealed letters. On, you read them and spot one going to a stranger."
+ },
+ "pick": "Pick this to see what really leaves the device.",
+ "next": [
+  {
+   "ask": "Which tool will you watch with?",
+   "of": [
+    "mitmproxy",
+    "http-toolkit",
+    "pcapdroid",
+    "wireshark"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "intercepting-route",
+ "topic": "nextjs-deep",
+ "name": "Intercepting route",
+ "when": "later",
+ "say": "Open the photo on top, with its own link",
+ "what": "Clicking a link shows that page inside the current one, usually as a pop-up, while the address changes. Refresh or share the link and the full page opens instead. The folder symbols are fiddly, and static export can’t do it.",
+ "tell": "Next.js: combine a @modal slot with an intercepting folder such as (.)photo/[id], keep a normal photo/[id] page for direct visits, add @modal/default.tsx, and close the pop-up with router.back().",
+ "words": "modal with own url instagram photo popup shareable overlay (.) folder",
+ "url": "https://nextjs.org/docs/app/api-reference/file-conventions/intercepting-routes",
+ "image": "pictures/intercepting-route.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "parallel-route",
+  "modal",
+  "dynamic-route"
+ ],
+ "seen": "Photo feeds often open a picture this way.",
+ "try": {
+  "off": "pictures/intercepting-route-off.svg",
+  "on": "pictures/intercepting-route-on.svg",
+  "see": "Both show one photo. On, the gallery is still there behind it."
+ }
+}

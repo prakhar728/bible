@@ -1,0 +1,23 @@
+{
+ "id": "version-range",
+ "topic": "javascript-tools",
+ "name": "Version range",
+ "when": "now",
+ "say": "What does the ^ before 4.2.0 mean?",
+ "what": "A rule for which versions an install may use. ^4.2.0 accepts newer 4.x releases but not 5.0.0; ~4.2.0 accepts only 4.2.x. It trusts authors to number honestly, and below 1.0 the ^ is much tighter.",
+ "tell": "Keep the default ^ ranges in apps and let the lockfile hold the exact versions. Below 1.0, ^0.2.3 only allows 0.2.x. Use an exact version when an upgrade must be a deliberate choice. In libraries, avoid exact pins so users are not forced into duplicate copies.",
+ "words": "caret tilde which-version range hat symbol update rule latest minor",
+ "url": "https://github.com/npm/node-semver#versions",
+ "image": "pictures/version-range.svg",
+ "try": {
+  "off": "pictures/version-range-off.svg",
+  "on": "pictures/version-range-on.svg",
+  "see": "Off, only 4.2.0 is allowed. On, the newest 4.x is taken, and 5.0.0 stays out."
+ },
+ "links": [
+  "semantic-versioning",
+  "lockfile-js",
+  "dependency-pinning"
+ ],
+ "colour": "#f5a25d"
+}

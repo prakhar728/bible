@@ -1,0 +1,37 @@
+{
+ "id": "gas-on-arrival",
+ "topic": "cross-chain",
+ "name": "Gas on arrival",
+ "aka": [
+  "Gas top-up",
+  "Refuel"
+ ],
+ "when": "later",
+ "say": "My money arrived but I can’t move it",
+ "what": "Someone who bridges only a token may hold nothing to pay the new chain's fees. This delivers a little of that chain's own coin along with the transfer, taken out of what they send.",
+ "tell": "Check the destination balance for gas and offer a small top-up in the same transfer, shown as its own line with its cost. Skip it when they already hold enough. Relay: topupGas. Across: gasTopUp. LI.FI: fromAmountForGas.",
+ "words": "gas top up refuel destination native coin stranded no ETH for fees",
+ "image": "pictures/gas-on-arrival.svg",
+ "try": {
+  "off": "pictures/gas-on-arrival-off.svg",
+  "on": "pictures/gas-on-arrival-on.svg",
+  "see": "Off, the car arrives with no fuel and stays put. On, it can drive off."
+ },
+ "links": [
+  "fee-abstraction",
+  "gas-fee",
+  "cross-chain-swap"
+ ],
+ "url": "https://docs.relay.link/features/gas-top-up",
+ "next": [
+  {
+   "ask": "Which service adds it?",
+   "of": [
+    "relay-bridge",
+    "across-protocol",
+    "lifi"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

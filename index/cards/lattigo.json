@@ -1,0 +1,29 @@
+{
+ "id": "lattigo",
+ "topic": "fhe-mpc-kits",
+ "name": "Lattigo",
+ "when": "either",
+ "say": "Encrypted maths in Go",
+ "what": "A Go library for computing on encrypted whole numbers (BFV, BGV) or approximate decimals (CKKS), including versions where several parties share the key. It is low level: you choose parameters and it gives you no networking.",
+ "tell": "Use Lattigo 6.3.0 or newer, which fixes serious flaws (if you chose the moduli yourself, make new keys). Start from its examples and test against the plain sum. Read SECURITY.md before release: decrypted CKKS results shared with others must first be rounded with DecodePublic, and in multi-party use a party must never send the same share twice.",
+ "words": "golang library multiparty bgv bfv tune insight lattice",
+ "image": "pictures/lattigo.svg",
+ "links": [
+  "openfhe",
+  "threshold-fhe",
+  "fhe-decryption-leak"
+ ],
+ "url": "https://github.com/tuneinsight/lattigo",
+ "pick": "Pick this if your service is in Go or many parties share the key.",
+ "ready": [
+  {
+   "name": "Lattigo",
+   "by": "Tune Insight",
+   "url": "https://pkg.go.dev/github.com/tuneinsight/lattigo/v6",
+   "code": "https://github.com/tuneinsight/lattigo",
+   "licence": "Apache-2.0",
+   "note": "Pure Go; also builds to WebAssembly."
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,59 @@
+{
+ "id": "container-hardening",
+ "topic": "cloud-security",
+ "name": "Container hardening",
+ "when": "now",
+ "say": "Lock down the box my app runs in",
+ "what": "Cutting what a running container can do: an ordinary user, few special powers, a disk it can't change, limits on memory and processor, and a small up-to-date image. It shrinks the damage; it does not fix holes in your code.",
+ "tell": "Run as a non-root user, never privileged, drop all capabilities and add back only what is needed, block new privileges, make the root filesystem read-only, keep the default seccomp profile, set resource limits and don't mount the Docker socket. Kubernetes: set these in securityContext.",
+ "words": "docker k8s security securitycontext runasnonroot capabilities non root lock down hardened",
+ "image": "pictures/container-hardening.svg",
+ "try": {
+  "off": "pictures/container-hardening-off.svg",
+  "on": "pictures/container-hardening-on.svg",
+  "see": "Attacks hit a running container. On, the hatches are shut."
+ },
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html",
+ "links": [
+  "dockerfile",
+  "blast-radius",
+  "server-hardening"
+ ],
+ "next": [
+  {
+   "ask": "What will you tighten?",
+   "of": [
+    "hardened-image",
+    "rootless-container",
+    "read-only-filesystem",
+    "seccomp",
+    "resource-limits",
+    "pod-security-standards"
+   ]
+  },
+  {
+   "ask": "Where will its passwords live?",
+   "of": [
+    "secrets-manager",
+    "kubernetes-secret"
+   ]
+  },
+  {
+   "ask": "How will you check the image?",
+   "of": [
+    "container-scanning",
+    "sbom"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "privileged-container",
+    "exposed-secrets"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "date-library",
+ "topic": "javascript-tools",
+ "name": "Date library",
+ "when": "later",
+ "say": "Add days and show dates without bugs",
+ "what": "Ready-made code for date sums, formatting and time zones, which JavaScript’s old Date handles badly. Often you no longer need one: Intl formats dates and Temporal does the sums.",
+ "tell": "For showing dates use Intl.DateTimeFormat. For sums and time zones use Temporal where your targets support it. Otherwise pick date-fns (small functions), Day.js (Moment-like and tiny) or Luxon (time zones built in). Do not start new work with Moment, which is in maintenance mode.",
+ "words": "date-fns dayjs day.js luxon moment format dates add days time zone",
+ "url": "https://momentjs.com/docs/#/-project-status/",
+ "image": "pictures/date-library.svg",
+ "links": [
+  "temporal",
+  "locale",
+  "date-format"
+ ],
+ "ready": [
+  {
+   "name": "Day.js",
+   "by": "iamkun",
+   "url": "https://day.js.org",
+   "code": "https://github.com/iamkun/dayjs",
+   "licence": "MIT",
+   "note": "Tiny, with a Moment-like style."
+  },
+  {
+   "name": "Luxon",
+   "by": "Moment team",
+   "url": "https://moment.github.io/luxon/",
+   "code": "https://github.com/moment/luxon",
+   "licence": "MIT",
+   "note": "Time zones and formatting built in."
+  }
+ ],
+ "colour": "#f5a25d"
+}

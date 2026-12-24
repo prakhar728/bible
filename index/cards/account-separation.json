@@ -1,0 +1,23 @@
+{
+ "id": "account-separation",
+ "topic": "cloud-security",
+ "name": "Separate accounts",
+ "when": "later",
+ "say": "Keep testing well away from the real thing",
+ "what": "Giving production, testing and each big workload its own cloud account or project. A mistake or stolen key in one does not reach the others, and bills are easy to tell apart. More places to set up and watch.",
+ "tell": "Put production in its own account or project with fewer people allowed in. Keep copies of logs and backups somewhere the production admins can't delete. Create new accounts from a script so each starts with the same safety settings. Don't copy real customer data into test.",
+ "words": "multi account projects dev prod environment isolation landing zone",
+ "image": "pictures/account-separation.svg",
+ "try": {
+  "off": "pictures/account-separation-off.svg",
+  "on": "pictures/account-separation-on.svg",
+  "see": "One key is stolen. Apart, the trouble stays in the test room."
+ },
+ "url": "https://docs.aws.amazon.com/whitepapers/latest/organizing-your-aws-environment/benefits-of-using-multiple-aws-accounts.html",
+ "links": [
+  "blast-radius",
+  "staging-environment",
+  "org-guardrail"
+ ],
+ "colour": "#74a9f7"
+}

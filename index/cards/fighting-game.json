@@ -1,0 +1,58 @@
+{
+ "id": "fighting-game",
+ "topic": "game-kinds",
+ "name": "Fighting game",
+ "when": "either",
+ "say": "Two fighters punch it out",
+ "what": "Close combat, usually one against one, won by timing, spacing and combos. Every move needs exact frames and hit areas, and online play is hard because a small delay shows.",
+ "tell": "Make a fighting game. Step the game at a fixed rate and keep it deterministic from the start if it may go online. Keep the first version small, for example: two copies of one character with three moves and a block. Watch out for: a big roster first, moves with no weakness and delay-based netcode added late.",
+ "words": "versus combat combos brawler punch kick arcade",
+ "image": "pictures/fighting-game.svg",
+ "pick": "Pick this for head-to-head skill, if you can handle exact timing.",
+ "url": "https://en.wikipedia.org/wiki/Fighting_game",
+ "ready": [
+  {
+   "name": "Ikemen GO",
+   "by": "Ikemen GO team",
+   "url": "https://ikemen-engine.github.io/",
+   "code": "https://github.com/ikemen-engine/Ikemen-GO",
+   "licence": "MIT",
+   "note": "Fighting engine. Bundled art is CC."
+  }
+ ],
+ "links": [
+  "hitbox-and-hurtbox",
+  "rollback-netcode",
+  "combo"
+ ],
+ "next": [
+  {
+   "ask": "Which engine?",
+   "of": [
+    "godot",
+    "unity",
+    "unreal-engine",
+    "gamemaker"
+   ]
+  },
+  {
+   "ask": "What does it need first?",
+   "of": [
+    "hitbox-and-hurtbox",
+    "input-buffering",
+    "health-system"
+   ]
+  },
+  {
+   "ask": "What makes it feel good?",
+   "of": [
+    "hit-stop",
+    "knockback",
+    "screen-shake",
+    "invincibility-frames"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

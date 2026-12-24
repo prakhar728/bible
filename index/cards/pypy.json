@@ -1,0 +1,28 @@
+{
+ "id": "pypy",
+ "topic": "python-tools",
+ "name": "PyPy",
+ "when": "later",
+ "say": "Run the same code faster, no rewrite",
+ "what": "Another Python interpreter with a just-in-time compiler that speeds up long-running pure Python. It trails the newest Python versions, and packages with C parts may run slowly or not at all.",
+ "tell": "Try PyPy on a long-running, pure-Python workload: run your tests under it, then time it against the standard interpreter. Check that each compiled dependency supports it. It offers Python 3.12, so don’t use newer features. NumPy 2.5 ships no PyPy builds.",
+ "words": "jit interpreter alternative faster compiler long running",
+ "image": "pictures/pypy.svg",
+ "links": [
+  "just-in-time",
+  "numba"
+ ],
+ "pick": "Pick this for long-running pure Python.",
+ "url": "https://pypy.org/",
+ "ready": [
+  {
+   "name": "PyPy",
+   "by": "The PyPy team",
+   "url": "https://pypy.org",
+   "code": "https://github.com/pypy/pypy",
+   "licence": "MIT",
+   "note": "Interpreter with a JIT compiler."
+  }
+ ],
+ "colour": "#74a9f7"
+}

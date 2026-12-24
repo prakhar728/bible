@@ -1,0 +1,19 @@
+{
+ "id": "structured-concurrency",
+ "topic": "many-at-once",
+ "name": "Structured concurrency",
+ "when": "later",
+ "say": "No stray tasks left running behind me",
+ "what": "Tasks start inside a block, and the block doesn’t end until they all have. If one fails, the rest are cancelled and the error comes to you. Long-lived background work needs a wider block.",
+ "tell": "Start child tasks inside a scope that waits for them (Python: asyncio.TaskGroup; Kotlin: coroutineScope; Swift: throwing task groups, reading each result with try await, or the failure is dropped). Let failures cancel siblings, and don’t detach tasks without a clear owner.",
+ "words": "task group nursery orphan tasks leaked supervise children errgroup no orphans",
+ "image": "pictures/structured-concurrency.svg",
+ "url": "https://vorpus.org/blog/notes-on-structured-concurrency-or-go-statement-considered-harmful/",
+ "links": [
+  "cancellation",
+  "promise-all",
+  "floating-promise"
+ ],
+ "pick": "Pick this when tasks can fail and none may be left behind.",
+ "colour": "#ee8db6"
+}

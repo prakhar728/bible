@@ -1,0 +1,44 @@
+{
+ "id": "node-version-manager",
+ "topic": "javascript-tools",
+ "name": "Node version manager",
+ "when": "later",
+ "say": "Each project wants a different Node",
+ "what": "A tool that installs several Node.js versions side by side and switches between them per folder. It saves “wrong version” errors, but your CI and host still need telling separately.",
+ "tell": "Unsure which version? Take the newest LTS line (26 as of December 2026). Record the version in the project (.nvmrc or your tool’s own file) and use the same one in CI and hosting. mise handles many languages, fnm is quick and works on Windows, and nvm suits macOS and Linux shells. Volta is no longer maintained.",
+ "words": "nvm fnm mise volta switch which node version lts nvmrc",
+ "url": "https://github.com/nvm-sh/nvm",
+ "image": "pictures/node-version-manager.svg",
+ "links": [
+  "nodejs",
+  "javascript-project",
+  "virtual-environment"
+ ],
+ "ready": [
+  {
+   "name": "mise",
+   "by": "jdx",
+   "url": "https://mise.jdx.dev",
+   "code": "https://github.com/jdx/mise",
+   "licence": "MIT",
+   "note": "Node and many other tools."
+  },
+  {
+   "name": "fnm",
+   "by": "Schniz",
+   "url": "https://github.com/Schniz/fnm",
+   "code": "https://github.com/Schniz/fnm",
+   "licence": "GPL-3.0",
+   "note": "Fast, macOS, Linux, Windows. GPL."
+  },
+  {
+   "name": "nvm",
+   "by": "nvm-sh",
+   "url": "https://github.com/nvm-sh/nvm",
+   "code": "https://github.com/nvm-sh/nvm",
+   "licence": "MIT",
+   "note": "The classic, for POSIX shells."
+  }
+ ],
+ "colour": "#f5a25d"
+}

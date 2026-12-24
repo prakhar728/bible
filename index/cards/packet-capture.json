@@ -1,0 +1,29 @@
+{
+ "id": "packet-capture",
+ "topic": "network-defence",
+ "name": "Packet capture",
+ "when": "later",
+ "say": "Record everything that went over the wire",
+ "what": "Saving the actual network packets, so you can replay what happened. Full capture fills disks fast and may hold private data, and encrypted content stays scrambled.",
+ "tell": "Capture only on networks you are allowed to monitor, filter to what you need, limit who can read the files and set automatic deletion. Keep connection summaries longer than full packets.",
+ "words": "pcap sniffing full capture traffic recording tcpdump arkime raw packets",
+ "image": "pictures/packet-capture.svg",
+ "url": "https://arkime.com/",
+ "pick": "Pick this when you need the raw bytes, not just a summary.",
+ "ready": [
+  {
+   "name": "Arkime",
+   "by": "Arkime project",
+   "url": "https://arkime.com/",
+   "code": "https://github.com/arkime/arkime",
+   "licence": "Apache-2.0",
+   "note": "Indexes and searches captured traffic."
+  }
+ ],
+ "links": [
+  "wireshark",
+  "zeek",
+  "flow-logs"
+ ],
+ "colour": "#f5a25d"
+}

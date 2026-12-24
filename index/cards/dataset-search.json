@@ -1,0 +1,36 @@
+{
+ "id": "dataset-search",
+ "topic": "data-labelling",
+ "name": "Finding a dataset",
+ "when": "now",
+ "say": "Where do I find data for this?",
+ "what": "Look for data someone already collected before you collect your own. Search engines and hubs list millions of sets. Finding one is the easy part: check who made it, how, and whether you may use it.",
+ "tell": "Before collecting anything, search for an existing dataset (Google Dataset Search, the Hugging Face Hub, Kaggle, government portals). For each candidate, record its source, licence, date and how it was collected, then read some random rows (start with about 50) before using it.",
+ "words": "find data source public open download sample corpus where to get examples",
+ "image": "pictures/dataset-search.svg",
+ "url": "https://datasetsearch.research.google.com/help",
+ "links": [
+  "dataset-licence",
+  "dataset-card",
+  "training-data"
+ ],
+ "next": [
+  {
+   "ask": "Where will you look?",
+   "of": [
+    "hugging-face-datasets",
+    "kaggle",
+    "open-data-portal"
+   ]
+  },
+  {
+   "ask": "Nothing fits. Make your own?",
+   "of": [
+    "web-scraping",
+    "synthetic-training-data"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

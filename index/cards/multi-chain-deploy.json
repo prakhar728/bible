@@ -1,0 +1,36 @@
+{
+ "id": "multi-chain-deploy",
+ "topic": "evm-chains",
+ "name": "Deploying to many chains",
+ "when": "later",
+ "say": "Put my app on five chains at once",
+ "what": "Running one deploy script against each chain in turn. It is easy to start and harder to keep: each chain needs gas, verified source, its own settings and outside contract addresses, and they drift apart.",
+ "tell": "Keep one config file per chain (RPC, chain ID, EVM version, outside addresses, admin). Run the same script for each, verify every contract, and record the addresses in the repository. Dry-run on each testnet first.",
+ "words": "multichain cross chain deployment script many networks release rollout",
+ "image": "pictures/multi-chain-deploy.svg",
+ "url": "https://www.getfoundry.sh/forge/scripting",
+ "links": [
+  "same-address-everywhere",
+  "deploy-script",
+  "source-verification"
+ ],
+ "next": [
+  {
+   "ask": "Which tool runs the deploys?",
+   "of": [
+    "foundry",
+    "hardhat"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "opcode-differences",
+    "cross-chain-replay",
+    "uninitialised-proxy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

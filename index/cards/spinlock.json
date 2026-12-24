@@ -1,0 +1,18 @@
+{
+ "id": "spinlock",
+ "topic": "many-at-once",
+ "name": "Spinlock",
+ "when": "later",
+ "say": "Keep checking until the lock is free",
+ "what": "A lock where the waiting thread loops, checking again and again, instead of sleeping. It avoids the cost of sleeping and waking for very short waits, and burns processor time for long ones.",
+ "tell": "Use an ordinary mutex by default. Consider a spinlock only in low-level code where the hold time is tiny and measured, and never around I/O or anything that may sleep.",
+ "words": "busy wait spin lock kernel burns cpu spinning waiter",
+ "image": "pictures/spinlock.svg",
+ "url": "https://en.wikipedia.org/wiki/Spinlock",
+ "links": [
+  "mutex",
+  "condition-variable",
+  "context-switch"
+ ],
+ "colour": "#ee8db6"
+}

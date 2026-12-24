@@ -1,0 +1,23 @@
+{
+ "id": "persistent-storage",
+ "topic": "offline-apps",
+ "name": "Persistent storage",
+ "when": "later",
+ "say": "Don't let the browser delete my data",
+ "what": "Asks the browser not to clear your site's data when space runs low. The browser may say no, and the person can still delete it, so it never replaces a copy on your server.",
+ "tell": "Call navigator.storage.persist() once the person has something worth keeping, check the result with persisted(), and keep working if refused. Firefox asks the person; Chromium and Safari decide without a prompt. Sync or export anything that matters.",
+ "words": "persist api eviction cleared data lost storage best effort keep navigator storage",
+ "image": "pictures/persistent-storage.svg",
+ "try": {
+  "off": "pictures/persistent-storage-off.svg",
+  "on": "pictures/persistent-storage-on.svg",
+  "see": "Space runs low. Off, your box is swept out too. On, it stays put."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/StorageManager/persist",
+ "links": [
+  "storage-quota",
+  "indexeddb",
+  "pwa-ios-limits"
+ ],
+ "colour": "#56c7c0"
+}

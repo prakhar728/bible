@@ -1,0 +1,54 @@
+{
+ "id": "build-on-sonic",
+ "topic": "evm-chains",
+ "name": "Build on Sonic",
+ "when": "either",
+ "say": "Can my app earn from its users' fees?",
+ "what": "A fast, separate Ethereum-style chain with a programme, FeeM, that pays approved apps a share of the fees their users generate. The share and rules are set by Sonic and can change; you must apply.",
+ "tell": "Test on Sonic testnet (chain 14601), deploy to Sonic (146). Explorer: sonicscan.org. Test coins: testnet.soniclabs.com. No blob transactions. Read the current Fee Monetization terms before counting on any income.",
+ "words": "deploy fantom feem fee monetization sonicscan revenue",
+ "image": "pictures/build-on-sonic.svg",
+ "url": "https://docs.soniclabs.com/funding/fee-monetization",
+ "pick": "Pick this if fee sharing matters to your plan.",
+ "links": [
+  "chain-grant",
+  "evm-compatible",
+  "chain-risk-check"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you build and test it?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "remix"
+   ]
+  },
+  {
+   "ask": "How will your app talk to it?",
+   "of": [
+    "viem",
+    "wagmi",
+    "ethers",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "How will people connect a wallet?",
+   "of": [
+    "eip-6963",
+    "walletconnect",
+    "embedded-wallet"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

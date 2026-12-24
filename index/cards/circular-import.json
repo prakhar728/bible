@@ -1,0 +1,21 @@
+{
+ "id": "circular-import",
+ "topic": "python-tools",
+ "name": "Circular import",
+ "when": "now",
+ "say": "Two files import each other and crash",
+ "what": "File A needs file B while B needs A, so one of them is read while only half made. The error often says a name can’t be imported from a partly loaded module.",
+ "tell": "Break the loop: move what both need into a third module that imports neither. Failing that, use import module and reach the name later, or import inside the function that needs it. Don’t just shuffle import lines until it works.",
+ "words": "cannot import name partially initialized module importerror cycle each other",
+ "image": "pictures/circular-import.svg",
+ "aka": [
+  "Circular dependency"
+ ],
+ "links": [
+  "main-guard",
+  "refactoring",
+  "stack-trace"
+ ],
+ "url": "https://docs.python.org/3/faq/programming.html#how-can-i-have-modules-that-mutually-import-each-other",
+ "colour": "#74a9f7"
+}

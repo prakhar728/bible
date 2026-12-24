@@ -1,0 +1,40 @@
+{
+ "id": "cross-chain-swap",
+ "topic": "cross-chain",
+ "name": "Cross-chain swap",
+ "when": "either",
+ "say": "Swap this coin for that one on another chain",
+ "what": "One action that takes a token on one chain and delivers a different token on another, using a bridge, exchanges or a solver behind it. The amount can change, and a step can fail halfway.",
+ "tell": "Show the expected and the minimum amount, all fees and the quote's expiry before signing. Set a refund address the user controls. Follow the transfer to a final state and say plainly which token and chain any refund arrives on.",
+ "words": "any token to any chain crosschain exchange convert and trade",
+ "image": "pictures/cross-chain-swap.svg",
+ "links": [
+  "blockchain-bridge",
+  "gas-on-arrival",
+  "intent-based-trading"
+ ],
+ "url": "https://docs.li.fi/introduction/introduction",
+ "pick": "Pick when a user holds one coin and needs another elsewhere.",
+ "next": [
+  {
+   "ask": "Who does the swap?",
+   "of": [
+    "lifi",
+    "relay-bridge",
+    "across-protocol",
+    "debridge",
+    "near-intents"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "stuck-bridge-transfer",
+    "slippage-tolerance",
+    "address-poisoning"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

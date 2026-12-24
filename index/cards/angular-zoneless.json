@@ -1,0 +1,23 @@
+{
+ "id": "angular-zoneless",
+ "topic": "vue-svelte-more",
+ "name": "Zoneless Angular",
+ "when": "later",
+ "say": "Stop Angular rechecking the whole screen",
+ "what": "Older Angular watched every click and timer with ZoneJS and then checked for changes. Zoneless Angular updates when told, mainly by signals. It is the default since version 21; old code may need changes.",
+ "tell": "Angular: keep state the screen shows in signals, remove zone.js and provideZoneChangeDetection, and don't wait on NgZone stable events. Test screens that used timers or third-party callbacks.",
+ "words": "zone.js change detection onpush slow rerender performance",
+ "image": "pictures/angular-zoneless.svg",
+ "links": [
+  "angular-signal",
+  "angular",
+  "signals"
+ ],
+ "url": "https://angular.dev/guide/zoneless",
+ "try": {
+  "off": "pictures/angular-zoneless-off.svg",
+  "on": "pictures/angular-zoneless-on.svg",
+  "see": "One value changes. Off, every box gets checked. On, only the one using it."
+ },
+ "colour": "#78cc8f"
+}

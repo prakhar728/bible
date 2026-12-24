@@ -1,0 +1,19 @@
+{
+ "id": "bundled-model",
+ "topic": "on-device-ai",
+ "name": "Model inside the app",
+ "when": "either",
+ "say": "It should work the moment they install it",
+ "what": "Shipping the model in the app package, so it works on first open with no signal. Every user pays the size, store limits apply, and a new model usually means a new app release.",
+ "tell": "Bundle only a small model that most users will need. Check what the file adds to the install size, store it so the engine can read it without copying, and download anything large or optional later.",
+ "words": "embed in apk ipa assets install time ship with app offline first run",
+ "image": "pictures/bundled-model.svg",
+ "url": "https://developers.google.com/ml-kit/tips/installation-paths",
+ "links": [
+  "app-bundle",
+  "quantised-model-size",
+  "offline-mode"
+ ],
+ "pick": "Pick this when the model is small and needed at once.",
+ "colour": "#56c7c0"
+}

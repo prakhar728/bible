@@ -1,0 +1,23 @@
+{
+ "id": "nextjs-layout",
+ "topic": "nextjs-deep",
+ "name": "Shared layout",
+ "when": "now",
+ "say": "Keep the menu while the page changes",
+ "what": "A layout file wraps every page below its folder. Moving between those pages swaps only the middle, so the menu, a playing video or a half-typed search stays. The catch: it does not run again, so never do a sign-in check only there.",
+ "tell": "Next.js: put shared navigation in layout.tsx and render {children} inside it. The root layout must contain <html> and <body>. Do not rely on a layout to protect pages; check access where the data is read. Use template.tsx instead if state should reset on every move.",
+ "words": "persistent menu header stays nav does not reload wrapper nested shell",
+ "url": "https://nextjs.org/docs/app/api-reference/file-conventions/layout",
+ "image": "pictures/nextjs-layout.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "app-router",
+  "route-group",
+  "nextjs-auth"
+ ],
+ "try": {
+  "off": "pictures/nextjs-layout-off.svg",
+  "on": "pictures/nextjs-layout-on.svg",
+  "see": "Watch the player in the sidebar as the page changes."
+ }
+}

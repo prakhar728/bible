@@ -1,0 +1,18 @@
+{
+ "id": "confused-deputy",
+ "topic": "cloud-security",
+ "name": "Confused deputy problem",
+ "when": "either",
+ "say": "Someone tricks a helper into opening my stuff",
+ "what": "A service you trust with access is talked into using it for somebody else. It happens when the helper can't tell whose behalf a request is on. Common with outside tools that connect to many customers' accounts.",
+ "tell": "When another company assumes a role in your account, require an ID in the trust rule that they issue uniquely to you (AWS: sts:ExternalId). When a cloud service calls your resources, limit the rule to your own account or resource (AWS: aws:SourceArn, aws:SourceAccount).",
+ "words": "external id cross account outside vendor access trick on behalf",
+ "image": "pictures/confused-deputy.svg",
+ "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html",
+ "links": [
+  "iam-role",
+  "csrf",
+  "iam-policy"
+ ],
+ "colour": "#74a9f7"
+}

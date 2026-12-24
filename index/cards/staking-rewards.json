@@ -1,0 +1,39 @@
+{
+ "id": "staking-rewards",
+ "topic": "contract-patterns",
+ "name": "Reward-per-share counter",
+ "when": "either",
+ "say": "Share rewards without looping over everyone",
+ "what": "The contract keeps one running total of reward earned per staked token. Each person’s share is worked out from how far that total moved since they last touched it, so cost doesn’t grow with the crowd.",
+ "tell": "Keep a global rewardPerToken and a last-update time, plus each account’s last seen value and unpaid rewards. Settle the account before any change to its stake. Scale by a large factor (such as 1e18) before dividing, round against the claimer, handle zero total stake, and only promise rewards the contract actually holds.",
+ "words": "accumulator reward per token distribute yield pro rata synthetix maths dividends farming",
+ "image": "pictures/staking-rewards.svg",
+ "url": "https://rareskills.io/post/staking-algorithm",
+ "aka": [
+  "rewardPerToken"
+ ],
+ "links": [
+  "staking-contract",
+  "fixed-point-math",
+  "rounding-direction"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "rounding-error-contract",
+    "reentrancy"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you check it?",
+   "of": [
+    "fuzz-testing-contracts",
+    "invariant-testing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

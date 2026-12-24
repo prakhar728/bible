@@ -1,0 +1,29 @@
+{
+ "id": "yarn",
+ "topic": "javascript-tools",
+ "name": "Yarn",
+ "when": "either",
+ "say": "This repo says to type yarn, not npm",
+ "what": "Another package manager for the same npm packages. By default it skips the node_modules folder, which is strict and quick but can trip up tools that expect that folder.",
+ "tell": "Use Yarn 4, the stable line: commit yarn.lock and run yarn install --immutable in CI. If a tool cannot cope without node_modules, set nodeLinker: node-modules in .yarnrc.yml. Yarn 1 (“Classic”) only takes security fixes, and Yarn 6 is still a preview.",
+ "words": "yarn.lock berry plug and play pnp classic install packages workspaces corepack",
+ "url": "https://v4.yarnpkg.com/getting-started/install",
+ "image": "pictures/yarn.svg",
+ "links": [
+  "npm",
+  "lockfile-js",
+  "monorepo"
+ ],
+ "pick": "Pick this if the project has a yarn.lock or you want Plug’n’Play.",
+ "ready": [
+  {
+   "name": "Yarn",
+   "by": "Yarn team",
+   "url": "https://yarnpkg.com",
+   "code": "https://github.com/yarnpkg/berry",
+   "licence": "BSD-2-Clause",
+   "note": "The current Yarn, versions 2 and up."
+  }
+ ],
+ "colour": "#f5a25d"
+}

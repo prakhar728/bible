@@ -1,0 +1,39 @@
+{
+ "id": "safe-token-transfer",
+ "topic": "contract-patterns",
+ "name": "Safe token transfer",
+ "when": "now",
+ "say": "Some tokens fail without saying so",
+ "what": "Some older or odd tokens answer “false” instead of stopping the call, or answer nothing at all. A wrapper checks the answer, so your contract doesn’t record money that never moved.",
+ "tell": "Never call an unknown ERC-20’s transfer, transferFrom or approve bare. Use a safe wrapper that reverts on a false return and accepts tokens that return nothing. Solidity: OpenZeppelin SafeERC20 (safeTransfer, forceApprove). It does not handle transfer fees or changing balances: check those separately.",
+ "words": "safeerc20 safetransfer return value false usdt missing return approve failed silently",
+ "image": "pictures/safe-token-transfer.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/api/token/erc20#SafeERC20",
+ "aka": [
+  "SafeERC20"
+ ],
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/api/token/erc20#SafeERC20",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "SafeERC20 for Solidity."
+  },
+  {
+   "name": "Solady",
+   "by": "Vectorized",
+   "url": "https://github.com/Vectorized/solady/blob/main/src/utils/SafeTransferLib.sol",
+   "code": "https://github.com/Vectorized/solady",
+   "licence": "MIT",
+   "note": "SafeTransferLib, gas-tuned. Experimental."
+  }
+ ],
+ "links": [
+  "weird-erc20",
+  "unchecked-call",
+  "balance-delta-check"
+ ],
+ "colour": "#a793f5"
+}

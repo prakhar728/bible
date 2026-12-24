@@ -1,0 +1,64 @@
+{
+ "id": "sign-in-choice",
+ "topic": "login-deep",
+ "name": "Sign-in choice",
+ "when": "now",
+ "say": "How should people log in to my app?",
+ "what": "Picking the ways in: passkey, Google or Apple, emailed code, password. Each extra way adds a screen, a recovery path and something to attack, so start with two or three.",
+ "tell": "Offer two or three ways in, led by a passkey or a social login, with an emailed code or link as the fallback. Add passwords only if your users expect them, with reset and a breach check. Decide how someone gets back in before you launch. Keep one account per person.",
+ "words": "login options methods authentication which signup add user accounts onboarding auth strategy",
+ "image": "pictures/sign-in-choice.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+ "links": [
+  "organisation-login",
+  "auth-library",
+  "customer-identity"
+ ],
+ "next": [
+  {
+   "ask": "How will people get in?",
+   "of": [
+    "passkey",
+    "social-login",
+    "email-otp",
+    "magic-link",
+    "password-login",
+    "sms-otp"
+   ]
+  },
+  {
+   "ask": "Who builds it for you?",
+   "of": [
+    "better-auth",
+    "clerk",
+    "supertokens",
+    "supabase",
+    "workos",
+    "auth0",
+    "keycloak"
+   ]
+  },
+  {
+   "ask": "If they lose the phone?",
+   "of": [
+    "recovery-codes",
+    "synced-passkey",
+    "password-reset",
+    "security-key"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-takeover",
+    "phishing",
+    "credential-stuffing",
+    "password-spraying",
+    "sim-swap",
+    "account-enumeration"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

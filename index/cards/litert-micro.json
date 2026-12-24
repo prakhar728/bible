@@ -1,0 +1,29 @@
+{
+ "id": "litert-micro",
+ "topic": "on-device-ai",
+ "name": "TensorFlow Lite Micro",
+ "when": "either",
+ "say": "Run my model on an Arduino or ESP32",
+ "what": "Google’s small C++ engine for boards with no operating system, now also called LiteRT for Microcontrollers. It supports only some operations and you manage its memory yourself.",
+ "tell": "Convert to an int8 .tflite model, turn it into a C array, register only the operations it uses, and set a fixed memory arena a little above what it needs. Use the example for your chip family and check output against the original.",
+ "words": "tflm tensorflow lite micro embedded c++ tensor arena",
+ "image": "pictures/litert-micro.svg",
+ "url": "https://developers.google.com/edge/litert/microcontrollers/overview",
+ "links": [
+  "tflite",
+  "tiny-ml",
+  "platformio"
+ ],
+ "pick": "Pick this to control the code and the model yourself.",
+ "ready": [
+  {
+   "name": "tflite-micro",
+   "by": "Google",
+   "url": "https://developers.google.com/edge/litert/microcontrollers/overview",
+   "code": "https://github.com/tensorflow/tflite-micro",
+   "licence": "Apache-2.0",
+   "note": "Arm Cortex-M, ESP32 and more."
+  }
+ ],
+ "colour": "#56c7c0"
+}

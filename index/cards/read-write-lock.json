@@ -1,0 +1,26 @@
+{
+ "id": "read-write-lock",
+ "topic": "many-at-once",
+ "name": "Read-write lock",
+ "when": "later",
+ "say": "Many can read, but only one can change it",
+ "what": "A lock with two modes: any number of readers together, or one writer alone. It helps when reading far outnumbers writing. Depending on the design, a steady stream of readers can starve the writer.",
+ "tell": "Use it for data read often and changed rarely, after measuring that a plain mutex is the bottleneck. Unless your library says it can, don’t take the read lock twice in one thread or upgrade it (Go’s RWMutex can’t).",
+ "words": "rwlock readers writer lock shared exclusive rwmutex",
+ "image": "pictures/read-write-lock.svg",
+ "aka": [
+  "Readers–writer lock"
+ ],
+ "try": {
+  "off": "pictures/read-write-lock-off.svg",
+  "on": "pictures/read-write-lock-on.svg",
+  "see": "Readers queue one at a time, or all look together. The writer still goes alone."
+ },
+ "url": "https://en.wikipedia.org/wiki/Readers%E2%80%93writer_lock",
+ "links": [
+  "mutex",
+  "starvation"
+ ],
+ "pick": "Pick this when reads far outnumber writes.",
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "inertia",
+ "topic": "vue-svelte-more",
+ "name": "Inertia",
+ "when": "either",
+ "say": "React or Vue pages without building an API",
+ "what": "A bridge between a server framework and React, Vue or Svelte. The server still picks the page and loads the data; the browser swaps screens without reloading. It isn't for feeding a separate mobile app, which still needs an API.",
+ "tell": "Keep routes, sign-in and data loading in the server controllers and return a page name with its props. Send only fields the person may see, because props can be read in the browser.",
+ "words": "inertiajs spa without building endpoints server-side routes adapter glue",
+ "image": "pictures/inertia.svg",
+ "links": [
+  "laravel",
+  "html-over-the-wire",
+  "single-page-app"
+ ],
+ "url": "https://laravel.com/inertia",
+ "pick": "Pick this to keep a server framework but use React or Vue.",
+ "ready": [
+  {
+   "name": "Inertia",
+   "by": "Inertia team",
+   "url": "https://laravel.com/inertia",
+   "code": "https://github.com/inertiajs/inertia",
+   "licence": "MIT",
+   "note": "Adapters for React, Vue and Svelte."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which screen library?",
+   "of": [
+    "react",
+    "vue",
+    "svelte"
+   ]
+  },
+  {
+   "ask": "What runs the server?",
+   "of": [
+    "laravel",
+    "rails",
+    "django",
+    "phoenix-elixir"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

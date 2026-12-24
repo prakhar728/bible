@@ -1,0 +1,46 @@
+{
+ "id": "organisation-login",
+ "topic": "login-deep",
+ "name": "Company sign-in",
+ "when": "later",
+ "say": "Send each customer’s staff to their own login",
+ "what": "For apps sold to businesses: each customer connects its own identity provider, and the sign-in page works out from the email domain or a link where to send the person.",
+ "tell": "Ask for the email first, match a domain the customer has proven they own, and send them to that connection (SAML or OpenID Connect). Never let one company’s provider assert another’s users. Plan for admins to set it up themselves, to force it, and for a locked-out admin.",
+ "words": "enterprise sso b2b per customer tenant home realm discovery domain work email",
+ "image": "pictures/organisation-login.svg",
+ "url": "https://workos.com/docs/sso",
+ "links": [
+  "single-sign-on",
+  "multi-tenancy",
+  "saml"
+ ],
+ "next": [
+  {
+   "ask": "Which standard do they speak?",
+   "of": [
+    "oidc",
+    "saml"
+   ]
+  },
+  {
+   "ask": "Who provides it?",
+   "of": [
+    "workos",
+    "better-auth",
+    "keycloak",
+    "zitadel",
+    "supertokens",
+    "auth0",
+    "clerk"
+   ]
+  },
+  {
+   "ask": "How are leavers removed?",
+   "of": [
+    "scim",
+    "session-revocation"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "conditional-ui",
+ "topic": "login-deep",
+ "name": "Passkey autofill",
+ "when": "later",
+ "say": "Show my passkey right in the email box",
+ "what": "The browser lists saved passkeys in the username field’s autofill, next to saved passwords. Also called conditional UI. People need no separate passkey button, and those without one just type.",
+ "tell": "On page load, check the browser supports it, then call navigator.credentials.get() with mediation: \"conditional\" and put autocomplete=\"username webauthn\" on the username field. Keep the normal form working. SimpleWebAuthn: startAuthentication with useBrowserAutofill.",
+ "words": "conditional ui suggestion dropdown in username field webauthn mediation saved login",
+ "image": "pictures/conditional-ui.svg",
+ "try": {
+  "off": "pictures/conditional-ui-off.svg",
+  "on": "pictures/conditional-ui-on.svg",
+  "see": "The same email box. On, the saved passkey is offered right under it."
+ },
+ "url": "https://web.dev/articles/passkey-form-autofill",
+ "aka": [
+  "Conditional UI"
+ ],
+ "links": [
+  "passkey",
+  "passkey-setup"
+ ],
+ "ready": [
+  {
+   "name": "SimpleWebAuthn",
+   "by": "Matthew Miller",
+   "url": "https://simplewebauthn.dev/docs/packages/browser",
+   "code": "https://github.com/MasterKale/SimpleWebAuthn",
+   "licence": "MIT",
+   "note": "Has a switch for browser autofill."
+  }
+ ],
+ "colour": "#56c7c0"
+}

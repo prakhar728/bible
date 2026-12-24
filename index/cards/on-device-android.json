@@ -1,0 +1,61 @@
+{
+ "id": "on-device-android",
+ "topic": "on-device-ai",
+ "name": "AI inside an Android app",
+ "when": "either",
+ "say": "Put AI in my Android app, with no server",
+ "what": "Android has ready kits for seeing, hearing and writing, and engines for your own model. It can all stay on the phone, but what works differs a lot between phones, and some Google kits report usage statistics.",
+ "tell": "Check at run time that each feature exists, and keep a path for phones without it. Pick on-device modes only, never a hybrid or cloud one, list what each SDK reports in your Data safety form, and test in airplane mode on a cheap phone.",
+ "words": "google offline private local mobile app",
+ "image": "pictures/on-device-android.svg",
+ "url": "https://developer.android.com/ai/overview",
+ "links": [
+  "on-device-ai-app",
+  "gemini-nano-android",
+  "ml-kit"
+ ],
+ "pick": "Pick this for a native Android app.",
+ "next": [
+  {
+   "ask": "Which ready-made AI?",
+   "of": [
+    "ml-kit",
+    "gemini-nano-android",
+    "android-speech-recognizer",
+    "mediapipe-tool",
+    "mediapipe-text-embedder"
+   ]
+  },
+  {
+   "ask": "What runs your own model?",
+   "of": [
+    "tflite",
+    "litert-lm",
+    "executorch",
+    "onnx-runtime",
+    "llama-cpp",
+    "sherpa-onnx"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How does your model arrive?",
+   "of": [
+    "bundled-model",
+    "play-ai-delivery",
+    "model-download-ux"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "phone-memory-limit",
+    "battery-heat",
+    "model-warm-up"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

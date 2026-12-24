@@ -1,0 +1,37 @@
+{
+ "id": "ckks",
+ "topic": "fhe-mpc-kits",
+ "name": "CKKS",
+ "when": "either",
+ "say": "Encrypted maths with decimals",
+ "what": "A homomorphic scheme for decimal numbers that gives close answers, not exact ones, a bit like floating point. Good for averages, scores and machine learning. The tiny error can leak the key if you hand decrypted results to others.",
+ "tell": "Use CKKS only where a small error is fine, never for exact balances or ID matching. Test precision against the plain calculation. Keep decrypted results with the key holder, or apply the library's noise flooding or rounding protection before sharing them.",
+ "words": "approximate arithmetic real numbers floating point heaan cheon kim scheme decimals",
+ "image": "pictures/ckks.svg",
+ "links": [
+  "fhe-scheme-choice",
+  "fhe-batching",
+  "fhe-inference"
+ ],
+ "url": "https://eprint.iacr.org/2016/421",
+ "pick": "Pick this for decimals where a close answer is good enough.",
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "openfhe",
+    "lattigo",
+    "microsoft-seal"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "fhe-decryption-leak",
+    "fhe-noise"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

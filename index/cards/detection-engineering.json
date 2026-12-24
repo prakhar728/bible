@@ -1,0 +1,31 @@
+{
+ "id": "detection-engineering",
+ "topic": "network-defence",
+ "name": "Detection engineering",
+ "when": "later",
+ "say": "Write alarms that actually catch things",
+ "what": "Treating alert rules like software: say what each one should catch, test it, review it, and fix or remove it when it gets noisy. A rule nobody has tested may never fire.",
+ "tell": "For each rule write down the goal, the data it needs, known blind spots, likely false alarms and what the responder should do. Keep rules in version control and test each with a safe, harmless example.",
+ "words": "detection as code alert rules tuning false positives writing detections blue team",
+ "image": "pictures/detection-engineering.svg",
+ "url": "https://github.com/palantir/alerting-detection-strategy-framework",
+ "next": [
+  {
+   "ask": "How will you write rules?",
+   "of": [
+    "sigma-rules",
+    "suricata",
+    "yara"
+   ]
+  },
+  {
+   "ask": "What shows the gaps?",
+   "of": [
+    "mitre-attack",
+    "purple-team"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "swift-homomorphic",
+ "topic": "fhe-mpc-kits",
+ "name": "Swift HE",
+ "when": "either",
+ "say": "Look something up privately from my iPhone",
+ "what": "Apple's Swift package for homomorphic encryption, with private lookup and private nearest-match search built on it. It does exact whole-number maths (BFV). A server can answer a query without reading it.",
+ "tell": "Use the package's PIR or nearest-neighbour library rather than raw operations. Build in release mode with cross-module optimisation or it is very slow. Never send anything about a decrypted result, or its noise budget, back to the server. Test answers against a plain lookup, and have an expert review it.",
+ "words": "apple private lookup caller id ios bfv iphone server cannot see query",
+ "image": "pictures/swift-homomorphic.svg",
+ "seen": "Apple's Live Caller ID Lookup uses it.",
+ "links": [
+  "private-information-retrieval",
+  "microsoft-seal",
+  "fhe-decryption-leak"
+ ],
+ "url": "https://github.com/apple/swift-homomorphic-encryption",
+ "pick": "Pick this for private lookups in Swift or Apple apps.",
+ "ready": [
+  {
+   "name": "swift-homomorphic-encryption",
+   "by": "Apple",
+   "url": "https://swiftpackageindex.com/apple/swift-homomorphic-encryption/documentation",
+   "code": "https://github.com/apple/swift-homomorphic-encryption",
+   "licence": "Apache-2.0",
+   "note": "Swift. PIR and nearest-match search."
+  }
+ ],
+ "colour": "#a793f5"
+}

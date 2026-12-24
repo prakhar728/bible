@@ -1,0 +1,29 @@
+{
+ "id": "rxjs",
+ "topic": "vue-svelte-more",
+ "name": "RxJS",
+ "when": "either",
+ "say": "Wait until they stop typing, then search",
+ "what": "A library for streams of values over time: clicks, keystrokes, socket messages. Operators filter, delay, combine and cancel them. Powerful, but easy to overuse, and forgotten subscriptions leak memory.",
+ "tell": "Use RxJS for timing and cancelling, such as search as you type: debounce, then switchMap to drop the stale request. Unsubscribe when done (Angular: async pipe or toSignal). Stay on version 7; 9 is still pre-release.",
+ "words": "observable subscribe operators switchmap streams reactive extensions typeahead",
+ "image": "pictures/rxjs.svg",
+ "links": [
+  "debounce",
+  "angular-signal",
+  "race"
+ ],
+ "url": "https://rxjs.dev/guide/overview",
+ "pick": "Pick this for streams of events that need timing.",
+ "ready": [
+  {
+   "name": "RxJS",
+   "by": "ReactiveX team",
+   "url": "https://rxjs.dev",
+   "code": "https://github.com/ReactiveX/rxjs",
+   "licence": "Apache-2.0",
+   "note": "Version 7 is current; 9 is pre-release."
+  }
+ ],
+ "colour": "#78cc8f"
+}

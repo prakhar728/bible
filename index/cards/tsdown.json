@@ -1,0 +1,29 @@
+{
+ "id": "tsdown",
+ "topic": "javascript-tools",
+ "name": "tsdown",
+ "when": "either",
+ "say": "Turn my TypeScript code into a package",
+ "what": "A bundler made for libraries, built on Rolldown. It writes the JavaScript and the type files in one go. It is still below version 1.0, so options can change between releases.",
+ "tell": "Give it your entry files, output ES modules (add CommonJS only if users need it), turn on declaration files and keep dependencies external. Then check the packed result with publint. Moving from tsup, which is no longer actively maintained, use the tsdown migration guide.",
+ "words": "library build tsup replacement d.ts output emit declarations",
+ "url": "https://tsdown.dev/guide/",
+ "image": "pictures/tsdown.svg",
+ "links": [
+  "npm-publish",
+  "type-declarations",
+  "publint"
+ ],
+ "pick": "Pick this for a new TypeScript library.",
+ "ready": [
+  {
+   "name": "tsdown",
+   "by": "Rolldown team",
+   "url": "https://tsdown.dev",
+   "code": "https://github.com/rolldown/tsdown",
+   "licence": "MIT",
+   "note": "Library builds with type files."
+  }
+ ],
+ "colour": "#f5a25d"
+}

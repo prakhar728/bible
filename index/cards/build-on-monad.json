@@ -1,0 +1,54 @@
+{
+ "id": "build-on-monad",
+ "topic": "evm-chains",
+ "name": "Build on Monad",
+ "when": "either",
+ "say": "My app needs far more speed",
+ "what": "Deploying to Monad: same Solidity, with transactions run in parallel. The trap: you are charged for the gas limit you set, not what you use, and some reads cost more, so hard-coded gas amounts can fail.",
+ "tell": "Test on Monad testnet (chain 10143), deploy to Monad (143). Faucet: faucet.monad.xyz. Explorers: MonadVision, Monadscan. Set gas limits from an estimate, not a big fixed number. Foundry: use v1.8.0 or later with the Monad network turned on.",
+ "words": "deploy parallel fast l1 high throughput monadscan",
+ "image": "pictures/build-on-monad.svg",
+ "url": "https://docs.monad.xyz/developer-essentials/differences",
+ "pick": "Pick this when speed matters more than long history.",
+ "links": [
+  "monad",
+  "parallel-execution",
+  "gas-estimation"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you build and test it?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "remix"
+   ]
+  },
+  {
+   "ask": "How will your app talk to it?",
+   "of": [
+    "viem",
+    "wagmi",
+    "ethers",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "How will people connect a wallet?",
+   "of": [
+    "eip-6963",
+    "walletconnect",
+    "embedded-wallet"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

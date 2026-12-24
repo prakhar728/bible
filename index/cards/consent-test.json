@@ -1,0 +1,35 @@
+{
+ "id": "consent-test",
+ "topic": "privacy-testing",
+ "name": "Consent test",
+ "when": "now",
+ "say": "Does “Reject all” really stop tracking?",
+ "what": "Checking that nothing optional loads before someone agrees, that refusing really holds, and that changing your mind later works. A banner can look right while tags fire anyway. Rules differ by country.",
+ "tell": "In a fresh browser profile or a fresh install, record requests and cookies before touching the banner, after refusing, after accepting and after withdrawing. Fail the test if optional trackers run without a yes. Ask a privacy professional which storage needs consent where your users are. Only test your own app or one you may test.",
+ "words": "reject button tags fire before agreeing opt out checking",
+ "image": "pictures/consent-test.svg",
+ "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/other/report-work-undertaken-cookie-banner-taskforce_en",
+ "links": [
+  "cookie-consent",
+  "consent-record",
+  "global-privacy-control"
+ ],
+ "try": {
+  "off": "pictures/consent-test-off.svg",
+  "on": "pictures/consent-test-on.svg",
+  "see": "“No” was pressed. On, the test catches the cookies that still got out."
+ },
+ "pick": "Pick this if you ask people before tracking them.",
+ "next": [
+  {
+   "ask": "It fails. How do you fix it?",
+   "of": [
+    "prior-consent-blocking",
+    "consent-banner-kit",
+    "cookieless"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

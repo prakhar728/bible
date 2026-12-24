@@ -1,0 +1,54 @@
+{
+ "id": "build-on-linea",
+ "topic": "evm-chains",
+ "name": "Build on Linea",
+ "when": "either",
+ "say": "Deploy on the MetaMask makers' chain",
+ "what": "A layer 2 that proves its blocks with zero-knowledge maths and charges ETH. Most Ethereum code runs unchanged. The differences: no blob transactions, call data per transaction is capped, and a few instructions behave differently.",
+ "tell": "Test on Linea Sepolia (chain 59141), deploy to Linea (59144). Explorer: lineascan.build. Test ETH: see Get testnet ETH in Linea's docs. Read the Ethereum differences page first. ZK proofs may rely on BN254: check Linea's own notice.",
+ "words": "deploy sepolia lineascan consensys zkevm zk l2",
+ "image": "pictures/build-on-linea.svg",
+ "url": "https://docs.linea.build/network/overview/ethereum-differences",
+ "pick": "Pick this for a ZK rollup close to plain Ethereum.",
+ "links": [
+  "linea",
+  "opcode-differences",
+  "bn254"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you build and test it?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "remix"
+   ]
+  },
+  {
+   "ask": "How will your app talk to it?",
+   "of": [
+    "viem",
+    "wagmi",
+    "ethers",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "How will people connect a wallet?",
+   "of": [
+    "eip-6963",
+    "walletconnect",
+    "embedded-wallet"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

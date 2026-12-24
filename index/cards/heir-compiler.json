@@ -1,0 +1,39 @@
+{
+ "id": "heir-compiler",
+ "topic": "fhe-mpc-kits",
+ "name": "HEIR",
+ "when": "either",
+ "say": "Compile normal code to run on locked data",
+ "what": "An open compiler project, started at Google, that translates an ordinary-looking program into homomorphic encryption code for libraries such as OpenFHE and Lattigo. It is still being built, so expect rough edges.",
+ "tell": "Treat HEIR as a way to prototype (pip install heir_py). Check it supports your operations and scheme on your backend, pin the version, and compare encrypted output with the plain program on many inputs. Its TFHE-rs backend carries Zama's licence: commercial use needs a paid patent licence.",
+ "words": "google fhe compiler mlir homomorphic intermediate representation heir_py",
+ "image": "pictures/heir-compiler.svg",
+ "links": [
+  "fhe-scheme-choice",
+  "zama-concrete",
+  "intermediate-representation"
+ ],
+ "url": "https://heir.dev/docs/getting_started/",
+ "pick": "Pick this if you want one compiler over several FHE libraries.",
+ "ready": [
+  {
+   "name": "HEIR",
+   "by": "Google and contributors",
+   "url": "https://heir.dev",
+   "code": "https://github.com/google/heir",
+   "licence": "Apache-2.0",
+   "note": "Young. Building from source is slow."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which library underneath?",
+   "of": [
+    "openfhe",
+    "lattigo",
+    "tfhe-rs"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

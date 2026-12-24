@@ -1,0 +1,23 @@
+{
+ "id": "link-prefetch",
+ "topic": "nextjs-deep",
+ "name": "Next.js Link",
+ "when": "now",
+ "say": "Make the next page open instantly",
+ "what": "The Link component changes pages without a full reload and, in production, quietly fetches a page as its link scrolls into view. Pages that need fresh data may only get their placeholder early. Many links mean extra requests.",
+ "tell": "Next.js: use <Link href> for moves inside the app, not a plain <a>. Add loading.tsx or Suspense so there is something to fetch ahead. Set prefetch={false} on rarely used links in long lists. Judge speed with a production build: next dev does not prefetch.",
+ "words": "next/link slow navigation between pages preload full page reload instant moving around",
+ "url": "https://nextjs.org/docs/app/getting-started/linking-and-navigating",
+ "image": "pictures/link-prefetch.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "prefetch-on-hover",
+  "loading-ui",
+  "client-routing"
+ ],
+ "try": {
+  "off": "pictures/link-prefetch-off.svg",
+  "on": "pictures/link-prefetch-on.svg",
+  "see": "Same click. On, the next page was already fetched."
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "sqlite-wasm",
+ "topic": "offline-apps",
+ "name": "SQLite in the browser",
+ "aka": [
+  "SQLite Wasm"
+ ],
+ "when": "either",
+ "say": "Run real SQL inside the web page",
+ "what": "The SQLite database compiled to run in the browser, saving to a private file store on the device. You get full SQL, at the cost of a bigger download and more setup.",
+ "tell": "Use the official SQLite Wasm build in a Web Worker with OPFS storage. The opfs VFS needs COOP and COEP response headers; opfs-sahpool doesn't, but allows no access from several tabs at once. Handle private browsing and deleted data.",
+ "words": "client side tables in wasm opfs vfs joins query",
+ "image": "pictures/sqlite-wasm.svg",
+ "url": "https://sqlite.org/wasm/doc/trunk/persistence.md",
+ "ready": [
+  {
+   "name": "SQLite Wasm",
+   "by": "SQLite project",
+   "url": "https://github.com/sqlite/sqlite-wasm",
+   "code": "https://github.com/sqlite/sqlite-wasm",
+   "licence": "Apache-2.0",
+   "note": "Official npm package."
+  }
+ ],
+ "links": [
+  "opfs",
+  "sqlite",
+  "indexeddb"
+ ],
+ "pick": "Pick this when you need joins and SQL on the device.",
+ "colour": "#56c7c0"
+}

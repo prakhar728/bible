@@ -1,0 +1,67 @@
+{
+ "id": "watchlist-app",
+ "topic": "everyday-apps",
+ "name": "Watchlist app",
+ "when": "either",
+ "say": "Remember the films and shows to watch",
+ "what": "An app listing films and series to watch and what you have seen. Posters and details come from a movie database with its own rules.",
+ "tell": "Build the smallest version first: search a film database, add to a list, mark as seen and rate it. Read the database’s terms and credit it, and keep your own copy of the list so it can be exported.",
+ "words": "movies films tv shows series to watch seen tracker episodes",
+ "pick": "Pick this for films and series.",
+ "links": [
+  "reading-list-app",
+  "star-rating"
+ ],
+ "image": "pictures/watchlist-app.svg",
+ "ready": [
+  {
+   "name": "Yamtrack",
+   "by": "FuzzyGrim",
+   "url": "https://github.com/FuzzyGrim/Yamtrack",
+   "code": "https://github.com/FuzzyGrim/Yamtrack",
+   "licence": "AGPL-3.0",
+   "note": "Self-hosted media tracker. AGPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "search-as-you-type",
+    "star-rating",
+    "tagging",
+    "progress-bar"
+   ]
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "expo",
+    "progressive-web-app",
+    "flutter",
+    "swift-ui-ios",
+    "jetpack-compose"
+   ]
+  },
+  {
+   "ask": "Where is it saved?",
+   "of": [
+    "sqlite",
+    "indexeddb",
+    "local-first",
+    "supabase",
+    "firebase"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "data-export",
+    "empty-state",
+    "backup"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

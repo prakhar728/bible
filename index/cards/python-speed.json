@@ -1,0 +1,37 @@
+{
+ "id": "python-speed",
+ "topic": "python-tools",
+ "name": "Speeding up Python",
+ "when": "later",
+ "say": "My Python code is way too slow",
+ "what": "Plain Python is slow at tight loops and heavy sums. Measure first to find the slow part, then speed up only that. A better method or a database query often beats any compiler.",
+ "tell": "Profile before changing anything and keep a repeatable timing. Fix the algorithm and repeated work first, then move array maths to NumPy. Only compile what still shows up as slow. Python 3.15: python -m profiling.sampling run app.py.",
+ "words": "slow performance optimise optimize faster speed up lag profiling hot",
+ "image": "pictures/python-speed.svg",
+ "links": [
+  "numba",
+  "multiprocessing"
+ ],
+ "url": "https://docs.python.org/3/library/profiling.html",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How will you find the slow part?",
+   "of": [
+    "py-spy",
+    "cpu-profiler"
+   ]
+  },
+  {
+   "ask": "How will you speed it up?",
+   "of": [
+    "numpy",
+    "numba",
+    "multiprocessing",
+    "cython",
+    "pyo3",
+    "pypy"
+   ]
+  }
+ ]
+}

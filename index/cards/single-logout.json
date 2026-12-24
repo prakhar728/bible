@@ -1,0 +1,27 @@
+{
+ "id": "single-logout",
+ "topic": "login-deep",
+ "name": "Single logout",
+ "when": "later",
+ "say": "Log out once and be out everywhere",
+ "what": "With one shared login, signing out of one app usually leaves the others open. Single logout has the login service tell each app to end its session. Every app has to play its part.",
+ "tell": "OpenID Connect back-channel logout: each app registers a logout URL, checks the signed logout token it receives and ends the matching session on its server. Don’t rely on the browser loading hidden frames. Also keep app sessions short, in case a message is lost.",
+ "words": "sign out all apps back-channel logout oidc global sign out everywhere sso",
+ "image": "pictures/single-logout.svg",
+ "try": {
+  "off": "pictures/single-logout-off.svg",
+  "on": "pictures/single-logout-on.svg",
+  "see": "One log out button. On, every app locks, not just the one you were in."
+ },
+ "url": "https://openid.net/specs/openid-connect-backchannel-1_0.html",
+ "aka": [
+  "Back-channel logout",
+  "SLO"
+ ],
+ "links": [
+  "single-sign-on",
+  "session-revocation",
+  "oidc"
+ ],
+ "colour": "#56c7c0"
+}

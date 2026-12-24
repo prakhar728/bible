@@ -1,0 +1,28 @@
+{
+ "id": "sveltekit-load",
+ "topic": "vue-svelte-more",
+ "name": "Load function",
+ "when": "now",
+ "say": "Get the data before the page appears",
+ "what": "In SvelteKit, a function beside a page that fetches what it needs, so the page arrives filled. Server-only loads can use secrets; the other kind also runs in the browser.",
+ "tell": "SvelteKit: put database and secret access in +page.server.js and public fetches in +page.js. Return only what the page shows, start independent requests together, and handle errors and redirects there.",
+ "words": "+page.server.js +page.js data fetching before page ssr loader",
+ "image": "pictures/sveltekit-load.svg",
+ "links": [
+  "sveltekit",
+  "sveltekit-form-actions",
+  "request-waterfall"
+ ],
+ "url": "https://svelte.dev/docs/kit/load",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "request-waterfall",
+    "idor"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

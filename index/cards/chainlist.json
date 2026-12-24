@@ -1,0 +1,36 @@
+{
+ "id": "chainlist",
+ "topic": "evm-chains",
+ "name": "Chainlist",
+ "when": "either",
+ "say": "Add a new chain to my wallet",
+ "what": "A public directory of Ethereum-style networks that fills in the chain ID, RPC address and explorer for you. The catch: entries are contributed by others, so a chosen RPC can be slow, watch your requests or be wrong.",
+ "tell": "Check the chain ID and RPC against the chain's own docs before adding it. For your app, don't send users to a random public RPC: configure the network in code with a provider you chose.",
+ "words": "add network metamask rpc url directory custom mainnet settings",
+ "image": "pictures/chainlist.svg",
+ "url": "https://chainlist.org",
+ "links": [
+  "chain-id",
+  "rpc-provider",
+  "public-rpc-limits"
+ ],
+ "ready": [
+  {
+   "name": "ChainList",
+   "by": "DefiLlama",
+   "url": "https://chainlist.org",
+   "code": "https://github.com/DefiLlama/chainlist",
+   "licence": "GPL-3.0",
+   "note": "The website and its data. GPL."
+  },
+  {
+   "name": "chains",
+   "by": "ethereum-lists",
+   "url": "https://chainid.network",
+   "code": "https://github.com/ethereum-lists/chains",
+   "licence": "MIT",
+   "note": "Raw chain data as JSON files."
+  }
+ ],
+ "colour": "#56c7c0"
+}

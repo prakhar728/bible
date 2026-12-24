@@ -1,0 +1,47 @@
+{
+ "id": "phoenix-liveview",
+ "topic": "vue-svelte-more",
+ "name": "Phoenix LiveView",
+ "when": "either",
+ "say": "Everyone sees changes live, no JavaScript",
+ "what": "Elixir screens that live on the server: each visitor has a process holding the state, and only the changes are sent over an open connection. It needs a connection to respond, so poor networks feel it.",
+ "tell": "Keep screen state in the LiveView and broadcast shared changes to everyone watching. Show a loading state on clicks, handle reconnecting, and check permissions in every event handler. Do instant effects in the browser.",
+ "words": "realtime server rendered live updates dashboard multiplayer diffs socket",
+ "image": "pictures/phoenix-liveview.svg",
+ "links": [
+  "phoenix-elixir",
+  "elixir",
+  "presence"
+ ],
+ "url": "https://phoenix-live-view.hexdocs.pm/welcome.html",
+ "pick": "Pick this for many live screens, if you will write Elixir.",
+ "ready": [
+  {
+   "name": "Phoenix LiveView",
+   "by": "Phoenix team",
+   "url": "https://phoenix-live-view.hexdocs.pm",
+   "code": "https://github.com/phoenixframework/phoenix_live_view",
+   "licence": "MIT",
+   "note": "Included in new Phoenix apps."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "fly-io",
+    "render-host",
+    "railway"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "exunit",
+    "playwright"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

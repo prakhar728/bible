@@ -1,0 +1,29 @@
+{
+ "id": "worker-thread",
+ "topic": "many-at-once",
+ "name": "Worker thread",
+ "when": "later",
+ "say": "One heavy job stalls my whole server",
+ "what": "In Node.js, a separate thread that runs JavaScript beside the main one. Good for heavy calculating; not much help with waiting on network or files, which Node already does without blocking.",
+ "tell": "Move CPU-heavy work to Node worker_threads, reusing a pool instead of starting one per request. Pass data as messages, transfer large buffers, and handle worker errors and exits.",
+ "words": "node nodejs worker_threads background cpu intensive offload piscina multi-core",
+ "image": "pictures/worker-thread.svg",
+ "url": "https://nodejs.org/api/worker_threads.html",
+ "ready": [
+  {
+   "name": "Piscina",
+   "by": "Piscina team",
+   "url": "https://piscinajs.github.io/piscina/",
+   "code": "https://github.com/piscinajs/piscina",
+   "licence": "MIT",
+   "note": "Node worker pool. Use 5.3.2 or newer."
+  }
+ ],
+ "links": [
+  "web-worker",
+  "event-loop",
+  "thread-pool"
+ ],
+ "pick": "Pick this for heavy work inside a Node app.",
+ "colour": "#ee8db6"
+}

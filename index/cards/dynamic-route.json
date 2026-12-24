@@ -1,0 +1,18 @@
+{
+ "id": "dynamic-route",
+ "topic": "nextjs-deep",
+ "name": "Dynamic route",
+ "when": "now",
+ "say": "One page file for every product",
+ "what": "A folder named in square brackets, such as [slug], matches any value in that spot of the address. One file then serves every product or post. In current versions params is a promise, so older examples that read it directly break.",
+ "tell": "Next.js: create app/products/[id]/page.tsx and await params before using it. Call notFound() when no item matches. Treat the value as untrusted input. Use [...slug] to catch several levels, and generateStaticParams to build known ones ahead of time.",
+ "words": "slug url parameter params brackets catch all id in address template page",
+ "url": "https://nextjs.org/docs/app/api-reference/file-conventions/dynamic-routes",
+ "image": "pictures/dynamic-route.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "generate-static-params",
+  "app-router",
+  "404-page"
+ ]
+}

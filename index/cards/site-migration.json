@@ -1,0 +1,53 @@
+{
+ "id": "site-migration",
+ "topic": "seo-deep",
+ "name": "Site move",
+ "aka": [
+  "Site migration"
+ ],
+ "when": "later",
+ "say": "Change my address and keep my ranking",
+ "what": "Moving pages to new addresses, such as a new domain or layout. Search results can wobble for weeks while every page is read again.",
+ "tell": "Map each old URL to its new one, redirect with 301, keep redirects at least a year, update internal links and sitemap, and verify both sites in Search Console (use Change of Address for a new domain). Remove test-time noindex and robots.txt blocks. Change one big thing at a time.",
+ "words": "new domain new address rebrand redesign moving website url map https",
+ "image": "pictures/site-migration.svg",
+ "try": {
+  "off": "pictures/site-migration-off.svg",
+  "on": "pictures/site-migration-on.svg",
+  "see": "On, each old page points to its new one. Off, visitors and search find nothing."
+ },
+ "links": [
+  "custom-domain",
+  "redirect-301",
+  "google-search-console"
+ ],
+ "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+ "next": [
+  {
+   "ask": "What keeps the old links working?",
+   "of": [
+    "redirect-map",
+    "redirect-301"
+   ]
+  },
+  {
+   "ask": "How will you watch the move?",
+   "of": [
+    "google-search-console",
+    "bing-webmaster"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "broken-link",
+    "redirect-chain",
+    "noindex",
+    "robots-txt",
+    "soft-404"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

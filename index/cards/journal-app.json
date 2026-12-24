@@ -1,0 +1,57 @@
+{
+ "id": "journal-app",
+ "topic": "everyday-apps",
+ "name": "Journal app",
+ "when": "either",
+ "say": "A private diary I can write in each day",
+ "what": "An app for dated, private entries. People write very personal things, so a lock, a backup and a way to take everything out matter more than features.",
+ "tell": "Build the smallest version first: one entry per day, a list by date, autosave, and an app lock. Keep entries on the device unless the person turns on sync, and say plainly who can read them.",
+ "words": "diary daily writing reflection private entries log memories gratitude",
+ "pick": "Pick this for private writing tied to dates.",
+ "links": [
+  "biometric-unlock",
+  "encrypted-backup",
+  "notes-app"
+ ],
+ "image": "pictures/journal-app.svg",
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "autosave",
+    "calendar-views",
+    "biometric-unlock",
+    "markdown-editor",
+    "scheduled-notification"
+   ]
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "expo",
+    "flutter",
+    "swift-ui-ios",
+    "jetpack-compose"
+   ]
+  },
+  {
+   "ask": "Where is it saved?",
+   "of": [
+    "sqlite",
+    "local-first",
+    "supabase"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "encrypted-backup",
+    "data-export",
+    "app-backup-leak",
+    "empty-state"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

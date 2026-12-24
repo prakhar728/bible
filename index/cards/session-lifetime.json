@@ -1,0 +1,36 @@
+{
+ "id": "session-lifetime",
+ "topic": "login-deep",
+ "name": "Session lifetime",
+ "when": "now",
+ "say": "How long should they stay signed in?",
+ "what": "The limits that end a login: after a quiet spell (idle timeout) and after a total age (absolute timeout). Short is safer and more annoying, so match it to what is at stake.",
+ "tell": "Set both on the server. OWASP gives 2 to 5 minutes idle for high-value apps and 15 to 30 for low-risk ones; many consumer apps stay signed in far longer on purpose. Regulated or workplace apps may have fixed limits. Issue a new session id at sign-in and ask again before risky actions.",
+ "words": "session timeout expiry idle absolute auto logout stay logged in how long",
+ "image": "pictures/session-lifetime.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
+ "links": [
+  "step-up-auth",
+  "session-timeout-mobile",
+  "remember-me"
+ ],
+ "next": [
+  {
+   "ask": "What keeps them signed in?",
+   "of": [
+    "session-cookie",
+    "refresh-token",
+    "remember-me"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "session-hijacking",
+    "session-fixation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

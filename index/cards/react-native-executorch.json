@@ -1,0 +1,47 @@
+{
+ "id": "react-native-executorch",
+ "topic": "on-device-ai",
+ "name": "React Native ExecuTorch",
+ "when": "either",
+ "say": "Run a model inside my React Native app",
+ "what": "A library by Software Mansion with ready hooks for vision, speech, chat and search, running on ExecuTorch. It needs recent systems, and downloading its ready models sends an anonymous event unless you turn that off.",
+ "tell": "Try a ready model before exporting your own. Check the versions it needs (React Native 0.83, iOS 17, Android 8 in December 2026); Expo Go won’t work. Call setTelemetryEnabled(false) and read each model’s licence. llama.rn and onnxruntime-react-native are other routes.",
+ "words": "mobile llm offline software mansion pte",
+ "image": "pictures/react-native-executorch.svg",
+ "url": "https://executorch.swmansion.com/",
+ "links": [
+  "executorch",
+  "react-native",
+  "expo"
+ ],
+ "pick": "Pick this if your app is React Native.",
+ "ready": [
+  {
+   "name": "React Native ExecuTorch",
+   "by": "Software Mansion",
+   "url": "https://executorch.swmansion.com/",
+   "code": "https://github.com/software-mansion/react-native-executorch",
+   "licence": "MIT",
+   "note": "Ready hooks. Turn telemetry off if needed."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How does the model arrive?",
+   "of": [
+    "model-download-ux",
+    "bundled-model"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "phone-memory-limit",
+    "battery-heat",
+    "model-warm-up"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

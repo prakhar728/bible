@@ -1,0 +1,33 @@
+{
+ "id": "strict-typescript",
+ "topic": "javascript-tools",
+ "name": "Strict TypeScript",
+ "when": "now",
+ "say": "Stop it letting empty values slip by",
+ "what": "A single switch that turns on TypeScript’s tighter checks, such as refusing a value that might be empty. Turning it on in an old project can raise a long list of errors.",
+ "tell": "Set \"strict\": true (the default since TypeScript 6, but say it anyway). Consider noUncheckedIndexedAccess too, which strict does not include. Fix errors rather than hiding them with any or !. For an old codebase, turn the flags on one at a time.",
+ "words": "strict undefined-is-not-a noimplicitany strictnullchecks type safety",
+ "url": "https://www.typescriptlang.org/tsconfig/#strict",
+ "image": "pictures/strict-typescript.svg",
+ "try": {
+  "off": "pictures/strict-typescript-off.svg",
+  "on": "pictures/strict-typescript-on.svg",
+  "see": "An empty value heads for your code. Off, it breaks. On, it is stopped first."
+ },
+ "links": [
+  "typescript-config",
+  "type-checking",
+  "zod"
+ ],
+ "next": [
+  {
+   "ask": "What checks data from outside?",
+   "of": [
+    "zod",
+    "valibot"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

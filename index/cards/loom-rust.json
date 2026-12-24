@@ -1,0 +1,29 @@
+{
+ "id": "loom-rust",
+ "topic": "many-at-once",
+ "name": "Loom (Rust testing)",
+ "when": "later",
+ "say": "Try every order my threads could run in",
+ "what": "A Rust testing tool that runs a concurrent test many times, trying the different ways threads can interleave. It only checks code written with its stand-in types, and big tests grow too large.",
+ "tell": "For hand-built locks and atomics in Rust, write small Loom tests that swap in loom’s sync and thread types under cfg(loom). Keep each model tiny: two or three threads and a few operations.",
+ "words": "testing permutations interleavings model checker loom exhaustive schedules",
+ "image": "pictures/loom-rust.svg",
+ "url": "https://github.com/tokio-rs/loom",
+ "ready": [
+  {
+   "name": "Loom",
+   "by": "Tokio team",
+   "url": "https://docs.rs/loom",
+   "code": "https://github.com/tokio-rs/loom",
+   "licence": "MIT",
+   "note": "Rust. Tests thread interleavings."
+  }
+ ],
+ "links": [
+  "thread-sanitizer",
+  "memory-ordering",
+  "lock-free"
+ ],
+ "pick": "Pick this to check hand-made Rust locks or atomics.",
+ "colour": "#ee8db6"
+}

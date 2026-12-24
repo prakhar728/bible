@@ -1,0 +1,66 @@
+{
+ "id": "turn-based-tactics",
+ "topic": "game-kinds",
+ "name": "Tactics game",
+ "aka": [
+  "Turn-based tactics"
+ ],
+ "when": "either",
+ "say": "Move my squad on squares, take turns",
+ "what": "Small battles where each side moves its units in turn and position matters: range, cover, height. Thinking is the fun, but a slow or unreadable enemy turn drags.",
+ "tell": "Make a turn-based tactics game. Keep the first version small, for example: one small grid, three units a side, move and attack. Show reachable squares and expected damage before the player commits. Watch out for: huge maps, no undo for a move, a slow enemy turn and hidden odds that feel unfair.",
+ "words": "strategy grid squad battle tactical rpg srpg turn based",
+ "image": "pictures/turn-based-tactics.svg",
+ "try": {
+  "off": "pictures/turn-based-tactics-off.svg",
+  "on": "pictures/turn-based-tactics-on.svg",
+  "see": "Same move. Lit squares show how far the unit can go."
+ },
+ "pick": "Pick this for careful thinking instead of fast fingers.",
+ "url": "https://en.wikipedia.org/wiki/Turn-based_tactics",
+ "ready": [
+  {
+   "name": "The Battle for Wesnoth",
+   "by": "Wesnoth project",
+   "url": "https://www.wesnoth.org/",
+   "code": "https://github.com/wesnoth/wesnoth",
+   "licence": "GPL-2.0",
+   "note": "Full game on a hex map. GPL, C++."
+  }
+ ],
+ "links": [
+  "hex-grid",
+  "turn-based",
+  "fog-of-war"
+ ],
+ "next": [
+  {
+   "ask": "Which engine?",
+   "of": [
+    "godot",
+    "unity",
+    "gamemaker",
+    "phaser",
+    "monogame"
+   ]
+  },
+  {
+   "ask": "What does it need first?",
+   "of": [
+    "grid-movement",
+    "pathfinding",
+    "damage-formula"
+   ]
+  },
+  {
+   "ask": "How does the enemy think?",
+   "of": [
+    "utility-ai",
+    "behaviour-tree",
+    "goap"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

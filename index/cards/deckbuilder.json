@@ -1,0 +1,61 @@
+{
+ "id": "deckbuilder",
+ "topic": "game-kinds",
+ "name": "Deckbuilder",
+ "aka": [
+  "Deck-building roguelike"
+ ],
+ "when": "either",
+ "say": "Win fights, add a new card to my deck",
+ "what": "You start with a weak deck and add cards as you go, so every run builds a different machine. Often paired with roguelike runs. Balancing combinations takes a lot of play.",
+ "tell": "Make a deckbuilder. Keep cards and enemies as data. Keep the first version small, for example: a ten card starting deck, about twenty reward cards, three enemies and one boss. Show what the enemy will do next. Watch out for: hundreds of cards before the fight is fun, and no way to remove weak cards.",
+ "words": "roguelite battler runs synergy combos rewards",
+ "image": "pictures/deckbuilder.svg",
+ "pick": "Pick this for card combos against the computer.",
+ "url": "https://en.wikipedia.org/wiki/Roguelike_deck-building_game",
+ "ready": [
+  {
+   "name": "Slay the Web",
+   "by": "oskarrough",
+   "url": "https://www.slaytheweb.cards/",
+   "code": "https://github.com/oskarrough/slaytheweb",
+   "licence": "AGPL-3.0",
+   "note": "Playable in JavaScript. AGPL licence."
+  }
+ ],
+ "links": [
+  "deck-building",
+  "card-game-kind",
+  "roguelike"
+ ],
+ "next": [
+  {
+   "ask": "Which engine?",
+   "of": [
+    "godot",
+    "unity",
+    "love2d",
+    "gamemaker",
+    "phaser"
+   ]
+  },
+  {
+   "ask": "What does it need first?",
+   "of": [
+    "card-hand",
+    "status-effect",
+    "telegraphing"
+   ]
+  },
+  {
+   "ask": "How do runs stay fair?",
+   "of": [
+    "seeded-random",
+    "pity-timer",
+    "meta-progression"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

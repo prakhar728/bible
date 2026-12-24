@@ -1,0 +1,24 @@
+{
+ "id": "ufw",
+ "topic": "network-defence",
+ "name": "ufw",
+ "when": "either",
+ "say": "Close every port except the few I need",
+ "what": "Uncomplicated Firewall: Ubuntu’s simple command for allowing or blocking connections to one machine. It is off at first. Enable it carelessly and you can cut off your own login.",
+ "tell": "Allow SSH first (`sudo ufw allow ssh`, or your own port if you moved it), then run `sudo ufw enable` and test a second login before closing the first. Keep incoming denied and open only what you serve. Docker’s published ports go around ufw: publish them on 127.0.0.1 and check from outside.",
+ "words": "uncomplicated ubuntu linux allow deny ports iptables host",
+ "image": "pictures/ufw.svg",
+ "url": "https://ubuntu.com/server/docs/how-to/security/firewalls/",
+ "pick": "Pick this for a simple firewall on one Linux server.",
+ "links": [
+  "firewall",
+  "fail2ban",
+  "port-scan"
+ ],
+ "try": {
+  "off": "pictures/ufw-off.svg",
+  "on": "pictures/ufw-on.svg",
+  "see": "The same knocks. On, only the two doors you allowed let them in."
+ },
+ "colour": "#f5a25d"
+}

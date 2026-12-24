@@ -1,0 +1,29 @@
+{
+ "id": "sqlite-vec",
+ "topic": "on-device-ai",
+ "name": "sqlite-vec",
+ "when": "either",
+ "say": "Keep the vectors in a little local database",
+ "what": "A small add-on to SQLite that stores vectors and finds the nearest ones, so search data sits in one file on the device. It is not yet at version 1, so expect breaking changes.",
+ "tell": "Store vectors in a vec0 table beside your rows, pin the version, and check your platform can load SQLite extensions or build it in. Keep the source text so you can rebuild the index after an upgrade or a new model.",
+ "words": "vector search local embedded nearest neighbour mobile",
+ "image": "pictures/sqlite-vec.svg",
+ "url": "https://github.com/asg017/sqlite-vec",
+ "links": [
+  "sqlite",
+  "on-device-embedding",
+  "local-embeddings"
+ ],
+ "pick": "Pick this if your app already uses SQLite.",
+ "ready": [
+  {
+   "name": "sqlite-vec",
+   "by": "Alex Garcia",
+   "url": "https://github.com/asg017/sqlite-vec",
+   "code": "https://github.com/asg017/sqlite-vec",
+   "licence": "Apache-2.0",
+   "note": "Pre-v1: pin the version."
+  }
+ ],
+ "colour": "#56c7c0"
+}

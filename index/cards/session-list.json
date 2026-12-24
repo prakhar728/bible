@@ -1,0 +1,27 @@
+{
+ "id": "session-list",
+ "topic": "login-deep",
+ "name": "Signed-in devices",
+ "when": "later",
+ "say": "Show me where I’m still logged in",
+ "what": "A settings page listing each live session with its device and last use, and a button to end it. It needs sessions the server can look up and cancel.",
+ "tell": "Store one record per session with device or browser, rough location and last use. Show the current one marked, let people end one or all others, and make ending it take effect at once, including refresh tokens. Never show the session id itself.",
+ "words": "active sessions my devices log out remotely where logged in manage security page",
+ "image": "pictures/session-list.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
+ "links": [
+  "session-revocation",
+  "new-sign-in-alert"
+ ],
+ "next": [
+  {
+   "ask": "What makes ending one work?",
+   "of": [
+    "session-revocation",
+    "session-cookie",
+    "refresh-token-rotation"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

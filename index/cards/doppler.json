@@ -1,0 +1,30 @@
+{
+ "id": "doppler",
+ "topic": "cloud-security",
+ "name": "Doppler",
+ "when": "either",
+ "say": "Someone else can look after our passwords",
+ "what": "A hosted service, free for very small teams then paid, with its own dashboard and command-line tool, that holds each environment's secrets and feeds them to laptops, pipelines and servers. Little to run, but your secrets now depend on another company.",
+ "tell": "Make one project per app with separate configs for development and production. Inject values when the app starts (doppler run) instead of writing .env files. Give machines read-only tokens limited to one config, turn on multi-factor sign-in for people, and know that doppler run keeps an encrypted fallback copy for outages, and test it.",
+ "words": "hosted vault env sync dashboard passwords api keys",
+ "image": "pictures/doppler.svg",
+ "url": "https://docs.doppler.com/docs/start",
+ "links": [
+  "secrets-manager",
+  "infisical",
+  "environment-variables"
+ ],
+ "pick": "Pick this to get going fast with nothing to host.",
+ "next": [
+  {
+   "ask": "How will you catch a leaked key?",
+   "of": [
+    "secret-scanning",
+    "gitleaks",
+    "trufflehog"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

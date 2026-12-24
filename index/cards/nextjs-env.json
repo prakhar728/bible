@@ -1,0 +1,39 @@
+{
+ "id": "nextjs-env",
+ "topic": "nextjs-deep",
+ "name": "Next.js env values",
+ "when": "now",
+ "say": "Where do I put the keys in Next.js?",
+ "what": "Values in .env files are readable on the server. Start a name with NEXT_PUBLIC_ and it is copied into the code every visitor downloads, fixed at build time. A secret with that prefix is public.",
+ "tell": "Next.js: keep secrets in .env.local or the host’s settings, never in Git, and never prefix them NEXT_PUBLIC_. Read them only in server code. Check required values at start-up so a missing one fails loudly. A changed NEXT_PUBLIC_ value needs a new build. If a secret leaked, replace it.",
+ "words": "next_public env.local secrets visible in browser dotenv undefined settings",
+ "url": "https://nextjs.org/docs/app/guides/environment-variables",
+ "image": "pictures/nextjs-env.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "environment-variables",
+  "server-only",
+  "exposed-secrets"
+ ],
+ "ready": [
+  {
+   "name": "T3 Env",
+   "by": "T3 OSS",
+   "url": "https://env.t3.gg",
+   "code": "https://github.com/t3-oss/t3-env",
+   "licence": "MIT",
+   "note": "Checks env values are present and typed"
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you stop a leak?",
+   "of": [
+    "server-only",
+    "secret-scanning",
+    "secrets-manager"
+   ],
+   "maybe": true
+  }
+ ]
+}

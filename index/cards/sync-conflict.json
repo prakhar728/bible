@@ -1,0 +1,28 @@
+{
+ "id": "sync-conflict",
+ "topic": "offline-apps",
+ "name": "Sync conflict",
+ "when": "later",
+ "say": "Two phones edited it while offline",
+ "what": "Two devices changed the same thing before hearing from each other, so both versions can't simply be kept. If nothing checks, one change can vanish without anyone noticing.",
+ "tell": "Give every record a version and have the server reject or merge a write based on an old one. Decide the rule per kind of data, keep the losing copy somewhere, and test with two devices offline at once. Don't trust device clocks to say which is newer.",
+ "words": "clash two copies overwrite lost edit diverged duplicate concurrent changes offline",
+ "image": "pictures/sync-conflict.svg",
+ "url": "https://docs.couchdb.org/en/stable/replication/conflicts.html",
+ "links": [
+  "conflict-resolution",
+  "offline-queue",
+  "sync-engine"
+ ],
+ "next": [
+  {
+   "ask": "How do you settle it?",
+   "of": [
+    "last-write-wins",
+    "conflict-ui",
+    "crdt"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

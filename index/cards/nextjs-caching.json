@@ -1,0 +1,27 @@
+{
+ "id": "nextjs-caching",
+ "topic": "nextjs-deep",
+ "name": "Next.js caching",
+ "when": "now",
+ "say": "Why is my page showing old stuff?",
+ "what": "Next.js can keep results and finished pages to answer faster, so a change may not show at once. The rules changed a lot between versions: in current ones you mostly say what to keep, with use cache. Old advice often misleads.",
+ "tell": "Next.js: check the version and whether cacheComponents is on. On: cache with \"use cache\" and cacheLife; keep fresh parts inside Suspense. Off: a page may be built once and reused, so set revalidate or dynamic = \"force-dynamic\" on it (14 and older also cached fetch). After a save, revalidate. Test with next build.",
+ "words": "stale data not updating old content force-dynamic refresh problem not changing",
+ "url": "https://nextjs.org/docs/app/getting-started/caching",
+ "image": "pictures/nextjs-caching.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "use-cache",
+  "incremental-static",
+  "cache-invalidation"
+ ],
+ "next": [
+  {
+   "ask": "How will you get fresh data?",
+   "of": [
+    "revalidate",
+    "streaming-ssr"
+   ]
+  }
+ ]
+}

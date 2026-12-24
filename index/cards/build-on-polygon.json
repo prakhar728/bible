@@ -1,0 +1,54 @@
+{
+ "id": "build-on-polygon",
+ "topic": "evm-chains",
+ "name": "Build on Polygon",
+ "when": "either",
+ "say": "Build cheap payments my users can afford",
+ "what": "Deploying to Polygon PoS, now also called Polygon Chain. Your Ethereum code and tools carry over, and fees are paid in POL. It has its own validators, so it isn't protected the way an Ethereum rollup is.",
+ "tell": "Test on Amoy (chain 80002), deploy to Polygon (137). Explorer: polygonscan.com. Test POL: faucet.polygon.technology. Keep POL for fees or sponsor them for users. Don't tell users it has Ethereum-level security.",
+ "words": "deploy pos amoy pol matic polygonscan cheap micropayments",
+ "image": "pictures/build-on-polygon.svg",
+ "url": "https://docs.polygon.technology/pos/reference/rpc-endpoints/",
+ "pick": "Pick this for frequent small payments.",
+ "links": [
+  "polygon",
+  "stablecoin-payment",
+  "sidechain"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you build and test it?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "remix"
+   ]
+  },
+  {
+   "ask": "How will your app talk to it?",
+   "of": [
+    "viem",
+    "wagmi",
+    "ethers",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "How will people connect a wallet?",
+   "of": [
+    "eip-6963",
+    "walletconnect",
+    "embedded-wallet"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

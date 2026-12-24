@@ -1,0 +1,29 @@
+{
+ "id": "rolldown",
+ "topic": "javascript-tools",
+ "name": "Rolldown",
+ "when": "either",
+ "say": "What is the new engine inside Vite?",
+ "what": "A bundler written in Rust that accepts Rollup-style plugins. Vite 8 uses it to build apps, so most people get it through Vite and never configure it. Not every Rollup plugin behaves identically.",
+ "tell": "For an app, use Vite 8 rather than calling Rolldown yourself. Call it directly only when you need a bare bundler with Rollup-style config. For a library, use tsdown, which is built on it. When moving from Rollup, test each plugin and compare the output.",
+ "words": "rust-based vite-8 engine voidzero native build speed",
+ "url": "https://rolldown.rs/guide/getting-started",
+ "image": "pictures/rolldown.svg",
+ "links": [
+  "vite",
+  "rollup",
+  "tsdown"
+ ],
+ "pick": "Pick this for Rollup-style plugins at native speed.",
+ "ready": [
+  {
+   "name": "Rolldown",
+   "by": "VoidZero",
+   "url": "https://rolldown.rs",
+   "code": "https://github.com/rolldown/rolldown",
+   "licence": "MIT",
+   "note": "Rust bundler; powers Vite 8."
+  }
+ ],
+ "colour": "#f5a25d"
+}

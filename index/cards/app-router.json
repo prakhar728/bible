@@ -1,0 +1,64 @@
+{
+ "id": "app-router",
+ "topic": "nextjs-deep",
+ "name": "App Router",
+ "when": "now",
+ "say": "Folders become my pages, the new way",
+ "what": "The current way to build a Next.js site: folders in app/ are addresses, and files named page and layout fill them. Parts run on the server unless marked. Much older advice online is written for the other router.",
+ "tell": "Next.js: use the app/ folder for new work. Put each screen in page.tsx inside a folder named after its address, and shared parts in layout.tsx. Keep components as Server Components and add \"use client\" only where something must react in the browser. Read the docs for the installed version before copying older examples.",
+ "words": "app directory file based pages new way nextjs folders page.tsx",
+ "url": "https://nextjs.org/docs/app/getting-started/layouts-and-pages",
+ "image": "pictures/app-router.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "pages-router",
+  "nextjs-auth",
+  "nextjs-security"
+ ],
+ "pick": "The default for anything new.",
+ "next": [
+  {
+   "ask": "How will it save changes?",
+   "of": [
+    "server-actions",
+    "route-handler"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "vercel",
+    "self-host-nextjs",
+    "netlify",
+    "opennext",
+    "vinext",
+    "static-export"
+   ]
+  },
+  {
+   "ask": "Which file does what?",
+   "of": [
+    "nextjs-layout",
+    "loading-ui",
+    "error-boundary-file",
+    "dynamic-route",
+    "route-group",
+    "parallel-route",
+    "intercepting-route"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which built-in helps?",
+   "of": [
+    "next-image",
+    "next-font",
+    "link-prefetch",
+    "metadata-api",
+    "next-after",
+    "turbopack"
+   ],
+   "maybe": true
+  }
+ ]
+}

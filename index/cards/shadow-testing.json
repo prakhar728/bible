@@ -3,10 +3,10 @@
  "topic": "ai-evals-ops",
  "name": "Shadow test",
  "when": "later",
- "say": "Try the new model without anyone seeing it",
+ "say": "Try the new version without anyone seeing it",
  "what": "A copy of real requests also goes to the new version; users only get the old answer. You compare the two safely. You pay for both, and it cannot show how people react to the new one.",
- "tell": "Copy a sample of live requests to the candidate, run it in the background and never return its reply. Switch off anything with side effects such as emails, payments or writes. Compare quality, errors, speed and cost, then move to a canary.",
- "words": "dark launch mirror traffic silent trial parallel run shadow mode duplicate traffic",
+ "tell": "Copy a sample of live requests to the new model or code path, run it in the background and never return its reply. Switch off anything with side effects such as emails, payments or writes. Compare quality, errors, speed and cost, then move to a canary.",
+ "words": "new code path mirror traffic silent trial parallel run shadow mode duplicate traffic",
  "image": "pictures/shadow-testing.svg",
  "links": [
   "canary-release",
@@ -15,6 +15,7 @@
  ],
  "url": "https://docs.aws.amazon.com/sagemaker/latest/dg/shadow-tests.html",
  "aka": [
+  "Dark launch",
   "Shadow mode",
   "Traffic mirroring"
  ],

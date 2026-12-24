@@ -1,0 +1,47 @@
+{
+ "id": "virtual-shares",
+ "topic": "contract-patterns",
+ "name": "Virtual shares",
+ "when": "now",
+ "say": "Stop the first depositor robbing my vault",
+ "what": "The vault does its share maths as if a few extra shares and assets already exist. That makes it unprofitable to inflate the share price of an empty vault and swallow the next deposit.",
+ "tell": "In a share vault, add virtual shares and assets to the conversion, give shares more decimals than the asset, and round in the vault’s favour. Solidity: build on OpenZeppelin ERC4626 and raise _decimalsOffset() if needed. Test an empty vault with a large direct donation before the first real deposit.",
+ "words": "donation erc4626 decimals offset dead shares empty vault rounding first depositor",
+ "image": "pictures/virtual-shares.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/erc4626",
+ "try": {
+  "off": "pictures/virtual-shares-off.svg",
+  "on": "pictures/virtual-shares-on.svg",
+  "see": "A big gift pumps the share price, then someone deposits. On, they still get shares."
+ },
+ "aka": [
+  "Virtual offset"
+ ],
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/erc4626",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "ERC4626 with a virtual offset built in."
+  }
+ ],
+ "links": [
+  "first-depositor-attack",
+  "erc-4626",
+  "rounding-direction"
+ ],
+ "next": [
+  {
+   "ask": "What else should the vault guard?",
+   "of": [
+    "safe-token-transfer",
+    "balance-delta-check",
+    "internal-accounting"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

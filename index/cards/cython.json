@@ -1,0 +1,29 @@
+{
+ "id": "cython",
+ "topic": "python-tools",
+ "name": "Cython",
+ "when": "later",
+ "say": "Compile the slow bits of my Python",
+ "what": "Compiles Python, plus optional C types, into an extension module, and can call C libraries. It needs a build step and a compiler, and untyped code gains much less.",
+ "tell": "Move only the hot functions into a compiled module, add C types to the loop variables and use the annotate report (cython -a) to find lines still doing Python work. Pure Python syntax keeps the file a normal .py. Build wheels for each platform you ship to.",
+ "words": "compile c types pyx faster wrap c library cythonize",
+ "image": "pictures/cython.svg",
+ "links": [
+  "numba",
+  "pyo3",
+  "python-wheel"
+ ],
+ "pick": "Pick this to speed up code or wrap a C library.",
+ "url": "https://cython.readthedocs.io/en/stable/src/tutorial/pure.html",
+ "ready": [
+  {
+   "name": "Cython",
+   "by": "Cython team",
+   "url": "https://cython.org",
+   "code": "https://github.com/cython/cython",
+   "licence": "Apache-2.0",
+   "note": "Python-like syntax compiled to C."
+  }
+ ],
+ "colour": "#74a9f7"
+}

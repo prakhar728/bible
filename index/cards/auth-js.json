@@ -1,0 +1,38 @@
+{
+ "id": "auth-js",
+ "topic": "login-deep",
+ "name": "Auth.js",
+ "when": "either",
+ "say": "Add “Sign in with GitHub” to my Next.js app",
+ "what": "A widely used open-source login library, once called NextAuth.js, for Next.js, SvelteKit, Express and more. The Better Auth team now maintains it and recommends Better Auth for most new projects.",
+ "tell": "Existing app: update now, as 2026 releases fixed critical holes (next-auth 4.24.15 or 5.0.0-beta.32, or later); follow the official guide if you move. New app: look at Better Auth first. Its passkey provider is experimental, not for production.",
+ "words": "nextauth next-auth nextjs oauth library session github google signin authjs",
+ "image": "pictures/auth-js.svg",
+ "url": "https://authjs.dev/",
+ "links": [
+  "better-auth",
+  "auth-library",
+  "social-login"
+ ],
+ "pick": "Pick this to keep an app that already uses it.",
+ "ready": [
+  {
+   "name": "Auth.js",
+   "by": "Better Auth team",
+   "url": "https://authjs.dev",
+   "code": "https://github.com/nextauthjs/next-auth",
+   "licence": "ISC",
+   "note": "Update to the 2026 fixes. New? Better Auth."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How should people sign in?",
+   "of": [
+    "social-login",
+    "magic-link"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

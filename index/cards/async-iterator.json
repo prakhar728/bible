@@ -1,0 +1,19 @@
+{
+ "id": "async-iterator",
+ "topic": "many-at-once",
+ "name": "Async iterator",
+ "when": "either",
+ "say": "Handle items one by one as they arrive",
+ "what": "A list whose next item you have to wait for, such as pages from an API or lines of a live reply. You loop over it and pause at each one, so you needn’t hold everything first.",
+ "tell": "For paged or streamed data, expose an async iterator and consume it with for await (Python: async for). Handle errors inside the loop and make sure leaving early closes the source.",
+ "words": "for await async stream chunks paginate as they come pages one by",
+ "image": "pictures/async-iterator.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for-await...of",
+ "links": [
+  "generator",
+  "streaming",
+  "cursor-pagination"
+ ],
+ "pick": "Pick this when results come in pieces over time.",
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "flow-logs",
+ "topic": "network-defence",
+ "name": "Flow logs",
+ "when": "either",
+ "say": "Who talked to my server, and how much?",
+ "what": "A record of network connections: from where, to where, which port and how many bytes, like a phone bill. It does not show what was said.",
+ "tell": "Turn on flow logs for your cloud network or router, send them to storage the servers cannot delete, and set a keep time. Alert on large outgoing transfers and on new destinations from quiet machines.",
+ "words": "netflow connection records traffic bytes ipfix who connected",
+ "image": "pictures/flow-logs.svg",
+ "url": "https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html",
+ "pick": "Pick this for a cheap record of connections in the cloud.",
+ "links": [
+  "egress-filtering",
+  "zeek",
+  "log-retention"
+ ],
+ "colour": "#f5a25d"
+}

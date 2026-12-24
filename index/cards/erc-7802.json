@@ -1,0 +1,29 @@
+{
+ "id": "erc-7802",
+ "topic": "cross-chain",
+ "name": "ERC-7802",
+ "when": "either",
+ "say": "One standard way for bridges to mint it",
+ "what": "A small draft interface: two functions, crosschain mint and crosschain burn, that only bridges you authorise may call. It says nothing about how messages are checked, which is where the risk sits.",
+ "tell": "Implement crosschainMint and crosschainBurn, restrict both to named bridge contracts, emit the standard events and report support through ERC-165. Still a draft, so read the current text. OpenZeppelin: BridgeERC7802 connects such a token.",
+ "words": "crosschain mint burn token standard SuperchainERC20 permissions",
+ "image": "pictures/erc-7802.svg",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/api/crosschain",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity bridge parts for ERC-7802 tokens."
+  }
+ ],
+ "links": [
+  "burn-and-mint",
+  "openzeppelin-contracts",
+  "xerc20"
+ ],
+ "pick": "Pick to stay neutral between bridges on EVM chains.",
+ "url": "https://eips.ethereum.org/EIPS/eip-7802",
+ "colour": "#74a9f7"
+}

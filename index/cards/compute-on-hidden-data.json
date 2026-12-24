@@ -1,0 +1,63 @@
+{
+ "id": "compute-on-hidden-data",
+ "topic": "fhe-mpc-kits",
+ "name": "Computing on hidden data",
+ "when": "later",
+ "say": "Use the data without ever seeing it",
+ "what": "A family of tools that get an answer from data while someone is kept from reading it: maths on locked values, several parties sharing the work, added noise, or sealed hardware. Each hides different things from different people.",
+ "tell": "First write down who must not see which data, and who may see the answer. Then pick the lightest tool that does that. Compare a trusted execution environment early: it is usually far faster, but you must trust the chip maker. Cryptography does not stop the answer itself leaking things.",
+ "words": "secret computation privacy preserving encrypted data blind collaborate without sharing",
+ "image": "pictures/compute-on-hidden-data.svg",
+ "try": {
+  "off": "pictures/compute-on-hidden-data-off.svg",
+  "on": "pictures/compute-on-hidden-data-on.svg",
+  "see": "Off, the server reads every salary. On, it gets locked boxes and still returns a total."
+ },
+ "links": [
+  "privacy-enhancing-tech",
+  "threat-model",
+  "fhe-speed"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Privacy-enhancing_technologies",
+ "next": [
+  {
+   "ask": "Which kind of hiding do you need?",
+   "of": [
+    "tee",
+    "homomorphic-encryption",
+    "multi-party-computation",
+    "differential-privacy",
+    "private-set-intersection",
+    "private-information-retrieval"
+   ]
+  },
+  {
+   "ask": "Is the job running an AI model?",
+   "of": [
+    "tee-inference",
+    "fhe-inference",
+    "mpc-inference"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "fhe-speed",
+    "mpc-threat-model",
+    "differencing-attack",
+    "threat-model-tee"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which kit?",
+   "of": [
+    "arcium",
+    "nillion"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

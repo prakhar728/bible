@@ -1,0 +1,65 @@
+{
+ "id": "focus-app",
+ "topic": "everyday-apps",
+ "name": "Focus app",
+ "when": "either",
+ "say": "Help me stop picking up my phone",
+ "what": "An app that times a stretch of work, often with a break after. A simple app cannot really block others: phone systems limit that.",
+ "tell": "Build the smallest version first: choose a length, start, alert at the end, and count sessions. Keep the end time so it survives the app closing. Do not claim to block apps unless you use the system’s own screen-time features.",
+ "words": "pomodoro concentrate deep work distraction study timer productivity",
+ "pick": "Pick this for work sessions rather than cooking or laps.",
+ "links": [
+  "timer-app",
+  "scheduled-notification",
+  "streak"
+ ],
+ "image": "pictures/focus-app.svg",
+ "ready": [
+  {
+   "name": "Pomotroid",
+   "by": "Splode",
+   "url": "https://pomotroid.app",
+   "code": "https://github.com/Splode/pomotroid",
+   "licence": "MIT",
+   "note": "Desktop focus-interval timer."
+  }
+ ],
+ "url": "https://en.wikipedia.org/wiki/Pomodoro_Technique",
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "scheduled-notification",
+    "progress-ring",
+    "streak",
+    "sound-effects"
+   ]
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "expo",
+    "flutter",
+    "swift-ui-ios",
+    "jetpack-compose"
+   ]
+  },
+  {
+   "ask": "Where is it saved?",
+   "of": [
+    "sqlite",
+    "local-first"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "android-notification-channel",
+    "wake-lock",
+    "data-export"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

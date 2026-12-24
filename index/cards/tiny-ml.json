@@ -1,0 +1,36 @@
+{
+ "id": "tiny-ml",
+ "topic": "on-device-ai",
+ "name": "TinyML",
+ "when": "either",
+ "say": "Teach a tiny chip to notice something",
+ "what": "Very small models on microcontrollers, with only kilobytes of memory and often a battery. Good for spotting a sound, a shake or a gesture, far too small for chat.",
+ "tell": "Use a 32-bit board (the old 8-bit Arduino Uno is too small). Start with one narrow signal, record data from the actual sensor and board, keep the model int8, and check it fits both flash and RAM. Send only the result over the network, and test false alarms in the real setting.",
+ "words": "microcontroller machine learning embedded sensor edge ai kilobytes",
+ "image": "pictures/tiny-ml.svg",
+ "url": "https://developers.google.com/edge/litert/microcontrollers/overview",
+ "links": [
+  "wake-word",
+  "edge-ai-camera",
+  "ota-update"
+ ],
+ "pick": "Pick this if it must run on a tiny battery-powered chip.",
+ "next": [
+  {
+   "ask": "What builds and runs it?",
+   "of": [
+    "edge-impulse",
+    "litert-micro"
+   ]
+  },
+  {
+   "ask": "Which board?",
+   "of": [
+    "esp32",
+    "nrf52",
+    "arduino"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

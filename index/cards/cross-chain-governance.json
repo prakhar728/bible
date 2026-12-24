@@ -1,0 +1,29 @@
+{
+ "id": "cross-chain-governance",
+ "topic": "cross-chain",
+ "name": "Cross-chain governance",
+ "when": "later",
+ "say": "Vote once, change contracts on other chains",
+ "what": "Token holders decide on one chain and a message carries the order to the others. A forged or replayed message would have the same power as a passed vote.",
+ "tell": "On each remote chain, accept orders only from one gateway, one source chain and one controller, run each once, and delay them behind a timelock with a way to cancel. OpenZeppelin: GovernorCrosschain with CrosschainRemoteExecutor.",
+ "words": "remote execution multichain governor proposal message executor voting",
+ "image": "pictures/cross-chain-governance.svg",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/api/crosschain",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity; ERC-7786 governor and executor."
+  }
+ ],
+ "links": [
+  "onchain-governor",
+  "timelock",
+  "message-replay-bridge"
+ ],
+ "url": "https://docs.openzeppelin.com/contracts/5.x/api/crosschain",
+ "pick": "Pick when one vote must change contracts on other chains.",
+ "colour": "#74a9f7"
+}

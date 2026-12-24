@@ -1,0 +1,23 @@
+{
+ "id": "error-boundary-file",
+ "topic": "nextjs-deep",
+ "name": "Error file",
+ "when": "now",
+ "say": "If it breaks, offer a Try again button",
+ "what": "An error file catches crashes in its folder and shows your message while the rest of the app keeps working. It doesn’t catch the layout beside it, and it misses errors in click handlers. Server error details are hidden in production.",
+ "tell": "Next.js: add error.tsx as a Client Component with a short message and a button that calls retry() (stable since 16.3; older versions use reset()). Add global-error.tsx for the root layout. Log error.digest to find the matching server log. Expected problems, such as a wrong password, should be returned as values.",
+ "words": "error.js error.tsx crash white screen try again broken page global-error catch",
+ "url": "https://nextjs.org/docs/app/api-reference/file-conventions/error",
+ "image": "pictures/error-boundary-file.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "error-boundary",
+  "loading-ui",
+  "error-tracking"
+ ],
+ "try": {
+  "off": "pictures/error-boundary-file-off.svg",
+  "on": "pictures/error-boundary-file-on.svg",
+  "see": "One part fails. On, only that part is replaced."
+ }
+}

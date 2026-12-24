@@ -1,0 +1,36 @@
+{
+ "id": "publint",
+ "topic": "javascript-tools",
+ "name": "publint",
+ "when": "later",
+ "say": "Check my package before anyone uses it",
+ "what": "A checker that reads a package the way installers and bundlers will, and points out broken entry points and mistakes in package.json. It does not test what your code does.",
+ "tell": "Build, then run npx publint before every release and in CI. For TypeScript packages, also run Are The Types Wrong, which checks that types resolve the same way the code does. Then install the packed file into a small test project.",
+ "words": "lint package check exports broken types are the types wrong attw before publishing",
+ "url": "https://publint.dev/docs/",
+ "image": "pictures/publint.svg",
+ "links": [
+  "npm-publish",
+  "package-exports",
+  "tsdown"
+ ],
+ "ready": [
+  {
+   "name": "publint",
+   "by": "publint team",
+   "url": "https://publint.dev",
+   "code": "https://github.com/publint/publint",
+   "licence": "MIT",
+   "note": "Online or on the command line."
+  },
+  {
+   "name": "Are The Types Wrong?",
+   "by": "Andrew Branch",
+   "url": "https://arethetypeswrong.github.io",
+   "code": "https://github.com/arethetypeswrong/arethetypeswrong.github.io",
+   "licence": "MIT",
+   "note": "Checks that a package’s types resolve."
+  }
+ ],
+ "colour": "#f5a25d"
+}

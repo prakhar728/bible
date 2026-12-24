@@ -1,0 +1,23 @@
+{
+ "id": "dom-morphing",
+ "topic": "vue-svelte-more",
+ "name": "DOM morphing",
+ "when": "later",
+ "say": "Refresh the page but don’t lose my place",
+ "what": "Compares the new HTML with what is on screen and changes only what differs, so scroll, focus and half-typed text can survive an update. Elements need steady ids, or it may match the wrong ones.",
+ "tell": "Morph instead of replacing the whole block, give repeated elements stable ids, and mark parts that must not be touched. Turbo: set turbo-refresh-method to morph. htmx 4: use innerMorph or outerMorph swaps.",
+ "words": "idiomorph morph swap keep scroll focus patch html turbo 8 diff",
+ "image": "pictures/dom-morphing.svg",
+ "links": [
+  "hotwire",
+  "htmx-oob",
+  "list-key"
+ ],
+ "url": "https://turbo.hotwired.dev/handbook/page_refreshes",
+ "try": {
+  "off": "pictures/dom-morphing-off.svg",
+  "on": "pictures/dom-morphing-on.svg",
+  "see": "You're typing when new data arrives. On, your words and cursor stay."
+ },
+ "colour": "#78cc8f"
+}

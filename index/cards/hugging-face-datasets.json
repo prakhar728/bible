@@ -1,0 +1,29 @@
+{
+ "id": "hugging-face-datasets",
+ "topic": "data-labelling",
+ "name": "Hugging Face Datasets",
+ "when": "either",
+ "say": "Load a public dataset in one line",
+ "what": "A library that downloads datasets from the Hugging Face Hub, or reads your own files, and gets them ready for training. Anyone can upload there, so quality and licences vary from set to set.",
+ "tell": "Load data with the datasets library (load_dataset), version 5.0.1 or newer. Pin the revision to a commit so it can't change under you, read the dataset card and licence first, and use streaming=True for sets too big for your disk. Some sets are gated: accept their terms and sign in.",
+ "words": "hf hub load_dataset library download ready made corpus ml",
+ "image": "pictures/hugging-face-datasets.svg",
+ "url": "https://huggingface.co/docs/datasets/index",
+ "ready": [
+  {
+   "name": "Datasets",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/docs/datasets/index",
+   "code": "https://github.com/huggingface/datasets",
+   "licence": "Apache-2.0",
+   "note": "Python. Library only: each set has own terms."
+  }
+ ],
+ "pick": "Pick this if you train in Python and want data loaded in code.",
+ "links": [
+  "dataset-streaming",
+  "dataset-card",
+  "hugging-face"
+ ],
+ "colour": "#78cc8f"
+}

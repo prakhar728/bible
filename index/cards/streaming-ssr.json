@@ -1,0 +1,27 @@
+{
+ "id": "streaming-ssr",
+ "topic": "nextjs-deep",
+ "name": "Streaming a page",
+ "when": "later",
+ "say": "Don’t wait for the slow part to show it all",
+ "what": "The server sends the page in pieces: what’s ready first, with placeholders, then each slow part as it finishes. Once sending starts, the status code can’t change, and a proxy that buffers will undo the effect.",
+ "tell": "Next.js: wrap each slow section in its own <Suspense> with a same-sized fallback, and start independent fetches together. Decide 404s and redirects before the first boundary. Behind nginx, turn buffering off (X-Accel-Buffering: no).",
+ "words": "streaming ssr progressive rendering chunks slow query blocks whole html",
+ "url": "https://nextjs.org/docs/app/guides/streaming",
+ "image": "pictures/streaming-ssr.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "loading-ui",
+  "suspense",
+  "partial-prerendering"
+ ],
+ "aka": [
+  "Streaming SSR"
+ ],
+ "try": {
+  "off": "pictures/streaming-ssr-off.svg",
+  "on": "pictures/streaming-ssr-on.svg",
+  "see": "Off, a blank wait. On, each part lands as soon as it’s ready."
+ },
+ "pick": "Pick this if data must be fresh on every visit."
+}

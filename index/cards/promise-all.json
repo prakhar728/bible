@@ -1,0 +1,35 @@
+{
+ "id": "promise-all",
+ "topic": "many-at-once",
+ "name": "Promise.all",
+ "when": "now",
+ "say": "Start them all, then wait for every one",
+ "what": "Starts several waits together and carries on when all have finished, so you wait about as long as the slowest. If one fails it reports at once, while the others keep running.",
+ "tell": "For independent calls, start them all and await together (JavaScript: Promise.all; Python: gather, or TaskGroup, which cancels the rest when one fails). Use allSettled (Python: return_exceptions=True) when you want every result, failures included. Limit how many run at once for long lists.",
+ "words": "gather downloads all wait for everything parallel allsettled whenall fan in",
+ "image": "pictures/promise-all.svg",
+ "try": {
+  "off": "pictures/promise-all-off.svg",
+  "on": "pictures/promise-all-on.svg",
+  "see": "Three parcels fetched one at a time, then all three at once."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all",
+ "links": [
+  "counting-semaphore",
+  "structured-concurrency",
+  "fan-out"
+ ],
+ "pick": "Pick this when the calls don’t depend on each other.",
+ "next": [
+  {
+   "ask": "How will you cap how many run?",
+   "of": [
+    "counting-semaphore",
+    "thread-pool",
+    "job-queue"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

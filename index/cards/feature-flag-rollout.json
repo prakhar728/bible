@@ -1,0 +1,45 @@
+{
+ "id": "feature-flag-rollout",
+ "topic": "product-analytics",
+ "name": "Percentage rollout",
+ "aka": [
+  "Gradual rollout",
+  "Slow rollout"
+ ],
+ "when": "later",
+ "say": "Turn it on for a few people first, then more",
+ "what": "A feature switch set to a share of users, such as 5%, then raised as things look fine. The same person should stay in the same group. It limits the damage from a bad change but can’t undo data already written.",
+ "tell": "Put the feature behind a flag and bucket by a stable user or company ID so people don’t flip back and forth. Raise it in steps (for example 5%, then 25%, then 100%), watch errors and key metrics between steps, keep a quick off switch, then delete the flag.",
+ "words": "gradual release slow rollout progressive delivery ramp up percentage staged",
+ "image": "pictures/feature-flag-rollout.svg",
+ "try": {
+  "off": "pictures/feature-flag-rollout-off.svg",
+  "on": "pictures/feature-flag-rollout-on.svg",
+  "see": "The bar is who gets the new thing. Off, everyone at once. On, it grows in steps."
+ },
+ "url": "https://docs.growthbook.io/features/rules",
+ "links": [
+  "feature-flag",
+  "canary-release",
+  "kill-switch"
+ ],
+ "next": [
+  {
+   "ask": "Which tool switches it?",
+   "of": [
+    "growthbook",
+    "posthog",
+    "statsig"
+   ]
+  },
+  {
+   "ask": "What do you watch as it grows?",
+   "of": [
+    "guardrail-metric",
+    "error-tracking"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

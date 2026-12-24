@@ -1,0 +1,35 @@
+{
+ "id": "nuxt-server-routes",
+ "topic": "vue-svelte-more",
+ "name": "Nuxt server routes",
+ "when": "either",
+ "say": "Add a little back end to my Vue app",
+ "what": "Files in Nuxt's server folder become API addresses that run on the server, so keys and database calls stay out of the browser. They are open to anyone unless you check who is asking.",
+ "tell": "Put endpoints in server/api, read secrets only there, validate every input and check sign-in and ownership in each handler. Call them from pages with useFetch.",
+ "words": "server api endpoint backend nitro folder hide secrets",
+ "image": "pictures/nuxt-server-routes.svg",
+ "links": [
+  "nuxt",
+  "rest-api",
+  "environment-variables"
+ ],
+ "url": "https://nuxt.com/docs/4.x/directory-structure/server",
+ "next": [
+  {
+   "ask": "How will you check what people send?",
+   "of": [
+    "zod",
+    "valibot"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "idor",
+    "broken-access-control"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

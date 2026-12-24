@@ -1,0 +1,54 @@
+{
+ "id": "build-on-avalanche",
+ "topic": "evm-chains",
+ "name": "Build on Avalanche",
+ "when": "either",
+ "say": "Deploy on Avalanche's contract chain",
+ "what": "The C-Chain is Avalanche's Ethereum-style chain, with AVAX for fees. Two catches: it runs the older Cancun instruction set, so your compiler must be set to match, and you pay for at least half the gas limit you set.",
+ "tell": "Set the compiler's EVM version to cancun unless Avalanche's docs now say otherwise. Set gas limits from an estimate, not a big fixed number. Test on Fuji (chain 43113), deploy to the C-Chain (43114). Test AVAX: the faucet in Avalanche's Builder Console. Explorer: explorer.avax.network.",
+ "words": "deploy c-chain fuji avax cancun push0 subnet",
+ "image": "pictures/build-on-avalanche.svg",
+ "url": "https://build.avax.network/docs/avalanche-l1s/add-utility/deploy-smart-contract",
+ "pick": "Pick this if you may later launch your own Avalanche L1.",
+ "links": [
+  "avalanche",
+  "avalanche-l1",
+  "evm-version-target"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you build and test it?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "remix"
+   ]
+  },
+  {
+   "ask": "How will your app talk to it?",
+   "of": [
+    "viem",
+    "wagmi",
+    "ethers",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "How will people connect a wallet?",
+   "of": [
+    "eip-6963",
+    "walletconnect",
+    "embedded-wallet"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

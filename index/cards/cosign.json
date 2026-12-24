@@ -1,0 +1,39 @@
+{
+ "id": "cosign",
+ "topic": "cloud-security",
+ "name": "cosign",
+ "when": "either",
+ "say": "Sign my container from the pipeline",
+ "what": "Sigstore's command-line tool for signing and checking container images and files. It can sign with a short-lived identity instead of a key you guard, and records that in a public log, including the email or workflow name.",
+ "tell": "In CI run cosign sign on the image digest with the pipeline's identity token. When verifying, require both the certificate identity and the issuer you expect, never accept any signer. For private names, know the public log is permanent; use your own key or a private setup instead.",
+ "words": "keyless signature verify container oci cli",
+ "image": "pictures/cosign.svg",
+ "url": "https://docs.sigstore.dev/cosign/signing/overview/",
+ "ready": [
+  {
+   "name": "cosign",
+   "by": "Sigstore",
+   "url": "https://docs.sigstore.dev/cosign/signing/overview/",
+   "code": "https://github.com/sigstore/cosign",
+   "licence": "Apache-2.0",
+   "note": "Signs images and files."
+  }
+ ],
+ "links": [
+  "sigstore",
+  "image-signing",
+  "slsa"
+ ],
+ "pick": "Pick this for keyless signing from CI. The usual start.",
+ "next": [
+  {
+   "ask": "What else will you attach?",
+   "of": [
+    "sbom",
+    "provenance-attestation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

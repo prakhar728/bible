@@ -1,0 +1,38 @@
+{
+ "id": "blazor",
+ "topic": "vue-svelte-more",
+ "name": "Blazor",
+ "when": "either",
+ "say": "Build web screens in C#, not JavaScript",
+ "what": "Microsoft's web framework where screens are written in C#. They can run on the server over a live connection, or in the browser with WebAssembly. The first needs a steady connection; the second is a bigger first download.",
+ "tell": "Use a Blazor Web App and choose a render mode per page: plain server rendering for reading, Interactive Server for internal tools, WebAssembly to run in the browser. For offline use, build a standalone WebAssembly app as a PWA. Never keep secrets in browser code.",
+ "words": "dotnet .net razor microsoft server c-sharp signalr-based",
+ "image": "pictures/blazor.svg",
+ "links": [
+  "csharp",
+  "aspnet-core",
+  "webassembly"
+ ],
+ "url": "https://learn.microsoft.com/en-us/aspnet/core/blazor/?view=aspnetcore-11.0",
+ "pick": "Pick this if your team already writes C#.",
+ "ready": [
+  {
+   "name": "MudBlazor",
+   "by": "MudBlazor team",
+   "url": "https://mudblazor.com",
+   "code": "https://github.com/MudBlazor/MudBlazor",
+   "licence": "MIT",
+   "note": "Ready-made Material-style parts."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "azure-app-service",
+    "fly-io"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

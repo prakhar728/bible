@@ -1,0 +1,28 @@
+{
+ "id": "event-loop",
+ "topic": "many-at-once",
+ "name": "Event loop",
+ "when": "now",
+ "say": "One worker handling things one by one",
+ "what": "A loop that takes the next waiting event, runs its code to the end, then takes another. JavaScript and Python’s asyncio work this way. One slow piece of code holds up everything behind it.",
+ "tell": "Keep each step on the loop short. Use async calls for network and disk, and move heavy calculating to a worker or another process. Split long loops into chunks that give the loop a turn.",
+ "words": "node single threaded task microtask non-blocking callbacks",
+ "image": "pictures/event-loop.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model",
+ "links": [
+  "blocking-call",
+  "async-await",
+  "near-promise"
+ ],
+ "next": [
+  {
+   "ask": "Where will heavy work go?",
+   "of": [
+    "worker-thread",
+    "web-worker",
+    "multiprocessing"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "fhe-scheme-choice",
+ "topic": "fhe-mpc-kits",
+ "name": "Choosing an FHE scheme",
+ "when": "either",
+ "say": "Which kind of FHE do I need?",
+ "what": "Schemes differ by the kind of data. BFV and BGV do exact whole numbers in big batches. CKKS does approximate decimals. TFHE and FHEW do bits, comparisons and lookups. A poor match can make a job far slower or wrong.",
+ "tell": "Exact counts and money: BFV or BGV. Scores, averages and model weights, where small errors are fine: CKKS. Comparisons and yes/no logic: TFHE or FHEW. Then start from the library's recommended secure parameters for that scheme. TFHE-rs is BSD-3-Clause-Clear: no patent rights, and Zama says commercial use needs its paid patent licence.",
+ "words": "bfv bgv tfhe fhew cggi which scheme exact approximate comparisons",
+ "image": "pictures/fhe-scheme-choice.svg",
+ "links": [
+  "ckks",
+  "fhe-speed",
+  "homomorphic-encryption"
+ ],
+ "url": "https://github.com/openfheorg/openfhe-development",
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "openfhe",
+    "tfhe-rs",
+    "microsoft-seal",
+    "lattigo"
+   ]
+  },
+  {
+   "ask": "What will you meet?",
+   "of": [
+    "ckks",
+    "fhe-batching",
+    "fhe-ciphertext-size",
+    "threshold-fhe"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

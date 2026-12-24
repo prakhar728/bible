@@ -1,0 +1,35 @@
+{
+ "id": "iam-role",
+ "topic": "cloud-security",
+ "name": "IAM role",
+ "when": "now",
+ "say": "Let it borrow access for a short while",
+ "what": "An identity with permissions but no password of its own. A person or program takes it on and gets temporary credentials that expire. Who is allowed to take it on is a rule you must write carefully.",
+ "tell": "Give programs and pipelines a role instead of a stored access key. Write the trust rule to name exactly which service, account, repository or branch may assume it, and keep sessions as short as the job allows. Grant the role only the actions that job needs.",
+ "words": "assume temporary credentials sts trust policy service role no password",
+ "image": "pictures/iam-role.svg",
+ "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html",
+ "links": [
+  "iam-policy",
+  "service-account",
+  "workload-identity"
+ ],
+ "next": [
+  {
+   "ask": "How will it prove who it is?",
+   "of": [
+    "workload-identity",
+    "ci-oidc"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "confused-deputy",
+    "metadata-service"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

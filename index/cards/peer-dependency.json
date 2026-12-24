@@ -1,0 +1,23 @@
+{
+ "id": "peer-dependency",
+ "topic": "javascript-tools",
+ "name": "Peer dependency",
+ "when": "later",
+ "say": "My plugin must use the app’s own React",
+ "what": "A package saying “the app must supply this, I will share it”. Plugins use it so there is one copy of the host, not two. The catch: version ranges that clash make the install fail or warn.",
+ "tell": "In a plugin or component library, list the host (such as React) under peerDependencies with a range as wide as you really support, and also under devDependencies to test with. Do not bundle it into your build. npm 7 and later installs peers by default.",
+ "words": "peerdependencies host library duplicate copies invalid-hook-call eresolve",
+ "url": "https://docs.npmjs.com/cli/v11/configuring-npm/package-json/#peerdependencies",
+ "image": "pictures/peer-dependency.svg",
+ "try": {
+  "off": "pictures/peer-dependency-off.svg",
+  "on": "pictures/peer-dependency-on.svg",
+  "see": "Off, app and plugin each bring a copy that do not talk. On, they share one."
+ },
+ "links": [
+  "package-json",
+  "npm-publish",
+  "dependency"
+ ],
+ "colour": "#f5a25d"
+}

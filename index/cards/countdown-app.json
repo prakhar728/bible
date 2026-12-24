@@ -1,0 +1,54 @@
+{
+ "id": "countdown-app",
+ "topic": "everyday-apps",
+ "name": "Countdown app",
+ "when": "either",
+ "say": "How many days until the big day?",
+ "what": "An app that shows the days left until dates you care about. It is small, so a home screen widget is often the real product.",
+ "tell": "Build the smallest version first: a name and a date, a large number of days left, and a home screen widget. Count calendar days in the person’s time zone, not blocks of 24 hours, and say what happens after the date.",
+ "words": "days until birthday holiday wedding exam anniversary date counter",
+ "pick": "Pick this for days and dates; use a timer for minutes.",
+ "links": [
+  "home-screen-widget",
+  "date-picker",
+  "timer-app"
+ ],
+ "image": "pictures/countdown-app.svg",
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "date-picker",
+    "home-screen-widget",
+    "scheduled-notification",
+    "confetti"
+   ]
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "expo",
+    "flutter",
+    "swift-ui-ios",
+    "jetpack-compose"
+   ]
+  },
+  {
+   "ask": "Where is it saved?",
+   "of": [
+    "sqlite",
+    "local-first"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "time-zone",
+    "empty-state",
+    "share-sheet"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

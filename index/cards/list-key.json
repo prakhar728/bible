@@ -1,0 +1,23 @@
+{
+ "id": "list-key",
+ "topic": "vue-svelte-more",
+ "name": "List key",
+ "when": "now",
+ "say": "I sort the list and the ticks stay put",
+ "what": "A steady id on each repeated row so the framework moves the right row with its data. Without it, rows may be reused by position, leaving a tick or half-typed text on the wrong item.",
+ "tell": "Give every item in a rendered list a key from its own data, such as a database id (Vue: :key, Svelte: (item.id), Angular: track item.id, React: key). Don't use the position number for lists that change.",
+ "words": "v-for trackby track keyed each wrong row moves index-as-key reorder",
+ "image": "pictures/list-key.svg",
+ "links": [
+  "template-control-flow",
+  "component-state",
+  "dom-morphing"
+ ],
+ "url": "https://vuejs.org/guide/essentials/list.html",
+ "try": {
+  "off": "pictures/list-key-off.svg",
+  "on": "pictures/list-key-on.svg",
+  "see": "The list re-sorts. Off, the tick stays in place. On, it travels with its row."
+ },
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "nl-contextual-embedding",
+ "topic": "on-device-ai",
+ "name": "NLContextualEmbedding",
+ "when": "either",
+ "say": "Use Apple’s built-in text vectors",
+ "what": "Apple’s system model that turns words in context into vectors, on iOS 17 and newer, with nothing to bundle. It gives one vector per token, not per sentence, and some languages need separate models.",
+ "tell": "Check the model for your language has its assets, request them if not, and combine the token vectors (averaging is a simple start) before comparing. Test with real queries, and note that vectors from another model cannot be mixed in.",
+ "words": "apple natural language framework ios vectors built in",
+ "image": "pictures/nl-contextual-embedding.svg",
+ "url": "https://developer.apple.com/documentation/naturallanguage/nlcontextualembedding",
+ "links": [
+  "on-device-embedding",
+  "embeddings",
+  "apple-foundation-models"
+ ],
+ "pick": "Pick this for Apple-only apps with no model to ship.",
+ "colour": "#56c7c0"
+}

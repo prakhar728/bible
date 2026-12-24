@@ -1,0 +1,26 @@
+{
+ "id": "account-reload",
+ "topic": "contract-patterns",
+ "name": "Account reload",
+ "when": "now",
+ "say": "My numbers are stale after another call",
+ "what": "Anchor works on a copy of an account read at the start. After a call into another program changes it, the copy is out of date until you read it again.",
+ "tell": "Anchor: after any cross-program call that can change an account you still use, call .reload() on it before reading balances or state. Or compute from the real values before and after. Add a test that fails if the old value is used.",
+ "words": "stale data after cpi refresh old balance cached deserialized copy",
+ "image": "pictures/account-reload.svg",
+ "url": "https://docs.rs/anchor-lang/latest/anchor_lang/accounts/account/struct.Account.html#method.reload",
+ "try": {
+  "off": "pictures/account-reload-off.svg",
+  "on": "pictures/account-reload-on.svg",
+  "see": "Another program takes 7. On, the copy is read again and shows 3."
+ },
+ "aka": [
+  "reload()"
+ ],
+ "links": [
+  "cross-program-invocation",
+  "anchor",
+  "checks-effects-interactions"
+ ],
+ "colour": "#a793f5"
+}

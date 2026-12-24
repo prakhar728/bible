@@ -1,0 +1,41 @@
+{
+ "id": "self-host-nextjs",
+ "topic": "nextjs-deep",
+ "name": "Hosting Next.js yourself",
+ "when": "either",
+ "say": "Run it on my own server, not Vercel",
+ "what": "Next.js runs as an ordinary Node.js server or Docker container with every feature. You take on what a host did for you: HTTPS, updates, logs and, with more than one copy, sharing the cache between them.",
+ "tell": "Next.js: build with output: \"standalone\", copy public/ and .next/static alongside it, and run server.js behind a reverse proxy that does not buffer. With several copies share a cache handler, and give all the same build and NEXT_SERVER_ACTIONS_ENCRYPTION_KEY. On Cloud Run, after() needs instance-based billing. Apply security releases promptly.",
+ "words": "docker vps standalone node server own infrastructure next start leave the host",
+ "url": "https://nextjs.org/docs/app/guides/self-hosting",
+ "image": "pictures/self-host-nextjs.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "opennext",
+  "static-export",
+  "vinext"
+ ],
+ "pick": "Your own server, with every feature working.",
+ "next": [
+  {
+   "ask": "Where will the server live?",
+   "of": [
+    "virtual-private-server",
+    "cloud-run",
+    "fly-io",
+    "hetzner",
+    "digitalocean",
+    "ecs-fargate"
+   ]
+  },
+  {
+   "ask": "What will manage deploys?",
+   "of": [
+    "coolify",
+    "dokku",
+    "caprover"
+   ],
+   "maybe": true
+  }
+ ]
+}

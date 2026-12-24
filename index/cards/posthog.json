@@ -1,0 +1,49 @@
+{
+ "id": "posthog",
+ "topic": "product-analytics",
+ "name": "PostHog",
+ "when": "either",
+ "say": "One tool for charts, replays and switches",
+ "what": "Product analytics, session replay, feature flags, experiments and surveys in one place. Hosted in the US or EU, or run it yourself; the free self-hosted set-up gets no support and suits smaller volumes.",
+ "tell": "Use the hosted cloud unless you must self-host. Choose the region first, decide whether to use cookies (PostHog has a cookieless mode), mask private data in replays and autocapture, get consent where the law requires it, and set a billing limit.",
+ "words": "analytics suite open source replay feature flags experiments self host hog",
+ "image": "pictures/posthog.svg",
+ "url": "https://posthog.com/docs",
+ "ready": [
+  {
+   "name": "PostHog",
+   "by": "PostHog",
+   "url": "https://posthog.com/docs",
+   "code": "https://github.com/PostHog/posthog",
+   "licence": "MIT",
+   "note": "ee/ folder has its own licence."
+  }
+ ],
+ "links": [
+  "product-analytics",
+  "session-replay",
+  "feature-flag"
+ ],
+ "pick": "A good default when you want analytics and flags together.",
+ "next": [
+  {
+   "ask": "What will you look at first?",
+   "of": [
+    "funnel-analysis",
+    "retention-curve",
+    "daily-active-users"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you keep it private?",
+   "of": [
+    "cookieless",
+    "data-retention",
+    "cookie-consent"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

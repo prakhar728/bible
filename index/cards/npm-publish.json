@@ -1,0 +1,45 @@
+{
+ "id": "npm-publish",
+ "topic": "javascript-tools",
+ "name": "Publishing to npm",
+ "when": "later",
+ "say": "Let other people install my code",
+ "what": "Sending your package to the public npm registry so anyone can install it. It is public and effectively permanent: a version number can never be reused, and a leaked file stays leaked.",
+ "tell": "Run npm publish --dry-run first and read the file list; limit it with the files field. Never include secrets. Turn on two-factor authentication. Publish the first version yourself, then use trusted publishing from CI, stage-only if you want to approve each release. Don't rely on tokens that skip 2FA: npm is ending direct publishing with them in January 2027. Start below 1.0.0 while the design is still moving.",
+ "words": "publish package release library open source share my module registry upload",
+ "url": "https://docs.npmjs.com/cli/v11/commands/npm-publish/",
+ "image": "pictures/npm-publish.svg",
+ "links": [
+  "publint",
+  "package-exports",
+  "jsr"
+ ],
+ "next": [
+  {
+   "ask": "How will you build it?",
+   "of": [
+    "tsdown",
+    "rollup",
+    "esbuild"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will versions be chosen?",
+   "of": [
+    "changesets",
+    "release-please",
+    "semantic-release"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How does your pipeline sign in?",
+   "of": [
+    "trusted-publishing",
+    "ci-secret"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

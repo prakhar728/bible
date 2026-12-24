@@ -1,0 +1,18 @@
+{
+ "id": "same-address-everywhere",
+ "topic": "evm-chains",
+ "name": "Same address, other chain",
+ "when": "now",
+ "say": "Is my address the same on every chain?",
+ "what": "A normal wallet key gives the same address on all Ethereum-style chains. A contract, including a smart wallet, may not exist at that address elsewhere, or a different contract may sit there. Money sent there can be lost.",
+ "tell": "Show the chain next to every address. Before sending to a contract or smart wallet on another chain, check there is code at that address on that chain and it is the one you expect. To give contracts matching addresses, use CREATE2 with the same factory, salt and code, then confirm on each chain.",
+ "words": "sent funds other network smart wallet contract address match lost",
+ "image": "pictures/same-address-everywhere.svg",
+ "url": "https://www.getfoundry.sh/guides/deterministic-deployments-using-create2",
+ "links": [
+  "deterministic-deployment",
+  "smart-account",
+  "chain-id"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "kubescape",
+ "topic": "cloud-security",
+ "name": "Kubescape",
+ "when": "later",
+ "say": "Scan my cluster and its YAML for risks",
+ "what": "An open-source scanner for Kubernetes that checks a running cluster, YAML files, Helm charts and images against several security rule sets and scores them. Expect many findings, and not all will matter to you.",
+ "tell": "Scan manifests in CI so bad settings fail before deployment, and scan the live cluster on a schedule. Start with one framework (kubescape scan framework nsa), fix the high-severity items on internet-facing workloads first, and write down exceptions.",
+ "words": "k8s security scanner armo nsa mitre misconfiguration posture cncf",
+ "image": "pictures/kubescape.svg",
+ "url": "https://github.com/kubescape/kubescape",
+ "ready": [
+  {
+   "name": "Kubescape",
+   "by": "ARMO and CNCF",
+   "url": "https://github.com/kubescape/kubescape",
+   "code": "https://github.com/kubescape/kubescape",
+   "licence": "Apache-2.0",
+   "note": "CLI or in-cluster operator."
+  }
+ ],
+ "links": [
+  "kube-bench",
+  "iac-scanning",
+  "pod-security-standards"
+ ],
+ "pick": "Pick this to check workloads and YAML, not only the nodes.",
+ "colour": "#74a9f7"
+}

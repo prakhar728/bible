@@ -1,0 +1,23 @@
+{
+ "id": "port-scan",
+ "topic": "network-defence",
+ "name": "Port scan",
+ "when": "now",
+ "say": "What doors are open on my own server?",
+ "what": "Knocking on a machine’s network ports to see which services answer. It finds things left open by mistake. Scanning machines that are not yours may break rules or law.",
+ "tell": "Scan only hosts you own or have written permission to test (Nmap is the usual tool). Scan from outside and inside, compare with the ports you expect, and close or restrict every surprise.",
+ "words": "nmap open ports scanner check listening services network discovery",
+ "image": "pictures/port-scan.svg",
+ "url": "https://nmap.org/book/man.html",
+ "next": [
+  {
+   "ask": "How will you close one?",
+   "of": [
+    "firewall",
+    "ufw",
+    "security-group"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

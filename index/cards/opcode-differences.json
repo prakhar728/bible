@@ -1,0 +1,28 @@
+{
+ "id": "opcode-differences",
+ "topic": "evm-chains",
+ "name": "Opcode differences",
+ "when": "now",
+ "say": "Same code, but it acts differently there",
+ "what": "Chains that run Ethereum contracts don't all behave alike. Block numbers, randomness, gas costs, contract size limits and supported instructions can differ, and code that passes on your laptop may break.",
+ "tell": "Read your target chain's “differences from Ethereum” page before launch. Search your code for block.number, prevrandao, blockhash, fixed gas amounts and transfer(). Run it on that chain's testnet: a local or forked EVM may not copy the difference.",
+ "words": "equivalence compatibility quirks differs prevrandao gas cost",
+ "image": "pictures/opcode-differences.svg",
+ "url": "https://docs.optimism.io/op-stack/protocol/differences",
+ "links": [
+  "evm-compatible",
+  "evm-version-target",
+  "precompile"
+ ],
+ "next": [
+  {
+   "ask": "Where will you catch them?",
+   "of": [
+    "testnet",
+    "fork-testing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "nextjs-auth",
+ "topic": "nextjs-deep",
+ "name": "Sign-in in Next.js",
+ "when": "either",
+ "say": "Add accounts and log in to my Next app",
+ "what": "Accounts, sessions and permissions across pages, actions and API routes. The Next.js docs advise using a library rather than writing your own. The common mistake is guarding only the page or proxy and leaving actions open.",
+ "tell": "Next.js: use a maintained auth library (Auth.js, once NextAuth, still gets security fixes, but its new owners point new apps to Better Auth). Keep sessions in HttpOnly, Secure cookies. Check who the user is and what they may touch inside every Server Action, Route Handler and data read, ideally in one server-only data layer. Treat proxy and layout checks as convenience only.",
+ "words": "login signup authentication nextauth session protect pages user accounts",
+ "url": "https://nextjs.org/docs/app/guides/authentication",
+ "image": "pictures/nextjs-auth.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "nextjs-security",
+  "nextjs-proxy",
+  "server-only"
+ ],
+ "ready": [
+  {
+   "name": "Better Auth",
+   "by": "Better Auth",
+   "url": "https://www.better-auth.com/docs/integrations/next",
+   "code": "https://github.com/better-auth/better-auth",
+   "licence": "MIT",
+   "note": "Open source, Vercel-owned; took on Auth.js"
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which sign-in tool?",
+   "of": [
+    "better-auth",
+    "idaas"
+   ]
+  },
+  {
+   "ask": "How will people sign in?",
+   "of": [
+    "social-login",
+    "magic-link",
+    "passkey"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "broken-access-control",
+    "idor",
+    "session-hijacking"
+   ],
+   "maybe": true
+  }
+ ]
+}

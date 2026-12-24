@@ -1,0 +1,29 @@
+{
+ "id": "privileged-container",
+ "topic": "cloud-security",
+ "name": "Privileged container",
+ "when": "either",
+ "say": "One container can take over the whole machine",
+ "what": "A container started with almost all the machine's powers and devices, often to make an error go away. The wall between it and the host is nearly gone, so a break-in there is a break-in everywhere on that machine.",
+ "tell": "Do not use --privileged or privileged: true for application containers. Find the single capability or device that is really needed and grant only that. Treat mounting the Docker socket the same way: whoever can talk to it controls the host. Block both with a cluster policy.",
+ "words": "docker --privileged escape host root socket mount breakout",
+ "image": "pictures/privileged-container.svg",
+ "url": "https://docs.docker.com/engine/containers/run/",
+ "links": [
+  "rootless-container",
+  "privilege-escalation",
+  "container-hardening"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "container-hardening",
+    "pod-security-standards",
+    "admission-control",
+    "rootless-container"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

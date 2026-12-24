@@ -1,0 +1,28 @@
+{
+ "id": "differential-privacy-audit",
+ "topic": "privacy-testing",
+ "name": "Differential privacy audit",
+ "when": "later",
+ "say": "Is the noise as private as we claim?",
+ "what": "Testing a differential privacy system by trying to tell whether one record was in the input. It can show the claimed privacy budget is broken by a bug. Passing does not prove the guarantee holds.",
+ "tell": "Write down the claimed epsilon and what counts as one person. Run the mechanism many times on inputs that differ by one person, or plant test records in training, and estimate the leak. If it exceeds the claim, treat it as a bug. Also review the accounting and use a maintained library.",
+ "words": "epsilon check dp auditing verify noise bug guarantee",
+ "image": "pictures/differential-privacy-audit.svg",
+ "url": "https://arxiv.org/abs/2305.08846",
+ "links": [
+  "differential-privacy",
+  "privacy-budget",
+  "opendp"
+ ],
+ "ready": [
+  {
+   "name": "Privacy Meter",
+   "by": "privacytrustlab",
+   "url": "https://github.com/privacytrustlab/ml_privacy_meter",
+   "code": "https://github.com/privacytrustlab/ml_privacy_meter",
+   "licence": "MIT",
+   "note": "Python. Checks DP claims in model training."
+  }
+ ],
+ "colour": "#a793f5"
+}

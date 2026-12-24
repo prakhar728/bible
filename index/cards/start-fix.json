@@ -1,0 +1,76 @@
+{
+ "id": "start-fix",
+ "topic": "start-here",
+ "name": "Fix what is wrong",
+ "when": "either",
+ "say": "It works, but something is wrong",
+ "what": "Something already built that is slow, breaking, costly or unsafe. Changing things on a guess often adds a second problem, so first find out what is really happening.",
+ "tell": "Make the problem happen again, or find it in the logs or measurements. Save a working copy first. Change one thing at a time and check the result. If you think someone broke in, keep the logs before cleaning up.",
+ "words": "bug slow crash broken expensive hacked help repair troubleshoot",
+ "image": "pictures/start-fix.svg",
+ "links": [
+  "start-learn-to-code",
+  "debugging-method",
+  "security-check"
+ ],
+ "pick": "Pick this if it exists already and misbehaves.",
+ "next": [
+  {
+   "ask": "Is it slow?",
+   "of": [
+    "core-web-vitals",
+    "profiler",
+    "explain-analyze",
+    "slow-query-log",
+    "request-waterfall",
+    "real-user-monitoring",
+    "load-testing",
+    "memory-leak",
+    "cold-start"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Is it crashing or looking broken?",
+   "of": [
+    "error-tracking",
+    "debugging-method",
+    "minimal-reproduction",
+    "stack-trace",
+    "debugger-breakpoint",
+    "uptime-monitoring",
+    "rollback",
+    "responsive-breakpoints",
+    "chrome-devtools",
+    "visual-regression-test"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Is the bill too high?",
+   "of": [
+    "billing-alert",
+    "egress-fee",
+    "llm-tokens",
+    "ai-spend-limit",
+    "cardinality",
+    "sampling-traces",
+    "scale-to-zero"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Hacked, or worried about it?",
+   "of": [
+    "security-check",
+    "security-monitoring",
+    "key-rotation",
+    "leaked-cloud-key",
+    "incident-response-plan",
+    "small-team-security"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "fhe-noise",
+ "topic": "fhe-mpc-kits",
+ "name": "FHE noise",
+ "when": "later",
+ "say": "Why does my encrypted answer turn to junk?",
+ "what": "Encrypted values carry a little random noise that keeps them secret. Every operation adds to it, multiplication most of all. Once it passes the limit, decryption gives nonsense. The room left is called the noise budget.",
+ "tell": "Count the longest chain of multiplications in your calculation (its depth) and choose parameters that leave room for it, or use bootstrapping. Check the remaining budget while developing, on the client only. Never weaken the security level to gain room, and never send the budget to the server.",
+ "words": "noise budget multiplicative depth decryption fails wrong result garbage ciphertext grows",
+ "image": "pictures/fhe-noise.svg",
+ "links": [
+  "fhe-bootstrapping",
+  "fhe-scheme-choice",
+  "fhe-decryption-leak"
+ ],
+ "url": "https://github.com/microsoft/SEAL/blob/main/native/examples/1_bfv_basics.cpp",
+ "colour": "#a793f5"
+}

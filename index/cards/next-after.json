@@ -1,0 +1,23 @@
+{
+ "id": "next-after",
+ "topic": "nextjs-deep",
+ "name": "after()",
+ "when": "later",
+ "say": "Reply first, do the logging after",
+ "what": "Runs a piece of work once the response has been sent, so the visitor isn’t kept waiting for logging or analytics. It is best effort: no retries, and it stops if the server does. Not for emails or payments that must happen.",
+ "tell": "Next.js: call after(() => ...) from \"next/server\" for logs, metrics and other work you can afford to lose. Put anything that must happen in a job queue. When self-hosting, stop the server with SIGTERM and give it time to finish.",
+ "words": "run after response background work fire and forget non blocking analytics",
+ "url": "https://nextjs.org/docs/app/api-reference/functions/after",
+ "image": "pictures/next-after.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "delayed-job",
+  "retry-with-backoff",
+  "server-actions"
+ ],
+ "try": {
+  "off": "pictures/next-after-off.svg",
+  "on": "pictures/next-after-on.svg",
+  "see": "Off, the diner waits for the washing up. On, food comes first."
+ }
+}

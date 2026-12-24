@@ -1,0 +1,23 @@
+{
+ "id": "work-stealing",
+ "topic": "many-at-once",
+ "name": "Work stealing",
+ "when": "later",
+ "say": "Idle workers should help the busy ones",
+ "what": "Each worker keeps its own list of tasks, and one that runs out takes tasks from another’s list. It evens out uneven work. You mostly get it from a runtime, not by writing it.",
+ "tell": "Use a runtime or pool that already steals work (Tokio, Rayon, Java ForkJoinPool). Split large jobs into small independent tasks so there is something to take.",
+ "words": "scheduler load balancing idle threads forkjoin deque steal tasks",
+ "image": "pictures/work-stealing.svg",
+ "try": {
+  "off": "pictures/work-stealing-off.svg",
+  "on": "pictures/work-stealing-on.svg",
+  "see": "One worker’s list is full, the other’s is empty. Watch who helps."
+ },
+ "url": "https://en.wikipedia.org/wiki/Work_stealing",
+ "links": [
+  "thread-pool",
+  "rayon",
+  "tokio"
+ ],
+ "colour": "#ee8db6"
+}

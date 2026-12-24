@@ -1,0 +1,24 @@
+{
+ "id": "org-guardrail",
+ "topic": "cloud-security",
+ "name": "Organisation policy",
+ "when": "later",
+ "say": "A rule no admin in any project can break",
+ "what": "A ceiling set above all your accounts or projects, such as “never switch off logging” or “only these regions”. It grants nothing; it only limits. A wrong rule can stop every team at once.",
+ "tell": "Set a few hard limits at the top: keep audit logs on, block public storage, allow only the regions you use. Try each on a test account first. AWS: service control policies (they do not limit the management account, so run nothing there). Google Cloud: Organization Policy constraints.",
+ "words": "scp service control policy guardrail ceiling multi account limit governance",
+ "image": "pictures/org-guardrail.svg",
+ "try": {
+  "off": "pictures/org-guardrail-off.svg",
+  "on": "pictures/org-guardrail-on.svg",
+  "see": "Someone tries to switch logging off. On, the ceiling stops it."
+ },
+ "url": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html",
+ "links": [
+  "account-separation",
+  "policy-as-code",
+  "iam-policy"
+ ],
+ "pick": "Once you run more than one account or project.",
+ "colour": "#74a9f7"
+}

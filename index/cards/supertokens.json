@@ -1,0 +1,51 @@
+{
+ "id": "supertokens",
+ "topic": "login-deep",
+ "name": "SuperTokens",
+ "when": "either",
+ "say": "Open-source login I can host myself",
+ "what": "Login and sessions as a core service you run (or rent) with frontend and backend libraries. Your users stay in your database. Multi-factor, account linking and company SSO are paid even when self-hosted.",
+ "tell": "Run the core where only your backend can reach it and keep it current: many security holes were fixed in late 2026, so use core 12.4.2 or newer. Mount the backend SDK’s routes in your own API and check the session on every protected route. Check which features need a paid key.",
+ "words": "self hosted auth open source session management core service own database",
+ "image": "pictures/supertokens.svg",
+ "url": "https://supertokens.com/docs",
+ "links": [
+  "auth-library",
+  "better-auth",
+  "keycloak"
+ ],
+ "pick": "Pick this to self-host with your own backend in charge.",
+ "ready": [
+  {
+   "name": "SuperTokens",
+   "by": "SuperTokens",
+   "url": "https://supertokens.com/docs",
+   "code": "https://github.com/supertokens/supertokens-core",
+   "licence": "Apache-2.0",
+   "note": "Use core 12.4.2+. ee/ and add-ons are paid."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How should people sign in?",
+   "of": [
+    "password-login",
+    "email-otp",
+    "magic-link",
+    "social-login",
+    "passkey",
+    "sms-otp"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-takeover",
+    "credential-stuffing",
+    "account-enumeration"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "server-only",
+ "topic": "nextjs-deep",
+ "name": "server-only",
+ "when": "now",
+ "say": "Never let this file reach the browser",
+ "what": "One import line at the top of a file makes the build fail if browser code ever pulls it in. It guards database and key code against an accidental mistake. It doesn’t stop you passing a secret to the browser as data.",
+ "tell": "Next.js: add import \"server-only\" to every module that touches the database, secrets or private logic. Still return only the fields a screen needs from those functions, and check permissions inside them. A \"use server\" file is different: its functions can be called from outside.",
+ "words": "keep secrets server side leak database code client bundle environment poisoning import guard",
+ "url": "https://nextjs.org/docs/app/getting-started/server-and-client-components",
+ "image": "pictures/server-only.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "nextjs-env",
+  "client-component",
+  "server-components"
+ ]
+}

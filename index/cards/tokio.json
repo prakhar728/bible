@@ -1,0 +1,47 @@
+{
+ "id": "tokio",
+ "topic": "many-at-once",
+ "name": "Tokio",
+ "when": "either",
+ "say": "Async Rust for servers and networking",
+ "what": "The widely used runtime that runs async Rust: it schedules tasks and gives you network, timers and channels. Blocking or heavy code on its threads stalls other tasks.",
+ "tell": "Use Tokio for async network work in Rust. Send blocking calls to spawn_blocking (once started, those can’t be aborted), use bounded channels, and don’t hold a standard mutex guard across .await.",
+ "words": "async executor networking tasks select spawn mpsc timers",
+ "image": "pictures/tokio.svg",
+ "url": "https://tokio.rs/tokio/tutorial",
+ "ready": [
+  {
+   "name": "Tokio",
+   "by": "Tokio team",
+   "url": "https://tokio.rs",
+   "code": "https://github.com/tokio-rs/tokio",
+   "licence": "MIT",
+   "note": "Rust. The runtime itself, with tutorial."
+  }
+ ],
+ "links": [
+  "rayon",
+  "axum",
+  "async-await"
+ ],
+ "next": [
+  {
+   "ask": "How will tasks work together?",
+   "of": [
+    "channel",
+    "mutex",
+    "read-write-lock",
+    "counting-semaphore"
+   ]
+  },
+  {
+   "ask": "How will you test the tricky parts?",
+   "of": [
+    "loom-rust",
+    "thread-sanitizer"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

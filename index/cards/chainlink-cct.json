@@ -1,0 +1,23 @@
+{
+ "id": "chainlink-cct",
+ "topic": "cross-chain",
+ "name": "Cross-Chain Token (CCT)",
+ "aka": [
+  "CCT",
+  "Cross-Chain Token standard"
+ ],
+ "when": "either",
+ "say": "Let Chainlink carry my own token across",
+ "what": "Chainlink's way to make your ERC-20 work over CCIP. Each chain gets a small pool contract that locks or burns on the way out and releases or mints on arrival. You keep control, including the limits.",
+ "tell": "Register the token and deploy a token pool on each chain. Set rate limits for every route yourself: none are enforced until you do. Choose burn-and-mint, lock-and-mint or lock-and-unlock, and rehearse on testnet first.",
+ "words": "token pool register my ERC20 chainlink self serve",
+ "image": "pictures/chainlink-cct.svg",
+ "links": [
+  "chainlink-ccip",
+  "bridge-rate-limit",
+  "omnichain-token"
+ ],
+ "pick": "Pick if you already lean on CCIP and want limits built into pools.",
+ "url": "https://docs.chain.link/ccip/concepts/cross-chain-token/overview",
+ "colour": "#74a9f7"
+}

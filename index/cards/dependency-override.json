@@ -1,0 +1,22 @@
+{
+ "id": "dependency-override",
+ "topic": "javascript-tools",
+ "name": "Dependency override",
+ "when": "later",
+ "say": "Fix a bad package buried deep inside",
+ "what": "A setting that forces one version of a package your own packages pull in, often to close a security hole early. You may be giving a package a version its author never tested.",
+ "tell": "Find who pulls it in (npm explain <name>). Prefer updating that parent. If you cannot, set \"overrides\" in the root package.json (npm), overrides in pnpm’s settings or \"resolutions\" (Yarn), run the tests, and note why. Remove it once the parent catches up.",
+ "words": "overrides resolutions transitive nested vulnerability force version",
+ "url": "https://docs.npmjs.com/cli/v11/configuring-npm/package-json/#overrides",
+ "image": "pictures/dependency-override.svg",
+ "aka": [
+  "overrides",
+  "resolutions"
+ ],
+ "links": [
+  "patch-package",
+  "npm-audit",
+  "dependency-pinning"
+ ],
+ "colour": "#f5a25d"
+}

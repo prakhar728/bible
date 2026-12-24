@@ -1,0 +1,18 @@
+{
+ "id": "mutable-default",
+ "topic": "python-tools",
+ "name": "Mutable default argument",
+ "when": "now",
+ "say": "Why does my list remember old items?",
+ "what": "A default such as [] or {} is made once, when the function is defined, and then shared by every call that doesn’t pass its own. Changes pile up from call to call.",
+ "tell": "Never use a list, dict or set as a default value. Use None and create the object inside the function (if items is None: items = []). Turn on your linter’s rule for this (Ruff: B006). For dataclasses use field(default_factory=list).",
+ "words": "default list dict shared between calls keeps growing gotcha",
+ "image": "pictures/mutable-default.svg",
+ "links": [
+  "function",
+  "dataclass",
+  "linter"
+ ],
+ "url": "https://docs.python.org/3/faq/programming.html#why-are-default-values-shared-between-objects",
+ "colour": "#74a9f7"
+}

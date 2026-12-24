@@ -1,0 +1,63 @@
+{
+ "id": "gift-list-app",
+ "topic": "everyday-apps",
+ "name": "Gift list app",
+ "when": "either",
+ "say": "Share wishes without spoiling surprises",
+ "what": "A wish list family or friends can see and claim from. The trick is that others see what is taken but the person it is for does not.",
+ "tell": "Build the smallest version first: add a wish with a link, share the list, let others claim an item. Hide claims from the list’s owner on the server, not only on screen.",
+ "words": "presents christmas birthday registry family claim",
+ "pick": "Pick this for presents and surprises.",
+ "links": [
+  "share-link",
+  "invite-link"
+ ],
+ "image": "pictures/gift-list-app.svg",
+ "ready": [
+  {
+   "name": "Wishlist",
+   "by": "cmintey",
+   "url": "https://github.com/cmintey/wishlist",
+   "code": "https://github.com/cmintey/wishlist",
+   "licence": "MIT",
+   "note": "Self-hosted, with claiming for families."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "share-link",
+    "invite-link",
+    "magic-link"
+   ]
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "progressive-web-app",
+    "expo",
+    "flutter",
+    "swift-ui-ios",
+    "jetpack-compose"
+   ]
+  },
+  {
+   "ask": "Where is it saved?",
+   "of": [
+    "supabase",
+    "firebase"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "row-level-security",
+    "account-deletion",
+    "privacy-policy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

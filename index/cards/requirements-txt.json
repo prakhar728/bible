@@ -1,0 +1,18 @@
+{
+ "id": "requirements-txt",
+ "topic": "python-tools",
+ "name": "requirements.txt",
+ "when": "either",
+ "say": "A list of everything my app needs installed",
+ "what": "A plain text list of packages that pip can install in one go. It is widely understood, but it only pins exact versions if you write them, and it is a pip format rather than a standard.",
+ "tell": "For a pip-only app, commit requirements.txt with exact versions of everything (name==1.2.3), made from a clean environment with pip freeze or a locking tool, and install with pip install -r requirements.txt. Add --require-hashes where tampering matters. New projects: list direct needs in pyproject.toml.",
+ "words": "list packages install freeze pinned versions deploy reproduce",
+ "image": "pictures/requirements-txt.svg",
+ "links": [
+  "pip",
+  "pyproject",
+  "dependency-pinning"
+ ],
+ "url": "https://pip.pypa.io/en/stable/reference/requirements-file-format/",
+ "colour": "#74a9f7"
+}

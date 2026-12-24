@@ -1,0 +1,42 @@
+{
+ "id": "daily-active-users",
+ "topic": "product-analytics",
+ "name": "Active users (DAU, MAU)",
+ "aka": [
+  "Daily active users",
+  "Monthly active users"
+ ],
+ "when": "later",
+ "say": "How many people actually use it each day?",
+ "what": "DAU counts distinct people active in a day, MAU in a month. Dividing one by the other hints at how often they return. It means little until you say what “active” means, and daily use isn’t right for every product.",
+ "tell": "Define “active” as one meaningful action, count distinct people, not sessions, and report DAU or weekly or monthly users to match how often the product is needed. Keep it unchanged so trends compare. Counting distinct people means tracking them: check consent rules.",
+ "words": "dau mau wau monthly active weekly engagement stickiness ratio usage",
+ "image": "pictures/daily-active-users.svg",
+ "url": "https://en.wikipedia.org/wiki/Active_users",
+ "links": [
+  "retention-curve",
+  "vanity-metric",
+  "north-star-metric"
+ ],
+ "pick": "Good as a health check, next to a retention curve.",
+ "next": [
+  {
+   "ask": "Which tool counts it?",
+   "of": [
+    "posthog",
+    "mixpanel",
+    "amplitude",
+    "google-analytics"
+   ]
+  },
+  {
+   "ask": "What do you look at after?",
+   "of": [
+    "retention-curve",
+    "funnel-analysis"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

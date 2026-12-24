@@ -1,0 +1,18 @@
+{
+ "id": "context-switch",
+ "topic": "many-at-once",
+ "name": "Context switch",
+ "when": "later",
+ "say": "Why do too many threads slow it down?",
+ "what": "To give another thread a turn, the system saves where the current one was and loads the other. Each swap costs some time, so far more busy threads than cores can waste effort.",
+ "tell": "If a busy program is slow with many threads, measure context switches with a profiler. Cut the thread count, batch tiny jobs, or use async tasks for waiting work.",
+ "words": "task switching overhead scheduler cpu preemption saving registers",
+ "image": "pictures/context-switch.svg",
+ "url": "https://en.wikipedia.org/wiki/Context_switch",
+ "links": [
+  "code-thread",
+  "thread-pool",
+  "cpu-profiler"
+ ],
+ "colour": "#ee8db6"
+}

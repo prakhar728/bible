@@ -1,0 +1,22 @@
+{
+ "id": "weak-supervision",
+ "topic": "data-labelling",
+ "name": "Weak supervision",
+ "aka": [
+  "Programmatic labelling",
+  "Data programming"
+ ],
+ "when": "later",
+ "say": "Tag a million rows with a few rules",
+ "what": "Instead of labelling by hand, you write rough rules, such as \"has a link means spam\", and combine their guesses into labels. Cheap and fast, but noisy, and rules that share a blind spot share the mistake.",
+ "tell": "Write several small labelling functions that each vote or abstain, combine them (start with a simple vote, or a model that weighs their accuracy), and judge the result on a hand-labelled test set the rules never saw. Snorkel library: never load a saved model you didn't make.",
+ "words": "rules heuristics labeling functions programmatic noisy cheap auto tag snorkel",
+ "image": "pictures/weak-supervision.svg",
+ "url": "https://snorkelproject.org/get-started/",
+ "links": [
+  "label-noise",
+  "pre-labelling",
+  "self-supervised-learning"
+ ],
+ "colour": "#78cc8f"
+}

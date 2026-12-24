@@ -1,0 +1,18 @@
+{
+ "id": "priority-inversion",
+ "topic": "many-at-once",
+ "name": "Priority inversion",
+ "when": "later",
+ "say": "The urgent task is stuck behind a minor one",
+ "what": "A low-priority task holds a lock the urgent one needs, and middling tasks keep the low one from finishing. So the most important work waits longest. It matters most in real-time devices.",
+ "tell": "In real-time code, use mutexes with priority inheritance, keep locked sections very short, and avoid sharing locks between very different priorities.",
+ "words": "high priority blocked rtos real time inheritance mars pathfinder embedded",
+ "image": "pictures/priority-inversion.svg",
+ "url": "https://en.wikipedia.org/wiki/Priority_inversion",
+ "links": [
+  "starvation",
+  "mutex",
+  "read-write-lock"
+ ],
+ "colour": "#ee8db6"
+}

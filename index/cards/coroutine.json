@@ -1,0 +1,19 @@
+{
+ "id": "coroutine",
+ "topic": "many-at-once",
+ "name": "Coroutines",
+ "when": "either",
+ "say": "A function that can pause and pick up later",
+ "what": "A function that can stop partway, keeping its place and local values, and carry on later. Tasks take turns only at those pauses, so one that never pauses hogs the turn.",
+ "tell": "Use your language’s coroutines for many waiting tasks. Start them inside a scope that waits for them, mark the pause points clearly, and yield regularly inside long loops.",
+ "words": "suspend resume yield cooperative multitasking async def lightweight task",
+ "image": "pictures/coroutine.svg",
+ "url": "https://en.wikipedia.org/wiki/Coroutine",
+ "links": [
+  "kotlin-coroutine",
+  "unity-coroutine",
+  "generator"
+ ],
+ "pick": "Pick this for many tasks that mostly wait, on few threads.",
+ "colour": "#ee8db6"
+}

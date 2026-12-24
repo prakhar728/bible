@@ -1,0 +1,65 @@
+{
+ "id": "start-screen",
+ "topic": "start-here",
+ "name": "One screen of an app",
+ "when": "either",
+ "say": "I need a screen for…",
+ "what": "A single page of an app, such as sign-in or settings. The easy part is the screen when all goes well; it also needs to cope with loading, nothing to show and something going wrong.",
+ "tell": "Say what the person came to do and make that the main action. Build the loading, empty and error versions with the normal one. Try it on a small phone and with the keyboard alone.",
+ "words": "page view layout login settings form ui",
+ "image": "pictures/start-screen.svg",
+ "links": [
+  "start-design",
+  "start-web-app",
+  "start-phone-app"
+ ],
+ "pick": "Pick this if you know which page you need next.",
+ "next": [
+  {
+   "ask": "Getting in, or their account?",
+   "of": [
+    "login-screen",
+    "sign-up-screen",
+    "settings-screen",
+    "verify-email-screen",
+    "password-rules-screen",
+    "session-expired-screen",
+    "security-settings-screen",
+    "invite-team-screen",
+    "cancel-screen",
+    "account-blocked-screen"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "An everyday screen?",
+   "of": [
+    "dashboard-screen",
+    "list-detail-screen",
+    "feed-screen",
+    "detail-page-screen",
+    "edit-screen",
+    "search-results-screen",
+    "checkout-screen",
+    "chat-screen",
+    "media-gallery-screen",
+    "map-list-screen",
+    "about-screen"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which do people forget?",
+   "of": [
+    "first-run-screen",
+    "error-page-screen",
+    "offline-screen",
+    "no-access-screen",
+    "check-answers-screen",
+    "permission-ask-screen"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

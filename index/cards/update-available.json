@@ -1,0 +1,33 @@
+{
+ "id": "update-available",
+ "topic": "offline-apps",
+ "name": "Update available",
+ "when": "later",
+ "say": "Tell them there's a new version",
+ "what": "A new version of an offline web app downloads but waits while the old one is open. A small message with a reload button lets people switch when they are ready.",
+ "tell": "Detect a waiting service worker and show a quiet “New version, reload” message. On tap, tell the worker to skipWaiting and reload once it takes control. Don't reload by force while someone is typing. Also check for updates now and then in long-open apps.",
+ "words": "new version reload refresh skipwaiting waiting worker stale old app stuck",
+ "image": "pictures/update-available.svg",
+ "try": {
+  "off": "pictures/update-available-off.svg",
+  "on": "pictures/update-available-on.svg",
+  "see": "A new version is waiting. Off, the old page stays. On, a button lets you switch."
+ },
+ "url": "https://developer.chrome.com/docs/workbox/handling-service-worker-updates",
+ "ready": [
+  {
+   "name": "Workbox",
+   "by": "Google Chrome team",
+   "url": "https://developer.chrome.com/docs/workbox",
+   "code": "https://github.com/GoogleChrome/workbox",
+   "licence": "MIT",
+   "note": "Caching rules and precaching, ready-made."
+  }
+ ],
+ "links": [
+  "service-worker",
+  "auto-update",
+  "workbox"
+ ],
+ "colour": "#56c7c0"
+}

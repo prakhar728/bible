@@ -1,0 +1,63 @@
+{
+ "id": "on-device-iphone",
+ "topic": "on-device-ai",
+ "name": "AI inside an iPhone app",
+ "when": "either",
+ "say": "Put AI in my iPhone app, with no server",
+ "what": "iOS has ready frameworks for writing, seeing, hearing and search, and can run your own model. Nothing has to leave the phone, though newer tools need newer phones and some can also use the cloud if you ask.",
+ "tell": "Try Apple’s frameworks first and check at run time that each is available. Use only the on-device model (Foundation Models can also call Private Cloud Compute). Check other SDKs for usage reports, and test in airplane mode on your oldest iPhone.",
+ "words": "ios ipad apple offline private local mobile app",
+ "image": "pictures/on-device-iphone.svg",
+ "url": "https://developer.apple.com/machine-learning/",
+ "links": [
+  "on-device-ai-app",
+  "apple-foundation-models",
+  "coreml"
+ ],
+ "pick": "Pick this for a native iPhone or iPad app.",
+ "next": [
+  {
+   "ask": "Which ready-made AI?",
+   "of": [
+    "apple-foundation-models",
+    "vision-framework",
+    "speech-analyzer",
+    "nl-contextual-embedding",
+    "ml-kit",
+    "mediapipe-tool"
+   ]
+  },
+  {
+   "ask": "What runs your own model?",
+   "of": [
+    "coreml",
+    "core-ai",
+    "executorch",
+    "onnx-runtime",
+    "tflite",
+    "llama-cpp",
+    "sherpa-onnx"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How does your model arrive?",
+   "of": [
+    "bundled-model",
+    "background-assets",
+    "model-download-ux"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "phone-memory-limit",
+    "battery-heat",
+    "model-warm-up"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

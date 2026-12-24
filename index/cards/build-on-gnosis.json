@@ -1,0 +1,54 @@
+{
+ "id": "build-on-gnosis",
+ "topic": "evm-chains",
+ "name": "Build on Gnosis Chain",
+ "when": "either",
+ "say": "Pay fees in dollars, not a jumpy coin",
+ "what": "A long-running chain where fees are paid in xDai, a dollar stablecoin. It is due to become a rollup settled on Ethereum (Gnosis EEZ), keeping addresses and balances. No launch date was set when this was written.",
+ "tell": "Test on Chiado (chain 10200), deploy to Gnosis (100). Explorer: gnosisscan.io. Test xDai: faucet.gnosischain.com. Check Gnosis's EEZ timeline before relying on validator-based behaviour or timing.",
+ "words": "deploy chiado xdai dollar gas eez gnosisscan",
+ "image": "pictures/build-on-gnosis.svg",
+ "url": "https://docs.gnosis.io/about/networks",
+ "pick": "Pick this when fees should stay a steady dollar amount.",
+ "links": [
+  "stablecoin-payment",
+  "evm-compatible",
+  "chain-risk-check"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you build and test it?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "remix"
+   ]
+  },
+  {
+   "ask": "How will your app talk to it?",
+   "of": [
+    "viem",
+    "wagmi",
+    "ethers",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "How will people connect a wallet?",
+   "of": [
+    "eip-6963",
+    "walletconnect",
+    "embedded-wallet"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

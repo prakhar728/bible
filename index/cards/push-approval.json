@@ -1,0 +1,34 @@
+{
+ "id": "push-approval",
+ "topic": "login-deep",
+ "name": "Push approval",
+ "when": "either",
+ "say": "Let them tap Yes on their phone",
+ "what": "The sign-in app on their phone asks to approve each login. Quick, but attackers can send prompts until someone taps yes. Number matching makes them copy a number from the screen, which helps a lot.",
+ "tell": "Turn on number matching, show the app, place and time, rate limit prompts and add a “this wasn’t me” button that locks things down. It still falls to a convincing fake site, so prefer passkeys or security keys for admins. Don’t build your own push channel if your identity provider has one.",
+ "words": "approve prompt notification authenticator number matching duo push mfa tap yes",
+ "image": "pictures/push-approval.svg",
+ "try": {
+  "off": "pictures/push-approval-off.svg",
+  "on": "pictures/push-approval-on.svg",
+  "see": "A thief starts it. On, you need a number that only the thief’s screen shows."
+ },
+ "url": "https://www.cisa.gov/sites/default/files/publications/fact-sheet-implement-number-matching-in-mfa-applications-508c.pdf",
+ "links": [
+  "two-factor",
+  "mfa-fatigue",
+  "phishing-resistant-mfa"
+ ],
+ "pick": "Pick this for staff who already carry a sign-in app.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "mfa-fatigue",
+    "phishing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

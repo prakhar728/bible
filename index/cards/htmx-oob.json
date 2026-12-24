@@ -1,0 +1,23 @@
+{
+ "id": "htmx-oob",
+ "topic": "vue-svelte-more",
+ "name": "Out-of-band swap",
+ "when": "later",
+ "say": "One click, two places on the page update",
+ "what": "In htmx, the server's reply can carry extra pieces that each land in their own spot, matched by id, such as a cart count next to the button you pressed. Too many of these make it hard to see what changes what.",
+ "tell": "htmx: return the main fragment plus elements marked hx-swap-oob with the id of the place to replace. Use it for counters and notices; if many parts change, swap a larger area instead.",
+ "words": "hx-swap-oob update two places cart badge piggyback partial response",
+ "image": "pictures/htmx-oob.svg",
+ "links": [
+  "htmx",
+  "dom-morphing",
+  "html-over-the-wire"
+ ],
+ "url": "https://htmx.org/attributes/hx-swap-oob/",
+ "try": {
+  "off": "pictures/htmx-oob-off.svg",
+  "on": "pictures/htmx-oob-on.svg",
+  "see": "Press Add. Off, only the list grows. On, the cart number changes too."
+ },
+ "colour": "#78cc8f"
+}

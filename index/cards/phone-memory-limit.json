@@ -1,0 +1,32 @@
+{
+ "id": "phone-memory-limit",
+ "topic": "on-device-ai",
+ "name": "Out of memory on phones",
+ "when": "either",
+ "say": "The app just closes when the model loads",
+ "what": "Phones give each app only part of their memory, and the system kills an app that takes too much. A model that runs on your new phone can vanish instantly on an older one.",
+ "tell": "Measure peak memory on your weakest device, not the file size alone. Check free memory before loading (iOS: os_proc_available_memory; Android: react to onTrimMemory), load one model at a time, free it in the background, and offer a smaller model.",
+ "words": "crash jetsam low memory killer ram oom app disappears",
+ "image": "pictures/phone-memory-limit.svg",
+ "url": "https://developer.apple.com/documentation/xcode/reducing-your-app-s-memory-use",
+ "links": [
+  "quantised-model-size",
+  "device-tiers",
+  "memory-leak"
+ ],
+ "try": {
+  "off": "pictures/phone-memory-limit-off.svg",
+  "on": "pictures/phone-memory-limit-on.svg",
+  "see": "The same phone. The big model overflows it; the smaller one fits."
+ },
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "quantised-model-size",
+    "device-tiers"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

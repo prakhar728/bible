@@ -1,0 +1,18 @@
+{
+ "id": "use-cache",
+ "topic": "nextjs-deep",
+ "name": "use cache",
+ "when": "later",
+ "say": "Remember this result, don’t fetch it again",
+ "what": "A line of text at the top of a function or component tells Next.js to keep its result and reuse it for the same inputs. It needs the Cache Components setting. By default the copy lives in memory, which short-lived servers may lose.",
+ "tell": "Next.js: turn on cacheComponents, add \"use cache\" to the function and set cacheLife (for example \"hours\"). Tag it with cacheTag so it can be refreshed. Do not read cookies or headers inside; pass the value in as an argument. Never share one person’s data through it.",
+ "words": "directive cachelife cachetag unstable_cache remember server result dynamicio",
+ "url": "https://nextjs.org/docs/app/api-reference/directives/use-cache",
+ "image": "pictures/use-cache.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "revalidate",
+  "nextjs-caching",
+  "memoization"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "label-noise",
+ "topic": "data-labelling",
+ "name": "Wrong labels",
+ "aka": [
+  "Label noise",
+  "Label errors"
+ ],
+ "when": "now",
+ "say": "Some of the answers are just wrong",
+ "what": "Data often holds mistakes: a cat marked as a dog, a happy review marked angry. The model learns them, and wrong test labels make scores lie. Famous benchmark sets have them too.",
+ "seen": "Researchers found wrong answers in ImageNet’s test pictures.",
+ "tell": "Read a random sample of labels and count errors before tuning the model. Then hunt for likely errors (where a model trained on other rows disagrees with confidence), have a person confirm each, and fix the test set first. Don't auto-delete.",
+ "words": "noisy mislabelled errors mistakes bad tags incorrect ground truth dirty",
+ "image": "pictures/label-noise.svg",
+ "try": {
+  "off": "pictures/label-noise-off.svg",
+  "on": "pictures/label-noise-on.svg",
+  "see": "Off, one wrong tag bends the boundary. On, it is fixed and the line is clean."
+ },
+ "url": "https://arxiv.org/abs/2103.14749",
+ "links": [
+  "inter-annotator-agreement",
+  "data-cleaning-ml"
+ ],
+ "next": [
+  {
+   "ask": "How will you find them?",
+   "of": [
+    "cleanlab",
+    "fiftyone",
+    "spot-check"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

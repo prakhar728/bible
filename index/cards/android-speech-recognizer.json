@@ -1,0 +1,19 @@
+{
+ "id": "android-speech-recognizer",
+ "topic": "on-device-ai",
+ "name": "Android SpeechRecognizer",
+ "when": "either",
+ "say": "Android’s built-in voice typing, offline",
+ "what": "The system’s speech recogniser, which Android 12 and newer can also run on the phone alone. Availability and languages differ between phones, so it may simply not be there.",
+ "tell": "On API 31+, check isOnDeviceRecognitionAvailable(), then createOnDeviceSpeechRecognizer, and ask for RECORD_AUDIO. Both are marked for future deprecation; the replacement, EXTRA_PREFER_OFFLINE, only prefers offline, so it can’t promise audio stays on the phone.",
+ "words": "android offline voice input stt dictation microphone",
+ "image": "pictures/android-speech-recognizer.svg",
+ "url": "https://developer.android.com/reference/android/speech/SpeechRecognizer",
+ "links": [
+  "live-captions",
+  "transcript",
+  "on-device-speech"
+ ],
+ "pick": "Pick this for simple voice input in an Android app.",
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "state-machine-contract",
+ "topic": "contract-patterns",
+ "name": "Contract stages",
+ "when": "either",
+ "say": "First bidding, then reveal, then payout",
+ "what": "The contract stores which stage it is in, and each function works only in its own stage. Nothing moves by itself: a time-based change happens when someone next calls.",
+ "tell": "Store the stage as an enum (or one object or account field), check it at the start of every state-changing function, and move forward in one place. Draw every allowed step, including cancel and timeout, so funds can never be stuck in a stage with no way out. Test calls made in the wrong stage.",
+ "words": "phases steps enum lifecycle workflow sale rounds status order of calls",
+ "image": "pictures/state-machine-contract.svg",
+ "url": "https://docs.soliditylang.org/en/latest/common-patterns.html#state-machine",
+ "links": [
+  "auction-contract",
+  "escrow-contract",
+  "crowdfunding-contract"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "timestamp-dependence",
+    "access-control-bug"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

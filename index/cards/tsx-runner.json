@@ -1,0 +1,29 @@
+{
+ "id": "tsx-runner",
+ "topic": "javascript-tools",
+ "name": "tsx",
+ "when": "either",
+ "say": "Just run this .ts file",
+ "what": "A command that runs TypeScript files in Node without a build step, and can restart when they change. It does not check types, so code with type errors still runs.",
+ "tell": "Add tsx as a dev dependency and run tsx file.ts, or tsx watch file.ts while working. Run tsc --noEmit in CI to catch type errors. Choose it over Node’s built-in type stripping when you use enums, tsconfig paths or imports without file endings.",
+ "words": "run ts directly ts-node alternative watch script execute no build",
+ "url": "https://tsx.hirok.io/getting-started",
+ "image": "pictures/tsx-runner.svg",
+ "links": [
+  "type-stripping",
+  "typescript",
+  "nodejs"
+ ],
+ "pick": "Pick this when your code needs full TypeScript or loose imports.",
+ "ready": [
+  {
+   "name": "tsx",
+   "by": "Hiroki Osame",
+   "url": "https://tsx.hirok.io",
+   "code": "https://github.com/privatenumber/tsx",
+   "licence": "MIT",
+   "note": "Runs TypeScript and ES modules in Node."
+  }
+ ],
+ "colour": "#f5a25d"
+}

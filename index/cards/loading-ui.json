@@ -1,0 +1,23 @@
+{
+ "id": "loading-ui",
+ "topic": "nextjs-deep",
+ "name": "Loading file",
+ "when": "now",
+ "say": "Show something the moment they click",
+ "what": "Drop a loading file in a folder and Next.js shows it instantly while that page’s data arrives. It covers the page, not the layout in the same folder, so slow work there still holds things up.",
+ "tell": "Next.js: add loading.tsx with a skeleton shaped like the real page. For several slow parts, use separate <Suspense> boundaries instead of one page-wide fallback. Keep data fetching out of the layout above it.",
+ "words": "loading.js placeholder page feels frozen nothing happens waiting screen",
+ "url": "https://nextjs.org/docs/app/api-reference/file-conventions/loading",
+ "image": "pictures/loading-ui.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "skel",
+  "streaming-ssr",
+  "error-boundary-file"
+ ],
+ "try": {
+  "off": "pictures/loading-ui-off.svg",
+  "on": "pictures/loading-ui-on.svg",
+  "see": "Same tap. On, the page’s shape appears right away."
+ }
+}

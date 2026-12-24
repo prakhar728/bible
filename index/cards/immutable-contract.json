@@ -1,0 +1,31 @@
+{
+ "id": "immutable-contract",
+ "topic": "contract-patterns",
+ "name": "Immutable contract",
+ "when": "either",
+ "say": "Make rules that nobody can change, even me",
+ "what": "Code with no way to upgrade it, so users don’t have to trust whoever runs it. The catch: bugs can’t be patched either. Fixing one means a new contract and moving everyone across.",
+ "tell": "Deploy with no proxy, no upgrade function and no admin who can swap logic. Test and audit before launch, and plan how people would move to a new version. Solana: remove the program’s upgrade authority (`--final`). Sui: call make_immutable on the upgrade capability. Also check for owner-only settings, which can still change behaviour.",
+ "words": "cannot upgrade unchangeable final no proxy renounce trustless frozen code",
+ "image": "pictures/immutable-contract.svg",
+ "url": "https://ethereum.org/developers/docs/smart-contracts/upgrading/",
+ "pick": "Pick this if the rules are small and should never move.",
+ "links": [
+  "uups-proxy",
+  "program-upgrade-authority",
+  "move-package-upgrade"
+ ],
+ "next": [
+  {
+   "ask": "How do you check it first?",
+   "of": [
+    "smart-contract-audit",
+    "invariant-testing",
+    "audit-contest",
+    "formal-verification-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

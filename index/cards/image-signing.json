@@ -1,0 +1,39 @@
+{
+ "id": "image-signing",
+ "topic": "cloud-security",
+ "name": "Image signing",
+ "when": "later",
+ "say": "Only run containers that we built",
+ "what": "Attaching a signature to a container image, then checking it before the image runs, so a swapped or unknown image is refused. It proves who signed, not that the code is safe. Signing without checking does nothing.",
+ "tell": "Sign in CI, by digest rather than tag, after the image passes its checks. Make the cluster or platform refuse images without a signature from the identity you expect, and try that with an unsigned image. Don't use Docker Content Trust: it is being retired.",
+ "words": "container signature verify trusted images supply chain untampered swapped",
+ "image": "pictures/image-signing.svg",
+ "try": {
+  "off": "pictures/image-signing-off.svg",
+  "on": "pictures/image-signing-on.svg",
+  "see": "A swapped image arrives. On, the gate checks the seal and refuses it."
+ },
+ "url": "https://kubernetes.io/docs/tasks/administer-cluster/verify-signed-artifacts/",
+ "links": [
+  "sigstore",
+  "provenance-attestation",
+  "code-signing"
+ ],
+ "next": [
+  {
+   "ask": "Which signing tool?",
+   "of": [
+    "cosign",
+    "notation"
+   ]
+  },
+  {
+   "ask": "Who turns unsigned ones away?",
+   "of": [
+    "kyverno",
+    "admission-control"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

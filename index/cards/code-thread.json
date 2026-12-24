@@ -1,0 +1,44 @@
+{
+ "id": "code-thread",
+ "topic": "many-at-once",
+ "name": "Code thread",
+ "when": "either",
+ "say": "A second worker inside the same program",
+ "what": "A line of execution inside a process. Threads share the same memory, which makes passing data easy and muddling it just as easy. The system can switch between them at almost any moment.",
+ "tell": "Use a few threads for blocking or heavy work, not one per tiny job. Protect every piece of shared changing data, join or stop threads before exiting, and only touch the screen from the UI thread where the platform requires it. Python: the usual build won’t speed up calculating with threads; use processes.",
+ "words": "multithreading os background worker spawn multiple threads",
+ "image": "pictures/code-thread.svg",
+ "aka": [
+  "Thread of execution"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Thread_(computing)",
+ "links": [
+  "thread-pool",
+  "virtual-thread",
+  "context-switch"
+ ],
+ "pick": "Pick this for blocking work in a language with real threads.",
+ "next": [
+  {
+   "ask": "What keeps shared data safe?",
+   "of": [
+    "mutex",
+    "channel",
+    "atomic-operation",
+    "read-write-lock",
+    "immutable-data"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "race",
+    "data-race",
+    "deadlock",
+    "starvation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

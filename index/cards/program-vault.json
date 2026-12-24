@@ -1,0 +1,36 @@
+{
+ "id": "program-vault",
+ "topic": "contract-patterns",
+ "name": "PDA vault",
+ "when": "now",
+ "say": "Let my Solana program hold the money",
+ "what": "An account at an address that has no private key, so only your program can sign to move what’s inside. The program’s own checks are then the whole lock.",
+ "tell": "Derive the vault from seeds that name exactly who and what it belongs to (user, pool, mint). Check the signer and the stored owner before any withdrawal, then sign the transfer with those seeds. Store and reuse the canonical bump. Remember that whoever can upgrade the program can change the rules.",
+ "words": "program owned account invoke_signed seeds custody treasury hold funds",
+ "image": "pictures/program-vault.svg",
+ "url": "https://www.anchor-lang.com/docs/basics/cpi",
+ "links": [
+  "solana-pda",
+  "per-user-account",
+  "escrow-contract"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "anchor",
+    "pinocchio",
+    "solana-native-rust"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-substitution",
+    "missing-signer-check"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

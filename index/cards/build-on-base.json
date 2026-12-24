@@ -1,0 +1,54 @@
+{
+ "id": "build-on-base",
+ "topic": "evm-chains",
+ "name": "Build on Base",
+ "when": "either",
+ "say": "Build where Coinbase users already are",
+ "what": "What you actually change when you deploy here: Ethereum tools work as they are, blocks come every 0.2 seconds, and fees are ETH. The catch: one sequencer, and the official withdrawal to Ethereum takes days.",
+ "tell": "Target Base Sepolia (chain 84532), then Base (8453). Explorer: basescan.org. Test ETH: a faucet listed under Get Funds in Base's docs. Use your own RPC provider in production. Blocks take 0.2 seconds, so never count blocks as time. Base retired Flashblocks in November 2026, so drop old Flashblocks code.",
+ "words": "deploy l2 rollup sepolia basescan coinbase onchain app fast blocks",
+ "image": "pictures/build-on-base.svg",
+ "url": "https://docs.base.org/get-started/connect-to-base",
+ "pick": "Pick this to reach people who already use Coinbase.",
+ "links": [
+  "base",
+  "builder-code",
+  "sequencer-down"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you build and test it?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "remix"
+   ]
+  },
+  {
+   "ask": "How will your app talk to it?",
+   "of": [
+    "viem",
+    "wagmi",
+    "ethers",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "How will people connect a wallet?",
+   "of": [
+    "eip-6963",
+    "walletconnect",
+    "embedded-wallet"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

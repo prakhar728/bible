@@ -1,0 +1,28 @@
+{
+ "id": "kubernetes-rbac",
+ "topic": "cloud-security",
+ "name": "Kubernetes RBAC",
+ "when": "now",
+ "say": "Who can do what inside my cluster?",
+ "what": "Rules that say which users and programs may do which actions on which things in a cluster, through roles and bindings. Rules only add rights; there is no deny. Binding someone to cluster-admin gives them everything.",
+ "tell": "Prefer a Role and RoleBinding in one namespace over cluster-wide ones, avoid * wildcards, and give each app its own service account. Treat rights to read Secrets or create pods as very powerful. Check with kubectl auth can-i and review the bindings regularly.",
+ "words": "role based access control rolebinding clusterrole k8s permissions",
+ "image": "pictures/kubernetes-rbac.svg",
+ "url": "https://kubernetes.io/docs/reference/access-authn-authz/rbac/",
+ "links": [
+  "roles-and-permissions",
+  "least-privilege",
+  "service-account"
+ ],
+ "next": [
+  {
+   "ask": "How will you check the grants?",
+   "of": [
+    "kubescape",
+    "access-review"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "package-json",
+ "topic": "javascript-tools",
+ "name": "package.json",
+ "when": "now",
+ "say": "The file that lists what my app needs",
+ "what": "A small text file at the top of a JavaScript project: its name, its commands (scripts) and the packages it depends on. It must be strict JSON, so no comments or trailing commas.",
+ "tell": "Keep one package.json per package. Put what the app needs to run under dependencies and build or test tools under devDependencies. Set \"private\": true if it must never be published, \"type\": \"module\" for ES modules, and put every routine command under scripts.",
+ "words": "manifest dependencies devdependencies scripts engines type module",
+ "url": "https://docs.npmjs.com/cli/v11/configuring-npm/package-json/",
+ "image": "pictures/package-json.svg",
+ "links": [
+  "dependency",
+  "version-range",
+  "lockfile-js"
+ ],
+ "next": [
+  {
+   "ask": "How will files share code?",
+   "of": [
+    "es-modules",
+    "commonjs"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

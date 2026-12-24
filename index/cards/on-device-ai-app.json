@@ -1,0 +1,46 @@
+{
+ "id": "on-device-ai-app",
+ "topic": "on-device-ai",
+ "name": "On-device AI",
+ "when": "either",
+ "say": "Add AI features without paying for servers",
+ "what": "The model runs on the visitor’s phone, computer or gadget, so it can work offline and nothing has to be sent away. The catch: small models, a download, and many different devices to satisfy.",
+ "tell": "Name the one job first (hear, see, search or write), then the platforms, then the oldest device you support. Try the model the system or a ready library already offers before shipping your own. Keep a plain fallback for devices that can't, and test in airplane mode.",
+ "words": "edge ai local inference offline no api bill private mobile browser ml",
+ "image": "pictures/on-device-ai-app.svg",
+ "url": "https://developers.google.com/edge/litert/inference",
+ "links": [
+  "on-device-model",
+  "offline-ai-app",
+  "local-vs-cloud"
+ ],
+ "kinds": [
+  "on-device-vision",
+  "on-device-speech",
+  "on-device-embedding"
+ ],
+ "next": [
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "on-device-iphone",
+    "on-device-android",
+    "browser-inference",
+    "react-native-executorch",
+    "chrome-built-in-ai",
+    "local-models",
+    "tiny-ml"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "phone-memory-limit",
+    "battery-heat",
+    "model-warm-up"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

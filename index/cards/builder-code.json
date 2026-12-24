@@ -1,0 +1,23 @@
+{
+ "id": "builder-code",
+ "topic": "evm-chains",
+ "name": "Builder code",
+ "when": "later",
+ "say": "Get credit for the activity my app brings",
+ "what": "A short ID your app adds to the end of each transaction's data, so a chain can tell which app sent it. Base uses it for analytics and rewards (the ERC-8021 format). Leave it off and your traffic looks anonymous.",
+ "tell": "Base: register at Base Dashboard for a code and pass it as dataSuffix (viem 2.45.0 or later; with wagmi, pass it on each write call). Don't build payouts on the onchain registry. On Hyperliquid a “builder code” means something else: a fee on orders.",
+ "words": "erc-8021 data suffix dashboard rewards analytics track",
+ "image": "pictures/builder-code.svg",
+ "url": "https://docs.base.org/specifications/builder-codes/overview",
+ "links": [
+  "build-on-base",
+  "chain-grant",
+  "calldata"
+ ],
+ "try": {
+  "off": "pictures/builder-code-off.svg",
+  "on": "pictures/builder-code-on.svg",
+  "see": "Off, parcels arrive with no sender. On, each is tagged and your tally grows."
+ },
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "signature-nonce",
+ "topic": "contract-patterns",
+ "name": "Signature nonce",
+ "when": "now",
+ "say": "Let a signed OK work only once",
+ "what": "A number inside the signed message that the contract marks as used. Sending the same signature again fails. It must sit with the chain and contract in the message, or it can be reused elsewhere.",
+ "tell": "Put a nonce in every signed message and consume it in the same call that acts on it. Sequential nonces are simplest; unordered ones (a bitmap) let several approvals be open at once. Also bind the chain id, contract address and a deadline, and give people a way to cancel an unused nonce.",
+ "words": "replay used once number signed message counter meta reuse twice",
+ "image": "pictures/signature-nonce.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/api/utils#Nonces",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/api/utils#Nonces",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Nonces and keyed nonces for Solidity."
+  }
+ ],
+ "links": [
+  "signature-replay",
+  "typed-data-signing",
+  "permit2"
+ ],
+ "colour": "#a793f5"
+}

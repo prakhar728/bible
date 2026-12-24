@@ -1,0 +1,32 @@
+{
+ "id": "ibc-transfer",
+ "topic": "cross-chain",
+ "name": "IBC transfer",
+ "aka": [
+  "ICS-20",
+  "Token transfer"
+ ],
+ "when": "later",
+ "say": "Why is my token called ibc/7F1D…?",
+ "what": "Sending a token between Cosmos-style chains. The arriving copy is named by the path it took, shown as ibc/ and a long code, so the same coin sent two ways becomes two different tokens.",
+ "tell": "Use the established channel for each pair, set a timeout so failed sends refund, and show the readable name and origin chain next to the ibc/ code. Send a token back the way it came to unwrap it.",
+ "words": "ICS-20 cosmos denom trace channel voucher hash",
+ "image": "pictures/ibc-transfer.svg",
+ "ready": [
+  {
+   "name": "ibc-go",
+   "by": "IBC (LF Decentralized Trust)",
+   "url": "https://ibcprotocol.dev/docs/ibc-go/latest/apps/transfer/overview",
+   "code": "https://github.com/lfdt-ibc/ibc-go",
+   "licence": "Apache-2.0",
+   "note": "Go module for Cosmos SDK chains."
+  }
+ ],
+ "links": [
+  "ibc",
+  "ibc-relayer",
+  "wrapped-token"
+ ],
+ "url": "https://ibcprotocol.dev/docs/ibc-go/latest/apps/transfer/overview",
+ "colour": "#74a9f7"
+}

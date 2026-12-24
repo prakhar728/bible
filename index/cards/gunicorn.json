@@ -1,0 +1,34 @@
+{
+ "id": "gunicorn",
+ "topic": "python-tools",
+ "name": "Gunicorn",
+ "when": "later",
+ "say": "Serve many visitors at once in production",
+ "what": "A production server for Python web apps: one manager process keeps several workers answering and replaces any that die. It is made for Unix-like systems, not native Windows.",
+ "tell": "Run gunicorn module:app behind a proxy, starting with about (2 x CPU cores) + 1 workers and adjusting under load. For async apps add --worker-class asgi (stable from 25.1) or use a Uvicorn worker. Each worker has its own memory, so keep shared state in a database or cache.",
+ "words": "wsgi production server workers deploy green unicorn processes",
+ "image": "pictures/gunicorn.svg",
+ "try": {
+  "off": "pictures/gunicorn-off.svg",
+  "on": "pictures/gunicorn-on.svg",
+  "see": "A queue of visitors. Off, one worker serves them. On, four do."
+ },
+ "links": [
+  "django",
+  "flask",
+  "uvicorn"
+ ],
+ "pick": "Pick this to run Django or Flask on Linux.",
+ "url": "https://gunicorn.org/design/",
+ "ready": [
+  {
+   "name": "Gunicorn",
+   "by": "Benoît Chesneau and volunteers",
+   "url": "https://gunicorn.org",
+   "code": "https://github.com/benoitc/gunicorn",
+   "licence": "MIT",
+   "note": "WSGI, and now ASGI, with workers."
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "deadline-check",
+ "topic": "contract-patterns",
+ "name": "Signature deadline",
+ "when": "now",
+ "say": "This offer should expire",
+ "what": "The signer or sender sets a latest time, and the contract refuses anything later. Without it, an old signed message or a stuck trade can run days later, at a price nobody wants now.",
+ "tell": "Take a deadline as part of what the user signs or sends, and reject the call once block.timestamp is past it. The deadline must come from the user: a contract that fills in the current time itself always passes. Pair it with a minimum amount for swaps and a nonce for signatures.",
+ "words": "expiry valid until expired stale signature timeout swap time limit cut off",
+ "image": "pictures/deadline-check.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-2612",
+ "aka": [
+  "Expiry"
+ ],
+ "links": [
+  "timestamp-dependence",
+  "signature-nonce",
+  "slippage-tolerance"
+ ],
+ "colour": "#a793f5"
+}

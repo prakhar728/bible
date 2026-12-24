@@ -1,0 +1,24 @@
+{
+ "id": "model-download-ux",
+ "topic": "on-device-ai",
+ "name": "Downloading the model",
+ "when": "either",
+ "say": "A big download before it can do anything",
+ "what": "Fetching the model after install, with the size shown, a progress bar and a way to resume. People give up on a frozen screen, and on mobile data a large file costs them money.",
+ "tell": "Say the size and why before starting, wait for a tap, prefer Wi-Fi, show real progress, resume after a break and verify a checksum. Let people use the rest of the app meanwhile, and offer a way to delete the model.",
+ "words": "first run large file wifi resume on demand waiting",
+ "image": "pictures/model-download-ux.svg",
+ "url": "https://developer.chrome.com/docs/ai/inform-users-of-model-download",
+ "links": [
+  "progress-bar",
+  "checksum",
+  "model-caching-browser"
+ ],
+ "pick": "Pick this when the model is large or only some people need it.",
+ "try": {
+  "off": "pictures/model-download-ux-off.svg",
+  "on": "pictures/model-download-ux-on.svg",
+  "see": "The same download. With progress, you can tell it isn’t stuck."
+ },
+ "colour": "#56c7c0"
+}

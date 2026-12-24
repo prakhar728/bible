@@ -1,0 +1,38 @@
+{
+ "id": "nextjs-security",
+ "topic": "nextjs-deep",
+ "name": "Next.js data security",
+ "when": "now",
+ "say": "Is my Next.js app safe?",
+ "what": "Checking where a Next.js app usually leaks: actions and API routes anyone can call, secrets or extra fields sent to the browser, checks done only in proxy or a layout, and old versions. Passing the list doesn’t prove it is safe.",
+ "tell": "Next.js: in every Server Action and Route Handler check sign-in, ownership and input, ideally in one server-only data layer. Return only the fields a screen needs. Never guard with proxy or a layout alone. Keep secrets out of NEXT_PUBLIC_. Stay patched: December 2026’s fixes are in 16.5.2 and 15.5.31.",
+ "words": "secure audit hacked vulnerable harden leak protect before launch",
+ "url": "https://nextjs.org/docs/app/guides/data-security",
+ "image": "pictures/nextjs-security.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "security-check",
+  "server-actions",
+  "nextjs-env"
+ ],
+ "next": [
+  {
+   "ask": "How will you lock it down?",
+   "of": [
+    "nextjs-auth",
+    "server-only",
+    "nextjs-upgrade",
+    "content-security-policy"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "broken-access-control",
+    "idor",
+    "exposed-secrets"
+   ],
+   "maybe": true
+  }
+ ]
+}

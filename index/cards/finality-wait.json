@@ -1,0 +1,23 @@
+{
+ "id": "finality-wait",
+ "topic": "cross-chain",
+ "name": "Waiting for finality",
+ "when": "later",
+ "say": "Why is my bridge transfer still waiting?",
+ "what": "A careful bridge waits until the sending chain can no longer undo your deposit before paying out. Some offer a fast lane that pays sooner and carries the risk of a reorg, for a fee or within a limit.",
+ "tell": "Show which step is pending and an honest estimate per source chain, never a spinner alone. CCTP from Ethereum: Standard about 15–19 minutes, Fast about 20 seconds. Cap the value allowed through any early lane.",
+ "words": "pending slow transfer soft hard fast transfer attestation minutes",
+ "image": "pictures/finality-wait.svg",
+ "try": {
+  "off": "pictures/finality-wait-off.svg",
+  "on": "pictures/finality-wait-on.svg",
+  "see": "Off, it pays before the block is safe, then the block vanishes. On, it waits."
+ },
+ "links": [
+  "finality",
+  "chain-reorg",
+  "confirmations"
+ ],
+ "url": "https://developers.circle.com/cctp/concepts/finality-and-block-confirmations",
+ "colour": "#74a9f7"
+}

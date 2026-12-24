@@ -1,0 +1,41 @@
+{
+ "id": "quantised-model-size",
+ "topic": "on-device-ai",
+ "name": "Shrinking a model",
+ "when": "either",
+ "say": "The model is far too big for my app",
+ "what": "Fewer bits per number, a smaller model to begin with, or a student trained to copy a big one. Each saves download, memory and often battery, and each can cost some accuracy.",
+ "tell": "Start by picking a smaller model made for phones. Then try 8-bit quantisation (LiteRT’s docs show about 4x smaller from 32-bit), and go lower only if your test examples still pass. Measure file size, memory, speed and accuracy each time.",
+ "words": "compress int8 smaller weights mobile footprint",
+ "image": "pictures/quantised-model-size.svg",
+ "url": "https://apple.github.io/coremltools/docs-guides/source/opt-overview.html",
+ "links": [
+  "quantisation",
+  "small-model",
+  "distillation"
+ ],
+ "try": {
+  "off": "pictures/quantised-model-size-off.svg",
+  "on": "pictures/quantised-model-size-on.svg",
+  "see": "The same model and the same phone. Squeezed, it fits with room to spare."
+ },
+ "pick": "Start here: it helps download, memory and speed.",
+ "next": [
+  {
+   "ask": "How will you shrink it?",
+   "of": [
+    "quantisation",
+    "small-model",
+    "distillation"
+   ]
+  },
+  {
+   "ask": "Is it still good enough?",
+   "of": [
+    "conversion-check"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

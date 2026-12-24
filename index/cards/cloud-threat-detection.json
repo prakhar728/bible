@@ -1,0 +1,33 @@
+{
+ "id": "cloud-threat-detection",
+ "topic": "cloud-security",
+ "name": "Cloud threat detection",
+ "when": "later",
+ "say": "Ring a bell if someone is misusing my account",
+ "what": "A service that reads your cloud's logs and traffic records and raises an alert on signs such as odd sign-ins, coin mining or data leaving. It tells you; it doesn't usually stop it. Alerts nobody reads are worth nothing.",
+ "tell": "Turn it on in every account and region you have, send serious findings to a person who will answer, and write down what they do first. Test the alert path with the provider's sample findings. AWS: GuardDuty. Azure: Defender for Cloud. Google Cloud: Security Command Center. Each costs money at some level.",
+ "words": "guardduty defender security command center intrusion alerts mining suspicious behaviour",
+ "image": "pictures/cloud-threat-detection.svg",
+ "try": {
+  "off": "pictures/cloud-threat-detection-off.svg",
+  "on": "pictures/cloud-threat-detection-on.svg",
+  "see": "A stranger starts mining. On, the tower spots it."
+ },
+ "url": "https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html",
+ "links": [
+  "cloud-posture",
+  "runtime-security",
+  "cloud-audit-logs"
+ ],
+ "next": [
+  {
+   "ask": "What if it rings?",
+   "of": [
+    "containment",
+    "incident-response-plan"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

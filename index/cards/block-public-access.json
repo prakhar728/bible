@@ -1,0 +1,23 @@
+{
+ "id": "block-public-access",
+ "topic": "cloud-security",
+ "name": "Block Public Access",
+ "when": "now",
+ "say": "Never let a file go public by accident",
+ "what": "A master switch on cloud storage that overrides any rule or setting that would open files to the whole internet. It protects against mistakes. Sites that are meant to be public need another door, such as a delivery network.",
+ "tell": "Switch public blocking on for the whole account or organisation, not bucket by bucket. Share single files with expiring links and serve public sites through a CDN that alone may read the bucket. Amazon S3 blocks new buckets by default; check old ones. Azure and Google Cloud have their own equivalent setting.",
+ "words": "bpa bucket public off switch prevent leak storage acl",
+ "image": "pictures/block-public-access.svg",
+ "try": {
+  "off": "pictures/block-public-access-off.svg",
+  "on": "pictures/block-public-access-on.svg",
+  "see": "A bad rule opens the files. On, the shutter still keeps strangers out."
+ },
+ "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html",
+ "links": [
+  "public-bucket",
+  "presigned-url",
+  "org-guardrail"
+ ],
+ "colour": "#74a9f7"
+}

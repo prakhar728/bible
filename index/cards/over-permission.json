@@ -1,0 +1,29 @@
+{
+ "id": "over-permission",
+ "topic": "cloud-security",
+ "name": "Excessive permissions",
+ "when": "either",
+ "say": "That little script can delete everything",
+ "what": "A person or program holds far more rights than its job needs, often from a broad admin role given to get something working. It is harmless until the key or the program is taken over, and then the damage has no edge.",
+ "tell": "List each identity with its admin or wildcard grants. Replace them with rules for the actions it really uses, starting with the ones exposed to the internet or to CI. Remove in small steps and watch for denied requests. Never fix a “permission denied” by granting admin.",
+ "words": "too many permissions over-privileged admin access wildcard star policy broad rights",
+ "image": "pictures/over-permission.svg",
+ "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+ "links": [
+  "least-privilege",
+  "blast-radius",
+  "iam-policy"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "least-privilege",
+    "unused-access",
+    "just-in-time-access",
+    "org-guardrail"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

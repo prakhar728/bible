@@ -1,0 +1,54 @@
+{
+ "id": "mood-app",
+ "topic": "everyday-apps",
+ "name": "Mood app",
+ "when": "either",
+ "say": "Track how I feel over time",
+ "what": "An app for a quick daily check-in on how you feel. The data is very sensitive, and the app cannot diagnose or treat anything.",
+ "tell": "Build the smallest version first: pick a face, add an optional note, see a month at a glance. Keep it on the device by default. Make no diagnosis or advice, and show where to find real help in the person’s country.",
+ "words": "feelings emotions check in mental wellbeing tracker diary happy sad",
+ "pick": "Pick this for one-tap check-ins; a journal is for writing.",
+ "links": [
+  "journal-app",
+  "calendar-heatmap",
+  "biometric-unlock"
+ ],
+ "image": "pictures/mood-app.svg",
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "calendar-heatmap",
+    "biometric-unlock",
+    "line-chart",
+    "scheduled-notification"
+   ]
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "expo",
+    "flutter",
+    "swift-ui-ios",
+    "jetpack-compose"
+   ]
+  },
+  {
+   "ask": "Where is it saved?",
+   "of": [
+    "sqlite",
+    "local-first"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "encrypted-backup",
+    "data-export",
+    "app-backup-leak"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

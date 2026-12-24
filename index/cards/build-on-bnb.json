@@ -1,0 +1,54 @@
+{
+ "id": "build-on-bnb",
+ "topic": "evm-chains",
+ "name": "Build on BNB Chain",
+ "when": "either",
+ "say": "Reach people who use Binance",
+ "what": "Deploying to BNB Smart Chain: Solidity runs, fees are in BNB and blocks come in under a second. A small set of validators runs it. The public mainnet RPC refuses eth_getLogs, so reading past events needs another provider.",
+ "tell": "Test on BSC testnet (chain 97), deploy to BNB Smart Chain (56). Explorer: bscscan.com. Test BNB: the faucet page in BNB Chain's docs. Use a paid or third-party RPC or an indexer for event history.",
+ "words": "deploy bsc binance smart bscscan tbnb low fees logs",
+ "image": "pictures/build-on-bnb.svg",
+ "url": "https://docs.bnbchain.org/bnb-smart-chain/developers/json_rpc/json-rpc-endpoint/",
+ "pick": "Pick this if your users already hold BNB.",
+ "links": [
+  "bnb-chain",
+  "indexer",
+  "validator"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you build and test it?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "remix"
+   ]
+  },
+  {
+   "ask": "How will your app talk to it?",
+   "of": [
+    "viem",
+    "wagmi",
+    "ethers",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "How will people connect a wallet?",
+   "of": [
+    "eip-6963",
+    "walletconnect",
+    "embedded-wallet"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

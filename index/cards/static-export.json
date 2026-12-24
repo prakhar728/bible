@@ -1,0 +1,31 @@
+{
+ "id": "static-export",
+ "topic": "nextjs-deep",
+ "name": "Static export",
+ "when": "either",
+ "say": "Just give me plain files to upload",
+ "what": "The build turns your site into ordinary HTML, CSS and JavaScript files that any web host can serve, with no server of yours. You lose everything that needs one: Server Actions, proxy, cookies, refreshing saved pages and built-in image resizing.",
+ "tell": "Next.js: set output: \"export\" and upload the out/ folder. Give dynamic routes generateStaticParams. Turn cacheComponents and partialPrefetching off (new apps have them on). Use a custom image loader or plain images. On your own web server, map /about to about.html; under a sub-path, set basePath.",
+ "words": "output export out folder html only no server upload anywhere spa",
+ "url": "https://nextjs.org/docs/app/guides/static-exports",
+ "image": "pictures/static-export.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "static-site-generation",
+  "generate-static-params",
+  "self-host-nextjs"
+ ],
+ "pick": "Pick this if no page needs a server.",
+ "next": [
+  {
+   "ask": "Where will the files live?",
+   "of": [
+    "cloudflare-workers",
+    "netlify",
+    "github-pages",
+    "object-storage",
+    "caddy"
+   ]
+  }
+ ]
+}

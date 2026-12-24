@@ -1,0 +1,34 @@
+{
+ "id": "deletion-test",
+ "topic": "privacy-testing",
+ "name": "Deletion test",
+ "when": "now",
+ "say": "When someone deletes, is it really gone?",
+ "what": "Deleting a test account and then hunting for its traces in every database, file store, search index, log, backup and outside service. Legal duties to keep some records differ by country and should be written down.",
+ "tell": "Create an account full of planted fake values, use every feature, delete it in the app, wait the time you promise, then search each place on your data map. Also check outside processors and that restoring a backup does not bring it back. Note what you keep and why.",
+ "words": "erase account verify gone leftover copies erasure check",
+ "image": "pictures/deletion-test.svg",
+ "url": "https://developer.apple.com/support/offering-account-deletion-in-your-app/",
+ "links": [
+  "account-deletion",
+  "right-to-be-forgotten",
+  "data-map"
+ ],
+ "try": {
+  "off": "pictures/deletion-test-off.svg",
+  "on": "pictures/deletion-test-on.svg",
+  "see": "The account is deleted. On, a search finds the copy left in a backup."
+ },
+ "pick": "Pick this if you say people can delete their data.",
+ "next": [
+  {
+   "ask": "Copies remain. How do you reach them?",
+   "of": [
+    "deletion-pipeline",
+    "delete-from-backups",
+    "crypto-shredding"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "email-otp",
+ "topic": "login-deep",
+ "name": "Emailed code",
+ "when": "either",
+ "say": "Email me a code to type in",
+ "what": "A short one-time code sent by email and typed into the same screen. It works on any device and survives mail scanners that open links. Whoever reads the inbox gets in, and a fake site can ask for it.",
+ "tell": "Send a random code of about 6 digits that works once, expires in about 10 minutes and dies after a few wrong tries. Limit how often one address can be sent a code. Say the same thing whether or not the account exists. NIST SP 800-63B does not allow email as an out-of-band factor, so offer passkeys for more.",
+ "words": "email otp verification code one time password passwordless login 6 digit magic code",
+ "image": "pictures/email-otp.svg",
+ "url": "https://supabase.com/docs/guides/auth/auth-email-passwordless",
+ "links": [
+  "magic-link",
+  "one-time-code-input",
+  "sms-otp"
+ ],
+ "pick": "Pick this over a link when mail scanners or other devices bite.",
+ "next": [
+  {
+   "ask": "What slows guessing?",
+   "of": [
+    "brute-force-lockout",
+    "rate",
+    "captcha"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "phishing",
+    "account-enumeration",
+    "account-takeover"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

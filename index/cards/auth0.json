@@ -1,0 +1,40 @@
+{
+ "id": "auth0",
+ "topic": "login-deep",
+ "name": "Auth0",
+ "when": "either",
+ "say": "Rent a login page that does it all",
+ "what": "Okta’s hosted identity service: your app sends people to its login page and gets them back signed in. Many sign-in methods and company connections; cost rises with users and features.",
+ "tell": "Prefer its hosted Universal Login to your own password form. Use the official SDK with the authorization code flow and PKCE, list exact callback and logout URLs, and verify tokens on the server. Check which features your plan includes and how you would export users.",
+ "words": "okta auth0 universal login hosted identity tenant enterprise ciam",
+ "image": "pictures/auth0.svg",
+ "url": "https://auth0.com/docs/get-started/auth0-overview",
+ "links": [
+  "idaas",
+  "customer-identity",
+  "oauth-pkce"
+ ],
+ "pick": "Pick this for a mature, do-most-things hosted service.",
+ "next": [
+  {
+   "ask": "How should people sign in?",
+   "of": [
+    "social-login",
+    "passkey",
+    "password-login",
+    "email-otp",
+    "single-sign-on"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-takeover",
+    "oauth-misconfig",
+    "credential-stuffing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

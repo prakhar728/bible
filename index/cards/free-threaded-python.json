@@ -1,0 +1,23 @@
+{
+ "id": "free-threaded-python",
+ "topic": "python-tools",
+ "name": "Free-threaded Python",
+ "when": "later",
+ "say": "Let my threads use every core",
+ "what": "A separate build of Python with the global interpreter lock off, officially supported since 3.14 but not the default. Single-thread code runs a bit slower, and some packages switch the lock back on.",
+ "tell": "Try the free-threaded build (python3.14t or later) for CPU-bound threaded work and measure it against processes. Check that every compiled dependency supports it, confirm the lock stays off with sys._is_gil_enabled(), and protect shared data with locks.",
+ "words": "nogil parallel threads multicore 3.14t without lock",
+ "image": "pictures/free-threaded-python.svg",
+ "try": {
+  "off": "pictures/free-threaded-python-off.svg",
+  "on": "pictures/free-threaded-python-on.svg",
+  "see": "Four workers. Off, they take turns. On, all four move at once."
+ },
+ "links": [
+  "gil",
+  "multiprocessing"
+ ],
+ "pick": "Pick this to share memory between busy threads.",
+ "url": "https://docs.python.org/3/howto/free-threading-python.html",
+ "colour": "#74a9f7"
+}

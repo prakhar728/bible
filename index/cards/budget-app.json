@@ -1,0 +1,68 @@
+{
+ "id": "budget-app",
+ "topic": "everyday-apps",
+ "name": "Budget app",
+ "when": "either",
+ "say": "Show me where my money goes",
+ "what": "An app for planning spending and recording what you spend. It organises numbers; it does not give money advice, and connecting to banks depends on your country.",
+ "tell": "Build the smallest version first: add an expense with amount and category, set a monthly limit, show what is left. Store money in whole minor units such as cents. Do not give financial advice or ask for bank passwords.",
+ "words": "money expenses spending tracker finance wallet savings bills",
+ "pick": "Pick this for your own money; bill splitting is for groups.",
+ "links": [
+  "recurring-expense",
+  "minor-units",
+  "split-bill-app"
+ ],
+ "image": "pictures/budget-app.svg",
+ "ready": [
+  {
+   "name": "Actual",
+   "by": "Actual Budget community",
+   "url": "https://actualbudget.org",
+   "code": "https://github.com/actualbudget/actual",
+   "licence": "MIT",
+   "note": "Local-first envelope budgeting."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "recurring-expense",
+    "bar-chart",
+    "csv-import",
+    "csv-export"
+   ]
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "expo",
+    "progressive-web-app",
+    "flutter",
+    "swift-ui-ios",
+    "jetpack-compose"
+   ]
+  },
+  {
+   "ask": "Where is it saved?",
+   "of": [
+    "sqlite",
+    "indexeddb",
+    "local-first",
+    "supabase"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "minor-units",
+    "backup",
+    "biometric-unlock",
+    "data-export"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

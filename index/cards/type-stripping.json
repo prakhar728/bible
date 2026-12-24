@@ -1,0 +1,19 @@
+{
+ "id": "type-stripping",
+ "topic": "javascript-tools",
+ "name": "Type stripping",
+ "when": "either",
+ "say": "Can Node run TypeScript by itself?",
+ "what": "Current Node releases run .ts files by blanking out the types. Nothing is checked, tsconfig.json is ignored, and features that need real conversion, such as enums, fail.",
+ "tell": "Run node file.ts on Node 24.12 or newer. Set erasableSyntaxOnly, verbatimModuleSyntax and rewriteRelativeImportExtensions in tsconfig, write imports with their .ts ending, and type check with tsc in CI. .tsx files are not supported, and published packages must ship JavaScript.",
+ "words": "node run ts natively strip types no build erasable syntax experimental-strip-types",
+ "url": "https://nodejs.org/api/typescript.html",
+ "image": "pictures/type-stripping.svg",
+ "links": [
+  "tsx-runner",
+  "nodejs",
+  "typescript-config"
+ ],
+ "pick": "Pick this for simple scripts and servers with nothing to install.",
+ "colour": "#f5a25d"
+}

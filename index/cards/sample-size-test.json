@@ -1,0 +1,38 @@
+{
+ "id": "sample-size-test",
+ "topic": "product-analytics",
+ "name": "Test run length",
+ "when": "later",
+ "say": "How long should the test run?",
+ "what": "Before starting, work out how many visitors you need from today’s rate and the smallest change worth spotting, then turn that into days. Small changes need far more people; halving the change needs about four times as many.",
+ "tell": "Fix the sample size before launch (rough rule for 80% power at 95% confidence: 16 × variance ÷ difference², per group), run whole weeks, and don’t stop early. A 10% rate and a 20% relative lift needs about 3,600 per group.",
+ "words": "ab test calculator visitors needed minimum detectable mde power weeks",
+ "image": "pictures/sample-size-test.svg",
+ "url": "https://posthog.com/docs/experiments/sample-size-running-time",
+ "links": [
+  "sample-size",
+  "power-analysis",
+  "ab-test"
+ ],
+ "pick": "The plain, safe way: decide the size first, then wait.",
+ "next": [
+  {
+   "ask": "What can spoil it?",
+   "of": [
+    "peeking-problem",
+    "sample-ratio-mismatch",
+    "novelty-effect"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which tool runs the test?",
+   "of": [
+    "growthbook",
+    "posthog",
+    "statsig"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

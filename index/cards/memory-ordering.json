@@ -1,0 +1,18 @@
+{
+ "id": "memory-ordering",
+ "topic": "many-at-once",
+ "name": "Memory ordering",
+ "when": "later",
+ "say": "Why did the other core see it backwards?",
+ "what": "Compilers and processors may reorder reads and writes, so another thread can see them in a surprising order. x86 is strict about this; ARM is looser, so bugs can hide until then.",
+ "tell": "Use locks or channels, which order memory for you. With raw atomics, start with sequentially consistent ordering, weaken only with a written reason, and test on the weakest hardware you ship to.",
+ "words": "reordering memory model fence acquire release relaxed seqcst volatile atomics",
+ "image": "pictures/memory-ordering.svg",
+ "url": "https://doc.rust-lang.org/nomicon/atomics.html",
+ "links": [
+  "lock-free",
+  "data-race",
+  "atomic-operation"
+ ],
+ "colour": "#ee8db6"
+}

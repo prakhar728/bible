@@ -1,0 +1,35 @@
+{
+ "id": "flashblocks",
+ "topic": "evm-chains",
+ "name": "Flashblocks",
+ "when": "later",
+ "say": "Show it as done almost instantly",
+ "what": "A chain's sequencer sends out the next block in slices, about every 0.2 seconds, so apps hear early. A slice is a promise, not a final record. OP Stack now calls them Subblocks, and Base replaced them with 0.2-second blocks.",
+ "tell": "Use this only where your chain offers it (OP Mainnet: Subblocks; Unichain: Flashblocks). Query the pending block through a provider that supports it. Label the result as early, and confirm it in a sealed block before releasing anything of value.",
+ "words": "preconfirmation subblocks instant confirmation 200ms fast ux pending",
+ "image": "pictures/flashblocks.svg",
+ "url": "https://docs.optimism.io/op-stack/features/subblocks",
+ "aka": [
+  "Subblocks"
+ ],
+ "links": [
+  "finality",
+  "rollup-sequencer",
+  "build-on-optimism"
+ ],
+ "try": {
+  "off": "pictures/flashblocks-off.svg",
+  "on": "pictures/flashblocks-on.svg",
+  "see": "Off, you wait for the whole block. On, your payment shows in the first slice."
+ },
+ "next": [
+  {
+   "ask": "How will your app read them?",
+   "of": [
+    "viem",
+    "ethers"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

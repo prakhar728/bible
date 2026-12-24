@@ -1,0 +1,19 @@
+{
+ "id": "process",
+ "topic": "many-at-once",
+ "name": "Process",
+ "when": "either",
+ "say": "Run it apart so one crash spares the rest",
+ "what": "A running program with its own memory. One process can’t casually reach into another, so a crash usually stays put. Starting one and passing data between them costs more than with threads.",
+ "tell": "Use separate processes to isolate risky or heavy work, or to use more cores. Send data between them as messages, handle a child that exits unexpectedly, and stop children when the parent stops.",
+ "words": "program instance isolation child process separate memory spawn task manager",
+ "image": "pictures/process.svg",
+ "url": "https://en.wikipedia.org/wiki/Process_(computing)",
+ "links": [
+  "code-thread",
+  "multiprocessing",
+  "always-on-process"
+ ],
+ "pick": "Pick this when a crash or a greedy job must be kept apart.",
+ "colour": "#ee8db6"
+}

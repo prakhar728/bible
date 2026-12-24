@@ -1,0 +1,55 @@
+{
+ "id": "cloud-security-start",
+ "topic": "cloud-security",
+ "name": "Cloud security",
+ "when": "now",
+ "say": "How do I stop my cloud being broken into?",
+ "what": "Looking after your side of a rented cloud: who can sign in, what each key may do, what is open to the internet and what gets recorded. The provider secures the buildings and machines, not your settings.",
+ "tell": "Start with identities: no everyday use of the root or owner account, multi-factor sign-in for people, short-lived role credentials for programs. Then close public access to files and admin ports, turn on activity logs and billing alerts, and scan the account for risky settings. Note which parts the provider covers for each service you use.",
+ "words": "secure azure gcp tenant hacked protect infrastructure misconfiguration basics",
+ "image": "pictures/cloud-security-start.svg",
+ "url": "https://en.wikipedia.org/wiki/Cloud_computing_security",
+ "links": [
+  "cloud-audit-logs",
+  "billing-alert",
+  "shared-responsibility"
+ ],
+ "next": [
+  {
+   "ask": "Who may touch what?",
+   "of": [
+    "root-user",
+    "iam-role",
+    "iam-policy",
+    "account-separation"
+   ]
+  },
+  {
+   "ask": "What needs locking up?",
+   "of": [
+    "security-group",
+    "block-public-access",
+    "secrets-manager"
+   ]
+  },
+  {
+   "ask": "How will you find the mistakes?",
+   "of": [
+    "cloud-posture",
+    "prowler",
+    "iac-scanning"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "public-bucket",
+    "over-permission",
+    "leaked-cloud-key",
+    "denial-of-wallet"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

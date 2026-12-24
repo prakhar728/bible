@@ -1,0 +1,47 @@
+{
+ "id": "hotwire",
+ "topic": "vue-svelte-more",
+ "name": "Hotwire",
+ "when": "either",
+ "say": "Make my Rails app feel instant",
+ "what": "A set of tools from 37signals: Turbo swaps in HTML from the server without full reloads, Stimulus adds small bits of JavaScript. It comes with Rails but works with any server. Very app-like screens take more effort.",
+ "tell": "Build ordinary server-rendered pages and forms first, then add Turbo Frames for parts that update alone and Turbo Streams for live changes. Use Stimulus only for behaviour the server cannot do.",
+ "words": "turbo stimulus turbolinks 37signals frames streams partial reload",
+ "image": "pictures/hotwire.svg",
+ "links": [
+  "html-over-the-wire",
+  "dom-morphing",
+  "htmx"
+ ],
+ "url": "https://turbo.hotwired.dev/handbook/introduction",
+ "pick": "Pick this if you build with Rails.",
+ "ready": [
+  {
+   "name": "Turbo",
+   "by": "37signals and Hotwire team",
+   "url": "https://turbo.hotwired.dev",
+   "code": "https://github.com/hotwired/turbo",
+   "licence": "MIT",
+   "note": "The page-swapping half. Any server."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "render-host",
+    "railway",
+    "fly-io"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "playwright",
+    "rspec"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

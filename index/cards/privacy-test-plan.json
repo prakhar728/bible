@@ -1,0 +1,55 @@
+{
+ "id": "privacy-test-plan",
+ "topic": "privacy-testing",
+ "name": "Privacy test plan",
+ "when": "now",
+ "say": "How do I prove we don’t leak anything?",
+ "what": "A list of every privacy promise you made, each with a test that would fail if it were untrue. It covers only what you thought to check, so a clean run is evidence, never proof of no leaks.",
+ "tell": "List each promise from your privacy policy, store labels and screens as one checkable sentence. For each, write the test, the tool, the expected result and who runs it before release. Use a test account with made-up, unique values. Only test your own app or one you may test.",
+ "words": "verify claims prove no leaks audit yourself qa data protection testing masvs",
+ "image": "pictures/privacy-test-plan.svg",
+ "url": "https://mas.owasp.org/MASVS/12-MASVS-PRIVACY/",
+ "links": [
+  "privacy-promise-proof",
+  "canary-data",
+  "linddun"
+ ],
+ "next": [
+  {
+   "ask": "What leaves the device or stays on it?",
+   "of": [
+    "traffic-inspection",
+    "tracker-scan",
+    "storage-inspection",
+    "log-audit"
+   ]
+  },
+  {
+   "ask": "Can people take it back?",
+   "of": [
+    "consent-test",
+    "deletion-test",
+    "export-test"
+   ]
+  },
+  {
+   "ask": "How will you keep it true?",
+   "of": [
+    "privacy-regression-test",
+    "red-team-privacy",
+    "privacy-metrics"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "sdk-data-leak",
+    "pii-in-urls",
+    "insecure-local-storage",
+    "reidentification"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

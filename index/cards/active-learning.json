@@ -1,0 +1,23 @@
+{
+ "id": "active-learning",
+ "topic": "data-labelling",
+ "name": "Active learning",
+ "when": "later",
+ "say": "Only ask me about the hard ones",
+ "what": "The model picks which unlabelled items a person should label next, usually the ones it is least sure about. You may reach the same quality with fewer labels. It can chase junk or miss things it is wrongly sure of.",
+ "tell": "Loop: train on the labelled items, score the unlabelled ones, label a batch of the most uncertain plus a few random ones, retrain. Keep a test set picked at random, never by the model, and compare against random picking to see if it helps.",
+ "words": "smart sampling uncertain tag less choose what to do next iterate",
+ "image": "pictures/active-learning.svg",
+ "try": {
+  "off": "pictures/active-learning-off.svg",
+  "on": "pictures/active-learning-on.svg",
+  "see": "Off, you tag random dots. On, you tag the ones near the dividing line."
+ },
+ "url": "https://developers.google.com/machine-learning/glossary#active-learning",
+ "links": [
+  "pre-labelling",
+  "train-test-split",
+  "class-imbalance"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "cloud-audit-logs",
+ "topic": "cloud-security",
+ "name": "Cloud activity log",
+ "when": "now",
+ "say": "Who deleted that server, and when?",
+ "what": "The cloud's own record of who changed what through its console and programs. It is how you trace a break-in. Some kinds of records, especially reads of data, are off or short-lived until you set them up.",
+ "tell": "Send activity logs to storage in a separate account, keep them as long as your rules require, and stop ordinary admins deleting them. AWS CloudTrail: event history covers only 90 days of management events, so create a trail. Google Cloud: most Data Access logs are off until you enable them.",
+ "words": "cloudtrail audit history who did what investigation events record api calls",
+ "image": "pictures/cloud-audit-logs.svg",
+ "try": {
+  "off": "pictures/cloud-audit-logs-off.svg",
+  "on": "pictures/cloud-audit-logs-on.svg",
+  "see": "A setting gets changed. On, the record shows who did it."
+ },
+ "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html",
+ "links": [
+  "audit-log",
+  "log-retention",
+  "tamper-evident-log"
+ ],
+ "next": [
+  {
+   "ask": "Who will watch it?",
+   "of": [
+    "cloud-threat-detection",
+    "siem",
+    "anomaly-detection-security"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

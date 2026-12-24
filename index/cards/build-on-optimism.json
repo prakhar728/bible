@@ -1,0 +1,54 @@
+{
+ "id": "build-on-optimism",
+ "topic": "evm-chains",
+ "name": "Build on OP Mainnet",
+ "when": "either",
+ "say": "Deploy on the chain behind the OP kit",
+ "what": "OP Mainnet behaves almost like Ethereum, and other chains built on the same OP Stack behave much the same. You pay a charge for posting data to Ethereum on top of gas, and the official withdrawal takes about 7 days.",
+ "tell": "Test on OP Sepolia (chain 11155420), deploy to OP Mainnet (10). Explorer: explorer.optimism.io. Test ETH: console.optimism.io/faucet. Estimate the L1 data fee too (viem has OP Stack helpers). The public RPC is rate limited and has no websockets.",
+ "words": "deploy op sepolia superchain l2 rollup interop mainnet",
+ "image": "pictures/build-on-optimism.svg",
+ "url": "https://docs.optimism.io/op-mainnet/network-information/connecting-to-op",
+ "pick": "Pick this if you may later want your own OP Stack chain.",
+ "links": [
+  "optimism",
+  "op-stack",
+  "l1-data-fee"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you build and test it?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "remix"
+   ]
+  },
+  {
+   "ask": "How will your app talk to it?",
+   "of": [
+    "viem",
+    "wagmi",
+    "ethers",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "How will people connect a wallet?",
+   "of": [
+    "eip-6963",
+    "walletconnect",
+    "embedded-wallet"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

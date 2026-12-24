@@ -1,0 +1,58 @@
+{
+ "id": "racing-game",
+ "topic": "game-kinds",
+ "name": "Racing game",
+ "when": "either",
+ "say": "Drive fast and beat the others round",
+ "what": "Cars, karts or anything else racing to the line, from arcade fun to careful simulation. Most of the work is how the vehicle steers and grips; real physics often feels worse.",
+ "tell": "Make a racing game and decide first: arcade or simulation. Keep the first version small, for example: one car, one looping track, a lap timer and checkpoints that stop shortcuts. Tune steering before art. Watch out for: slippery handling, a camera that jerks and rivals that are hopeless or unbeatable.",
+ "words": "driving cars karts track laps arcade sim",
+ "image": "pictures/racing-game.svg",
+ "pick": "Pick this if driving itself is fun to you, over levels and story.",
+ "url": "https://en.wikipedia.org/wiki/Racing_video_game",
+ "ready": [
+  {
+   "name": "SuperTuxKart",
+   "by": "SuperTuxKart team",
+   "url": "https://supertuxkart.net/",
+   "code": "https://github.com/supertuxkart/stk-code",
+   "licence": "GPL-3.0",
+   "note": "Full kart racer. Art has mixed licences."
+  }
+ ],
+ "links": [
+  "drifting",
+  "ghost-replay",
+  "rubber-banding"
+ ],
+ "next": [
+  {
+   "ask": "Which engine?",
+   "of": [
+    "godot",
+    "unity",
+    "unreal-engine",
+    "gamemaker",
+    "construct-3"
+   ]
+  },
+  {
+   "ask": "What does it need first?",
+   "of": [
+    "vehicle-physics",
+    "camera-follow",
+    "hud"
+   ]
+  },
+  {
+   "ask": "Who do you race?",
+   "of": [
+    "ghost-replay",
+    "steering-behaviour",
+    "matchmaking"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

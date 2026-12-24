@@ -1,0 +1,19 @@
+{
+ "id": "arcium",
+ "topic": "fhe-mpc-kits",
+ "name": "Arcium",
+ "when": "either",
+ "say": "Hidden inputs for a Solana program",
+ "what": "A network that computes on encrypted inputs for Solana apps using multi-party computation. You write the hidden part in Rust with its Arcis framework. Inputs stay private if one node in the cluster is honest, but a failing node can stop the job.",
+ "tell": "Write the secret logic in Arcis and the on-chain part with Anchor. Test with arcium test locally, then on devnet, and keep loops and branches small. Check which cluster you use and who runs its nodes. What you reveal and the Solana transaction stay public. Inputs are locked with X25519: if they must stay secret for years, check current guidance.",
+ "words": "mpc arcis encrypted onchain private computation cerberus mxe hidden state",
+ "image": "pictures/arcium.svg",
+ "links": [
+  "anchor",
+  "multi-party-computation",
+  "oblivious-program"
+ ],
+ "url": "https://docs.arcium.com/developers",
+ "pick": "Pick this for hidden values in a Solana app.",
+ "colour": "#a793f5"
+}

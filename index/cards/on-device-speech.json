@@ -1,0 +1,30 @@
+{
+ "id": "on-device-speech",
+ "topic": "on-device-ai",
+ "name": "Speech on the phone",
+ "when": "either",
+ "say": "Let them talk to it with no signal",
+ "what": "Turning speech into text, or speaking back, with models on the phone. Recordings can stay there. Language coverage and accuracy depend on the device, and noise and names still trip it up.",
+ "tell": "Check at run time that your language works on the device, ask for the microphone only when needed, show when it is listening, and let people correct the text. Say plainly if any path sends audio to a server.",
+ "words": "offline speech recognition dictation voice command stt mobile",
+ "image": "pictures/on-device-speech.svg",
+ "url": "https://developer.apple.com/documentation/speech/speechanalyzer",
+ "links": [
+  "local-speech-model",
+  "voice-activity-detection",
+  "wake-word"
+ ],
+ "pick": "Pick this if people talk to the app.",
+ "next": [
+  {
+   "ask": "What turns speech into text?",
+   "of": [
+    "speech-analyzer",
+    "android-speech-recognizer",
+    "sherpa-onnx",
+    "whisper-cpp"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

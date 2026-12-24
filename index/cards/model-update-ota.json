@@ -1,0 +1,33 @@
+{
+ "id": "model-update-ota",
+ "topic": "on-device-ai",
+ "name": "Updating the model",
+ "when": "either",
+ "say": "Improve the AI without a new app release",
+ "what": "Sending a new model file to installed apps over the network. Fixes arrive fast, but a bad or half-downloaded model breaks the feature for everyone, and old app versions may not read new files.",
+ "tell": "Give each model a version and the app versions it fits, verify a signature or checksum, keep the old one until the new one passes a test run, release to a few first and keep a way back. Check store rules: send model data, not new code. Play AI packs change only with an app release.",
+ "words": "over the air model version swap remote download",
+ "image": "pictures/model-update-ota.svg",
+ "url": "https://developer.apple.com/documentation/coreml/downloading-and-compiling-a-model-on-the-user-s-device",
+ "links": [
+  "model-download-ux",
+  "model-registry",
+  "play-ai-delivery"
+ ],
+ "try": {
+  "off": "pictures/model-update-ota-off.svg",
+  "on": "pictures/model-update-ota-on.svg",
+  "see": "A broken new model arrives. Checked first, the old one keeps working."
+ },
+ "next": [
+  {
+   "ask": "Is the new one better?",
+   "of": [
+    "regression-eval",
+    "conversion-check"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

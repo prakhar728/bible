@@ -1,0 +1,29 @@
+{
+ "id": "google-dp-library",
+ "topic": "fhe-mpc-kits",
+ "name": "Google DP library",
+ "when": "either",
+ "say": "Add privacy noise in Java, Go or C++",
+ "what": "Google's open libraries for differentially private counts, sums, averages and more, plus pipeline tools for big data. The low-level pieces don't limit how much one person contributes, so that part is on you.",
+ "tell": "Prefer the end-to-end tools (Privacy on Beam for Go, PipelineDP4j for Java and Kotlin), which bound each person's contribution. With the low-level libraries, bound it yourself first. Read the listed floating point weaknesses and prefer integer versions where people can shape the input.",
+ "words": "pipelinedp4j privacy on beam laplace gaussian noise dp counts",
+ "image": "pictures/google-dp-library.svg",
+ "links": [
+  "opendp",
+  "differential-privacy",
+  "privacy-budget"
+ ],
+ "url": "https://github.com/google/differential-privacy",
+ "pick": "Pick this if your stack is Java, Go or C++.",
+ "ready": [
+  {
+   "name": "Differential privacy libraries",
+   "by": "Google",
+   "url": "https://github.com/google/differential-privacy",
+   "code": "https://github.com/google/differential-privacy",
+   "licence": "Apache-2.0",
+   "note": "C++, Go, Java. Not an official product."
+  }
+ ],
+ "colour": "#a793f5"
+}

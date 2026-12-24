@@ -1,0 +1,33 @@
+{
+ "id": "asset-inventory",
+ "topic": "network-defence",
+ "name": "Asset inventory",
+ "when": "now",
+ "say": "What machines do we even have?",
+ "what": "A kept-up list of every laptop, server, device and cloud service, with an owner for each. You cannot protect or update a machine you forgot about.",
+ "tell": "List each asset with owner, purpose, location and whether it is patched and monitored. Fill it from your cloud, device manager and network, compare them regularly and remove or claim anything unknown.",
+ "words": "hardware list device register cmdb shadow it unknown devices cis control",
+ "image": "pictures/asset-inventory.svg",
+ "url": "https://www.cisecurity.org/controls/inventory-and-control-of-enterprise-assets",
+ "ready": [
+  {
+   "name": "NetBox",
+   "by": "NetBox community",
+   "url": "https://github.com/netbox-community/netbox",
+   "code": "https://github.com/netbox-community/netbox",
+   "licence": "Apache-2.0",
+   "note": "For network gear, servers and addresses."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What do you check next?",
+   "of": [
+    "port-scan",
+    "patch-management",
+    "attack-surface"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

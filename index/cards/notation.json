@@ -1,0 +1,29 @@
+{
+ "id": "notation",
+ "topic": "cloud-security",
+ "name": "Notation",
+ "when": "either",
+ "say": "Sign images with our own certificates",
+ "what": "A command-line tool from the Notary Project that signs images and other registry files with certificates you choose, and stores the signature beside them. You manage the certificates, and your registry must support it.",
+ "tell": "Keep the signing key in a key service or hardware module, not on the build machine. Write a trust policy that names which certificates may sign which repositories, sign by digest, and plan certificate renewal before it expires. Check your registry and cluster tools support it.",
+ "words": "notary project x509 sign oci artifacts enterprise pki",
+ "image": "pictures/notation.svg",
+ "url": "https://notaryproject.dev/docs/",
+ "ready": [
+  {
+   "name": "Notation",
+   "by": "Notary Project",
+   "url": "https://github.com/notaryproject/notation",
+   "code": "https://github.com/notaryproject/notation",
+   "licence": "Apache-2.0",
+   "note": "Uses your own certificates."
+  }
+ ],
+ "links": [
+  "image-signing",
+  "cosign",
+  "certificate-authority"
+ ],
+ "pick": "Pick this if your company already runs its own certificates.",
+ "colour": "#74a9f7"
+}

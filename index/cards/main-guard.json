@@ -1,0 +1,25 @@
+{
+ "id": "main-guard",
+ "topic": "python-tools",
+ "name": "if __name__ == \"__main__\"",
+ "when": "now",
+ "say": "Why does importing my file run it?",
+ "what": "Importing a Python file runs everything in it from top to bottom. Putting the start-up code under this line makes it run only when you launch the file itself.",
+ "tell": "Keep only definitions at the top level of a module. Put start-up work in a main() function and call it under if __name__ == \"__main__\":. Keep this guard wherever multiprocessing starts processes.",
+ "words": "main entry point script runs on import dunder name module",
+ "image": "pictures/main-guard.svg",
+ "aka": [
+  "Main guard"
+ ],
+ "try": {
+  "off": "pictures/main-guard-off.svg",
+  "on": "pictures/main-guard-on.svg",
+  "see": "Another file borrows one tool. Off, the whole script fires too. On, it stays quiet."
+ },
+ "links": [
+  "multiprocessing",
+  "pytest"
+ ],
+ "url": "https://docs.python.org/3/library/__main__.html",
+ "colour": "#74a9f7"
+}

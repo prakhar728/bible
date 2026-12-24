@@ -1,0 +1,29 @@
+{
+ "id": "kube-bench",
+ "topic": "cloud-security",
+ "name": "kube-bench",
+ "when": "later",
+ "say": "Check my cluster against the official list",
+ "what": "An open-source tool that runs the checks in the CIS Kubernetes Benchmark on a cluster's machines and reports pass, fail or warn. On a managed cluster you can't see or fix the provider's control plane.",
+ "tell": "Run it as a job on each kind of node, pick the benchmark profile that matches your platform and version, and fix failures in the setup files, not by hand. Record why you accept any you leave. Run it again after upgrades. A pass is not proof the cluster is safe.",
+ "words": "cis k8s audit aqua compliance scan nodes config",
+ "image": "pictures/kube-bench.svg",
+ "url": "https://github.com/aquasecurity/kube-bench",
+ "ready": [
+  {
+   "name": "kube-bench",
+   "by": "Aqua Security",
+   "url": "https://github.com/aquasecurity/kube-bench",
+   "code": "https://github.com/aquasecurity/kube-bench",
+   "licence": "Apache-2.0",
+   "note": "Runs as a job or a binary."
+  }
+ ],
+ "links": [
+  "cis-benchmark",
+  "kubescape",
+  "kubernetes"
+ ],
+ "pick": "Pick this when you are asked for CIS results for the nodes.",
+ "colour": "#74a9f7"
+}

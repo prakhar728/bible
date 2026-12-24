@@ -1,0 +1,38 @@
+{
+ "id": "trufflehog",
+ "topic": "cloud-security",
+ "name": "TruffleHog",
+ "when": "either",
+ "say": "Find leaked keys and check if they still work",
+ "what": "An open-source scanner that digs through git history, buckets, chats and more for secrets, and can log in with what it finds to see whether it is still live. Some hits are false; a miss is possible.",
+ "tell": "Scan the whole git history once, then each change in CI. Treat every verified hit as stolen: revoke it, then clean up. Verification sends the found secret to its real service, so switch it off (--no-verification) if that is not allowed. It is AGPL-3.0.",
+ "words": "secret scanner credentials git history verify live keys leak finder",
+ "image": "pictures/trufflehog.svg",
+ "url": "https://github.com/trufflesecurity/trufflehog",
+ "ready": [
+  {
+   "name": "TruffleHog",
+   "by": "Truffle Security",
+   "url": "https://github.com/trufflesecurity/trufflehog",
+   "code": "https://github.com/trufflesecurity/trufflehog",
+   "licence": "AGPL-3.0",
+   "note": "AGPL. Command line, runs in CI."
+  }
+ ],
+ "links": [
+  "gitleaks",
+  "secret-scanning",
+  "leaked-cloud-key"
+ ],
+ "pick": "Pick this to know which of the found keys still work.",
+ "next": [
+  {
+   "ask": "What if a key is live?",
+   "of": [
+    "key-rotation",
+    "containment"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

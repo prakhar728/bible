@@ -1,0 +1,63 @@
+{
+ "id": "workbox",
+ "topic": "offline-apps",
+ "name": "Workbox",
+ "when": "later",
+ "say": "Don't make me hand-write offline code",
+ "what": "Google's library for the script that makes a site work offline. It has ready-made caching rules, so you write less. You still choose which rule fits which request, and a wrong one shows stale pages.",
+ "tell": "Use Workbox to build the service worker: precache the files the build produces, add one runtime caching strategy per kind of request, cap old entries with an expiry limit, and test an update from the previous release. Vite apps: vite-plugin-pwa sets it up.",
+ "words": "sw library caching recipes google offline toolkit generate sw strategies",
+ "image": "pictures/workbox.svg",
+ "url": "https://developer.chrome.com/docs/workbox",
+ "ready": [
+  {
+   "name": "Workbox",
+   "by": "Google Chrome team",
+   "url": "https://developer.chrome.com/docs/workbox",
+   "code": "https://github.com/GoogleChrome/workbox",
+   "licence": "MIT",
+   "note": "Caching rules and precaching, ready-made."
+  },
+  {
+   "name": "vite-plugin-pwa",
+   "by": "Vite PWA team",
+   "url": "https://vite-pwa-org.netlify.app/",
+   "code": "https://github.com/vite-pwa/vite-plugin-pwa",
+   "licence": "MIT",
+   "note": "For Vite apps. Builds on Workbox."
+  },
+  {
+   "name": "Serwist",
+   "by": "Serwist team",
+   "url": "https://serwist.pages.dev/",
+   "code": "https://github.com/serwist/serwist",
+   "licence": "MIT",
+   "note": "A fork of Workbox, with its own docs."
+  }
+ ],
+ "links": [
+  "service-worker",
+  "precaching",
+  "update-available"
+ ],
+ "next": [
+  {
+   "ask": "Which caching rule comes first?",
+   "of": [
+    "stale-while-revalidate",
+    "network-first",
+    "cache-first"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What else should it handle?",
+   "of": [
+    "offline-page",
+    "background-sync"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

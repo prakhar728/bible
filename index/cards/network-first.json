@@ -1,0 +1,29 @@
+{
+ "id": "network-first",
+ "topic": "offline-apps",
+ "name": "Network first",
+ "when": "either",
+ "say": "Get the newest, unless there’s no signal",
+ "what": "The app asks the server first and uses the saved copy only if that fails. You get fresh data when online, but a weak signal can leave people waiting before the copy appears.",
+ "tell": "Use network first for pages and data that should be current, such as an inbox or a timetable. Set a time limit of a few seconds (start with about 3) before using the cached copy, update the cache after each success, and show when the copy was saved.",
+ "words": "network falling back fresh strategy latest data lie-fi slow signal timeout",
+ "image": "pictures/network-first.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Caching",
+ "ready": [
+  {
+   "name": "Workbox",
+   "by": "Google Chrome team",
+   "url": "https://developer.chrome.com/docs/workbox",
+   "code": "https://github.com/GoogleChrome/workbox",
+   "licence": "MIT",
+   "note": "Caching rules and precaching, ready-made."
+  }
+ ],
+ "links": [
+  "cache-first",
+  "stale-while-revalidate",
+  "service-worker"
+ ],
+ "pick": "Pick this when old data is only better than nothing.",
+ "colour": "#56c7c0"
+}

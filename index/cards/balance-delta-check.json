@@ -1,0 +1,23 @@
+{
+ "id": "balance-delta-check",
+ "topic": "contract-patterns",
+ "name": "Balance delta check",
+ "when": "later",
+ "say": "Count what arrived, not what was sent",
+ "what": "Read the balance before and after a transfer and credit only the difference, because some tokens take a fee on the way. Some tokens can also call back mid-transfer and skew the sum, so lock the function against re-entry.",
+ "tell": "When accepting tokens you don’t control: read balanceOf(this), do the transfer, read it again, and credit the difference. Protect the function with a reentrancy guard. Or accept only a reviewed list of tokens and reject fee-on-transfer and rebasing ones.",
+ "words": "fee on transfer received amount before after deflationary tax token balanceof difference",
+ "image": "pictures/balance-delta-check.svg",
+ "url": "https://github.com/d-xo/weird-erc20#fee-on-transfer",
+ "try": {
+  "off": "pictures/balance-delta-check-off.svg",
+  "on": "pictures/balance-delta-check-on.svg",
+  "see": "Ten sent, one taken as a fee. On, the books say nine, matching the vault."
+ },
+ "links": [
+  "weird-erc20",
+  "safe-token-transfer",
+  "reentrancy-guard"
+ ],
+ "colour": "#a793f5"
+}

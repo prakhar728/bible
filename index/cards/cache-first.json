@@ -1,0 +1,34 @@
+{
+ "id": "cache-first",
+ "topic": "offline-apps",
+ "name": "Cache first",
+ "when": "either",
+ "say": "Load it from the phone, don't ask again",
+ "what": "The app looks in its saved copies first and only goes to the network if the file isn't there. Very fast and works offline, but a saved copy stays until you replace it.",
+ "tell": "Use cache first only for files that don't change under the same name: hashed scripts and styles, fonts, versioned images. Give each release a new cache name or file name, limit the cache size, and never use it for prices, balances or permissions.",
+ "words": "falling back to network strategy saved copy instant load static files",
+ "image": "pictures/cache-first.svg",
+ "try": {
+  "off": "pictures/cache-first-off.svg",
+  "on": "pictures/cache-first-on.svg",
+  "see": "Watch where the request goes: all the way to the server, or just to the drawer."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Caching",
+ "ready": [
+  {
+   "name": "Workbox",
+   "by": "Google Chrome team",
+   "url": "https://developer.chrome.com/docs/workbox",
+   "code": "https://github.com/GoogleChrome/workbox",
+   "licence": "MIT",
+   "note": "Caching rules and precaching, ready-made."
+  }
+ ],
+ "links": [
+  "network-first",
+  "stale-while-revalidate",
+  "service-worker"
+ ],
+ "pick": "Pick this for files that never change under the same name.",
+ "colour": "#56c7c0"
+}

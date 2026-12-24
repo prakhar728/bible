@@ -1,0 +1,28 @@
+{
+ "id": "lock-free",
+ "topic": "many-at-once",
+ "name": "Lock-free",
+ "when": "later",
+ "say": "Share data without anyone holding a lock",
+ "what": "Code built on atomic instructions so that, whatever happens to one thread, some thread keeps making progress. It is very hard to get right and not automatically faster.",
+ "tell": "Use a well-tested library structure (concurrent queues or maps) rather than writing your own. Start with a lock, and switch only when measurement shows it is the problem.",
+ "words": "nonblocking non-blocking algorithm cas compare and swap concurrent wait-free atomic instructions",
+ "image": "pictures/lock-free.svg",
+ "url": "https://en.wikipedia.org/wiki/Non-blocking_algorithm",
+ "links": [
+  "atomic-operation",
+  "memory-ordering",
+  "mutex"
+ ],
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "loom-rust",
+    "thread-sanitizer"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

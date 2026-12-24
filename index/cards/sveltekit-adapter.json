@@ -1,0 +1,31 @@
+{
+ "id": "sveltekit-adapter",
+ "topic": "vue-svelte-more",
+ "name": "SvelteKit adapter",
+ "when": "now",
+ "say": "Which hosts can my SvelteKit app run on?",
+ "what": "A small plugin that reshapes the built app for where it will live: a Node or Bun server, Cloudflare, Netlify, Vercel, or plain static files. Static output can't run server code.",
+ "tell": "Choose the adapter for your host before launch and test a real deployment. SvelteKit 3: set it in vite.config.js. Use the static adapter only if every page can be built ahead or run in the browser.",
+ "words": "deploy adapter-auto adapter-node adapter-static build target hosting",
+ "image": "pictures/sveltekit-adapter.svg",
+ "links": [
+  "sveltekit",
+  "static-hosting",
+  "dockerfile"
+ ],
+ "url": "https://svelte.dev/docs/kit/adapters",
+ "next": [
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "vercel",
+    "netlify",
+    "cloudflare-workers",
+    "static-hosting",
+    "fly-io",
+    "railway"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

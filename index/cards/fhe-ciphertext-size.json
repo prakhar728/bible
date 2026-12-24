@@ -1,0 +1,18 @@
+{
+ "id": "fhe-ciphertext-size",
+ "topic": "fhe-mpc-kits",
+ "name": "FHE data size",
+ "when": "later",
+ "say": "Why did my tiny number get so huge?",
+ "what": "Encrypted data is many times bigger than the original: one small number can take kilobytes. The server also needs large helper keys. So upload time and storage can hurt as much as the maths.",
+ "tell": "Measure the serialized size of inputs, outputs and server keys early. Turn on the library's compression for fresh ciphertexts and keys (Zama's Concrete and TFHE-rs both offer it, but commercial use of either needs Zama's paid patent licence), upload server keys once and cache them, and never send the secret key.",
+ "words": "ciphertext expansion huge large upload storage compression evaluation data blowup",
+ "image": "pictures/fhe-ciphertext-size.svg",
+ "links": [
+  "fhe-speed",
+  "fhe-batching",
+  "tfhe-rs"
+ ],
+ "url": "https://docs.zama.org/concrete/compilation/compression",
+ "colour": "#a793f5"
+}

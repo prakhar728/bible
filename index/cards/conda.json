@@ -1,0 +1,29 @@
+{
+ "id": "conda",
+ "topic": "python-tools",
+ "name": "conda",
+ "when": "either",
+ "say": "Install science stuff that won’t build",
+ "what": "Installs ready-built packages, including ones that are not Python such as C and GPU libraries, into separate environments. Mixing it with pip in one environment can break things.",
+ "tell": "Create one environment per project from a committed environment.yml using the conda-forge channel (installer: Miniforge). Install with conda first and use pip only for what conda lacks, listed in the same file. Anaconda’s own channels need a paid plan in companies of over 200 people: check its terms.",
+ "words": "anaconda miniconda miniforge mamba scientific environment gpu cuda binary packages data science",
+ "image": "pictures/conda.svg",
+ "links": [
+  "virtual-environment",
+  "uv",
+  "pip"
+ ],
+ "pick": "Pick this when you need non-Python libraries too.",
+ "url": "https://docs.conda.io/projects/conda/en/stable/",
+ "ready": [
+  {
+   "name": "Miniforge",
+   "by": "conda-forge",
+   "url": "https://conda-forge.org/download/",
+   "code": "https://github.com/conda-forge/miniforge",
+   "licence": "BSD-3-Clause",
+   "note": "Installer using conda-forge packages."
+  }
+ ],
+ "colour": "#74a9f7"
+}

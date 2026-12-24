@@ -1,0 +1,29 @@
+{
+ "id": "mitmproxy",
+ "topic": "privacy-testing",
+ "name": "mitmproxy",
+ "when": "either",
+ "say": "A free tool to read my app’s HTTPS calls",
+ "what": "An open-source proxy that sits between a device and the internet and shows each web request and reply, decrypted. It works only when the device trusts its certificate, and apps that pin certificates refuse.",
+ "tell": "Run mitmweb (browser view) or mitmdump (scripts) on your computer, set the test device to use it as proxy, install its certificate from mitm.it, and remove it afterwards. A small script can flag your planted test values. Test only your own app or with permission.",
+ "words": "proxy man in the middle mitmweb mitmdump see https traffic free",
+ "image": "pictures/mitmproxy.svg",
+ "url": "https://docs.mitmproxy.org/stable/concepts/how-mitmproxy-works/",
+ "links": [
+  "canary-data",
+  "certificate-pinning",
+  "burp-suite"
+ ],
+ "pick": "Pick this if you want free and scriptable. The safe default.",
+ "ready": [
+  {
+   "name": "mitmproxy",
+   "by": "mitmproxy team",
+   "url": "https://mitmproxy.org",
+   "code": "https://github.com/mitmproxy/mitmproxy",
+   "licence": "MIT",
+   "note": "Terminal, web view and Python scripts."
+  }
+ ],
+ "colour": "#a793f5"
+}

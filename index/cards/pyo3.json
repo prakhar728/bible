@@ -1,0 +1,37 @@
+{
+ "id": "pyo3",
+ "topic": "python-tools",
+ "name": "PyO3",
+ "when": "later",
+ "say": "Write the fast part in Rust, call it here",
+ "what": "Rust bindings for Python: write a function in Rust and import it like any module. It usually builds with a tool called maturin, and your team then has two languages to look after.",
+ "tell": "Create the extension with maturin (maturin init, choose PyO3), test with maturin develop and build wheels per platform in CI. Pass data in large batches rather than one item per call, and detach from the interpreter (Python::detach) during long Rust work so other threads can run.",
+ "words": "bindings maturin native fast ffi crate",
+ "image": "pictures/pyo3.svg",
+ "links": [
+  "rust-lang",
+  "cython",
+  "python-wheel"
+ ],
+ "pick": "Pick this for new native code if you can write Rust.",
+ "url": "https://pyo3.rs/",
+ "ready": [
+  {
+   "name": "PyO3",
+   "by": "PyO3 project",
+   "url": "https://pyo3.rs",
+   "code": "https://github.com/PyO3/pyo3",
+   "licence": "Apache-2.0",
+   "note": "Rust functions as Python modules."
+  },
+  {
+   "name": "maturin",
+   "by": "PyO3 project",
+   "url": "https://www.maturin.rs",
+   "code": "https://github.com/PyO3/maturin",
+   "licence": "Apache-2.0",
+   "note": "Builds and publishes the wheels."
+  }
+ ],
+ "colour": "#74a9f7"
+}

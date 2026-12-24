@@ -1,0 +1,23 @@
+{
+ "id": "model-warm-up",
+ "topic": "on-device-ai",
+ "name": "Model warm-up",
+ "when": "either",
+ "say": "The first answer takes forever",
+ "what": "The first load and first run often do extra work, such as preparing the model for this exact chip. Later runs are quicker. Doing that work early, out of sight, hides the wait.",
+ "tell": "Load the model once, ahead of need and off the main thread, run one tiny dummy input, and keep it loaded while it is in use. Measure first run and later runs separately, and use the engine’s compile cache if it has one.",
+ "words": "slow first run cold load specialization compile preload",
+ "image": "pictures/model-warm-up.svg",
+ "url": "https://developer.apple.com/documentation/coreai/compiling-core-ai-models-ahead-of-time",
+ "links": [
+  "keep-model-loaded",
+  "cold-start",
+  "web-worker"
+ ],
+ "try": {
+  "off": "pictures/model-warm-up-off.svg",
+  "on": "pictures/model-warm-up-on.svg",
+  "see": "Both get the same tap. Warmed up, the answer comes straight back."
+ },
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "angular-defer",
+ "topic": "vue-svelte-more",
+ "name": "Deferrable view",
+ "when": "later",
+ "say": "Load the heavy chart only when it’s needed",
+ "what": "An Angular @defer block splits that part's code into its own file and loads it later: when the browser is idle, when it scrolls into view, or on a click. Deferring what is first on screen makes it late.",
+ "tell": "Angular: wrap heavy parts below the fold in @defer (on viewport) with an @placeholder of the same size and an @error block. Components inside must be standalone and used nowhere else in that file.",
+ "words": "@defer lazy load on viewport placeholder bundle split heavy widget",
+ "image": "pictures/angular-defer.svg",
+ "links": [
+  "lazy-loading",
+  "code-splitting",
+  "angular"
+ ],
+ "url": "https://angular.dev/guide/templates/defer",
+ "colour": "#78cc8f"
+}

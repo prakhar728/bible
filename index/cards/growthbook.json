@@ -1,0 +1,40 @@
+{
+ "id": "growthbook",
+ "topic": "product-analytics",
+ "name": "GrowthBook",
+ "when": "either",
+ "say": "Open-source A/B tests on my own data",
+ "what": "Feature flags and experiments with a statistics engine that can read results straight from your own warehouse or database. You still need somewhere the events are recorded.",
+ "tell": "Connect the data source, add the SDK, bucket on a stable ID, and log each exposure through the tracking callback. Run an A/A test first and check the sample ratio warning on every experiment. Get consent where required, and keep a self-hosted copy updated.",
+ "words": "ab testing platform feature flags warehouse native experimentation self host stats",
+ "image": "pictures/growthbook.svg",
+ "url": "https://docs.growthbook.io/",
+ "ready": [
+  {
+   "name": "GrowthBook",
+   "by": "GrowthBook",
+   "url": "https://docs.growthbook.io/",
+   "code": "https://github.com/growthbook/growthbook",
+   "licence": "MIT",
+   "note": "Enterprise folders are not MIT."
+  }
+ ],
+ "links": [
+  "feature-flag-tool",
+  "ab-test",
+  "data-warehouse"
+ ],
+ "pick": "Pick this if your data already sits in a database or warehouse.",
+ "next": [
+  {
+   "ask": "What safety checks do you add?",
+   "of": [
+    "aa-test",
+    "sample-ratio-mismatch",
+    "guardrail-metric"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

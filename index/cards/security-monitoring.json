@@ -1,0 +1,54 @@
+{
+ "id": "security-monitoring",
+ "topic": "network-defence",
+ "name": "Security monitoring",
+ "when": "now",
+ "say": "How would I even know someone got in?",
+ "what": "Watching your machines, accounts and network for signs of trouble, and telling a person who can act. Collecting logs nobody reads is not monitoring.",
+ "tell": "Send sign-ins, admin actions and errors to a place off the machines you watch. Alert only on things someone will act on, and test that one arrives. On one server, start by checking new accounts, SSH keys, scheduled jobs and open ports.",
+ "words": "monitoring breach detect server hacked compromised alarms intrusion visibility blue team",
+ "image": "pictures/security-monitoring.svg",
+ "url": "https://csrc.nist.gov/glossary/term/information_security_continuous_monitoring",
+ "links": [
+  "port-scan",
+  "ioc",
+  "incident-response-plan"
+ ],
+ "next": [
+  {
+   "ask": "What will you watch?",
+   "of": [
+    "security-log",
+    "endpoint-detection",
+    "intrusion-detection",
+    "file-integrity-monitoring",
+    "flow-logs"
+   ]
+  },
+  {
+   "ask": "Where will it all land?",
+   "of": [
+    "log-aggregation",
+    "wazuh",
+    "siem",
+    "security-onion"
+   ]
+  },
+  {
+   "ask": "How will alarms be handled?",
+   "of": [
+    "alert-triage",
+    "managed-detection",
+    "security-operations-centre"
+   ]
+  },
+  {
+   "ask": "What if one is real?",
+   "of": [
+    "incident-response-plan",
+    "containment"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

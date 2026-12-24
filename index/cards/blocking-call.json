@@ -1,0 +1,41 @@
+{
+ "id": "blocking-call",
+ "topic": "many-at-once",
+ "name": "Blocking call",
+ "when": "now",
+ "say": "Everything froze while it waited",
+ "what": "A step that holds its worker until it finishes. On an event loop or a screen thread, nothing else happens meanwhile: no clicks, no other requests.",
+ "tell": "Keep blocking and heavy work off the event loop and the UI thread. Use the async version of the call, or hand it to a worker (Python: asyncio.to_thread; Tokio: spawn_blocking).",
+ "words": "blocked frozen freezes loading app hang synchronous stalls unresponsive lag waiting synchronously",
+ "image": "pictures/blocking-call.svg",
+ "url": "https://nodejs.org/learn/asynchronous-work/dont-block-the-event-loop",
+ "links": [
+  "event-loop",
+  "async-profiler",
+  "thread-pool"
+ ],
+ "next": [
+  {
+   "ask": "How will you stop the freeze?",
+   "of": [
+    "async-await",
+    "web-worker",
+    "worker-thread",
+    "swift-concurrency",
+    "kotlin-coroutine",
+    "thread-pool"
+   ]
+  },
+  {
+   "ask": "What does it all rest on?",
+   "of": [
+    "concurrency",
+    "parallelism",
+    "event-loop",
+    "thread-safety"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "type-declarations",
+ "topic": "javascript-tools",
+ "name": "Declaration file",
+ "when": "later",
+ "say": "It says this library has no types",
+ "what": "A .d.ts file describes the shape of JavaScript code so TypeScript can check your calls and suggest names. It is only a description: if it is wrong, the editor believes it anyway.",
+ "tell": "First check whether the package ships its own types. If not, install @types/<name> as a dev dependency. If neither exists, write a small .d.ts with only what you use. When publishing a library, generate declarations in the build and point the exports field at them.",
+ "words": "d.ts types definitelytyped @types could not find declaration file implicitly any",
+ "url": "https://www.typescriptlang.org/docs/handbook/declaration-files/consumption.html",
+ "image": "pictures/type-declarations.svg",
+ "aka": [
+  "Type declarations",
+  ".d.ts"
+ ],
+ "try": {
+  "off": "pictures/type-declarations-off.svg",
+  "on": "pictures/type-declarations-on.svg",
+  "see": "Off, the library is a sealed box. On, the editor can see what is inside."
+ },
+ "links": [
+  "typescript-config",
+  "npm-publish",
+  "typescript"
+ ],
+ "colour": "#f5a25d"
+}

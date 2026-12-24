@@ -1,0 +1,23 @@
+{
+ "id": "oblivious-program",
+ "topic": "fhe-mpc-kits",
+ "name": "Data-oblivious code",
+ "when": "later",
+ "say": "Why can't I use if on a secret value?",
+ "what": "A program that does the same steps whatever the secret is. In FHE and MPC the machine can't see which way an if should go, so it runs both sides and secretly keeps one result. You pay for both, and loops need a fixed length.",
+ "tell": "Give every loop a fixed upper limit and replace early exits with a secret \"done\" flag. Expect an if on a secret to cost both branches, so keep them small, and never reveal a value inside one. Pad lists to a fixed size.",
+ "words": "both branches execute no early exit fixed bounds branching secret condition",
+ "image": "pictures/oblivious-program.svg",
+ "try": {
+  "off": "pictures/oblivious-program-off.svg",
+  "on": "pictures/oblivious-program-on.svg",
+  "see": "Off, the path taken gives the secret away. On, both paths run and nothing shows."
+ },
+ "links": [
+  "constant-time",
+  "zama-concrete",
+  "oblivious-ram"
+ ],
+ "url": "https://docs.arcium.com/developers/arcis/mental-model",
+ "colour": "#a793f5"
+}

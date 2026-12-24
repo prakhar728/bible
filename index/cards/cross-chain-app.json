@@ -1,0 +1,59 @@
+{
+ "id": "cross-chain-app",
+ "topic": "cross-chain",
+ "name": "Cross-chain app",
+ "when": "later",
+ "say": "Should my app work on more than one chain?",
+ "what": "One app that moves money or messages between blockchains. Each extra chain adds a party to trust, more waiting and new ways to lose funds, so most first versions should stay on one.",
+ "tell": "Ask whether one chain will do, and start there if it will. The same app on several chains, with nothing crossing, is just separate deployments. If something must cross (a token, swap or message), prefer the official route, cap value per time window, show pending steps and plan how to pause.",
+ "words": "multichain omnichain interoperability interop several chains networks deploy everywhere expand",
+ "image": "pictures/cross-chain-app.svg",
+ "links": [
+  "blockchain-bridge",
+  "chain-abstraction",
+  "message-replay-bridge"
+ ],
+ "url": "https://ethereum.org/developers/docs/bridges/",
+ "next": [
+  {
+   "ask": "What has to cross?",
+   "of": [
+    "cross-chain-swap",
+    "omnichain-token",
+    "message-replay-bridge",
+    "cctp",
+    "circle-gateway",
+    "cross-chain-governance"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "cross-chain-testing",
+    "testnet"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "bridge-hack",
+    "stuck-bridge-transfer",
+    "cross-chain-replay",
+    "wrong-network"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Same app on every chain?",
+   "of": [
+    "multi-chain-deploy",
+    "same-address-everywhere",
+    "chainlist",
+    "caip-2"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

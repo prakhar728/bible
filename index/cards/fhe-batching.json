@@ -1,0 +1,23 @@
+{
+ "id": "fhe-batching",
+ "topic": "fhe-mpc-kits",
+ "name": "FHE batching",
+ "when": "later",
+ "say": "Do the same sum on thousands at once",
+ "what": "One encrypted object can hold thousands of slots, so one operation works on all of them together. It divides the cost across many values. It helps little if you have a single number, and moving values between slots costs extra.",
+ "tell": "In BFV, BGV or CKKS, pack values into slots with the library's batch or CKKS encoder before encrypting, and lay the data out so matching items share a slot position. Keep rotations between slots few. Measure time per value and also time per request.",
+ "words": "simd packing vectorised ciphertext rotation throughput many at once parallel",
+ "image": "pictures/fhe-batching.svg",
+ "try": {
+  "off": "pictures/fhe-batching-off.svg",
+  "on": "pictures/fhe-batching-on.svg",
+  "see": "Off, one number per operation. On, a whole tray of them goes through at once."
+ },
+ "links": [
+  "ckks",
+  "fhe-speed",
+  "fhe-scheme-choice"
+ ],
+ "url": "https://github.com/microsoft/SEAL/blob/main/native/examples/2_encoders.cpp",
+ "colour": "#a793f5"
+}

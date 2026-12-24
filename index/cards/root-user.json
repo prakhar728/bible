@@ -1,0 +1,28 @@
+{
+ "id": "root-user",
+ "topic": "cloud-security",
+ "name": "Root user",
+ "when": "now",
+ "say": "What about the all-powerful first login?",
+ "what": "The sign-in made with the cloud account itself. It can do everything, including closing the account, and ordinary permission rules barely hold it. Lose it and you may lose the whole account.",
+ "tell": "Don't use it for daily work: make an admin identity for that. Give it a long unique password and multi-factor sign-in, create no access keys for it, use a shared company email that survives staff leaving, and write down who can recover it. AWS calls it the root user; other clouds have an owner or global admin.",
+ "words": "root account owner master login email mfa super admin",
+ "image": "pictures/root-user.svg",
+ "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/root-user-best-practices.html",
+ "links": [
+  "break-glass",
+  "privileged-access",
+  "phishing-resistant-mfa"
+ ],
+ "next": [
+  {
+   "ask": "How will you protect it?",
+   "of": [
+    "phishing-resistant-mfa",
+    "security-key",
+    "break-glass"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

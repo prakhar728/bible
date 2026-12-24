@@ -1,0 +1,18 @@
+{
+ "id": "stuck-bridge-transfer",
+ "topic": "cross-chain",
+ "name": "Stuck bridge transfer",
+ "when": "later",
+ "say": "It left one chain and never arrived",
+ "what": "The first half happened but the second did not: nobody delivered the message, it failed on arrival, or no one took the order. Often it can be retried or refunded, but it rarely fixes itself.",
+ "tell": "Store the source transaction and message ID. Show each step and offer the route's own remedy: retry or manual execution, or cancel and refund. Warn that nobody legitimate asks for a seed phrase to unstick funds.",
+ "words": "pending forever missing funds not received retry manual execution lost",
+ "image": "pictures/stuck-bridge-transfer.svg",
+ "links": [
+  "cross-chain-explorer",
+  "optimistic-relay",
+  "address-poisoning"
+ ],
+ "url": "https://docs.chain.link/ccip/concepts/manual-execution",
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "core-ai",
+ "topic": "on-device-ai",
+ "name": "Core AI",
+ "when": "either",
+ "say": "Run my own model on the newest iPhones",
+ "what": "Apple’s newer framework for running your own neural and language models on its chips, from the 27 versions of iOS and macOS on. Older devices cannot use it, and large models take a while to prepare on first load.",
+ "tell": "Convert the model to .aimodel with Apple’s tools, measure its quality against the original, and profile with the Core AI instrument. For large models compile ahead of time with coreai-build. Keep Core ML or another path if you support systems older than 27.",
+ "words": "apple ios 27 aimodel neural engine gpu mac own model",
+ "image": "pictures/core-ai.svg",
+ "url": "https://developer.apple.com/documentation/coreai",
+ "links": [
+  "coreml",
+  "apple-foundation-models",
+  "model-warm-up"
+ ],
+ "pick": "Pick this for your own model on iOS 27 or newer only.",
+ "next": [
+  {
+   "ask": "How do you check it?",
+   "of": [
+    "conversion-check",
+    "device-benchmark"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

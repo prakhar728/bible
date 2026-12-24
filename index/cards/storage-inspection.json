@@ -1,0 +1,30 @@
+{
+ "id": "storage-inspection",
+ "topic": "privacy-testing",
+ "name": "Storage inspection",
+ "when": "now",
+ "say": "What does my app leave on the phone?",
+ "what": "Looking at everything your app saves on a test device or browser: files, databases, settings, caches and cookies. Check again after logout and uninstall. Backups and system caches can hold copies you never wrote.",
+ "tell": "Use a test account with fake data. Use every feature, then list the app’s files and databases (web: browser developer tools, Application panel), and search them. Repeat after logout. Move secrets to the system keystore and do not store what you do not need. Only test your own app or one you may test.",
+ "words": "local data files cookies sandbox on device saved leftovers",
+ "image": "pictures/storage-inspection.svg",
+ "url": "https://mas.owasp.org/MASTG/tests/android/MASVS-STORAGE/MASTG-TEST-0207/",
+ "links": [
+  "canary-data",
+  "chrome-devtools"
+ ],
+ "pick": "Pick this to check what stays behind on the device.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "insecure-local-storage",
+    "app-backup-leak",
+    "keyboard-cache",
+    "clipboard-leak"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

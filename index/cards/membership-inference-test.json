@@ -1,0 +1,46 @@
+{
+ "id": "membership-inference-test",
+ "topic": "privacy-testing",
+ "name": "Membership inference test",
+ "when": "later",
+ "say": "Can anyone tell my data trained your AI?",
+ "what": "Attacking your own model to see if it gives away whether a record was in its training data, often because it is surer about things it has seen. A weak attack failing does not show the model is safe.",
+ "tell": "Hold back records your model never saw. Run strong membership inference attacks on both sets and report how often members are found at a very low false alarm rate, not only average accuracy. If it leaks, reduce overfitting or train with differential privacy. Attack only your own model or one you may test.",
+ "words": "model leaks attack mia memorised was i in the dataset",
+ "image": "pictures/membership-inference-test.svg",
+ "url": "https://arxiv.org/abs/1610.05820",
+ "links": [
+  "differential-privacy",
+  "synthetic-data",
+  "overfitting"
+ ],
+ "ready": [
+  {
+   "name": "Privacy Meter",
+   "by": "privacytrustlab",
+   "url": "https://github.com/privacytrustlab/ml_privacy_meter",
+   "code": "https://github.com/privacytrustlab/ml_privacy_meter",
+   "licence": "MIT",
+   "note": "Python. Audits classic and language models."
+  },
+  {
+   "name": "Adversarial Robustness Toolbox",
+   "by": "Trusted-AI community",
+   "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox",
+   "code": "https://github.com/Trusted-AI/adversarial-robustness-toolbox",
+   "licence": "MIT",
+   "note": "Python. Includes membership attacks."
+  }
+ ],
+ "next": [
+  {
+   "ask": "It leaks. What reduces it?",
+   "of": [
+    "differential-privacy",
+    "data-minimisation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

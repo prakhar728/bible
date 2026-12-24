@@ -1,0 +1,23 @@
+{
+ "id": "scoped-styles",
+ "topic": "vue-svelte-more",
+ "name": "Scoped styles",
+ "when": "either",
+ "say": "Stop my styles leaking everywhere",
+ "what": "Styles written inside one component apply only to it, so a rule for buttons there can't repaint every button on the site. Vue needs the word scoped; Svelte and Astro do it by default. Global rules still reach in.",
+ "tell": "Keep component rules in the component's own style block (Vue: style scoped). Put colours and spacing in shared CSS variables, and reach into child components only on purpose (:deep or :global).",
+ "words": "leak encapsulation local conflict global rule bleed isolate",
+ "image": "pictures/scoped-styles.svg",
+ "links": [
+  "css-modules",
+  "css-variables",
+  "single-file-component"
+ ],
+ "url": "https://vuejs.org/api/sfc-css-features.html",
+ "try": {
+  "off": "pictures/scoped-styles-off.svg",
+  "on": "pictures/scoped-styles-on.svg",
+  "see": "One card’s style turns buttons orange. Off, every card follows."
+ },
+ "colour": "#78cc8f"
+}

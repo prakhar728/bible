@@ -1,0 +1,65 @@
+{
+ "id": "workout-app",
+ "topic": "everyday-apps",
+ "name": "Workout app",
+ "when": "either",
+ "say": "Log my sets and see if I am improving",
+ "what": "An app for recording exercise and seeing progress. Logging must be quick between sets. It records what you did; it is not medical or coaching advice.",
+ "tell": "Build the smallest version first: choose an exercise, enter reps and weight with last time’s numbers filled in, start a rest timer, and show history. Give no medical or training advice; suggest a professional for pain or health conditions.",
+ "words": "gym exercise fitness training log sets reps lifting running",
+ "pick": "Pick this to log exercise sessions.",
+ "links": [
+  "progressive-overload",
+  "step-count",
+  "timer-app"
+ ],
+ "image": "pictures/workout-app.svg",
+ "ready": [
+  {
+   "name": "wger",
+   "by": "wger project",
+   "url": "https://wger.de",
+   "code": "https://github.com/wger-project/wger",
+   "licence": "AGPL-3.0",
+   "note": "Self-hosted workout log. AGPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "line-chart",
+    "timer-app",
+    "progressive-overload"
+   ]
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "expo",
+    "flutter",
+    "swift-ui-ios",
+    "jetpack-compose"
+   ]
+  },
+  {
+   "ask": "Where is it saved?",
+   "of": [
+    "sqlite",
+    "local-first",
+    "supabase",
+    "firebase"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "offline-queue",
+    "data-export",
+    "backup"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

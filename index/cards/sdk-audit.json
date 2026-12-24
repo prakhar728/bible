@@ -1,0 +1,29 @@
+{
+ "id": "sdk-audit",
+ "topic": "privacy-testing",
+ "name": "SDK audit",
+ "when": "now",
+ "say": "What do the libraries we added collect?",
+ "what": "A list of every outside code kit inside your app, what each one collects, where it sends it and why you keep it. Their own forms can be out of date, so compare them with real traffic.",
+ "tell": "List every SDK, including ones pulled in by others, with owner, purpose, data and version. iOS: generate Xcode’s privacy report from the privacy manifests. Android: check the Google Play SDK Index. Remove unused kits, then confirm by inspecting traffic. Repeat on each upgrade. Inspect only your own app.",
+ "words": "outside libraries analytics ad kit dependencies what they collect",
+ "image": "pictures/sdk-audit.svg",
+ "url": "https://developer.apple.com/documentation/bundleresources/describing-data-use-in-privacy-manifests",
+ "links": [
+  "sdk-data-leak",
+  "privacy-manifest",
+  "traffic-inspection"
+ ],
+ "pick": "Pick this if your app includes outside libraries.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "sdk-data-leak",
+    "malicious-package"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

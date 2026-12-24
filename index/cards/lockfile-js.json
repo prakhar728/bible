@@ -1,0 +1,26 @@
+{
+ "id": "lockfile-js",
+ "topic": "javascript-tools",
+ "name": "Lockfile",
+ "when": "now",
+ "say": "Same versions on my machine and theirs",
+ "what": "A file the package manager writes, recording the exact version of everything it installed, including packages your packages need. Edit it by hand and it stops being trustworthy.",
+ "tell": "Commit the lockfile (package-lock.json, pnpm-lock.yaml, yarn.lock or bun.lock) and keep only one kind. In CI use the strict install, such as npm ci, so nothing gets re-resolved. Read its changes in review: new package names and odd download addresses matter.",
+ "words": "package-lock.json pnpm-lock yarn.lock bun.lock works on my machine reproducible install",
+ "url": "https://docs.npmjs.com/cli/v11/configuring-npm/package-lock-json/",
+ "image": "pictures/lockfile-js.svg",
+ "aka": [
+  "package-lock.json"
+ ],
+ "try": {
+  "off": "pictures/lockfile-js-off.svg",
+  "on": "pictures/lockfile-js-on.svg",
+  "see": "Two laptops install the same app. Off, one gets a newer piece. On, both match."
+ },
+ "links": [
+  "lockfile-integrity",
+  "dependency-pinning",
+  "package-json"
+ ],
+ "colour": "#f5a25d"
+}

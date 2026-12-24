@@ -1,0 +1,27 @@
+{
+ "id": "soft-404",
+ "topic": "seo-deep",
+ "name": "Soft 404",
+ "when": "later",
+ "say": "My “not found” page says it’s fine",
+ "what": "A page that looks like an error or is nearly empty, but answers “200 OK”. Search engines can waste visits on it or list it.",
+ "tell": "Return a real 404 or 410 status for things that don’t exist. In a single-page app, redirect to a URL the server answers with 404, or add noindex to the error view. Find them in Search Console’s Page indexing report.",
+ "words": "fake not found 200 status empty page error page indexed",
+ "image": "pictures/soft-404.svg",
+ "links": [
+  "404-page",
+  "search-indexing"
+ ],
+ "url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+ "pick": "Check for this if your app draws its own errors.",
+ "next": [
+  {
+   "ask": "How do you fix it?",
+   "of": [
+    "404-page",
+    "redirect-301"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

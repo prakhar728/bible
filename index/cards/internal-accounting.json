@@ -1,0 +1,18 @@
+{
+ "id": "internal-accounting",
+ "topic": "contract-patterns",
+ "name": "Internal accounting",
+ "when": "now",
+ "say": "Someone sent money in without asking",
+ "what": "The contract keeps its own record of deposits instead of trusting its raw balance. Anyone can push coins at a contract, and a sum that expects an exact balance then breaks.",
+ "tell": "Track deposits and withdrawals in your own storage and use those figures for shares, prices and limits. Never require the balance to equal an exact value: coins can be forced in. Decide what happens to extras (ignore, or a guarded sweep that can’t touch users’ funds).",
+ "words": "forced ether donation unexpected balance balanceof selfbalance own books strict equality",
+ "image": "pictures/internal-accounting.svg",
+ "url": "https://docs.soliditylang.org/en/latest/security-considerations.html#sending-and-receiving-ether",
+ "links": [
+  "contract-invariant",
+  "first-depositor-attack",
+  "selfdestruct"
+ ],
+ "colour": "#a793f5"
+}

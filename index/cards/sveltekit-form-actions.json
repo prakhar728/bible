@@ -1,0 +1,35 @@
+{
+ "id": "sveltekit-form-actions",
+ "topic": "vue-svelte-more",
+ "name": "Form actions",
+ "when": "either",
+ "say": "Make the form work even without JavaScript",
+ "what": "SvelteKit functions on the server that a plain HTML form posts to. It works before any JavaScript loads, and can then be upgraded to update without a full reload.",
+ "tell": "SvelteKit: post to an action in +page.server.js, validate there, return field errors with what was typed, then add enhance for smoother updates. Never rely on browser checks alone. Its newer remote functions are still experimental.",
+ "words": "+page.server.js actions post enhance server submit no js",
+ "image": "pictures/sveltekit-form-actions.svg",
+ "links": [
+  "sveltekit",
+  "progressive-enhancement",
+  "form-actions"
+ ],
+ "url": "https://svelte.dev/docs/kit/form-actions",
+ "next": [
+  {
+   "ask": "How will you check the values?",
+   "of": [
+    "zod",
+    "valibot"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "playwright",
+    "vitest"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "ai-crawler",
+ "topic": "seo-deep",
+ "name": "AI crawler",
+ "when": "now",
+ "say": "Which AI bots are reading my site?",
+ "what": "A bot that fetches pages for AI. Some gather training data, others power AI search or fetch a page when a user asks, so blocking them all can hide you from answers.",
+ "tell": "Decide per purpose in robots.txt. Training: GPTBot, ClaudeBot, CCBot. AI search: OAI-SearchBot, Claude-SearchBot, PerplexityBot. “User-agent: __usage_ai-training” with “Disallow: /” opts out of training in one go, but it is a new draft few read yet (Google and Microsoft say 2027), so keep the names too. Some bots ignore robots.txt: to truly block, use a firewall or login.",
+ "words": "gptbot claudebot ccbot scraping ai bots user agent ban scrapers",
+ "image": "pictures/ai-crawler.svg",
+ "ready": [
+  {
+   "name": "ai.robots.txt",
+   "by": "ai-robots-txt",
+   "url": "https://github.com/ai-robots-txt/ai.robots.txt",
+   "code": "https://github.com/ai-robots-txt/ai.robots.txt",
+   "licence": "MIT",
+   "note": "Blocks AI search and Facebook previews too."
+  }
+ ],
+ "links": [
+  "ai-training-opt-out",
+  "robots-txt",
+  "google-extended"
+ ],
+ "url": "https://developers.openai.com/api/docs/bots",
+ "pick": "Pick this to choose, bot by bot, who may read you.",
+ "next": [
+  {
+   "ask": "How will you say no to training?",
+   "of": [
+    "ai-training-opt-out",
+    "google-extended"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

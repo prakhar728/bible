@@ -1,0 +1,18 @@
+{
+ "id": "passkey-domain",
+ "topic": "login-deep",
+ "name": "Related origin requests",
+ "when": "later",
+ "say": "My passkey won’t work on our other domain",
+ "what": "A passkey is tied to one domain, chosen as the relying party ID. This lets a short list of your other domains use it too. Not every browser supports it.",
+ "tell": "Choose the relying party ID before anyone registers: usually your main registrable domain, which also covers its subdomains. For other domains you own, serve a JSON list of allowed origins at https://<rp-id>/.well-known/webauthn, and keep another way in for browsers without support.",
+ "words": "rp id multiple domains country sites webauthn well-known cross domain securityerror",
+ "image": "pictures/passkey-domain.svg",
+ "url": "https://web.dev/articles/webauthn-related-origin-requests",
+ "links": [
+  "passkey",
+  "passkey-setup",
+  "single-sign-on"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "per-user-account",
+ "topic": "contract-patterns",
+ "name": "One account per user",
+ "when": "now",
+ "say": "Give every person their own record",
+ "what": "Instead of one big list on Solana, each user gets a small account at an address worked out from their key. Unrelated users don’t queue behind each other. Each account needs a rent deposit.",
+ "tell": "Derive one PDA per user (and per pool or market) from seeds that include their public key, and check the seeds in every instruction. Keep shared accounts small and rarely written. To list all users, index off chain. Offer a close instruction that returns the deposit, and guard against reopening tricks.",
+ "words": "wallet pda seeds parallel no big list own record save data each person",
+ "image": "pictures/per-user-account.svg",
+ "url": "https://www.anchor-lang.com/docs/basics/pda",
+ "links": [
+  "solana-pda",
+  "hot-account",
+  "account-closing"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "anchor",
+    "pinocchio",
+    "solana-native-rust"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

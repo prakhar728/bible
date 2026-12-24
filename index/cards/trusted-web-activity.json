@@ -1,0 +1,40 @@
+{
+ "id": "trusted-web-activity",
+ "topic": "offline-apps",
+ "name": "Trusted Web Activity",
+ "aka": [
+  "TWA"
+ ],
+ "when": "either",
+ "say": "Put my website in the Play Store",
+ "what": "A thin Android app that opens your web app full screen using the phone's browser, so it can be listed in Google Play. It is Android only, and store rules still apply.",
+ "tell": "Package the installable web app as a Trusted Web Activity with Bubblewrap or PWABuilder, publish the Digital Asset Links file that proves you own the site, keep the signing key safe, and check current Google Play policy before submitting.",
+ "words": "twa android wrapper google play store apk pwa package bubblewrap",
+ "image": "pictures/trusted-web-activity.svg",
+ "url": "https://developer.chrome.com/docs/android/trusted-web-activity/",
+ "ready": [
+  {
+   "name": "Bubblewrap",
+   "by": "Google Chrome Labs",
+   "url": "https://github.com/GoogleChromeLabs/bubblewrap",
+   "code": "https://github.com/GoogleChromeLabs/bubblewrap",
+   "licence": "Apache-2.0",
+   "note": "Command line: web app to Android app."
+  },
+  {
+   "name": "PWABuilder",
+   "by": "PWABuilder team",
+   "url": "https://www.pwabuilder.com/",
+   "code": "https://github.com/pwa-builder/PWABuilder",
+   "licence": "MIT",
+   "note": "Packages from a web address."
+  }
+ ],
+ "links": [
+  "progressive-web-app",
+  "capacitor",
+  "pwa-ios-limits"
+ ],
+ "pick": "Pick this to reach Google Play with the same web app.",
+ "colour": "#56c7c0"
+}

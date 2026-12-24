@@ -1,0 +1,51 @@
+{
+ "id": "async-await",
+ "topic": "many-at-once",
+ "name": "async and await",
+ "when": "now",
+ "say": "Wait for this line, but don’t freeze",
+ "what": "Lets you write slow steps top to bottom. At await the function pauses and other work runs until the answer arrives. Forget an await and things happen out of order.",
+ "tell": "Make slow calls async and await every one, or hand it to something that handles its errors. Don’t await one by one when the calls don’t depend on each other: start them together. Never call blocking code inside an async function.",
+ "words": "asynchronous await keyword pause resume non blocking c# suspend",
+ "image": "pictures/async-await.svg",
+ "try": {
+  "off": "pictures/async-await-off.svg",
+  "on": "pictures/async-await-on.svg",
+  "see": "A waiter serves three tables. Stuck at the hatch, or serving while food cooks."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function",
+ "links": [
+  "near-promise",
+  "event-loop",
+  "asynchronous-code"
+ ],
+ "pick": "Pick this when the work is mostly waiting on network or disk.",
+ "next": [
+  {
+   "ask": "Waiting for several things?",
+   "of": [
+    "promise-all",
+    "structured-concurrency",
+    "async-iterator"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "floating-promise",
+    "blocking-call",
+    "race"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you stop it early?",
+   "of": [
+    "cancellation",
+    "structured-concurrency"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

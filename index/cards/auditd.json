@@ -1,0 +1,29 @@
+{
+ "id": "auditd",
+ "topic": "network-defence",
+ "name": "auditd",
+ "when": "either",
+ "say": "Record who did what on my Linux box",
+ "what": "The Linux audit service writes down chosen events, such as commands run, files touched and who did it. Too many rules bury you in entries and can slow the machine.",
+ "tell": "Sign-ins are usually recorded already. Add rules for changes to accounts, sudo, SSH settings and scheduled jobs, copying only what you need from the project’s sample rules. Test each rule by doing the action, watch log size and ship entries off the machine.",
+ "words": "linux audit daemon syscall ausearch auditctl who ran command",
+ "image": "pictures/auditd.svg",
+ "url": "https://github.com/linux-audit/audit-userspace",
+ "pick": "Pick this to record who ran or changed what on Linux.",
+ "ready": [
+  {
+   "name": "Linux Audit",
+   "by": "Linux Audit project",
+   "url": "https://github.com/linux-audit/audit-userspace",
+   "code": "https://github.com/linux-audit/audit-userspace",
+   "licence": "GPL-2.0",
+   "note": "The audit daemon and its tools. GPL."
+  }
+ ],
+ "links": [
+  "file-integrity-monitoring",
+  "security-log",
+  "falco"
+ ],
+ "colour": "#f5a25d"
+}

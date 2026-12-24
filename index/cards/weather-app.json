@@ -1,0 +1,64 @@
+{
+ "id": "weather-app",
+ "topic": "everyday-apps",
+ "name": "Weather app",
+ "when": "either",
+ "say": "Will it rain where I am today?",
+ "what": "An app that shows the forecast for a place. You do not make the forecast: you ask a weather service, whose free limits and credit rules you must follow.",
+ "tell": "Build the smallest version first: search for a city, show now and the next few days from one forecast API, and keep the last answer for offline. Ask for location only after a tap, and credit the data source as its terms require.",
+ "words": "forecast rain sunny climate today sky umbrella",
+ "pick": "Pick this to practise showing live data from someone else.",
+ "links": [
+  "weather-forecast-api",
+  "geolocation"
+ ],
+ "image": "pictures/weather-app.svg",
+ "ready": [
+  {
+   "name": "Breezy Weather",
+   "by": "Breezy Weather team",
+   "url": "https://github.com/breezy-weather/breezy-weather",
+   "code": "https://github.com/breezy-weather/breezy-weather",
+   "licence": "LGPL-3.0",
+   "note": "Android app, many weather sources."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "weather-forecast-api",
+    "geolocation",
+    "line-chart",
+    "dark-mode"
+   ]
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "expo",
+    "progressive-web-app",
+    "flutter",
+    "swift-ui-ios",
+    "jetpack-compose"
+   ]
+  },
+  {
+   "ask": "Where is the last forecast kept?",
+   "of": [
+    "local-storage",
+    "sqlite",
+    "indexeddb"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "empty-state",
+    "time-zone"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

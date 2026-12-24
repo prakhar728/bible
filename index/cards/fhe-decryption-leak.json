@@ -1,0 +1,23 @@
+{
+ "id": "fhe-decryption-leak",
+ "topic": "fhe-mpc-kits",
+ "name": "FHE result leak",
+ "when": "later",
+ "say": "Can sharing an answer give away my key?",
+ "what": "Yes, it can. Decrypted results carry traces of the noise, and someone who gets them back may work out the secret key. It is easiest with approximate CKKS, and failed decryptions can leak in exact schemes too.",
+ "tell": "By default, don't send decrypted values, errors or noise budgets back to whoever computed them. If results must be shared, use your library's protection (noise flooding or public decoding with rounding), keep its failure probability tiny, and have a cryptographer review the design.",
+ "words": "ind-cpa-d recovery li micciancio noise flooding smudging decrypted output attack",
+ "image": "pictures/fhe-decryption-leak.svg",
+ "try": {
+  "off": "pictures/fhe-decryption-leak-off.svg",
+  "on": "pictures/fhe-decryption-leak-on.svg",
+  "see": "Off, raw results let the watcher rebuild the key. On, extra noise blurs what they get."
+ },
+ "links": [
+  "ckks",
+  "fhe-noise",
+  "threshold-fhe"
+ ],
+ "url": "https://github.com/tuneinsight/lattigo/blob/main/SECURITY.md",
+ "colour": "#a793f5"
+}

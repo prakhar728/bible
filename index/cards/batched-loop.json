@@ -1,0 +1,23 @@
+{
+ "id": "batched-loop",
+ "topic": "contract-patterns",
+ "name": "Batched processing",
+ "when": "now",
+ "say": "My list got too long to pay in one go",
+ "what": "Work is split into pieces that each fit inside one transaction, with a marker showing where to resume. A single loop over a growing list can one day cost more gas than a block allows.",
+ "tell": "Never loop over a list users can grow without limit. Process from a saved cursor for at most N items per call, make it safe to call again, and let anyone continue it. Better still, let each person claim their own share. Measure N against the chain’s real limits.",
+ "words": "cursor unbounded list out of gas chunks pay everyone resume limit too many",
+ "image": "pictures/batched-loop.svg",
+ "url": "https://docs.soliditylang.org/en/latest/security-considerations.html#gas-limit-and-loops",
+ "try": {
+  "off": "pictures/batched-loop-off.svg",
+  "on": "pictures/batched-loop-on.svg",
+  "see": "Twelve payments. All at once breaks the gas limit. In batches, all get paid."
+ },
+ "links": [
+  "denial-of-service-contract",
+  "pull-payment",
+  "block-gas-limit"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "refresh-token-rotation",
+ "topic": "login-deep",
+ "name": "Refresh token rotation",
+ "when": "later",
+ "say": "Make a stolen stay-logged-in token useless",
+ "what": "Every time the long-lived token is used, a new one replaces it and the old one dies. If an old one turns up again, someone copied it, and the whole chain is cancelled.",
+ "tell": "Use it for apps that cannot keep a secret (browser and mobile): OAuth security guidance requires rotation or sender-constrained tokens there. On reuse, revoke the family and ask for sign-in. Expire idle tokens. Handle parallel refreshes so honest users are not logged out. Prefer your library’s setting.",
+ "words": "rotate refresh tokens reuse detection token family replay oauth stolen",
+ "image": "pictures/refresh-token-rotation.svg",
+ "try": {
+  "off": "pictures/refresh-token-rotation-off.svg",
+  "on": "pictures/refresh-token-rotation-on.svg",
+  "see": "A thief replays a copied token. On, the old one fails and ends the whole chain."
+ },
+ "url": "https://www.rfc-editor.org/rfc/rfc9700.html#section-4.14",
+ "aka": [
+  "Refresh token replay detection"
+ ],
+ "links": [
+  "refresh-token",
+  "token-binding",
+  "session-revocation"
+ ],
+ "colour": "#56c7c0"
+}

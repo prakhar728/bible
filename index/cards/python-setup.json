@@ -1,0 +1,52 @@
+{
+ "id": "python-setup",
+ "topic": "python-tools",
+ "name": "Python project setup",
+ "when": "now",
+ "say": "Start a new Python project properly",
+ "what": "Gives a project its own packages, one settings file and a few automatic checks, so it works the same on another computer. Installing everything into the system Python is the trap to avoid.",
+ "tell": "Set the project up with a pyproject.toml, a virtual environment inside the project that is not committed, a stated Python version and a committed lock file. Add a formatter, a linter, a type checker and tests that run with one command each. uv: uv init, then uv add and uv run.",
+ "words": "new project scaffold starter structure environment install dependencies begin folder layout",
+ "image": "pictures/python-setup.svg",
+ "links": [
+  "python-language",
+  "virtual-environment",
+  "pyproject"
+ ],
+ "url": "https://packaging.python.org/en/latest/guides/tool-recommendations/",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "What manages your packages?",
+   "of": [
+    "uv",
+    "pip",
+    "poetry",
+    "conda"
+   ]
+  },
+  {
+   "ask": "What tidies and checks your code?",
+   "of": [
+    "ruff",
+    "black-formatter",
+    "pylint"
+   ]
+  },
+  {
+   "ask": "What checks your types?",
+   "of": [
+    "pyright",
+    "mypy",
+    "ty"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "pytest",
+    "hypothesis"
+   ]
+  }
+ ]
+}

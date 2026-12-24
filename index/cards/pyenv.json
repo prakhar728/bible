@@ -1,0 +1,27 @@
+{
+ "id": "pyenv",
+ "topic": "python-tools",
+ "name": "pyenv",
+ "when": "either",
+ "say": "Have several Python versions at once",
+ "what": "Installs different Python versions side by side and picks one per folder. It usually builds Python from source, so you need build tools, and it does not officially support Windows.",
+ "tell": "Install the needed versions with pyenv install, then pin one per project with pyenv local, which writes .python-version. Install the build dependencies listed in its README first. On Windows use pyenv-win or uv instead. If the project already uses uv, uv can install Python itself.",
+ "words": "version manager switch versions multiple interpreters upgrade install old",
+ "image": "pictures/pyenv.svg",
+ "links": [
+  "uv",
+  "virtual-environment"
+ ],
+ "url": "https://github.com/pyenv/pyenv",
+ "ready": [
+  {
+   "name": "pyenv",
+   "by": "pyenv contributors",
+   "url": "https://github.com/pyenv/pyenv",
+   "code": "https://github.com/pyenv/pyenv",
+   "licence": "MIT",
+   "note": "macOS and Linux. Version per folder."
+  }
+ ],
+ "colour": "#74a9f7"
+}

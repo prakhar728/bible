@@ -1,0 +1,30 @@
+{
+ "id": "web-app-manifest",
+ "topic": "offline-apps",
+ "name": "Web app manifest",
+ "when": "now",
+ "say": "Tell the phone my app's name and icon",
+ "what": "A small JSON file that tells the browser your site's name, icons, colours and how to open it once installed. Browsers support different fields, and iPhone ignores several of them.",
+ "tell": "Add a manifest linked from every page, served over HTTPS, with name, short_name, id, start_url, display set to standalone, background_color, theme_color and 192px and 512px PNG icons. Check it in the browser's developer tools and on a real iPhone and Android phone.",
+ "words": "manifest.json webmanifest app name home screen icon standalone theme colour start url pwa settings file",
+ "image": "pictures/web-app-manifest.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Manifest",
+ "links": [
+  "progressive-web-app",
+  "install-prompt",
+  "app-icon"
+ ],
+ "next": [
+  {
+   "ask": "What else should the manifest add?",
+   "of": [
+    "maskable-icon",
+    "app-shortcuts",
+    "share-target",
+    "file-handling-api"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

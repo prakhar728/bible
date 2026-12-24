@@ -1,0 +1,22 @@
+{
+ "id": "inline-script-metadata",
+ "topic": "python-tools",
+ "name": "Inline script metadata",
+ "when": "either",
+ "say": "Send one script that installs its own stuff",
+ "what": "A short comment block at the top of one .py file listing the Python and packages it needs. The other person needs no Python set up, only a tool such as uv, which fetches it all and runs the file.",
+ "tell": "Keep a one-file script self-contained with a PEP 723 block: # /// script, then requires-python and dependencies, then # ///. Run it with uv run script.py or pipx run script.py; uv adds entries with uv add --script. Plain python script.py ignores the block.",
+ "words": "pep 723 single file script self contained header run share one-off",
+ "image": "pictures/inline-script-metadata.svg",
+ "aka": [
+  "PEP 723"
+ ],
+ "links": [
+  "uv",
+  "pipx",
+  "pyproject"
+ ],
+ "url": "https://packaging.python.org/en/latest/specifications/inline-script-metadata/",
+ "colour": "#74a9f7",
+ "pick": "Pick this to share one script with someone who has uv."
+}

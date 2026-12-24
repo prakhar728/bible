@@ -1,0 +1,35 @@
+{
+ "id": "parallelism",
+ "topic": "many-at-once",
+ "name": "Parallelism",
+ "when": "later",
+ "say": "Use more than one core at the same time",
+ "what": "Work really runs at the same instant on several processor cores. It speeds up heavy calculating, but splitting and joining cost time, and one-after-another parts stay slow.",
+ "tell": "Measure first, and go parallel only for heavy work that splits into independent pieces. Start with about one worker per core, avoid shared writes, and check it is actually faster than the simple loop.",
+ "words": "multicore multi-core run side by speed up cpu bound split the work all cores",
+ "image": "pictures/parallelism.svg",
+ "try": {
+  "off": "pictures/parallelism-off.svg",
+  "on": "pictures/parallelism-on.svg",
+  "see": "One cook makes four dishes in turn. Four cooks finish them together."
+ },
+ "url": "https://en.wikipedia.org/wiki/Parallel_computing",
+ "links": [
+  "concurrency",
+  "amdahls-law",
+  "false-sharing"
+ ],
+ "next": [
+  {
+   "ask": "How will you split the work?",
+   "of": [
+    "thread-pool",
+    "multiprocessing",
+    "worker-thread",
+    "web-worker",
+    "rayon"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

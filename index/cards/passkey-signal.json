@@ -1,0 +1,23 @@
+{
+ "id": "passkey-signal",
+ "topic": "login-deep",
+ "name": "WebAuthn Signal API",
+ "when": "later",
+ "say": "A deleted passkey still pops up",
+ "what": "Lets your site tell the person’s password manager that a passkey was removed, or a name changed, so it stops offering dead ones. Chrome, Edge and Safari support it, Firefox does not yet (late 2026), and the manager decides what to do.",
+ "tell": "Only for a signed-in user, after sign-in or a deletion, call PublicKeyCredential.signalAllAcceptedCredentials with every valid credential id: any you leave out may be removed. After a sign-in with an unknown credential, call signalUnknownCredential. Feature-detect both.",
+ "words": "stale orphan removed still offered credential cleanup signalunknowncredential",
+ "image": "pictures/passkey-signal.svg",
+ "try": {
+  "off": "pictures/passkey-signal-off.svg",
+  "on": "pictures/passkey-signal-on.svg",
+  "see": "The list after removing a passkey. On, the dead one is no longer offered."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/PublicKeyCredential/signalAllAcceptedCredentials_static",
+ "links": [
+  "passkey",
+  "passkey-setup",
+  "session-list"
+ ],
+ "colour": "#56c7c0"
+}

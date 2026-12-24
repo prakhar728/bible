@@ -1,0 +1,29 @@
+{
+ "id": "rayon",
+ "topic": "many-at-once",
+ "name": "Rayon",
+ "when": "either",
+ "say": "Make my Rust loop use every core",
+ "what": "A Rust library that splits work on lists across your cores, often by changing iter() to par_iter(). It is for calculating, not for waiting on the network, and tiny jobs may not get faster.",
+ "tell": "For CPU-heavy loops in Rust, use Rayon parallel iterators. Keep items independent, avoid blocking calls inside them, and benchmark against the plain loop.",
+ "words": "par_iter parallel iterator data multicore speed up vectors",
+ "image": "pictures/rayon.svg",
+ "url": "https://github.com/rayon-rs/rayon",
+ "ready": [
+  {
+   "name": "Rayon",
+   "by": "Rayon team",
+   "url": "https://docs.rs/rayon",
+   "code": "https://github.com/rayon-rs/rayon",
+   "licence": "Apache-2.0",
+   "note": "Rust. Parallel list work. MIT also fine."
+  }
+ ],
+ "links": [
+  "parallelism",
+  "work-stealing",
+  "tokio"
+ ],
+ "pick": "Pick this to speed up calculations in Rust.",
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "clerk",
+ "topic": "login-deep",
+ "name": "Clerk",
+ "when": "either",
+ "say": "Give me a finished sign-in box to drop in",
+ "what": "A hosted login and user service with ready-made sign-in, sign-up and profile parts, plus organisations. Quick to start; your users live with Clerk and its outage is yours. Passkeys, two-step sign-in and company SSO need a paid plan.",
+ "tell": "Use its components and server helpers for your framework, and check the session on the server for every protected request. Sync only what you need to your database via signed webhooks. Read pricing (passkeys and MFA are paid in production) and how to export users first.",
+ "words": "clerk.com hosted auth nextjs prebuilt components user management userbutton organisations",
+ "image": "pictures/clerk.svg",
+ "url": "https://clerk.com/docs",
+ "links": [
+  "idaas",
+  "auth-library",
+  "organisation-login"
+ ],
+ "pick": "Pick this for the fastest polished login in a React or Next app.",
+ "next": [
+  {
+   "ask": "How should people sign in?",
+   "of": [
+    "passkey",
+    "social-login",
+    "email-otp",
+    "magic-link",
+    "password-login",
+    "sms-otp"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-takeover",
+    "credential-stuffing",
+    "oauth-misconfig"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

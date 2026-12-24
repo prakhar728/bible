@@ -1,0 +1,38 @@
+{
+ "id": "workos",
+ "topic": "login-deep",
+ "name": "WorkOS",
+ "when": "either",
+ "say": "Big customers want SSO. Add it fast",
+ "what": "A hosted service for selling to companies: enterprise sign-on, directory sync and an admin portal for their IT staff, plus AuthKit for ordinary logins. Connections for company sign-on are paid.",
+ "tell": "Integrate its SSO or AuthKit, map each connection to one organisation, and send the customer’s IT contact to the Admin Portal to set it up. Handle directory sync events so leavers lose access and sessions. Check the current price per connection.",
+ "words": "authkit enterprise ready sso admin it setup directory sync b2b selling to companies",
+ "image": "pictures/workos.svg",
+ "url": "https://workos.com/docs",
+ "links": [
+  "single-sign-on",
+  "scim",
+  "idaas"
+ ],
+ "pick": "Pick this when selling to companies is the point.",
+ "next": [
+  {
+   "ask": "How should people sign in?",
+   "of": [
+    "organisation-login",
+    "passkey",
+    "social-login",
+    "email-otp"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-takeover",
+    "oauth-misconfig"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

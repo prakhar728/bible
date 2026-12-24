@@ -1,0 +1,29 @@
+{
+ "id": "private-join",
+ "topic": "fhe-mpc-kits",
+ "name": "Private join",
+ "when": "either",
+ "say": "Total what our shared customers spent",
+ "what": "Two organisations find the records they have in common and get only a count and a sum, not which records matched. Google's open version assumes both follow the rules; a cheating side could learn more.",
+ "tell": "Use it when the answer needed is a total over the overlap. Agree who sees the result, add your own refusal of tiny overlaps and repeated runs (Google's code has none), and have a contract and code audit against cheating. Google's version matches with an elliptic curve, which is not post-quantum: keep it swappable.",
+ "words": "compute intersection sum ad measurement two companies match without sharing overlap",
+ "image": "pictures/private-join.svg",
+ "links": [
+  "private-set-intersection",
+  "data-clean-room",
+  "post-quantum"
+ ],
+ "url": "https://github.com/google/private-join-and-compute",
+ "pick": "Pick this for a count and total across two private lists.",
+ "ready": [
+  {
+   "name": "Private Join and Compute",
+   "by": "Google",
+   "url": "https://github.com/google/private-join-and-compute",
+   "code": "https://github.com/google/private-join-and-compute",
+   "licence": "Apache-2.0",
+   "note": "C++. Rule-following parties only."
+  }
+ ],
+ "colour": "#a793f5"
+}

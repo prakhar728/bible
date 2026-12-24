@@ -1,0 +1,29 @@
+{
+ "id": "poetry",
+ "topic": "python-tools",
+ "name": "Poetry",
+ "when": "either",
+ "say": "Manage my project’s packages for me",
+ "what": "One tool to add packages, lock their exact versions, keep a virtual environment and publish your package. It is one of several such tools, and teams should agree on one.",
+ "tell": "Manage the project with Poetry: poetry init, poetry add, poetry run. Put metadata and dependencies in the standard [project] table of pyproject.toml and commit poetry.lock. Install Poetry itself separately, for example with pipx, never inside the project environment.",
+ "words": "lock file add package publish pyproject virtualenv manager",
+ "image": "pictures/poetry.svg",
+ "links": [
+  "pyproject",
+  "uv",
+  "pipx"
+ ],
+ "pick": "Pick this if your team or project already runs on it.",
+ "url": "https://python-poetry.org/docs/basic-usage/",
+ "ready": [
+  {
+   "name": "Poetry",
+   "by": "Poetry team",
+   "url": "https://python-poetry.org",
+   "code": "https://github.com/python-poetry/poetry",
+   "licence": "MIT",
+   "note": "Locks versions and publishes packages."
+  }
+ ],
+ "colour": "#74a9f7"
+}

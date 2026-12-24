@@ -1,0 +1,46 @@
+{
+ "id": "two-step-ownership",
+ "topic": "contract-patterns",
+ "name": "Two-step ownership",
+ "when": "now",
+ "say": "Don’t let me hand control to a typo",
+ "what": "The current owner names a successor, who must accept before anything changes. A mistyped or unusable address can’t take over. It doesn’t help if the owner’s key is stolen.",
+ "tell": "Make ownership transfer two calls: the owner proposes a new address, and only that address can accept. Emit events for both and let the owner cancel. Disable or guard one-step renouncing unless you truly want no owner. Solidity: OpenZeppelin Ownable2Step. Solana upgrade authority: use the checked instruction, where the new authority signs too.",
+ "words": "transfer owner admin handover accept pending ownable2step wrong address lost control",
+ "image": "pictures/two-step-ownership.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/api/access",
+ "try": {
+  "off": "pictures/two-step-ownership-off.svg",
+  "on": "pictures/two-step-ownership-on.svg",
+  "see": "The owner sends control to a mistyped address. On, nobody accepts, so it stays."
+ },
+ "aka": [
+  "Ownable2Step"
+ ],
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/api/access",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Ownable2Step for Solidity."
+  }
+ ],
+ "links": [
+  "ownable",
+  "access-control-contract",
+  "program-upgrade-authority"
+ ],
+ "next": [
+  {
+   "ask": "What else should guard the key?",
+   "of": [
+    "multisig",
+    "timelock"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

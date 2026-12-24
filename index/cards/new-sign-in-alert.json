@@ -1,0 +1,28 @@
+{
+ "id": "new-sign-in-alert",
+ "topic": "login-deep",
+ "name": "New sign-in alert",
+ "when": "later",
+ "say": "Tell me if someone else logs in",
+ "what": "A message when an account is used from a new device or place, so the owner can react. Location from an IP address is often wrong, and too many alerts get ignored.",
+ "tell": "Alert on a new device or browser and on changes to password, email or second factor. Say when, what device and roughly where, with a “wasn’t me” link that leads to ending sessions and resetting. Link to your own site, never ask for the password in the message.",
+ "words": "new device email login notification suspicious warn security message",
+ "image": "pictures/new-sign-in-alert.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+ "links": [
+  "account-takeover",
+  "risk-based-auth",
+  "session-list"
+ ],
+ "next": [
+  {
+   "ask": "What can they do about it?",
+   "of": [
+    "session-list",
+    "session-revocation",
+    "password-reset"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

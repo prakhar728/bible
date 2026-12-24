@@ -1,0 +1,36 @@
+{
+ "id": "balance-checkpoints",
+ "topic": "contract-patterns",
+ "name": "Balance checkpoints",
+ "when": "later",
+ "say": "Count votes as of last week, not right now",
+ "what": "The token keeps a history of balances or voting power, so a vote reads a past moment. Coins borrowed after that moment don’t count. It costs extra gas when tokens move.",
+ "tell": "For voting or rewards, read power at a snapshot fixed before anyone can act, never the current balance. Solidity: OpenZeppelin ERC20Votes with a Governor; holders must delegate (even to themselves) before their power is tracked. Use the same clock, block number or time, in token and governor.",
+ "words": "history past balance voting power erc20votes borrowed vote getpastvotes",
+ "image": "pictures/balance-checkpoints.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/governance",
+ "try": {
+  "off": "pictures/balance-checkpoints-off.svg",
+  "on": "pictures/balance-checkpoints-on.svg",
+  "see": "A huge loan arrives after the vote opens. On, it doesn’t count."
+ },
+ "aka": [
+  "Snapshot"
+ ],
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/governance",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "ERC20Votes and Governor, for Solidity."
+  }
+ ],
+ "links": [
+  "onchain-governor",
+  "delegation-votes",
+  "governance-attack"
+ ],
+ "colour": "#a793f5"
+}

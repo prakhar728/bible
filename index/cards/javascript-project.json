@@ -1,0 +1,57 @@
+{
+ "id": "javascript-project",
+ "topic": "javascript-tools",
+ "name": "JavaScript project",
+ "when": "now",
+ "say": "How do I set up a new JavaScript app?",
+ "what": "A folder with a package.json file that names your app, lists the code it borrows and holds its commands. Most other tools plug into it. The catch: it is easy to add far more tools than you need.",
+ "tell": "Start small: a package.json with \"type\": \"module\" and \"private\": true unless you mean to publish it, one package manager with its lockfile committed, TypeScript in strict mode, one tool to lint and format, and scripts for dev, check and test. State the Node version in the project. Add a build tool only if something has to be bundled.",
+ "words": "setup new app scaffold boilerplate starter init node project structure tooling",
+ "url": "https://docs.npmjs.com/cli/v11/configuring-npm/package-json/",
+ "image": "pictures/javascript-project.svg",
+ "links": [
+  "package-json",
+  "typescript",
+  "nodejs"
+ ],
+ "next": [
+  {
+   "ask": "Which package manager?",
+   "of": [
+    "npm",
+    "pnpm",
+    "yarn",
+    "bun"
+   ]
+  },
+  {
+   "ask": "What builds it, if anything?",
+   "of": [
+    "vite",
+    "esbuild",
+    "rspack",
+    "webpack"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What will check your code?",
+   "of": [
+    "biome",
+    "eslint",
+    "oxc"
+   ]
+  },
+  {
+   "ask": "What will run your tests?",
+   "of": [
+    "vitest",
+    "node-test-runner",
+    "jest",
+    "bun-test"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

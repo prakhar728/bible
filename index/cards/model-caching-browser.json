@@ -1,0 +1,24 @@
+{
+ "id": "model-caching-browser",
+ "topic": "on-device-ai",
+ "name": "Keeping the model",
+ "when": "either",
+ "say": "Don’t download it again every visit",
+ "what": "A web page can save the model files in browser storage so the next visit starts from disk. The browser may still throw them away when space runs low, and Safari can after seven days of use with no tap on your site.",
+ "tell": "Cache the files with the Cache API or your library’s cache, name them by version and delete old ones. Ask navigator.storage.persist() for durable storage, check the space first with estimate(), and always be able to download again.",
+ "words": "browser storage eviction offline model files pwa download once",
+ "image": "pictures/model-caching-browser.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria",
+ "links": [
+  "persistent-storage",
+  "browser-cache",
+  "service-worker"
+ ],
+ "pick": "Pick this when the model runs in a web page.",
+ "try": {
+  "off": "pictures/model-caching-browser-off.svg",
+  "on": "pictures/model-caching-browser-on.svg",
+  "see": "The second visit. Kept, the model is there at once."
+ },
+ "colour": "#56c7c0"
+}

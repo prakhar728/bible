@@ -1,0 +1,36 @@
+{
+ "id": "counting-semaphore",
+ "topic": "many-at-once",
+ "name": "Counting semaphore",
+ "when": "now",
+ "say": "Only let five run at a time",
+ "what": "A counter of free slots. A task takes one before starting and gives it back after; when none are left, the next waits. Forget to give one back and the slots slowly run out.",
+ "tell": "Cap parallel calls with a semaphore (Python: asyncio.Semaphore; Tokio: Semaphore; JavaScript: p-limit). Release in a finally block or an automatic guard, and pick the limit from what the other side can take.",
+ "words": "limit downloads parallel permits p-limit bounded gate",
+ "image": "pictures/counting-semaphore.svg",
+ "aka": [
+  "Semaphore"
+ ],
+ "try": {
+  "off": "pictures/counting-semaphore-off.svg",
+  "on": "pictures/counting-semaphore-on.svg",
+  "see": "Nine requests hit one small server: all at once, or three at a time."
+ },
+ "url": "https://en.wikipedia.org/wiki/Semaphore_(programming)",
+ "ready": [
+  {
+   "name": "p-limit",
+   "by": "Sindre Sorhus",
+   "url": "https://github.com/sindresorhus/p-limit",
+   "code": "https://github.com/sindresorhus/p-limit",
+   "licence": "MIT",
+   "note": "JavaScript. Caps promises running at once."
+  }
+ ],
+ "links": [
+  "mutex",
+  "rate",
+  "connection-pool"
+ ],
+ "colour": "#ee8db6"
+}

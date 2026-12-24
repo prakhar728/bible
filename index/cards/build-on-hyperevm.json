@@ -1,0 +1,54 @@
+{
+ "id": "build-on-hyperevm",
+ "topic": "evm-chains",
+ "name": "Build on HyperEVM",
+ "when": "either",
+ "say": "Let my contract use the exchange's prices",
+ "what": "The contract side of Hyperliquid: contracts can read its trading data and send actions to it. Surprises: small blocks every second and big ones every minute, and the testnet faucet needs a mainnet deposit first.",
+ "tell": "Testnet chain 998, mainnet 999; gas is HYPE. Compile for cancun. Keep transactions small, or switch the deployer to big blocks for large contracts. No blobs, and no websockets on the official RPC. Explorer: hyperevmscan.io. Read the HyperCore timing rules before acting on reads.",
+ "words": "deploy hype hypercore corewriter trading perps",
+ "image": "pictures/build-on-hyperevm.svg",
+ "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/hyperevm",
+ "pick": "Pick this to build on top of Hyperliquid's markets.",
+ "links": [
+  "hyperliquid",
+  "on-chain-order-book",
+  "precompile"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you build and test it?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "remix"
+   ]
+  },
+  {
+   "ask": "How will your app talk to it?",
+   "of": [
+    "viem",
+    "wagmi",
+    "ethers",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "How will people connect a wallet?",
+   "of": [
+    "eip-6963",
+    "walletconnect",
+    "embedded-wallet"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

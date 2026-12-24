@@ -1,0 +1,36 @@
+{
+ "id": "on-device-embedding",
+ "topic": "on-device-ai",
+ "name": "Search on the phone",
+ "when": "either",
+ "say": "Search what’s on my phone by meaning",
+ "what": "A small model turns notes or messages into lists of numbers on the device, so a search finds things with similar meaning, offline. Changing the model means indexing everything again.",
+ "tell": "Embed new or changed items in the background, store the model name and size with every vector, and use the same model for the question. For a few thousand items a plain scan is enough; keep ordinary word search too.",
+ "words": "offline find by meaning mobile vectors private notes app",
+ "image": "pictures/on-device-embedding.svg",
+ "url": "https://developers.google.com/edge/mediapipe/solutions/text/text_embedder",
+ "links": [
+  "local-embeddings",
+  "semantic-search",
+  "hybrid-search"
+ ],
+ "pick": "Pick this if people search their own things.",
+ "next": [
+  {
+   "ask": "What makes the vectors?",
+   "of": [
+    "embeddinggemma",
+    "mediapipe-text-embedder",
+    "nl-contextual-embedding"
+   ]
+  },
+  {
+   "ask": "Where do they stay?",
+   "of": [
+    "sqlite-vec",
+    "sqlite"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

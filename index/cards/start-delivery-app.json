@@ -1,0 +1,68 @@
+{
+ "id": "start-delivery-app",
+ "topic": "start-here",
+ "name": "A delivery or driver app",
+ "when": "either",
+ "say": "Move parcels or people",
+ "what": "Software that says who goes where and shows what arrived. Real roads bring traffic, wrong addresses and people who are not in, so plan for a failed trip.",
+ "tell": "Start with one area and one kind of job. Let a person override any automatic plan. Ask drivers to tap as little as possible, and never while moving. Rules on driving hours differ by country.",
+ "words": "courier dispatch logistics driver route shipping taxi fleet",
+ "image": "pictures/start-delivery-app.svg",
+ "links": [
+  "start-map-app",
+  "start-online-shop",
+  "start-business-app"
+ ],
+ "pick": "Pick this if things or riders travel from A to B.",
+ "next": [
+  {
+   "ask": "What kind of operation?",
+   "of": [
+    "last-mile-delivery",
+    "on-demand-courier",
+    "logistics-app",
+    "driver-app",
+    "multi-carrier",
+    "warehouse-management"
+   ]
+  },
+  {
+   "ask": "Who plans the trips?",
+   "of": [
+    "dispatch-board",
+    "routing",
+    "auto-assignment",
+    "vroom",
+    "or-tools",
+    "pyvrp",
+    "timefold",
+    "truck-routing"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do people follow it?",
+   "of": [
+    "live-location-tracking",
+    "eta-prediction",
+    "proof-of-delivery",
+    "delivery-code",
+    "parcel-tracking-webhook",
+    "parcel-locker"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "failed-delivery",
+    "reverse-logistics",
+    "driver-hours",
+    "driver-safety",
+    "cold-chain",
+    "customs-form"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

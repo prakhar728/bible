@@ -1,0 +1,50 @@
+{
+ "id": "io-game",
+ "topic": "game-kinds",
+ "name": "Browser arena game",
+ "aka": [
+  ".io game"
+ ],
+ "when": "either",
+ "say": "Join from a link and battle strangers",
+ "what": "A simple multiplayer arena that opens in a web page, no install, often with names ending in .io. It needs servers running, feels empty with few players and attracts cheats.",
+ "tell": "Make a browser arena game. The server decides what happens; clients only send input. Keep the first version small, for example: one arena, one action, a name box, bots to fill it and instant respawn. Watch out for: trusting the client, sending the whole world to everyone, and no plan for server cost or rude names.",
+ "words": "io games .io multiplayer web arena no install agar snake",
+ "image": "pictures/io-game.svg",
+ "pick": "Pick this for instant web multiplayer, if you can run a server.",
+ "url": "https://en.wikipedia.org/wiki/.io_games",
+ "links": [
+  "colyseus",
+  "start-multiplayer-game",
+  "leaderboard"
+ ],
+ "next": [
+  {
+   "ask": "Which engine?",
+   "of": [
+    "phaser",
+    "playcanvas",
+    "babylonjs",
+    "kaplay",
+    "excalibur-js"
+   ]
+  },
+  {
+   "ask": "What does it need first?",
+   "of": [
+    "authoritative-server",
+    "entity-interpolation",
+    "interest-management"
+   ]
+  },
+  {
+   "ask": "What about too few players?",
+   "of": [
+    "bot-backfill",
+    "matchmaking"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

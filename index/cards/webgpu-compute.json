@@ -1,0 +1,35 @@
+{
+ "id": "webgpu-compute",
+ "topic": "on-device-ai",
+ "name": "WebGPU compute",
+ "when": "either",
+ "say": "Make the model in my page much faster",
+ "what": "Using the graphics chip from a web page for heavy sums instead of drawing. It can speed models up many times over. Support still has gaps, such as Firefox on Linux and Android, so you need a slower fallback.",
+ "tell": "Call navigator.gpu.requestAdapter() and use WebGPU only if it returns an adapter, over HTTPS, in a web worker. Fall back to WebAssembly on the processor, handle a lost device, and measure both on real laptops and phones.",
+ "words": "gpgpu browser gpu acceleration inference parallel",
+ "image": "pictures/webgpu-compute.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebGPU_API",
+ "links": [
+  "webgpu",
+  "browser-inference",
+  "web-worker"
+ ],
+ "try": {
+  "off": "pictures/webgpu-compute-off.svg",
+  "on": "pictures/webgpu-compute-on.svg",
+  "see": "The same job of 24 sums. On, a whole row finishes at once."
+ },
+ "next": [
+  {
+   "ask": "What runs the model?",
+   "of": [
+    "transformers-js",
+    "webllm",
+    "onnx-runtime",
+    "litert-js",
+    "tensorflow-js"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

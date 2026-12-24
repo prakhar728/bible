@@ -1,0 +1,46 @@
+{
+ "id": "funnel-analysis",
+ "topic": "product-analytics",
+ "name": "Funnel analysis",
+ "when": "later",
+ "say": "Which step makes them give up?",
+ "what": "List the steps in order, such as visit, sign up, pay, and count who reaches each within a time limit. The biggest drop is where to look first. It shows where, not why.",
+ "tell": "Define a few steps (for example 3 to 6) from real events, set a conversion window that fits the product, count unique people, and compare by device and source before changing anything. Say whether other actions may happen between steps. Track only with consent where the law requires it. Matomo: funnels are a paid plugin if self-hosted.",
+ "words": "drop off conversion steps checkout abandon pipeline where users leave",
+ "image": "pictures/funnel-analysis.svg",
+ "try": {
+  "off": "pictures/funnel-analysis-off.svg",
+  "on": "pictures/funnel-analysis-on.svg",
+  "see": "Off, 90 go in and 20 come out. On, you see which step lost them."
+ },
+ "url": "https://amplitude.com/docs/analytics/charts/funnel-analysis/funnel-analysis-interpret",
+ "links": [
+  "funnel-chart",
+  "conversion-rate",
+  "event-tracking"
+ ],
+ "pick": "Start here if people sign up or buy in steps.",
+ "next": [
+  {
+   "ask": "Which tool draws it?",
+   "of": [
+    "posthog",
+    "mixpanel",
+    "amplitude",
+    "google-analytics",
+    "matomo"
+   ]
+  },
+  {
+   "ask": "How do you find out why?",
+   "of": [
+    "user-interview",
+    "session-replay",
+    "in-app-survey",
+    "heatmap-clicks"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

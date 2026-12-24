@@ -1,0 +1,18 @@
+{
+ "id": "pages-router",
+ "topic": "nextjs-deep",
+ "name": "Pages Router",
+ "when": "either",
+ "say": "My old Next.js app has a pages folder",
+ "what": "The original Next.js router: each file in pages/ is one address, with getServerSideProps and friends to fetch data. Still supported, but new features go to the App Router, and code from one often fails in the other.",
+ "tell": "Next.js: if the project already has a pages/ folder, follow its style and do not mix in App Router APIs there. To move over, migrate one route at a time into app/; both folders can live in one project. Start new projects with the App Router.",
+ "words": "old pages directory getserversideprops getstaticprops legacy _app _document",
+ "url": "https://nextjs.org/docs/pages",
+ "image": "pictures/pages-router.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "app-router",
+  "nextjs-upgrade"
+ ],
+ "pick": "Only to keep an existing app running."
+}

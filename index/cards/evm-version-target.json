@@ -1,0 +1,23 @@
+{
+ "id": "evm-version-target",
+ "topic": "evm-chains",
+ "name": "EVM version setting",
+ "when": "now",
+ "say": "Works on my laptop but won't deploy there",
+ "what": "The compiler builds for one Ethereum upgrade, by default a recent one. If your chain hasn't adopted it, the code may contain an instruction the chain doesn't know, and it fails.",
+ "tell": "Set the EVM version explicitly in your build config (Foundry: evm_version; Hardhat: evmVersion) to what your target chain's docs say it supports. Recheck after upgrading the compiler. For several chains, pick the oldest they all support.",
+ "words": "evmversion hardfork compiler target invalid opcode push0 cancun prague",
+ "image": "pictures/evm-version-target.svg",
+ "url": "https://docs.soliditylang.org/en/latest/using-the-compiler.html",
+ "links": [
+  "compiler-version",
+  "opcode-differences",
+  "multi-chain-deploy"
+ ],
+ "try": {
+  "off": "pictures/evm-version-target-off.svg",
+  "on": "pictures/evm-version-target-on.svg",
+  "see": "Off, the newer shape won't fit the chain. On, built to match, it drops in."
+ },
+ "colour": "#56c7c0"
+}

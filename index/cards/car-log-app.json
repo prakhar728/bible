@@ -1,0 +1,65 @@
+{
+ "id": "car-log-app",
+ "topic": "everyday-apps",
+ "name": "Car log app",
+ "when": "either",
+ "say": "Remember when the car was last serviced",
+ "what": "An app for fuel, repairs and due dates for a vehicle. Legal dates for tax, insurance and tests differ by country, so people should enter and check their own.",
+ "tell": "Build the smallest version first: add a vehicle, log fuel or service with date and distance, and remind by date. Let people choose units, and never state legal deadlines yourself.",
+ "words": "car maintenance fuel mileage service vehicle motorbike logbook mot",
+ "pick": "Pick this for upkeep of a car or bike.",
+ "links": [
+  "recurring-task",
+  "reminder"
+ ],
+ "image": "pictures/car-log-app.svg",
+ "ready": [
+  {
+   "name": "LubeLogger",
+   "by": "Hargata Softworks",
+   "url": "https://lubelogger.com",
+   "code": "https://github.com/hargata/lubelog",
+   "licence": "MIT",
+   "note": "Self-hosted service and fuel records."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "recurring-task",
+    "line-chart",
+    "scheduled-notification",
+    "csv-export"
+   ]
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "expo",
+    "flutter",
+    "swift-ui-ios",
+    "jetpack-compose"
+   ]
+  },
+  {
+   "ask": "Where is it saved?",
+   "of": [
+    "sqlite",
+    "local-first",
+    "supabase",
+    "firebase"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "backup",
+    "data-export",
+    "empty-state"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "sample-ratio-mismatch",
+ "topic": "product-analytics",
+ "name": "Sample ratio mismatch",
+ "aka": [
+  "SRM"
+ ],
+ "when": "later",
+ "say": "I split 50/50 but one side got far more",
+ "what": "When the groups in a test are lopsided by more than chance allows, something is broken: assignment, logging, redirects or bots. The results can’t be trusted until you find the cause.",
+ "tell": "Check the group counts with a chi-squared test on every experiment (GrowthBook warns below p = 0.001). If it fails, don’t ship on the results: find where one side loses or gains people, fix it and restart.",
+ "words": "srm uneven split broken experiment traffic imbalance groups not equal",
+ "image": "pictures/sample-ratio-mismatch.svg",
+ "url": "https://docs.statsig.com/experiments/monitoring/srm",
+ "links": [
+  "ab-test",
+  "aa-test"
+ ],
+ "colour": "#78cc8f"
+}

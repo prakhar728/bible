@@ -1,0 +1,28 @@
+{
+ "id": "patch-package",
+ "topic": "javascript-tools",
+ "name": "Patching a package",
+ "when": "later",
+ "say": "Fix a bug inside someone else’s package",
+ "what": "Keep your own small fix to an installed package as a patch file that is reapplied on every install. It buys time, but you now own that change and must redo it when the package updates.",
+ "tell": "Use the patch command built into your package manager: npm patch (npm 12 or newer; Node 24 and 26 ship npm 11), pnpm patch, yarn patch or bun patch. Use the patch-package tool only where none exists. Commit the patch with a note saying why, report the bug upstream and delete the patch once fixed.",
+ "words": "patch-package edit node_modules hotfix vendored change monkey patch",
+ "url": "https://docs.npmjs.com/cli/v12/commands/npm-patch/",
+ "image": "pictures/patch-package.svg",
+ "links": [
+  "dependency-override",
+  "lockfile-js",
+  "dependency"
+ ],
+ "ready": [
+  {
+   "name": "patch-package",
+   "by": "David Sheldrick",
+   "url": "https://github.com/ds300/patch-package",
+   "code": "https://github.com/ds300/patch-package",
+   "licence": "MIT",
+   "note": "For npm 11 and older, or Yarn 1."
+  }
+ ],
+ "colour": "#f5a25d"
+}

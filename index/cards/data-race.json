@@ -1,0 +1,37 @@
+{
+ "id": "data-race",
+ "topic": "many-at-once",
+ "name": "Data race",
+ "when": "later",
+ "say": "Two threads scribbling on the same value",
+ "what": "Two threads touch the same memory at once, at least one writing, with nothing to order them. It is narrower than a race condition, any bug of timing. In C, C++ and Rust it is undefined behaviour; safe Rust prevents it.",
+ "tell": "Guard every shared changing value with a lock, an atomic or a channel, for reads as well as writes. Run tests with a race detector (Go: go test -race; C/C++: ThreadSanitizer). It only finds paths the tests run.",
+ "words": "unsynchronized access bug torn write race detector value number changed counter",
+ "image": "pictures/data-race.svg",
+ "url": "https://doc.rust-lang.org/nomicon/races.html",
+ "links": [
+  "race",
+  "memory-ordering",
+  "thread-safety"
+ ],
+ "next": [
+  {
+   "ask": "How will you stop it?",
+   "of": [
+    "mutex",
+    "atomic-operation",
+    "channel",
+    "immutable-data"
+   ]
+  },
+  {
+   "ask": "How will you catch it?",
+   "of": [
+    "thread-sanitizer",
+    "loom-rust"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

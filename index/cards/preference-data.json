@@ -1,0 +1,34 @@
+{
+ "id": "preference-data",
+ "topic": "data-labelling",
+ "name": "Preference data",
+ "when": "either",
+ "say": "Teach it which answer I like better",
+ "what": "Pairs of answers to the same prompt, with one marked as better. Training uses them to push a model towards the preferred kind. Raters can favour long or flattering answers, and the model learns that too.",
+ "tell": "Collect rows of prompt, chosen and rejected. Hide which model wrote each answer, shuffle left and right, allow \"both bad\", and spell out what better means (correct first, then clear). Check that chosen answers aren't just longer.",
+ "words": "chosen rejected pairs ranking human feedback thumbs rating better answer",
+ "image": "pictures/preference-data.svg",
+ "url": "https://huggingface.co/docs/trl/dataset_formats",
+ "links": [
+  "rlhf",
+  "pairwise-comparison"
+ ],
+ "next": [
+  {
+   "ask": "What will learn from it?",
+   "of": [
+    "direct-preference-optimisation",
+    "reward-model"
+   ]
+  },
+  {
+   "ask": "Where will people pick?",
+   "of": [
+    "argilla",
+    "label-studio"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

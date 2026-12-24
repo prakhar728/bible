@@ -1,0 +1,47 @@
+{
+ "id": "opennext",
+ "topic": "nextjs-deep",
+ "name": "OpenNext",
+ "when": "either",
+ "say": "Run my Next.js site on AWS instead",
+ "what": "Open-source adapters that reshape a Next.js build to run on AWS, Netlify or Cloudflare. A release can lag behind Next.js. Cloudflare now points new apps to vinext and keeps OpenNext for existing ones.",
+ "tell": "OpenNext: pick the adapter for your host, check it supports your exact Next.js version and features, and test caching and image resizing on the real platform. On Netlify it is applied for you. For a new Cloudflare app, compare vinext first. Newer adapters are being built on the official Adapter API.",
+ "words": "deploy next serverless adapter without the usual host open next lambda",
+ "url": "https://opennext.js.org/",
+ "image": "pictures/opennext.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "self-host-nextjs",
+  "vinext",
+  "vendor-lock-in"
+ ],
+ "pick": "Pick this for AWS without running your own server.",
+ "ready": [
+  {
+   "name": "OpenNext for AWS",
+   "by": "SST community",
+   "url": "https://opennext.js.org/aws",
+   "code": "https://github.com/opennextjs/opennextjs-aws",
+   "licence": "MIT",
+   "note": "Turns a build into AWS Lambda packages"
+  },
+  {
+   "name": "OpenNext for Cloudflare",
+   "by": "OpenNext, Cloudflare",
+   "url": "https://opennext.js.org/cloudflare",
+   "code": "https://github.com/opennextjs/opennextjs-cloudflare",
+   "licence": "MIT",
+   "note": "For existing apps on Cloudflare Workers"
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "aws-lambda",
+    "netlify",
+    "cloudflare-workers"
+   ]
+  }
+ ]
+}

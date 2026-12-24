@@ -1,0 +1,28 @@
+{
+ "id": "install-prompt",
+ "topic": "offline-apps",
+ "name": "Install prompt",
+ "when": "later",
+ "say": "Show my own “Install app” button",
+ "what": "The browser's box asking to add your site as an app. Some browsers let your own button open it. Others, including every iPhone browser, don't, so there you can only show the steps.",
+ "tell": "Show an install button only when it can work, after the person has used the app, and hide it once installed. Chrome and Edge 158 or later: call navigator.install() on tap. Older Chromium: keep the beforeinstallprompt event and call prompt(). iPhone and iPad: explain Share, then Add to Home Screen.",
+ "words": "add to home screen button a2hs beforeinstallprompt install popup get the app pwa",
+ "image": "pictures/install-prompt.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/How_to/Trigger_install_prompt",
+ "links": [
+  "web-app-manifest",
+  "pwa-ios-limits",
+  "progressive-web-app"
+ ],
+ "next": [
+  {
+   "ask": "Want it in an app store too?",
+   "of": [
+    "trusted-web-activity",
+    "capacitor"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

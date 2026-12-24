@@ -1,0 +1,33 @@
+{
+ "id": "marimo",
+ "topic": "python-tools",
+ "name": "marimo",
+ "when": "either",
+ "say": "A notebook that never shows stale results",
+ "what": "A Python notebook where changing one cell reruns the cells that depend on it, saved as a plain .py file. It does not notice changes made inside an object, such as appending to a list.",
+ "tell": "Write the notebook in marimo (marimo edit file.py). Define each variable in only one cell and don’t change an object in a different cell from the one that made it. Turn on lazy mode for slow or costly cells. The same file runs as a script or as an app (marimo run).",
+ "words": "reactive notebook jupyter alternative interactive cells data app sliders",
+ "image": "pictures/marimo.svg",
+ "try": {
+  "off": "pictures/marimo-off.svg",
+  "on": "pictures/marimo-on.svg",
+  "see": "Move the slider. Off, the chart keeps the old answer. On, it follows."
+ },
+ "links": [
+  "jupyter-notebook",
+  "streamlit"
+ ],
+ "pick": "Pick this for notebooks you want to rerun, diff and share.",
+ "url": "https://docs.marimo.io/guides/reactivity/",
+ "ready": [
+  {
+   "name": "marimo",
+   "by": "marimo team",
+   "url": "https://marimo.io",
+   "code": "https://github.com/marimo-team/marimo",
+   "licence": "Apache-2.0",
+   "note": "Reactive; files are plain Python."
+  }
+ ],
+ "colour": "#74a9f7"
+}

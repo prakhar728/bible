@@ -1,0 +1,33 @@
+{
+ "id": "data-versioning",
+ "topic": "data-labelling",
+ "name": "Data versioning",
+ "when": "now",
+ "say": "Go back to last month’s data",
+ "what": "Keeping a named, frozen copy or pointer for each state of a dataset, so you can tell which data trained which model and undo a bad change. Without it, \"final_v2.csv\" is all you have. Old copies cost storage.",
+ "tell": "Give every dataset version an ID that never changes (a hash, tag or commit), record it with each training run, and never edit a released version in place. If someone's data must be erased, delete it from old versions too.",
+ "words": "history undo which data trained reproducible frozen copy tag older",
+ "image": "pictures/data-versioning.svg",
+ "try": {
+  "off": "pictures/data-versioning-off.svg",
+  "on": "pictures/data-versioning-on.svg",
+  "see": "Off, last month's copy is gone. On, you can step back to it."
+ },
+ "url": "https://doc.dvc.org/example-scenarios/versioning-data-and-models",
+ "links": [
+  "dataset-card",
+  "model-registry",
+  "data-lineage"
+ ],
+ "next": [
+  {
+   "ask": "What keeps the versions?",
+   "of": [
+    "dvc",
+    "hugging-face-datasets",
+    "lakefs"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

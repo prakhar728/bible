@@ -1,0 +1,44 @@
+{
+ "id": "leaked-cloud-key",
+ "topic": "cloud-security",
+ "name": "Leaked cloud key",
+ "when": "either",
+ "say": "Someone is running servers on my bill",
+ "what": "A cloud access key ends up in public code, a log or an app, and a stranger uses it. They may start costly machines in regions you never look at, or copy data. Deleting the line from your code does not help.",
+ "tell": "Switch the key off first, then issue a new one only where needed. Read the activity log for what it did, and delete new users, keys, roles and machines it made, checking every region. Contact the provider about the charges. Then replace stored keys with short-lived role credentials.",
+ "words": "access token github crypto mining huge bill compromised",
+ "image": "pictures/leaked-cloud-key.svg",
+ "url": "https://repost.aws/knowledge-center/potential-account-compromise",
+ "links": [
+  "exposed-secrets",
+  "key-rotation",
+  "billing-alert"
+ ],
+ "next": [
+  {
+   "ask": "What do you do first?",
+   "of": [
+    "key-rotation",
+    "containment"
+   ]
+  },
+  {
+   "ask": "How will you hear of it sooner?",
+   "of": [
+    "secret-scanning",
+    "honeytoken",
+    "cloud-threat-detection",
+    "billing-alert"
+   ]
+  },
+  {
+   "ask": "How do you stop the next one?",
+   "of": [
+    "workload-identity",
+    "ci-oidc",
+    "iam-role"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

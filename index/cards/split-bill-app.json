@@ -1,0 +1,73 @@
+{
+ "id": "split-bill-app",
+ "topic": "everyday-apps",
+ "name": "Bill splitting app",
+ "when": "either",
+ "say": "Who owes who after the trip?",
+ "what": "An app where a group records shared costs and sees who should pay whom. Uneven shares, several currencies and rounding cause the arguments.",
+ "tell": "Build the smallest version first: a group joined by a link, expenses with who paid and who shares, and balances. Keep money in whole minor units, save each expense’s currency, hand out leftover cents so totals match, and net debts into few payments.",
+ "words": "split expenses iou owe friends roommates group share costs settle up",
+ "pick": "Pick this for costs shared between people.",
+ "links": [
+  "minor-units",
+  "recurring-expense",
+  "budget-app"
+ ],
+ "image": "pictures/split-bill-app.svg",
+ "try": {
+  "off": "pictures/split-bill-app-off.svg",
+  "on": "pictures/split-bill-app-on.svg",
+  "see": "Same debts. On, they are netted into fewer paybacks."
+ },
+ "ready": [
+  {
+   "name": "Spliit",
+   "by": "Spliit contributors",
+   "url": "https://spliit.app",
+   "code": "https://github.com/spliit-app/spliit",
+   "licence": "MIT",
+   "note": "Web app, no account needed."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "invite-link",
+    "share-link",
+    "recurring-expense",
+    "csv-export"
+   ]
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "progressive-web-app",
+    "expo",
+    "flutter",
+    "swift-ui-ios",
+    "jetpack-compose"
+   ]
+  },
+  {
+   "ask": "Where is it saved?",
+   "of": [
+    "supabase",
+    "firebase",
+    "local-first"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "minor-units",
+    "conflict-resolution",
+    "row-level-security",
+    "data-export",
+    "privacy-policy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "chain-risk-check",
+ "topic": "evm-chains",
+ "name": "Checking a chain's health",
+ "when": "now",
+ "say": "Is this chain safe to build on?",
+ "what": "Five minutes of checks before you commit: who can change the rules or freeze it, how you get out, how often it has stopped, who still builds there and whether it has announced a wind-down.",
+ "tell": "Read its ETHBEAT (formerly ETHBEAT) page for upgrade keys, exit window and what happens if the operator fails. Read the status history and recent official blog posts for retirement or pivot notices. Ask which maths its proofs use. Check again each quarter.",
+ "words": "due diligence l2beat ethbeat trust review which chain choose",
+ "image": "pictures/chain-risk-check.svg",
+ "url": "https://ethbeat.org/faq",
+ "links": [
+  "rollup-stages",
+  "chain-shutdown",
+  "sequencer-down"
+ ],
+ "ready": [
+  {
+   "name": "ETHBEAT",
+   "by": "ETHBEAT team",
+   "url": "https://ethbeat.org",
+   "code": "https://github.com/l2beat/l2beat",
+   "licence": "MIT",
+   "note": "Risk tables for Ethereum layer 2s."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What else could hurt you?",
+   "of": [
+    "chain-shutdown",
+    "sequencer-down",
+    "opcode-differences"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

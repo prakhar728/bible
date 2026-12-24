@@ -1,0 +1,51 @@
+{
+ "id": "near-duplicate",
+ "topic": "data-labelling",
+ "name": "Near-duplicate",
+ "when": "now",
+ "say": "Same photo, just cropped a bit",
+ "what": "Two items that are almost the same: a resized picture, a lightly edited article. Exact matching misses them. If one sits in training and its twin in the test set, the score looks better than the truth.",
+ "tell": "Find near copies before splitting: perceptual hashes or embeddings for images, MinHash or embeddings for text. Look at samples to set the threshold, then keep one of each group, or keep the whole group on one side of the split.",
+ "words": "similar copies almost identical phash minhash fuzzy twin repeated",
+ "image": "pictures/near-duplicate.svg",
+ "try": {
+  "off": "pictures/near-duplicate-off.svg",
+  "on": "pictures/near-duplicate-on.svg",
+  "see": "Off, a twin slips into the test box. On, the pair is kept together."
+ },
+ "url": "https://arxiv.org/abs/1902.00423",
+ "ready": [
+  {
+   "name": "imagededup",
+   "by": "idealo",
+   "url": "https://idealo.github.io/imagededup/",
+   "code": "https://github.com/idealo/imagededup",
+   "licence": "Apache-2.0",
+   "note": "Images. Hashes or a neural net, Python."
+  },
+  {
+   "name": "datasketch",
+   "by": "Eric Zhu",
+   "url": "https://ekzhu.com/datasketch/minhash.html",
+   "code": "https://github.com/ekzhu/datasketch",
+   "licence": "MIT",
+   "note": "Text at scale. MinHash in Python."
+  }
+ ],
+ "links": [
+  "data-deduplication",
+  "data-leakage"
+ ],
+ "seen": "CIFAR-10’s test pictures had copies in its training set.",
+ "next": [
+  {
+   "ask": "What will find them for you?",
+   "of": [
+    "fiftyone",
+    "cleanlab"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

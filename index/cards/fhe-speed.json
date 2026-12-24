@@ -1,0 +1,29 @@
+{
+ "id": "fhe-speed",
+ "topic": "fhe-mpc-kits",
+ "name": "How slow is FHE",
+ "when": "now",
+ "say": "Is encrypted computing too slow to use?",
+ "what": "Very slow next to normal code. On Zama's 192-core AWS test server, adding two encrypted 64-bit numbers took about 60 ms and multiplying them about 260 ms. Expect worse on smaller machines. Light or overnight jobs can work; heavy live ones often can't.",
+ "tell": "Before designing around FHE, time your real calculation on your real hardware, including upload and key sizes. Cut multiplications and divisions first; batch where the scheme allows. If it is still too slow and trusting a chip maker is acceptable, use a trusted execution environment.",
+ "words": "performance latency overhead practical homomorphic fast enough seconds cost",
+ "image": "pictures/fhe-speed.svg",
+ "links": [
+  "homomorphic-encryption",
+  "fhe-batching",
+  "tee"
+ ],
+ "url": "https://docs.zama.org/tfhe-rs/get-started/benchmarks/cpu/cpu-integer-operations",
+ "next": [
+  {
+   "ask": "What else could do the job?",
+   "of": [
+    "tee",
+    "multi-party-computation",
+    "partially-homomorphic"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

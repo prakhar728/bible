@@ -1,0 +1,21 @@
+{
+ "id": "package-visibility",
+ "topic": "contract-patterns",
+ "name": "Package visibility",
+ "when": "later",
+ "say": "Only my own modules may call this",
+ "what": "A Move function can be open to the other modules in your package and closed to everyone else. Unlike a public function, you can also change or remove it in a later upgrade.",
+ "tell": "Move: start functions private, widen to public(package) when your own modules need them (Aptos also writes package fun), and use public only for what other packages should rely on for good. A private entry function can still be called straight from a transaction, so it still needs its own checks.",
+ "words": "internal access private friend modifier who can call restrict",
+ "image": "pictures/package-visibility.svg",
+ "url": "https://move-book.com/reference/functions/",
+ "aka": [
+  "public(package)"
+ ],
+ "links": [
+  "move-language",
+  "function-visibility",
+  "capability-pattern"
+ ],
+ "colour": "#a793f5"
+}

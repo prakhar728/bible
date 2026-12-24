@@ -1,0 +1,36 @@
+{
+ "id": "precaching",
+ "topic": "offline-apps",
+ "name": "Precaching",
+ "when": "later",
+ "say": "Save it all before they need it",
+ "what": "When the offline script installs, it downloads a chosen list of files and keeps them. They then open instantly and offline. Too long a list wastes people's data, and one failed file can stop the install.",
+ "tell": "Precache only what the first screen and the offline page need, and cache the rest as it is used. Let the build tool write the file list with a revision for each file, and delete old versions when the new one takes over.",
+ "words": "precache install download in advance asset list build manifest warm up files",
+ "image": "pictures/precaching.svg",
+ "url": "https://developer.chrome.com/docs/workbox/precaching-dos-and-donts",
+ "ready": [
+  {
+   "name": "Workbox",
+   "by": "Google Chrome team",
+   "url": "https://developer.chrome.com/docs/workbox",
+   "code": "https://github.com/GoogleChrome/workbox",
+   "licence": "MIT",
+   "note": "Caching rules and precaching, ready-made."
+  },
+  {
+   "name": "Serwist",
+   "by": "Serwist team",
+   "url": "https://serwist.pages.dev/",
+   "code": "https://github.com/serwist/serwist",
+   "licence": "MIT",
+   "note": "A fork of Workbox, with its own docs."
+  }
+ ],
+ "links": [
+  "app-shell",
+  "service-worker",
+  "cache-first"
+ ],
+ "colour": "#56c7c0"
+}

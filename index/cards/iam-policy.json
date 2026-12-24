@@ -1,0 +1,36 @@
+{
+ "id": "iam-policy",
+ "topic": "cloud-security",
+ "name": "IAM policy",
+ "when": "now",
+ "say": "Write down what this user is allowed to do",
+ "what": "A written list of allowed and denied actions on named things in your cloud, attached to a person, a program or a resource. Nothing is allowed unless a rule says so. A lazy * can allow far more than you meant.",
+ "tell": "Write policies that name the exact actions and the exact resources, with no * unless there is no other way. Keep them in the same reviewed files as your infrastructure and run the provider's policy checker before applying. AWS: an explicit deny beats any allow, and IAM Access Analyzer can validate a policy.",
+ "words": "permissions rules allow deny access control identity statement",
+ "image": "pictures/iam-policy.svg",
+ "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html",
+ "links": [
+  "iam-role",
+  "least-privilege",
+  "roles-and-permissions"
+ ],
+ "next": [
+  {
+   "ask": "How will you keep it small?",
+   "of": [
+    "unused-access",
+    "access-review",
+    "org-guardrail"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "over-permission",
+    "confused-deputy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

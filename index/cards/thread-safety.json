@@ -1,0 +1,55 @@
+{
+ "id": "thread-safety",
+ "topic": "many-at-once",
+ "name": "Thread safety",
+ "when": "now",
+ "say": "Is this OK to use from two places at once?",
+ "what": "Code is thread-safe if calling it from several threads at once still gives right results. Many ordinary lists and objects are not. Making each step safe doesn’t make a sequence of steps safe.",
+ "tell": "Check the docs before sharing an object between threads. Prefer not sharing, or data that never changes. Where you must, guard the whole check-then-change with one lock or one atomic operation.",
+ "words": "threadsafe concurrent access to share synchronisation multithreaded safe-use",
+ "image": "pictures/thread-safety.svg",
+ "url": "https://en.wikipedia.org/wiki/Thread_safety",
+ "links": [
+  "race",
+  "data-race",
+  "mutex"
+ ],
+ "next": [
+  {
+   "ask": "How will you make it safe?",
+   "of": [
+    "immutable-data",
+    "mutex",
+    "atomic-operation",
+    "channel",
+    "thread-local-storage"
+   ]
+  },
+  {
+   "ask": "Which guard?",
+   "of": [
+    "mutex",
+    "read-write-lock",
+    "reentrant-lock",
+    "condition-variable",
+    "spinlock",
+    "code-barrier",
+    "lock-free"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What else goes wrong?",
+   "of": [
+    "deadlock",
+    "livelock",
+    "starvation",
+    "priority-inversion",
+    "false-sharing",
+    "memory-ordering"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

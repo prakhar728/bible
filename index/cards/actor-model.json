@@ -1,0 +1,22 @@
+{
+ "id": "actor-model",
+ "topic": "many-at-once",
+ "name": "Actor model in code",
+ "when": "either",
+ "say": "Each thing keeps to itself and sends notes",
+ "what": "The program is built from actors. Each owns its own data, reads one message at a time and reacts, so no locks are needed for that data. Messages can pile up, and two actors can wait on each other.",
+ "tell": "Give each changing thing one owner with a mailbox. Change it only by sending messages, keep handlers short, bound or watch the mailbox, and decide what happens when an actor crashes.",
+ "words": "actors mailbox erlang akka message passing isolated state no locks",
+ "image": "pictures/actor-model.svg",
+ "aka": [
+  "Actor model"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Actor_model",
+ "links": [
+  "channel",
+  "elixir",
+  "swift-concurrency"
+ ],
+ "pick": "Pick this when many separate things each hold their own state.",
+ "colour": "#ee8db6"
+}

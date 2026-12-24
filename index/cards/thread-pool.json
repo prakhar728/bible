@@ -1,0 +1,24 @@
+{
+ "id": "thread-pool",
+ "topic": "many-at-once",
+ "name": "Thread pool",
+ "when": "now",
+ "say": "Keep a few workers ready for the next job",
+ "what": "A fixed team of threads takes jobs from a line, so you don’t create a new thread each time. Too few and jobs queue; too many waste memory. Jobs waiting on each other can jam it.",
+ "tell": "Reuse one pool rather than starting a thread per job. Size it by measuring (start with about the core count for calculating, more for waiting), bound the job queue, and don’t block a pool thread on another job in the same pool.",
+ "words": "worker pool executor reuse threads job size threadpoolexecutor crew fixed",
+ "image": "pictures/thread-pool.svg",
+ "try": {
+  "off": "pictures/thread-pool-off.svg",
+  "on": "pictures/thread-pool-on.svg",
+  "see": "Twelve jobs. A new hire for each makes a crowd; three regulars take turns."
+ },
+ "url": "https://en.wikipedia.org/wiki/Thread_pool",
+ "links": [
+  "work-stealing",
+  "job-queue",
+  "connection-pool"
+ ],
+ "pick": "Pick this for lots of small jobs arriving over time.",
+ "colour": "#ee8db6"
+}

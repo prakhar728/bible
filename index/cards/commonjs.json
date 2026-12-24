@@ -1,0 +1,22 @@
+{
+ "id": "commonjs",
+ "topic": "javascript-tools",
+ "name": "CommonJS",
+ "when": "either",
+ "say": "The old require() way of sharing code",
+ "what": "Node’s original module system, using require and module.exports. Lots of existing code still uses it. Browsers do not understand it without a build step.",
+ "tell": "Keep it in projects that already use it; do not mix styles inside one file. Files ending .cjs are always CommonJS. Recent Node (22.12+ or 20.19+) lets require() load an ES module, but not one that uses top-level await, which needs import().",
+ "words": "require module.exports cjs err_require_esm old node modules",
+ "url": "https://nodejs.org/api/modules.html",
+ "image": "pictures/commonjs.svg",
+ "aka": [
+  "CJS"
+ ],
+ "links": [
+  "es-modules",
+  "package-exports",
+  "nodejs"
+ ],
+ "pick": "Pick this only to match old code or tools that need it.",
+ "colour": "#f5a25d"
+}

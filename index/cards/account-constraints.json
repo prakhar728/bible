@@ -1,0 +1,39 @@
+{
+ "id": "account-constraints",
+ "topic": "contract-patterns",
+ "name": "Account constraints",
+ "when": "now",
+ "say": "Check they passed me the right accounts",
+ "what": "In Anchor, rules written on each account an instruction receives: who signed, who owns it, what it links to. They run before your code, but only check what you wrote.",
+ "tell": "Anchor: give every account a type and constraints (Signer, mut, has_one, seeds and bump, owner, address). Treat each UncheckedAccount as hostile and document why it is safe. Use init_if_needed only if your code stops an existing account being reset. Write tests that pass the wrong account on purpose. On Anchor 1.0, use 1.0.2 or newer.",
+ "words": "has_one seeds validate accounts passed in signer owner check derive wrong account",
+ "image": "pictures/account-constraints.svg",
+ "url": "https://www.anchor-lang.com/docs/references/account-constraints",
+ "ready": [
+  {
+   "name": "Anchor",
+   "by": "Anchor maintainers",
+   "url": "https://www.anchor-lang.com/docs/references/account-constraints",
+   "code": "https://github.com/otter-sec/anchor",
+   "licence": "Apache-2.0",
+   "note": "Rust framework for Solana programs."
+  }
+ ],
+ "links": [
+  "anchor",
+  "account-substitution",
+  "account-discriminator"
+ ],
+ "next": [
+  {
+   "ask": "How do you check it?",
+   "of": [
+    "litesvm",
+    "mollusk",
+    "trident"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

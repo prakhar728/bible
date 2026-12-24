@@ -1,0 +1,28 @@
+{
+ "id": "argilla",
+ "topic": "data-labelling",
+ "name": "Argilla",
+ "when": "either",
+ "say": "Let experts rate the chatbot replies",
+ "what": "An open-source web app where people label text, rank answers and give feedback for AI data, set up from Python. Its original authors have moved on: they fix bugs but add no new features.",
+ "tell": "Run Argilla (Docker or a Hugging Face Space) and create the dataset from its Python SDK: fields, questions (label, ranking, span, rating) and how many responses each record needs. It no longer gets new features, and its server sends anonymous usage data unless you set HF_HUB_DISABLE_TELEMETRY=1.",
+ "words": "llm feedback rating text data tool hugging face space experts",
+ "image": "pictures/argilla.svg",
+ "url": "https://docs.argilla.io/latest/",
+ "ready": [
+  {
+   "name": "Argilla",
+   "by": "Argilla team",
+   "url": "https://docs.argilla.io/latest/",
+   "code": "https://github.com/argilla-io/argilla",
+   "licence": "Apache-2.0",
+   "note": "Bug fixes only now. Python SDK, web UI."
+  }
+ ],
+ "pick": "Pick this for rating model answers. Know it gets fixes only.",
+ "links": [
+  "preference-data",
+  "label-studio"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "reproducible-app-build",
+ "topic": "privacy-testing",
+ "name": "Reproducible build check",
+ "when": "later",
+ "say": "Compare the store download with our code",
+ "what": "Building the app yourself from the published source and comparing it with the one people install. A match ties the download to the code. It says nothing about your server, and it is much harder on iPhone.",
+ "tell": "Publish exact build steps and pinned tool versions for each release, then have someone else rebuild and compare, ignoring only the signature and other documented differences. Android: pull the installed files from a phone and diff them. Say plainly which platforms cannot be checked.",
+ "words": "verify binary matches source rebuild apk compare published code",
+ "image": "pictures/reproducible-app-build.svg",
+ "url": "https://github.com/signalapp/Signal-Android/blob/main/reproducible-builds/README.md",
+ "links": [
+  "reproducible-build",
+  "open-source-trust",
+  "provenance-attestation"
+ ],
+ "try": {
+  "off": "pictures/reproducible-app-build-off.svg",
+  "on": "pictures/reproducible-app-build-on.svg",
+  "see": "Two apps that look alike. On, comparing them shows one piece that differs."
+ },
+ "colour": "#a793f5"
+}

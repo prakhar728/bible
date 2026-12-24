@@ -1,0 +1,18 @@
+{
+ "id": "floating-promise",
+ "topic": "many-at-once",
+ "name": "Floating promise",
+ "when": "now",
+ "say": "It failed quietly and nobody noticed",
+ "what": "An async call nobody awaits or checks. The code carries on as if it worked, steps run out of order, and errors surface far away, if at all.",
+ "tell": "Await, return or attach error handling to every async call. Turn on a lint rule that catches misses (typescript-eslint: no-floating-promises). For real fire-and-forget work, keep a reference and log failures.",
+ "words": "unhandled rejection forgot await fire and forget lost error never awaited silent failure",
+ "image": "pictures/floating-promise.svg",
+ "url": "https://typescript-eslint.io/rules/no-floating-promises/",
+ "links": [
+  "near-promise",
+  "async-await",
+  "structured-concurrency"
+ ],
+ "colour": "#ee8db6"
+}

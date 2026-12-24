@@ -1,0 +1,19 @@
+{
+ "id": "unused-access",
+ "topic": "cloud-security",
+ "name": "Unused access analysis",
+ "when": "later",
+ "say": "Which permissions does nobody actually use?",
+ "what": "The cloud compares what each identity is allowed to do with what it has really done lately, then points out idle keys, roles and rights. A right used only once a year can look idle, so check before removing.",
+ "tell": "Turn on the provider's unused access findings and go through them on a fixed day each month. Disable first, delete later. Keep a note for rarely used rights such as disaster recovery. AWS: IAM Access Analyzer unused access analyzers, charged per role or user checked. Google Cloud: IAM role recommendations.",
+ "words": "access analyzer role recommender idle stale permissions clean up last used",
+ "image": "pictures/unused-access.svg",
+ "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/what-is-access-analyzer.html",
+ "links": [
+  "access-review",
+  "over-permission",
+  "least-privilege"
+ ],
+ "pick": "Use it to shrink permissions you have already handed out.",
+ "colour": "#74a9f7"
+}

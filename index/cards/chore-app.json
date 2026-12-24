@@ -1,0 +1,74 @@
+{
+ "id": "chore-app",
+ "topic": "everyday-apps",
+ "name": "Chore app",
+ "when": "either",
+ "say": "Sort out whose turn it is at home",
+ "what": "An app that shares household jobs and shows whose turn it is. It only works if everyone can see it and ticking is easy.",
+ "tell": "Build the smallest version first: a household, jobs that repeat, automatic turns and one tap to finish. Let people swap turns, and allow joining by invite without a long sign-up.",
+ "words": "chores housework cleaning roster family roommates turns",
+ "pick": "Pick this for shared jobs that repeat.",
+ "links": [
+  "chore-chart",
+  "recurring-task",
+  "family-calendar"
+ ],
+ "image": "pictures/chore-app.svg",
+ "ready": [
+  {
+   "name": "Donetick",
+   "by": "Donetick team",
+   "url": "https://donetick.com",
+   "code": "https://github.com/donetick/donetick",
+   "licence": "AGPL-3.0",
+   "note": "Self-hosted shared chores. AGPL."
+  },
+  {
+   "name": "Grocy",
+   "by": "Bernd Bestel",
+   "url": "https://grocy.info",
+   "code": "https://github.com/grocy/grocy",
+   "licence": "MIT",
+   "note": "Chores plus household stock."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "chore-chart",
+    "recurring-task",
+    "push-notification",
+    "invite-link"
+   ]
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "progressive-web-app",
+    "expo",
+    "flutter",
+    "swift-ui-ios",
+    "jetpack-compose"
+   ]
+  },
+  {
+   "ask": "Where is it saved?",
+   "of": [
+    "supabase",
+    "firebase",
+    "local-first"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "conflict-resolution",
+    "account-deletion",
+    "time-zone"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

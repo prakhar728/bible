@@ -1,0 +1,23 @@
+{
+ "id": "debridge",
+ "topic": "cross-chain",
+ "name": "deBridge",
+ "aka": [
+  "DLN",
+  "deBridge Liquidity Network"
+ ],
+ "when": "either",
+ "say": "Post an order for someone else to fill",
+ "what": "A bridge with no shared pool: you post an order, and a solver fills it on the other chain with its own funds. If no one fills it, the money stays locked until the order is cancelled.",
+ "tell": "Create the order through the DLN API, show the minimum received, and track its status. Build a cancel button for orders that nobody fills, and give the right wallet on the destination chain authority to cancel.",
+ "words": "DLN debridge orders fill limit market taker",
+ "image": "pictures/debridge.svg",
+ "links": [
+  "solver",
+  "intent-based-trading",
+  "stuck-bridge-transfer"
+ ],
+ "pick": "Pick for order-style swaps filled without a shared pool.",
+ "url": "https://docs.debridge.com/",
+ "colour": "#74a9f7"
+}

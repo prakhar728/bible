@@ -1,0 +1,39 @@
+{
+ "id": "executorch",
+ "topic": "on-device-ai",
+ "name": "ExecuTorch",
+ "when": "either",
+ "say": "Put my PyTorch model on phones and gadgets",
+ "what": "PyTorch’s engine for running models on phones, wearables and small boards. You export the model to a .pte file for a chosen chip backend. Exporting can fail on unusual parts of a model.",
+ "tell": "Export with torch.export and to_edge_transform_and_lower for your backend (XNNPACK for processors is the safe start, then Core ML, Vulkan or an NPU). Compare outputs with PyTorch on a real device. Use release 0.7.0 or newer, which fixed serious holes.",
+ "words": "mobile pte meta edge engine android ios xnnpack export",
+ "image": "pictures/executorch.svg",
+ "url": "https://docs.pytorch.org/executorch/stable/intro-overview.html",
+ "links": [
+  "model-conversion",
+  "react-native-executorch",
+  "npu-inference"
+ ],
+ "pick": "Pick this when your model is in PyTorch and runs on many chips.",
+ "ready": [
+  {
+   "name": "ExecuTorch",
+   "by": "PyTorch team",
+   "url": "https://docs.pytorch.org/executorch/stable/intro-overview.html",
+   "code": "https://github.com/pytorch/executorch",
+   "licence": "BSD-3-Clause",
+   "note": "Android, iOS, desktop and small boards."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you check the export?",
+   "of": [
+    "conversion-check",
+    "device-benchmark"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

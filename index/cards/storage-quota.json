@@ -1,0 +1,18 @@
+{
+ "id": "storage-quota",
+ "topic": "offline-apps",
+ "name": "Storage quota",
+ "when": "later",
+ "say": "How much can I save on their phone?",
+ "what": "The limit the browser puts on what your site may keep. It is often generous, but differs by browser and by how full the disk is. Writing past it fails with an error.",
+ "tell": "Call navigator.storage.estimate() before large downloads, wrap every write so QuotaExceededError is handled, and offer a way to free space. Don't hard-code limits. localStorage is far smaller: about 5 MiB per site.",
+ "words": "storage limit full disk space quotaexceedederror estimate eviction how big how many megabytes",
+ "image": "pictures/storage-quota.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria",
+ "links": [
+  "persistent-storage",
+  "indexeddb",
+  "opfs"
+ ],
+ "colour": "#56c7c0"
+}

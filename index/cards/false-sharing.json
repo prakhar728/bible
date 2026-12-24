@@ -1,0 +1,23 @@
+{
+ "id": "false-sharing",
+ "topic": "many-at-once",
+ "name": "False sharing",
+ "when": "later",
+ "say": "More cores made my loop slower",
+ "what": "Threads write to different variables that happen to sit on the same small chunk of cache, so the cores keep taking it from each other. Nothing is wrong, just strangely slow.",
+ "tell": "If parallel code scales badly, profile for cache misses. Give each thread its own local total and combine at the end, or pad hot per-thread values onto separate cache lines.",
+ "words": "line ping pong padding performance multicore slow parallel counter coherence",
+ "image": "pictures/false-sharing.svg",
+ "try": {
+  "off": "pictures/false-sharing-off.svg",
+  "on": "pictures/false-sharing-on.svg",
+  "see": "Two counters on one cache line bounce between cores. Apart, both just count."
+ },
+ "url": "https://en.wikipedia.org/wiki/False_sharing",
+ "links": [
+  "parallelism",
+  "shared-memory",
+  "cpu-profiler"
+ ],
+ "colour": "#ee8db6"
+}

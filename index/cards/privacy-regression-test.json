@@ -1,0 +1,24 @@
+{
+ "id": "privacy-regression-test",
+ "topic": "privacy-testing",
+ "name": "Privacy regression test",
+ "when": "later",
+ "say": "Stop a new release from leaking again",
+ "what": "An automatic test that fails the build when a privacy promise breaks, such as a new outside domain or a test email showing up in a log. It guards the cases you wrote, not ones nobody has thought of.",
+ "tell": "Run the main journeys in your test suite with planted fake values. Fail if a request goes to a host not on the allowed list, if a value appears where it must not, or if a new permission or SDK shows up. Web: Playwright can watch every request. Add a test after each leak you fix.",
+ "words": "ci automated leak guard allowed domains pipeline never again",
+ "image": "pictures/privacy-regression-test.svg",
+ "url": "https://playwright.dev/docs/network",
+ "links": [
+  "regression-test",
+  "continuous-integration",
+  "canary-data"
+ ],
+ "try": {
+  "off": "pictures/privacy-regression-test-off.svg",
+  "on": "pictures/privacy-regression-test-on.svg",
+  "see": "A leaky release rolls toward users. On, the gate stops it."
+ },
+ "pick": "Start here: it reruns your checks on every release.",
+ "colour": "#a793f5"
+}

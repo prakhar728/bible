@@ -1,0 +1,46 @@
+{
+ "id": "livewire",
+ "topic": "vue-svelte-more",
+ "name": "Livewire",
+ "when": "either",
+ "say": "Live screens, but I only write PHP",
+ "what": "Laravel components that update the page as people click, with the logic written in PHP. Each update is a trip to the server. Anything public in a component can be changed from the browser, so never trust it.",
+ "tell": "Write each interactive part as a Livewire component. Treat every public property and action as user input: validate and authorise it on the server, and lock ids that must not change.",
+ "words": "reactive components without scripting dynamic forms php-only realtime wire:model",
+ "image": "pictures/livewire.svg",
+ "links": [
+  "laravel",
+  "alpine-js",
+  "html-over-the-wire"
+ ],
+ "url": "https://livewire.laravel.com/docs/4.x/quickstart",
+ "pick": "Pick this if you build with Laravel.",
+ "ready": [
+  {
+   "name": "Livewire",
+   "by": "Caleb Porzio and team",
+   "url": "https://livewire.laravel.com",
+   "code": "https://github.com/livewire/livewire",
+   "licence": "MIT",
+   "note": "For Laravel. PHP components that react."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "pest-php",
+    "phpunit"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "idor",
+    "broken-access-control"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "tracker-scan",
+ "topic": "privacy-testing",
+ "name": "Tracker scan",
+ "when": "now",
+ "say": "Is anything spying on people in my app?",
+ "what": "An automatic check of a site or app for known tracking code, cookies and fingerprinting. It is quick to run, but it only knows what is on its list and often looks at only a page or two.",
+ "tell": "Scan your own site or app build before launch and after adding any outside code. For every finding, write who receives data and why you need it, then remove the rest. Also inspect traffic by hand: a clean scan does not show nothing is sent.",
+ "words": "spy check ads analytics detector website app trackers privacy scanner",
+ "image": "pictures/tracker-scan.svg",
+ "url": "https://themarkup.org/blacklight/2020/09/22/how-we-built-a-real-time-privacy-inspector",
+ "links": [
+  "third-party-scripts",
+  "tracker-blocking",
+  "traffic-inspection"
+ ],
+ "pick": "Pick this for a quick first look for known trackers.",
+ "next": [
+  {
+   "ask": "Which scanner?",
+   "of": [
+    "blacklight-scan",
+    "webbkoll",
+    "exodus-privacy",
+    "app-privacy-report"
+   ]
+  },
+  {
+   "ask": "Found one. What now?",
+   "of": [
+    "sdk-audit",
+    "third-party-scripts",
+    "privacy-friendly-analytics"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

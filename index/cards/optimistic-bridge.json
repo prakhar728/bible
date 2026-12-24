@@ -1,0 +1,23 @@
+{
+ "id": "optimistic-bridge",
+ "topic": "cross-chain",
+ "name": "Optimistic bridge",
+ "when": "later",
+ "say": "Believe it, unless someone objects in time",
+ "what": "A bridge that accepts a claim after a waiting window in which anyone watching may dispute it. It needs at least one honest watcher who is actually looking, and it trades speed for that safety.",
+ "tell": "Set the window long enough to notice and react, run your own watcher as well as relying on others, make disputes cheap enough to file and false claims costly (a bond). Test that a dispute really stops the release.",
+ "words": "challenge window watchers dispute bond Nomad unless challenged",
+ "image": "pictures/optimistic-bridge.svg",
+ "try": {
+  "off": "pictures/optimistic-bridge-off.svg",
+  "on": "pictures/optimistic-bridge-on.svg",
+  "see": "Off, a forged parcel goes straight through. On, a watcher flags it during the wait."
+ },
+ "links": [
+  "challenge-period",
+  "fraud-proof",
+  "light-client-bridge"
+ ],
+ "url": "https://li.fi/knowledge-hub/navigating-arbitrary-messaging-bridges-a-comparison-framework",
+ "colour": "#74a9f7"
+}

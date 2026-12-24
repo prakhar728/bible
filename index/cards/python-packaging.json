@@ -1,0 +1,30 @@
+{
+ "id": "python-packaging",
+ "topic": "python-tools",
+ "name": "Python packaging",
+ "when": "later",
+ "say": "Let other people install my code",
+ "what": "Turning your project into something others can install with one command. A library goes out as a package; a finished app for people without Python needs bundling instead.",
+ "tell": "Use a src layout, describe the project in pyproject.toml with a license and requires-python, and build both an sdist and a wheel (python -m build or uv build). Install the wheel into a clean environment and test it before publishing. Try TestPyPI first.",
+ "words": "publish library distribute release share install build sdist module",
+ "image": "pictures/python-packaging.svg",
+ "links": [
+  "pyproject",
+  "python-wheel",
+  "semantic-versioning"
+ ],
+ "url": "https://packaging.python.org/en/latest/tutorials/packaging-projects/",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How will people get it?",
+   "of": [
+    "pypi",
+    "inline-script-metadata",
+    "pyinstaller",
+    "nuitka",
+    "container"
+   ]
+  }
+ ]
+}

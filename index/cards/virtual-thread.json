@@ -1,0 +1,19 @@
+{
+ "id": "virtual-thread",
+ "topic": "many-at-once",
+ "name": "Virtual thread",
+ "when": "either",
+ "say": "Thousands of threads without the cost",
+ "what": "A very light thread managed by the language runtime, not the operating system, so you can have a great many. They let more waiting happen at once; they don’t make code run faster.",
+ "tell": "For many tasks that mostly wait, write plain blocking code, one virtual thread per task (Java). Don’t pool them; cap access to scarce resources with a semaphore instead.",
+ "words": "green lightweight user space m:n millions of tasks",
+ "image": "pictures/virtual-thread.svg",
+ "url": "https://openjdk.org/jeps/444",
+ "links": [
+  "goroutine",
+  "code-thread",
+  "counting-semaphore"
+ ],
+ "pick": "Pick this in Java when thousands of tasks mostly wait.",
+ "colour": "#ee8db6"
+}

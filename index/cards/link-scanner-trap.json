@@ -1,0 +1,23 @@
+{
+ "id": "link-scanner-trap",
+ "topic": "login-deep",
+ "name": "Used-up email link",
+ "when": "later",
+ "say": "My login link says expired before I click",
+ "what": "Some mail security tools open every link to check it, which spends a one-time sign-in, confirm or reset link before the person gets there. It shows up mostly with company inboxes.",
+ "tell": "Don’t let merely opening a link do the job. Land on a page with a “Sign in” button that sends a POST, or email a short code to type instead. Check the real send through a company inbox, and check your email service’s link tracking does not rewrite these links.",
+ "words": "safelinks prefetch scanner emailed link invalid token already used outlook defender expired",
+ "image": "pictures/link-scanner-trap.svg",
+ "try": {
+  "off": "pictures/link-scanner-trap-off.svg",
+  "on": "pictures/link-scanner-trap-on.svg",
+  "see": "A mail robot gets there first. On, the person types a code it cannot use up."
+ },
+ "url": "https://supabase.com/docs/guides/auth/auth-email-templates",
+ "links": [
+  "magic-link",
+  "email-otp",
+  "password-reset"
+ ],
+ "colour": "#56c7c0"
+}

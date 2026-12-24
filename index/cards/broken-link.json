@@ -1,0 +1,48 @@
+{
+ "id": "broken-link",
+ "topic": "seo-deep",
+ "name": "Broken link",
+ "aka": [
+  "Dead link"
+ ],
+ "when": "now",
+ "say": "Some of my links go nowhere",
+ "what": "A link whose page is gone or whose address is wrong. Visitors hit a dead end, and crawlers can’t follow it anywhere.",
+ "tell": "Check links automatically in the build and again on a schedule, since other sites change. Fix your own links at the source; redirect addresses you removed if something equivalent exists, otherwise let them return 404.",
+ "words": "dead link 404 link rot link checker missing page error",
+ "image": "pictures/broken-link.svg",
+ "ready": [
+  {
+   "name": "lychee",
+   "by": "lychee team",
+   "url": "https://lychee.cli.rs",
+   "code": "https://github.com/lycheeverse/lychee",
+   "licence": "Apache-2.0",
+   "note": "Fast; checks files and pages, also in CI."
+  },
+  {
+   "name": "linkinator",
+   "by": "Justin Beckwith",
+   "url": "https://github.com/JustinBeckwith/linkinator",
+   "code": "https://github.com/JustinBeckwith/linkinator",
+   "licence": "MIT",
+   "note": "Node. Can crawl a whole site."
+  }
+ ],
+ "links": [
+  "404-page",
+  "redirect-301"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Link_rot",
+ "pick": "Check for this after moving or deleting pages.",
+ "next": [
+  {
+   "ask": "How do you fix it?",
+   "of": [
+    "redirect-301",
+    "404-page"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

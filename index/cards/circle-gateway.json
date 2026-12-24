@@ -1,0 +1,27 @@
+{
+ "id": "circle-gateway",
+ "topic": "cross-chain",
+ "name": "Circle Gateway",
+ "aka": [
+  "Unified balance"
+ ],
+ "when": "either",
+ "say": "Show one dollar balance across chains",
+ "what": "Circle's service that pools your deposits into one spendable USDC balance you can use on any supported chain almost at once. Deposits must finalise first, and daily use goes through Circle's system.",
+ "tell": "Deposit into the Gateway Wallet contract, wait for finality, then sign to mint on the destination chain. Show the combined balance and its pending part. Document the slow withdrawal (7 days) for when Circle's API is unavailable.",
+ "words": "unified balance EURC chain abstracted treasury wallet instant",
+ "image": "pictures/circle-gateway.svg",
+ "try": {
+  "off": "pictures/circle-gateway-off.svg",
+  "on": "pictures/circle-gateway-on.svg",
+  "see": "Off, no single jar can pay. On, the same money counts as one balance."
+ },
+ "links": [
+  "cctp",
+  "chain-abstraction",
+  "finality-wait"
+ ],
+ "pick": "Pick when users hold USDC on many chains and want one balance.",
+ "url": "https://developers.circle.com/gateway",
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "code-barrier",
+ "topic": "many-at-once",
+ "name": "Barrier",
+ "when": "later",
+ "say": "Nobody moves on until everyone arrives",
+ "what": "A meeting point in code: each thread stops there until all of them have reached it. Used between stages of parallel work. If one never arrives, the rest wait for ever.",
+ "tell": "Put a barrier between parallel stages that depend on everyone’s results. Set the count to exactly the number of participants, add a timeout where the library allows, and handle a participant that fails.",
+ "words": "sync point rendezvous wait group latch phases threads",
+ "image": "pictures/code-barrier.svg",
+ "aka": [
+  "Thread barrier"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Barrier_(computer_science)",
+ "links": [
+  "promise-all",
+  "condition-variable",
+  "parallelism"
+ ],
+ "colour": "#ee8db6"
+}

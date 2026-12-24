@@ -1,0 +1,18 @@
+{
+ "id": "starvation",
+ "topic": "many-at-once",
+ "name": "Starvation",
+ "when": "later",
+ "say": "One task never gets its turn",
+ "what": "A task waits for ever because others keep getting the lock, the processor or the worker first. Nothing is broken enough to crash: it just never happens, or happens very late.",
+ "tell": "Find locks held too long and queues where urgent work always jumps ahead. Keep critical sections short, use fair or first-come queues where it matters, and alert on how long jobs wait.",
+ "words": "never runs unfair scheduling waits forever hogging lock writer starvation low priority",
+ "image": "pictures/starvation.svg",
+ "url": "https://en.wikipedia.org/wiki/Resource_starvation",
+ "links": [
+  "priority-inversion",
+  "read-write-lock",
+  "livelock"
+ ],
+ "colour": "#ee8db6"
+}

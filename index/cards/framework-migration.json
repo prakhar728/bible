@@ -1,0 +1,35 @@
+{
+ "id": "framework-migration",
+ "topic": "vue-svelte-more",
+ "name": "Moving frameworks",
+ "when": "later",
+ "say": "Switch framework without a big rewrite",
+ "what": "Replacing the old front end piece by piece: new screens are built beside the old and take over one route at a time. You run two systems for a while, and stalling halfway leaves both.",
+ "tell": "Move one page or route at a time behind the same address, keep sign-in and styles shared, and cover the old behaviour with browser tests first. Set a date to delete the old code.",
+ "words": "rewrite migrate strangler fig upgrade legacy angularjs incremental piecemeal",
+ "image": "pictures/framework-migration.svg",
+ "links": [
+  "codemod",
+  "technical-debt",
+  "feature-flag"
+ ],
+ "url": "https://martinfowler.com/bliki/StranglerFigApplication.html",
+ "next": [
+  {
+   "ask": "How will you know nothing broke?",
+   "of": [
+    "playwright",
+    "visual-regression-test"
+   ]
+  },
+  {
+   "ask": "What helps along the way?",
+   "of": [
+    "feature-flag",
+    "codemod"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

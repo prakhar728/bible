@@ -1,0 +1,29 @@
+{
+ "id": "rspack",
+ "topic": "javascript-tools",
+ "name": "Rspack",
+ "when": "either",
+ "say": "Speed up webpack without starting over",
+ "what": "A bundler written in Rust that copies most of webpack’s settings and plugin interface, so many projects switch with small changes. Some plugins and options still differ.",
+ "tell": "To speed up a webpack 5 project, follow the Rspack migration guide on a branch, check every plugin and loader, then compare the built output and run the tests. For a new app with little config, use Rsbuild, its ready-made setup.",
+ "words": "webpack-compatible rsbuild faster build migrate slow rebuild",
+ "url": "https://rspack.rs/guide/start/introduction",
+ "image": "pictures/rspack.svg",
+ "links": [
+  "webpack",
+  "vite",
+  "code-splitting"
+ ],
+ "pick": "Pick this when a large webpack build is too slow.",
+ "ready": [
+  {
+   "name": "Rspack",
+   "by": "web-infra-dev team",
+   "url": "https://rspack.rs",
+   "code": "https://github.com/web-infra-dev/rspack",
+   "licence": "MIT",
+   "note": "webpack-style API, written in Rust."
+  }
+ ],
+ "colour": "#f5a25d"
+}

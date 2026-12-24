@@ -1,0 +1,34 @@
+{
+ "id": "black-formatter",
+ "topic": "python-tools",
+ "name": "Black",
+ "when": "either",
+ "say": "Format my Python and stop the arguing",
+ "what": "A formatter that rewrites your Python into one consistent style, with very few settings on purpose. It changes layout only and will not find bugs. Ruff’s formatter is a faster near match.",
+ "tell": "Format with Black (line length 88 by default): black . locally and black --check . in CI, with settings under [tool.black] in pyproject.toml and the version pinned. Don’t also run a second formatter over the same files.",
+ "words": "autoformat code style pretty print tidy pep8 indentation consistent opinionated",
+ "image": "pictures/black-formatter.svg",
+ "try": {
+  "off": "pictures/black-formatter-off.svg",
+  "on": "pictures/black-formatter-on.svg",
+  "see": "Ragged lines of code. On, they are rewritten into one tidy shape."
+ },
+ "links": [
+  "code-formatter",
+  "ruff",
+  "pre-commit-hook"
+ ],
+ "pick": "Pick this if your project already uses it.",
+ "url": "https://black.readthedocs.io/en/stable/",
+ "ready": [
+  {
+   "name": "Black",
+   "by": "Python Software Foundation",
+   "url": "https://black.readthedocs.io",
+   "code": "https://github.com/psf/black",
+   "licence": "MIT",
+   "note": "Very few settings. Editor plugins."
+  }
+ ],
+ "colour": "#74a9f7"
+}

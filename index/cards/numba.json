@@ -1,0 +1,34 @@
+{
+ "id": "numba",
+ "topic": "python-tools",
+ "name": "Numba",
+ "when": "later",
+ "say": "Make my number loop run like C",
+ "what": "Add a decorator and it compiles numeric Python into machine code the first time it runs. It suits loops over NumPy arrays; it does not understand pandas and much general Python.",
+ "tell": "Put @njit on small numeric functions that profiling shows are slow, pass NumPy arrays and plain numbers, and time the second call, not the first. Add parallel=True with prange only when loop steps are independent. Check it supports your Python version before upgrading.",
+ "words": "jit compile loops fast maths njit numeric speed",
+ "image": "pictures/numba.svg",
+ "try": {
+  "off": "pictures/numba-off.svg",
+  "on": "pictures/numba-on.svg",
+  "see": "The same loop. On, it goes round many more times in the same time."
+ },
+ "links": [
+  "numpy",
+  "just-in-time",
+  "python-speed"
+ ],
+ "pick": "Pick this first for number loops: least rewriting.",
+ "url": "https://numba.readthedocs.io/en/stable/user/5minguide.html",
+ "ready": [
+  {
+   "name": "Numba",
+   "by": "Numba team",
+   "url": "https://numba.pydata.org",
+   "code": "https://github.com/numba/numba",
+   "licence": "BSD-2-Clause",
+   "note": "Decorator-based compiler for numeric code."
+  }
+ ],
+ "colour": "#74a9f7"
+}

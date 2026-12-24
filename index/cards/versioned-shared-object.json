@@ -1,0 +1,18 @@
+{
+ "id": "versioned-shared-object",
+ "topic": "contract-patterns",
+ "name": "Versioned shared object",
+ "when": "later",
+ "say": "Stop people using my old code after an update",
+ "what": "Sui keeps every old package version callable. A version number stored in the shared object, checked by each function, lets you shut old doors after an upgrade.",
+ "tell": "Sui: from the first release, give each shared object a version field and assert it in every function that touches it. After upgrading, an admin-only migrate call raises the version. Plan this before publishing: a version first published without the check can still be called.",
+ "words": "upgrade migrate version check old package still callable shut out",
+ "image": "pictures/versioned-shared-object.svg",
+ "url": "https://docs.sui.io/develop/publish-upgrade-packages/upgrade#versioned-shared-objects",
+ "links": [
+  "move-package-upgrade",
+  "shared-object",
+  "capability-pattern"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "declarative-web-push",
+ "topic": "offline-apps",
+ "name": "Declarative web push",
+ "when": "later",
+ "say": "Notifications without any worker code",
+ "what": "A push message in a set JSON shape that the browser can show by itself, with no script running. It began in Apple's WebKit: Safari and Firefox do this, but Chrome and other Chromium browsers still need your script to show it.",
+ "tell": "Send the standard JSON: web_push set to 8030, and notification with a title and a navigate URL. Keep a service worker that reads the same JSON and shows it, for Chromium and older browsers. Safari on iPhone: iOS 18.4 or later, Home Screen web apps only. Firefox: 162 or later.",
+ "words": "push message 8030 safari ios notification without sw webkit apple",
+ "image": "pictures/declarative-web-push.svg",
+ "url": "https://webkit.org/blog/16535/meet-declarative-web-push/",
+ "links": [
+  "web-push",
+  "pwa-ios-limits",
+  "badging-api"
+ ],
+ "colour": "#56c7c0"
+}

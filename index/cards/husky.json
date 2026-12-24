@@ -1,0 +1,49 @@
+{
+ "id": "husky",
+ "topic": "javascript-tools",
+ "name": "Git hooks tool",
+ "when": "later",
+ "say": "Give the whole team the same commit checks",
+ "what": "A small tool that keeps Git hooks in the project and sets them up on install, so a commit runs your checks first. Anyone can still skip them, so CI must check again.",
+ "tell": "Add Husky or Lefthook, commit its config and run only quick checks on staged files: format, lint, secrets. Use lint-staged with Husky to limit work to changed files. Leave slow tests to CI. Lefthook can run checks in parallel and suits mixed-language repositories. npm 12 and pnpm can block a package’s install script, so for Lefthook allow it or run lefthook install yourself.",
+ "words": "husky lefthook lint-staged githooks check before pushing stop bad code",
+ "url": "https://typicode.github.io/husky/",
+ "image": "pictures/husky.svg",
+ "try": {
+  "off": "pictures/husky-off.svg",
+  "on": "pictures/husky-on.svg",
+  "see": "A bad commit heads for history. Off, it gets in. On, the check stops it."
+ },
+ "links": [
+  "pre-commit-hook",
+  "eslint",
+  "secret-scanning"
+ ],
+ "ready": [
+  {
+   "name": "Husky",
+   "by": "typicode",
+   "url": "https://typicode.github.io/husky/",
+   "code": "https://github.com/typicode/husky",
+   "licence": "MIT",
+   "note": "Tiny; plain shell scripts."
+  },
+  {
+   "name": "Lefthook",
+   "by": "Evil Martians",
+   "url": "https://lefthook.dev",
+   "code": "https://github.com/evilmartians/lefthook",
+   "licence": "MIT",
+   "note": "One YAML file; runs checks in parallel."
+  },
+  {
+   "name": "lint-staged",
+   "by": "lint-staged team",
+   "url": "https://github.com/lint-staged/lint-staged",
+   "code": "https://github.com/lint-staged/lint-staged",
+   "licence": "MIT",
+   "note": "Runs checks on staged files only."
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,67 @@
+{
+ "id": "start-green-tool",
+ "topic": "start-here",
+ "name": "Energy and carbon tool",
+ "when": "either",
+ "say": "Measure or save energy and carbon",
+ "what": "Software that shows where energy goes or how much carbon something causes, and helps cut it. Many figures are estimates, so small differences may mean nothing.",
+ "tell": "Measure before trying to save. Show where each figure comes from and how old it is, and label estimates as estimates. Rules on environmental claims differ by country.",
+ "words": "power electricity solar climate footprint emissions green bills",
+ "image": "pictures/start-green-tool.svg",
+ "links": [
+  "start-dashboard",
+  "start-smart-home",
+  "climate-app"
+ ],
+ "pick": "Pick this if the point is using less, or knowing how much.",
+ "next": [
+  {
+   "ask": "What do you want to know or do?",
+   "of": [
+    "energy-monitor",
+    "carbon-footprint-calculation",
+    "solar-estimate",
+    "heat-pump-sizing",
+    "ev-charging",
+    "codecarbon",
+    "climate-app"
+   ]
+  },
+  {
+   "ask": "Where do the numbers come from?",
+   "of": [
+    "smart-meter-data",
+    "emission-factor",
+    "carbon-intensity",
+    "electricity-maps",
+    "open-meteo",
+    "openaq",
+    "era5"
+   ]
+  },
+  {
+   "ask": "How will it save?",
+   "of": [
+    "carbon-aware-computing",
+    "demand-response",
+    "battery-dispatch",
+    "load-forecast",
+    "smart-thermostat",
+    "smart-plug"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "greenwashing",
+    "scope-emissions",
+    "ghg-protocol",
+    "carbon-offset",
+    "forecast-uncertainty"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

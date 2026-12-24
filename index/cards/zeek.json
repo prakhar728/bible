@@ -1,0 +1,29 @@
+{
+ "id": "zeek",
+ "topic": "network-defence",
+ "name": "Zeek",
+ "when": "either",
+ "say": "Keep a diary of what crosses my network",
+ "what": "A passive watcher that turns network traffic into tidy logs: connections, web requests, DNS lookups, certificates. It does not block anything, and encrypted content stays unread.",
+ "tell": "Feed Zeek a copy of traffic from a mirror port or tap, on a separate machine, and send its logs to your log store. Use JSON logs, set how long to keep them, and only monitor networks you are responsible for.",
+ "words": "bro network security monitor nsm traffic analyzer connection logs passive sniffing",
+ "image": "pictures/zeek.svg",
+ "url": "https://docs.zeek.org/en/master/about/what.html",
+ "pick": "Pick this for searchable records of who talked to whom.",
+ "ready": [
+  {
+   "name": "Zeek",
+   "by": "Zeek project",
+   "url": "https://docs.zeek.org/en/master/about/what.html",
+   "code": "https://github.com/zeek/zeek",
+   "licence": "BSD-3-Clause",
+   "note": "Passive. Writes logs, blocks nothing."
+  }
+ ],
+ "links": [
+  "suricata",
+  "packet-capture",
+  "security-onion"
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "email-change",
+ "topic": "login-deep",
+ "name": "Email change",
+ "when": "later",
+ "say": "Let them change their email safely",
+ "what": "Moving an account to a new address. Whoever controls that address controls password reset, so a thief with an open session goes straight for it. Both inboxes should hear about it.",
+ "tell": "Ask for the password or second factor again, keep the old email until the new one is confirmed by a single-use, expiring link, and tell the old address at once with a way to report it. Don’t reveal whether the new address already has an account. Log the change.",
+ "words": "update email address switch new email confirm old address settings account recovery",
+ "image": "pictures/email-change.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+ "links": [
+  "email-verification",
+  "account-takeover"
+ ],
+ "next": [
+  {
+   "ask": "What do you ask for first?",
+   "of": [
+    "step-up-auth",
+    "passkey",
+    "totp"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

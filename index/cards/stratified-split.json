@@ -1,0 +1,26 @@
+{
+ "id": "stratified-split",
+ "topic": "data-labelling",
+ "name": "Stratified split",
+ "aka": [
+  "Stratified sampling"
+ ],
+ "when": "now",
+ "say": "Put the rare ones in the test too",
+ "what": "Cuts the data into training and test parts so each keeps the same mix of classes. A plain random cut can leave the test with almost none of a rare kind. It doesn't stop related rows landing on both sides.",
+ "tell": "Split by class proportions (scikit-learn: train_test_split(stratify=y), or StratifiedKFold), with a fixed seed saved in code. If many rows come from one person or document, keep each group on one side (StratifiedGroupKFold). For forecasting, split by time instead.",
+ "words": "stratify same proportions balanced folds rare cases sampling fair cut",
+ "image": "pictures/stratified-split.svg",
+ "try": {
+  "off": "pictures/stratified-split-off.svg",
+  "on": "pictures/stratified-split-on.svg",
+  "see": "Off, no rare dots reach the test box. On, the test gets its share."
+ },
+ "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+ "links": [
+  "train-test-split",
+  "class-imbalance",
+  "data-leakage"
+ ],
+ "colour": "#78cc8f"
+}

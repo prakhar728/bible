@@ -1,0 +1,18 @@
+{
+ "id": "thread-local-storage",
+ "topic": "many-at-once",
+ "name": "Thread-local storage",
+ "when": "later",
+ "say": "Give each thread its own copy",
+ "what": "A variable that looks global but holds a separate value in every thread, so they can’t clash over it. In pooled threads, the last job’s value is still there unless you clear it.",
+ "tell": "Use it for per-thread helpers that are costly or unsafe to share (Python: threading.local). Clear it after each pooled job. For async code use task-scoped context instead (Python: contextvars).",
+ "words": "tls threadlocal per contextvars local data own copy",
+ "image": "pictures/thread-local-storage.svg",
+ "url": "https://en.wikipedia.org/wiki/Thread-local_storage",
+ "links": [
+  "thread-safety",
+  "thread-pool"
+ ],
+ "pick": "Pick this when each thread can keep its own, with no sharing.",
+ "colour": "#ee8db6"
+}

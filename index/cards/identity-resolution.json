@@ -1,0 +1,26 @@
+{
+ "id": "identity-resolution",
+ "topic": "product-analytics",
+ "name": "Identity resolution",
+ "aka": [
+  "Identity stitching"
+ ],
+ "when": "later",
+ "say": "Same person, on their phone and after login",
+ "what": "Joins the anonymous visits someone made with the account they later sign in to, so their path is one story. Wrong joins mix two people together, and linking makes the data clearly about a real person.",
+ "tell": "Before sign-in use an anonymous ID. At login call your tool’s identify step with a stable internal user ID (not an email), and reset it at logout so shared devices don’t merge people. PostHog: identify() and reset(). Only do this if you need per-person journeys and may lawfully collect them.",
+ "words": "identify user id anonymous stitching alias cross device same visitor logged in",
+ "image": "pictures/identity-resolution.svg",
+ "try": {
+  "off": "pictures/identity-resolution-off.svg",
+  "on": "pictures/identity-resolution-on.svg",
+  "see": "Off, the phone visitor and the login count as two. On, they join into one."
+ },
+ "url": "https://posthog.com/docs/product-analytics/identify",
+ "links": [
+  "event-tracking",
+  "cookieless",
+  "right-to-be-forgotten"
+ ],
+ "colour": "#78cc8f"
+}

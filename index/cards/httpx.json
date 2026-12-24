@@ -1,0 +1,29 @@
+{
+ "id": "httpx",
+ "topic": "python-tools",
+ "name": "HTTPX",
+ "when": "either",
+ "say": "Call lots of websites at the same time",
+ "what": "A Python web client much like Requests that can also run async and speak HTTP/2. The original now changes rarely; Pydantic maintains a fork, HTTPX2.",
+ "tell": "For new code install and import httpx2, unless a library you use expects an httpx client: the two don’t mix. Create one Client (or AsyncClient) and reuse it, keep the timeout (5 seconds by default) and limit how many requests run at once. Call raise_for_status() on replies.",
+ "words": "http client async api calls concurrent fetch httpx2 websites",
+ "image": "pictures/httpx.svg",
+ "links": [
+  "python-requests",
+  "aio",
+  "retry-with-backoff"
+ ],
+ "pick": "Pick this when you need async calls.",
+ "url": "https://pydantic.dev/docs/httpx2/get-started/",
+ "ready": [
+  {
+   "name": "HTTPX2",
+   "by": "Pydantic",
+   "url": "https://pydantic.dev/docs/httpx2/get-started/",
+   "code": "https://github.com/pydantic/httpx2",
+   "licence": "BSD-3-Clause",
+   "note": "Maintained fork. Sync and async."
+  }
+ ],
+ "colour": "#74a9f7"
+}

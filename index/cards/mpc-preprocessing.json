@@ -1,0 +1,23 @@
+{
+ "id": "mpc-preprocessing",
+ "topic": "fhe-mpc-kits",
+ "name": "MPC preprocessing",
+ "when": "later",
+ "say": "Do the slow part before the data arrives",
+ "what": "Many multi-party protocols split the work in two. An offline phase makes random helper material before anyone knows the inputs, then the online phase uses it up quickly. The work doesn't vanish, it moves earlier.",
+ "tell": "Measure both phases. Generate enough helper material for the expected load, store each party's part privately, and never use a piece twice. Test what happens when the stock runs out. Never ship a benchmark build that fakes the offline phase.",
+ "words": "offline online phase beaver triples correlated randomness setup dealer spdz",
+ "image": "pictures/mpc-preprocessing.svg",
+ "try": {
+  "off": "pictures/mpc-preprocessing-off.svg",
+  "on": "pictures/mpc-preprocessing-on.svg",
+  "see": "Off, the answer waits while helpers are made. On, they're stocked and it's quick."
+ },
+ "links": [
+  "mp-spdz",
+  "oblivious-transfer",
+  "multi-party-computation"
+ ],
+ "url": "https://mp-spdz.readthedocs.io/en/latest/preprocessing.html",
+ "colour": "#a793f5"
+}

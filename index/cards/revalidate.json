@@ -1,0 +1,24 @@
+{
+ "id": "revalidate",
+ "topic": "nextjs-deep",
+ "name": "Revalidate",
+ "when": "now",
+ "say": "I saved a change. Show it now",
+ "what": "Telling Next.js that a saved copy is out of date so it gets remade: by tag, by page address, or on a timer. updateTag shows your own change at once; revalidateTag with “max” serves the old copy while a new one is made.",
+ "tell": "Next.js: after a save in a Server Action call revalidatePath for the page, or updateTag for tagged data (cacheTag inside \"use cache\", otherwise fetch’s next.tags). From a webhook or CMS call revalidateTag(tag, \"max\") in a Route Handler and check a secret. One-argument revalidateTag is deprecated. Several servers need a shared cache.",
+ "words": "revalidatetag revalidatepath updatetag purge clear invalidate on demand refresh after save",
+ "url": "https://nextjs.org/docs/app/getting-started/revalidating",
+ "image": "pictures/revalidate.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "nextjs-caching",
+  "use-cache",
+  "cache-invalidation"
+ ],
+ "try": {
+  "off": "pictures/revalidate-off.svg",
+  "on": "pictures/revalidate-on.svg",
+  "see": "The price changes in the back. On, the shop sign follows."
+ },
+ "pick": "Keep pages fast, and remake them when the data changes."
+}

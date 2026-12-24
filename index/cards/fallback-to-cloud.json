@@ -1,0 +1,24 @@
+{
+ "id": "fallback-to-cloud",
+ "topic": "on-device-ai",
+ "name": "Cloud fallback",
+ "when": "either",
+ "say": "If the phone can’t do it, ask a server",
+ "what": "Try the model on the device first and send the job to a hosted model when it is missing or too weak. More people get the feature, but their data then leaves the device and you pay for the call.",
+ "tell": "Decide per feature whether fallback is allowed at all. Ask or clearly say before sending, never send silently anything you promised stays local, keep the server key off the device, and test both paths. Firebase AI Logic offers this routing for web and Android.",
+ "words": "hybrid inference server switch route weak phone",
+ "image": "pictures/fallback-to-cloud.svg",
+ "url": "https://developer.android.com/ai/hybrid",
+ "links": [
+  "model-fallback",
+  "private-inference",
+  "on-device-first"
+ ],
+ "try": {
+  "off": "pictures/fallback-to-cloud-off.svg",
+  "on": "pictures/fallback-to-cloud-on.svg",
+  "see": "A weak phone gets the same request. On, a server answers it."
+ },
+ "pick": "Pick this if data may leave and weak phones must work.",
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "litert-js",
+ "topic": "on-device-ai",
+ "name": "LiteRT.js",
+ "when": "either",
+ "say": "Run a .tflite model inside a web page",
+ "what": "Google’s web version of its phone engine: it runs .tflite models on the processor, or faster on the graphics chip through WebGPU. Its path to AI chips through WebNN is still experimental.",
+ "tell": "Install @litertjs/core, serve its wasm folder yourself, convert the model to .tflite and ask for the webgpu accelerator only after checking the browser has it. Fall back to wasm, and compare speed on the weakest laptop you support.",
+ "words": "tflite browser inference google web wasm",
+ "image": "pictures/litert-js.svg",
+ "url": "https://developers.google.com/edge/litert/web",
+ "links": [
+  "tflite",
+  "webgpu-compute",
+  "webnn"
+ ],
+ "pick": "Pick this to share one .tflite model with your phone apps.",
+ "ready": [
+  {
+   "name": "LiteRT",
+   "by": "Google",
+   "url": "https://developers.google.com/edge/litert/web",
+   "code": "https://github.com/google-ai-edge/LiteRT",
+   "licence": "Apache-2.0",
+   "note": "Includes the web runtime."
+  }
+ ],
+ "colour": "#56c7c0"
+}

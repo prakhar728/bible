@@ -1,0 +1,18 @@
+{
+ "id": "nextjs-proxy",
+ "topic": "nextjs-deep",
+ "name": "Next.js proxy",
+ "when": "later",
+ "say": "Check each visit before the page runs",
+ "what": "One file, proxy.ts, runs before a request reaches a page, to redirect, rewrite or add headers. Older guides call it middleware, its former name. It is not a security wall: check access again where the data is read.",
+ "tell": "Next.js: create proxy.ts beside app/ and export a proxy function. Set a matcher so it skips static files. Keep it quick: no slow database calls. Use it for redirects and early sign-in hints only, never as the only permission check: Next.js now treats ways around proxy as ordinary bugs, not security holes. Plain fixed redirects belong in next.config.",
+ "words": "redirect rewrite before request edge guard headers matcher proxy.ts intercept visit",
+ "url": "https://nextjs.org/docs/app/getting-started/proxy",
+ "image": "pictures/nextjs-proxy.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "nextjs-auth",
+  "route-handler",
+  "nextjs-security"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "pcapdroid",
+ "topic": "privacy-testing",
+ "name": "PCAPdroid",
+ "when": "either",
+ "say": "See what apps on my Android phone contact",
+ "what": "A free Android app that lists and records the connections other apps make, without rooting the phone. It uses a local VPN slot. Reading inside encrypted traffic takes extra setup and fails for many apps.",
+ "tell": "Use it on a test phone: pick your own app as the target, start capture, use every screen, and check each server name. Export a PCAP file for Wireshark if you need detail. Turn on TLS decryption only for an app you built or may test, ideally a debug build that trusts user certificates.",
+ "words": "android network monitor no root capturing app connections phone sniffer",
+ "image": "pictures/pcapdroid.svg",
+ "url": "https://emanuele-f.github.io/PCAPdroid/quick_start",
+ "links": [
+  "wireshark",
+  "certificate-pinning",
+  "app-privacy-report"
+ ],
+ "pick": "Pick this to watch a real Android phone with no computer.",
+ "ready": [
+  {
+   "name": "PCAPdroid",
+   "by": "emanuele-f",
+   "url": "https://emanuele-f.github.io/PCAPdroid/quick_start",
+   "code": "https://github.com/emanuele-f/PCAPdroid",
+   "licence": "GPL-3.0",
+   "note": "Android. GPL. Firewall part is paid."
+  }
+ ],
+ "colour": "#a793f5"
+}

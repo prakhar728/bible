@@ -1,0 +1,36 @@
+{
+ "id": "offline-page",
+ "topic": "offline-apps",
+ "name": "Offline page",
+ "aka": [
+  "Offline fallback page"
+ ],
+ "when": "now",
+ "say": "Show my own screen when there's no signal",
+ "what": "A page saved in advance that appears when a visit fails for lack of a connection, instead of the browser's error. It is only a fallback: it doesn't make the rest of the site work offline.",
+ "tell": "Precache one small offline page with everything it needs. In the service worker, return it only when a page navigation fails. Say the connection is gone, offer a retry button, and list anything that still works offline.",
+ "words": "no internet error screen offline screen dinosaur friendly message retry",
+ "image": "pictures/offline-page.svg",
+ "try": {
+  "off": "pictures/offline-page-off.svg",
+  "on": "pictures/offline-page-on.svg",
+  "see": "The connection drops. Off, the browser's error. On, your own page with a retry button."
+ },
+ "url": "https://web.dev/articles/offline-fallback-page",
+ "ready": [
+  {
+   "name": "Workbox",
+   "by": "Google Chrome team",
+   "url": "https://developer.chrome.com/docs/workbox",
+   "code": "https://github.com/GoogleChrome/workbox",
+   "licence": "MIT",
+   "note": "Caching rules and precaching, ready-made."
+  }
+ ],
+ "links": [
+  "service-worker",
+  "precaching",
+  "network-status"
+ ],
+ "colour": "#56c7c0"
+}

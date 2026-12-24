@@ -1,0 +1,23 @@
+{
+ "id": "package-exports",
+ "topic": "javascript-tools",
+ "name": "Package exports",
+ "when": "later",
+ "say": "Only let people import what I meant",
+ "what": "The exports field in package.json lists the front doors of a package. Anything not listed cannot be imported, so adding it to a published package can break existing users.",
+ "tell": "Add \"exports\" with one entry per public path, such as \".\" and \"./utils\". Put the \"types\" condition first, then import or default. When adding it to an existing package, list every path people already use or release it as a major version. Check the result with publint.",
+ "words": "exports field entry points subpath conditional deep import err_package_path_not_exported",
+ "url": "https://nodejs.org/api/packages.html#package-entry-points",
+ "image": "pictures/package-exports.svg",
+ "try": {
+  "off": "pictures/package-exports-off.svg",
+  "on": "pictures/package-exports-on.svg",
+  "see": "Off, visitors reach into any internal file. On, only the front door opens."
+ },
+ "links": [
+  "publint",
+  "npm-publish",
+  "commonjs"
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "cancellation",
+ "topic": "many-at-once",
+ "name": "Cancellation",
+ "when": "now",
+ "say": "Stop it, I don’t need the answer any more",
+ "what": "Telling work already under way to stop, when someone leaves or gives up. Usually it is a polite request: the code must notice it, tidy up and quit. What already happened stays done.",
+ "tell": "Pass a cancel signal down to every slow call (web: AbortController; Python: Task.cancel; Go: context). Release locks and files on the way out, don’t swallow the cancel error, and cancel old requests when a newer one replaces them.",
+ "words": "abort stop task abortcontroller cancel give up kill request signal",
+ "image": "pictures/cancellation.svg",
+ "try": {
+  "off": "pictures/cancellation-off.svg",
+  "on": "pictures/cancellation-on.svg",
+  "see": "The customer walks out. Does the kitchen keep cooking?"
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/AbortController",
+ "links": [
+  "request-timeout",
+  "structured-concurrency",
+  "cancel-job"
+ ],
+ "colour": "#ee8db6"
+}

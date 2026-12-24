@@ -1,0 +1,37 @@
+{
+ "id": "file-integrity-monitoring",
+ "topic": "network-defence",
+ "name": "File integrity monitoring",
+ "when": "later",
+ "say": "Tell me if a system file gets changed",
+ "what": "Records a fingerprint of important files, then checks them again and reports any change. Updates change files too, so it can be noisy, and it reports rather than prevents.",
+ "tell": "Watch programs, system settings and web code, not caches or logs. Build the baseline from a clean install, store it off the machine, and rebuild it only after a change you approved.",
+ "words": "fim hash tamper detect changed system files aide tripwire",
+ "image": "pictures/file-integrity-monitoring.svg",
+ "url": "https://en.wikipedia.org/wiki/File_integrity_monitoring",
+ "ready": [
+  {
+   "name": "AIDE",
+   "by": "AIDE project",
+   "url": "https://aide.github.io/",
+   "code": "https://github.com/aide/aide",
+   "licence": "GPL-2.0",
+   "note": "Linux and Unix file checker. GPL."
+  }
+ ],
+ "try": {
+  "off": "pictures/file-integrity-monitoring-off.svg",
+  "on": "pictures/file-integrity-monitoring-on.svg",
+  "see": "One line is secretly changed. On, the fingerprint stops matching."
+ },
+ "next": [
+  {
+   "ask": "What will watch for changes?",
+   "of": [
+    "wazuh",
+    "auditd"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

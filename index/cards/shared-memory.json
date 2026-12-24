@@ -1,0 +1,18 @@
+{
+ "id": "shared-memory",
+ "topic": "many-at-once",
+ "name": "Shared memory",
+ "when": "later",
+ "say": "Let workers read the same data, not copies",
+ "what": "Two or more workers see the same block of memory, so big data needn’t be copied. Writes need care, or they clash. In web pages it only works on a specially isolated page.",
+ "tell": "Share memory only when copying is a measured cost. Coordinate with atomics or locks. In browsers use SharedArrayBuffer with Atomics, and serve the page over HTTPS with Cross-Origin-Opener-Policy: same-origin and Cross-Origin-Embedder-Policy: require-corp or credentialless.",
+ "words": "sharedarraybuffer atomics copy shared buffer between workers same",
+ "image": "pictures/shared-memory.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer",
+ "links": [
+  "web-worker",
+  "worker-thread",
+  "data-race"
+ ],
+ "colour": "#ee8db6"
+}

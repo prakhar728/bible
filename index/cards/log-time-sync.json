@@ -1,0 +1,23 @@
+{
+ "id": "log-time-sync",
+ "topic": "network-defence",
+ "name": "Log time sync",
+ "when": "now",
+ "say": "My servers' logs disagree about the time",
+ "what": "Keeping every machine’s clock matched to trusted time sources, so events from different logs line up in the right order. A drifting clock can make cause look like effect.",
+ "tell": "Turn on network time sync on every machine, store log times in UTC in ISO 8601 form with milliseconds, use more than one time source and alert when a clock drifts.",
+ "words": "ntp clock drift timestamps utc timezone correlate logs order chrony",
+ "image": "pictures/log-time-sync.svg",
+ "url": "https://www.ic3.gov/CSA/2024/240822.pdf",
+ "links": [
+  "security-log",
+  "log-aggregation",
+  "siem"
+ ],
+ "try": {
+  "off": "pictures/log-time-sync-off.svg",
+  "on": "pictures/log-time-sync-on.svg",
+  "see": "Login then theft. Off, the wrong clock shows them backwards."
+ },
+ "colour": "#f5a25d"
+}

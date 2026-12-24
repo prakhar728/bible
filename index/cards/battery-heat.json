@@ -1,0 +1,33 @@
+{
+ "id": "battery-heat",
+ "topic": "on-device-ai",
+ "name": "Battery and heat",
+ "when": "either",
+ "say": "My phone gets hot and the battery drains",
+ "what": "Running a model flat out warms the phone, which then slows itself down to cool off. Camera and microphone features that never pause are the worst. A benchmark of a few seconds hides this.",
+ "tell": "Run only when needed, skip frames, stop when the screen or feature is hidden, and use smaller models. Watch thermal state (iOS thermalState, Android getThermalHeadroom, no more than once per 10 seconds) and do less as it rises. Test for many minutes.",
+ "words": "thermal throttling overheating power drain slow after a while",
+ "image": "pictures/battery-heat.svg",
+ "url": "https://developer.android.com/games/optimize/adpf/thermal",
+ "links": [
+  "npu-inference",
+  "device-benchmark",
+  "quantised-model-size"
+ ],
+ "try": {
+  "off": "pictures/battery-heat-off.svg",
+  "on": "pictures/battery-heat-on.svg",
+  "see": "Same camera feature. Looking less often keeps the phone cool."
+ },
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "quantised-model-size",
+    "npu-inference",
+    "device-tiers"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

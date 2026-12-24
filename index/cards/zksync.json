@@ -7,11 +7,11 @@
  ],
  "when": "either",
  "say": "Cheaper Ethereum, backed by maths proofs",
- "what": "A layer 2 that bundles transactions and proves with cryptography that they were run correctly, so Ethereum does not wait for challenges. Fees are paid in ETH. The catch: check its differences from Ethereum before you port code.",
- "tell": "Deploy on ZKsync Era: Solidity or Vyper, fees in ETH, test on its testnet and read the differences from Ethereum. BN254 is now treated as insecure: Era added a proof without it on 22 December 2026, but other ZKsync chains choose for themselves.",
+ "what": "A layer 2 that proves its batches with maths, so Ethereum need not wait for challenges. Fees are in ETH. The catch: ZKsync said in September 2026 that Era’s engine, EraVM, will be retired, and money held in Era contracts will need action.",
+ "tell": "Check ZKsync's EraVM retirement notice before deploying on Era. Write standard EVM code (compile for cancun), skip Era-only features, and test on chain 312. Say plainly that contracts holding money will need moving.",
  "words": "zksync era zk rollup l2 validity proofs elastic network",
  "url": "https://docs.zksync.io/zksync-protocol/rollup",
- "pick": "Pick this zk L2 if you may later run a chain on the same kit.",
+ "pick": "Pick this zk L2 only if you can move when EraVM is retired.",
  "image": "pictures/zksync.svg",
  "links": [
   "zk-rollup",
@@ -43,6 +43,13 @@
     "erc-721",
     "erc-1155"
    ]
+  },
+  {
+   "ask": "Building on it, step by step?",
+   "of": [
+    "build-on-zksync"
+   ],
+   "maybe": true
   }
  ],
  "colour": "#a793f5"

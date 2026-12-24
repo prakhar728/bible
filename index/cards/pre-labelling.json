@@ -1,0 +1,38 @@
+{
+ "id": "pre-labelling",
+ "topic": "data-labelling",
+ "name": "Pre-labelling",
+ "aka": [
+  "Pre-annotation",
+  "Model-assisted labelling"
+ ],
+ "when": "either",
+ "say": "Have a model take the first guess",
+ "what": "A model fills in the labels first and people only fix the wrong ones. Much faster when the guesses are good. The catch: tired people accept a plausible wrong guess, so the model's habits slip into your data.",
+ "tell": "Import model predictions as suggestions, not final labels (CVAT: upload an annotation file such as COCO, which replaces what is there; Label Studio: import predictions), and record which were accepted unchanged. Label a random slice (start with about 10%) with no suggestions, and compare, to catch people agreeing by habit.",
+ "words": "auto label model assisted suggestions correct first draft llm faster",
+ "image": "pictures/pre-labelling.svg",
+ "try": {
+  "off": "pictures/pre-labelling-off.svg",
+  "on": "pictures/pre-labelling-on.svg",
+  "see": "Off, every box is drawn by hand. On, boxes arrive and you fix one."
+ },
+ "url": "https://labelstud.io/guide/predictions",
+ "links": [
+  "active-learning",
+  "golden-set"
+ ],
+ "pick": "Pick this if a model can already guess roughly right.",
+ "next": [
+  {
+   "ask": "Where will people check them?",
+   "of": [
+    "label-studio",
+    "argilla",
+    "cvat",
+    "prodigy"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

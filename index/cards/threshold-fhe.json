@@ -1,0 +1,32 @@
+{
+ "id": "threshold-fhe",
+ "topic": "fhe-mpc-kits",
+ "name": "Threshold FHE",
+ "when": "later",
+ "say": "No single person should hold the key",
+ "what": "The secret key is split among several parties. A server can compute on the data, but opening the answer needs enough of them to each do their part. Fewer learn nothing. If too many go missing, the answer stays locked.",
+ "tell": "Choose how many parties there are and how many must take part, and give the pieces to independently run operators. Use a library's threshold protocol with noise flooding on partial decryptions. Never let a party send its share twice for the same request.",
+ "words": "distributed generation threshold decryption multiparty homomorphic t out of n shares",
+ "image": "pictures/threshold-fhe.svg",
+ "try": {
+  "off": "pictures/threshold-fhe-off.svg",
+  "on": "pictures/threshold-fhe-on.svg",
+  "see": "Off, one holder opens the answer alone. On, two of three must use their keys."
+ },
+ "links": [
+  "threshold-encryption",
+  "secret-sharing",
+  "fhe-decryption-leak"
+ ],
+ "url": "https://github.com/tuneinsight/lattigo/blob/main/multiparty/README.md",
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "lattigo",
+    "openfhe"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

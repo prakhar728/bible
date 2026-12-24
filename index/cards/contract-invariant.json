@@ -1,0 +1,27 @@
+{
+ "id": "contract-invariant",
+ "topic": "contract-patterns",
+ "name": "Invariant",
+ "when": "now",
+ "say": "A rule that must never be broken",
+ "what": "A statement that should be true after every action, such as “the vault holds at least what it owes”. Writing them down shows what to test. It protects only the rules you thought of.",
+ "tell": "Before writing the code, list a few invariants in plain words: money in equals money owed, total supply equals the sum of balances, only listed roles change settings. Turn each into a test that runs random sequences of calls, and into an on-chain check where a failure must stop the action.",
+ "words": "property must always be true solvency rule assertion safety condition accounting adds up",
+ "image": "pictures/contract-invariant.svg",
+ "url": "https://www.getfoundry.sh/guides/invariant-testing",
+ "links": [
+  "invariant-testing",
+  "formal-verification-contract",
+  "require-statement"
+ ],
+ "next": [
+  {
+   "ask": "How will you check it?",
+   "of": [
+    "invariant-testing",
+    "formal-verification-contract"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

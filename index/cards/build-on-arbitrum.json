@@ -1,0 +1,54 @@
+{
+ "id": "build-on-arbitrum",
+ "topic": "evm-chains",
+ "name": "Build on Arbitrum",
+ "when": "either",
+ "say": "Launch my trading app on a busy L2",
+ "what": "Deploying to Arbitrum One. Solidity works, but block.number gives an estimate of Ethereum's block number, not Arbitrum's, so timing code can surprise you. New Rust (Stylus) contracts have been paused since October 2026.",
+ "tell": "Test on Arbitrum Sepolia (chain 421614), deploy to Arbitrum One (42161). Explorer: arbiscan.io. Test ETH: a faucet from Arbitrum's chain info page. Never measure short waits with block.number. Plan contracts in Solidity unless the Stylus pause notice is lifted.",
+ "words": "deploy l2 sepolia arbiscan defi rollup nitro timing trading",
+ "image": "pictures/build-on-arbitrum.svg",
+ "url": "https://docs.arbitrum.io/arbitrum-essentials/arbitrum-vs-ethereum/comparison-overview",
+ "pick": "The usual L2 pick for trading and lending apps.",
+ "links": [
+  "arbitrum",
+  "stylus",
+  "opcode-differences"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you build and test it?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "remix"
+   ]
+  },
+  {
+   "ask": "How will your app talk to it?",
+   "of": [
+    "viem",
+    "wagmi",
+    "ethers",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "How will people connect a wallet?",
+   "of": [
+    "eip-6963",
+    "walletconnect",
+    "embedded-wallet"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "vinext",
+ "topic": "nextjs-deep",
+ "name": "vinext",
+ "when": "either",
+ "say": "Run my Next.js app on Cloudflare",
+ "what": "Cloudflare’s rebuild of the Next.js features on the Vite tool, so Next.js itself doesn’t build your app. It reached 1.0 in September 2026 and Cloudflare recommends it for Workers, but Cache Components and partial prerendering are still incomplete.",
+ "tell": "vinext: run its check command on the existing app and read the list of differences, especially if cacheComponents is on. Keep next dev working until the vinext build passes your tests. Test caching, images and native modules on a preview deploy. It is young: Cloudflare’s guide still says beta.",
+ "words": "cloudflare next alternative deploy workers pages leave the usual host",
+ "url": "https://developers.cloudflare.com/workers/framework-guides/web-apps/nextjs/",
+ "image": "pictures/vinext.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "opennext",
+  "vite",
+  "self-host-nextjs"
+ ],
+ "pick": "Pick this for Cloudflare, if its gaps don’t touch you.",
+ "ready": [
+  {
+   "name": "vinext",
+   "by": "Cloudflare",
+   "url": "https://vinext.dev",
+   "code": "https://github.com/cloudflare/vinext",
+   "licence": "MIT",
+   "note": "Past 1.0; check compatibility first"
+  }
+ ]
+}

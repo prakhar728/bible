@@ -1,0 +1,52 @@
+{
+ "id": "nextjs-testing",
+ "topic": "nextjs-deep",
+ "name": "Testing Next.js",
+ "when": "either",
+ "say": "Check my Next.js site still works",
+ "what": "Two layers: quick tests for small functions and components, and a robot browser that clicks through the real app. The quick kind can’t yet render async Server Components, so cover those in the browser.",
+ "tell": "Next.js: write a few browser tests for the journeys that matter (sign in, pay, save) and run them against next build and next start. Unit test plain logic and synchronous components. Run both on every pull request with a throwaway database.",
+ "words": "how to test async pages e2e unit checks ci broke after deploy",
+ "url": "https://nextjs.org/docs/app/guides/testing",
+ "image": "pictures/nextjs-testing.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "end-to-end-test",
+  "unit-test",
+  "preview-deployment"
+ ],
+ "ready": [
+  {
+   "name": "Playwright",
+   "by": "Microsoft",
+   "url": "https://nextjs.org/docs/app/guides/testing/playwright",
+   "code": "https://github.com/microsoft/playwright",
+   "licence": "Apache-2.0",
+   "note": "Drives real browsers; covers async pages"
+  }
+ ],
+ "next": [
+  {
+   "ask": "What will click through the site?",
+   "of": [
+    "playwright",
+    "cypress"
+   ]
+  },
+  {
+   "ask": "What will test the small parts?",
+   "of": [
+    "vitest",
+    "jest"
+   ]
+  },
+  {
+   "ask": "How will you test components?",
+   "of": [
+    "testing-library",
+    "msw"
+   ],
+   "maybe": true
+  }
+ ]
+}

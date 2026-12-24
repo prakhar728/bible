@@ -1,0 +1,37 @@
+{
+ "id": "bitmap-storage",
+ "topic": "contract-patterns",
+ "name": "Bitmap",
+ "when": "later",
+ "say": "Tick off thousands of claims cheaply",
+ "what": "Yes-or-no flags packed as single bits, 256 to a storage slot, not one slot each. Cheaper when the numbers run in order; scattered numbers gain little.",
+ "tell": "For many flags with sequential ids (claimed, used, voted), store mapping(uint256 => uint256): the slot is index / 256 and the bit is index % 256. Check the bit, set it, then pay. Never reuse an index. Use a tested library rather than hand-written bit shifts.",
+ "words": "bit flags packed booleans claimed list gas cheap storage mask 256",
+ "image": "pictures/bitmap-storage.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/api/utils#BitMaps",
+ "seen": "Uniswap’s merkle distributor marks claims this way.",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/api/utils#BitMaps",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "BitMaps: set, unset and read."
+  },
+  {
+   "name": "Solady",
+   "by": "Vectorized",
+   "url": "https://github.com/Vectorized/solady/blob/main/src/utils/LibBitmap.sol",
+   "code": "https://github.com/Vectorized/solady",
+   "licence": "MIT",
+   "note": "LibBitmap, gas-tuned. Experimental."
+  }
+ ],
+ "links": [
+  "merkle-airdrop",
+  "storage-packing",
+  "mapping-solidity"
+ ],
+ "colour": "#a793f5"
+}

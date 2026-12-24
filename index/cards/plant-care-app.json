@@ -1,0 +1,66 @@
+{
+ "id": "plant-care-app",
+ "topic": "everyday-apps",
+ "name": "Plant care app",
+ "when": "either",
+ "say": "Tell me when to water my plants",
+ "what": "An app that remembers each plant and when it was last cared for. A fixed schedule can be wrong for the season or the room.",
+ "tell": "Build the smallest version first: add a plant with a photo, set how often to check it, tap when done and count the next date from then. Word reminders as “check the soil” and let people snooze.",
+ "words": "plants watering garden houseplant gardening care schedule",
+ "pick": "Pick this for jobs tied to particular living things.",
+ "links": [
+  "recurring-task",
+  "camera-capture",
+  "reminder"
+ ],
+ "image": "pictures/plant-care-app.svg",
+ "ready": [
+  {
+   "name": "HortusFox",
+   "by": "Daniel Brendel",
+   "url": "https://www.hortusfox.com",
+   "code": "https://github.com/danielbrendel/hortusfox-web",
+   "licence": "MIT",
+   "note": "Self-hosted plant manager. Keep it updated."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "camera-capture",
+    "recurring-task",
+    "scheduled-notification",
+    "calendar-views"
+   ]
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "expo",
+    "flutter",
+    "swift-ui-ios",
+    "jetpack-compose"
+   ]
+  },
+  {
+   "ask": "Where is it saved?",
+   "of": [
+    "sqlite",
+    "local-first",
+    "supabase",
+    "firebase"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "empty-state",
+    "backup",
+    "photo-metadata"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

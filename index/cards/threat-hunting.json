@@ -1,0 +1,24 @@
+{
+ "id": "threat-hunting",
+ "topic": "network-defence",
+ "name": "Threat hunting",
+ "when": "later",
+ "say": "Go looking, even though nothing beeped",
+ "what": "Searching your own logs and machines for an intruder that no alarm caught. You start from a guess about what an attacker would do. It needs good records to search.",
+ "tell": "Pick one guess, such as “someone added a new admin”, say which data would show it, search, and write down the result even if empty. Turn what you learn into an alert rule. Hunt only on systems you may inspect.",
+ "words": "proactive search hidden attacker hunt blue team investigate",
+ "image": "pictures/threat-hunting.svg",
+ "url": "https://en.wikipedia.org/wiki/Cyber_threat_hunting",
+ "next": [
+  {
+   "ask": "What will you search with?",
+   "of": [
+    "siem",
+    "osquery",
+    "velociraptor",
+    "zeek"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

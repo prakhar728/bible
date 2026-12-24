@@ -1,0 +1,54 @@
+{
+ "id": "build-on-zksync",
+ "topic": "evm-chains",
+ "name": "Build on ZKsync",
+ "when": "either",
+ "say": "Should I still build on ZKsync?",
+ "what": "ZKsync Era is changing engines: in September 2026 ZKsync said EraVM, which Era runs on, will be retired, starting within six months. The successor is called Atlas (ZKsync OS). Money held in Era contracts will need action.",
+ "tell": "Check for ZKsync's EraVM transition dates first. Write standard EVM code, compile for cancun and skip Era-only features such as native account abstraction. Testnet chain 312 (older guides say 300), mainnet 324, explorer.zksync.io. Test ETH: a faucet listed in the ZKsync Era docs. Since 22 December 2026 Era also proves without BN254; other ZKsync chains choose their own.",
+ "words": "era eravm retiring zk proofs deploy migrate sepolia",
+ "image": "pictures/build-on-zksync.svg",
+ "url": "https://docs.zksync.io/zksync-network/zksync-era",
+ "pick": "Only after reading the EraVM retirement plan.",
+ "links": [
+  "zksync",
+  "zk-stack",
+  "bn254"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you build and test it?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "remix"
+   ]
+  },
+  {
+   "ask": "How will your app talk to it?",
+   "of": [
+    "viem",
+    "wagmi",
+    "ethers",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "How will people connect a wallet?",
+   "of": [
+    "eip-6963",
+    "walletconnect",
+    "embedded-wallet"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

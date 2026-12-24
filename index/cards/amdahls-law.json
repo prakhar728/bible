@@ -1,0 +1,17 @@
+{
+ "id": "amdahls-law",
+ "topic": "many-at-once",
+ "name": "Amdahl’s law",
+ "when": "later",
+ "say": "Why don’t more cores make it much faster?",
+ "what": "The part that must run one step at a time limits the whole speed-up. If half the work can’t be split, you can never get more than twice as fast, however many cores you add.",
+ "tell": "Before parallelising, time which parts can be split. Estimate the ceiling as 1 divided by the unsplittable share, and shrink that part first if the ceiling is too low.",
+ "words": "speedup limit serial part diminishing returns scaling parallel fraction",
+ "image": "pictures/amdahls-law.svg",
+ "url": "https://en.wikipedia.org/wiki/Amdahl%27s_law",
+ "links": [
+  "parallelism",
+  "performance-budget"
+ ],
+ "colour": "#ee8db6"
+}

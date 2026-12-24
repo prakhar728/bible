@@ -1,0 +1,37 @@
+{
+ "id": "sms-otp",
+ "topic": "login-deep",
+ "name": "Texted code",
+ "when": "either",
+ "say": "Text a code to their phone",
+ "what": "A one-time code by SMS. Nearly everyone can receive it, but numbers get hijacked or recycled, fake sites can ask for the code, and each text costs you money. Fraudsters can trigger texts to run up the bill.",
+ "tell": "Use it as a fallback, not your strongest login. Send about 6 digits, single use, expiring in minutes; limit sends per number and per IP and only allow countries you serve. Add autocomplete=\"one-time-code\" to the input. Never rely on SMS alone for money or admin access.",
+ "words": "sms otp phone verification text message login code mobile number sign in",
+ "image": "pictures/sms-otp.svg",
+ "url": "https://web.dev/articles/sms-otp-form",
+ "links": [
+  "sms-otp-risk",
+  "one-time-code-input",
+  "email-otp"
+ ],
+ "pick": "Pick this when your users have phones but not email.",
+ "next": [
+  {
+   "ask": "What guards the send button?",
+   "of": [
+    "captcha",
+    "rate"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "sim-swap",
+    "sms-pumping",
+    "phishing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "device-benchmark",
+ "topic": "on-device-ai",
+ "name": "Testing on real devices",
+ "when": "either",
+ "say": "How fast will it really be on their phone?",
+ "what": "Timing the model on actual hardware: first load, one run, memory, and speed after several minutes. Emulators and your own fast laptop give numbers that users never see.",
+ "tell": "Pick your weakest, a typical and a new device. Record load time, median and slow-case run time, peak memory, and the speed after ten minutes of use. Compare runs only with the same model, settings and input, in release builds.",
+ "words": "profiling latency speed test measure fps emulator not enough",
+ "image": "pictures/device-benchmark.svg",
+ "url": "https://developers.google.com/edge/litert/models/measurement",
+ "links": [
+  "device-farm",
+  "tail-latency",
+  "battery-heat"
+ ],
+ "pick": "Do this before promising any speed.",
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,66 @@
+{
+ "id": "start-trading-tool",
+ "topic": "start-here",
+ "name": "Test a trading idea",
+ "when": "either",
+ "say": "Track or test a trading idea",
+ "what": "Software that records prices or tries a rule on past or pretend trades. A good result on old data often fails on new data. It gives no investment advice.",
+ "tell": "This is not investment advice and must not present itself as such. Start with pretend money, include fees and slippage, and judge the rule on data it has not seen. Laws on automated trading differ by country.",
+ "words": "stocks crypto strategy bot shares prices charts",
+ "image": "pictures/start-trading-tool.svg",
+ "links": [
+  "start-money-app",
+  "start-dashboard",
+  "backtest"
+ ],
+ "pick": "Pick this to study a rule, not to be told what to buy.",
+ "next": [
+  {
+   "ask": "What do you want to do?",
+   "of": [
+    "watchlist",
+    "price-alert",
+    "portfolio-view",
+    "trade-journal",
+    "backtest",
+    "paper-trading"
+   ]
+  },
+  {
+   "ask": "Where do prices come from?",
+   "of": [
+    "market-data-feed",
+    "ohlcv",
+    "broker-api",
+    "ccxt",
+    "adjusted-price"
+   ]
+  },
+  {
+   "ask": "What will test the rule?",
+   "of": [
+    "vectorised-backtest",
+    "event-driven-backtest",
+    "freqtrade",
+    "nautilus-trader",
+    "backtrader-alt",
+    "walk-forward",
+    "out-of-sample"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could fool you?",
+   "of": [
+    "look-ahead-bias",
+    "overfitting-strategy",
+    "transaction-costs",
+    "slippage",
+    "partial-fill",
+    "max-drawdown"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

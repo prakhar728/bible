@@ -1,0 +1,41 @@
+{
+ "id": "javascript-seo",
+ "topic": "seo-deep",
+ "name": "JavaScript SEO",
+ "when": "now",
+ "say": "Google sees a blank page from my app",
+ "what": "If a page’s words only appear after scripts run, Google has to render it later, and many other bots never see them at all.",
+ "tell": "Send public pages with their text, title and links already in the HTML (server rendering or static build). Use real URLs with the History API, not # fragments, real <a href> links, correct status codes, and check the rendered page in URL Inspection.",
+ "words": "spa not indexed client side rendering blank to bots frontend seo rendering crawler",
+ "image": "pictures/javascript-seo.svg",
+ "try": {
+  "off": "pictures/javascript-seo-off.svg",
+  "on": "pictures/javascript-seo-on.svg",
+  "see": "Off, a bot that runs no scripts gets a blank page. On, the words are there."
+ },
+ "links": [
+  "server-side-rendering",
+  "single-page-app",
+  "url-inspection"
+ ],
+ "url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+ "pick": "Check this if your app builds pages in the browser.",
+ "next": [
+  {
+   "ask": "Where should the page be built?",
+   "of": [
+    "server-side-rendering",
+    "static-site-generation"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "soft-404",
+    "orphan-page"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

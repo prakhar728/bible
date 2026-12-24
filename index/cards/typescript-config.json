@@ -1,0 +1,40 @@
+{
+ "id": "typescript-config",
+ "topic": "javascript-tools",
+ "name": "tsconfig",
+ "when": "now",
+ "say": "Which settings should TypeScript use?",
+ "what": "The tsconfig.json file: what TypeScript checks, how imports are found and what it writes out. Since version 6 the defaults changed a lot, so old copied settings can now fail.",
+ "tell": "Start with \"strict\": true. Behind a bundler use \"module\": \"esnext\", \"moduleResolution\": \"bundler\" and \"noEmit\": true; for code Node runs directly use \"module\": \"nodenext\". Since TypeScript 6, global types such as Node’s must be listed: \"types\": [\"node\"]. TypeScript 7 is the newest, but some tools (typescript-eslint, vue-tsc, astro check) still need 6: check yours before installing 7.",
+ "words": "tsconfig.json compiler options moduleresolution paths target setup extends",
+ "url": "https://www.typescriptlang.org/docs/handbook/modules/guides/choosing-compiler-options.html",
+ "image": "pictures/typescript-config.svg",
+ "links": [
+  "strict-typescript",
+  "typescript",
+  "type-declarations"
+ ],
+ "ready": [
+  {
+   "name": "tsconfig bases",
+   "by": "TSConfig bases team",
+   "url": "https://github.com/tsconfig/bases",
+   "code": "https://github.com/tsconfig/bases",
+   "licence": "MIT",
+   "note": "Starting settings to extend, per runtime."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will your TypeScript run?",
+   "of": [
+    "vite",
+    "type-stripping",
+    "tsx-runner",
+    "esbuild"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "ip-leak",
+ "topic": "privacy-testing",
+ "name": "IP leak",
+ "when": "now",
+ "say": "My real address shows through the VPN",
+ "what": "Your real IP address reaching a site or peer although a VPN or proxy was meant to hide it. A common cause is IPv6 traffic going round a tunnel that only carries IPv4. It can point to your provider and rough place.",
+ "tell": "With the tunnel on, check the address a test page sees for both IPv4 and IPv6, and test the browser’s call feature too. Either send IPv6 through the tunnel or block it, block traffic when the tunnel drops, and retest after switching networks.",
+ "words": "real address showing not hidden bypass visible tunnel",
+ "image": "pictures/ip-leak.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc7359.html",
+ "links": [
+  "webrtc-leak",
+  "kill-switch-vpn",
+  "dns-leak-test"
+ ],
+ "colour": "#a793f5"
+}

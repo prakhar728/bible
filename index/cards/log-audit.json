@@ -1,0 +1,29 @@
+{
+ "id": "log-audit",
+ "topic": "privacy-testing",
+ "name": "Log audit",
+ "when": "now",
+ "say": "Are passwords ending up in our logs?",
+ "what": "Reading what your app, servers and outside tools actually write down, looking for personal data and secrets. Logs are copied widely and kept long. Searching finds what you search for, so also read samples by eye.",
+ "tell": "Run each feature, including failures and crashes, with planted test values. Then search app, server, proxy, device and error-report logs for them, and for emails and tokens. Fix at the source, then check how long old logs are kept and who can read them. Only test your own app or one you may test.",
+ "words": "pii in logs secrets crash reports review log files leak",
+ "image": "pictures/log-audit.svg",
+ "url": "https://mas.owasp.org/MASTG/tests/android/MASVS-STORAGE/MASTG-TEST-0203/",
+ "links": [
+  "log-scrubbing",
+  "canary-data",
+  "data-access-log"
+ ],
+ "pick": "Pick this to check your logs and crash reports.",
+ "next": [
+  {
+   "ask": "Found some. How do you stop it?",
+   "of": [
+    "log-scrubbing",
+    "data-minimisation",
+    "data-retention"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

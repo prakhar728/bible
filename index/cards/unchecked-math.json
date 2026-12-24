@@ -1,0 +1,29 @@
+{
+ "id": "unchecked-math",
+ "topic": "contract-patterns",
+ "name": "Unchecked maths",
+ "when": "later",
+ "say": "Skip the overflow check to save gas",
+ "what": "A Solidity block where sums wrap round silently instead of stopping the call. It saves a little gas, but only safe when you can prove the number can never go past its limit.",
+ "tell": "Keep checked arithmetic by default. Use unchecked { } only where code just above proves the bound, write that proof in a comment, and measure that it saves enough to matter. Never use it on user-chosen amounts or balances without that proof. Test the edges: zero, the maximum and one either side.",
+ "words": "unchecked overflow underflow wrap gas saving counter arithmetic off",
+ "image": "pictures/unchecked-math.svg",
+ "url": "https://docs.soliditylang.org/en/latest/control-structures.html#checked-or-unchecked-arithmetic",
+ "links": [
+  "checked-arithmetic",
+  "gas-optimisation",
+  "integer-overflow-contract"
+ ],
+ "next": [
+  {
+   "ask": "How do you check it?",
+   "of": [
+    "fuzz-testing-contracts",
+    "halmos",
+    "gas-report"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

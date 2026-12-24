@@ -1,0 +1,29 @@
+{
+ "id": "loguru",
+ "topic": "python-tools",
+ "name": "Loguru",
+ "when": "either",
+ "say": "Nice logs without all the setup",
+ "what": "A logging library that works as soon as you import it, with coloured output, file rotation and detailed error traces. Those traces can print variable values, which may include secrets.",
+ "tell": "Log with from loguru import logger. In the app’s entry point only, call logger.remove() and then logger.add(...) with a level, rotation and retention. Set diagnose=False in production, because it is on by default and can leak data. Libraries you publish should use the built-in logging module.",
+ "words": "logger log file rotation coloured logs traceback debug print",
+ "image": "pictures/loguru.svg",
+ "links": [
+  "logging-module",
+  "logging",
+  "structured-logging"
+ ],
+ "pick": "Pick this for your own apps and scripts.",
+ "url": "https://loguru.readthedocs.io/en/stable/overview.html",
+ "ready": [
+  {
+   "name": "Loguru",
+   "by": "Delgan",
+   "url": "https://loguru.readthedocs.io",
+   "code": "https://github.com/Delgan/loguru",
+   "licence": "MIT",
+   "note": "One logger, ready on import."
+  }
+ ],
+ "colour": "#74a9f7"
+}

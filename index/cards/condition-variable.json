@@ -1,0 +1,18 @@
+{
+ "id": "condition-variable",
+ "topic": "many-at-once",
+ "name": "Condition variable",
+ "when": "later",
+ "say": "Sleep until someone says it’s ready",
+ "what": "Lets a thread release a lock and sleep until another signals that something changed, instead of checking over and over. It can wake when nothing is ready, so check again.",
+ "tell": "Always wait inside a loop that rechecks the condition while holding the lock (or use the form that takes a condition; Python: wait_for). Change the state under the same lock, then notify one or all waiters.",
+ "words": "wait notify signal wake up monitor spurious wakeup notify_all",
+ "image": "pictures/condition-variable.svg",
+ "url": "https://en.cppreference.com/cpp/thread/condition_variable",
+ "links": [
+  "mutex",
+  "spinlock",
+  "channel"
+ ],
+ "colour": "#ee8db6"
+}

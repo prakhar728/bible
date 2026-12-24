@@ -1,0 +1,32 @@
+{
+ "id": "peeking-problem",
+ "topic": "product-analytics",
+ "name": "Peeking problem",
+ "when": "now",
+ "say": "I keep checking and stop when it’s winning",
+ "what": "With an ordinary significance test, looking again and again and stopping at the first “win” finds winners that are only luck. In one worked worst case the false alarm rate went from 5% to about 26%.",
+ "tell": "Don’t stop a fixed-size test early because it looks significant. Set the sample size or end date first, or use a method built for repeated looks (sequential testing) and follow its rules.",
+ "words": "stopping early false positive checking results daily optional stopping ab test",
+ "image": "pictures/peeking-problem.svg",
+ "try": {
+  "off": "pictures/peeking-problem-off.svg",
+  "on": "pictures/peeking-problem-on.svg",
+  "see": "The same noisy line. Off, you stop at a lucky spike. On, you wait it out."
+ },
+ "url": "https://www.evanmiller.org/how-not-to-run-an-ab-test.html",
+ "links": [
+  "p-hacking",
+  "statistical-significance",
+  "ab-test"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "sample-size-test",
+    "sequential-testing"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

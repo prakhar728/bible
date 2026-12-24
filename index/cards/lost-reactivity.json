@@ -1,0 +1,23 @@
+{
+ "id": "lost-reactivity",
+ "topic": "vue-svelte-more",
+ "name": "Lost reactivity",
+ "when": "later",
+ "say": "I changed it but the screen didn’t update",
+ "what": "Fine-grained frameworks watch values through the object or function holding them. Copy a number out, for example by destructuring, and you get a plain copy that nobody watches.",
+ "tell": "Read reactive values through their holder where they are used (state.count, count.value) instead of copying them into plain variables. Vue: use toRefs when you must destructure. Svelte: pass a getter function to keep a value live.",
+ "words": "destructure not updating stale value unwrapped screen not refreshing",
+ "image": "pictures/lost-reactivity.svg",
+ "links": [
+  "signals",
+  "derived-state",
+  "vue-composition"
+ ],
+ "url": "https://vuejs.org/guide/essentials/reactivity-fundamentals.html",
+ "try": {
+  "off": "pictures/lost-reactivity-off.svg",
+  "on": "pictures/lost-reactivity-on.svg",
+  "see": "The number goes up. Off, the screen still shows the old copy."
+ },
+ "colour": "#78cc8f"
+}

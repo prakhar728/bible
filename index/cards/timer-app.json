@@ -1,0 +1,58 @@
+{
+ "id": "timer-app",
+ "topic": "everyday-apps",
+ "name": "Timer app",
+ "when": "either",
+ "say": "Ring my phone when the time is up",
+ "what": "An app that counts down and alerts you. The catch: phones pause apps in the background, so a timer that only counts on screen can stay silent.",
+ "tell": "Store the end time, not a ticking count. Schedule a local notification for that time (Android: exact ringing needs the exact-alarm permission), and show the time left by subtracting now from it. Test with the screen locked and the app closed.",
+ "words": "stopwatch alarm kitchen egg timer intervals ring buzz",
+ "pick": "Pick this for minutes and seconds; use a countdown app for days.",
+ "links": [
+  "scheduled-notification",
+  "step-timer",
+  "countdown-app"
+ ],
+ "image": "pictures/timer-app.svg",
+ "try": {
+  "off": "pictures/timer-app-off.svg",
+  "on": "pictures/timer-app-on.svg",
+  "see": "The screen is locked when time runs out. On, the phone still alerts."
+ },
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "scheduled-notification",
+    "progress-ring",
+    "sound-effects",
+    "haptic-feedback"
+   ]
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "expo",
+    "flutter",
+    "swift-ui-ios",
+    "jetpack-compose"
+   ]
+  },
+  {
+   "ask": "Where is it saved?",
+   "of": [
+    "sqlite",
+    "local-first"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "android-notification-channel",
+    "dark-mode"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

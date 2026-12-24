@@ -1,0 +1,18 @@
+{
+ "id": "generate-static-params",
+ "topic": "nextjs-deep",
+ "name": "generateStaticParams",
+ "when": "later",
+ "say": "Build all my blog posts ahead of time",
+ "what": "A function that lists which values of a dynamic address to build in advance, so those pages are ready before anyone asks. A long list makes builds slow, and new items need another way in: on first visit or a rebuild.",
+ "tell": "Next.js: export generateStaticParams from the [slug] page and return one object per page to prebuild. Prebuild the popular ones and let the rest render on first visit where your setup allows. It replaces getStaticPaths. Static export needs the full list; with Cache Components, return at least one.",
+ "words": "prebuild pages ssg dynamic routes build time getstaticpaths prerender list",
+ "url": "https://nextjs.org/docs/app/api-reference/functions/generate-static-params",
+ "image": "pictures/generate-static-params.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "dynamic-route",
+  "static-site-generation",
+  "incremental-static"
+ ]
+}

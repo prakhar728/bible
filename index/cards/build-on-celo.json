@@ -1,0 +1,54 @@
+{
+ "id": "build-on-celo",
+ "topic": "evm-chains",
+ "name": "Build on Celo",
+ "when": "either",
+ "say": "Phone payments with no extra gas coin",
+ "what": "A layer 2 aimed at payments, where people can pay fees in stablecoins such as USDC instead of holding CELO. It works only if the wallet or your code sets the fee currency on the transaction.",
+ "tell": "Test on Celo Sepolia (chain 11142220; Alfajores is retired), deploy to Celo (42220). Explorer: celoscan.io. Test funds: faucet.celo.org. To pay fees in a stablecoin set feeCurrency (viem supports it); 6-decimal tokens need the listed adapter address. Check the wallet supports it: MetaMask drops the field and charges CELO.",
+ "words": "deploy sepolia fee abstraction gas minipay phone",
+ "image": "pictures/build-on-celo.svg",
+ "url": "https://docs.celo.org/build/fee-abstraction/overview",
+ "pick": "Pick this for stablecoin payments on phones.",
+ "links": [
+  "stablecoin-payment",
+  "paymaster",
+  "op-stack"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you build and test it?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "remix"
+   ]
+  },
+  {
+   "ask": "How will your app talk to it?",
+   "of": [
+    "viem",
+    "wagmi",
+    "ethers",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "How will people connect a wallet?",
+   "of": [
+    "eip-6963",
+    "walletconnect",
+    "embedded-wallet"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

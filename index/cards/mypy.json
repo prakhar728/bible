@@ -1,0 +1,33 @@
+{
+ "id": "mypy",
+ "topic": "python-tools",
+ "name": "mypy",
+ "when": "either",
+ "say": "Catch type mistakes before the code runs",
+ "what": "Reads your type hints and reports places where the wrong kind of value could go in, without running anything. By default it skips functions that have no hints, so silence can mean unchecked.",
+ "tell": "Run mypy in CI with its settings in pyproject.toml. New code: turn on --strict. Old code: start with one folder, then add --check-untyped-defs and widen. Prefer installing missing stub packages over ignoring imports everywhere.",
+ "words": "static typing hints annotations errors strict stubs check",
+ "image": "pictures/mypy.svg",
+ "try": {
+  "off": "pictures/mypy-off.svg",
+  "on": "pictures/mypy-on.svg",
+  "see": "Text heads for a number slot. Off, it crashes at run time. On, it is stopped early."
+ },
+ "links": [
+  "type-hints",
+  "type-checking"
+ ],
+ "pick": "Pick this for the long-established, widely used checker.",
+ "url": "https://mypy.readthedocs.io/en/stable/getting_started.html",
+ "ready": [
+  {
+   "name": "mypy",
+   "by": "mypy team",
+   "url": "https://mypy-lang.org",
+   "code": "https://github.com/python/mypy",
+   "licence": "MIT",
+   "note": "The original Python type checker."
+  }
+ ],
+ "colour": "#74a9f7"
+}

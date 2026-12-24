@@ -1,0 +1,28 @@
+{
+ "id": "vue-composable",
+ "topic": "vue-svelte-more",
+ "name": "Composable",
+ "when": "later",
+ "say": "Use the same logic on two screens",
+ "what": "In Vue, a function that holds changing data and the code that updates it, such as mouse position or a fetch, for any component to call. Each caller gets its own copy unless the state is declared outside it.",
+ "tell": "Move repeated stateful logic into a function named useSomething that returns refs, and clean up listeners and timers when the component goes away. Check VueUse before writing your own.",
+ "words": "reuse logic use functions vueuse mixin replacement share code",
+ "image": "pictures/vue-composable.svg",
+ "links": [
+  "vue-composition",
+  "pinia",
+  "component"
+ ],
+ "url": "https://vuejs.org/guide/reusability/composables.html",
+ "ready": [
+  {
+   "name": "VueUse",
+   "by": "Anthony Fu and contributors",
+   "url": "https://vueuse.org",
+   "code": "https://github.com/vueuse/vueuse",
+   "licence": "MIT",
+   "note": "A large set of ready composables for Vue."
+  }
+ ],
+ "colour": "#78cc8f"
+}

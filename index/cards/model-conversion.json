@@ -1,0 +1,30 @@
+{
+ "id": "model-conversion",
+ "topic": "on-device-ai",
+ "name": "Model conversion",
+ "when": "either",
+ "say": "My model works on my laptop, not on a phone",
+ "what": "Turning a trained model into the file a phone or browser engine can read, such as .tflite, .pte, ONNX or Apple’s formats. Some operations may not convert, and results can shift slightly.",
+ "tell": "Choose the runtime first, then use its own converter (LiteRT Torch, ExecuTorch export, Core ML Tools, Optimum ONNX). Fix the input shapes, convert at full precision first, compare outputs on real examples, and only then quantise.",
+ "words": "export onnx tflite pte converter mobile format",
+ "image": "pictures/model-conversion.svg",
+ "url": "https://developers.google.com/edge/litert/conversion/pytorch/overview",
+ "links": [
+  "onnx-runtime",
+  "quantised-model-size",
+  "conversion-check"
+ ],
+ "next": [
+  {
+   "ask": "Which engine will run it?",
+   "of": [
+    "tflite",
+    "coreml",
+    "core-ai",
+    "executorch",
+    "onnx-runtime"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

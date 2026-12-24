@@ -1,0 +1,23 @@
+{
+ "id": "sequencer-uptime-feed",
+ "topic": "evm-chains",
+ "name": "Sequencer uptime feed",
+ "when": "later",
+ "say": "Don't liquidate people right after an outage",
+ "what": "A Chainlink signal on several layer 2s that says whether the sequencer is up and since when. Your contract can refuse price-based actions while it is down, and for a while after, so people get time to react.",
+ "tell": "Before using a price feed on an L2, check the uptime feed: revert if the sequencer is down, and also until a grace period has passed since it came back (Chainlink's example: 3600 seconds). Check the feed exists on your chain.",
+ "words": "chainlink l2 grace period outage lending protect",
+ "image": "pictures/sequencer-uptime-feed.svg",
+ "url": "https://docs.chain.link/data-feeds/l2-sequencer-feeds",
+ "links": [
+  "sequencer-down",
+  "stale-price-feed",
+  "oracle-manipulation"
+ ],
+ "try": {
+  "off": "pictures/sequencer-uptime-feed-off.svg",
+  "on": "pictures/sequencer-uptime-feed-on.svg",
+  "see": "The chain comes back. Off, the sale fires at once. On, there is time to top up."
+ },
+ "colour": "#56c7c0"
+}

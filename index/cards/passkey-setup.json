@@ -1,0 +1,59 @@
+{
+ "id": "passkey-setup",
+ "topic": "login-deep",
+ "name": "Passkey setup",
+ "when": "now",
+ "say": "Offer them a passkey once they are in",
+ "what": "The moment a signed-in person creates a passkey. Offer it just after sign-in, sign-up or recovery, when they are already proven. Ask too early or too often and they dismiss it.",
+ "tell": "After a successful sign-in, offer “Create a passkey” in one sentence, with a way to skip. Keep the old sign-in working. Make it discoverable (resident key), pass existing ids as excludeCredentials, store a name and last use, let people delete it, and email them when one is added.",
+ "words": "register enrol create prompt webauthn registration fingerprint face add",
+ "image": "pictures/passkey-setup.svg",
+ "url": "https://web.dev/articles/passkey-registration",
+ "links": [
+  "passkey",
+  "conditional-ui",
+  "synced-passkey"
+ ],
+ "ready": [
+  {
+   "name": "SimpleWebAuthn",
+   "by": "Matthew Miller",
+   "url": "https://simplewebauthn.dev",
+   "code": "https://github.com/MasterKale/SimpleWebAuthn",
+   "licence": "MIT",
+   "note": "TypeScript, browser and server parts."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What will handle it for you?",
+   "of": [
+    "better-auth",
+    "clerk",
+    "supertokens",
+    "auth0",
+    "workos",
+    "keycloak"
+   ]
+  },
+  {
+   "ask": "What else do passkeys need?",
+   "of": [
+    "conditional-ui",
+    "passkey-signal",
+    "passkey-domain"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "If the device is lost?",
+   "of": [
+    "synced-passkey",
+    "recovery-codes",
+    "security-key",
+    "magic-link"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

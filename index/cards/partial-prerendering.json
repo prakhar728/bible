@@ -1,0 +1,21 @@
+{
+ "id": "partial-prerendering",
+ "topic": "nextjs-deep",
+ "name": "Partial prerendering",
+ "when": "later",
+ "say": "Show the page at once, fill in my bits",
+ "what": "The unchanging frame of a page is built ahead and sent immediately; personal or live parts stream into their gaps. It comes with Cache Components. It needs hosting that can stream, or visitors wait for the whole page.",
+ "tell": "Next.js: turn on cacheComponents, wrap each per-request part in <Suspense> with a fallback the same size, and keep the headline and main picture outside it. Remove the old experimental_ppr setting. It does not work with static export.",
+ "words": "ppr static shell dynamic holes mix static and live cart greeting",
+ "url": "https://nextjs.org/docs/app/getting-started/caching",
+ "image": "pictures/partial-prerendering.svg",
+ "colour": "#74a9f7",
+ "links": [
+  "streaming-ssr",
+  "use-cache",
+  "suspense"
+ ],
+ "aka": [
+  "PPR"
+ ]
+}

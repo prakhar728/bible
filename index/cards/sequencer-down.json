@@ -1,0 +1,28 @@
+{
+ "id": "sequencer-down",
+ "topic": "evm-chains",
+ "name": "Sequencer downtime",
+ "when": "now",
+ "say": "The L2 stopped. Is my money stuck?",
+ "what": "If a rollup's one operator goes offline, normal transactions stop going through. Funds stay recorded, and OP Stack and Arbitrum let you send through Ethereum instead, but that is slow, costs more and few people know how.",
+ "tell": "Tell users what your app does when the chain stalls: pause risky actions, show a banner from the chain's status page, and document the route through Ethereum. Don't promise it is instant: the wait can be many hours.",
+ "words": "l2 offline outage halted stuck stopped blocks liveness",
+ "image": "pictures/sequencer-down.svg",
+ "url": "https://docs.optimism.io/op-stack/protocol/outages",
+ "links": [
+  "rollup-sequencer",
+  "sequencer-uptime-feed",
+  "chain-risk-check"
+ ],
+ "next": [
+  {
+   "ask": "How will you cope with it?",
+   "of": [
+    "forced-inclusion",
+    "sequencer-uptime-feed",
+    "circuit-breaker-contract"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

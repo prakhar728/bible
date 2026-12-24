@@ -1,0 +1,66 @@
+{
+ "id": "omnichain-token",
+ "topic": "cross-chain",
+ "name": "Omnichain token",
+ "aka": [
+  "OFT",
+  "Omnichain Fungible Token"
+ ],
+ "when": "later",
+ "say": "One token that lives on many chains",
+ "what": "A token with one total supply spread over several chains: it is burned or locked where it leaves and created where it lands. Whoever controls the message checks can print it, so that setup matters most.",
+ "tell": "Ask first whether the chain’s own bridge is enough, as for a rollup and Ethereum. If not, pick one tool and list who may mint on each chain. Burn or lock before crediting, once per message, rate limit each route, avoid any single verifier and watch total supply.",
+ "words": "OFT multichain token native transfers single supply everywhere my own coin ERC20",
+ "image": "pictures/omnichain-token.svg",
+ "try": {
+  "off": "pictures/omnichain-token-off.svg",
+  "on": "pictures/omnichain-token-on.svg",
+  "see": "Off, each chain holds a different copy. On, the same coin turns up wherever you are."
+ },
+ "links": [
+  "burn-and-mint",
+  "lock-and-mint",
+  "erc-7802"
+ ],
+ "url": "https://docs.layerzero.network/v2/concepts/applications/oft-standard",
+ "pick": "Pick when your own token must live on two or more chains.",
+ "next": [
+  {
+   "ask": "Which tool moves it?",
+   "of": [
+    "layerzero",
+    "chainlink-cct",
+    "wormhole-ntt",
+    "hyperlane-warp-route",
+    "axelar",
+    "native-bridge"
+   ]
+  },
+  {
+   "ask": "What limits the damage?",
+   "of": [
+    "bridge-rate-limit",
+    "verifier-network"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "cross-chain-testing",
+    "testnet"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "bridge-hack",
+    "cross-chain-replay",
+    "stuck-bridge-transfer"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}
