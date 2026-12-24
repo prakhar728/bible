@@ -1,0 +1,37 @@
+{
+ "id": "mutual-tls",
+ "topic": "identity-access",
+ "name": "Mutual TLS",
+ "when": "later",
+ "say": "Both sides have to prove who they are",
+ "what": "Normal HTTPS proves the server to you. Mutual TLS also makes the caller show a certificate, so unknown machines can’t even start talking. Issuing, renewing and revoking all those certificates is the hard part.",
+ "tell": "Require client certificates between your services or for devices, issued by your own certificate authority, with short lifetimes and automatic renewal. Check which identity the certificate names, not just that it is valid, and alert before anything expires.",
+ "words": "mtls client certificate two way tls service to service x509 authentication both ends",
+ "image": "pictures/mutual-tls.svg",
+ "url": "https://datatracker.ietf.org/doc/html/rfc8705",
+ "aka": [
+  "mTLS"
+ ],
+ "links": [
+  "security-headers",
+  "spiffe",
+  "service-account"
+ ],
+ "pick": "Pick this when both ends are machines you control.",
+ "try": {
+  "off": "pictures/mutual-tls-off.svg",
+  "on": "pictures/mutual-tls-on.svg",
+  "see": "Off, only the server shows ID. On, both do, then the line opens."
+ },
+ "next": [
+  {
+   "ask": "Who hands out the certificates?",
+   "of": [
+    "spiffe",
+    "certificate-authority",
+    "certificate-automation"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

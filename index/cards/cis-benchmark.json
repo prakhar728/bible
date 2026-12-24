@@ -1,0 +1,39 @@
+{
+ "id": "cis-benchmark",
+ "topic": "infra-security",
+ "name": "Hardening benchmark",
+ "aka": [
+  "CIS Benchmark"
+ ],
+ "when": "later",
+ "say": "Is there a checklist for locking this down?",
+ "what": "A detailed list of secure settings for one product, such as Ubuntu or Kubernetes. The best known come from the Center for Internet Security (CIS). Passing is not proof of safety, and some items will break your app.",
+ "tell": "Pick the benchmark that matches your exact system and version. Run an automated check, fix the high-impact items first, record why you skip any, apply changes through your setup code and run the check again on a schedule.",
+ "words": "cis stig secure configuration audit compliance settings score lock down list",
+ "image": "pictures/cis-benchmark.svg",
+ "url": "https://www.cisecurity.org/cis-benchmarks",
+ "ready": [
+  {
+   "name": "Lynis",
+   "by": "CISOfy",
+   "url": "https://cisofy.com/lynis/",
+   "code": "https://github.com/CISOfy/lynis",
+   "licence": "GPL-3.0",
+   "note": "Audits Linux and macOS. Not CIS-exact. GPL."
+  },
+  {
+   "name": "kube-bench",
+   "by": "Aqua Security",
+   "url": "https://github.com/aquasecurity/kube-bench",
+   "code": "https://github.com/aquasecurity/kube-bench",
+   "licence": "Apache-2.0",
+   "note": "Checks Kubernetes against CIS."
+  }
+ ],
+ "links": [
+  "cloud-posture",
+  "asvs",
+  "server-hardening"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "rag-poisoning",
+ "topic": "ai-security",
+ "name": "Knowledge base poisoning",
+ "when": "later",
+ "say": "One bad document changes its answers",
+ "what": "Planting text in the documents your AI searches, written so it gets picked for certain questions and steers the answer or slips in orders. Research shows a few texts can be enough in a large collection.",
+ "tell": "Limit what an answer can trigger and control who can add to the knowledge base. Record each passage’s source, review outside content before indexing, show citations, treat retrieved text as untrusted, and be able to remove one source quickly.",
+ "words": "poisonedrag vector store documents corpus wiki injected retrieval",
+ "image": "pictures/rag-poisoning.svg",
+ "url": "https://arxiv.org/abs/2402.07867",
+ "links": [
+  "rag",
+  "data-poisoning"
+ ],
+ "pick": "If it answers from a shared pile of documents.",
+ "next": [
+  {
+   "ask": "How do you guard it?",
+   "of": [
+    "tool-permission",
+    "roles-and-permissions",
+    "untrusted-content-marking",
+    "input-guardrail"
+   ]
+  },
+  {
+   "ask": "How do you test for it?",
+   "of": [
+    "promptfoo-redteam",
+    "garak"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

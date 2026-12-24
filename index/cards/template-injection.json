@@ -1,0 +1,41 @@
+{
+ "id": "template-injection",
+ "topic": "web-attacks",
+ "name": "Template injection",
+ "when": "later",
+ "say": "Their name got run by my email template",
+ "what": "User text is pasted into a template's source instead of passed in as data. The template engine then treats it as instructions, which in some engines reaches the server itself.",
+ "tell": "Never build a template string from user input; pass values in as variables, and never let input pick the template file. If users must write their own templates, use a logic-less engine such as Mustache, or render in a locked-down sandbox with no secrets or network.",
+ "words": "ssti server side template email jinja handlebars curly braces render",
+ "image": "pictures/template-injection.svg",
+ "url": "https://portswigger.net/web-security/server-side-template-injection",
+ "pick": "Check this if you render emails or pages from templates.",
+ "links": [
+  "xss",
+  "message-placeholders"
+ ],
+ "aka": [
+  "Server-side template injection",
+  "SSTI"
+ ],
+ "next": [
+  {
+   "ask": "What else lowers the risk?",
+   "of": [
+    "sandboxing",
+    "least-privilege"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "burp-suite",
+    "zap",
+    "semgrep"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

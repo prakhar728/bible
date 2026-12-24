@@ -1,0 +1,33 @@
+{
+ "id": "prompt-logging",
+ "topic": "private-ai",
+ "name": "Prompt logging",
+ "when": "now",
+ "say": "Is someone saving everything people type?",
+ "what": "Prompts and replies are often written to app logs, tracing tools, gateways and the provider's safety logs. They help fix bugs, but become a pile of secrets that staff, attackers or courts may reach.",
+ "tell": "Log counts, timings and error codes by default, not text. If you must keep prompts, ask first, mask personal data, restrict who reads them, set an expiry that deletes them, and check every library, gateway and vendor for its own logging.",
+ "words": "llm logs tracing observability stores prompts history leak debug langfuse",
+ "image": "pictures/prompt-logging.svg",
+ "try": {
+  "off": "pictures/prompt-logging-off.svg",
+  "on": "pictures/prompt-logging-on.svg",
+  "see": "The same three questions. See what piles up in the log."
+ },
+ "url": "https://docs.litellm.ai/docs/proxy/logging",
+ "links": [
+  "zero-data-retention",
+  "log-scrubbing",
+  "data-retention"
+ ],
+ "pick": "You keep any record of requests. Decide early.",
+ "next": [
+  {
+   "ask": "What do you strip first?",
+   "of": [
+    "pii-redaction",
+    "log-scrubbing"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

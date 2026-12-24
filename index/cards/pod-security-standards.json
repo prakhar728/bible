@@ -1,0 +1,28 @@
+{
+ "id": "pod-security-standards",
+ "topic": "infra-security",
+ "name": "Pod Security Standards",
+ "when": "now",
+ "say": "Three ready-made safety levels for pods",
+ "what": "Kubernetes defines three levels for what a pod may do: Privileged, Baseline and Restricted. A built-in checker can warn about or reject pods per namespace. It is coarse: no custom rules.",
+ "tell": "Label each namespace with a Pod Security level. Start with warn and audit set to restricted and enforce set to baseline, fix the warnings, then enforce restricted where you can. Keep the privileged level for named system namespaces only.",
+ "words": "k8s baseline restricted privileged namespace levels pod security admission",
+ "image": "pictures/pod-security-standards.svg",
+ "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+ "links": [
+  "admission-control",
+  "seccomp"
+ ],
+ "pick": "Start here: built in, with nothing extra to install.",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "Need rules of your own too?",
+   "of": [
+    "kyverno",
+    "open-policy-agent"
+   ],
+   "maybe": true
+  }
+ ]
+}

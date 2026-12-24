@@ -1,0 +1,28 @@
+{
+ "id": "occlum",
+ "topic": "confidential-computing",
+ "name": "Occlum",
+ "when": "either",
+ "say": "Several processes inside one locked box",
+ "what": "Another library operating system for SGX, written in Rust, that lets many processes share one enclave. Its main code has not changed since mid-2025 and the last release was in March 2025, so check before building on it.",
+ "tell": "Try it when your app starts many processes. Follow its quickstart, build the image with its tools, keep secrets on its encrypted file system, and check that the latest release covers your SGX driver and Linux version.",
+ "words": "libos sgx multitasking rust multi process",
+ "image": "pictures/occlum.svg",
+ "url": "https://occlum.readthedocs.io/en/latest/quickstart.html",
+ "ready": [
+  {
+   "name": "Occlum",
+   "by": "Occlum project",
+   "url": "https://occlum.readthedocs.io/en/latest/quickstart.html",
+   "code": "https://github.com/occlum/occlum",
+   "licence": "BSD-3-Clause",
+   "note": "Many processes per enclave. Quiet lately."
+  }
+ ],
+ "links": [
+  "gramine",
+  "intel-sgx"
+ ],
+ "pick": "Many processes in one enclave. Quiet since mid-2025.",
+ "colour": "#56c7c0"
+}

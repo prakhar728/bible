@@ -1,0 +1,33 @@
+{
+ "id": "patch-management",
+ "topic": "security-testing",
+ "name": "Patch management",
+ "when": "now",
+ "say": "Keep everything updated, on purpose",
+ "what": "A routine for finding what needs updating, deciding what goes first, installing it and checking it worked. It only covers what is on your list, so forgotten machines stay open.",
+ "tell": "List what you run and who owns it. Plan routine updates on a schedule and a separate urgent path for holes under attack, set how fast each severity must be fixed, keep a way to roll back, and check the update really installed.",
+ "words": "updates upgrade schedule fix vulnerabilities servers sla",
+ "image": "pictures/patch-management.svg",
+ "links": [
+  "dependency-scanning",
+  "cve",
+  "dependency-pinning"
+ ],
+ "try": {
+  "off": "pictures/patch-management-off.svg",
+  "on": "pictures/patch-management-on.svg",
+  "see": "Holes keep appearing in a roof. On, they are patched on a routine."
+ },
+ "url": "https://csrc.nist.gov/pubs/sp/800/40/r4/final",
+ "next": [
+  {
+   "ask": "What do you fix first?",
+   "of": [
+    "epss",
+    "cvss"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

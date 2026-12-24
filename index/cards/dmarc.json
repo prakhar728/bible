@@ -1,0 +1,22 @@
+{
+ "id": "dmarc",
+ "topic": "threat-response",
+ "name": "DMARC",
+ "when": "now",
+ "say": "Stop people emailing as my company",
+ "what": "A DNS record that tells mail services what to do with mail claiming your domain that fails checks (SPF and DKIM), and sends you reports. It doesn’t stop lookalike domains.",
+ "tell": "Set up SPF and DKIM for every service that sends your mail, then publish DMARC with p=none and a report address. Read reports, fix real senders, then move to p=quarantine and p=reject.",
+ "words": "email spoofing spf dkim domain fake sender authentication record",
+ "image": "pictures/dmarc.svg",
+ "try": {
+  "off": "pictures/dmarc-off.svg",
+  "on": "pictures/dmarc-on.svg",
+  "see": "A fake message uses your name. On, it is turned away at the door."
+ },
+ "url": "https://dmarc.org/overview/",
+ "links": [
+  "phishing",
+  "business-email-compromise"
+ ],
+ "colour": "#f98b74"
+}

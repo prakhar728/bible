@@ -1,0 +1,29 @@
+{
+ "id": "openfga",
+ "topic": "identity-access",
+ "name": "OpenFGA",
+ "when": "either",
+ "say": "Ask one service: may this person edit this?",
+ "what": "An open-source permission engine inspired by Google’s Zanzibar. You describe the kinds of things and their relations, store who is linked to what, and ask yes-or-no questions. It is another service to run and keep in step.",
+ "tell": "Write the OpenFGA authorisation model in its own file, test it with fga model test in CI, store relationship tuples when your data changes, and call Check from your server before each action. Refuse if the service can’t be reached.",
+ "words": "fine grained authorization zanzibar permissions server rebac tuples check api cncf",
+ "image": "pictures/openfga.svg",
+ "url": "https://openfga.dev/docs/fga",
+ "links": [
+  "rebac",
+  "spicedb",
+  "policy-as-code"
+ ],
+ "pick": "Pick this for relationship rules with SDKs in common languages.",
+ "ready": [
+  {
+   "name": "OpenFGA",
+   "by": "OpenFGA (CNCF)",
+   "url": "https://openfga.dev",
+   "code": "https://github.com/openfga/openfga",
+   "licence": "Apache-2.0",
+   "note": "Go server; SDKs for JS, Go, Python, Java."
+  }
+ ],
+ "colour": "#a793f5"
+}

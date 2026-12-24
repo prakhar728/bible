@@ -1,0 +1,37 @@
+{
+ "id": "broken-access-control",
+ "topic": "web-attacks",
+ "name": "Broken access control",
+ "when": "now",
+ "say": "The button is hidden, but the link works",
+ "what": "The app doesn't properly check what each person may do. Hiding a button or menu stops nobody who types the address or calls the API directly. It tops OWASP's 2025 list.",
+ "tell": "Check permission on the server for every request, in one shared place, and deny by default. Never rely on hidden buttons, hard-to-guess addresses or checks in the browser. Write tests that call each route as the wrong user and expect a refusal.",
+ "words": "authorization missing check admin page forced browsing permissions bypass api route",
+ "image": "pictures/broken-access-control.svg",
+ "url": "https://portswigger.net/web-security/access-control",
+ "pick": "Check this first if different people may see different things.",
+ "links": [
+  "idor",
+  "privilege-escalation"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "roles-and-permissions",
+    "row-level-security",
+    "least-privilege"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "security-regression-test",
+    "burp-suite",
+    "penetration-test"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

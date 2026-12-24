@@ -1,0 +1,32 @@
+{
+ "id": "mfa-fatigue",
+ "topic": "identity-access",
+ "name": "MFA fatigue",
+ "when": "now",
+ "say": "My phone keeps asking me to approve a login",
+ "what": "Someone who has your password sends approval requests again and again until you tap yes to make it stop. It works on simple approve buttons. Unasked-for prompts mean the password needs changing.",
+ "tell": "Don’t use bare approve buttons: move to passkeys or security keys, or at least make people type a number shown on the sign-in screen. Limit how often prompts can be sent, give a “this wasn’t me” button, and alert on repeated refusals.",
+ "words": "push bombing prompt spam approve button notification attack duo authenticator mfa bombing",
+ "image": "pictures/mfa-fatigue.svg",
+ "url": "https://attack.mitre.org/techniques/T1621/",
+ "aka": [
+  "Push bombing",
+  "Prompt bombing"
+ ],
+ "links": [
+  "two-factor",
+  "phishing",
+  "brute-force-lockout"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "phishing-resistant-mfa",
+    "totp",
+    "risk-based-auth"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

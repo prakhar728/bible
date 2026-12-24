@@ -1,0 +1,37 @@
+{
+ "id": "signal-protocol",
+ "topic": "private-messaging",
+ "name": "Signal Protocol",
+ "when": "either",
+ "say": "Lock chats so only the two of us can read",
+ "what": "A published design for end-to-end encrypted chat: it agrees keys while the other person is offline, then keeps changing them. It hides the words, not who messages whom or when, and not what is on a stolen phone or in a screenshot.",
+ "tell": "Use a maintained implementation, not your own. Start chats with PQXDH and add Signal's post-quantum ratchet (Triple Ratchet) where your library has it. Let users check keys, and show when one changes. Your server still sees metadata. libsignal is unsupported outside Signal; MLS also works for two, but its standard suites aren't post-quantum.",
+ "words": "e2ee encrypted chat whatsapp style secure messaging pqxdh triple ratchet",
+ "image": "pictures/signal-protocol.svg",
+ "url": "https://signal.org/docs/",
+ "links": [
+  "double-ratchet",
+  "libsignal",
+  "post-quantum"
+ ],
+ "seen": "Signal is built on it.",
+ "pick": "Pick this if hiding the words, one to one, is the main goal.",
+ "next": [
+  {
+   "ask": "How do people check keys?",
+   "of": [
+    "safety-number",
+    "key-transparency"
+   ]
+  },
+  {
+   "ask": "Groups too?",
+   "of": [
+    "group-encryption",
+    "mls"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

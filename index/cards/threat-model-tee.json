@@ -1,0 +1,29 @@
+{
+ "id": "threat-model-tee",
+ "topic": "confidential-computing",
+ "name": "Who you still trust",
+ "when": "now",
+ "say": "If it's all locked, who do I still trust?",
+ "what": "Even with a TEE you trust the chip maker, its firmware, the verifier, whoever writes the key rules and your own code. The host can still switch the machine off, delay it or feed it lies.",
+ "tell": "Before building, list each party and what they can do: read, change, replay, stop. Mark which ones the TEE really blocks, including whether physical access is in scope. Say the same plainly in your privacy claims.",
+ "words": "trust assumptions tcb attacker model limits does not protect vendor",
+ "image": "pictures/threat-model-tee.svg",
+ "url": "https://docs.kernel.org/security/snp-tdx-threat-model.html",
+ "links": [
+  "tee",
+  "threat-model",
+  "privacy-washing"
+ ],
+ "next": [
+  {
+   "ask": "Which worry comes first?",
+   "of": [
+    "side-channel-attack",
+    "physical-attack-tee",
+    "rollback-attack-enclave",
+    "debug-mode-enclave"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

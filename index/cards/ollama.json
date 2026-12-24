@@ -1,0 +1,28 @@
+{
+ "id": "ollama",
+ "topic": "private-ai",
+ "name": "Ollama",
+ "when": "either",
+ "say": "The easy button for AI on my own computer",
+ "what": "A tool that downloads open models and serves them on your machine through a simple command and an API. It also offers cloud models that send prompts to Ollama's servers, so check which one you picked.",
+ "tell": "Install Ollama and pull a model that fits your memory. For local only, set \"disable_ollama_cloud\": true in ~/.ollama/server.json. Leave it on 127.0.0.1:11434, and don't open it to a network without your own login in front. Keep it updated and check the context length.",
+ "words": "run llama on my mac local model runner easy install offline chat",
+ "image": "pictures/ollama.svg",
+ "url": "https://docs.ollama.com/faq",
+ "ready": [
+  {
+   "name": "Ollama",
+   "by": "Ollama",
+   "url": "https://ollama.com",
+   "code": "https://github.com/ollama/ollama",
+   "licence": "MIT",
+   "note": "Easiest start. Turn its cloud off."
+  }
+ ],
+ "links": [
+  "llama-cpp",
+  "local-models"
+ ],
+ "pick": "Easiest way to try local models. A safe default.",
+ "colour": "#a793f5"
+}

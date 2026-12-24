@@ -1,0 +1,29 @@
+{
+ "id": "openssl",
+ "topic": "cryptography",
+ "name": "OpenSSL",
+ "when": "either",
+ "say": "The big toolkit already on my server",
+ "what": "The long-running library and command-line tool behind much of TLS. It does nearly everything, which makes its interface large and easy to get wrong. Security fixes arrive often.",
+ "tell": "Prefer your language's higher-level wrapper over raw C calls. Use 3.5 or later for post-quantum methods. Keep it patched from your operating system or base image, rebuild anything that bundles its own copy, and don't copy old command-line recipes without checking the mode they use.",
+ "words": "tls library command line ssl toolkit certificates csr",
+ "image": "pictures/openssl.svg",
+ "url": "https://github.com/openssl/openssl",
+ "pick": "Pick this for TLS or when a system already uses it.",
+ "ready": [
+  {
+   "name": "OpenSSL",
+   "by": "OpenSSL Project",
+   "url": "https://www.openssl.org",
+   "code": "https://github.com/openssl/openssl",
+   "licence": "Apache-2.0",
+   "note": "C library and command line tool."
+  }
+ ],
+ "links": [
+  "libsodium",
+  "certificate-authority",
+  "supply-chain-attack"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "private-messenger",
+ "topic": "private-messaging",
+ "name": "Private messenger",
+ "when": "either",
+ "say": "I want to build a private chat app",
+ "what": "A chat app designed around what it must hide: the words, who talks to whom, or that you use it at all. Each needs different tools. None makes you anonymous, or stops screenshots, copies others back up, or a thief with your unlocked phone.",
+ "tell": "First list who might be watching (your server, the network, a thief with the phone) and what each must not learn: the words, who talks to whom, use of the app. Use a reviewed protocol and library, never your own encryption. For secrets that must last years, pick post-quantum key exchange where its docs confirm it. Get an independent review before calling it private.",
+ "words": "secure chat app messenger encrypted messaging like signal confidential anti surveillance nobody can spy",
+ "image": "pictures/private-messenger.svg",
+ "url": "https://ssd.eff.org/module/why-metadata-matters",
+ "links": [
+  "end-to-end-encryption",
+  "threat-model",
+  "harvest-now-decrypt-later"
+ ],
+ "next": [
+  {
+   "ask": "What must stay hidden?",
+   "of": [
+    "signal-protocol",
+    "metadata-messaging",
+    "pluggable-transport"
+   ]
+  },
+  {
+   "ask": "Build on an existing network?",
+   "of": [
+    "simplex-chat",
+    "matrix-protocol",
+    "waku",
+    "nostr"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What else must you protect?",
+   "of": [
+    "push-notification-privacy",
+    "encrypted-backup",
+    "disappearing-messages",
+    "multi-device-encryption",
+    "private-contact-discovery",
+    "ip-address-hiding"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which parts go inside?",
+   "of": [
+    "x3dh",
+    "double-ratchet",
+    "forward-secrecy",
+    "mls",
+    "peer-to-peer-messaging"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

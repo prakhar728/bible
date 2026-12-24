@@ -1,0 +1,26 @@
+{
+ "id": "sealed-storage",
+ "topic": "confidential-computing",
+ "name": "Sealed storage",
+ "aka": [
+  "Data sealing"
+ ],
+ "when": "later",
+ "say": "Save a secret only this program can reopen",
+ "what": "The TEE encrypts data with a key tied to the hardware and the code, then stores it on an ordinary disk. Move it to another machine or change the code and it may not open. It can't tell old from new.",
+ "tell": "Choose what the key follows: the exact build, which locks data to one version, or the signer, which survives updates. Plan how data moves to new hardware, keep a recovery path, and add a freshness check against old copies.",
+ "words": "sealing seal data mrenclave mrsigner encrypted files persist disk",
+ "image": "pictures/sealed-storage.svg",
+ "try": {
+  "off": "pictures/sealed-storage-off.svg",
+  "on": "pictures/sealed-storage-on.svg",
+  "see": "The disk is copied to another machine. Off, the file opens. On, it stays shut."
+ },
+ "url": "https://gramine.readthedocs.io/en/stable/devel/encfiles.html",
+ "links": [
+  "rollback-attack-enclave",
+  "enclave-key-management",
+  "encryption-at-rest"
+ ],
+ "colour": "#56c7c0"
+}

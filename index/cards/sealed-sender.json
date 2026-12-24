@@ -1,0 +1,24 @@
+{
+ "id": "sealed-sender",
+ "topic": "private-messaging",
+ "name": "Sealed sender",
+ "when": "later",
+ "say": "Don't let the server see who sent it",
+ "what": "The sender's name goes inside the encrypted envelope, so the server sees only where to deliver. The recipient opens it and learns who wrote. Network addresses and timing can still give the sender away.",
+ "tell": "Put the sender's identity and certificate inside the encrypted payload and address only the recipient outside it. Replace login-based abuse checks with a delivery token that recipients hand to contacts, and don't log sender IP addresses. Tell users timing and IP can still link them.",
+ "words": "hide sender anonymous delivery envelope from address",
+ "image": "pictures/sealed-sender.svg",
+ "url": "https://signal.org/blog/sealed-sender/",
+ "links": [
+  "metadata-messaging",
+  "signal-protocol",
+  "ip-address-hiding"
+ ],
+ "try": {
+  "off": "pictures/sealed-sender-off.svg",
+  "on": "pictures/sealed-sender-on.svg",
+  "see": "The server reads the envelope. Off, it sees both names. On, only who it's for."
+ },
+ "pick": "Pick this to keep your own server from logging who writes.",
+ "colour": "#78cc8f"
+}

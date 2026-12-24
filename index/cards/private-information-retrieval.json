@@ -1,0 +1,36 @@
+{
+ "id": "private-information-retrieval",
+ "topic": "privacy-tech",
+ "name": "PIR",
+ "when": "later",
+ "say": "Look something up without them knowing what",
+ "what": "You fetch a record from a database without the server learning which one. The server has to work over the whole database, or you use two servers that don't collude, so it costs much more than a normal lookup.",
+ "tell": "Use it when the question itself is sensitive. Simplest version for small data: download everything and search on the device. Otherwise take a maintained PIR library, state its trust assumption, and measure server cost per query.",
+ "words": "private lookup hidden query blind database fetch search without revealing which record",
+ "image": "pictures/private-information-retrieval.svg",
+ "links": [
+  "oblivious-transfer",
+  "oblivious-ram",
+  "searchable-encryption"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Private_information_retrieval",
+ "aka": [
+  "Private information retrieval"
+ ],
+ "try": {
+  "off": "pictures/private-information-retrieval-off.svg",
+  "on": "pictures/private-information-retrieval-on.svg",
+  "see": "Watch what the librarian learns about the book you wanted."
+ },
+ "pick": "Pick this to hide what you look up, even from the database owner.",
+ "next": [
+  {
+   "ask": "Or hide which file you open?",
+   "of": [
+    "oblivious-ram"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

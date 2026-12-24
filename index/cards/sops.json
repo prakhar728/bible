@@ -1,0 +1,46 @@
+{
+ "id": "sops",
+ "topic": "infra-security",
+ "name": "SOPS",
+ "when": "either",
+ "say": "Keep the passwords in Git, but scrambled",
+ "what": "Encrypts the values inside YAML, JSON or .env files and leaves the names readable, so the file can live in Git and diffs still make sense. Whoever holds the unlocking key can read it all.",
+ "tell": "Encrypt secret files with SOPS before committing them. Add a .sops.yaml that lists who can decrypt which paths, keep private keys out of the repository, and when someone leaves, remove their key, rotate the data key and change the secrets themselves. With age, use post-quantum keys (age1pq…, the current age-keygen default), not older ones, for secrets that must stay private for years.",
+ "words": "encrypted env files secrets in repo gitops mozilla file encryption values",
+ "image": "pictures/sops.svg",
+ "url": "https://getsops.io/docs/",
+ "ready": [
+  {
+   "name": "SOPS",
+   "by": "getsops maintainers (CNCF)",
+   "url": "https://getsops.io",
+   "code": "https://github.com/getsops/sops",
+   "licence": "MPL-2.0",
+   "note": "CLI. Works with age, cloud KMS, OpenBao."
+  }
+ ],
+ "links": [
+  "age-encryption",
+  "key-rotation"
+ ],
+ "pick": "Pick this to keep secrets in Git with no server to run.",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "What will unlock the files?",
+   "of": [
+    "age-encryption",
+    "kms",
+    "vault-openbao"
+   ]
+  },
+  {
+   "ask": "How will you catch a leaked key?",
+   "of": [
+    "secret-scanning",
+    "gitleaks"
+   ],
+   "maybe": true
+  }
+ ]
+}

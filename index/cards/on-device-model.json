@@ -1,0 +1,44 @@
+{
+ "id": "on-device-model",
+ "topic": "private-ai",
+ "name": "On-device model",
+ "when": "either",
+ "say": "Run the AI right on my phone, nothing sent",
+ "what": "A small model that runs inside the user's own phone or computer, so prompts need not leave it. The catches: a big download, battery and memory use, and weaker answers than large cloud models. A lost or infected device still exposes everything.",
+ "tell": "Run a small model on the user's device and test it on the oldest hardware you support. Show the download size first. Turn off any silent cloud fallback, or ask before using it, and keep prompts out of analytics and crash reports. Tell users to try it in airplane mode.",
+ "words": "offline ai phone local llm edge ai on device no internet mobile laptop private assistant",
+ "image": "pictures/on-device-model.svg",
+ "try": {
+  "off": "pictures/on-device-model-off.svg",
+  "on": "pictures/on-device-model-on.svg",
+  "see": "Where the message goes: to a far server, or no further than the phone."
+ },
+ "url": "https://developers.google.com/edge/litert-lm/overview",
+ "ready": [
+  {
+   "name": "LiteRT-LM",
+   "by": "Google AI Edge",
+   "url": "https://developers.google.com/edge/litert-lm/overview",
+   "code": "https://github.com/google-ai-edge/LiteRT-LM",
+   "licence": "Apache-2.0",
+   "note": "Android, iOS, web and desktop."
+  }
+ ],
+ "links": [
+  "local-models"
+ ],
+ "pick": "Nobody but you should see it, and a small model is enough.",
+ "next": [
+  {
+   "ask": "What runs it?",
+   "of": [
+    "litert-lm",
+    "apple-foundation-models",
+    "ollama",
+    "llama-cpp",
+    "browser-inference"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

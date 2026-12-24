@@ -1,0 +1,36 @@
+{
+ "id": "intel-tdx",
+ "topic": "confidential-computing",
+ "name": "Intel TDX",
+ "when": "either",
+ "say": "Lock a whole virtual machine on Intel chips",
+ "what": "Trust Domain Extensions: Intel server chips run virtual machines whose memory and registers the host cannot read. A signed quote shows what booted. Intel says tapping the memory wires is outside its protection, and researchers have forged quotes that way.",
+ "tell": "Ask for a TDX machine type and a guest image that supports it. Verify the TD quote, including its measurements, debug flag and TCB status, before releasing secrets. Harden the guest too: data coming from the host is untrusted input.",
+ "words": "tdx trust domain td intel virtual machine xeon",
+ "image": "pictures/intel-tdx.svg",
+ "url": "https://docs.kernel.org/arch/x86/tdx.html",
+ "links": [
+  "confidential-vm",
+  "attestation-quote",
+  "physical-attack-tee"
+ ],
+ "pick": "Confidential VMs on Intel Xeon servers.",
+ "next": [
+  {
+   "ask": "Where will you rent it?",
+   "of": [
+    "azure-confidential",
+    "google-confidential-vm"
+   ]
+  },
+  {
+   "ask": "Which toolkit on top?",
+   "of": [
+    "confidential-containers",
+    "dstack",
+    "edgeless-contrast"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

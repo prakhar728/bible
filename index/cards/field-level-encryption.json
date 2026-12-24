@@ -1,0 +1,43 @@
+{
+ "id": "field-level-encryption",
+ "topic": "infra-security",
+ "name": "Field-level encryption",
+ "when": "later",
+ "say": "Scramble just the ID numbers column",
+ "what": "Your app encrypts chosen values before storing them, so a leaked database or a curious admin sees gibberish. You can no longer sort or search those values in the usual way.",
+ "tell": "Encrypt only the most sensitive fields in the application, with an authenticated cipher from a maintained library. Keep keys outside the database, bind each value to its row and column, store a key version for rotation, and decide up front which fields must be searchable.",
+ "words": "column encryption sensitive data ssn medical application layer database admin cannot read",
+ "image": "pictures/field-level-encryption.svg",
+ "try": {
+  "off": "pictures/field-level-encryption-off.svg",
+  "on": "pictures/field-level-encryption-on.svg",
+  "see": "An insider looks at the table. On, one column is unreadable."
+ },
+ "url": "https://www.mongodb.com/docs/manual/core/csfle/",
+ "ready": [
+  {
+   "name": "CipherSweet",
+   "by": "Paragon Initiative",
+   "url": "https://ciphersweet.paragonie.com/",
+   "code": "https://github.com/paragonie/ciphersweet",
+   "licence": "ISC",
+   "note": "PHP. Encrypted fields you can still search."
+  }
+ ],
+ "links": [
+  "searchable-encryption",
+  "envelope-encryption",
+  "encryption-at-rest"
+ ],
+ "pick": "Pick this for a few very sensitive values, like ID numbers.",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "Where will the key come from?",
+   "of": [
+    "kms",
+    "vault-openbao"
+   ]
+  }
+ ]
+}

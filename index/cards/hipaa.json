@@ -1,0 +1,33 @@
+{
+ "id": "hipaa",
+ "topic": "privacy-law",
+ "name": "HIPAA",
+ "when": "either",
+ "say": "Is it OK to store patient records?",
+ "what": "A US health privacy law. It covers health plans, most care providers and the firms handling patient data for them, not every health app. If you work for one, you sign a business associate agreement and must protect the data.",
+ "tell": "First check whether you are a HIPAA covered entity or business associate. If so, sign business associate agreements, limit access by role, log access, protect data in transit and at rest, and use only vendors that will sign one too. A stricter Security Rule was proposed in January 2025 and was not final at the end of 2026, so check its status. Rules differ by country and change: have a privacy professional check yours.",
+ "words": "health data medical records us healthcare phi protected health information baa doctor clinic app",
+ "image": "pictures/hipaa.svg",
+ "aka": [
+  "Health Insurance Portability and Accountability Act"
+ ],
+ "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec160-103.pdf",
+ "links": [
+  "special-category-data",
+  "data-processing-agreement",
+  "audit-log"
+ ],
+ "pick": "Pick this if you handle patient data for US healthcare.",
+ "next": [
+  {
+   "ask": "What must you build?",
+   "of": [
+    "roles-and-permissions",
+    "audit-log",
+    "encryption-at-rest",
+    "data-breach-notice"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

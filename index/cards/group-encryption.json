@@ -1,0 +1,27 @@
+{
+ "id": "group-encryption",
+ "topic": "private-messaging",
+ "name": "Group chat encryption",
+ "when": "either",
+ "say": "Keep our group chat private from the server",
+ "what": "Encrypting for many people at once, with new keys when someone joins or leaves, so newcomers can't read the past and leavers can't read on. Members can still copy what they see, and the server may still know who is in the group.",
+ "tell": "Don't send one shared key that never changes. Rekey on every join and every removal, including removed devices. Show the member list and announce changes, so a server or admin can't add a silent listener. Decide whether new members see history, and say so. For secrets that must last years, check whether your library's group keys are post-quantum.",
+ "words": "group e2ee sender keys room encryption many people members added removed rekey",
+ "image": "pictures/group-encryption.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc9750.html",
+ "links": [
+  "chat-room",
+  "mls",
+  "metadata-messaging"
+ ],
+ "next": [
+  {
+   "ask": "Which way to encrypt a group?",
+   "of": [
+    "mls",
+    "signal-protocol"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

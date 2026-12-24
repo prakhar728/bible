@@ -1,0 +1,40 @@
+{
+ "id": "containment",
+ "topic": "threat-response",
+ "name": "Containment",
+ "when": "now",
+ "say": "Stop it spreading, right now",
+ "what": "The first job in an incident: cut the attacker off and isolate what is affected, before fixing everything. Don’t wipe or delete machines, or the evidence of what happened goes with them.",
+ "tell": "Unplug or isolate affected machines from the network first. Don't wipe or reinstall them, and power off only if you can't disconnect them, because memory is lost. From a clean device, disable stolen accounts, keys and sessions. Talk by phone if mail or chat may be watched. Note each step and its time.",
+ "words": "isolate quarantine stop the bleeding limit damage blast cut off breach first step",
+ "image": "pictures/containment.svg",
+ "try": {
+  "off": "pictures/containment-off.svg",
+  "on": "pictures/containment-on.svg",
+  "see": "Water gets in. On, shut doors keep it in one room."
+ },
+ "url": "https://response.pagerduty.com/during/security_incident_response/",
+ "links": [
+  "incident-response-plan",
+  "network-segmentation"
+ ],
+ "next": [
+  {
+   "ask": "How do you cut them off?",
+   "of": [
+    "session-revocation",
+    "key-rotation",
+    "endpoint-detection",
+    "kill-switch"
+   ]
+  },
+  {
+   "ask": "How do you keep the evidence?",
+   "of": [
+    "forensics",
+    "chain-of-custody"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

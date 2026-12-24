@@ -1,0 +1,30 @@
+{
+ "id": "secure-multiparty-auction",
+ "topic": "privacy-tech",
+ "name": "Sealed-bid auction",
+ "when": "later",
+ "say": "Nobody sees bids, only who won",
+ "what": "Bids stay hidden while the winner and price are worked out, using secret computing among several parties, so no single auctioneer reads them. The result still tells something about the bids.",
+ "tell": "Decide the price rule first. Simplest: each bidder publishes a hash of bid plus random salt, then all reveal after closing, with a penalty for not revealing. If losing bids must stay secret, use multi-party computation. Any proofs added: not on BN254.",
+ "words": "blind auction hidden bids tender clearing price reveal later sugar beet",
+ "image": "pictures/secure-multiparty-auction.svg",
+ "links": [
+  "multi-party-computation",
+  "mpc-threat-model",
+  "bn254"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Danish_Sugar_Beet_Auction",
+ "seen": "Danish sugar beet farmers traded this way in 2008.",
+ "next": [
+  {
+   "ask": "How will bids stay hidden?",
+   "of": [
+    "multi-party-computation",
+    "commitment-scheme",
+    "fhevm",
+    "threshold-encryption"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

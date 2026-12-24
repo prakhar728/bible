@@ -1,0 +1,45 @@
+{
+ "id": "nvidia-confidential-computing",
+ "topic": "confidential-computing",
+ "name": "NVIDIA confidential GPUs",
+ "when": "either",
+ "say": "Keep my data hidden on the graphics card too",
+ "what": "Hopper and Blackwell GPUs can join a confidential VM, encrypting data on the way from the processor and proving their own firmware. It needs a matching CPU TEE and a supported combination of parts.",
+ "tell": "Pick a combination from NVIDIA's supported list and attest both CPU and GPU before loading models or data. Someone with physical access has been shown to pass off another machine's GPU proof. On Hopper, traffic between several GPUs is not encrypted.",
+ "words": "gpu hopper blackwell h100 confidential ai nvtrust graphics",
+ "image": "pictures/nvidia-confidential-computing.svg",
+ "url": "https://docs.nvidia.com/confidential-computing/overview",
+ "ready": [
+  {
+   "name": "nvtrust",
+   "by": "NVIDIA",
+   "url": "https://docs.nvidia.com/confidential-computing/",
+   "code": "https://github.com/NVIDIA/nvtrust",
+   "licence": "Apache-2.0",
+   "note": "Tools. Its Python verifier is deprecated."
+  }
+ ],
+ "links": [
+  "confidential-gpu",
+  "tee-inference",
+  "model-weights-protection"
+ ],
+ "pick": "Your model or data must go through a GPU.",
+ "next": [
+  {
+   "ask": "Which CPU side?",
+   "of": [
+    "intel-tdx",
+    "amd-sev-snp"
+   ]
+  },
+  {
+   "ask": "Where will you rent it?",
+   "of": [
+    "azure-confidential",
+    "google-confidential-vm"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

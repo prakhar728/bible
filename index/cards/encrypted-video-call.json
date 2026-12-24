@@ -1,0 +1,49 @@
+{
+ "id": "encrypted-video-call",
+ "topic": "private-messaging",
+ "name": "Encrypted video call",
+ "when": "later",
+ "say": "Video calls the server can't watch",
+ "what": "Ordinary calls are encrypted on the way, but a group call's media server can often open them. End-to-end encrypting each frame (as in SFrame) stops that. The server still sees who joined, when and how much.",
+ "tell": "For group calls, encrypt media frames on each device before they reach the media server, with keys the server never gets, and change keys when people join or leave. Show that encryption is really on. Expect to lose server-side recording and captions.",
+ "words": "e2ee group call sframe sfu meeting private conference insertable streams",
+ "image": "pictures/encrypted-video-call.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc9605.html",
+ "links": [
+  "webrtc",
+  "group-encryption",
+  "stun-and-turn"
+ ],
+ "try": {
+  "off": "pictures/encrypted-video-call-off.svg",
+  "on": "pictures/encrypted-video-call-on.svg",
+  "see": "At the server in the middle. Off, it can see your face. On, only noise."
+ },
+ "ready": [
+  {
+   "name": "Jitsi Meet",
+   "by": "Jitsi",
+   "url": "https://meet.jit.si",
+   "code": "https://github.com/jitsi/jitsi-meet",
+   "licence": "Apache-2.0",
+   "note": "E2EE is a setting; supported browsers only."
+  },
+  {
+   "name": "LiveKit",
+   "by": "LiveKit",
+   "url": "https://docs.livekit.io/home/client/tracks/encryption/",
+   "code": "https://github.com/livekit/livekit",
+   "licence": "Apache-2.0",
+   "note": "Server and SDKs with E2EE; you give keys."
+  },
+  {
+   "name": "Element Call",
+   "by": "Element",
+   "url": "https://github.com/element-hq/element-call",
+   "code": "https://github.com/element-hq/element-call",
+   "licence": "AGPL-3.0",
+   "note": "Group calls for Matrix. AGPL."
+  }
+ ],
+ "colour": "#78cc8f"
+}

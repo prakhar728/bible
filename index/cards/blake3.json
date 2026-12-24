@@ -1,0 +1,37 @@
+{
+ "id": "blake3",
+ "topic": "cryptography",
+ "name": "BLAKE3",
+ "when": "either",
+ "say": "Hash huge files much faster",
+ "what": "A newer hash built as a tree, so many cores can work on one file at once. It can also work keyed or derive keys. It is not a NIST standard, and it is not for passwords.",
+ "tell": "Use BLAKE3 when hashing speed matters and both sides are yours. Use its keyed mode for message checks and its derive_key mode for subkeys. Where a standard or an auditor asks for FIPS algorithms, use SHA-256.",
+ "words": "fast hashing parallel hashing big files multithreaded b3sum",
+ "image": "pictures/blake3.svg",
+ "url": "https://github.com/BLAKE3-team/BLAKE3",
+ "pick": "Pick this for speed on large data you control.",
+ "ready": [
+  {
+   "name": "BLAKE3",
+   "by": "BLAKE3 team",
+   "url": "https://github.com/BLAKE3-team/BLAKE3",
+   "code": "https://github.com/BLAKE3-team/BLAKE3",
+   "licence": "Apache-2.0",
+   "note": "Official Rust and C. CC0 also offered."
+  },
+  {
+   "name": "noble-hashes",
+   "by": "Paul Miller",
+   "url": "https://paulmillr.com/noble/",
+   "code": "https://github.com/paulmillr/noble-hashes",
+   "licence": "MIT",
+   "note": "JavaScript and TypeScript hashes."
+  }
+ ],
+ "links": [
+  "sha-256",
+  "merkle-tree",
+  "hash-function"
+ ],
+ "colour": "#74a9f7"
+}

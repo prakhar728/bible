@@ -1,0 +1,38 @@
+{
+ "id": "dstack",
+ "topic": "confidential-computing",
+ "name": "dstack",
+ "when": "either",
+ "say": "Put my Docker Compose app in a locked VM",
+ "what": "An open-source kit that takes a Docker Compose file and runs it in a confidential VM, with keys, TLS and attestation handled. Its key rules and hosted cloud bring their own things to trust.",
+ "tell": "Use a current release, bring your compose file, pin images by digest, and have users verify the quote and the compose hash. Read its security model: who can approve updates and release keys. Its docs list TDX on Google Cloud, Nitro on AWS, and your own TDX or SEV-SNP servers, or use a hosted provider.",
+ "words": "docker compose phala deploy container confidential ai cvm",
+ "image": "pictures/dstack.svg",
+ "url": "https://github.com/Dstack-TEE/dstack",
+ "ready": [
+  {
+   "name": "dstack",
+   "by": "dstack project",
+   "url": "https://docs.phala.com/dstack/overview",
+   "code": "https://github.com/Dstack-TEE/dstack",
+   "licence": "Apache-2.0",
+   "note": "Docker Compose on TDX or SEV-SNP."
+  }
+ ],
+ "links": [
+  "enclave-key-management",
+  "attested-tls",
+  "tee-inference"
+ ],
+ "pick": "You have a Docker Compose app and want it in a TEE.",
+ "next": [
+  {
+   "ask": "Which chip underneath?",
+   "of": [
+    "intel-tdx",
+    "amd-sev-snp"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

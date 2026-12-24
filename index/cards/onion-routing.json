@@ -1,0 +1,28 @@
+{
+ "id": "onion-routing",
+ "topic": "private-messaging",
+ "name": "Onion routing",
+ "when": "either",
+ "say": "Bounce my traffic so no one sees both ends",
+ "what": "The sender wraps a message in layers of encryption, one per relay. Each relay peels one layer and learns only the next stop. Someone watching both the entry and the exit can still match them by timing.",
+ "tell": "Don't run your own small onion network: privacy comes from a big crowd of relays and users. Use an existing network through its official client or library, keep end-to-end encryption inside it, and state that timing analysis by a powerful watcher is not covered.",
+ "words": "layers of encryption relays hops peel onion circuit low latency anonymity",
+ "image": "pictures/onion-routing.svg",
+ "url": "https://en.wikipedia.org/wiki/Onion_routing",
+ "links": [
+  "traffic-analysis",
+  "oblivious-http",
+  "mixnet"
+ ],
+ "pick": "Pick this when it must feel fast enough to browse.",
+ "next": [
+  {
+   "ask": "Which network?",
+   "of": [
+    "tor",
+    "i2p"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

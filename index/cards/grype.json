@@ -1,0 +1,28 @@
+{
+ "id": "grype",
+ "topic": "security-testing",
+ "name": "Grype",
+ "when": "either",
+ "say": "Scan my image for known holes, only that",
+ "what": "Anchore’s open-source scanner for known holes in container images, folders and lists of parts (SBOMs). It does not look for leaked secrets or bad settings.",
+ "tell": "Make an SBOM with Syft, scan it with Grype, and fail the build above a severity you choose. Scan stored SBOMs again on a schedule to catch newly reported holes.",
+ "words": "anchore syft image vulnerability scanner container",
+ "image": "pictures/grype.svg",
+ "pick": "Pick this for a focused scanner that pairs with Syft.",
+ "ready": [
+  {
+   "name": "Grype",
+   "by": "Anchore",
+   "url": "https://oss.anchore.com/docs/guides/vulnerability/getting-started/",
+   "code": "https://github.com/anchore/grype",
+   "licence": "Apache-2.0",
+   "note": "Images, folders and SBOMs."
+  }
+ ],
+ "links": [
+  "trivy",
+  "sbom"
+ ],
+ "url": "https://oss.anchore.com/docs/guides/vulnerability/getting-started/",
+ "colour": "#f5a25d"
+}

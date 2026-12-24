@@ -1,0 +1,44 @@
+{
+ "id": "mass-assignment",
+ "topic": "web-attacks",
+ "name": "Mass assignment",
+ "when": "now",
+ "say": "They added isAdmin to the form and it saved",
+ "what": "Your framework copies every field in a request straight onto a record. Someone adds a field your form never showed, such as a role, price or owner, and it is saved too.",
+ "tell": "Never pass a whole request body to create or update. List the fields a user may set, or copy them into a small input object first. Keep role, price, owner and status set only by your own code.",
+ "words": "auto binding over posting extra field request body update record role hidden input",
+ "image": "pictures/mass-assignment.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Mass_Assignment_Cheat_Sheet.html",
+ "pick": "Check this if your code saves request bodies as they come.",
+ "links": [
+  "privilege-escalation",
+  "orm"
+ ],
+ "aka": [
+  "Autobinding"
+ ],
+ "try": {
+  "off": "pictures/mass-assignment-off.svg",
+  "on": "pictures/mass-assignment-on.svg",
+  "see": "A form with a sneaky extra field. On, only the listed ones are saved."
+ },
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "input-allowlist",
+    "input-validation"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "secure-code-review",
+    "burp-suite",
+    "semgrep"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

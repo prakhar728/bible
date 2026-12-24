@@ -1,0 +1,33 @@
+{
+ "id": "selective-disclosure",
+ "topic": "privacy-tech",
+ "name": "Selective disclosure",
+ "when": "either",
+ "say": "Show my age but hide my address",
+ "what": "The holder of a signed credential reveals only chosen fields, and the checker can still verify the issuer's signature. Hiding fields does not stop visits being linked.",
+ "tell": "Have the issuer sign claims so each can be disclosed separately. Ask only for what you need, bind the credential to the holder's key, and check expiry and audience. Decide whether two checkers must be unable to match the same person.",
+ "words": "share some fields only digital id wallet reveal part of document minimal",
+ "image": "pictures/selective-disclosure.svg",
+ "links": [
+  "verifiable-credential",
+  "anonymous-credential",
+  "data-minimisation"
+ ],
+ "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+ "try": {
+  "off": "pictures/selective-disclosure-off.svg",
+  "on": "pictures/selective-disclosure-on.svg",
+  "see": "A doorkeeper checks an ID. On, only the age line can be read."
+ },
+ "pick": "Pick this to share a few fields from a signed document.",
+ "next": [
+  {
+   "ask": "Which format?",
+   "of": [
+    "sd-jwt",
+    "bbs-signatures"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

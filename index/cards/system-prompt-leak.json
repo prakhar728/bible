@@ -1,0 +1,39 @@
+{
+ "id": "system-prompt-leak",
+ "topic": "ai-security",
+ "name": "System prompt leak",
+ "when": "now",
+ "say": "People can get it to show its secret rules",
+ "what": "The AI repeats the hidden instructions you gave it. Assume anything in them can be read. The real trouble starts when they hold keys, or are the only thing enforcing who may do what.",
+ "tell": "Put no passwords, keys or private data in the system prompt. Enforce permissions and limits in your own code, not in prompt wording, and write the prompt so nothing bad happens if it is published.",
+ "words": "hidden instructions revealed extract repeat your rules leaked prompt confidential",
+ "image": "pictures/system-prompt-leak.svg",
+ "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM08_HiddenContextExposure.md",
+ "links": [
+  "jailbreak",
+  "secret-in-prompt"
+ ],
+ "pick": "If strangers can chat with your bot.",
+ "aka": [
+  "Hidden context exposure"
+ ],
+ "next": [
+  {
+   "ask": "How do you limit the harm?",
+   "of": [
+    "secrets-manager",
+    "canary-prompt",
+    "output-guardrail"
+   ]
+  },
+  {
+   "ask": "How do you test for it?",
+   "of": [
+    "promptfoo-redteam",
+    "garak"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

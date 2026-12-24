@@ -1,0 +1,33 @@
+{
+ "id": "xxe",
+ "topic": "web-attacks",
+ "name": "XXE",
+ "when": "later",
+ "say": "An uploaded XML file read my server's files",
+ "what": "XML can define shortcuts that pull in outside files or addresses. A parser that follows them will fetch your own secrets for a stranger. Office documents and SVG pictures are XML too.",
+ "tell": "Turn off document type definitions in your XML parser; if you truly need them, disable external entities and external DTD loading and limit expansion. Check each parser's defaults and keep it updated. Prefer JSON for new interfaces.",
+ "words": "external entity parser dtd doctype docx saml soap billion laughs",
+ "image": "pictures/xxe.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html",
+ "pick": "Check this if your app reads XML, SVG or office files.",
+ "links": [
+  "xml",
+  "ssrf",
+  "file-upload-attack"
+ ],
+ "aka": [
+  "XML external entity injection"
+ ],
+ "next": [
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "semgrep",
+    "zap",
+    "burp-suite"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

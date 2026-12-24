@@ -1,0 +1,42 @@
+{
+ "id": "ip-address-hiding",
+ "topic": "private-messaging",
+ "name": "IP address leak",
+ "when": "now",
+ "say": "Can the other side tell where I am?",
+ "what": "Every connection shows your IP address, which points to your provider and rough area. Direct calls, loaded images, links and trackers can hand it to strangers. Hiding it just moves trust to a middleman.",
+ "tell": "Fetch link previews and remote images through your server or not at all, relay calls between people who don't know each other (TURN), and don't store IPs longer than needed. If users must hide from you too, support Tor. Test with a VPN on.",
+ "words": "ip leak location exposed grab my ip doxxing hide address",
+ "image": "pictures/ip-address-hiding.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc8828.html",
+ "links": [
+  "webrtc-leak",
+  "ip-truncation",
+  "stun-and-turn"
+ ],
+ "try": {
+  "off": "pictures/ip-address-hiding-off.svg",
+  "on": "pictures/ip-address-hiding-on.svg",
+  "see": "Off, a friend's call shows your address. On, they only see the relay's."
+ },
+ "next": [
+  {
+   "ask": "How will you hide it?",
+   "of": [
+    "vpn",
+    "tor",
+    "proxy-server"
+   ]
+  },
+  {
+   "ask": "What else gives them away?",
+   "of": [
+    "dns-over-https",
+    "encrypted-client-hello",
+    "browser-fingerprinting"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

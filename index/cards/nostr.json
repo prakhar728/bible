@@ -1,0 +1,36 @@
+{
+ "id": "nostr",
+ "topic": "private-messaging",
+ "name": "Nostr",
+ "when": "either",
+ "say": "Post and message without one company",
+ "what": "A simple open protocol: you are a key pair, and relay servers pass your signed notes around. Posts are public and relays see your IP address. Its private messages (NIP-17) hide more, but have no forward secrecy.",
+ "tell": "Use a maintained library, publish to several relays and let users pick them. For private messages follow NIP-17 (NIP-44 encryption, gift wrap), never the deprecated NIP-04. Warn that a stolen private key exposes past private messages and can't simply be reset. NIP-44 isn't post-quantum, so don't use it for secrets that must last years.",
+ "words": "decentralised social relays npub nsec censorship resistant twitter alternative zaps",
+ "image": "pictures/nostr.svg",
+ "url": "https://github.com/nostr-protocol/nips/blob/master/17.md",
+ "links": [
+  "metadata-messaging",
+  "forward-secrecy"
+ ],
+ "pick": "Pick this for open, public-first social apps.",
+ "ready": [
+  {
+   "name": "nostr-tools",
+   "by": "fiatjaf",
+   "url": "https://github.com/nbd-wtf/nostr-tools",
+   "code": "https://github.com/nbd-wtf/nostr-tools",
+   "licence": "Unlicense",
+   "note": "JavaScript and TypeScript."
+  },
+  {
+   "name": "rust-nostr",
+   "by": "Nostr Dev Kit",
+   "url": "https://github.com/rust-nostr/nostr",
+   "code": "https://github.com/rust-nostr/nostr",
+   "licence": "MIT",
+   "note": "Rust library and SDK."
+  }
+ ],
+ "colour": "#78cc8f"
+}

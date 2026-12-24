@@ -1,0 +1,33 @@
+{
+ "id": "response-signing",
+ "topic": "private-ai",
+ "name": "Signed AI response",
+ "when": "later",
+ "say": "Show this answer really came from the AI",
+ "what": "The service signs a record of your request and its reply with a key tied to attested hardware, so you can later show neither was changed. It proves where the bytes came from, not that they are correct, and only if you check the key's attestation.",
+ "tell": "Save the exact request and response bytes, fetch the signed receipt, verify the signature, and verify that the signing key belongs to an attested environment running code you accept. Reject on any mismatch. Store receipts with the same care as the chats.",
+ "words": "receipt signature tamper proof reply attested key audit trail llm output",
+ "image": "pictures/response-signing.svg",
+ "try": {
+  "off": "pictures/response-signing-off.svg",
+  "on": "pictures/response-signing-on.svg",
+  "see": "Someone changes one word on the way back. Watch whether anyone notices."
+ },
+ "url": "https://docs.near.ai/cloud/verification",
+ "links": [
+  "remote-attestation",
+  "verifiable-inference",
+  "audit-log"
+ ],
+ "pick": "Cheap proof for later audits, if you trust the chip.",
+ "next": [
+  {
+   "ask": "What vouches for the key?",
+   "of": [
+    "remote-attestation",
+    "attestation-verifier"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

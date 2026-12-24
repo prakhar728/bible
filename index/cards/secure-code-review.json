@@ -1,0 +1,28 @@
+{
+ "id": "secure-code-review",
+ "topic": "security-testing",
+ "name": "Secure code review",
+ "when": "now",
+ "say": "Have someone read it looking for tricks",
+ "what": "A person reads the code asking how it could be abused: who may call this, what if the input lies. It catches logic and permission mistakes that scanners miss, but it is slow, so aim it well.",
+ "tell": "Review changes to login, permissions, payments, file handling and secrets with security in mind. Follow untrusted input from where it enters to where it is used, and check every action verifies who is allowed.",
+ "words": "manual security review peer read code abuse cases logic flaws",
+ "image": "pictures/secure-code-review.svg",
+ "pick": "Pick this for permissions and business logic.",
+ "links": [
+  "code-review",
+  "static-analysis",
+  "ai-generated-code-review"
+ ],
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Code_Review_Cheat_Sheet.html",
+ "next": [
+  {
+   "ask": "Is a mistake unthinkable?",
+   "of": [
+    "formal-methods"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "supply-chain-attack",
+ "topic": "threat-response",
+ "name": "Supply chain attack",
+ "when": "now",
+ "say": "Bad code hidden in something I installed",
+ "what": "The attacker gets in through something you trust: a library, build tool, update or supplier. One poisoned package can reach thousands of projects. Well-known packages are not automatically safe.",
+ "tell": "Commit lockfiles and install exactly from them, pin versions and CI actions, be slow to take brand-new releases, scan dependencies, give build jobs few secrets, and remove packages you don’t need. If a bad package already ran, isolate that machine first, then change every secret it could read.",
+ "words": "poisoned package library hack npm pypi compromised update third party",
+ "image": "pictures/supply-chain-attack.svg",
+ "url": "https://slsa.dev/spec/v1.0/threats-overview",
+ "links": [
+  "slsa",
+  "sigstore"
+ ],
+ "next": [
+  {
+   "ask": "How can it get in?",
+   "of": [
+    "malicious-package",
+    "dependency-confusion",
+    "typosquatting"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you guard against it?",
+   "of": [
+    "lockfile-integrity",
+    "dependency-pinning",
+    "dependency-scanning",
+    "sbom"
+   ]
+  },
+  {
+   "ask": "What if one already ran?",
+   "of": [
+    "containment",
+    "key-rotation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

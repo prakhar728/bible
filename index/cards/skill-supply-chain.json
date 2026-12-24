@@ -1,0 +1,45 @@
+{
+ "id": "skill-supply-chain",
+ "topic": "ai-security",
+ "name": "Agent skill check",
+ "when": "now",
+ "say": "Can I trust a skill I downloaded?",
+ "what": "A skill is instructions plus scripts your agent will follow, so a bad one can steal files or keys. Read every file before using it. Scanners help, but passing one is not proof it is safe.",
+ "tell": "Before installing a skill or plugin, read all its files, including scripts and any links it fetches from. Prefer known authors, pin the exact version, run it with least access in a sandbox, and review every update.",
+ "words": "marketplace malicious audit before install supply chain agent extension",
+ "image": "pictures/skill-supply-chain.svg",
+ "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
+ "links": [
+  "agent-skill",
+  "mcp-security"
+ ],
+ "pick": "If you add skills that other people wrote.",
+ "ready": [
+  {
+   "name": "Skill Scanner",
+   "by": "Cisco AI Defense",
+   "url": "https://github.com/cisco-ai-defense/skill-scanner",
+   "code": "https://github.com/cisco-ai-defense/skill-scanner",
+   "licence": "Apache-2.0",
+   "note": "Rules alone miss most; add its LLM judge."
+  },
+  {
+   "name": "Agent Scan",
+   "by": "Snyk",
+   "url": "https://github.com/snyk/agent-scan",
+   "code": "https://github.com/snyk/agent-scan",
+   "licence": "Apache-2.0",
+   "note": "Needs a Snyk token; sends data to Snyk."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you limit it?",
+   "of": [
+    "agent-sandbox",
+    "tool-permission"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

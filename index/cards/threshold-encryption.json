@@ -1,0 +1,29 @@
+{
+ "id": "threshold-encryption",
+ "topic": "privacy-tech",
+ "name": "Threshold encryption",
+ "when": "later",
+ "say": "Needs three of us to open it",
+ "what": "Anyone can lock a message, but opening takes a set number of key holders, each doing their part; the full key is never assembled. If too many are lost, or collude, it fails.",
+ "tell": "Use an audited library or network with distributed key generation, so no one ever holds the whole key. Pick holders who are independent, choose the threshold for both outages and collusion, and plan holder changes. For long-lived secrets, check post-quantum guidance.",
+ "words": "committee decrypt t of n timelock shared key sealed until several holders",
+ "image": "pictures/threshold-encryption.svg",
+ "links": [
+  "secret-sharing",
+  "multi-party-computation",
+  "post-quantum"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Threshold_cryptosystem",
+ "pick": "Pick this so no single person can ever decrypt alone.",
+ "ready": [
+  {
+   "name": "tlock",
+   "by": "drand",
+   "url": "https://github.com/drand/tlock",
+   "code": "https://github.com/drand/tlock",
+   "licence": "Apache-2.0",
+   "note": "Lock to a future time. Not post-quantum."
+  }
+ ],
+ "colour": "#ee8db6"
+}

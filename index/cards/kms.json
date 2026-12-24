@@ -1,0 +1,31 @@
+{
+ "id": "kms",
+ "topic": "infra-security",
+ "name": "Key management service",
+ "aka": [
+  "KMS"
+ ],
+ "when": "either",
+ "say": "Look after the encryption keys for me",
+ "what": "A cloud service that keeps encryption keys and does the encrypting or signing for you, so the key itself never leaves. Access is controlled and logged. You depend on the provider and pay per use.",
+ "tell": "Keep master keys in the cloud KMS, not in code or files. Use envelope encryption: encrypt data with a fresh data key and have the KMS wrap that key. Allow each service only the operations it needs, turn on key rotation and logging, and guard against key deletion. Keep signing algorithms easy to swap, and prefer post-quantum types (such as ML-DSA) for new long-lived keys where your service supports them.",
+ "words": "aws google azure cloud keys encrypt sign master key custody rotation",
+ "image": "pictures/kms.svg",
+ "url": "https://docs.aws.amazon.com/kms/latest/developerguide/overview.html",
+ "links": [
+  "envelope-encryption",
+  "hsm",
+  "key-rotation"
+ ],
+ "pick": "Pick this on a cloud: managed keys, with every use logged.",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "What will you encrypt with it?",
+   "of": [
+    "encryption-at-rest",
+    "field-level-encryption"
+   ]
+  }
+ ]
+}

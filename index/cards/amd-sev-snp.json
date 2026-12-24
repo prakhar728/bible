@@ -1,0 +1,37 @@
+{
+ "id": "amd-sev-snp",
+ "topic": "confidential-computing",
+ "name": "AMD SEV-SNP",
+ "when": "either",
+ "say": "Lock a whole virtual machine on AMD chips",
+ "what": "AMD EPYC servers encrypt each virtual machine's memory and stop the host from quietly rewriting or remapping it. The chip signs a report of what launched. Tapping the memory wires with a device is outside AMD's threat model.",
+ "tell": "Choose a cloud size or host that offers SEV-SNP, not only plain SEV. Verify the attestation report's signature chain back to AMD, the launch measurement, the guest policy (debug off) and the firmware version, then release secrets. Keep host firmware patched.",
+ "words": "sev snp epyc secure encrypted virtualization amd server virtual machine",
+ "image": "pictures/amd-sev-snp.svg",
+ "url": "https://docs.kernel.org/virt/coco/sev-guest.html",
+ "links": [
+  "confidential-vm",
+  "azure-confidential",
+  "microcode-update-tcb"
+ ],
+ "pick": "Confidential VMs on AMD EPYC servers.",
+ "next": [
+  {
+   "ask": "Where will you rent it?",
+   "of": [
+    "azure-confidential",
+    "google-confidential-vm",
+    "aws-sev-snp"
+   ]
+  },
+  {
+   "ask": "Which toolkit on top?",
+   "of": [
+    "confidential-containers",
+    "edgeless-contrast",
+    "dstack"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "private-cloud-compute",
+ "topic": "private-ai",
+ "name": "Private cloud for AI",
+ "when": "either",
+ "say": "Big cloud AI that promises to forget",
+ "what": "A cloud built so prompts are used only for your request, staff can't reach them and outsiders can inspect the software. Apple, Google and WhatsApp each run a version of this. You still trust the hardware.",
+ "tell": "If you use a vendor's private AI cloud, check what your client verifies itself, whether released software is published for inspection, and who holds keys. If you build one, keep it stateless, give operators no shell access, and publish code measurements.",
+ "words": "apple pcc google private ai compute whatsapp private processing stateless cloud verifiable",
+ "image": "pictures/private-cloud-compute.svg",
+ "url": "https://security.apple.com/blog/expanding-pcc/",
+ "ready": [
+  {
+   "name": "OpenPCC",
+   "by": "Confident Security",
+   "url": "https://github.com/openpcc/openpcc/blob/main/whitepaper/openpcc.pdf",
+   "code": "https://github.com/openpcc/openpcc",
+   "licence": "Apache-2.0",
+   "note": "Go client. Quiet since early 2026."
+  }
+ ],
+ "links": [
+  "tee-inference",
+  "remote-attestation",
+  "reproducible-build"
+ ],
+ "pick": "You want a designed system, not parts to assemble.",
+ "next": [
+  {
+   "ask": "How is the promise checked?",
+   "of": [
+    "remote-attestation",
+    "reproducible-build",
+    "independent-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "security-txt",
+ "topic": "security-testing",
+ "name": "security.txt",
+ "when": "now",
+ "say": "A note on my site saying who to tell",
+ "what": "A small text file at /.well-known/security.txt that tells finders how to reach you about security problems. It is a signpost only: it gives nobody permission to test your site.",
+ "tell": "Serve a plain text file at /.well-known/security.txt over HTTPS with a Contact line and an Expires date, both required. Set Expires less than a year ahead and renew it. Add a Policy line pointing to your disclosure page.",
+ "words": "well-known contact file researchers report website rfc 9116 email",
+ "image": "pictures/security-txt.svg",
+ "links": [
+  "vulnerability-disclosure",
+  "bug-bounty"
+ ],
+ "try": {
+  "off": "pictures/security-txt-off.svg",
+  "on": "pictures/security-txt-on.svg",
+  "see": "Someone finds a crack. On, a sign by the door tells them where to send word."
+ },
+ "url": "https://www.rfc-editor.org/rfc/rfc9116.html",
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "private-set-intersection",
+ "topic": "privacy-tech",
+ "name": "Private set intersection",
+ "when": "either",
+ "say": "Find shared contacts without swapping lists",
+ "what": "Two sides learn which items they both have, or just how many, and nothing about the rest. Swapping hashed lists is not the same: phone numbers and emails can be guessed.",
+ "tell": "Use a PSI library, not hashed lists. Decide who learns the result and whether they get items or only a count. Limit how often someone may query and how big a list may be, or they can probe you with guesses.",
+ "words": "psi common contacts overlap match two lists shared customers leaked password check",
+ "image": "pictures/private-set-intersection.svg",
+ "links": [
+  "private-contact-discovery",
+  "data-clean-room",
+  "oblivious-transfer"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Private_set_intersection",
+ "aka": [
+  "PSI"
+ ],
+ "seen": "Apple's Password Monitoring uses this idea.",
+ "try": {
+  "off": "pictures/private-set-intersection-off.svg",
+  "on": "pictures/private-set-intersection-on.svg",
+  "see": "Two address books are compared. On, only the shared names show."
+ },
+ "pick": "Pick this when the only question is what two lists share.",
+ "ready": [
+  {
+   "name": "Private Join and Compute",
+   "by": "Google",
+   "url": "https://github.com/google/private-join-and-compute",
+   "code": "https://github.com/google/private-join-and-compute",
+   "licence": "Apache-2.0",
+   "note": "C++ demo. Assumes both sides follow rules."
+  }
+ ],
+ "colour": "#ee8db6"
+}

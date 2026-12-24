@@ -1,0 +1,31 @@
+{
+ "id": "attribute-based-encryption",
+ "topic": "privacy-tech",
+ "name": "Attribute-based encryption",
+ "when": "later",
+ "say": "Only nurses on this ward can open it",
+ "what": "A file is locked with a rule, such as \"nurse AND ward 3\", and only keys with matching traits open it. A key authority issues them and can usually open everything, and taking access back is hard.",
+ "tell": "Often a server that checks roles and hands out keys is simpler and easier to revoke; start there. If you need offline, rule-based decryption, use a reviewed ciphertext-policy library, add expiry to attributes and guard the authority key. For long secrets, check post-quantum options.",
+ "words": "abe policy rules roles traits who can decrypt cp-abe kp-abe",
+ "image": "pictures/attribute-based-encryption.svg",
+ "links": [
+  "abac",
+  "envelope-encryption",
+  "post-quantum"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Attribute-based_encryption",
+ "aka": [
+  "ABE"
+ ],
+ "ready": [
+  {
+   "name": "CIRCL",
+   "by": "Cloudflare",
+   "url": "https://github.com/cloudflare/circl",
+   "code": "https://github.com/cloudflare/circl",
+   "licence": "BSD-3-Clause",
+   "note": "Go. Has a ciphertext-policy scheme."
+  }
+ ],
+ "colour": "#ee8db6"
+}

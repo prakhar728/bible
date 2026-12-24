@@ -1,0 +1,26 @@
+{
+ "id": "forward-secrecy",
+ "topic": "cryptography",
+ "name": "Forward secrecy",
+ "aka": [
+  "Perfect forward secrecy"
+ ],
+ "when": "either",
+ "say": "A stolen key shouldn't open old messages",
+ "what": "Each session uses fresh temporary keys that are thrown away afterwards, so stealing the long-term key later does not unlock recorded traffic. It can't help if old keys or plain copies were saved.",
+ "tell": "Use protocols that do ephemeral key exchange (TLS 1.3 with 0-RTT off, or a ratchet for messaging). Delete session keys when done and keep them out of logs and backups.",
+ "words": "perfect pfs ephemeral session keys old traffic safe later theft",
+ "image": "pictures/forward-secrecy.svg",
+ "try": {
+  "off": "pictures/forward-secrecy-off.svg",
+  "on": "pictures/forward-secrecy-on.svg",
+  "see": "A thief gets the main key later. On, old sealed messages stay shut."
+ },
+ "url": "https://en.wikipedia.org/wiki/Forward_secrecy",
+ "links": [
+  "double-ratchet",
+  "diffie-hellman",
+  "harvest-now-decrypt-later"
+ ],
+ "colour": "#74a9f7"
+}

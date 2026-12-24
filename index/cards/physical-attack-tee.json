@@ -1,0 +1,18 @@
+{
+ "id": "physical-attack-tee",
+ "topic": "confidential-computing",
+ "name": "Memory bus attack",
+ "when": "later",
+ "say": "Someone tapped the server's memory chips",
+ "what": "A small device between the processor and RAM can read, replay or redirect encrypted memory. Published attacks broke SGX, TDX and SEV-SNP this way. Intel and AMD call it outside what they protect. It needs physical access, which insiders may have.",
+ "tell": "State whether the people with hands on the machine are trusted. If not, do not rely on a TEE alone: split secrets across parties, limit what one stolen key unlocks, choose operators with audited physical controls, and be ready to revoke keys.",
+ "words": "interposer dram tee.fail battering ram wiretap ddrop badram physical access",
+ "image": "pictures/physical-attack-tee.svg",
+ "url": "https://tee.fail/",
+ "links": [
+  "threat-model-tee",
+  "memory-encryption",
+  "multi-party-computation"
+ ],
+ "colour": "#56c7c0"
+}

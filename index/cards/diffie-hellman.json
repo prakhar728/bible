@@ -1,0 +1,31 @@
+{
+ "id": "diffie-hellman",
+ "topic": "cryptography",
+ "name": "Key exchange",
+ "aka": [
+  "Diffie-Hellman",
+  "Key agreement"
+ ],
+ "when": "either",
+ "say": "Agree on a secret while others are listening",
+ "what": "Two sides swap public values and each computes the same secret, which never crosses the wire. On its own it doesn't prove who is at the other end, so someone in the middle can pose as both.",
+ "tell": "Don't build this by hand: use TLS or a reviewed protocol, with a post-quantum hybrid (X25519MLKEM768) where offered. If you must, authenticate the public values and pass the shared result through HKDF before using it.",
+ "words": "diffie hellman ecdh key agreement shared secret handshake dhke",
+ "image": "pictures/diffie-hellman.svg",
+ "url": "https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange",
+ "links": [
+  "post-quantum",
+  "forward-secrecy",
+  "certificate-authority"
+ ],
+ "next": [
+  {
+   "ask": "Which method?",
+   "of": [
+    "ml-kem",
+    "x25519"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

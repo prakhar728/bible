@@ -1,0 +1,28 @@
+{
+ "id": "edgeless-contrast",
+ "topic": "confidential-computing",
+ "name": "Contrast",
+ "when": "either",
+ "say": "Lock my cluster away from my own admins",
+ "what": "A tool from Edgeless Systems that runs Kubernetes pods in confidential VMs and checks a whole deployment against one manifest. Source is visible, but production use needs a paid licence.",
+ "tell": "Check the licence first: Business Source License, so production use needs a paid licence (only its SDK package is exempt). Use TDX or SEV-SNP hosts, generate and review the manifest, and have users verify the coordinator before trusting the service.",
+ "words": "edgeless k8s coordinator manifest service meshes pods",
+ "image": "pictures/edgeless-contrast.svg",
+ "url": "https://docs.edgeless.systems/contrast",
+ "links": [
+  "confidential-containers",
+  "attestation-verifier",
+  "kubernetes"
+ ],
+ "pick": "Kubernetes with commercial support. Not free in production.",
+ "next": [
+  {
+   "ask": "Which chip underneath?",
+   "of": [
+    "amd-sev-snp",
+    "intel-tdx"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

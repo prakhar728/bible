@@ -1,0 +1,28 @@
+{
+ "id": "input-allowlist",
+ "topic": "web-attacks",
+ "name": "Allowlist validation",
+ "when": "now",
+ "say": "Only accept the options I actually offer",
+ "what": "Instead of listing bad things to block, you list what is allowed and refuse everything else. It works well for sort orders, file types and addresses. Free text like names needs other defences too.",
+ "tell": "Where a value has a known set of choices, compare it exactly with that list on the server and reject anything else. For free text, limit type and length, but don't ban ordinary characters such as apostrophes. Never rely on a blocklist.",
+ "words": "whitelist accept only known values enum deny by default blocklist fixed choices",
+ "image": "pictures/input-allowlist.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html",
+ "pick": "Pick this whenever you can write down every good value.",
+ "links": [
+  "input-validation",
+  "parameterised-query",
+  "open-redirect"
+ ],
+ "aka": [
+  "Allow-listing",
+  "Whitelisting"
+ ],
+ "try": {
+  "off": "pictures/input-allowlist-off.svg",
+  "on": "pictures/input-allowlist-on.svg",
+  "see": "A sort box gets a made-up value. On, only listed choices get in."
+ },
+ "colour": "#f98b74"
+}

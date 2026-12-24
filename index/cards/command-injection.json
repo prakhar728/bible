@@ -1,0 +1,42 @@
+{
+ "id": "command-injection",
+ "topic": "web-attacks",
+ "name": "Command injection",
+ "when": "now",
+ "say": "A typed filename ran a command on my server",
+ "what": "Your code asks the system shell to run a tool and glues user input into that command. Special characters let the input add commands of its own, with your server's rights.",
+ "tell": "Use a library instead of calling a shell. If you must run a program, pass arguments as a list with no shell, validate each against an allow-list, stop values being read as options (use -- where supported), and run it with few rights.",
+ "words": "os shell exec system call semicolon remote code execution rce subprocess",
+ "image": "pictures/command-injection.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html",
+ "pick": "Check this if your code runs other programs.",
+ "links": [
+  "sql-injection",
+  "shell-script"
+ ],
+ "aka": [
+  "OS command injection",
+  "Shell injection"
+ ],
+ "next": [
+  {
+   "ask": "What else lowers the risk?",
+   "of": [
+    "input-allowlist",
+    "least-privilege",
+    "sandboxing"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "semgrep",
+    "codeql",
+    "zap"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

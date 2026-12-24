@@ -1,0 +1,28 @@
+{
+ "id": "sms-otp-risk",
+ "topic": "identity-access",
+ "name": "SMS code risk",
+ "when": "now",
+ "say": "Are text message codes actually safe?",
+ "what": "Texted codes help more than a password alone, but someone can take over your phone number (a SIM swap), intercept messages or trick you into reading the code out. US standards body NIST lists them as restricted.",
+ "tell": "Don’t make SMS the only second factor. Offer passkeys, security keys or an authenticator app first, never use SMS for admins, watch for recent SIM or number changes before sending, rate-limit sends, and don’t let a text alone reset everything.",
+ "words": "sim swap text message otp phone number hijack smishing 2fa weakness verification code",
+ "image": "pictures/sms-otp-risk.svg",
+ "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+ "links": [
+  "two-factor",
+  "phishing",
+  "password-reset"
+ ],
+ "next": [
+  {
+   "ask": "What to use instead?",
+   "of": [
+    "passkey",
+    "totp",
+    "security-key"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "aes-gcm",
+ "topic": "cryptography",
+ "name": "AES-GCM",
+ "when": "either",
+ "say": "The standard lock that browsers have built in",
+ "what": "AES in GCM mode encrypts and also detects tampering. It is everywhere and fast on chips with AES support. Its short 12-byte nonce must never repeat under one key.",
+ "tell": "Use a 256-bit key and a fresh 12-byte nonce for every message, stored next to the ciphertext. With random nonces, change the key well before 2^32 messages. Keep the full 16-byte tag and fail if it does not verify.",
+ "words": "aes 256 galois counter mode standard cipher gcm tag iv nonce",
+ "image": "pictures/aes-gcm.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc5116",
+ "pick": "Safe default in browsers, and where NIST or FIPS rules apply.",
+ "links": [
+  "nonce-reuse",
+  "authenticated-encryption",
+  "chacha20-poly1305"
+ ],
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "web-crypto",
+    "tink",
+    "libsodium",
+    "rustcrypto",
+    "openssl",
+    "noble-curves"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

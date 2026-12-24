@@ -1,0 +1,31 @@
+{
+ "id": "training-data-extraction",
+ "topic": "private-ai",
+ "name": "Training data extraction",
+ "when": "later",
+ "say": "Could it blurt out someone’s real details?",
+ "what": "Prompting a model until it repeats text it memorised from training, including names or contacts. Researchers have pulled verbatim passages from public and commercial models. Filters catch some, not all.",
+ "tell": "Don't train or fine-tune on secrets or personal data you couldn't bear to see repeated. Remove duplicates and personal details first, test for verbatim recall, filter outputs, and rate-limit. Keep private facts in retrieval with access checks instead.",
+ "words": "model memorization leak verbatim regurgitate private data attack fine tune secrets",
+ "image": "pictures/training-data-extraction.svg",
+ "aka": [
+  "Memorisation leak"
+ ],
+ "url": "https://arxiv.org/abs/2311.17035",
+ "links": [
+  "machine-unlearning",
+  "membership-inference",
+  "permission-aware-rag"
+ ],
+ "next": [
+  {
+   "ask": "How do you prevent it?",
+   "of": [
+    "pii-redaction",
+    "dp-sgd",
+    "private-rag"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

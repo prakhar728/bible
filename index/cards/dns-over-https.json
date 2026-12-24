@@ -1,0 +1,34 @@
+{
+ "id": "dns-over-https",
+ "topic": "private-messaging",
+ "name": "DNS over HTTPS",
+ "when": "now",
+ "say": "Stop the Wi-Fi seeing which sites I look up",
+ "what": "Sends your site-name lookups inside an encrypted HTTPS connection (DoH). People on the local network can't read or fake them. The resolver still sees every name, and the network still sees where you connect.",
+ "tell": "Point lookups at a resolver you trust over HTTPS (RFC 8484), or keep the system's encrypted DNS. Don't override a user's own setting silently, decide what happens if the resolver is blocked, and remember a VPN can leak lookups sent outside its tunnel.",
+ "words": "doh encrypted lookups resolver dot private lookup hide browsing history from wifi",
+ "image": "pictures/dns-over-https.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc8484.html",
+ "links": [
+  "dns",
+  "encrypted-client-hello",
+  "vpn"
+ ],
+ "try": {
+  "off": "pictures/dns-over-https-off.svg",
+  "on": "pictures/dns-over-https-on.svg",
+  "see": "A snoop on the Wi-Fi. Off, they read the site name. On, only scrambled text."
+ },
+ "seen": "A setting in major web browsers.",
+ "ready": [
+  {
+   "name": "dnscrypt-proxy",
+   "by": "DNSCrypt project",
+   "url": "https://github.com/DNSCrypt/dnscrypt-proxy",
+   "code": "https://github.com/DNSCrypt/dnscrypt-proxy",
+   "licence": "ISC",
+   "note": "Local resolver with DoH support."
+  }
+ ],
+ "colour": "#78cc8f"
+}

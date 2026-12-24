@@ -1,0 +1,29 @@
+{
+ "id": "prowler",
+ "topic": "infra-security",
+ "name": "Prowler",
+ "when": "either",
+ "say": "A free security scan for my cloud account",
+ "what": "An open-source scanner with many ready-made checks for AWS, Azure, Google Cloud, Kubernetes and more, mapped to standards. It reports problems; you fix them. A paid hosted version also exists.",
+ "tell": "Run Prowler with a read-only role against each account. Start with the critical and high findings, export the report, mute only with a written reason, and schedule repeat scans so new mistakes show up.",
+ "words": "open source cspm aws audit cli compliance report checks cloud scanner",
+ "image": "pictures/prowler.svg",
+ "url": "https://docs.prowler.com/introduction",
+ "ready": [
+  {
+   "name": "Prowler",
+   "by": "Prowler",
+   "url": "https://docs.prowler.com",
+   "code": "https://github.com/prowler-cloud/prowler",
+   "licence": "Apache-2.0",
+   "note": "CLI and a self-hosted web app."
+  }
+ ],
+ "links": [
+  "cloud-posture",
+  "cis-benchmark",
+  "checkov"
+ ],
+ "pick": "Pick this for a free, open scan of cloud accounts.",
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "scoped-api-key",
+ "topic": "identity-access",
+ "name": "Scoped API key",
+ "when": "now",
+ "say": "A key that can read but never delete",
+ "what": "An API key limited to certain actions or data, ideally with an expiry. If it leaks, the damage stops at what it could do. It’s still a secret that anyone holding it can use.",
+ "tell": "Let each API key have only the permissions it needs, one key per use, with an expiry, a name, last-used time and a revoke button. Show the secret once, store a hash, enforce the scope on the server, and use a prefix that secret scanners can spot.",
+ "words": "restricted key limited token fine grained personal access token permissions read only",
+ "image": "pictures/scoped-api-key.svg",
+ "url": "https://docs.stripe.com/keys/restricted-api-keys",
+ "links": [
+  "api-key",
+  "key-rotation",
+  "secret-scanning"
+ ],
+ "pick": "Pick this when a script or service needs a narrow, simple key.",
+ "colour": "#a793f5"
+}

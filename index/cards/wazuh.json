@@ -1,0 +1,37 @@
+{
+ "id": "wazuh",
+ "topic": "threat-response",
+ "name": "Wazuh",
+ "when": "either",
+ "say": "Free tool that watches all my servers",
+ "what": "An open-source security platform: a small agent on each machine reports to a central server that flags trouble. It is free to run, but hosting, tuning and reading it is real work.",
+ "tell": "Install the Wazuh server, then an agent on every machine you own. Turn on file change and vulnerability checks, send alerts somewhere a person looks, and keep the dashboard off the public internet.",
+ "words": "open source xdr agent server monitoring host security file integrity",
+ "image": "pictures/wazuh.svg",
+ "url": "https://documentation.wazuh.com/current/getting-started/index.html",
+ "ready": [
+  {
+   "name": "Wazuh",
+   "by": "Wazuh",
+   "url": "https://wazuh.com",
+   "code": "https://github.com/wazuh/wazuh",
+   "licence": "GPL-2.0",
+   "note": "GPL-2.0, engine AGPL-3.0. SIEM plus agent."
+  }
+ ],
+ "links": [
+  "siem",
+  "suricata"
+ ],
+ "pick": "Pick this for a free SIEM you host, with agents on your machines.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "alert-fatigue"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

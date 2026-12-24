@@ -1,0 +1,31 @@
+{
+ "id": "ed25519",
+ "topic": "cryptography",
+ "name": "Ed25519",
+ "when": "either",
+ "say": "Small fast signatures with fewer traps",
+ "what": "A modern signature method with short keys and 64-byte signatures. Signing needs no fresh randomness, which removes one classic way to leak a key. It is not quantum-safe.",
+ "tell": "For an ordinary classic signature use Ed25519, unless a standard or your certified (FIPS) module requires another. Let the library make and store keys, and don't reuse a signing key for encryption. Make the algorithm easy to swap and check current guidance.",
+ "words": "eddsa curve25519 modern signing keys compact deterministic",
+ "image": "pictures/ed25519.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc8032",
+ "pick": "Usual classic choice. Use ECDSA if a standard or module requires it.",
+ "links": [
+  "post-quantum",
+  "ecdsa",
+  "digital-signature"
+ ],
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "libsodium",
+    "web-crypto",
+    "noble-curves",
+    "tink",
+    "openssl"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

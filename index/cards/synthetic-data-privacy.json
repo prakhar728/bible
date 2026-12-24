@@ -1,0 +1,29 @@
+{
+ "id": "synthetic-data-privacy",
+ "topic": "private-ai",
+ "name": "Private synthetic data",
+ "when": "later",
+ "say": "Fake data that doesn’t expose real people",
+ "what": "A generator learns from real records and makes new ones to share or test with. It is not automatically anonymous: it can copy rare people or leak who was included. Differential privacy gives a guarantee but costs detail.",
+ "tell": "Train the generator with differential privacy when the source is personal data, check for copied or near-copied rows, run membership inference tests, and compare usefulness with the real set. Don't call it anonymous without that evidence.",
+ "words": "generate fake realistic records share dataset without real people safe test data privacy",
+ "image": "pictures/synthetic-data-privacy.svg",
+ "url": "https://arxiv.org/abs/2011.07018",
+ "ready": [
+  {
+   "name": "Synthetic Data SDK",
+   "by": "MOSTLY AI",
+   "url": "https://github.com/mostly-ai/mostlyai",
+   "code": "https://github.com/mostly-ai/mostlyai",
+   "licence": "Apache-2.0",
+   "note": "Python. Differential privacy is an option."
+  }
+ ],
+ "links": [
+  "synthetic-data",
+  "reidentification",
+  "differential-privacy"
+ ],
+ "pick": "Others need data that behaves like yours, not yours.",
+ "colour": "#a793f5"
+}

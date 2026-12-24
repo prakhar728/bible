@@ -1,0 +1,28 @@
+{
+ "id": "ai-generated-code-review",
+ "topic": "ai-security",
+ "name": "AI-generated code review",
+ "when": "now",
+ "say": "Is the code the AI wrote safe to ship?",
+ "what": "Checking AI-written code the way you’d check a stranger’s: run tests and scanners, then read it. It can look tidy and still miss access checks, invent packages or delete a failing test.",
+ "tell": "Run tests, static analysis, dependency and secret scans on every AI change. Then read the diff: check access control, input handling, new packages and removed tests. Keep changes small enough to review.",
+ "words": "vibe coded check security verify copilot output before shipping",
+ "image": "pictures/ai-generated-code-review.svg",
+ "url": "https://docs.github.com/en/copilot/tutorials/review-ai-generated-code",
+ "links": [
+  "ai-code-review",
+  "hallucinated-package"
+ ],
+ "next": [
+  {
+   "ask": "Which checks?",
+   "of": [
+    "static-analysis",
+    "dependency-scanning",
+    "secret-scanning",
+    "ai-code-review"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

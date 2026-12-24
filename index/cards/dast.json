@@ -1,0 +1,37 @@
+{
+ "id": "dast",
+ "topic": "security-testing",
+ "name": "Dynamic scanning",
+ "when": "later",
+ "say": "Poke my running website for holes",
+ "what": "A tool visits your running app from outside, sends awkward requests and watches the answers. It needs no source code, but only finds what it can reach, so pages behind a login are easily missed.",
+ "tell": "Run it against a staging copy with made-up data. Start with a passive scan, then active scans on that copy only, since they can change or damage data. Give the tool a test login so it sees the private pages. Only test systems you own or have written permission to test.",
+ "words": "dast web vulnerability scanner black box running app scan site staging",
+ "image": "pictures/dast.svg",
+ "aka": [
+  "DAST"
+ ],
+ "pick": "Pick this to check what an outsider can actually reach.",
+ "links": [
+  "static-analysis",
+  "penetration-test"
+ ],
+ "url": "https://community.owasp.org/Vulnerability_Scanning_Tools",
+ "next": [
+  {
+   "ask": "Which scanner?",
+   "of": [
+    "zap",
+    "nuclei"
+   ]
+  },
+  {
+   "ask": "Want to poke by hand too?",
+   "of": [
+    "burp-suite"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

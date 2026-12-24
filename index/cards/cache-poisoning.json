@@ -1,0 +1,31 @@
+{
+ "id": "cache-poisoning",
+ "topic": "web-attacks",
+ "name": "Cache poisoning",
+ "when": "later",
+ "say": "Everyone is being served their nasty page",
+ "what": "A shared cache saves one reply and hands it to many people. If something a sender controls changes the page but isn't part of the cache's lookup key, their version gets saved for everyone.",
+ "tell": "Cache only replies that don't vary by user or by odd request headers. Put anything that changes the reply into the cache key, strip headers you don't use, and mark private pages Cache-Control: no-store.",
+ "words": "shared stored response unkeyed header serve others edge poisoned page",
+ "image": "pictures/cache-poisoning.svg",
+ "url": "https://portswigger.net/web-security/web-cache-poisoning",
+ "pick": "Check this if a CDN or proxy caches your pages.",
+ "links": [
+  "cache",
+  "http-request-smuggling"
+ ],
+ "aka": [
+  "Web cache poisoning"
+ ],
+ "next": [
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "burp-suite",
+    "penetration-test"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

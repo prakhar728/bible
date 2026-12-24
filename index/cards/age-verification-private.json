@@ -1,0 +1,28 @@
+{
+ "id": "age-verification-private",
+ "topic": "privacy-tech",
+ "name": "Private age check",
+ "when": "either",
+ "say": "Prove I'm over 18 without showing my ID",
+ "what": "A trusted issuer checks your age; later your phone shows \"over 18\" without your name or birth date. It depends on who issued it and whether the phone is shared, and the site may still see your IP address.",
+ "tell": "Ask only for over or under. Use a scheme your law or regulator accepts (the EU blueprint proves ECDSA-signed credentials in zero knowledge), keep the signature algorithm easy to swap, and store just the result. Avoid BN254 proofs. Rules differ by country.",
+ "words": "zero knowledge age proof anonymous adult gate eu wallet over 18 no upload",
+ "image": "pictures/age-verification-private.svg",
+ "links": [
+  "age-verification",
+  "bn254",
+  "post-quantum"
+ ],
+ "url": "https://digital-strategy.ec.europa.eu/en/policies/eu-age-verification",
+ "next": [
+  {
+   "ask": "How will the phone prove it?",
+   "of": [
+    "selective-disclosure",
+    "zero-knowledge-proof",
+    "anonymous-credential"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

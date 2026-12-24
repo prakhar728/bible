@@ -1,0 +1,39 @@
+{
+ "id": "cloud-posture",
+ "topic": "infra-security",
+ "name": "Cloud posture scan",
+ "aka": [
+  "CSPM"
+ ],
+ "when": "later",
+ "say": "Check my cloud for dumb mistakes",
+ "what": "A tool reads your cloud account settings and lists risky ones: open storage, wide-open ports, missing encryption or a second sign-in factor. It finds misconfiguration, not bugs in your code. Expect many findings.",
+ "tell": "Scan every cloud account with read-only access on a schedule. Triage by exposure: anything public or with admin rights first. Fix in the infrastructure code so it stays fixed, note accepted risks with an owner and alert when a new serious finding appears.",
+ "words": "cspm misconfiguration audit aws azure gcp account scanner findings compliance",
+ "image": "pictures/cloud-posture.svg",
+ "url": "https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html",
+ "links": [
+  "prowler",
+  "iac-scanning",
+  "public-bucket"
+ ],
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "What is it likely to find?",
+   "of": [
+    "public-bucket",
+    "exposed-secrets"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What does it often find?",
+   "of": [
+    "public-bucket",
+    "metadata-service"
+   ],
+   "maybe": true
+  }
+ ]
+}

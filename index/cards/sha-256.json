@@ -1,0 +1,49 @@
+{
+ "id": "sha-256",
+ "topic": "cryptography",
+ "name": "SHA-256",
+ "when": "now",
+ "say": "A fingerprint that shows if a file changed",
+ "what": "Turns any data into a 256-bit code; change one letter and the code is completely different. It hides nothing secret by itself, is far too fast for passwords, and alone cannot prove who made it.",
+ "tell": "Use SHA-256 for checksums and content addresses, and compare against a value from a source you trust. To prove who sent data, use HMAC or a signature, never SHA-256(secret + message): that can be extended. For passwords use Argon2id.",
+ "words": "sha2 digest file integrity verify download fingerprint fips 180",
+ "image": "pictures/sha-256.svg",
+ "url": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final",
+ "pick": "Safe default: supported everywhere, and a NIST standard.",
+ "ready": [
+  {
+   "name": "noble-hashes",
+   "by": "Paul Miller",
+   "url": "https://paulmillr.com/noble/",
+   "code": "https://github.com/paulmillr/noble-hashes",
+   "licence": "MIT",
+   "note": "JavaScript and TypeScript hashes."
+  }
+ ],
+ "links": [
+  "hash-function",
+  "hmac",
+  "blake3"
+ ],
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "web-crypto",
+    "libsodium",
+    "rustcrypto",
+    "openssl",
+    "noble-curves"
+   ]
+  },
+  {
+   "ask": "Need a different hash?",
+   "of": [
+    "blake3",
+    "keccak-256"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

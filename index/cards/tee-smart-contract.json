@@ -1,0 +1,18 @@
+{
+ "id": "tee-smart-contract",
+ "topic": "confidential-computing",
+ "name": "TEE coprocessor",
+ "when": "later",
+ "say": "Let a locked box do my contract's hard work",
+ "what": "Heavy or private work runs in a TEE off the blockchain, and a contract accepts the result when it carries a valid signature from attested code. Break the hardware and false results pass.",
+ "tell": "Verify the attestation when registering the enclave's key, on chain or through a verifier you trust. Include a nonce and inputs in signed results, allow revoking code versions and TCB levels, and cap what one bad result can move.",
+ "words": "off chain compute onchain attestation rofl verified result trusted hardware",
+ "image": "pictures/tee-smart-contract.svg",
+ "url": "https://docs.oasis.io/build/rofl/",
+ "links": [
+  "verifier-contract",
+  "zkvm",
+  "oracle-chain"
+ ],
+ "colour": "#56c7c0"
+}

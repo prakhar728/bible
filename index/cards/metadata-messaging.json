@@ -1,0 +1,30 @@
+{
+ "id": "metadata-messaging",
+ "topic": "private-messaging",
+ "name": "Metadata",
+ "when": "now",
+ "say": "Who I talk to is private too",
+ "what": "Data about a message rather than its words: who, to whom, when, how often, how big and from where. End-to-end encryption usually leaves most of it visible, and it can reveal a great deal.",
+ "tell": "List every field your servers, logs, push service and hosts can see for one message. Remove what you don't need, shorten how long you keep the rest, and avoid building a contact graph on the server. Never describe the app as anonymous just because messages are encrypted. Encrypting the words is a separate job: these options hide who, not what.",
+ "words": "who talks to whom when traffic data contact graph logs call records data about data",
+ "image": "pictures/metadata-messaging.svg",
+ "url": "https://ssd.eff.org/module/why-metadata-matters",
+ "links": [
+  "traffic-analysis",
+  "exif",
+  "data-minimisation"
+ ],
+ "pick": "Pick this if who talks to whom matters as much as the words.",
+ "next": [
+  {
+   "ask": "How will you hide it?",
+   "of": [
+    "sealed-sender",
+    "simplex-chat",
+    "onion-routing",
+    "mixnet"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

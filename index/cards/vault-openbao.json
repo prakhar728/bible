@@ -1,0 +1,47 @@
+{
+ "id": "vault-openbao",
+ "topic": "infra-security",
+ "name": "OpenBao",
+ "when": "either",
+ "say": "An open-source vault for all our keys",
+ "what": "A server that stores secrets, hands out short-lived ones, issues certificates and encrypts data for your apps. A fork of HashiCorp Vault. It is powerful, but you must run it, unseal it and back it up.",
+ "tell": "Run OpenBao as the one place for secrets. Give each app its own identity and a policy with only the paths it needs, switch on audit logging, set up auto-unseal or store the unseal key shares with different people, and test restoring from a snapshot before relying on it.",
+ "words": "hashicorp vault self hosted secret server store passwords open source bao",
+ "image": "pictures/vault-openbao.svg",
+ "url": "https://openbao.org/docs/what-is-openbao/",
+ "ready": [
+  {
+   "name": "OpenBao",
+   "by": "OpenBao project (OpenSSF)",
+   "url": "https://openbao.org/",
+   "code": "https://github.com/openbao/openbao",
+   "licence": "MPL-2.0",
+   "note": "Self-hosted fork of Vault."
+  }
+ ],
+ "links": [
+  "secrets-manager",
+  "kms",
+  "envelope-encryption"
+ ],
+ "pick": "Pick this to self-host and hand out short-lived logins.",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "What should it issue for you?",
+   "of": [
+    "dynamic-secrets",
+    "certificate-automation",
+    "ssh-certificates"
+   ]
+  },
+  {
+   "ask": "How will you catch a leaked key?",
+   "of": [
+    "secret-scanning",
+    "gitleaks"
+   ],
+   "maybe": true
+  }
+ ]
+}

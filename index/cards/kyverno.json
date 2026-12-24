@@ -1,0 +1,29 @@
+{
+ "id": "kyverno",
+ "topic": "infra-security",
+ "name": "Kyverno",
+ "when": "either",
+ "say": "Write cluster rules without a new language",
+ "what": "A policy engine for Kubernetes whose rules are written as Kubernetes resources. It can block, fix or create things as they are applied, and check image signatures. One more component in the critical path of your cluster.",
+ "tell": "Install Kyverno and write policies as YAML in the repository, using the newer CEL types such as ValidatingPolicy rather than ClusterPolicy. Roll each one out in audit mode, review the reports, then switch to enforce. Run more than one replica, exclude system namespaces deliberately and test policies in CI before applying them.",
+ "words": "k8s policy engine validate mutate generate verify images cncf",
+ "image": "pictures/kyverno.svg",
+ "url": "https://kyverno.io/docs/introduction/",
+ "ready": [
+  {
+   "name": "Kyverno",
+   "by": "Kyverno project (CNCF)",
+   "url": "https://kyverno.io",
+   "code": "https://github.com/kyverno/kyverno",
+   "licence": "Apache-2.0",
+   "note": "Kubernetes rules as resources."
+  }
+ ],
+ "links": [
+  "admission-control",
+  "open-policy-agent",
+  "sigstore"
+ ],
+ "pick": "Pick this to write Kubernetes rules as YAML.",
+ "colour": "#74a9f7"
+}

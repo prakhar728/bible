@@ -5,7 +5,7 @@
  "when": "now",
  "say": "Type commands on a computer far away",
  "what": "Secure Shell: a locked (encrypted) way to control another computer by typing commands, and to copy files. If it's open to the internet with only a password, bots keep guessing, so use a key file instead.",
- "tell": "Log in to your own server with an SSH key (ssh-keygen -t ed25519, with a passphrase). Once the key works, turn off password logins (PasswordAuthentication no), keeping your current session open while you test. Never put a private key in the code or repository.",
+ "tell": "Log in with an SSH key (ssh-keygen -t ed25519, with a passphrase), and keep OpenSSH updated so newer key types are easy to swap in. Once the key works, turn off password logins, keeping your session open while you test. Never put a private key in the code.",
  "words": "secure shell remote login server shell key scp sftp connect linux box",
  "image": "pictures/ssh.svg",
  "aka": [
@@ -14,8 +14,26 @@
  "links": [
   "terminal",
   "virtual-private-server",
-  "firewall"
+  "post-quantum"
  ],
  "url": "https://en.wikipedia.org/wiki/Secure_Shell",
- "colour": "#56c7c0"
+ "colour": "#56c7c0",
+ "next": [
+  {
+   "ask": "How will people get in?",
+   "of": [
+    "ssh-certificates",
+    "bastion-host",
+    "mesh-vpn"
+   ]
+  },
+  {
+   "ask": "What else should you lock?",
+   "of": [
+    "server-hardening",
+    "security-key"
+   ],
+   "maybe": true
+  }
+ ]
 }

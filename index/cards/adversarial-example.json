@@ -1,0 +1,32 @@
+{
+ "id": "adversarial-example",
+ "topic": "ai-security",
+ "name": "Adversarial example",
+ "when": "later",
+ "say": "Tiny changes that fool the AI",
+ "what": "An input altered, often so slightly that people don’t notice, so a model gets it confidently wrong: a few stickers on a sign, faint noise on a photo. Defences help against known attacks, less against new ones.",
+ "tell": "Test models that act on images or audio with adversarial inputs, not just clean ones. For anything that matters, do not let one model’s answer decide alone: add a second signal, limits on tries and a human check.",
+ "words": "evasion attack fool classifier stickers noise image recognition perturbation",
+ "image": "pictures/adversarial-example.svg",
+ "try": {
+  "off": "pictures/adversarial-example-off.svg",
+  "on": "pictures/adversarial-example-on.svg",
+  "see": "The same sign. On, two small stickers make the model read it wrongly."
+ },
+ "url": "https://en.wikipedia.org/wiki/Adversarial_machine_learning",
+ "links": [
+  "data-poisoning",
+  "jailbreak"
+ ],
+ "ready": [
+  {
+   "name": "Adversarial Robustness Toolbox",
+   "by": "LF AI & Data",
+   "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox",
+   "code": "https://github.com/Trusted-AI/adversarial-robustness-toolbox",
+   "licence": "MIT",
+   "note": "Python. Attacks and defences to test with."
+  }
+ ],
+ "colour": "#ee8db6"
+}

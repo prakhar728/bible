@@ -1,0 +1,39 @@
+{
+ "id": "falco",
+ "topic": "infra-security",
+ "name": "Falco",
+ "when": "either",
+ "say": "A free alarm for strange server behaviour",
+ "what": "An open-source CNCF tool that reads kernel events and compares them with rules, then alerts, for example on a shell in a container or a read of a password file. It detects; it does not block by itself.",
+ "tell": "Run Falco on every node with the modern eBPF probe where the kernel supports it. Keep its standard rules, add your own for your app, silence noise with narrow exceptions, forward alerts to your alerting system and watch for dropped events.",
+ "words": "cncf syscall rules alerts k8s container shell detection ebpf agent",
+ "image": "pictures/falco.svg",
+ "url": "https://falco.org/docs/",
+ "ready": [
+  {
+   "name": "Falco",
+   "by": "Falco project (CNCF)",
+   "url": "https://falco.org",
+   "code": "https://github.com/falcosecurity/falco",
+   "licence": "Apache-2.0",
+   "note": "Linux hosts and Kubernetes."
+  }
+ ],
+ "links": [
+  "runtime-security",
+  "sigma-rules",
+  "alert-fatigue"
+ ],
+ "pick": "Pick this for alerts on odd behaviour in containers.",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "Where will the alerts go?",
+   "of": [
+    "siem",
+    "playbook-soar"
+   ],
+   "maybe": true
+  }
+ ]
+}

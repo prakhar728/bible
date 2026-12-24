@@ -1,0 +1,27 @@
+{
+ "id": "ip-truncation",
+ "topic": "privacy-product",
+ "name": "IP anonymisation",
+ "when": "either",
+ "say": "Don’t save their exact internet address",
+ "what": "Cutting the end off an IP address before storing it, so it points to many people instead of one connection. What is left can often still count as personal data.",
+ "tell": "If you don’t need the address, don’t store it. Otherwise zero the last part before writing, everywhere: server logs, analytics, error tools. Look up rough location first only if you need it. Call it masked, not anonymous. Matomo: turn on IP masking for 2 bytes or more.",
+ "words": "mask visitor address shorten anonymize truncation last octet location",
+ "image": "pictures/ip-truncation.svg",
+ "aka": [
+  "IP masking"
+ ],
+ "pick": "Pick this if you need rough region or abuse counts, not identities.",
+ "links": [
+  "data-anonymization",
+  "pseudonymisation",
+  "log-scrubbing"
+ ],
+ "url": "https://matomo.org/faq/general/configure-privacy-settings-in-matomo/",
+ "try": {
+  "off": "pictures/ip-truncation-off.svg",
+  "on": "pictures/ip-truncation-on.svg",
+  "see": "The same visit is stored. On, the end of the address is cut off."
+ },
+ "colour": "#56c7c0"
+}

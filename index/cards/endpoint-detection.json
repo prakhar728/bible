@@ -1,0 +1,37 @@
+{
+ "id": "endpoint-detection",
+ "topic": "threat-response",
+ "name": "Endpoint detection",
+ "aka": [
+  "EDR",
+  "Endpoint detection and response"
+ ],
+ "when": "later",
+ "say": "Catch nasty stuff running on laptops",
+ "what": "An agent on each computer records what programs do, spots suspicious behaviour and can cut a machine off. It sees more than antivirus, and collects a lot, so tell staff what is watched.",
+ "tell": "Put an agent on every laptop and server, alert on suspicious process and file behaviour, be able to isolate a machine remotely, and check weekly which machines stopped reporting. Tell staff what is collected.",
+ "words": "edr antivirus agent malware laptop server monitoring isolate device xdr",
+ "image": "pictures/endpoint-detection.svg",
+ "url": "https://en.wikipedia.org/wiki/Endpoint_detection_and_response",
+ "links": [
+  "intrusion-detection",
+  "forensics"
+ ],
+ "next": [
+  {
+   "ask": "How do you see what's running?",
+   "of": [
+    "wazuh",
+    "osquery"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "alert-fatigue"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

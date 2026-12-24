@@ -1,0 +1,29 @@
+{
+ "id": "tink",
+ "topic": "cryptography",
+ "name": "Tink",
+ "when": "either",
+ "say": "A library that makes misuse harder",
+ "what": "Google's library where you ask for a job, not an algorithm, and keys come in versioned sets so they can be rotated. Covers Java, Go, C++ and Python; features differ between them.",
+ "tell": "Pick a primitive (AEAD, MAC, signature, hybrid) with a recommended key template, keep keysets encrypted with a cloud KMS key, and use the current per-language repositories: the old combined repository is archived.",
+ "words": "google keyset primitives java golang misuse resistant kms library",
+ "image": "pictures/tink.svg",
+ "url": "https://developers.google.com/tink/what-is",
+ "pick": "Pick this for Java or Go, or when keys must rotate.",
+ "ready": [
+  {
+   "name": "Tink for Java",
+   "by": "Google and contributors",
+   "url": "https://developers.google.com/tink",
+   "code": "https://github.com/tink-crypto/tink-java",
+   "licence": "Apache-2.0",
+   "note": "Also Go, C++ and Python repositories."
+  }
+ ],
+ "links": [
+  "libsodium",
+  "envelope-encryption",
+  "crypto-agility"
+ ],
+ "colour": "#74a9f7"
+}

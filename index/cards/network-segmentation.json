@@ -1,0 +1,33 @@
+{
+ "id": "network-segmentation",
+ "topic": "infra-security",
+ "name": "Network segmentation",
+ "when": "later",
+ "say": "If one machine falls, contain it",
+ "what": "Splitting a network into zones that can only talk where a rule allows it. An intruder who gets one machine cannot simply walk to the rest. Too many holes in the rules undo the whole idea.",
+ "tell": "Split the system into zones (public, application, data, admin). Deny traffic between zones by default and allow only the listed source, destination and port. Keep production apart from test and office devices, and review the rules as services change.",
+ "words": "vlan zones isolate lateral movement dmz tiers office guest network split",
+ "image": "pictures/network-segmentation.svg",
+ "try": {
+  "off": "pictures/network-segmentation-off.svg",
+  "on": "pictures/network-segmentation-on.svg",
+  "see": "One computer is infected. On, the spread stops at the wall."
+ },
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Network_Segmentation_Cheat_Sheet.html",
+ "links": [
+  "zero-trust",
+  "blast-radius",
+  "firewall"
+ ],
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How will you draw the walls?",
+   "of": [
+    "private-subnet",
+    "security-group",
+    "network-policy"
+   ]
+  }
+ ]
+}

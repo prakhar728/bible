@@ -1,0 +1,28 @@
+{
+ "id": "fhevm",
+ "topic": "privacy-tech",
+ "name": "FHEVM",
+ "when": "either",
+ "say": "A smart contract with hidden balances",
+ "what": "Zama's Solidity library for computing on encrypted values in EVM contracts. Heavy work and decryption happen off-chain, in services you have to trust. The contract sets who may see each value.",
+ "tell": "Use FHEVM's encrypted types and grant access to every new encrypted value, including to the contract itself, or later calls revert. Test locally with the cleartext mock first. Addresses and calls stay public. Commercial use needs Zama's patent licence; check its notice on the curve behind input proofs.",
+ "words": "zama confidential token private encrypted solidity on-chain secret amounts balances",
+ "image": "pictures/fhevm.svg",
+ "links": [
+  "solidity",
+  "private-smart-contract",
+  "tee-smart-contract"
+ ],
+ "url": "https://docs.zama.org/protocol/protocol/overview",
+ "pick": "Pick this for encrypted values inside Solidity contracts.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "hardhat",
+    "foundry"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

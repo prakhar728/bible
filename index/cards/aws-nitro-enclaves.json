@@ -1,0 +1,29 @@
+{
+ "id": "aws-nitro-enclaves",
+ "topic": "confidential-computing",
+ "name": "AWS Nitro Enclaves",
+ "when": "either",
+ "say": "A sealed side room on my AWS server",
+ "what": "A locked-down mini virtual machine split off an EC2 server. It gets only CPUs and memory, so no GPU. It has no disk, no network and no login: it talks only to its parent over a local socket. You trust AWS itself.",
+ "tell": "Build the app into an enclave image, send requests over vsock through the parent, and tie AWS KMS keys to the enclave's measurements in the key policy. Never run production with debug or console mode. Store state outside, encrypted, with rollback checks.",
+ "words": "nitro ec2 vsock isolated vm amazon parent instance",
+ "image": "pictures/aws-nitro-enclaves.svg",
+ "url": "https://docs.aws.amazon.com/enclaves/latest/user/nitro-enclave.html",
+ "links": [
+  "key-release-policy",
+  "measurement-enclave",
+  "attestation-quote"
+ ],
+ "pick": "Already on AWS, with keys in AWS KMS.",
+ "next": [
+  {
+   "ask": "What needs care?",
+   "of": [
+    "debug-mode-enclave",
+    "enclave-logging",
+    "rollback-attack-enclave"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

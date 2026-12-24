@@ -1,0 +1,32 @@
+{
+ "id": "sigstore",
+ "topic": "security-testing",
+ "name": "Sigstore",
+ "when": "later",
+ "say": "Sign my releases without guarding keys",
+ "what": "A free service and tools for signing software with short-lived keys tied to your login, recorded in a public log. A valid signature says who signed, not that the thing is safe.",
+ "tell": "Sign in CI with cosign keyless signing, and verify before deploying by naming the exact identity and issuer you expect. Public signing writes that identity into a public log, so check that is acceptable.",
+ "words": "cosign keyless signing fulcio rekor transparency log verify signature",
+ "image": "pictures/sigstore.svg",
+ "ready": [
+  {
+   "name": "Cosign",
+   "by": "Sigstore",
+   "url": "https://docs.sigstore.dev",
+   "code": "https://github.com/sigstore/cosign",
+   "licence": "Apache-2.0",
+   "note": "Signs images and other files."
+  }
+ ],
+ "links": [
+  "provenance-attestation",
+  "digital-signature"
+ ],
+ "try": {
+  "off": "pictures/sigstore-off.svg",
+  "on": "pictures/sigstore-on.svg",
+  "see": "A package is swapped on the way. On, the broken seal gets it turned away."
+ },
+ "url": "https://docs.sigstore.dev/about/overview/",
+ "colour": "#f5a25d"
+}

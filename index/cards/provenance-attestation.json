@@ -1,0 +1,18 @@
+{
+ "id": "provenance-attestation",
+ "topic": "security-testing",
+ "name": "Build provenance",
+ "when": "later",
+ "say": "Prove this file came from my code",
+ "what": "A signed record saying which source, builder and steps produced a file. It links the download back to where it came from, but does not say the code is good, and it helps only if someone checks it.",
+ "tell": "Have the CI service generate a signed attestation for each release, and verify it before installing or deploying: expected repository, workflow and file digest. On GitHub, artifact attestations do this.",
+ "words": "attestation signed build record origin in-toto digest",
+ "image": "pictures/provenance-attestation.svg",
+ "links": [
+  "slsa",
+  "sigstore",
+  "reproducible-build"
+ ],
+ "url": "https://docs.github.com/en/actions/concepts/security/artifact-attestations",
+ "colour": "#f5a25d"
+}

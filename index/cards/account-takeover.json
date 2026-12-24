@@ -1,0 +1,55 @@
+{
+ "id": "account-takeover",
+ "topic": "threat-response",
+ "name": "Account takeover",
+ "aka": [
+  "ATO"
+ ],
+ "when": "now",
+ "say": "Someone got into my user’s account",
+ "what": "A stranger takes control of a real account with a reused or phished password, a stolen session or a weak reset. They look like the real user, so watch what changes as well as who signs in.",
+ "tell": "If it has happened: from a clean device reset the password, end all sessions, undo changes to email, phone, two-factor, mail forwarding and payout details, and tell the user. To prevent it: offer passkeys or two-factor, block leaked passwords, rate-limit sign-in and reset, and re-check identity before account changes.",
+ "words": "ato hacked account compromised stolen login hijacked profile credential theft",
+ "image": "pictures/account-takeover.svg",
+ "url": "https://en.wikipedia.org/wiki/Account_takeover",
+ "links": [
+  "step-up-auth",
+  "session-revocation"
+ ],
+ "next": [
+  {
+   "ask": "What do you do first?",
+   "of": [
+    "session-revocation",
+    "password-reset"
+   ]
+  },
+  {
+   "ask": "How can it happen?",
+   "of": [
+    "credential-stuffing",
+    "phishing",
+    "session-hijacking",
+    "sim-swap"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "passkey",
+    "two-factor",
+    "brute-force-lockout",
+    "risk-based-auth"
+   ]
+  },
+  {
+   "ask": "How do you spot it?",
+   "of": [
+    "impossible-travel",
+    "device-fingerprint-fraud"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

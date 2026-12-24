@@ -1,0 +1,38 @@
+{
+ "id": "bls-signature",
+ "topic": "cryptography",
+ "name": "BLS signature",
+ "when": "later",
+ "say": "Squash thousands of signatures into one",
+ "what": "Signatures that can be added together into one short signature and checked at once. Verifying is costly compared with other methods, and naive combining allows forgery by rogue keys.",
+ "seen": "Ethereum validators sign with it.",
+ "tell": "Use it where many parties sign and space matters. Follow one published ciphersuite exactly, require proof of possession or another listed defence against rogue keys, and use a mature BLS12-381 library. Its IETF document is still a draft. Keep the method replaceable and check current guidance.",
+ "words": "boneh lynn shacham aggregate aggregation validators bls12-381 pairing",
+ "image": "pictures/bls-signature.svg",
+ "url": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/keys/",
+ "pick": "Pick this to combine very many signatures.",
+ "ready": [
+  {
+   "name": "blst",
+   "by": "Supranational",
+   "url": "https://github.com/supranational/blst",
+   "code": "https://github.com/supranational/blst",
+   "licence": "Apache-2.0",
+   "note": "C and assembly, with language bindings."
+  },
+  {
+   "name": "noble-curves",
+   "by": "Paul Miller",
+   "url": "https://paulmillr.com/noble/",
+   "code": "https://github.com/paulmillr/noble-curves",
+   "licence": "MIT",
+   "note": "JavaScript and TypeScript. Audited."
+  }
+ ],
+ "links": [
+  "post-quantum",
+  "schnorr-signature",
+  "proof-of-stake"
+ ],
+ "colour": "#74a9f7"
+}

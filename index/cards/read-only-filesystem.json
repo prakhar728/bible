@@ -1,0 +1,31 @@
+{
+ "id": "read-only-filesystem",
+ "topic": "infra-security",
+ "name": "Read-only filesystem",
+ "when": "later",
+ "say": "Don’t let anyone change the files",
+ "what": "The running app cannot write to its own disk, apart from folders you name. An intruder has trouble planting files or editing the code. Apps that quietly write caches or logs will crash until you allow those paths.",
+ "tell": "Run the container with a read-only root filesystem (docker run --read-only, Kubernetes readOnlyRootFilesystem: true). Mount a small temporary folder for scratch files, send logs to stdout, keep real data in a volume or database, and test every feature afterwards.",
+ "words": "immutable root fs docker readonly tmpfs tamper write protect malware drop files",
+ "image": "pictures/read-only-filesystem.svg",
+ "try": {
+  "off": "pictures/read-only-filesystem-off.svg",
+  "on": "pictures/read-only-filesystem-on.svg",
+  "see": "An intruder tries to edit a program file. On, the page is under glass."
+ },
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html",
+ "links": [
+  "hardened-image"
+ ],
+ "pick": "Pick this so intruders cannot easily plant files.",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How will you check it stays on?",
+   "of": [
+    "cis-benchmark",
+    "admission-control"
+   ]
+  }
+ ]
+}

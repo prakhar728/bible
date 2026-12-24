@@ -1,0 +1,30 @@
+{
+ "id": "x25519",
+ "topic": "cryptography",
+ "name": "X25519",
+ "when": "either",
+ "say": "The usual modern way to agree on a key",
+ "what": "Key exchange on Curve25519, with 32-byte keys. It is fast and designed to be hard to misuse. It does not identify anyone, and a large quantum computer would break it.",
+ "tell": "For secrets that must stay private for years, use a hybrid with ML-KEM (in TLS: X25519MLKEM768). Run results through HKDF with a purpose label and reject all zeros. Under FIPS rules check which curves are approved. Make the algorithm easy to swap and check current guidance.",
+ "words": "curve25519 ecdh montgomery ephemeral handshake 32 byte",
+ "image": "pictures/x25519.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc7748",
+ "pick": "Classic default. For long-lived secrets, pair it with ML-KEM.",
+ "links": [
+  "post-quantum",
+  "ml-kem",
+  "key-derivation"
+ ],
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "libsodium",
+    "web-crypto",
+    "noble-curves",
+    "openssl"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

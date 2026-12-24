@@ -1,0 +1,19 @@
+{
+ "id": "immutable-infrastructure",
+ "topic": "infra-security",
+ "name": "Immutable infrastructure",
+ "aka": [
+  "Immutable server"
+ ],
+ "when": "later",
+ "say": "Never patch a server, just replace it",
+ "what": "Servers are never edited after they are deployed. To change anything you build a new image and swap the old one out. No mystery drift and easy rollback, but data must live elsewhere and builds must be quick.",
+ "tell": "Build servers or containers from code, deploy them as versioned images and never log in to change one. Patch by rebuilding and replacing, keep state in databases and volumes, send logs off the machine, and keep the previous image for rollback.",
+ "words": "replace not repair golden image phoenix server cattle not pets drift rebuild",
+ "image": "pictures/immutable-infrastructure.svg",
+ "url": "https://martinfowler.com/bliki/ImmutableServer.html",
+ "links": [
+  "infrastructure-as-code"
+ ],
+ "colour": "#74a9f7"
+}

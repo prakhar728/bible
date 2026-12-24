@@ -1,0 +1,23 @@
+{
+ "id": "webrtc-leak",
+ "topic": "private-messaging",
+ "name": "WebRTC leak",
+ "when": "later",
+ "say": "My VPN is on but the site sees my real IP",
+ "what": "The browser's live-call feature looks for every network path to connect people, and with some setups that can show an address your VPN was meant to hide. Browsers now limit this, but check.",
+ "tell": "Test with the VPN on using a WebRTC leak test. In your own app, when callers shouldn't learn each other's address, force relay-only connections (iceTransportPolicy: \"relay\") and pay for TURN. Ask for camera or microphone only when a call starts.",
+ "words": "ice candidate real ip bypass browser leak test stun",
+ "image": "pictures/webrtc-leak.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc8828.html",
+ "links": [
+  "webrtc",
+  "stun-and-turn",
+  "vpn"
+ ],
+ "try": {
+  "off": "pictures/webrtc-leak-off.svg",
+  "on": "pictures/webrtc-leak-on.svg",
+  "see": "Off, a side path slips past the VPN. On, everything goes through it."
+ },
+ "colour": "#78cc8f"
+}

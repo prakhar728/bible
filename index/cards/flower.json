@@ -1,0 +1,38 @@
+{
+ "id": "flower",
+ "topic": "private-ai",
+ "name": "Flower",
+ "when": "either",
+ "say": "A toolkit for training across many devices",
+ "what": "A framework for federated learning that works with PyTorch and other libraries, with simulation and built-in secure aggregation and differential privacy options. Those protections are choices you must switch on.",
+ "tell": "Simulate rounds on one machine first, then deploy clients with TLS and authentication. Enable secure aggregation and differential privacy explicitly, and set a minimum number of clients per round.",
+ "words": "fl framework flwr python clients server rounds",
+ "image": "pictures/flower.svg",
+ "url": "https://flower.ai/docs/framework/tutorial-series-what-is-federated-learning.html",
+ "ready": [
+  {
+   "name": "Flower",
+   "by": "Flower Labs",
+   "url": "https://flower.ai",
+   "code": "https://github.com/flwrlabs/flower",
+   "licence": "Apache-2.0",
+   "note": "Works with PyTorch, scikit-learn and more."
+  }
+ ],
+ "links": [
+  "federated-learning",
+  "secure-aggregation",
+  "dp-sgd"
+ ],
+ "pick": "The usual start: any ML library, simulate then deploy.",
+ "next": [
+  {
+   "ask": "What protects each update?",
+   "of": [
+    "secure-aggregation",
+    "dp-sgd"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

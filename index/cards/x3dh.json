@@ -1,0 +1,18 @@
+{
+ "id": "x3dh",
+ "topic": "private-messaging",
+ "name": "X3DH",
+ "when": "either",
+ "say": "Start a secret chat while they're offline",
+ "what": "Extended Triple Diffie-Hellman: people leave signed public keys on a server, so others can start a secret chat while they're offline. Signal's newer PQXDH also protects recorded chats from future quantum computers. The server sees who asks for keys.",
+ "tell": "For a new design prefer PQXDH, the post-quantum successor to X3DH, from a maintained library. Sign the prekey and verify that signature, delete one-time prekeys after use and refill them before they run out. Users must still verify identity keys, or the server can swap them.",
+ "words": "prekeys key agreement handshake offline first message triple diffie hellman pqxdh",
+ "image": "pictures/x3dh.svg",
+ "url": "https://signal.org/docs/specifications/x3dh/",
+ "links": [
+  "diffie-hellman",
+  "double-ratchet",
+  "post-quantum"
+ ],
+ "colour": "#78cc8f"
+}

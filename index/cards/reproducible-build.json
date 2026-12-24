@@ -1,0 +1,23 @@
+{
+ "id": "reproducible-build",
+ "topic": "confidential-computing",
+ "name": "Reproducible build",
+ "when": "later",
+ "say": "Does this app really match the public code?",
+ "what": "Anyone can build the same source and get exactly the same bytes, so a measurement can be traced back to code people can read. Timestamps, file order and floating versions easily break it.",
+ "tell": "Pin every dependency and base image by digest, fix timestamps and file order, build in a defined environment, and have CI build twice and compare hashes. Publish the source, the build steps and the expected measurement together.",
+ "words": "deterministic build verifiable build same bytes source matches binary",
+ "image": "pictures/reproducible-build.svg",
+ "try": {
+  "off": "pictures/reproducible-build-off.svg",
+  "on": "pictures/reproducible-build-on.svg",
+  "see": "Two people build the same code. Off, the fingerprints differ. On, they are identical."
+ },
+ "url": "https://reproducible-builds.org/docs/definition/",
+ "links": [
+  "measurement-enclave",
+  "sbom",
+  "open-source-trust"
+ ],
+ "colour": "#56c7c0"
+}

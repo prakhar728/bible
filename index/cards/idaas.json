@@ -1,0 +1,32 @@
+{
+ "id": "idaas",
+ "topic": "identity-access",
+ "name": "Identity as a service",
+ "when": "either",
+ "say": "Let another company run our login",
+ "what": "A provider hosts sign-in and your app connects to it. It is quick to start and they patch it, but you pay as you grow, their outage is yours, and moving users out later can be hard.",
+ "tell": "Connect with OpenID Connect or the provider’s official SDK. Examples: Auth0, Clerk, Amazon Cognito or Firebase Authentication for customers; Okta or Microsoft Entra ID for staff. First check price at your user count, where data sits, and how to export users.",
+ "words": "hosted login managed auth provider auth0 clerk cognito okta entra saas sign in",
+ "url": "https://www.idmanagement.gov/playbooks/cloud/",
+ "aka": [
+  "IDaaS"
+ ],
+ "links": [
+  "identity-provider",
+  "oidc",
+  "auth-library"
+ ],
+ "pick": "Pick this to avoid running a login server yourself.",
+ "image": "pictures/idaas.svg",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-takeover",
+    "oauth-misconfig"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

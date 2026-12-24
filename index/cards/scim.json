@@ -1,0 +1,37 @@
+{
+ "id": "scim",
+ "topic": "identity-access",
+ "name": "SCIM",
+ "when": "later",
+ "say": "When someone leaves, remove them everywhere",
+ "what": "A standard way for a company’s directory to create, update and switch off accounts in other apps by itself. Single sign-on alone lets people in; it doesn’t clean up the old account or its sessions.",
+ "tell": "Offer a SCIM 2.0 endpoint (/Users, and /Groups if customers need them) for business customers, protected by its own token. When a user is made inactive, block new sign-ins yourself and end their sessions and API keys at once. Test with the real directory.",
+ "words": "provisioning deprovisioning offboarding joiner leaver user sync directory sync auto create accounts hr",
+ "image": "pictures/scim.svg",
+ "url": "https://datatracker.ietf.org/doc/html/rfc7644",
+ "aka": [
+  "System for Cross-domain Identity Management"
+ ],
+ "links": [
+  "single-sign-on",
+  "access-review",
+  "session-revocation"
+ ],
+ "try": {
+  "off": "pictures/scim-off.svg",
+  "on": "pictures/scim-on.svg",
+  "see": "HR removes one person. Off, their accounts linger. On, every app drops them."
+ },
+ "next": [
+  {
+   "ask": "What offers SCIM for you?",
+   "of": [
+    "keycloak",
+    "zitadel",
+    "better-auth",
+    "ory"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "machine-unlearning",
+ "topic": "private-ai",
+ "name": "Machine unlearning",
+ "when": "later",
+ "say": "Make the model forget about one person",
+ "what": "Methods that try to remove some training data's influence without retraining from scratch. Most are approximate: the fact can resurface under other prompts or later tuning. Retraining without the data is the surest route.",
+ "tell": "Keep a record of which data trained which model, so you can remove it and retrain. If you use an unlearning method, test with many rewordings and leakage attacks and say it is approximate. Prefer storing personal facts outside the weights.",
+ "words": "forget me delete data from model ai remove training example",
+ "image": "pictures/machine-unlearning.svg",
+ "url": "https://arxiv.org/abs/1912.03817",
+ "ready": [
+  {
+   "name": "OpenUnlearning",
+   "by": "CMU Locus Lab",
+   "url": "https://github.com/locuslab/open-unlearning",
+   "code": "https://github.com/locuslab/open-unlearning",
+   "licence": "MIT",
+   "note": "Research benchmarks for forgetting."
+  }
+ ],
+ "links": [
+  "right-to-be-forgotten",
+  "training-data-extraction",
+  "private-rag"
+ ],
+ "colour": "#a793f5"
+}

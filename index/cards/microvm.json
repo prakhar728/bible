@@ -1,0 +1,38 @@
+{
+ "id": "microvm",
+ "topic": "infra-security",
+ "name": "MicroVM",
+ "when": "either",
+ "say": "A tiny computer for each untrusted job",
+ "what": "A very small virtual machine that starts in a blink, with its own kernel and hardware-backed walls. Good for running other people’s code. It needs a host with virtualisation support, and more plumbing than a container.",
+ "seen": "AWS built Firecracker for services like Lambda.",
+ "tell": "Run each customer’s or agent’s code in its own microVM with no host secrets, limits on CPU, memory, disk and time, and network denied by default. Destroy it after the job. Check your host offers hardware virtualisation (KVM) before choosing this.",
+ "words": "firecracker kata lightweight virtual machine isolation serverless agent code execution",
+ "image": "pictures/microvm.svg",
+ "url": "https://firecracker-microvm.github.io/",
+ "ready": [
+  {
+   "name": "Firecracker",
+   "by": "Amazon Web Services",
+   "url": "https://firecracker-microvm.github.io/",
+   "code": "https://github.com/firecracker-microvm/firecracker",
+   "licence": "Apache-2.0",
+   "note": "The engine; you build around it."
+  },
+  {
+   "name": "Kata Containers",
+   "by": "Kata community",
+   "url": "https://katacontainers.io",
+   "code": "https://github.com/kata-containers/kata-containers",
+   "licence": "Apache-2.0",
+   "note": "MicroVMs that act like containers."
+  }
+ ],
+ "links": [
+  "sandboxing",
+  "gvisor",
+  "wasm-sandbox"
+ ],
+ "pick": "Pick this to run strangers’ code with hardware walls.",
+ "colour": "#74a9f7"
+}

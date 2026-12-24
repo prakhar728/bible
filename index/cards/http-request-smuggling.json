@@ -1,0 +1,30 @@
+{
+ "id": "http-request-smuggling",
+ "topic": "web-attacks",
+ "name": "Request smuggling",
+ "when": "later",
+ "say": "My proxy and server disagree about requests",
+ "what": "A front server and the one behind it can disagree on where one request ends and the next begins. Leftover bytes get glued to a stranger's request, which can steal or redirect it.",
+ "tell": "Keep proxies and servers updated, use HTTP/2 the whole way if you can, and have the front reject or normalise ambiguous requests (both Content-Length and Transfer-Encoding, stray newlines). Don't write your own HTTP parsing.",
+ "words": "http desync content length transfer encoding proxy front end back end",
+ "image": "pictures/http-request-smuggling.svg",
+ "url": "https://portswigger.net/web-security/request-smuggling",
+ "pick": "Check this if a proxy or CDN sits before your own server.",
+ "links": [
+  "cache-poisoning"
+ ],
+ "aka": [
+  "HTTP desync"
+ ],
+ "next": [
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "burp-suite",
+    "penetration-test"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

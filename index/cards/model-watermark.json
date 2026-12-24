@@ -1,0 +1,26 @@
+{
+ "id": "model-watermark",
+ "topic": "ai-security",
+ "name": "AI watermark",
+ "when": "later",
+ "say": "Can you tell whether an AI made this?",
+ "what": "A hidden pattern the generator adds to its text, images or audio, which a matching detector can find. It only marks content from tools that add it, and heavy editing or rewriting can weaken or remove it.",
+ "tell": "If your app generates media, keep the provider’s watermark on. Treat a detector hit as one clue: a miss does not mean a person made it. Never punish someone on a detector result alone.",
+ "words": "synthid detect ai generated invisible mark deepfake text image",
+ "image": "pictures/model-watermark.svg",
+ "url": "https://deepmind.google/models/synthid/",
+ "links": [
+  "content-credentials"
+ ],
+ "ready": [
+  {
+   "name": "SynthID Text",
+   "by": "Google DeepMind",
+   "url": "https://github.com/google-deepmind/synthid-text",
+   "code": "https://github.com/google-deepmind/synthid-text",
+   "licence": "Apache-2.0",
+   "note": "Reference code, not for production."
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "forensics",
+ "topic": "threat-response",
+ "name": "Digital forensics",
+ "when": "later",
+ "say": "Work out exactly what happened",
+ "what": "Collecting and studying data from disks, memory and logs in a way that keeps it unchanged, to learn what an attacker did. Poking around first can destroy clues. Bring in a specialist if it may reach court.",
+ "tell": "Disconnecting from the network comes first. Before you reboot, wipe or reinstall, capture memory and disk images and copy logs. Hash every copy, study copies only, keep a timeline with sources, and get professional and legal help if money, people’s data or police are involved.",
+ "words": "dfir investigation evidence disk image memory dump timeline breach analysis",
+ "image": "pictures/forensics.svg",
+ "url": "https://csrc.nist.gov/pubs/sp/800/86/final",
+ "ready": [
+  {
+   "name": "Velociraptor",
+   "by": "Velocidex",
+   "url": "https://docs.velociraptor.app/",
+   "code": "https://github.com/Velocidex/velociraptor",
+   "licence": "AGPL-3.0",
+   "note": "AGPL. Collects evidence from many machines."
+  },
+  {
+   "name": "Autopsy",
+   "by": "Sleuth Kit",
+   "url": "https://www.sleuthkit.org/autopsy/",
+   "code": "https://github.com/sleuthkit/autopsy",
+   "licence": "Apache-2.0",
+   "note": "Desktop app for looking through disks."
+  }
+ ],
+ "links": [
+  "chain-of-custody",
+  "security-log",
+  "postmortem"
+ ],
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "osquery",
+    "yara"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "secure-boot",
+ "topic": "confidential-computing",
+ "name": "Secure boot",
+ "aka": [
+  "UEFI Secure Boot"
+ ],
+ "when": "later",
+ "say": "Only let signed software start the machine",
+ "what": "At start-up, each stage checks the signature of the next and refuses anything unknown. It stops tampered bootloaders, but trusted-yet-buggy software still gets through.",
+ "tell": "Turn on secure boot, control which keys are trusted, sign your own builds, and keep the revocation list updated. PCs: Microsoft's 2011 certificates began expiring in June 2026, so check devices have the 2023 ones.",
+ "words": "uefi signed bootloader verified boot firmware startup signature",
+ "image": "pictures/secure-boot.svg",
+ "try": {
+  "off": "pictures/secure-boot-off.svg",
+  "on": "pictures/secure-boot-on.svg",
+  "see": "A tampered bootloader starts up. Off, it runs. On, the machine stops it."
+ },
+ "url": "https://learn.microsoft.com/en-us/windows/security/operating-system-security/system-security/secure-the-windows-10-boot-process",
+ "links": [
+  "measured-boot",
+  "root-of-trust",
+  "code-signing"
+ ],
+ "next": [
+  {
+   "ask": "What does it lean on?",
+   "of": [
+    "root-of-trust",
+    "tpm"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

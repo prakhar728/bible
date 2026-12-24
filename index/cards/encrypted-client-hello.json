@@ -1,0 +1,23 @@
+{
+ "id": "encrypted-client-hello",
+ "topic": "private-messaging",
+ "name": "Encrypted Client Hello",
+ "when": "later",
+ "say": "Hide which website the connection is for",
+ "what": "When a secure connection opens, the site's name normally travels unencrypted. ECH (RFC 9849) encrypts it. The IP address stays visible, so it helps most when many sites share one server or network.",
+ "tell": "Turn on ECH where your host or CDN supports it, which also needs the DNS record that publishes its key, and use encrypted DNS or the name leaks there first. Don't promise that the destination is hidden: the IP address and the shared provider remain visible.",
+ "words": "ech sni server name indication tls handshake hide domain esni",
+ "image": "pictures/encrypted-client-hello.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc9849.html",
+ "links": [
+  "dns-over-https",
+  "https-certificate",
+  "traffic-analysis"
+ ],
+ "try": {
+  "off": "pictures/encrypted-client-hello-off.svg",
+  "on": "pictures/encrypted-client-hello-on.svg",
+  "see": "The network reads the hello. Off, it sees the site. On, only the shared host."
+ },
+ "colour": "#78cc8f"
+}

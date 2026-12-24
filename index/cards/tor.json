@@ -1,0 +1,30 @@
+{
+ "id": "tor",
+ "topic": "private-messaging",
+ "name": "Tor",
+ "when": "either",
+ "say": "Browse without sites knowing where I am",
+ "what": "A free network that bounces your connection through three volunteer relays, so no single one knows both who you are and where you go. It is slower, and logging in or changing the browser can still identify you.",
+ "tell": "For people, recommend Tor Browser unchanged: don't add extensions, and use HTTPS. In a product, don't block Tor users without reason. Tor hides your location, not what you type into a site, and someone watching both ends may still match the timing. Seeing that you use Tor is possible.",
+ "words": "onion browser dark web anonymous browsing relays arti torproject",
+ "image": "pictures/tor.svg",
+ "url": "https://en.wikipedia.org/wiki/Tor_(network)",
+ "links": [
+  "onion-routing",
+  "vpn",
+  "browser-fingerprinting"
+ ],
+ "pick": "Pick this to reach the ordinary web without giving your address.",
+ "next": [
+  {
+   "ask": "What do you need it for?",
+   "of": [
+    "onion-service",
+    "pluggable-transport",
+    "secure-file-drop"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

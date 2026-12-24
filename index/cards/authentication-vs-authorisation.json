@@ -1,0 +1,49 @@
+{
+ "id": "authentication-vs-authorisation",
+ "topic": "identity-access",
+ "name": "AuthN vs AuthZ",
+ "when": "now",
+ "say": "Logged in isn’t the same as allowed in",
+ "what": "Authentication checks who you are. Authorisation decides what you may do. Apps often get the first right and forget the second, so a signed-in person can open things that belong to someone else.",
+ "tell": "Treat sign-in and permission as two separate steps. On every request, check on the server who is asking, then whether they may do this action on this exact item. Deny by default, and test with a second user who should be refused.",
+ "words": "authn authz login permissions access control who are you what can you do security basics authorization",
+ "image": "pictures/authentication-vs-authorisation.svg",
+ "url": "https://openfga.dev/docs/authorization-concepts",
+ "aka": [
+  "Authentication vs authorisation"
+ ],
+ "links": [
+  "customer-identity",
+  "idor",
+  "protected-route"
+ ],
+ "next": [
+  {
+   "ask": "Who is signing in?",
+   "of": [
+    "customer-identity",
+    "workforce-identity",
+    "service-account",
+    "agent-identity"
+   ]
+  },
+  {
+   "ask": "What kind of permission?",
+   "of": [
+    "roles-and-permissions",
+    "rebac",
+    "abac"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "idor",
+    "broken-access-control",
+    "privilege-escalation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

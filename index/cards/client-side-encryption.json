@@ -1,0 +1,59 @@
+{
+ "id": "client-side-encryption",
+ "topic": "privacy-product",
+ "name": "Client-side encryption",
+ "when": "either",
+ "say": "Lock it before it leaves their phone",
+ "what": "The person’s device scrambles the data before upload, so your server stores something it cannot read. The catch: server search and previews stop working, and a lost key means lost data.",
+ "tell": "Encrypt on the device with a tested library, never your own maths. Send only ciphertext and keep keys off your server. Say what stays visible, such as sizes and times, and what losing the key means. In a browser use Web Crypto or libsodium; Tink has no browser version.",
+ "words": "encrypt before upload browser encryption private cloud storage cse lock on device",
+ "image": "pictures/client-side-encryption.svg",
+ "pick": "The base of any “we can’t read it” product.",
+ "ready": [
+  {
+   "name": "Cryptomator",
+   "by": "Skymatic and community",
+   "url": "https://cryptomator.org/",
+   "code": "https://github.com/cryptomator/cryptomator",
+   "licence": "GPL-3.0",
+   "note": "Locks files in any cloud folder. GPL."
+  }
+ ],
+ "links": [
+  "end-to-end-encryption",
+  "zero-knowledge-storage",
+  "key-recovery"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Client-side_encryption",
+ "try": {
+  "off": "pictures/client-side-encryption-off.svg",
+  "on": "pictures/client-side-encryption-on.svg",
+  "see": "The same upload. On, the server only ever gets scrambled data."
+ },
+ "next": [
+  {
+   "ask": "Which library locks it?",
+   "of": [
+    "web-crypto",
+    "libsodium",
+    "age-encryption",
+    "tink"
+   ]
+  },
+  {
+   "ask": "What if they forget the password?",
+   "of": [
+    "key-recovery",
+    "recovery-kit"
+   ]
+  },
+  {
+   "ask": "How can people check it?",
+   "of": [
+    "independent-audit",
+    "open-source-trust"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

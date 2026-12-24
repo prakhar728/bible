@@ -1,0 +1,18 @@
+{
+ "id": "canary-prompt",
+ "topic": "ai-security",
+ "name": "Canary string",
+ "when": "later",
+ "say": "How would I know if my prompt leaked?",
+ "what": "A made-up random word planted in the hidden instructions. If it shows up in an answer or a request, something has copied them. It only raises an alarm, and tests show leaks often slip past it.",
+ "tell": "Add a random, meaningless token to the system prompt, check every output and outgoing request for it, and alert and block when it appears. Change it per deployment, and do not rely on it as a defence.",
+ "words": "canary word secret marker tripwire detect leakage alarm",
+ "image": "pictures/canary-prompt.svg",
+ "url": "https://arxiv.org/abs/2506.19109",
+ "links": [
+  "system-prompt-leak",
+  "output-guardrail"
+ ],
+ "pick": "To notice a leak, not to stop one.",
+ "colour": "#ee8db6"
+}

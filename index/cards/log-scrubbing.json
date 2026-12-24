@@ -1,0 +1,37 @@
+{
+ "id": "log-scrubbing",
+ "topic": "privacy-product",
+ "name": "Log scrubbing",
+ "when": "now",
+ "say": "Keep passwords and emails out of our logs",
+ "what": "Removing or masking secrets and personal details before a line is written to a log or error report. Logs get copied widely and kept long. Pattern matching misses things, so log less too.",
+ "tell": "Log named fields, not whole requests. Keep an allow list of what may be logged; mask or drop passwords, tokens, cookies, card numbers, message text and emails before writing. Do the same in error tracking. Search your logs for test secrets now and then. pino: use its redact option.",
+ "words": "redact logs sensitive data tokens pii in logs sanitize sentry crash reports",
+ "image": "pictures/log-scrubbing.svg",
+ "aka": [
+  "Log redaction"
+ ],
+ "pick": "Everyone needs this, even with nothing else here.",
+ "ready": [
+  {
+   "name": "pino",
+   "by": "pinojs",
+   "url": "https://github.com/pinojs/pino/blob/main/docs/redaction.md",
+   "code": "https://github.com/pinojs/pino",
+   "licence": "MIT",
+   "note": "Node.js logger with a redact option"
+  }
+ ],
+ "links": [
+  "logging",
+  "redaction",
+  "error-tracking"
+ ],
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html",
+ "try": {
+  "off": "pictures/log-scrubbing-off.svg",
+  "on": "pictures/log-scrubbing-on.svg",
+  "see": "The same sign-in is logged. On, the secrets are blanked first."
+ },
+ "colour": "#56c7c0"
+}

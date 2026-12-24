@@ -1,0 +1,35 @@
+{
+ "id": "network-policy",
+ "topic": "infra-security",
+ "name": "Network policy",
+ "when": "later",
+ "say": "Only let these two services talk",
+ "what": "Kubernetes rules for which pods may connect to which. Without any, every pod accepts and opens every connection. The rules do nothing unless the cluster’s network plugin enforces them.",
+ "tell": "Add a default-deny policy for incoming and outgoing traffic in each namespace, then allow each needed connection, including DNS. Confirm your network plugin enforces NetworkPolicy, and test that a blocked connection really fails.",
+ "words": "k8s pod to pod default deny cilium calico service traffic allow",
+ "image": "pictures/network-policy.svg",
+ "url": "https://kubernetes.io/docs/concepts/services-networking/network-policies/",
+ "ready": [
+  {
+   "name": "Cilium",
+   "by": "Cilium project (CNCF)",
+   "url": "https://cilium.io",
+   "code": "https://github.com/cilium/cilium",
+   "licence": "Apache-2.0",
+   "note": "Network plugin that enforces the rules."
+  },
+  {
+   "name": "Calico",
+   "by": "Tigera and community",
+   "url": "https://docs.tigera.io/calico/latest/about/",
+   "code": "https://github.com/projectcalico/calico",
+   "licence": "Apache-2.0",
+   "note": "Network plugin that enforces the rules."
+  }
+ ],
+ "links": [
+  "network-segmentation"
+ ],
+ "pick": "Pick this inside Kubernetes, where pods start open.",
+ "colour": "#74a9f7"
+}

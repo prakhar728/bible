@@ -1,0 +1,32 @@
+{
+ "id": "container-scanning",
+ "topic": "security-testing",
+ "name": "Container scanning",
+ "when": "later",
+ "say": "Is my Docker image full of old holes?",
+ "what": "A tool lists the system packages and libraries inside a container image and matches them with known holes. A running container is not patched in place: you rebuild the image and deploy it again.",
+ "tell": "Scan images in CI before pushing and again on a schedule in the registry. Start from a small base image, rebuild regularly, and fail the build on serious holes that have a fix.",
+ "words": "docker image scan vulnerabilities base image layers registry",
+ "image": "pictures/container-scanning.svg",
+ "pick": "Pick this if you ship Docker images.",
+ "links": [
+  "hardened-image",
+  "sbom"
+ ],
+ "try": {
+  "off": "pictures/container-scanning-off.svg",
+  "on": "pictures/container-scanning-on.svg",
+  "see": "Boxes go to the ship. On, a scanner lights the rotten one and pulls it out."
+ },
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html",
+ "next": [
+  {
+   "ask": "Which scanner?",
+   "of": [
+    "trivy",
+    "grype"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

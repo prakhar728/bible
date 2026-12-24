@@ -1,0 +1,27 @@
+{
+ "id": "vllm",
+ "topic": "private-ai",
+ "name": "vLLM",
+ "when": "either",
+ "say": "Serve a model to lots of people at once",
+ "what": "A server for running open models on GPUs efficiently, batching many requests together. Its API key covers only some paths, traffic between nodes is unencrypted, and it collects usage statistics unless you opt out.",
+ "tell": "Put vLLM behind a proxy that does login and TLS, and block every path you don't use: --api-key does not protect them all. Keep multi-node traffic on an isolated network. Set VLLM_NO_USAGE_STATS=1 if nothing should be reported. Keep it updated.",
+ "words": "gpu serving throughput production llm server many users batching openai compatible",
+ "image": "pictures/vllm.svg",
+ "url": "https://docs.vllm.ai/en/latest/usage/security/",
+ "ready": [
+  {
+   "name": "vLLM",
+   "by": "vLLM project",
+   "url": "https://docs.vllm.ai",
+   "code": "https://github.com/vllm-project/vllm",
+   "licence": "Apache-2.0",
+   "note": "Fast GPU serving. Sends usage stats."
+  }
+ ],
+ "links": [
+  "self-hosted-model"
+ ],
+ "pick": "Many users and your own GPUs.",
+ "colour": "#a793f5"
+}

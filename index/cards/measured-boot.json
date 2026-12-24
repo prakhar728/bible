@@ -1,0 +1,38 @@
+{
+ "id": "measured-boot",
+ "topic": "confidential-computing",
+ "name": "Measured boot",
+ "when": "later",
+ "say": "Keep a record of everything that booted",
+ "what": "Each boot stage records a fingerprint of the next in the TPM before running it. Nothing is blocked; someone checks the log afterwards and decides whether to trust the machine.",
+ "tell": "Collect the boot log and a signed TPM quote with a fresh nonce, compare them with known-good values on a separate server, and cut off access on a mismatch. Expect to update the good values after every firmware or kernel update.",
+ "words": "boot attestation pcr tcg log keylime integrity startup record",
+ "image": "pictures/measured-boot.svg",
+ "url": "https://keylime.dev/",
+ "ready": [
+  {
+   "name": "Keylime",
+   "by": "CNCF project",
+   "url": "https://keylime.dev/",
+   "code": "https://github.com/keylime/keylime",
+   "licence": "Apache-2.0",
+   "note": "Checks Linux boot and runtime with a TPM."
+  }
+ ],
+ "links": [
+  "tpm",
+  "secure-boot",
+  "remote-attestation"
+ ],
+ "next": [
+  {
+   "ask": "What does it lean on?",
+   "of": [
+    "tpm",
+    "secure-boot"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "apple-secure-enclave",
+ "topic": "confidential-computing",
+ "name": "Secure Enclave chip",
+ "when": "either",
+ "say": "Keep a key in the iPhone that never leaves",
+ "what": "A separate protected subsystem inside Apple chips that creates and uses keys without handing them to the app. It guards keys and biometrics; it does not run your own code.",
+ "tell": "Create the private key inside the Secure Enclave; you cannot import one. For signatures that must hold for years, use its ML-DSA keys (iOS and macOS 26 up) where your server accepts them; otherwise keep P-256 easy to swap. Plan for a lost device.",
+ "words": "iphone mac key storage face id touch id hardware key apple",
+ "image": "pictures/apple-secure-enclave.svg",
+ "url": "https://support.apple.com/guide/security/the-secure-enclave-sec59b0b31ff/web",
+ "links": [
+  "android-strongbox",
+  "passkey",
+  "post-quantum"
+ ],
+ "pick": "Keys on iPhone, iPad and Mac.",
+ "colour": "#56c7c0"
+}

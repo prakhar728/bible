@@ -1,0 +1,42 @@
+{
+ "id": "agent-sandbox",
+ "topic": "ai-security",
+ "name": "Agent sandbox",
+ "when": "now",
+ "say": "Let it work without wrecking my laptop",
+ "what": "A fence around an agent that runs commands: which files it can touch and which sites it can reach, enforced by the operating system or a virtual machine. It is only as good as its settings, and escapes happen.",
+ "tell": "Run agents that execute commands inside a container, VM or operating-system sandbox. Mount only the project folder, keep keys and your home folder out, block network except named hosts, and treat the box as disposable.",
+ "words": "jail container fence coding agent files network isolate yolo mode protect",
+ "image": "pictures/agent-sandbox.svg",
+ "try": {
+  "off": "pictures/agent-sandbox-off.svg",
+  "on": "pictures/agent-sandbox-on.svg",
+  "see": "The agent reaches for your photos. On, it hits the wall around its folder."
+ },
+ "url": "https://code.claude.com/docs/en/agent-sdk/secure-deployment",
+ "links": [
+  "sandboxing",
+  "code-execution-sandbox",
+  "permission-rules"
+ ],
+ "pick": "For agents that run commands on a real machine.",
+ "ready": [
+  {
+   "name": "Sandbox Runtime",
+   "by": "Anthropic",
+   "url": "https://github.com/anthropics/sandbox-runtime",
+   "code": "https://github.com/anthropics/sandbox-runtime",
+   "licence": "Apache-2.0",
+   "note": "Beta. Reads are open unless you deny them."
+  },
+  {
+   "name": "OpenShell",
+   "by": "OpenShell project (CNCF)",
+   "url": "https://docs.nvidia.com/openshell/about/overview",
+   "code": "https://github.com/ai-openshell/openshell",
+   "licence": "Apache-2.0",
+   "note": "Policy-based boxes. Sends anonymous counts."
+  }
+ ],
+ "colour": "#ee8db6"
+}

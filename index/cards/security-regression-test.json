@@ -1,0 +1,22 @@
+{
+ "id": "security-regression-test",
+ "topic": "security-testing",
+ "name": "Security regression test",
+ "when": "now",
+ "say": "Make sure that hole stays shut",
+ "what": "A test that repeats a past attack and expects it to fail, run on every change. It guards only that exact path, so also test the same mistake elsewhere.",
+ "tell": "Before fixing a hole, write a test that shows it on your own test setup. Fix it, check the test now sees a refusal, and keep it in CI. Cover “user A cannot read user B’s data” for every new endpoint.",
+ "words": "abuse case test prevent reintroducing vulnerability negative test",
+ "image": "pictures/security-regression-test.svg",
+ "links": [
+  "regression-test",
+  "broken-access-control"
+ ],
+ "try": {
+  "off": "pictures/security-regression-test-off.svg",
+  "on": "pictures/security-regression-test-on.svg",
+  "see": "An old trick is tried again after a change. On, a test catches the reopened door."
+ },
+ "url": "https://owasp.org/projects/web-security-testing-guide",
+ "colour": "#f5a25d"
+}

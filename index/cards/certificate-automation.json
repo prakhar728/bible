@@ -1,0 +1,41 @@
+{
+ "id": "certificate-automation",
+ "topic": "infra-security",
+ "name": "Automatic certificates",
+ "when": "now",
+ "say": "Stop our site breaking when a cert expires",
+ "what": "Software that proves you own a domain, fetches a TLS certificate and renews it before it runs out, usually with the ACME protocol. Public certificate lifetimes are shrinking, so doing it by hand no longer works.",
+ "tell": "Automate issuing and renewing every certificate. Renew when about a third of its life is left, or sooner if the CA asks (ACME Renewal Information), alert if a renewal fails or expiry is close, keep private keys out of the repository and include internal services. Test against the CA’s staging server first. Chrome is ending trust in public CAs with P-256 keys and advises moving server keys off P-256 too, so check your chain and keep the key type easy to change (Caddy: key_type, P-256 by default).",
+ "words": "acme lets encrypt renew expired tls ssl autorenew certbot renewal",
+ "image": "pictures/certificate-automation.svg",
+ "try": {
+  "off": "pictures/certificate-automation-off.svg",
+  "on": "pictures/certificate-automation-on.svg",
+  "see": "The certificate is about to expire. On, it renews in time."
+ },
+ "url": "https://caddyserver.com/docs/automatic-https",
+ "ready": [
+  {
+   "name": "Caddy",
+   "by": "Matt Holt and contributors",
+   "url": "https://caddyserver.com",
+   "code": "https://github.com/caddyserver/caddy",
+   "licence": "Apache-2.0",
+   "note": "Web server with HTTPS on by default."
+  },
+  {
+   "name": "cert-manager",
+   "by": "cert-manager project (CNCF)",
+   "url": "https://cert-manager.io",
+   "code": "https://github.com/cert-manager/cert-manager",
+   "licence": "Apache-2.0",
+   "note": "For certificates inside Kubernetes."
+  }
+ ],
+ "links": [
+  "https-certificate",
+  "certificate-authority",
+  "post-quantum"
+ ],
+ "colour": "#74a9f7"
+}

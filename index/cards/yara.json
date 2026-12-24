@@ -1,0 +1,29 @@
+{
+ "id": "yara",
+ "topic": "threat-response",
+ "name": "YARA",
+ "when": "later",
+ "say": "Find files that look like known malware",
+ "what": "Rules that describe text or byte patterns, used to scan files and memory for malware families. A small change to the malware can slip past. The original tool is in maintenance; YARA-X succeeds it.",
+ "tell": "Write rules with named strings and a condition, scan with YARA-X, test each rule against clean files to catch false matches, and note where every borrowed rule came from.",
+ "words": "malware rules file scanning pattern matching signature hunting yara-x",
+ "image": "pictures/yara.svg",
+ "url": "https://virustotal.github.io/yara-x/docs/intro/getting-started/",
+ "ready": [
+  {
+   "name": "YARA-X",
+   "by": "VirusTotal",
+   "url": "https://virustotal.github.io/yara-x/",
+   "code": "https://github.com/VirusTotal/yara-x",
+   "licence": "BSD-3-Clause",
+   "note": "The newer Rust rewrite. Start here."
+  }
+ ],
+ "links": [
+  "sigma-rules",
+  "malicious-package",
+  "forensics"
+ ],
+ "pick": "Pick this to match patterns in files.",
+ "colour": "#f98b74"
+}

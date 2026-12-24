@@ -1,0 +1,29 @@
+{
+ "id": "trivy",
+ "topic": "security-testing",
+ "name": "Trivy",
+ "when": "either",
+ "say": "One scanner for images, code and config",
+ "what": "An open-source scanner for known holes, leaked secrets and bad settings in container images, folders and infrastructure files. In March 2026 attackers slipped malware into some of its releases and GitHub Actions.",
+ "tell": "Install a current release and verify its signature. Pin the GitHub Action to a full commit SHA and images by digest. If you ran Trivy 0.69.4 to 0.69.6, or its GitHub Actions, between 19 and 23 March 2026, replace every secret they could reach: the advisory lists exact times and safe versions. Only scan clusters and servers you own or have written permission to test.",
+ "words": "aqua scanner all in one image filesystem iac secrets cluster",
+ "image": "pictures/trivy.svg",
+ "pick": "Pick this to cover many kinds of target with one tool.",
+ "ready": [
+  {
+   "name": "Trivy",
+   "by": "Aqua Security",
+   "url": "https://trivy.dev",
+   "code": "https://github.com/aquasecurity/trivy",
+   "licence": "Apache-2.0",
+   "note": "Had a 2026 release hack: pin and verify."
+  }
+ ],
+ "links": [
+  "grype",
+  "osv-scanner",
+  "container-scanning"
+ ],
+ "url": "https://github.com/aquasecurity/trivy/security/advisories/GHSA-69fq-xp46-6x23",
+ "colour": "#f5a25d"
+}

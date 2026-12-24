@@ -1,0 +1,29 @@
+{
+ "id": "webllm",
+ "topic": "private-ai",
+ "name": "WebLLM",
+ "when": "either",
+ "say": "Put a chatbot in the page with no server",
+ "what": "A JavaScript library that runs chat models in the browser on WebGPU, with an API shaped like OpenAI's. Model files are large, browsers without WebGPU can't use it, and other scripts on your page can read the chat.",
+ "tell": "Use @mlc-ai/web-llm in a web worker, start with a small model, show download progress, and check for WebGPU before offering it. Keep messages out of analytics and third-party scripts.",
+ "words": "mlc browser bot javascript webgpu llm client side openai api",
+ "image": "pictures/webllm.svg",
+ "url": "https://webllm.mlc.ai/docs/",
+ "ready": [
+  {
+   "name": "WebLLM",
+   "by": "MLC",
+   "url": "https://webllm.mlc.ai",
+   "code": "https://github.com/mlc-ai/web-llm",
+   "licence": "Apache-2.0",
+   "note": "Chat models on WebGPU."
+  }
+ ],
+ "links": [
+  "browser-inference",
+  "transformers-js",
+  "third-party-scripts"
+ ],
+ "pick": "You want a chat model in a web page.",
+ "colour": "#a793f5"
+}

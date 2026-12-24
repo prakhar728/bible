@@ -1,0 +1,32 @@
+{
+ "id": "workload-identity",
+ "topic": "identity-access",
+ "name": "Workload identity",
+ "when": "later",
+ "say": "Deploy without saving a password anywhere",
+ "what": "The platform where code runs vouches for it, and it swaps that proof for a short-lived token. No key sits in a file or pipeline setting. You must say exactly which repo, branch or workload is trusted.",
+ "tell": "Replace long-lived cloud keys with workload identity federation or your platform’s built-in identity. Restrict the trust to the exact issuer, audience and subject (your repository and branch or environment), grant least privilege, then delete the old keys.",
+ "words": "keyless oidc federation github actions deploy without secrets short lived tokens cloud iam",
+ "image": "pictures/workload-identity.svg",
+ "url": "https://docs.cloud.google.com/iam/docs/workload-identity-federation",
+ "aka": [
+  "Workload identity federation"
+ ],
+ "links": [
+  "service-account",
+  "secrets-manager",
+  "oidc"
+ ],
+ "pick": "Pick this for code on a cloud or CI that can vouch for it.",
+ "next": [
+  {
+   "ask": "Across your own machines too?",
+   "of": [
+    "spiffe",
+    "mutual-tls"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

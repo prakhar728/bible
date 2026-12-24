@@ -1,0 +1,29 @@
+{
+ "id": "open-enclave",
+ "topic": "confidential-computing",
+ "name": "Open Enclave SDK",
+ "when": "either",
+ "say": "Write an enclave in C from scratch",
+ "what": "A C and C++ kit for writing the trusted and untrusted halves of an enclave app. It mainly targets Intel SGX, with preview support for OP-TEE on TrustZone.",
+ "tell": "Define a narrow interface between host and enclave, check every pointer and length that crosses it, use simulation mode to develop without hardware, and ship only non-debug, signed enclaves.",
+ "words": "oe c++ library host ecall ocall trusted untrusted code",
+ "image": "pictures/open-enclave.svg",
+ "url": "https://openenclave.io/sdk/",
+ "ready": [
+  {
+   "name": "Open Enclave SDK",
+   "by": "Open Enclave project",
+   "url": "https://openenclave.io/sdk/",
+   "code": "https://github.com/openenclave/openenclave",
+   "licence": "MIT",
+   "note": "C and C++. SGX first."
+  }
+ ],
+ "links": [
+  "secure-enclave-app",
+  "intel-sgx",
+  "arm-trustzone"
+ ],
+ "pick": "Writing a C or C++ enclave of your own.",
+ "colour": "#56c7c0"
+}

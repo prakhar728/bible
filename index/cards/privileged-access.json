@@ -1,0 +1,43 @@
+{
+ "id": "privileged-access",
+ "topic": "identity-access",
+ "name": "Privileged access",
+ "when": "later",
+ "say": "Guard the accounts that can do anything",
+ "what": "Admin, root and database-owner access can change or destroy everything, so attackers aim for it. It needs tighter rules than normal accounts: fewer holders, stronger sign-in, separate use and a record.",
+ "tell": "List every admin account and key, cut them to the few needed, separate admin accounts from daily ones, require phishing-resistant MFA, grant for limited time where you can, record sessions and changes, and review the list regularly.",
+ "words": "pam admin root superuser sudo bastion jump host session recording elevated accounts",
+ "image": "pictures/privileged-access.svg",
+ "url": "https://csrc.nist.gov/glossary/term/privileged_account",
+ "aka": [
+  "PAM",
+  "Privileged access management"
+ ],
+ "links": [
+  "least-privilege",
+  "secrets-manager",
+  "ssh-certificates"
+ ],
+ "ready": [
+  {
+   "name": "Warpgate",
+   "by": "Warpgate project",
+   "url": "https://warpgate.null.page",
+   "code": "https://github.com/warp-tech/warpgate",
+   "licence": "Apache-2.0",
+   "note": "SSH, web and database access with SSO."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you keep it in check?",
+   "of": [
+    "just-in-time-access",
+    "phishing-resistant-mfa",
+    "access-review",
+    "break-glass"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

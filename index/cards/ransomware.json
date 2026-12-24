@@ -1,0 +1,36 @@
+{
+ "id": "ransomware",
+ "topic": "infra-security",
+ "name": "Ransomware",
+ "when": "now",
+ "say": "They locked our files and want money",
+ "what": "Malicious software that encrypts your files, and often copies them first, then demands payment. Paying does not promise you get anything back. Backups it can reach are usually attacked too.",
+ "tell": "Prepare before it happens: patch, require a second sign-in factor on remote access, limit admin rights, keep offline or locked backups and practise restoring. If hit, disconnect affected machines, keep evidence and get incident responders; legal duties vary by country.",
+ "words": "malware encrypted files extortion ransom hackers demand bitcoin locked computer",
+ "image": "pictures/ransomware.svg",
+ "url": "https://www.cisa.gov/stopransomware/ransomware-guide",
+ "links": [
+  "incident-response-plan",
+  "containment",
+  "phishing"
+ ],
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How will you get your data back?",
+   "of": [
+    "immutable-backup",
+    "3-2-1-backup-rule",
+    "restore-test"
+   ]
+  },
+  {
+   "ask": "How will you stop it spreading?",
+   "of": [
+    "network-segmentation",
+    "least-privilege",
+    "endpoint-detection"
+   ]
+  }
+ ]
+}

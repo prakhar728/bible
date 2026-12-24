@@ -1,0 +1,19 @@
+{
+ "id": "android-strongbox",
+ "topic": "confidential-computing",
+ "name": "Android StrongBox",
+ "when": "either",
+ "say": "Keep a key in a separate chip on Android",
+ "what": "An optional Android keystore backed by its own secure chip or enclave, apart from the main processor. It is slower, supports fewer algorithms and is not on every phone.",
+ "tell": "Create keys in Android Keystore. Ask for StrongBox only for high-value keys, check the device has it, and fall back to the normal hardware-backed keystore when it throws StrongBoxUnavailableException. Its signing is RSA or P-256, so keep that easy to swap. Use key attestation if a server must be sure.",
+ "words": "keystore keymint secure element hardware backed key android phone",
+ "image": "pictures/android-strongbox.svg",
+ "url": "https://developer.android.com/privacy-and-security/keystore",
+ "links": [
+  "apple-secure-enclave",
+  "arm-trustzone",
+  "post-quantum"
+ ],
+ "pick": "High-value keys on Android phones that have the chip.",
+ "colour": "#56c7c0"
+}

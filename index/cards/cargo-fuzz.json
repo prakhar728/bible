@@ -1,0 +1,27 @@
+{
+ "id": "cargo-fuzz",
+ "topic": "security-testing",
+ "name": "cargo-fuzz",
+ "when": "either",
+ "say": "Throw junk at my Rust code",
+ "what": "A cargo command that fuzzes Rust using libFuzzer. It needs the nightly compiler and a Unix-like system on x86-64 or Arm64, not plain Windows.",
+ "tell": "Run cargo fuzz init, write the fuzz target, then cargo +nightly fuzz run with its name. Keep the corpus between runs, and copy every crashing input into a normal test.",
+ "words": "rust fuzzer libfuzzer nightly fuzz target crate panic",
+ "image": "pictures/cargo-fuzz.svg",
+ "pick": "Pick this for Rust.",
+ "ready": [
+  {
+   "name": "cargo-fuzz",
+   "by": "rust-fuzz",
+   "url": "https://rust-fuzz.github.io/book/cargo-fuzz.html",
+   "code": "https://github.com/rust-fuzz/cargo-fuzz",
+   "licence": "Apache-2.0",
+   "note": "Nightly Rust, Unix-like systems."
+  }
+ ],
+ "links": [
+  "mutation-fuzz-harness"
+ ],
+ "url": "https://rust-fuzz.github.io/book/cargo-fuzz.html",
+ "colour": "#f5a25d"
+}

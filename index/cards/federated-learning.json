@@ -1,0 +1,39 @@
+{
+ "id": "federated-learning",
+ "topic": "private-ai",
+ "name": "Federated learning",
+ "when": "later",
+ "say": "Learn from phones without collecting data",
+ "what": "Each device or organisation trains on its own data and sends back only model changes, which a server combines. Raw data stays put, but those changes can leak it, so add secure aggregation or differential privacy.",
+ "tell": "Train locally, send only updates, and combine many participants per round. Protect updates with secure aggregation and clip and add noise where privacy matters. Plan for devices that drop out, uneven data and participants sending bad updates.",
+ "words": "train on device data stays local collaborative training hospitals without sharing data fl",
+ "image": "pictures/federated-learning.svg",
+ "url": "https://research.google/blog/federated-learning-collaborative-machine-learning-without-centralized-training-data/",
+ "ready": [
+  {
+   "name": "TensorFlow Federated",
+   "by": "Google",
+   "url": "https://www.tensorflow.org/federated",
+   "code": "https://github.com/google-parfait/tensorflow-federated",
+   "licence": "Apache-2.0",
+   "note": "For research with TensorFlow."
+  }
+ ],
+ "links": [
+  "flower",
+  "membership-inference",
+  "data-clean-room"
+ ],
+ "pick": "The data cannot be gathered in one place.",
+ "next": [
+  {
+   "ask": "What stops updates leaking?",
+   "of": [
+    "secure-aggregation",
+    "dp-sgd"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

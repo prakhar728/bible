@@ -1,0 +1,27 @@
+{
+ "id": "jazzer",
+ "topic": "security-testing",
+ "name": "Jazzer",
+ "when": "either",
+ "say": "Fuzz my Java or Kotlin code",
+ "what": "A fuzzer for code that runs on the Java virtual machine, which keeps changing inputs that reach new branches. It can run from JUnit tests, though real fuzzing runs take far longer than unit tests.",
+ "tell": "Add the jazzer-junit dependency and write @FuzzTest methods next to your JUnit tests. Fuzz one at a time with JAZZER_FUZZ=1; a normal test run replays saved inputs. Keep every input that caused a failure.",
+ "words": "java jvm kotlin fuzzer junit coverage guided code intelligence",
+ "image": "pictures/jazzer.svg",
+ "pick": "Pick this for Java and other JVM languages.",
+ "ready": [
+  {
+   "name": "Jazzer",
+   "by": "Code Intelligence",
+   "url": "https://github.com/CodeIntelligenceTesting/jazzer",
+   "code": "https://github.com/CodeIntelligenceTesting/jazzer",
+   "licence": "Apache-2.0",
+   "note": "JVM only. Works with JUnit."
+  }
+ ],
+ "links": [
+  "mutation-fuzz-harness"
+ ],
+ "url": "https://github.com/CodeIntelligenceTesting/jazzer",
+ "colour": "#f5a25d"
+}

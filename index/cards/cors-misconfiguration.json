@@ -1,0 +1,29 @@
+{
+ "id": "cors-misconfiguration",
+ "topic": "web-attacks",
+ "name": "CORS misconfiguration",
+ "when": "later",
+ "say": "I let every website call my API. Oops?",
+ "what": "CORS decides which other sites may read your replies in a visitor's browser. Echoing back whatever origin asks, with cookies allowed, lets any site read a logged-in person's data.",
+ "tell": "Name the exact origins you trust and compare the whole string; never reflect the request's Origin unchecked, never allow “null”, and only allow credentials for origins that need them. CORS is not access control: still check every request.",
+ "words": "access-control-allow-origin wildcard reflect origin credentials cross origin leak",
+ "image": "pictures/cors-misconfiguration.svg",
+ "url": "https://portswigger.net/web-security/cors",
+ "pick": "Check this if a browser app on another address calls you.",
+ "links": [
+  "input-allowlist",
+  "cors",
+  "csrf"
+ ],
+ "next": [
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "zap",
+    "burp-suite"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

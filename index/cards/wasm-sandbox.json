@@ -1,0 +1,29 @@
+{
+ "id": "wasm-sandbox",
+ "topic": "infra-security",
+ "name": "WebAssembly sandbox",
+ "when": "either",
+ "say": "Let users add plug-ins safely",
+ "what": "Code compiled to WebAssembly runs in a sealed memory space and can only call what the host hands it. Light and quick to start. Not every language or library compiles well, and runtime bugs can still break the seal.",
+ "tell": "Run plug-ins as WebAssembly modules in a maintained runtime. Grant no files, network or environment unless the plug-in needs them, set memory and execution-time limits, treat its output as untrusted and keep the runtime patched.",
+ "words": "wasm wasi wasmtime extensions untrusted code user scripts isolation",
+ "image": "pictures/wasm-sandbox.svg",
+ "url": "https://docs.wasmtime.dev/security.html",
+ "ready": [
+  {
+   "name": "Wasmtime",
+   "by": "Bytecode Alliance",
+   "url": "https://wasmtime.dev",
+   "code": "https://github.com/bytecodealliance/wasmtime",
+   "licence": "Apache-2.0",
+   "note": "Embed in Rust, C, Python and more."
+  }
+ ],
+ "links": [
+  "sandboxing",
+  "microvm",
+  "enarx-wasm-enclave"
+ ],
+ "pick": "Pick this for small plug-ins that compile to WebAssembly.",
+ "colour": "#74a9f7"
+}

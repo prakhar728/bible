@@ -1,0 +1,65 @@
+{
+ "id": "security-check",
+ "topic": "security-testing",
+ "name": "Security testing",
+ "when": "now",
+ "say": "Find my holes before someone else does",
+ "what": "Checking your own work for weak spots: the code, the running site, the packages, the containers and the cloud. Each needs a different check, and passing them all still does not prove you are safe.",
+ "tell": "Start with what is cheap and automatic: dependency and secret scanning, then a code scanner on every pull request. Fuzz code that reads outside input, scan a test copy of the running site, and have a person review login, payments and permissions. Triage what turns up, fix the real ones and rerun. Only test systems you own or have written permission to test.",
+ "words": "check my app is safe security audit appsec hack before launch weak spots vulnerabilities",
+ "image": "pictures/security-check.svg",
+ "links": [
+  "threat-model",
+  "owasp-top-10",
+  "attack-surface"
+ ],
+ "url": "https://owasp.org/projects/web-security-testing-guide",
+ "next": [
+  {
+   "ask": "What are you checking?",
+   "of": [
+    "static-analysis",
+    "dependency-scanning",
+    "dast",
+    "secret-scanning",
+    "container-scanning",
+    "iac-scanning",
+    "cloud-posture",
+    "mutation-fuzz-harness"
+   ]
+  },
+  {
+   "ask": "Which tool: code, packages or keys?",
+   "of": [
+    "semgrep",
+    "osv-scanner",
+    "gitleaks",
+    "codeql",
+    "bandit",
+    "gosec",
+    "trivy"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What do you do with the results?",
+   "of": [
+    "false-positive-triage",
+    "patch-management",
+    "security-regression-test"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should look?",
+   "of": [
+    "secure-code-review",
+    "penetration-test",
+    "bug-bounty",
+    "vulnerability-disclosure"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

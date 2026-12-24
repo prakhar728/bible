@@ -1,0 +1,32 @@
+{
+ "id": "hmac",
+ "topic": "cryptography",
+ "name": "HMAC",
+ "when": "now",
+ "say": "Prove a message came from our side",
+ "what": "A short tag made from a message and a shared secret. Whoever holds the secret can check it was not changed. Both sides can make tags, so it can't prove to a third party which one did.",
+ "tell": "Use HMAC-SHA-256 from a standard library with a random key of at least 32 bytes. Sign the exact bytes you send, include a timestamp to stop replays, and compare tags with a constant-time function.",
+ "words": "shared secret tag sign request api authentication code tamper mac",
+ "image": "pictures/hmac.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc2104",
+ "pick": "Pick this if both sides can hold the same secret.",
+ "links": [
+  "webhook-signature",
+  "digital-signature",
+  "constant-time"
+ ],
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "web-crypto",
+    "tink",
+    "libsodium",
+    "rustcrypto",
+    "openssl",
+    "noble-curves"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

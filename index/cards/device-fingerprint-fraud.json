@@ -1,0 +1,34 @@
+{
+ "id": "device-fingerprint-fraud",
+ "topic": "threat-response",
+ "name": "Device recognition",
+ "when": "later",
+ "say": "Is this their usual phone or laptop?",
+ "what": "Notices whether a sign-in or payment comes from a device seen before, using a cookie or browser traits. A new device isn’t proof of fraud, and traits change or can be faked. It can count as tracking.",
+ "tell": "Remember trusted devices with a signed cookie, and ask for a second factor on a new one. If you fingerprint browsers, use it for security only, say so in your privacy notice, and check consent rules where your users live.",
+ "words": "browser fingerprint new device trusted device recognise computer",
+ "image": "pictures/device-fingerprint-fraud.svg",
+ "try": {
+  "off": "pictures/device-fingerprint-fraud-off.svg",
+  "on": "pictures/device-fingerprint-fraud-on.svg",
+  "see": "A stranger has the right password. On, the new device is checked."
+ },
+ "url": "https://en.wikipedia.org/wiki/Device_fingerprint",
+ "ready": [
+  {
+   "name": "FingerprintJS",
+   "by": "Fingerprint",
+   "url": "https://fingerprint.com/github/",
+   "code": "https://github.com/fingerprintjs/fingerprintjs",
+   "licence": "MIT",
+   "note": "Browser only; easier to fool than paid."
+  }
+ ],
+ "links": [
+  "device-trust",
+  "risk-based-auth",
+  "account-takeover"
+ ],
+ "pick": "Pick this to challenge sign-ins from places you have never seen.",
+ "colour": "#f98b74"
+}

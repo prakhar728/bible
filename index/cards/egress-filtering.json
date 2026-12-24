@@ -1,0 +1,44 @@
+{
+ "id": "egress-filtering",
+ "topic": "infra-security",
+ "name": "Egress filtering",
+ "when": "later",
+ "say": "Stop my server phoning home to strangers",
+ "what": "Rules for what your servers may connect out to. If someone breaks in or a bad package runs, it cannot easily send data away or fetch more tools. Keeping the allowed list up to date takes work.",
+ "tell": "Deny outbound connections by default from application and data tiers, then allow the named services each one needs. Send web calls through a filtering proxy, block internal and metadata addresses for user-supplied URLs, and log and alert on refused attempts.",
+ "words": "outbound rules block data exfiltration allowlist proxy reverse shell outgoing traffic",
+ "image": "pictures/egress-filtering.svg",
+ "try": {
+  "off": "pictures/egress-filtering-off.svg",
+  "on": "pictures/egress-filtering-on.svg",
+  "see": "Stolen data heads out. On, only the known address gets through."
+ },
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html",
+ "ready": [
+  {
+   "name": "Smokescreen",
+   "by": "Stripe",
+   "url": "https://github.com/stripe/smokescreen",
+   "code": "https://github.com/stripe/smokescreen",
+   "licence": "MIT",
+   "note": "Outbound proxy. v2 is new and untagged."
+  }
+ ],
+ "links": [
+  "ssrf",
+  "proxy-server",
+  "malicious-package"
+ ],
+ "pick": "Add this so a break-in cannot easily send data out.",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "Where will you enforce it?",
+   "of": [
+    "firewall",
+    "security-group",
+    "network-policy"
+   ]
+  }
+ ]
+}

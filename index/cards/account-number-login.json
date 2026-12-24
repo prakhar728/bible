@@ -1,0 +1,29 @@
+{
+ "id": "account-number-login",
+ "topic": "privacy-product",
+ "name": "Account number login",
+ "when": "either",
+ "say": "Just give them a number, no name or email",
+ "what": "The service makes a long random number that is both username and password. Nothing personal is needed. Whoever has the number gets in, and if it is lost the account usually is too.",
+ "tell": "Generate the number yourself with a secure random source, long enough that guessing fails (Mullvad uses 16 digits), and rate limit tries. Store it hashed if you can. Show it once, clearly, ask people to save it, and keep it out of URLs and logs.",
+ "words": "random account id login without password email mullvad style numbered account",
+ "image": "pictures/account-number-login.svg",
+ "seen": "Mullvad VPN accounts are just a number.",
+ "pick": "Pick this for the least possible data about who pays.",
+ "links": [
+  "anonymous-signup",
+  "brute-force-lockout",
+  "secure-random"
+ ],
+ "url": "https://mullvad.net/en/blog/mullvads-account-numbers-get-longer-and-safer",
+ "next": [
+  {
+   "ask": "How will they pay you?",
+   "of": [
+    "private-payments-options"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

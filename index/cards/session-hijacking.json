@@ -1,0 +1,40 @@
+{
+ "id": "session-hijacking",
+ "topic": "web-attacks",
+ "name": "Session hijacking",
+ "when": "now",
+ "say": "Someone stole a login and became them",
+ "what": "After login, a session ID or token is all that proves who you are. Whoever copies it, through a script, malware or a leaked log, is treated as you, with no password needed.",
+ "tell": "Use HTTPS everywhere and Secure, HttpOnly, SameSite cookies. Keep IDs out of addresses and logs, let sessions expire, let people sign out everywhere, and ask for the password again before sensitive changes.",
+ "words": "stolen cookie token theft impersonate sidejacking logged in as me session id",
+ "image": "pictures/session-hijacking.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
+ "pick": "Check this if your app keeps people logged in.",
+ "links": [
+  "session-cookie",
+  "session-fixation"
+ ],
+ "aka": [
+  "Cookie hijacking"
+ ],
+ "next": [
+  {
+   "ask": "What makes it harder?",
+   "of": [
+    "httponly-cookie",
+    "security-headers",
+    "session-revocation"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "zap",
+    "burp-suite",
+    "penetration-test"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

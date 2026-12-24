@@ -1,0 +1,53 @@
+{
+ "id": "html-sanitiser",
+ "topic": "web-attacks",
+ "name": "HTML sanitiser",
+ "when": "either",
+ "say": "Let users format text, but no sneaky code",
+ "what": "When people may write real HTML, such as bold or links, a cleaner keeps the tags you allow and throws the rest away. Home-made filters usually miss something, so use a maintained one.",
+ "tell": "Clean user HTML with a maintained library and an allow-list of tags and attributes (browser: DOMPurify; Python: nh3; Java: OWASP Java HTML Sanitizer). Don't edit the HTML after cleaning it, and keep the library updated. Don't write your own with regular expressions.",
+ "words": "sanitizer sanitize clean rich text user html strip tags allow bold dompurify purify",
+ "image": "pictures/html-sanitiser.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html#html-sanitization",
+ "pick": "Pick this only when users really must write HTML.",
+ "links": [
+  "output-encoding",
+  "rich-text-editor",
+  "stored-xss"
+ ],
+ "aka": [
+  "HTML sanitizer"
+ ],
+ "ready": [
+  {
+   "name": "DOMPurify",
+   "by": "Cure53",
+   "url": "https://cure53.de/purify",
+   "code": "https://github.com/cure53/DOMPurify",
+   "licence": "Apache-2.0",
+   "note": "In the browser. Apache-2.0 or MPL-2.0."
+  },
+  {
+   "name": "nh3",
+   "by": "messense",
+   "url": "https://nh3.readthedocs.io/en/latest/",
+   "code": "https://github.com/messense/nh3",
+   "licence": "MIT",
+   "note": "Python. Replaces the deprecated bleach."
+  },
+  {
+   "name": "OWASP Java HTML Sanitizer",
+   "by": "OWASP",
+   "url": "https://github.com/OWASP/java-html-sanitizer",
+   "code": "https://github.com/OWASP/java-html-sanitizer",
+   "licence": "Apache-2.0",
+   "note": "Java allow-list. Apache-2.0 or BSD-2."
+  }
+ ],
+ "try": {
+  "off": "pictures/html-sanitiser-off.svg",
+  "on": "pictures/html-sanitiser-on.svg",
+  "see": "Bold text and a hidden script arrive. On, only the bold gets through."
+ },
+ "colour": "#f98b74"
+}

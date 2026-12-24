@@ -1,0 +1,49 @@
+{
+ "id": "hardened-image",
+ "topic": "infra-security",
+ "name": "Minimal container image",
+ "aka": [
+  "Distroless image"
+ ],
+ "when": "now",
+ "say": "Put nothing extra inside my container",
+ "what": "A container image holding only your app and what it needs to run: often no shell and no package manager. Less to patch and fewer tools for an intruder. Debugging inside it is harder.",
+ "tell": "Build in one stage and copy only the finished app into a small, maintained base image for the final stage. Run as a non-root user, pin the base by digest, rebuild regularly to pick up fixes and scan the result. Use a separate debug image when you need a shell.",
+ "words": "distroless slim small docker base image no shell attack surface hardened",
+ "image": "pictures/hardened-image.svg",
+ "url": "https://docs.docker.com/build/building/best-practices/",
+ "ready": [
+  {
+   "name": "Distroless",
+   "by": "Google",
+   "url": "https://github.com/GoogleContainerTools/distroless",
+   "code": "https://github.com/GoogleContainerTools/distroless",
+   "licence": "Apache-2.0",
+   "note": "Base images with no shell."
+  },
+  {
+   "name": "Wolfi",
+   "by": "Chainguard and community",
+   "url": "https://github.com/wolfi-dev/os",
+   "code": "https://github.com/wolfi-dev/os",
+   "licence": "Apache-2.0",
+   "note": "Recipes; packages keep own licences."
+  }
+ ],
+ "links": [
+  "container-scanning"
+ ],
+ "pick": "Pick this first: less inside means less to attack.",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "What else will you lock down?",
+   "of": [
+    "rootless-container",
+    "read-only-filesystem",
+    "seccomp"
+   ],
+   "maybe": true
+  }
+ ]
+}

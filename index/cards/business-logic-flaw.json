@@ -1,0 +1,39 @@
+{
+ "id": "business-logic-flaw",
+ "topic": "web-attacks",
+ "name": "Business logic flaw",
+ "when": "now",
+ "say": "They ordered minus one and got money back",
+ "what": "Every line of code works as written, but the rules have a hole: negative amounts, skipped steps, stacked discounts. Scanners rarely find these, because they don't know what your app is meant to allow.",
+ "tell": "Write down the rules and what must always be true, then enforce each on the server: ranges, order of steps, who sets the price. Test the odd paths on purpose: repeat, skip, reverse, go negative, use huge numbers.",
+ "words": "abuse of rules workflow bypass negative quantity coupon stacking price change loophole",
+ "image": "pictures/business-logic-flaw.svg",
+ "url": "https://portswigger.net/web-security/logic-flaws",
+ "pick": "Check this if money, points or approvals are involved.",
+ "links": [
+  "race-condition-attack",
+  "mass-assignment"
+ ],
+ "aka": [
+  "Logic flaw"
+ ],
+ "next": [
+  {
+   "ask": "What helps enforce the rules?",
+   "of": [
+    "input-validation",
+    "transaction"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "penetration-test",
+    "secure-code-review",
+    "bug-bounty"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

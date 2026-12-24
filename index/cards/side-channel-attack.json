@@ -1,0 +1,23 @@
+{
+ "id": "side-channel-attack",
+ "topic": "confidential-computing",
+ "name": "Side-channel attack",
+ "when": "later",
+ "say": "They guess the secret by watching it work",
+ "what": "Secrets leak through timing, cache use, memory access patterns, power or message sizes, even while the memory stays encrypted. TEE makers leave much of this to your code.",
+ "tell": "Use vetted constant-time crypto libraries, avoid branches and memory lookups that depend on secrets, pad message sizes where they reveal content, rate-limit repeated queries and keep hardware patched. Get a specialist review for high-value secrets.",
+ "words": "timing attack leak constant time spectre access pattern cpu",
+ "image": "pictures/side-channel-attack.svg",
+ "try": {
+  "off": "pictures/side-channel-attack-off.svg",
+  "on": "pictures/side-channel-attack-on.svg",
+  "see": "A guess is checked. Off, more right letters take longer. On, every guess takes the same."
+ },
+ "url": "https://en.wikipedia.org/wiki/Side-channel_attack",
+ "links": [
+  "microcode-update-tcb",
+  "threat-model-tee",
+  "inference-side-channel"
+ ],
+ "colour": "#56c7c0"
+}

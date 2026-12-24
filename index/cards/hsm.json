@@ -1,0 +1,31 @@
+{
+ "id": "hsm",
+ "topic": "infra-security",
+ "name": "Hardware security module",
+ "aka": [
+  "HSM"
+ ],
+ "when": "later",
+ "say": "A locked box that never gives up the key",
+ "what": "A tamper-resistant device that makes keys and uses them inside itself. Software asks it to sign or decrypt but cannot read the key. Used by certificate authorities and banks. Costly and fiddly to run.",
+ "tell": "Use an HSM only when rules or risk demand that keys never exist outside hardware. Check the certification level you need (such as FIPS 140-3) with whoever audits you, use a standard interface such as PKCS#11, plan how keys are backed up before creating any, and check which post-quantum algorithms the device supports.",
+ "words": "tamper resistant hardware key storage fips pkcs11 signing device cloudhsm bank",
+ "image": "pictures/hsm.svg",
+ "url": "https://en.wikipedia.org/wiki/Hardware_security_module",
+ "ready": [
+  {
+   "name": "SoftHSM",
+   "by": "SoftHSM project",
+   "url": "https://github.com/softhsm/SoftHSMv2",
+   "code": "https://github.com/softhsm/SoftHSMv2",
+   "licence": "BSD-2-Clause",
+   "note": "Software stand-in for testing PKCS#11 code."
+  }
+ ],
+ "links": [
+  "kms",
+  "tpm",
+  "certificate-authority"
+ ],
+ "colour": "#74a9f7"
+}

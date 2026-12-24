@@ -1,0 +1,28 @@
+{
+ "id": "bastion-host",
+ "topic": "infra-security",
+ "name": "Bastion host",
+ "when": "either",
+ "say": "One guarded door to reach my servers",
+ "what": "A single hardened machine that admins connect through to reach servers that are not exposed. One door is easier to watch than many, but whoever takes it gets a path inside. Some clouds offer a managed way instead.",
+ "tell": "If you need a bastion, run nothing else on it, allow sign-in only with keys or short-lived certificates plus a second factor, limit which addresses may connect, log every session and patch it quickly, keeping OpenSSH current for post-quantum key exchange. Check first whether your cloud session service avoids one.",
+ "words": "jump box gateway admin access proxyjump hop into private servers",
+ "image": "pictures/bastion-host.svg",
+ "url": "https://en.wikipedia.org/wiki/Bastion_host",
+ "links": [
+  "ssh",
+  "private-subnet",
+  "just-in-time-access"
+ ],
+ "pick": "Pick this if you want one watched SSH door and no agents.",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How will admins prove who they are?",
+   "of": [
+    "ssh-certificates",
+    "security-key"
+   ]
+  }
+ ]
+}

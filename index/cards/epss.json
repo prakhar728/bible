@@ -1,0 +1,26 @@
+{
+ "id": "epss",
+ "topic": "security-testing",
+ "name": "EPSS",
+ "when": "either",
+ "say": "Which holes will actually get attacked?",
+ "what": "A score from FIRST estimating the chance that a published CVE is exploited in the next 30 days. It knows nothing about your system or how much damage an attack would do.",
+ "tell": "Fix what is known to be exploited first (CISA’s KEV list), then high EPSS on systems outsiders can reach, weighed with CVSS severity. Re-check often, because scores change.",
+ "words": "exploit prediction scoring system probability likely exploited triage",
+ "image": "pictures/epss.svg",
+ "aka": [
+  "Exploit Prediction Scoring System"
+ ],
+ "pick": "Pick this to decide what is likely to be attacked soon.",
+ "links": [
+  "cvss",
+  "cve"
+ ],
+ "try": {
+  "off": "pictures/epss-off.svg",
+  "on": "pictures/epss-on.svg",
+  "see": "Bugs queue to be fixed. Off, biggest goes first. On, the one about to strike does."
+ },
+ "url": "https://www.first.org/epss/",
+ "colour": "#f5a25d"
+}

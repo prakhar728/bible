@@ -1,0 +1,28 @@
+{
+ "id": "safetensors",
+ "topic": "ai-security",
+ "name": "safetensors",
+ "when": "now",
+ "say": "A model file that can’t run code",
+ "what": "A file format that stores only a model’s numbers and a short header, so loading it runs no code. It says nothing about whether the model behaves well, and code shipped beside it can still be dangerous.",
+ "tell": "Store and load weights as .safetensors. Convert older pickle files inside a sandbox, prefer downloads that already offer it, and still check any model code that comes with the weights.",
+ "words": "secure weights format tensors pickle alternative hugging face",
+ "image": "pictures/safetensors.svg",
+ "url": "https://huggingface.co/docs/safetensors/index",
+ "links": [
+  "pickle-risk",
+  "model-supply-chain"
+ ],
+ "pick": "The default for sharing weights.",
+ "ready": [
+  {
+   "name": "safetensors",
+   "by": "Hugging Face and others",
+   "url": "https://huggingface.co/docs/safetensors/index",
+   "code": "https://github.com/safetensors/safetensors",
+   "licence": "Apache-2.0",
+   "note": "Rust, with Python bindings."
+  }
+ ],
+ "colour": "#ee8db6"
+}

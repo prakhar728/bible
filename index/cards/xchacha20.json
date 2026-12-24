@@ -1,0 +1,30 @@
+{
+ "id": "xchacha20",
+ "topic": "cryptography",
+ "name": "XChaCha20-Poly1305",
+ "when": "either",
+ "say": "Random nonces without worrying about repeats",
+ "what": "ChaCha20-Poly1305 with a much longer 24-byte nonce, so picking one at random for every message is safe. It is widely used but is not an official IETF or NIST standard.",
+ "tell": "Use a 256-bit key and a new 24-byte nonce from the secure random generator for each message, stored with the ciphertext. Check the other side supports it: browsers' Web Crypto does not.",
+ "words": "extended nonce 192 bit random nonce chacha variant long nonce",
+ "image": "pictures/xchacha20.svg",
+ "url": "https://doc.libsodium.org/secret-key_cryptography/aead/chacha20-poly1305/xchacha20-poly1305_construction",
+ "pick": "Default with libsodium. Under NIST or FIPS rules use AES-GCM.",
+ "links": [
+  "chacha20-poly1305",
+  "nonce-reuse",
+  "secure-random"
+ ],
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "libsodium",
+    "noble-curves",
+    "rustcrypto",
+    "tink"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

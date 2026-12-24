@@ -1,0 +1,36 @@
+{
+ "id": "playbook-soar",
+ "topic": "threat-response",
+ "name": "Security playbook",
+ "when": "later",
+ "say": "Do the same steps every time, automatically",
+ "what": "Written steps for one kind of alert, which tools can run for you: gather facts, lock an account, message the team. Automating a wrong step repeats the mistake very fast.",
+ "tell": "Write the steps by hand first and run them a few times. Automate the safe lookups, keep a person’s approval before anything destructive or user-facing, log every action and test each playbook.",
+ "words": "soar automatic response workflow orchestration incident steps",
+ "image": "pictures/playbook-soar.svg",
+ "url": "https://docs.stackstorm.com/overview.html",
+ "ready": [
+  {
+   "name": "Shuffle",
+   "by": "Shuffle",
+   "url": "https://shuffler.io",
+   "code": "https://github.com/Shuffle/Shuffle",
+   "licence": "AGPL-3.0",
+   "note": "AGPL. Drag-and-drop security automation."
+  },
+  {
+   "name": "StackStorm",
+   "by": "StackStorm",
+   "url": "https://stackstorm.com/",
+   "code": "https://github.com/StackStorm/st2",
+   "licence": "Apache-2.0",
+   "note": "Event-triggered actions, written as code."
+  }
+ ],
+ "links": [
+  "incident-response-plan",
+  "alert-fatigue",
+  "human-approval"
+ ],
+ "colour": "#f98b74"
+}

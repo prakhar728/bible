@@ -1,0 +1,45 @@
+{
+ "id": "zero-data-retention",
+ "topic": "private-ai",
+ "name": "Zero data retention",
+ "when": "either",
+ "say": "Ask the AI company not to keep anything",
+ "what": "An agreement that the provider does not store your prompts or answers after replying. The company still processes them in plain text, some features are excluded, and law or abuse rules can override it. Often it needs approval first.",
+ "tell": "Ask each provider for zero data retention in writing. On their current page, check which features and models it covers, since this changes. Turn off stored conversations and files you don't need, and check every hop: gateway, logging tool and your own database.",
+ "words": "zdr no storage delete after reply api data enterprise provider keeps nothing",
+ "image": "pictures/zero-data-retention.svg",
+ "aka": [
+  "ZDR"
+ ],
+ "seen": "Duck.ai lists which model providers agreed to it.",
+ "try": {
+  "off": "pictures/zero-data-retention-off.svg",
+  "on": "pictures/zero-data-retention-on.svg",
+  "see": "What is left on the provider’s shelf after each answer."
+ },
+ "url": "https://developers.openai.com/api/docs/guides/your-data",
+ "links": [
+  "no-training-optout",
+  "data-processing-agreement",
+  "no-logs"
+ ],
+ "pick": "A top model, and you accept the company sees it briefly.",
+ "next": [
+  {
+   "ask": "What do you still store?",
+   "of": [
+    "prompt-logging",
+    "private-chat-memory"
+   ]
+  },
+  {
+   "ask": "What backs up the promise?",
+   "of": [
+    "data-processing-agreement",
+    "independent-audit"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

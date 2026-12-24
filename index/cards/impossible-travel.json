@@ -1,0 +1,24 @@
+{
+ "id": "impossible-travel",
+ "topic": "threat-response",
+ "name": "Impossible travel",
+ "when": "later",
+ "say": "Signed in from two countries at once?",
+ "what": "Flags two sign-ins from places too far apart for the time between them. A good hint of a stolen password, but VPNs and mobile networks set it off too.",
+ "tell": "Compare each sign-in’s rough location and time with the last one. If the speed needed is not believable, ask for a second factor and tell the user, rather than locking them out on this signal alone.",
+ "words": "atypical travel login location far away suspicious sign-in",
+ "image": "pictures/impossible-travel.svg",
+ "try": {
+  "off": "pictures/impossible-travel-off.svg",
+  "on": "pictures/impossible-travel-on.svg",
+  "see": "Two sign-ins, five minutes and an ocean apart. On, the second is stopped."
+ },
+ "url": "https://learn.microsoft.com/en-us/entra/id-protection/concept-identity-protection-risks",
+ "links": [
+  "risk-based-auth",
+  "account-takeover",
+  "anomaly-detection-security"
+ ],
+ "pick": "Pick this to spot stolen logins by where they come from.",
+ "colour": "#f98b74"
+}

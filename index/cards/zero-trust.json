@@ -1,0 +1,46 @@
+{
+ "id": "zero-trust",
+ "topic": "identity-access",
+ "name": "Zero trust",
+ "when": "later",
+ "say": "Don’t trust anyone just for being inside",
+ "what": "A design where being on the office network or VPN earns nothing: each request is checked for who, which device and what for. It’s a direction you move in over years, not a box you buy.",
+ "tell": "Remove trust based on network location. Put each app behind sign-in with strong MFA, check device health, give least privilege per app, encrypt and authenticate service-to-service traffic, and log decisions. Start with the most sensitive system.",
+ "words": "zta beyondcorp never trust always verify perimeterless network perimeter verify every request",
+ "image": "pictures/zero-trust.svg",
+ "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+ "aka": [
+  "Zero trust architecture"
+ ],
+ "links": [
+  "least-privilege",
+  "single-sign-on",
+  "network-policy"
+ ],
+ "try": {
+  "off": "pictures/zero-trust-off.svg",
+  "on": "pictures/zero-trust-on.svg",
+  "see": "Off, one badge at the front opens all. On, every door checks again."
+ },
+ "next": [
+  {
+   "ask": "Which pieces do you need?",
+   "of": [
+    "phishing-resistant-mfa",
+    "device-trust",
+    "mutual-tls",
+    "just-in-time-access"
+   ]
+  },
+  {
+   "ask": "What are you protecting?",
+   "of": [
+    "network-segmentation",
+    "privileged-access",
+    "workload-identity"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

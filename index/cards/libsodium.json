@@ -1,0 +1,29 @@
+{
+ "id": "libsodium",
+ "topic": "cryptography",
+ "name": "libsodium",
+ "when": "either",
+ "say": "One safe library that does the usual jobs",
+ "what": "A library with ready-made calls for locking, signing, hashing and passwords, with the choices already made. It is written in C, so other languages go through bindings that may lag behind.",
+ "tell": "Use its high-level calls (secretbox, box, sign, pwhash, secretstream) and the library's own key and random functions. Check the binding for your language is maintained and includes the function you need.",
+ "words": "sodium nacl pynacl high level library crypto box sealed secretbox",
+ "image": "pictures/libsodium.svg",
+ "url": "https://doc.libsodium.org",
+ "pick": "Safe default for C, PHP, Python and most other languages.",
+ "ready": [
+  {
+   "name": "libsodium",
+   "by": "Frank Denis and others",
+   "url": "https://doc.libsodium.org",
+   "code": "https://github.com/jedisct1/libsodium",
+   "licence": "ISC",
+   "note": "C, with bindings for many languages."
+  }
+ ],
+ "links": [
+  "tink",
+  "web-crypto",
+  "roll-your-own-crypto"
+ ],
+ "colour": "#74a9f7"
+}

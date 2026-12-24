@@ -1,0 +1,58 @@
+{
+ "id": "workforce-identity",
+ "topic": "identity-access",
+ "name": "Workforce identity",
+ "when": "either",
+ "say": "Sign my own staff in safely",
+ "what": "Sign-in for employees and contractors: one work account that opens the company’s tools and is switched off when someone leaves. That one account opens so much that it needs strong protection.",
+ "tell": "Give each person one account in a single identity provider, connect apps with OpenID Connect or SAML, require passkeys or security keys (admins first), and turn off accounts and live sessions the day someone leaves.",
+ "words": "staff employee login company accounts office tools intranet onboarding offboarding contractors internal",
+ "url": "https://learn.microsoft.com/en-us/entra/external-id/tenant-configurations",
+ "links": [
+  "authentication-vs-authorisation",
+  "single-sign-on",
+  "customer-identity"
+ ],
+ "pick": "Pick this when the people signing in work for you.",
+ "image": "pictures/workforce-identity.svg",
+ "next": [
+  {
+   "ask": "Which way do they sign in?",
+   "of": [
+    "single-sign-on",
+    "passkey",
+    "security-key"
+   ]
+  },
+  {
+   "ask": "Who runs the logins?",
+   "of": [
+    "idaas",
+    "keycloak",
+    "authentik",
+    "zitadel"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "phishing",
+    "mfa-fatigue",
+    "account-takeover",
+    "insider-threat"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What else will you need?",
+   "of": [
+    "scim",
+    "access-review",
+    "device-trust",
+    "break-glass"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

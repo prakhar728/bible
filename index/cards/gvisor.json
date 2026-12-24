@@ -1,0 +1,29 @@
+{
+ "id": "gvisor",
+ "topic": "infra-security",
+ "name": "gVisor",
+ "when": "either",
+ "say": "A second wall between containers and Linux",
+ "what": "A container runtime that answers the program’s system calls in its own kernel written in Go, so untrusted code rarely touches the real one. Some programs are slower or not fully compatible.",
+ "tell": "Run untrusted or multi-customer workloads with the gVisor runtime (runsc) in Docker, or as a separate runtime class in Kubernetes. Test compatibility and speed with your real workload, especially file and network heavy ones, and keep network and resource limits too.",
+ "words": "runsc application kernel sandbox google untrusted code isolation containers",
+ "image": "pictures/gvisor.svg",
+ "url": "https://gvisor.dev/docs/",
+ "ready": [
+  {
+   "name": "gVisor",
+   "by": "gVisor authors (Google)",
+   "url": "https://gvisor.dev",
+   "code": "https://github.com/gvisor/gvisor",
+   "licence": "Apache-2.0",
+   "note": "Works with Docker and Kubernetes."
+  }
+ ],
+ "links": [
+  "sandboxing",
+  "microvm",
+  "seccomp"
+ ],
+ "pick": "Pick this for stronger walls without full virtual machines.",
+ "colour": "#74a9f7"
+}

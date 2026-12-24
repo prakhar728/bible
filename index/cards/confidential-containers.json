@@ -1,0 +1,46 @@
+{
+ "id": "confidential-containers",
+ "topic": "confidential-computing",
+ "name": "Confidential Containers",
+ "when": "either",
+ "say": "Run my Kubernetes pods in locked VMs",
+ "what": "An open-source CNCF project that runs each pod inside its own confidential VM, with its Trustee service checking attestation and handing out secrets. Setting it up takes real Kubernetes skill.",
+ "tell": "Check your hardware or cloud is on the supported list, install it, run Trustee somewhere you trust (not in the cluster you are protecting), sign or pin images, and write a runtime policy so the cluster admin cannot exec into pods.",
+ "words": "coco kata k8s pods micro vm trustee cncf",
+ "image": "pictures/confidential-containers.svg",
+ "url": "https://confidentialcontainers.org/docs/overview/",
+ "ready": [
+  {
+   "name": "Confidential Containers",
+   "by": "CNCF project",
+   "url": "https://confidentialcontainers.org/docs/getting-started/",
+   "code": "https://github.com/confidential-containers/confidential-containers",
+   "licence": "Apache-2.0",
+   "note": "Kubernetes, TDX and SEV-SNP."
+  }
+ ],
+ "links": [
+  "edgeless-contrast",
+  "attestation-verifier",
+  "kubernetes"
+ ],
+ "pick": "You run Kubernetes and want the open community project.",
+ "next": [
+  {
+   "ask": "Which chip underneath?",
+   "of": [
+    "amd-sev-snp",
+    "intel-tdx"
+   ]
+  },
+  {
+   "ask": "Or two companies, one dataset?",
+   "of": [
+    "gcp-confidential-space",
+    "data-clean-room"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "blast-radius",
+ "topic": "infra-security",
+ "name": "Blast radius",
+ "when": "later",
+ "say": "If this gets hacked, how much do we lose?",
+ "what": "How far the damage reaches when one key, server or account fails or is stolen. You shrink it by splitting things up and giving each only what it needs. More pieces means more to manage.",
+ "tell": "For each key, service and account, write down what an attacker could do with it. Then shrink the worst ones: separate accounts for production, narrow permissions, short-lived credentials, separate keys per customer or environment, and limits on spending and deletion.",
+ "words": "damage impact reach compromise contain worst case separate accounts limit",
+ "image": "pictures/blast-radius.svg",
+ "url": "https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/sec_securely_operate_multi_accounts.html",
+ "links": [
+  "attack-surface",
+  "containment",
+  "threat-model-tee"
+ ],
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How will you shrink it?",
+   "of": [
+    "least-privilege",
+    "network-segmentation",
+    "tenant-isolation",
+    "dynamic-secrets"
+   ]
+  }
+ ]
+}

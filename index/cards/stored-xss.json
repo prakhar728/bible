@@ -1,0 +1,41 @@
+{
+ "id": "stored-xss",
+ "topic": "web-attacks",
+ "name": "Stored XSS",
+ "when": "now",
+ "say": "One bad comment hits everyone who reads it",
+ "what": "A stranger saves text that is really a script, say in a comment or profile. Your site shows it to each visitor, and it runs as them. Nobody has to click a special link.",
+ "tell": "Treat everything saved by users as untrusted whenever you show it, including in admin screens and emails. Let the framework's templates escape it, or set it with textContent. Sanitise any HTML you allow, and add a Content Security Policy as a backup. Test with a second account.",
+ "words": "persistent xss second order comment script profile bio forum message runs for visitors",
+ "image": "pictures/stored-xss.svg",
+ "url": "https://portswigger.net/web-security/cross-site-scripting/stored",
+ "pick": "Check this if people can post text that others see.",
+ "links": [
+  "xss",
+  "content-security-policy",
+  "httponly-cookie"
+ ],
+ "aka": [
+  "Persistent XSS",
+  "Second-order XSS"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "output-encoding",
+    "html-sanitiser"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "zap",
+    "burp-suite",
+    "semgrep"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

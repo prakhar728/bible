@@ -1,0 +1,41 @@
+{
+ "id": "membership-inference",
+ "topic": "private-ai",
+ "name": "Membership inference",
+ "when": "later",
+ "say": "Can someone tell I was in the training data?",
+ "what": "An attack that guesses whether a particular record was used to train a model, often because the model is more confident on things it has seen. Merely being in the data, say of a clinic, can be sensitive.",
+ "tell": "Before releasing a model trained on personal data, run membership inference tests and report the result at low false-alarm rates. Reduce overfitting, limit returned confidence scores, and use differential privacy if the risk is serious.",
+ "words": "privacy attack was my record used to train model leak audit",
+ "image": "pictures/membership-inference.svg",
+ "aka": [
+  "MIA"
+ ],
+ "url": "https://arxiv.org/abs/1610.05820",
+ "ready": [
+  {
+   "name": "Privacy Meter",
+   "by": "NUS privacytrustlab",
+   "url": "https://github.com/privacytrustlab/ml_privacy_meter",
+   "code": "https://github.com/privacytrustlab/ml_privacy_meter",
+   "licence": "MIT",
+   "note": "Audits a model. Last change was 2025."
+  }
+ ],
+ "links": [
+  "training-data-extraction",
+  "dp-sgd",
+  "reidentification"
+ ],
+ "next": [
+  {
+   "ask": "How will you reduce it?",
+   "of": [
+    "dp-sgd",
+    "synthetic-data-privacy",
+    "data-minimisation"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

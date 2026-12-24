@@ -1,0 +1,65 @@
+{
+ "id": "ory",
+ "topic": "identity-access",
+ "name": "Ory",
+ "when": "either",
+ "say": "Login building blocks behind my own screens",
+ "what": "Open-source services: Kratos for accounts, Hydra for OAuth and OpenID Connect, Keto for permissions, Polis for SAML and SCIM. You build the screens. Some extras are paid, and the public code had been quiet since July 2026 when checked in December.",
+ "tell": "Run only the Ory parts you need: Kratos for sign-up and sessions, Hydra to issue tokens to other apps, Keto for permissions, Polis for company logins. Before choosing, check the latest release date: guaranteed security fixes and some features need a paid licence.",
+ "words": "kratos hydra keto polis headless auth self hosted identity api oauth server",
+ "image": "pictures/ory.svg",
+ "url": "https://www.ory.com/docs/oss/getting-started",
+ "links": [
+  "identity-provider",
+  "keycloak",
+  "zitadel"
+ ],
+ "pick": "Pick this to design every screen and can watch its updates yourself.",
+ "ready": [
+  {
+   "name": "Ory Kratos",
+   "by": "Ory",
+   "url": "https://www.ory.com/kratos",
+   "code": "https://github.com/ory/kratos",
+   "licence": "Apache-2.0",
+   "note": "Accounts, sessions. Last release Mar 2026."
+  },
+  {
+   "name": "Ory Hydra",
+   "by": "Ory",
+   "url": "https://www.ory.com/hydra",
+   "code": "https://github.com/ory/hydra",
+   "licence": "Apache-2.0",
+   "note": "OAuth, OIDC server. Last release Mar 2026."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What must it do?",
+   "of": [
+    "oidc",
+    "rebac",
+    "saml",
+    "scim"
+   ]
+  },
+  {
+   "ask": "Which second step?",
+   "of": [
+    "passkey",
+    "totp"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-takeover",
+    "credential-stuffing",
+    "oauth-misconfig"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

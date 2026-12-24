@@ -1,0 +1,37 @@
+{
+ "id": "nosql-injection",
+ "topic": "web-attacks",
+ "name": "NoSQL injection",
+ "when": "now",
+ "say": "They logged in without knowing the password",
+ "what": "Document databases can be tricked too. If your code passes a request's value straight into a query, a sender can send a small object with a query rule where you expected a word.",
+ "tell": "Check that each input is the type you expect (a string is a string) before it goes into a query, and build queries from named fields, never from a whole request body. Don't let clients send query operators such as $where or $regex.",
+ "words": "mongodb operator injection query object login bypass firestore",
+ "image": "pictures/nosql-injection.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/NoSQL_Security_Cheat_Sheet.html",
+ "pick": "Check this if you use MongoDB or a similar document store.",
+ "links": [
+  "sql-injection",
+  "document-database"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "input-validation",
+    "input-allowlist",
+    "least-privilege"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "semgrep",
+    "burp-suite",
+    "security-regression-test"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

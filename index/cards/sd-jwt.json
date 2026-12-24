@@ -1,0 +1,22 @@
+{
+ "id": "sd-jwt",
+ "topic": "privacy-tech",
+ "name": "SD-JWT",
+ "when": "either",
+ "say": "A signed token where I pick what to show",
+ "what": "An IETF standard (RFC 9901) for JSON tokens whose fields can be revealed one by one. It uses ordinary signatures. Catch: reusing one token lets checkers link your visits.",
+ "tell": "Issue claims as salted disclosures, require key binding when a stolen token matters, and verify signature, disclosures, audience and nonce. For unlinkability, issue a batch and use each copy once. Keep the signing algorithm easy to swap and check current guidance.",
+ "words": "rfc 9901 web token holder eu wallet claims reveal fields",
+ "image": "pictures/sd-jwt.svg",
+ "links": [
+  "selective-disclosure",
+  "bbs-signatures",
+  "post-quantum"
+ ],
+ "url": "https://www.rfc-editor.org/rfc/rfc9901.html",
+ "aka": [
+  "Selective Disclosure JWT"
+ ],
+ "pick": "Pick this if you already use JWTs. The safe default today.",
+ "colour": "#ee8db6"
+}

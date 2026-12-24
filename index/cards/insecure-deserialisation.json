@@ -1,0 +1,42 @@
+{
+ "id": "insecure-deserialisation",
+ "topic": "web-attacks",
+ "name": "Insecure deserialisation",
+ "when": "later",
+ "say": "Loading their saved file ran their code",
+ "what": "Some formats rebuild live objects from stored bytes, and can be made to run code while doing it. Loading such data from a stranger, a cookie or an upload hands them that power.",
+ "tell": "Never load untrusted data with native object loaders (Python pickle, Java serialization, PHP unserialize, unsafe YAML loaders). Use a data-only format such as JSON and check it against a schema. Signing helps only if nobody else holds the key.",
+ "words": "pickle unserialize object injection serialization gadget untrusted data rce",
+ "image": "pictures/insecure-deserialisation.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Deserialization_Cheat_Sheet.html",
+ "pick": "Check this if you load pickle, Java or PHP objects.",
+ "links": [
+  "json",
+  "yaml",
+  "input-validation"
+ ],
+ "aka": [
+  "Insecure deserialization",
+  "Unsafe deserialisation"
+ ],
+ "next": [
+  {
+   "ask": "What else lowers the risk?",
+   "of": [
+    "sandboxing",
+    "least-privilege"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "semgrep",
+    "codeql",
+    "secure-code-review"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

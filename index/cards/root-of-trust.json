@@ -1,0 +1,21 @@
+{
+ "id": "root-of-trust",
+ "topic": "confidential-computing",
+ "name": "Root of trust",
+ "aka": [
+  "Hardware root of trust"
+ ],
+ "when": "later",
+ "say": "What do we trust without checking?",
+ "what": "The first piece, usually fixed in hardware, that everything else is checked from. If it is wrong or its keys leak, every check built on it is worthless.",
+ "tell": "Name your roots of trust explicitly: chip maker keys, firmware, verifier, signing keys and who can change each. Keep them few and small, pin the certificates you expect, and write down how you would replace one that is compromised.",
+ "words": "hardware root trust foundation chain of trust vendor keys",
+ "image": "pictures/root-of-trust.svg",
+ "url": "https://csrc.nist.gov/projects/hardware-roots-of-trust",
+ "links": [
+  "secure-boot",
+  "tpm",
+  "threat-model-tee"
+ ],
+ "colour": "#56c7c0"
+}

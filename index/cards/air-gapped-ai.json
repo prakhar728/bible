@@ -1,0 +1,36 @@
+{
+ "id": "air-gapped-ai",
+ "topic": "private-ai",
+ "name": "Air-gapped AI",
+ "when": "later",
+ "say": "AI on a computer with no internet at all",
+ "what": "The model runs on a system with no automatic connection to outside networks. Files move in only by hand. It blocks most remote leaks, not insiders or infected USB drives, and updates become slow manual work.",
+ "tell": "Disconnect the machine, including Wi-Fi and Bluetooth. Bring in models and packages on checked media with verified hashes, turn off telemetry and cloud features, and test that everything starts with no network. Control who can plug things in.",
+ "words": "offline no network isolated classified disconnected llm secure facility sneakernet",
+ "image": "pictures/air-gapped-ai.svg",
+ "url": "https://csrc.nist.gov/glossary/term/air_gap",
+ "links": [
+  "on-device-model",
+  "model-supply-chain",
+  "self-hosted-model"
+ ],
+ "pick": "Nothing may ever leave the building.",
+ "next": [
+  {
+   "ask": "What runs the model?",
+   "of": [
+    "llama-cpp",
+    "ollama",
+    "vllm"
+   ]
+  },
+  {
+   "ask": "How do you trust the files?",
+   "of": [
+    "safetensors",
+    "checksum"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

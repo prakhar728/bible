@@ -1,0 +1,27 @@
+{
+ "id": "subresource-integrity",
+ "topic": "web-attacks",
+ "name": "Subresource Integrity",
+ "when": "later",
+ "say": "What if the CDN's script gets swapped?",
+ "what": "You put a fingerprint of a file next to its link. The browser checks the download against it and refuses a changed one. It suits files with fixed versions, not ones that update themselves.",
+ "tell": "Add integrity=\"sha384-…\" and crossorigin=\"anonymous\" to script and stylesheet tags that load from another host, pin an exact version, and update the hash when you upgrade. Or host the file yourself.",
+ "words": "sri integrity hash script tag tampered third party library fingerprint",
+ "image": "pictures/subresource-integrity.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Subresource_Integrity",
+ "pick": "Pick this for fixed-version files from someone else's host.",
+ "links": [
+  "content-security-policy",
+  "checksum",
+  "dependency-pinning"
+ ],
+ "aka": [
+  "SRI"
+ ],
+ "try": {
+  "off": "pictures/subresource-integrity-off.svg",
+  "on": "pictures/subresource-integrity-on.svg",
+  "see": "The file on the CDN was altered. On, the browser refuses to run it."
+ },
+ "colour": "#f98b74"
+}

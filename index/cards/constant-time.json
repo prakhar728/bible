@@ -1,0 +1,23 @@
+{
+ "id": "constant-time",
+ "topic": "cryptography",
+ "name": "Constant-time code",
+ "when": "later",
+ "say": "Don't let response time give secrets away",
+ "what": "Code that takes the same time whatever the secret is. A comparison that stops at the first wrong character can, with many measurements, reveal a secret piece by piece.",
+ "tell": "Compare tokens and tags with the library's constant-time function (Node: crypto.timingSafeEqual; Python: hmac.compare_digest). Leave cipher and curve code to reviewed libraries: compilers and JIT engines can undo home-made tricks.",
+ "words": "timing attack side channel compare secrets early exit leak",
+ "image": "pictures/constant-time.svg",
+ "try": {
+  "off": "pictures/constant-time-off.svg",
+  "on": "pictures/constant-time-on.svg",
+  "see": "Guessing a secret letter by letter. On, every guess takes equally long."
+ },
+ "url": "https://www.bearssl.org/constanttime.html",
+ "links": [
+  "hmac",
+  "roll-your-own-crypto",
+  "side-channel-attack"
+ ],
+ "colour": "#74a9f7"
+}

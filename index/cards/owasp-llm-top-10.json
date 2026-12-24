@@ -1,0 +1,57 @@
+{
+ "id": "owasp-llm-top-10",
+ "topic": "ai-security",
+ "name": "OWASP Top 10 for LLMs",
+ "when": "now",
+ "say": "What can go wrong with an AI app?",
+ "what": "A free list by the OWASP security community of the ten biggest risks in apps built on language models, with ways to reduce each. A checklist to think with, not a certificate that you’re safe.",
+ "tell": "Go through the latest edition (2026 as of December 2026) for your app, mark which risks apply, and write one control and one test for each. Revisit when you add tools, data sources or a new model.",
+ "words": "risks llm01 standard security review genai owasp",
+ "image": "pictures/owasp-llm-top-10.svg",
+ "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+ "links": [
+  "owasp-agentic-top-10",
+  "ai-red-teaming",
+  "prompt-injection"
+ ],
+ "next": [
+  {
+   "ask": "What can your AI touch?",
+   "of": [
+    "indirect-prompt-injection",
+    "excessive-agency",
+    "data-exfiltration-agent",
+    "rag-poisoning",
+    "mcp-security",
+    "system-prompt-leak",
+    "denial-of-wallet"
+   ]
+  },
+  {
+   "ask": "Could the model itself be the problem?",
+   "of": [
+    "model-supply-chain",
+    "pickle-risk",
+    "data-poisoning",
+    "adversarial-example",
+    "model-extraction",
+    "training-data-extraction",
+    "membership-inference",
+    "skill-supply-chain"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which other checks help?",
+   "of": [
+    "owasp-agentic-top-10",
+    "lethal-trifecta",
+    "ai-red-teaming",
+    "agent-sandbox",
+    "content-credentials"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "iac-scanning",
+ "topic": "security-testing",
+ "name": "Infrastructure scanning",
+ "when": "later",
+ "say": "Catch an open bucket before I create it",
+ "what": "A tool reads the files that describe your servers and cloud, such as Terraform, and flags risky settings before anything is built. It cannot see changes made by hand in the live account.",
+ "tell": "Run it on every pull request that changes infrastructure files. Fail on public storage, open ports and over-wide permissions, explain each skipped check in the file, and also check the live account.",
+ "words": "iac terraform misconfiguration shift left cloudformation scan",
+ "image": "pictures/iac-scanning.svg",
+ "pick": "Pick this if your cloud is described in files.",
+ "links": [],
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Infrastructure_as_Code_Security_Cheat_Sheet.html",
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "checkov",
+    "trivy"
+   ]
+  },
+  {
+   "ask": "Also check the live account?",
+   "of": [
+    "cloud-posture",
+    "prowler"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

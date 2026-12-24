@@ -1,0 +1,19 @@
+{
+ "id": "encrypted-vector-search",
+ "topic": "private-ai",
+ "name": "Encrypted vector search",
+ "when": "later",
+ "say": "Search by meaning while it stays scrambled",
+ "what": "Embeddings are encrypted before storage in a way that still lets the database find near matches. Common schemes keep the distances between items, so they leak some structure. The text and the query maker need their own protection.",
+ "tell": "Encrypt vectors in your app with a key the database never gets, and encrypt the passages separately. Read what the scheme leaks, keep tenants under different keys, and compare search quality against plain vectors before shipping.",
+ "words": "encrypt vectors property preserving encryption search over ciphertext",
+ "image": "pictures/encrypted-vector-search.svg",
+ "url": "https://ironcorelabs.com/docs/cloaked-ai/",
+ "links": [
+  "searchable-encryption",
+  "vector-db",
+  "embedding-inversion"
+ ],
+ "pick": "The vector database is run by someone you don’t fully trust.",
+ "colour": "#a793f5"
+}

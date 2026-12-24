@@ -1,0 +1,34 @@
+{
+ "id": "fraud-detection",
+ "topic": "threat-response",
+ "name": "Fraud detection",
+ "when": "later",
+ "say": "Spot dodgy payments before they go through",
+ "what": "Scores each payment or action using clues such as amount, place, device and history, then allows, blocks or sends it for review. It will sometimes refuse honest customers.",
+ "tell": "Start with your payment provider’s fraud tool. Score risky actions, send middle scores to a person or an extra check (3-D Secure for cards), record the reason, give a way to appeal, and track both misses and false blocks.",
+ "words": "anti fraud risk score stolen cards radar scoring rules scams",
+ "image": "pictures/fraud-detection.svg",
+ "url": "https://docs.stripe.com/radar",
+ "links": [
+  "three-d-secure",
+  "account-takeover"
+ ],
+ "next": [
+  {
+   "ask": "Which clues do you check?",
+   "of": [
+    "velocity-check",
+    "device-fingerprint-fraud",
+    "anomaly-detection-security"
+   ]
+  },
+  {
+   "ask": "Who reports the bad ones?",
+   "of": [
+    "abuse-reporting"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

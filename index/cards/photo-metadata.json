@@ -1,0 +1,45 @@
+{
+ "id": "photo-metadata",
+ "topic": "privacy-product",
+ "name": "Photo metadata stripping",
+ "when": "now",
+ "say": "Remove where the photo was taken",
+ "what": "Deleting the hidden notes in a photo, such as GPS spot, time and camera, before it is stored or shared. What is visible in the picture can still give the place away.",
+ "tell": "On upload or before sharing, save a clean copy without EXIF, XMP and other metadata, applying the rotation first. Also strip thumbnails, and do not keep the original unless asked. sharp: rotate() then write; it drops metadata unless told to keep it.",
+ "words": "remove exif gps location from image strip hidden data before posting",
+ "image": "pictures/photo-metadata.svg",
+ "aka": [
+  "EXIF removal"
+ ],
+ "pick": "Do this on any app where people upload photos.",
+ "ready": [
+  {
+   "name": "sharp",
+   "by": "Lovell Fuller",
+   "url": "https://sharp.pixelplumbing.com",
+   "code": "https://github.com/lovell/sharp",
+   "licence": "Apache-2.0",
+   "note": "Node.js. Drops metadata when it saves."
+  },
+  {
+   "name": "ExifTool",
+   "by": "Phil Harvey",
+   "url": "https://exiftool.org",
+   "code": "https://github.com/exiftool/exiftool",
+   "licence": "GPL-3.0",
+   "note": "Command line. Reads and removes. GPL."
+  }
+ ],
+ "links": [
+  "exif",
+  "exif-orientation",
+  "face-blur"
+ ],
+ "url": "https://sharp.pixelplumbing.com/api-output/",
+ "try": {
+  "off": "pictures/photo-metadata-off.svg",
+  "on": "pictures/photo-metadata-on.svg",
+  "see": "The same photo is shared. On, the place and time stay behind."
+ },
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "secure-aggregation",
+ "topic": "private-ai",
+ "name": "Secure aggregation",
+ "when": "later",
+ "say": "Show only the total, never each person’s bit",
+ "what": "A protocol where a server learns the sum of many participants' updates without seeing any single one. The sum can still reveal things, especially with few people or a server that picks who joins.",
+ "tell": "Use an existing protocol, such as SecAgg+ in Flower, rather than writing one. Require a minimum number of participants per round, handle drop-outs, and add differential privacy to the total if individuals must be protected.",
+ "words": "secagg hide individual updates sum only masks federated server cannot see",
+ "image": "pictures/secure-aggregation.svg",
+ "try": {
+  "off": "pictures/secure-aggregation-off.svg",
+  "on": "pictures/secure-aggregation-on.svg",
+  "see": "The server’s view: each person’s number, or only the total."
+ },
+ "url": "https://eprint.iacr.org/2017/281",
+ "ready": [
+  {
+   "name": "Flower",
+   "by": "Flower Labs",
+   "url": "https://flower.ai",
+   "code": "https://github.com/flwrlabs/flower",
+   "licence": "Apache-2.0",
+   "note": "Works with PyTorch, scikit-learn and more."
+  }
+ ],
+ "links": [
+  "federated-learning",
+  "secret-sharing",
+  "private-aggregation"
+ ],
+ "pick": "The server should see only the combined update.",
+ "colour": "#a793f5"
+}

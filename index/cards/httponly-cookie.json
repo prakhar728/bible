@@ -1,0 +1,24 @@
+{
+ "id": "httponly-cookie",
+ "topic": "web-attacks",
+ "name": "HttpOnly cookie",
+ "when": "now",
+ "say": "Stop page scripts reading my login cookie",
+ "what": "A mark on a cookie that hides it from the page's JavaScript while the browser still sends it with requests. An injected script can't copy it, but it can still act from inside the page.",
+ "tell": "Set HttpOnly and Secure on session cookies, and give the name the __Host- prefix if you can. Don't keep session IDs or tokens in localStorage, where any script on the page can read them.",
+ "words": "document.cookie hidden from javascript steal cookie secure flag host prefix",
+ "image": "pictures/httponly-cookie.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Practical_implementation_guides/Cookies",
+ "pick": "Set this on every cookie your own scripts don't need.",
+ "links": [
+  "session-hijacking",
+  "samesite-cookie",
+  "xss"
+ ],
+ "try": {
+  "off": "pictures/httponly-cookie-off.svg",
+  "on": "pictures/httponly-cookie-on.svg",
+  "see": "An injected script reaches for the cookie. On, it can't see it."
+ },
+ "colour": "#f98b74"
+}

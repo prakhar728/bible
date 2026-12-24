@@ -1,0 +1,65 @@
+{
+ "id": "customer-identity",
+ "topic": "identity-access",
+ "name": "Customer identity (CIAM)",
+ "when": "now",
+ "say": "Let people log in safely",
+ "what": "Sign-up and sign-in for the public who use your app or shop. It has to be easy, or people leave, and safe, because attackers keep trying it. Staff logins are a separate job.",
+ "tell": "Don’t write sign-in from scratch: use a maintained library, login server or hosted service. Offer passkeys alongside an email or social option, make recovery as safe as sign-in, limit attempts, and reply the same whether or not an account exists.",
+ "words": "ciam sign up register users customers consumers members accounts authentication front door",
+ "url": "https://learn.microsoft.com/en-us/entra/external-id/customers/overview-customers-ciam",
+ "aka": [
+  "CIAM",
+  "Customer identity and access management"
+ ],
+ "links": [
+  "authentication-vs-authorisation",
+  "auth-library",
+  "workforce-identity"
+ ],
+ "image": "pictures/customer-identity.svg",
+ "next": [
+  {
+   "ask": "Which way do they sign in?",
+   "of": [
+    "social-login",
+    "passkey",
+    "magic-link",
+    "single-sign-on"
+   ]
+  },
+  {
+   "ask": "What do you build it with?",
+   "of": [
+    "auth-library",
+    "idaas",
+    "better-auth",
+    "keycloak",
+    "zitadel",
+    "ory"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-takeover",
+    "credential-stuffing",
+    "phishing",
+    "account-enumeration",
+    "session-hijacking"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What else keeps accounts safe?",
+   "of": [
+    "two-factor",
+    "recovery-codes",
+    "risk-based-auth",
+    "step-up-auth"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

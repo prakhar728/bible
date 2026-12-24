@@ -1,0 +1,44 @@
+{
+ "id": "immutable-backup",
+ "topic": "infra-security",
+ "name": "Immutable backup",
+ "when": "later",
+ "say": "Backups even a hacker can’t delete",
+ "what": "A copy that cannot be changed or removed until a set date, even with an administrator password. It survives an attacker who takes over your account. A wrong retention setting can lock in costs you cannot undo.",
+ "tell": "Keep at least one backup copy locked against change and deletion for a set period (Amazon S3: Object Lock in compliance mode, after testing in governance mode), with separate credentials from the systems it protects. Test restoring from it.",
+ "words": "worm object lock append only tamper proof recovery locked copy backups",
+ "image": "pictures/immutable-backup.svg",
+ "try": {
+  "off": "pictures/immutable-backup-off.svg",
+  "on": "pictures/immutable-backup-on.svg",
+  "see": "An attack hits the backups. On, the locked copies stay whole."
+ },
+ "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html",
+ "ready": [
+  {
+   "name": "rest-server",
+   "by": "restic project",
+   "url": "https://github.com/restic/rest-server",
+   "code": "https://github.com/restic/rest-server",
+   "licence": "BSD-2-Clause",
+   "note": "restic server; append-only, no date lock."
+  }
+ ],
+ "links": [
+  "3-2-1-backup-rule",
+  "restore-test",
+  "ransomware"
+ ],
+ "pick": "Add this when attackers could reach your backups.",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "What is it for?",
+   "of": [
+    "ransomware",
+    "blast-radius"
+   ],
+   "maybe": true
+  }
+ ]
+}

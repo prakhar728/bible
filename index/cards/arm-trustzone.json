@@ -1,0 +1,29 @@
+{
+ "id": "arm-trustzone",
+ "topic": "confidential-computing",
+ "name": "TrustZone",
+ "when": "either",
+ "say": "The phone's hidden second world",
+ "what": "Arm chips split into a normal world, where the main system runs, and a secure world it cannot reach, used for things like payment keys and copy protection. It is mostly the device maker's territory.",
+ "tell": "For app keys, use the platform's keystore rather than writing secure-world code. Writing trusted applications needs control of the device firmware: OP-TEE is an open secure-world system. Keep the secure world small, since a bug there beats the whole device.",
+ "words": "secure world normal world trusted os trusted application op-tee embedded phone",
+ "image": "pictures/arm-trustzone.svg",
+ "url": "https://optee.readthedocs.io/en/latest/general/about.html",
+ "ready": [
+  {
+   "name": "OP-TEE OS",
+   "by": "OP-TEE project",
+   "url": "https://optee.readthedocs.io/en/latest/general/about.html",
+   "code": "https://github.com/OP-TEE/optee_os",
+   "licence": "BSD-2-Clause",
+   "note": "Secure-world system. Some files differ."
+  }
+ ],
+ "links": [
+  "arm-cca",
+  "android-strongbox",
+  "secure-boot"
+ ],
+ "pick": "You control the firmware of an Arm device.",
+ "colour": "#56c7c0"
+}

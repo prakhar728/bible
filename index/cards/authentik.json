@@ -1,0 +1,55 @@
+{
+ "id": "authentik",
+ "topic": "identity-access",
+ "name": "authentik",
+ "when": "either",
+ "say": "Put one login in front of my home apps",
+ "what": "A self-hosted identity provider speaking OpenID Connect, SAML, LDAP and SCIM, and able to stand in front of apps that have no login of their own. Some features need the paid enterprise licence.",
+ "tell": "Run authentik with Docker or Kubernetes, add each app as a provider (OpenID Connect where the app supports it), and use its proxy to guard apps without logins. Make those apps unreachable except through it, and back up its database.",
+ "words": "homelab sso self hosted proxy auth forward auth ldap idp goauthentik internal tools",
+ "image": "pictures/authentik.svg",
+ "url": "https://docs.goauthentik.io/",
+ "links": [
+  "identity-provider",
+  "keycloak",
+  "zitadel"
+ ],
+ "pick": "Pick this for internal tools and home servers, including old apps.",
+ "ready": [
+  {
+   "name": "authentik",
+   "by": "Authentik Security",
+   "url": "https://goauthentik.io",
+   "code": "https://github.com/goauthentik/authentik",
+   "licence": "MIT",
+   "note": "Python. The enterprise folder is not MIT."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do apps talk to it?",
+   "of": [
+    "oidc",
+    "saml"
+   ]
+  },
+  {
+   "ask": "Which second step?",
+   "of": [
+    "passkey",
+    "security-key",
+    "totp"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-takeover",
+    "phishing",
+    "oauth-misconfig"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

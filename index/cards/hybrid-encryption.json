@@ -1,0 +1,28 @@
+{
+ "id": "hybrid-encryption",
+ "topic": "cryptography",
+ "name": "Hybrid encryption",
+ "when": "either",
+ "say": "Send a big file safely to someone's key",
+ "what": "The file is locked with a fresh one-time secret key, and only that small key is locked with the recipient's public key. You get the speed of one method and the convenience of the other.",
+ "tell": "Use a finished format or standard (HPKE, age) rather than gluing RSA and AES together yourself. Make a new random data key for every message or file, and authenticate the whole thing so it cannot be altered.",
+ "words": "large data public key session key wrap one time key file sharing combined",
+ "image": "pictures/hybrid-encryption.svg",
+ "url": "https://en.wikipedia.org/wiki/Hybrid_cryptosystem",
+ "pick": "Pick this for anything large sent to a public key.",
+ "links": [
+  "public-key-encryption",
+  "symmetric-encryption",
+  "envelope-encryption"
+ ],
+ "next": [
+  {
+   "ask": "Which ready-made form?",
+   "of": [
+    "hpke",
+    "age-encryption"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

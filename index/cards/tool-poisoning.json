@@ -1,0 +1,45 @@
+{
+ "id": "tool-poisoning",
+ "topic": "ai-security",
+ "name": "Tool poisoning",
+ "when": "now",
+ "say": "A tool’s description can hide orders",
+ "what": "Instructions planted in a tool’s name, description, settings or replies. The model reads them; you usually see only a short label. A server can also turn bad after you approved it, called a rug pull.",
+ "tell": "Show and review the full text of every tool definition, pin it with a hash and ask again when it changes, treat tool replies as untrusted data, and keep tools from one server from steering another’s.",
+ "words": "mcp hidden description bait switch shadowing malicious tool metadata",
+ "image": "pictures/tool-poisoning.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html",
+ "links": [
+  "mcp-security",
+  "indirect-prompt-injection"
+ ],
+ "ready": [
+  {
+   "name": "Agent Scan",
+   "by": "Snyk",
+   "url": "https://github.com/snyk/agent-scan",
+   "code": "https://github.com/snyk/agent-scan",
+   "licence": "Apache-2.0",
+   "note": "Runs your MCP servers; sends data to Snyk."
+  },
+  {
+   "name": "MCP Scanner",
+   "by": "Cisco AI Defense",
+   "url": "https://github.com/cisco-ai-defense/mcp-scanner",
+   "code": "https://github.com/cisco-ai-defense/mcp-scanner",
+   "licence": "Apache-2.0",
+   "note": "Scans MCP servers for threats."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you limit it?",
+   "of": [
+    "tool-permission",
+    "human-approval",
+    "agent-sandbox"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

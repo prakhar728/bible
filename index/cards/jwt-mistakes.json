@@ -1,0 +1,46 @@
+{
+ "id": "jwt-mistakes",
+ "topic": "web-attacks",
+ "name": "JWT mistakes",
+ "when": "now",
+ "say": "Can someone edit their login token?",
+ "what": "They can, if the server trusts it carelessly. Common slips: not checking the signature, letting the token name its own algorithm, weak secrets, ignoring expiry, and accepting tokens meant for another app.",
+ "tell": "Use a maintained library. Verify the signature every time with the algorithms you chose (never “none”), and check expiry, issuer and audience. Use a long random secret or a key pair, keep lifetimes short, and put nothing private inside.",
+ "words": "forged token alg none signature verify expiry weak secret decode pitfalls",
+ "image": "pictures/jwt-mistakes.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc8725.html",
+ "pick": "Check this if your app uses signed tokens.",
+ "links": [
+  "jwt",
+  "refresh-token"
+ ],
+ "ready": [
+  {
+   "name": "jose",
+   "by": "panva",
+   "url": "https://github.com/panva/jose",
+   "code": "https://github.com/panva/jose",
+   "licence": "MIT",
+   "note": "JavaScript. Signs and verifies tokens."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "auth-library",
+    "session-cookie"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "burp-suite",
+    "semgrep",
+    "security-regression-test"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

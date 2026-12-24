@@ -1,0 +1,29 @@
+{
+ "id": "session-fixation",
+ "topic": "web-attacks",
+ "name": "Session fixation",
+ "when": "later",
+ "say": "They planted a login ID before the sign-in",
+ "what": "An attacker gets a session ID into someone's browser first. If your app keeps the same ID after they log in, the attacker already holds a working, signed-in session.",
+ "tell": "Issue a new session ID at login and at every change of rights, and delete the old one. Accept only IDs your server created, never from the address bar. Name the cookie with the __Host- prefix. Most login libraries do this; check yours does.",
+ "words": "planted session id regenerate after login url parameter renew cookie",
+ "image": "pictures/session-fixation.svg",
+ "url": "https://community.owasp.org/attacks/Session_fixation",
+ "pick": "Check this if you wrote your own login or sessions.",
+ "links": [
+  "session-hijacking",
+  "session-cookie",
+  "auth-library"
+ ],
+ "next": [
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "burp-suite",
+    "security-regression-test"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

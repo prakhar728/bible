@@ -1,0 +1,47 @@
+{
+ "id": "encrypted-sharing",
+ "topic": "privacy-product",
+ "name": "Encrypted sharing link",
+ "when": "either",
+ "say": "Send a secret with a link only they open",
+ "what": "The sender’s device locks the text or file and puts the key after the # in the link, which browsers don’t send to the server. Anyone who gets the whole link can open it.",
+ "tell": "Encrypt in the browser with a fresh random key, upload only ciphertext, and put the key in the URL fragment (after #). Load no third-party scripts on that page. Offer expiry and one-time opening, and suggest a passphrase sent another way.",
+ "words": "send password securely secret link one time share file privately paste",
+ "image": "pictures/encrypted-sharing.svg",
+ "seen": "Bitwarden Send and PrivateBin work this way.",
+ "pick": "A good first privacy product: small and easy to explain.",
+ "ready": [
+  {
+   "name": "Yopass",
+   "by": "Johan Haals",
+   "url": "https://yopass.se",
+   "code": "https://github.com/jhaals/yopass",
+   "licence": "Apache-2.0",
+   "note": "Encrypts in the browser. Self-host it."
+  }
+ ],
+ "links": [
+  "share-link",
+  "share-link-expiry",
+  "secure-file-drop"
+ ],
+ "url": "https://privatebin.info/",
+ "next": [
+  {
+   "ask": "Which library locks it?",
+   "of": [
+    "web-crypto",
+    "libsodium",
+    "age-encryption"
+   ]
+  },
+  {
+   "ask": "How can people check it?",
+   "of": [
+    "independent-audit",
+    "open-source-trust"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

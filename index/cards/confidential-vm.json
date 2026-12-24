@@ -1,0 +1,44 @@
+{
+ "id": "confidential-vm",
+ "topic": "confidential-computing",
+ "name": "Confidential VM",
+ "when": "either",
+ "say": "Hide my whole server from the cloud",
+ "what": "A virtual machine whose memory the chip encrypts and walls off from the cloud's hypervisor. Most Linux apps move over unchanged, but everything inside the machine, bugs included, is now trusted.",
+ "tell": "Start from a minimal, hardened image and lock down SSH and admin access, because anyone who can log in can read the data. Check the machine's attestation before it gets any key. Check the provider's limits first, such as live migration and supported images.",
+ "words": "cvm encrypted virtual machine private server cloud provider cannot read lift and shift",
+ "image": "pictures/confidential-vm.svg",
+ "url": "https://docs.cloud.google.com/confidential-computing/confidential-vm/docs/confidential-vm-overview",
+ "links": [
+  "memory-encryption",
+  "remote-attestation",
+  "threat-model-tee"
+ ],
+ "pick": "The usual first choice: your existing Linux app runs as it is.",
+ "next": [
+  {
+   "ask": "Which chip?",
+   "of": [
+    "intel-tdx",
+    "amd-sev-snp"
+   ]
+  },
+  {
+   "ask": "Where will you rent it?",
+   "of": [
+    "azure-confidential",
+    "google-confidential-vm",
+    "aws-sev-snp"
+   ]
+  },
+  {
+   "ask": "Which toolkit on top?",
+   "of": [
+    "confidential-containers",
+    "dstack",
+    "edgeless-contrast"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

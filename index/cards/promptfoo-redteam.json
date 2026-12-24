@@ -1,0 +1,28 @@
+{
+ "id": "promptfoo-redteam",
+ "topic": "ai-security",
+ "name": "promptfoo",
+ "when": "later",
+ "say": "Rerun attack tests every time I change it",
+ "what": "An open-source tool, now part of OpenAI, that writes attacks suited to your app, runs them and grades the replies. Some attack types are made on its servers, so check what you are sending.",
+ "tell": "Use promptfoo’s red team mode: describe your app’s purpose, choose plugins that match its risks, run it in CI on a test copy, and turn off remote generation if your data must not leave (some tests then won’t run).",
+ "words": "promptfoo redteam ci attack generation regression",
+ "image": "pictures/promptfoo-redteam.svg",
+ "url": "https://www.promptfoo.dev/docs/red-team/",
+ "links": [
+  "ai-red-teaming",
+  "evals"
+ ],
+ "pick": "Good default: tests your whole app, also in CI.",
+ "ready": [
+  {
+   "name": "promptfoo",
+   "by": "Promptfoo (OpenAI)",
+   "url": "https://www.promptfoo.dev/docs/red-team/",
+   "code": "https://github.com/promptfoo/promptfoo",
+   "licence": "MIT",
+   "note": "Some attacks use its remote servers."
+  }
+ ],
+ "colour": "#ee8db6"
+}

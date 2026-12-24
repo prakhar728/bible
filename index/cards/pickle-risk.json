@@ -1,0 +1,45 @@
+{
+ "id": "pickle-risk",
+ "topic": "ai-security",
+ "name": "Unsafe model file",
+ "when": "now",
+ "say": "Opening a model file can run a virus",
+ "what": "Some model files use Python’s pickle format, which can run any code the moment it is loaded. Scanners catch known tricks, not all of them. Only load pickle files from people you trust.",
+ "tell": "Never load a pickle-based file (often .pkl, .pt, .bin or .ckpt) from an untrusted source. Ask for safetensors instead. If you must load one, scan it first and open it in a sandbox with no network or secrets.",
+ "words": "pickle deserialization pytorch bin ckpt arbitrary code execution malware weights",
+ "image": "pictures/pickle-risk.svg",
+ "url": "https://docs.python.org/3/library/pickle.html",
+ "links": [
+  "model-supply-chain",
+  "sandboxing"
+ ],
+ "ready": [
+  {
+   "name": "Fickling",
+   "by": "Trail of Bits",
+   "url": "https://github.com/trailofbits/fickling",
+   "code": "https://github.com/trailofbits/fickling",
+   "licence": "LGPL-3.0",
+   "note": "Reads and checks pickle files. LGPL."
+  },
+  {
+   "name": "picklescan",
+   "by": "mmaitre314",
+   "url": "https://github.com/mmaitre314/picklescan",
+   "code": "https://github.com/mmaitre314/picklescan",
+   "licence": "MIT",
+   "note": "Flags risky imports. Bypasses keep coming."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you stay safe?",
+   "of": [
+    "safetensors",
+    "agent-sandbox",
+    "model-supply-chain"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

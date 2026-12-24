@@ -1,0 +1,28 @@
+{
+ "id": "google-confidential-vm",
+ "topic": "confidential-computing",
+ "name": "Google Confidential VM",
+ "when": "either",
+ "say": "Rent a locked virtual machine from Google",
+ "what": "Google Cloud rents confidential VMs on AMD and Intel chips, some with NVIDIA GPUs. The choice depends on the machine series and zone, and only some plain AMD SEV machines support live migration.",
+ "tell": "Check the machine series: plain SEV is weaker than SEV-SNP (N2D) or TDX (C3, C4, A3 with H100). Check zones. Verify the chip's own report before releasing secrets; the Google-run virtual TPM alone trusts Google's host.",
+ "words": "gcp google cloud cvm n2d c3 sev snp tdx a3 h100",
+ "image": "pictures/google-confidential-vm.svg",
+ "url": "https://docs.cloud.google.com/confidential-computing/confidential-vm/docs/supported-configurations",
+ "links": [
+  "confidential-vm",
+  "gcp-confidential-space",
+  "physical-attack-tee"
+ ],
+ "pick": "On Google Cloud, or you want an H100 next to Intel TDX.",
+ "next": [
+  {
+   "ask": "Which chip?",
+   "of": [
+    "intel-tdx",
+    "amd-sev-snp"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

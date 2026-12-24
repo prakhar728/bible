@@ -1,0 +1,45 @@
+{
+ "id": "sbom",
+ "topic": "security-testing",
+ "name": "SBOM",
+ "when": "later",
+ "say": "An ingredients list for my software",
+ "what": "A software bill of materials lists every component inside what you ship, including the ones your packages pull in. When a new hole is announced you can look up who is affected. The list itself fixes nothing.",
+ "tell": "Generate it in the build from the finished artifact, in SPDX or CycloneDX format, store it with that release, and scan stored lists again as new holes appear. Some customers and laws require one: check yours.",
+ "words": "spdx cyclonedx components syft parts list",
+ "image": "pictures/sbom.svg",
+ "ready": [
+  {
+   "name": "Syft",
+   "by": "Anchore",
+   "url": "https://oss.anchore.com/docs/guides/sbom/getting-started/",
+   "code": "https://github.com/anchore/syft",
+   "licence": "Apache-2.0",
+   "note": "Makes SBOMs from images and folders."
+  },
+  {
+   "name": "Dependency-Track",
+   "by": "OWASP",
+   "url": "https://dependencytrack.org",
+   "code": "https://github.com/DependencyTrack/dependency-track",
+   "licence": "Apache-2.0",
+   "note": "Watches many SBOMs. Use v5: v4 ended."
+  }
+ ],
+ "links": [
+  "slsa",
+  "dependency-scanning"
+ ],
+ "url": "https://www.cisa.gov/topics/information-communications-technology-supply-chain-security/sbom",
+ "next": [
+  {
+   "ask": "What reads the list?",
+   "of": [
+    "grype",
+    "trivy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

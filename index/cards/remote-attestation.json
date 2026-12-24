@@ -1,0 +1,48 @@
+{
+ "id": "remote-attestation",
+ "topic": "confidential-computing",
+ "name": "Remote attestation",
+ "when": "later",
+ "say": "Prove to me what's really running over there",
+ "what": "The hardware signs a statement of what software is running, and someone far away checks it before trusting the machine. It proves which code loaded, not that the code is honest or bug-free.",
+ "tell": "Send a fresh random challenge, get signed evidence back, and check the signature chain to the hardware maker, the measurements, the debug flag, the patch level and your challenge. Release secrets only if all pass, and fail closed when the check cannot run.",
+ "words": "attestation prove server genuine verify rats evidence trust",
+ "image": "pictures/remote-attestation.svg",
+ "try": {
+  "off": "pictures/remote-attestation-off.svg",
+  "on": "pictures/remote-attestation-on.svg",
+  "see": "A fake server claims to be safe. Off, you send it the secret. On, it must show proof."
+ },
+ "url": "https://www.rfc-editor.org/rfc/rfc9334.html",
+ "links": [
+  "attestation-quote",
+  "measurement-enclave",
+  "attestation-verifier"
+ ],
+ "next": [
+  {
+   "ask": "What happens when it passes?",
+   "of": [
+    "attested-tls",
+    "key-release-policy"
+   ]
+  },
+  {
+   "ask": "What still needs care?",
+   "of": [
+    "physical-attack-tee",
+    "debug-mode-enclave",
+    "microcode-update-tcb"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What does the proof look like?",
+   "of": [
+    "attestation-quote"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "output-encoding",
+ "topic": "web-attacks",
+ "name": "Output encoding",
+ "when": "now",
+ "say": "Show their text as text, never as code",
+ "what": "Before putting text into a page, characters that mean something to the browser are swapped for harmless look-alikes. The right swap differs for HTML, attributes, links, CSS and JavaScript.",
+ "tell": "Use your framework's automatic escaping and don't switch it off (React: avoid dangerouslySetInnerHTML; Vue: avoid v-html). By hand, set text with textContent and encode for the exact place the value lands: HTML, attribute, URL, CSS or JavaScript.",
+ "words": "escaping html escape encode entities angle brackets safe display autoescape textcontent",
+ "image": "pictures/output-encoding.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+ "pick": "The safe default for any text shown on a page.",
+ "links": [
+  "xss",
+  "html-sanitiser",
+  "character-escaping"
+ ],
+ "try": {
+  "off": "pictures/output-encoding-off.svg",
+  "on": "pictures/output-encoding-on.svg",
+  "see": "The same comment with a tag in it. On, you just see the characters."
+ },
+ "colour": "#f98b74"
+}

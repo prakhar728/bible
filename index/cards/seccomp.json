@@ -1,0 +1,28 @@
+{
+ "id": "seccomp",
+ "topic": "infra-security",
+ "name": "Seccomp profile",
+ "when": "later",
+ "say": "Ban the risky things a program can ask for",
+ "what": "A Linux filter listing which system calls, the requests a program makes to the kernel, are allowed. Docker’s default already blocks a set of risky ones. A too-strict custom list breaks the app in odd ways.",
+ "tell": "Keep the runtime’s default seccomp profile on; never run unconfined to silence an error. In Kubernetes set the seccomp profile type to RuntimeDefault. For high-risk services, record the calls the app really makes under test and allow only those.",
+ "words": "syscall filter linux kernel restrict system calls docker default hardening",
+ "image": "pictures/seccomp.svg",
+ "url": "https://docs.docker.com/engine/security/seccomp/",
+ "links": [
+  "mandatory-access-control",
+  "pod-security-standards",
+  "sandboxing"
+ ],
+ "pick": "Keep the default; tighten it for high-risk services.",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How will you check it stays on?",
+   "of": [
+    "cis-benchmark",
+    "admission-control"
+   ]
+  }
+ ]
+}

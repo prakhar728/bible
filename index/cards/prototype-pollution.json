@@ -1,0 +1,37 @@
+{
+ "id": "prototype-pollution",
+ "topic": "web-attacks",
+ "name": "Prototype pollution",
+ "when": "later",
+ "say": "Odd JSON changed every object in my app",
+ "what": "In JavaScript, objects inherit from a shared parent. Carelessly merging a stranger's keys can write onto that parent, so every object suddenly has a property it shouldn't, such as admin rights.",
+ "tell": "Validate incoming objects against a schema that refuses extra properties. Don't deep-merge or assign by a user's key without blocking __proto__, constructor and prototype. Use Map or objects with no prototype for lookups, and update merge libraries.",
+ "words": "javascript __proto__ constructor deep object override node lodash",
+ "image": "pictures/prototype-pollution.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/Prototype_pollution",
+ "pick": "Check this if JavaScript code merges objects people send.",
+ "links": [
+  "json",
+  "object-dictionary"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "input-validation",
+    "input-allowlist",
+    "dependency-scanning"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "semgrep",
+    "codeql",
+    "burp-suite"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

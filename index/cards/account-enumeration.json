@@ -1,0 +1,45 @@
+{
+ "id": "account-enumeration",
+ "topic": "web-attacks",
+ "name": "Account enumeration",
+ "when": "later",
+ "say": "The login page says which emails exist",
+ "what": "Different replies for “no such user” and “wrong password” let anyone test which emails have accounts. Sign-up and reset pages leak it too, as can reply times.",
+ "tell": "Give the same message, status code and roughly the same response time whether or not the account exists, on login, sign-up and password reset. For reset, always say “if that account exists, we've sent an email”. Rate limit these forms.",
+ "words": "user enumeration email exists login leak forgot password sign up reveal registered",
+ "image": "pictures/account-enumeration.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+ "pick": "Matters most where having an account is private.",
+ "links": [
+  "credential-stuffing",
+  "password-reset",
+  "auth-library"
+ ],
+ "aka": [
+  "User enumeration"
+ ],
+ "try": {
+  "off": "pictures/account-enumeration-off.svg",
+  "on": "pictures/account-enumeration-on.svg",
+  "see": "Two emails try to log in. On, the answer gives nothing away."
+ },
+ "next": [
+  {
+   "ask": "What slows bulk checking?",
+   "of": [
+    "rate",
+    "captcha"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "burp-suite",
+    "security-regression-test",
+    "penetration-test"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

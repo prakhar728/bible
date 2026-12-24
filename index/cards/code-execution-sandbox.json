@@ -1,0 +1,36 @@
+{
+ "id": "code-execution-sandbox",
+ "topic": "ai-security",
+ "name": "Code execution sandbox",
+ "when": "either",
+ "say": "Let my bot run the code it just wrote",
+ "what": "A throwaway computer, often a small virtual machine, where AI-written code runs away from your servers. Your app sends code in and reads results out. Anything you put inside, the code can read.",
+ "tell": "Run model-written code only in a fresh isolated sandbox, never in your app’s process. Pass in only the files it needs and no secrets, turn network off unless required, set time, memory and spending limits, and delete it afterwards.",
+ "words": "microvm run untrusted ai code interpreter python data analysis throwaway e2b",
+ "image": "pictures/code-execution-sandbox.svg",
+ "url": "https://developers.cloudflare.com/sandbox/",
+ "links": [
+  "sandboxing",
+  "agent-sandbox",
+  "credential-broker"
+ ],
+ "ready": [
+  {
+   "name": "E2B",
+   "by": "E2B",
+   "url": "https://docs.e2b.dev/",
+   "code": "https://github.com/e2b-dev/E2B",
+   "licence": "Apache-2.0",
+   "note": "SDKs for cloud sandboxes. Needs an account."
+  },
+  {
+   "name": "microsandbox",
+   "by": "Super Rad Company",
+   "url": "https://docs.microsandbox.dev/getting-started/introduction",
+   "code": "https://github.com/superradcompany/microsandbox",
+   "licence": "Apache-2.0",
+   "note": "Beta. Tiny VMs on your own machine."
+  }
+ ],
+ "colour": "#ee8db6"
+}

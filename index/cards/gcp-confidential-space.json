@@ -1,0 +1,19 @@
+{
+ "id": "gcp-confidential-space",
+ "topic": "confidential-computing",
+ "name": "Confidential Space",
+ "when": "either",
+ "say": "Two firms compare data, neither sees it",
+ "what": "A Google Cloud setup where an agreed container runs in a hardened confidential VM and each data owner releases data only to that code. The result can still leak data if the code allows it.",
+ "tell": "Use the production image, have each owner allow only the reviewed image digest or signer and require the debug status to be off, review what the code outputs, and keep output to aggregates where possible.",
+ "words": "google cloud data collaboration clean room multi party confidential container",
+ "image": "pictures/gcp-confidential-space.svg",
+ "url": "https://docs.cloud.google.com/confidential-computing/confidential-space/docs/confidential-space-overview",
+ "links": [
+  "data-clean-room",
+  "key-release-policy",
+  "multi-party-computation"
+ ],
+ "pick": "Several parties share data and none may see the others'.",
+ "colour": "#56c7c0"
+}

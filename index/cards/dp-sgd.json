@@ -1,0 +1,45 @@
+{
+ "id": "dp-sgd",
+ "topic": "private-ai",
+ "name": "Private training",
+ "when": "later",
+ "say": "Train it so it can’t memorise one person",
+ "what": "DP-SGD: training that limits each example's influence and adds noise, giving a measurable privacy guarantee. It costs accuracy and computing time, and the guarantee weakens if the privacy budget is set very loose.",
+ "tell": "Clip each person's gradient, add calibrated noise, and track epsilon and delta with a privacy accountant. Decide the budget and the unit protected (one record or one user) before training, report them, and compare accuracy with a normal run.",
+ "words": "differential privacy training noise gradients epsilon no memorising dp",
+ "image": "pictures/dp-sgd.svg",
+ "aka": [
+  "DP-SGD"
+ ],
+ "try": {
+  "off": "pictures/dp-sgd-off.svg",
+  "on": "pictures/dp-sgd-on.svg",
+  "see": "One unusual person in the data: does the model keep their exact point?"
+ },
+ "url": "https://arxiv.org/abs/1607.00133",
+ "ready": [
+  {
+   "name": "Opacus",
+   "by": "Meta",
+   "url": "https://opacus.ai",
+   "code": "https://github.com/meta-pytorch/opacus",
+   "licence": "Apache-2.0",
+   "note": "Private training for PyTorch."
+  }
+ ],
+ "links": [
+  "opacus",
+  "differential-privacy",
+  "privacy-budget"
+ ],
+ "pick": "You need a measured limit on what one record reveals.",
+ "next": [
+  {
+   "ask": "Does the data have to stay put?",
+   "of": [
+    "federated-learning"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

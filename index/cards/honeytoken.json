@@ -1,0 +1,36 @@
+{
+ "id": "honeytoken",
+ "topic": "threat-response",
+ "name": "Honeytoken",
+ "aka": [
+  "Canary token"
+ ],
+ "when": "later",
+ "say": "A fake password that rings if used",
+ "what": "A fake key, file or record planted where only an intruder would find it. Using it sends an alert. It tells you someone got in, not how, and stops nothing by itself.",
+ "tell": "Plant unique fake keys, documents and database rows where real secrets live. Give each no real access, record where you put it, send its alert to a person, and write down what to do when it fires.",
+ "words": "canary token decoy credential tripwire fake secret bait file leak alarm",
+ "image": "pictures/honeytoken.svg",
+ "try": {
+  "off": "pictures/honeytoken-off.svg",
+  "on": "pictures/honeytoken-on.svg",
+  "see": "A thief takes the fake key. On, a bell rings."
+ },
+ "url": "https://docs.canarytokens.org/guide/",
+ "links": [
+  "honeypot",
+  "secret-scanning",
+  "key-rotation"
+ ],
+ "next": [
+  {
+   "ask": "What if it rings?",
+   "of": [
+    "containment",
+    "incident-response-plan"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

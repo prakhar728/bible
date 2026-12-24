@@ -1,0 +1,23 @@
+{
+ "id": "envelope-encryption",
+ "topic": "cryptography",
+ "name": "Envelope encryption",
+ "when": "later",
+ "say": "Change the master key, not every file",
+ "what": "Each item is locked with its own data key, and that key is locked with a master key kept in a key service. Rotating the master only re-wraps small keys. Lose the master and everything is gone.",
+ "tell": "Generate a data key per item or user, encrypt with AES-GCM, and store the wrapped key beside the data. Keep the key-encryption key in a KMS or HSM, limit who can call unwrap, and protect the master from deletion.",
+ "words": "dek kek data key wrapping master key kms hierarchy",
+ "image": "pictures/envelope-encryption.svg",
+ "try": {
+  "off": "pictures/envelope-encryption-off.svg",
+  "on": "pictures/envelope-encryption-on.svg",
+  "see": "The master key changes. On, only the small wrapped keys are redone, not the files."
+ },
+ "url": "https://docs.cloud.google.com/kms/docs/envelope-encryption",
+ "links": [
+  "kms",
+  "key-rotation",
+  "hybrid-encryption"
+ ],
+ "colour": "#74a9f7"
+}

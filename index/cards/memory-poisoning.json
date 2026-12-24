@@ -1,0 +1,27 @@
+{
+ "id": "memory-poisoning",
+ "topic": "ai-security",
+ "name": "Memory poisoning",
+ "when": "later",
+ "say": "It remembered a lie and keeps using it",
+ "what": "A planted instruction or false fact gets saved into an agent’s long-term memory, then steers later chats, long after the page that caused it is gone.",
+ "tell": "Treat memory writes like code changes: save only from trusted input or after checking, keep each user’s memory apart, record where each item came from, let people view and delete it, and expire old entries.",
+ "words": "long term memory agent persistent injection remembers false fact across sessions",
+ "image": "pictures/memory-poisoning.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+ "links": [
+  "indirect-prompt-injection"
+ ],
+ "pick": "If it remembers things between chats.",
+ "next": [
+  {
+   "ask": "How do you limit it?",
+   "of": [
+    "human-approval",
+    "untrusted-content-marking",
+    "input-guardrail"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

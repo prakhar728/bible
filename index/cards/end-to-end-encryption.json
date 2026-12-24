@@ -8,7 +8,7 @@
  "when": "later",
  "say": "So even we can't read their messages",
  "what": "Messages are locked on the sender's device and only unlocked on the receiver's, so your server just passes scrambled data along. The catch: server search gets hard, and lost keys can mean lost messages.",
- "tell": "Encrypt and decrypt only on users' devices, using a well-reviewed protocol and library, never your own. Plan key backup, new devices and lost phones before building, and let people verify each other's keys. Say plainly what the server can still see.",
+ "tell": "Encrypt and decrypt only on users' devices with a well-reviewed protocol and library, never your own. Prefer one with post-quantum key exchange. Plan key backup, new devices and lost phones first, and let people verify keys. Say what the server can still see.",
  "words": "e2ee private chat messages secret server cannot read signal protocol privacy",
  "image": "pictures/end-to-end-encryption.svg",
  "try": {
@@ -19,7 +19,45 @@
  "url": "https://en.wikipedia.org/wiki/End-to-end_encryption",
  "links": [
   "encryption-at-rest",
-  "key-rotation"
+  "key-rotation",
+  "post-quantum"
  ],
- "colour": "#f98b74"
+ "colour": "#f98b74",
+ "next": [
+  {
+   "ask": "What are you building?",
+   "of": [
+    "private-messenger",
+    "encrypted-notes",
+    "encrypted-sync",
+    "encrypted-sharing",
+    "encrypted-video-call"
+   ]
+  },
+  {
+   "ask": "Which ready-made tool?",
+   "of": [
+    "libsignal",
+    "openmls",
+    "libsodium",
+    "age-encryption"
+   ]
+  },
+  {
+   "ask": "What if they lose their key?",
+   "of": [
+    "key-recovery",
+    "recovery-kit",
+    "encrypted-backup"
+   ]
+  },
+  {
+   "ask": "What could it still leak?",
+   "of": [
+    "metadata-messaging",
+    "push-notification-privacy"
+   ],
+   "maybe": true
+  }
+ ]
 }

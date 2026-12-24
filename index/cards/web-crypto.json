@@ -1,0 +1,19 @@
+{
+ "id": "web-crypto",
+ "topic": "cryptography",
+ "name": "Web Crypto API",
+ "when": "either",
+ "say": "Encrypt right in the browser, no install",
+ "what": "Cryptography built into browsers and JavaScript runtimes. It is fast and can hold keys that scripts cannot export, but it is low-level and easy to misuse, and it needs HTTPS in browsers.",
+ "tell": "Use crypto.subtle with AES-GCM, HKDF, Ed25519 or X25519, make keys non-extractable where possible, and use crypto.getRandomValues for nonces. A script injected into your page can still use those keys. Keep the algorithm easy to swap; check current guidance.",
+ "words": "subtlecrypto webcrypto browser built in javascript encrypt client side",
+ "image": "pictures/web-crypto.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Crypto_API",
+ "pick": "Safe default in the browser for standard methods.",
+ "links": [
+  "post-quantum",
+  "noble-curves",
+  "xss"
+ ],
+ "colour": "#74a9f7"
+}

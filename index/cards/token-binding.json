@@ -1,0 +1,26 @@
+{
+ "id": "token-binding",
+ "topic": "identity-access",
+ "name": "Sender-constrained token",
+ "when": "later",
+ "say": "A stolen token shouldn’t work for the thief",
+ "what": "Normal tokens work for whoever holds them. These are tied to a private key, and every use must prove you have it, so a copied token alone is useless. Malware that can use the key still wins.",
+ "tell": "Where your identity provider and APIs support it, issue sender-constrained tokens with DPoP (RFC 9449) or mutual TLS (RFC 8705). Keep the private key non-exportable, have the API verify the proof on every request, and still use short lifetimes.",
+ "words": "dpop proof of possession bearer token theft bound token replay mtls certificate bound",
+ "image": "pictures/token-binding.svg",
+ "url": "https://datatracker.ietf.org/doc/html/rfc9449",
+ "aka": [
+  "Proof-of-possession token"
+ ],
+ "links": [
+  "refresh-token",
+  "jwt",
+  "mutual-tls"
+ ],
+ "try": {
+  "off": "pictures/token-binding-off.svg",
+  "on": "pictures/token-binding-on.svg",
+  "see": "A thief copies your token. Off, the door opens. On, no key, no entry."
+ },
+ "colour": "#a793f5"
+}

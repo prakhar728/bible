@@ -1,0 +1,26 @@
+{
+ "id": "secure-random",
+ "topic": "cryptography",
+ "name": "Secure random numbers",
+ "aka": [
+  "CSPRNG"
+ ],
+ "when": "now",
+ "say": "Make codes nobody can guess",
+ "what": "Randomness for keys, tokens and nonces must come from the system's secure source. Ordinary random functions are made for games and can be predicted.",
+ "tell": "Use the secure generator: crypto.getRandomValues (JavaScript), the secrets module (Python), or the library's random call. Never Math.random, the time or a counter for secrets. Use at least 16 random bytes for tokens.",
+ "words": "csprng math random predictable token entropy unguessable seed",
+ "image": "pictures/secure-random.svg",
+ "try": {
+  "off": "pictures/secure-random-off.svg",
+  "on": "pictures/secure-random-on.svg",
+  "see": "The attacker tries to guess your next code. On, they can't."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Crypto/getRandomValues",
+ "links": [
+  "api-key",
+  "nonce-reuse",
+  "magic-link"
+ ],
+ "colour": "#74a9f7"
+}

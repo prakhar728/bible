@@ -1,0 +1,18 @@
+{
+ "id": "arm-cca",
+ "topic": "confidential-computing",
+ "name": "Arm CCA",
+ "when": "later",
+ "say": "Private virtual machines on Arm servers",
+ "what": "Confidential Compute Architecture: newer Arm chips run virtual machines in sealed “realms” the hypervisor cannot read. Renting it is the catch: in December 2026, Azure’s and Google’s confidential VM lists had no Arm option.",
+ "tell": "Do not plan on renting Arm CCA until a provider lists it as a confidential VM. Microsoft says its Cobalt 200 chip implements CCA, which alone does not give you a realm. Try it on Arm's simulator, and verify a realm's attestation token like other TEE evidence.",
+ "words": "cca realm management extension rme armv9 realms",
+ "image": "pictures/arm-cca.svg",
+ "url": "https://docs.kernel.org/arch/arm64/arm-cca.html",
+ "links": [
+  "confidential-vm",
+  "arm-trustzone",
+  "remote-attestation"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,59 @@
+{
+ "id": "private-rag",
+ "topic": "private-ai",
+ "name": "Private RAG",
+ "when": "either",
+ "say": "Chat with my files without leaking them",
+ "what": "Retrieval-augmented generation where the documents, search index and model stay under your control. Every part counts: one cloud embedding or model call sends your text out. It also does not stop a user seeing passages they shouldn't.",
+ "tell": "Keep parsing, embeddings, the vector index and the model on your own machines or inside an attested TEE. Check each call for outside traffic, encrypt the index and backups, filter results by the asker's permissions, and delete vectors when the file goes.",
+ "words": "chat with documents locally offline private knowledge base own files llm",
+ "image": "pictures/private-rag.svg",
+ "url": "https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/",
+ "ready": [
+  {
+   "name": "AnythingLLM",
+   "by": "Mintplex Labs",
+   "url": "https://anythingllm.com",
+   "code": "https://github.com/Mintplex-Labs/anything-llm",
+   "licence": "MIT",
+   "note": "Local files and models. Telemetry opt-out."
+  }
+ ],
+ "links": [
+  "rag",
+  "embedding-inversion",
+  "right-to-be-forgotten"
+ ],
+ "pick": "The AI will answer from your own files.",
+ "next": [
+  {
+   "ask": "Who may see which file?",
+   "of": [
+    "permission-aware-rag"
+   ]
+  },
+  {
+   "ask": "Where do the vectors live?",
+   "of": [
+    "encrypted-vector-search"
+   ]
+  },
+  {
+   "ask": "What writes the answers?",
+   "of": [
+    "ollama",
+    "vllm",
+    "tee-inference"
+   ]
+  },
+  {
+   "ask": "What could still leak?",
+   "of": [
+    "embedding-inversion",
+    "encrypted-vector-search"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

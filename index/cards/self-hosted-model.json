@@ -1,0 +1,66 @@
+{
+ "id": "self-hosted-model",
+ "topic": "private-ai",
+ "name": "Self-hosted model",
+ "when": "either",
+ "say": "Put the AI on a server that we control",
+ "what": "You run an open-weight model on machines you own or rent, so no AI company receives the prompts. The host of a rented machine could still look, and patching, access control and logs are now your job.",
+ "tell": "Serve an open-weight model on your own server behind your login. Keep the model port off the public internet, encrypt traffic, turn off or limit prompt logs, check the server's own telemetry settings and read the model licence before use.",
+ "words": "own server llm on premises on-prem private deployment open weights company chatgpt",
+ "image": "pictures/self-hosted-model.svg",
+ "url": "https://docs.vllm.ai/en/latest/usage/security/",
+ "ready": [
+  {
+   "name": "vLLM",
+   "by": "vLLM project",
+   "url": "https://docs.vllm.ai",
+   "code": "https://github.com/vllm-project/vllm",
+   "licence": "Apache-2.0",
+   "note": "Fast GPU serving. Sends usage stats."
+  },
+  {
+   "name": "Ollama",
+   "by": "Ollama",
+   "url": "https://ollama.com",
+   "code": "https://github.com/ollama/ollama",
+   "licence": "MIT",
+   "note": "Easiest start. Turn its cloud off."
+  }
+ ],
+ "links": [],
+ "pick": "The AI company must not see it, and you can run servers.",
+ "next": [
+  {
+   "ask": "Which model server?",
+   "of": [
+    "vllm",
+    "ollama",
+    "llama-cpp"
+   ]
+  },
+  {
+   "ask": "What should the logs keep?",
+   "of": [
+    "prompt-logging",
+    "log-scrubbing"
+   ]
+  },
+  {
+   "ask": "Must the host be locked out too?",
+   "of": [
+    "tee-inference",
+    "confidential-gpu"
+   ]
+  },
+  {
+   "ask": "How do you guard the model?",
+   "of": [
+    "air-gapped-ai",
+    "model-weights-protection",
+    "safetensors"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

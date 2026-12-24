@@ -1,0 +1,30 @@
+{
+ "id": "delegated-access",
+ "topic": "identity-access",
+ "name": "Delegated access",
+ "when": "either",
+ "say": "Let the app act for me, not be me",
+ "what": "A user lets software do certain things on their behalf, with a token that says so, instead of handing over a password. It should be limited, visible and easy to undo.",
+ "tell": "Use OAuth so users grant narrow scopes to each app, show what was granted and let them revoke it. When one service calls another for a user, exchange the token for a narrower one (RFC 8693) that records who acts for whom, not a copy of the user’s own.",
+ "words": "on behalf of oauth consent token exchange act for user third party access valet",
+ "image": "pictures/delegated-access.svg",
+ "url": "https://datatracker.ietf.org/doc/html/rfc8693",
+ "links": [
+  "oauth-scopes",
+  "impersonation",
+  "refresh-token"
+ ],
+ "pick": "Pick this when software acts for a particular person.",
+ "next": [
+  {
+   "ask": "How do you limit it?",
+   "of": [
+    "oauth-scopes",
+    "token-binding",
+    "step-up-auth"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

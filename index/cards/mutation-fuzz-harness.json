@@ -1,0 +1,36 @@
+{
+ "id": "mutation-fuzz-harness",
+ "topic": "security-testing",
+ "name": "Fuzz harness",
+ "when": "later",
+ "say": "Throw junk at one function of mine",
+ "what": "The small piece of code a fuzzer calls: it takes raw bytes and feeds them to the part you want to test. The fuzzer can only find bugs on paths this code reaches.",
+ "tell": "Write one harness per parser or decoder. Accept any input, do not exit, avoid randomness and leftover state, and keep it fast. Seed it with real examples, and turn each crash into a normal test. Only test systems you own or have written permission to test.",
+ "words": "fuzz target libfuzzer entry point driver bytes seed corpus LLVMFuzzerTestOneInput",
+ "image": "pictures/mutation-fuzz-harness.svg",
+ "aka": [
+  "Fuzz target"
+ ],
+ "links": [
+  "fuzz-testing"
+ ],
+ "try": {
+  "off": "pictures/mutation-fuzz-harness-off.svg",
+  "on": "pictures/mutation-fuzz-harness-on.svg",
+  "see": "Random bytes and a function. On, an adapter feeds them in and one finds a crash."
+ },
+ "url": "https://llvm.org/docs/LibFuzzer.html",
+ "next": [
+  {
+   "ask": "Which fuzzer for your language?",
+   "of": [
+    "afl-plus-plus",
+    "cargo-fuzz",
+    "go-fuzzing",
+    "atheris",
+    "jazzer"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

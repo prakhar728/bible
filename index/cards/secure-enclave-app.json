@@ -1,0 +1,46 @@
+{
+ "id": "secure-enclave-app",
+ "topic": "confidential-computing",
+ "name": "Enclave",
+ "when": "either",
+ "say": "Lock just the secret bit away from the rest",
+ "what": "A small sealed area that runs only the sensitive part of your program. The rest of the app, and even the operating system, stays outside. Splitting the code cleanly is the hard part.",
+ "tell": "Put only code that must touch the secret inside the enclave and keep the doorway small. Treat every input from outside as hostile, including time and files. Verify the enclave by attestation before sending it any secret.",
+ "words": "secure enclave isolated process small trusted part partition app lockbox",
+ "image": "pictures/secure-enclave-app.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/confidential-computing/confidential-computing-enclaves",
+ "links": [
+  "remote-attestation",
+  "attestation-quote",
+  "apple-secure-enclave"
+ ],
+ "pick": "Pick this when only a small part of the app must stay secret.",
+ "next": [
+  {
+   "ask": "Which enclave?",
+   "of": [
+    "aws-nitro-enclaves",
+    "intel-sgx"
+   ]
+  },
+  {
+   "ask": "What needs care?",
+   "of": [
+    "debug-mode-enclave",
+    "enclave-logging",
+    "rollback-attack-enclave",
+    "side-channel-attack"
+   ]
+  },
+  {
+   "ask": "How will it keep its secrets?",
+   "of": [
+    "enclave-key-management",
+    "sealed-storage",
+    "memory-encryption"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

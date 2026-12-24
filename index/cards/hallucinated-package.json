@@ -1,0 +1,29 @@
+{
+ "id": "hallucinated-package",
+ "topic": "ai-security",
+ "name": "Slopsquatting",
+ "when": "now",
+ "say": "The AI told me to install a fake package",
+ "what": "Models sometimes invent package names. Attackers register those names with harmful code and wait for someone, or an agent, to install them. Check a package is real and established before installing.",
+ "tell": "Before adding a dependency, look it up on the official registry and check its repository, age, maintainers and downloads. Commit a lockfile, and do not let agents install new packages without approval or outside a sandbox.",
+ "words": "hallucinated invented library npm pip install fake ai suggested module",
+ "image": "pictures/hallucinated-package.svg",
+ "url": "https://en.wikipedia.org/wiki/Slopsquatting",
+ "seen": "An empty test package with a made-up name drew 30,000 downloads.",
+ "links": [
+  "typosquatting",
+  "dependency",
+  "supply-chain-attack"
+ ],
+ "next": [
+  {
+   "ask": "How do you stay safe?",
+   "of": [
+    "human-approval",
+    "agent-sandbox",
+    "ai-generated-code-review"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

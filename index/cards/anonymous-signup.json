@@ -1,0 +1,35 @@
+{
+ "id": "anonymous-signup",
+ "topic": "privacy-product",
+ "name": "Sign up without email",
+ "when": "either",
+ "say": "Let people join without giving their email",
+ "what": "A real account with no email or phone: a username, passkey or random number. You know less about people, but you cannot reset their login or reach them, and spam is harder to stop.",
+ "tell": "Require no email or phone. Offer a passkey, a random account number, or a username with a strong password, plus recovery codes. Explain that losing them loses the account. Limit sign-up abuse without identifying people, for example with rate limits.",
+ "words": "no email account username only pseudonymous register without phone number",
+ "image": "pictures/anonymous-signup.svg",
+ "pick": "Pick this when knowing who they are is a risk to them.",
+ "links": [
+  "private-payments-options",
+  "email-alias",
+  "anonymous-sign-in"
+ ],
+ "url": "https://standardnotes.com/help/80/what-is-private-username-mode",
+ "next": [
+  {
+   "ask": "How do they sign in?",
+   "of": [
+    "account-number-login",
+    "passkey"
+   ]
+  },
+  {
+   "ask": "How do they get back in?",
+   "of": [
+    "recovery-codes",
+    "recovery-kit"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

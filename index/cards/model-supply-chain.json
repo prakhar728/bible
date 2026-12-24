@@ -1,0 +1,38 @@
+{
+ "id": "model-supply-chain",
+ "topic": "ai-security",
+ "name": "Model file check",
+ "when": "now",
+ "say": "Is this downloaded model safe to run?",
+ "what": "Checking where a model came from and what its files can do before loading them. A file can carry code, and a model can carry planted behaviour that no file scanner sees.",
+ "tell": "Download models from the maker’s own account, pin the revision and verify file hashes, prefer weight-only formats, scan anything else before loading, never enable custom remote code unread, and keep a list of models and licences.",
+ "words": "downloaded weights hugging face provenance hash scan verify malicious model",
+ "image": "pictures/model-supply-chain.svg",
+ "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM04_SupplyChain.md",
+ "links": [
+  "safetensors",
+  "pickle-risk",
+  "sbom"
+ ],
+ "ready": [
+  {
+   "name": "ModelScan",
+   "by": "Protect AI",
+   "url": "https://github.com/protectai/modelscan",
+   "code": "https://github.com/protectai/modelscan",
+   "licence": "Apache-2.0",
+   "note": "No release since Feb 2026. Python 3.9–3.12."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "pickle-risk",
+    "data-poisoning"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

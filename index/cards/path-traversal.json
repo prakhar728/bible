@@ -1,0 +1,38 @@
+{
+ "id": "path-traversal",
+ "topic": "web-attacks",
+ "name": "Path traversal",
+ "when": "now",
+ "say": "A file name climbed out of its folder",
+ "what": "Your code builds a file path from something a user sent. With the right dots and slashes the path walks up and out, reading or overwriting files you never meant to share.",
+ "tell": "Don't build paths from user input if you can help it: look files up by an ID and use names you made. If you must, resolve the full path and check it is still inside the allowed folder before opening it. Run with few file rights.",
+ "words": "directory traversal dot dot slash read server files download parameter zip slip",
+ "image": "pictures/path-traversal.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Path_Traversal_Prevention_Cheat_Sheet.html",
+ "pick": "Check this if a file name can come from a request.",
+ "links": [
+  "file-upload-attack",
+  "input-allowlist",
+  "least-privilege"
+ ],
+ "aka": [
+  "Directory traversal"
+ ],
+ "try": {
+  "off": "pictures/path-traversal-off.svg",
+  "on": "pictures/path-traversal-on.svg",
+  "see": "A request tries to climb out of the pictures folder. On, it can't."
+ },
+ "next": [
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "zap",
+    "burp-suite",
+    "semgrep"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

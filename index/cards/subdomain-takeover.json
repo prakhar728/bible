@@ -1,0 +1,28 @@
+{
+ "id": "subdomain-takeover",
+ "topic": "web-attacks",
+ "name": "Subdomain takeover",
+ "when": "later",
+ "say": "Someone else is running my old subdomain",
+ "what": "A DNS record still points at a hosting service you stopped using. Someone claims that empty spot there, and their page now appears under your name, sometimes able to touch your cookies.",
+ "tell": "When you remove a site, delete its DNS record first; when you add one, claim it at the host before pointing DNS at it. Keep a list of every record and check it regularly. Use the host's domain verification if it has one.",
+ "words": "dangling cname unused pointing hosting claimed old project hijack",
+ "image": "pictures/subdomain-takeover.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/Subdomain_takeover",
+ "pick": "Check this if you've ever pointed a name at a hosted service.",
+ "links": [
+  "dns",
+  "custom-domain"
+ ],
+ "next": [
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "nuclei",
+    "attack-surface"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "pgp-email",
+ "topic": "private-messaging",
+ "name": "PGP",
+ "when": "either",
+ "say": "Encrypt an email so only they can open it",
+ "what": "Pretty Good Privacy, today the OpenPGP standard: you publish a public key and keep the private one. It locks the text and files, not who wrote to whom, and usually not the subject line. A stolen private key opens old mail.",
+ "tell": "Use a maintained OpenPGP implementation (GnuPG, OpenPGP.js, Sequoia), never your own. Check the recipient's key fingerprint through another channel, protect the private key with a passphrase, back up a revocation certificate, and put nothing sensitive in the subject. RFC 9980 adds post-quantum keys: use them where your software and theirs support it.",
+ "words": "gpg gnupg openpgp encrypted mail public key signing pretty good privacy",
+ "image": "pictures/pgp-email.svg",
+ "url": "https://en.wikipedia.org/wiki/Pretty_Good_Privacy",
+ "links": [
+  "public-key-encryption",
+  "encrypted-email",
+  "post-quantum"
+ ],
+ "pick": "Pick this when you must use ordinary email addresses.",
+ "ready": [
+  {
+   "name": "OpenPGP.js",
+   "by": "OpenPGP.js project",
+   "url": "https://openpgpjs.org",
+   "code": "https://github.com/openpgpjs/openpgpjs",
+   "licence": "LGPL-3.0",
+   "note": "JavaScript library. LGPL."
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "redos",
+ "topic": "web-attacks",
+ "name": "ReDoS",
+ "when": "later",
+ "say": "One odd input froze the whole server",
+ "what": "Some patterns used to check text take wildly longer as the input grows, when it almost matches. One short, crafted string can keep a processor busy for minutes and stall everyone else.",
+ "tell": "Cap input length before matching. Avoid nested or overlapping repeats such as (a+)+, never build a pattern from user input, and set a timeout or use an engine that can't backtrack (RE2). Lint your patterns.",
+ "words": "regex denial of service catastrophic slow pattern hang cpu freeze",
+ "image": "pictures/redos.svg",
+ "url": "https://community.owasp.org/attacks/Regular_expression_Denial_of_Service_-_ReDoS",
+ "pick": "Check this if you match patterns against what people type.",
+ "links": [
+  "regular-expression",
+  "input-validation"
+ ],
+ "aka": [
+  "Catastrophic backtracking"
+ ],
+ "ready": [
+  {
+   "name": "RE2",
+   "by": "Google",
+   "url": "https://github.com/google/re2",
+   "code": "https://github.com/google/re2",
+   "licence": "BSD-3-Clause",
+   "note": "C++ and others. No backtracking."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "codeql",
+    "fuzz-testing",
+    "semgrep"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

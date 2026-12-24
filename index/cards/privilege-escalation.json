@@ -1,0 +1,36 @@
+{
+ "id": "privilege-escalation",
+ "topic": "web-attacks",
+ "name": "Privilege escalation",
+ "when": "now",
+ "say": "A normal user made themselves admin",
+ "what": "Someone ends up with more power than they were given: an ordinary account doing admin things, or a small foothold on a server turning into full control. Usually one missing check or an over-powered account.",
+ "tell": "Decide a user's role on the server from your own records, never from the request. Protect every route that changes roles, run services with the fewest rights they need, and log role changes so someone notices.",
+ "words": "become admin higher rights root vertical horizontal role change takeover permissions",
+ "image": "pictures/privilege-escalation.svg",
+ "url": "https://portswigger.net/web-security/access-control",
+ "pick": "Check this if some accounts have more power than others.",
+ "links": [
+  "broken-access-control",
+  "mass-assignment"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "roles-and-permissions",
+    "least-privilege"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "penetration-test",
+    "security-regression-test",
+    "burp-suite"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

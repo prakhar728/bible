@@ -10,7 +10,7 @@
  "say": "The browser says my site isn’t secure",
  "what": "Proof that lets browsers trust your site and scramble everything sent between it and visitors. Most hosts add one free. Certificates expire, so renewal must be automatic.",
  "seen": "Let’s Encrypt gives them away free.",
- "tell": "Serve everything over HTTPS and redirect HTTP to it. Use the host's automatic certificate, or Let's Encrypt with a client that renews by itself; never renew by hand, as lifetimes are getting shorter. Load no pictures or scripts over plain http.",
+ "tell": "Serve everything over HTTPS and redirect HTTP to it. Use the host's automatic certificate, or Let's Encrypt with a client that renews by itself, so shorter lifetimes and new key types need no work from you. Load no pictures or scripts over plain http.",
  "words": "ssl tls padlock not secure warning certificate expired lets encrypt lock address bar",
  "image": "pictures/https-certificate.svg",
  "try": {
@@ -31,7 +31,24 @@
  ],
  "links": [
   "custom-domain",
-  "dns"
+  "dns",
+  "post-quantum"
  ],
- "colour": "#74a9f7"
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "Who renews it?",
+   "of": [
+    "certificate-automation"
+   ]
+  },
+  {
+   "ask": "How does it work?",
+   "of": [
+    "certificate-authority",
+    "encryption-in-transit"
+   ],
+   "maybe": true
+  }
+ ]
 }

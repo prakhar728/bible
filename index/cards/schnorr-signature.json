@@ -1,0 +1,28 @@
+{
+ "id": "schnorr-signature",
+ "topic": "cryptography",
+ "name": "Schnorr signature",
+ "when": "later",
+ "say": "Several people, one normal-looking signature",
+ "what": "A simple signature scheme whose maths adds up neatly, so several signers can jointly make one signature. Combining them safely needs a dedicated protocol, not just adding the numbers.",
+ "tell": "On Bitcoin follow BIP-340 exactly. For joint signing use a published protocol such as MuSig2 or FROST from a maintained library, and never reuse or restart its signing nonces. Make the algorithm easy to swap and check current guidance.",
+ "words": "bip340 taproot musig multisignature linear signing frost",
+ "image": "pictures/schnorr-signature.svg",
+ "url": "https://raw.githubusercontent.com/bitcoin/bips/master/bip-0340.mediawiki",
+ "pick": "Pick this for joint signing, or Bitcoin Taproot.",
+ "links": [
+  "post-quantum",
+  "bls-signature",
+  "threshold-signature"
+ ],
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "noble-curves",
+    "rustcrypto"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

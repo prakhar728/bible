@@ -1,0 +1,26 @@
+{
+ "id": "oauth-pkce",
+ "topic": "identity-access",
+ "name": "PKCE",
+ "when": "now",
+ "say": "Stop someone nicking my login code",
+ "what": "The app invents a secret, sends only its fingerprint when sign-in starts, then shows the secret to swap the returned code for tokens. A thief who grabs the code alone gets nothing. Said “pixy”.",
+ "tell": "Use PKCE on every OAuth authorisation code flow, required for mobile, desktop and browser apps and recommended for servers too. Make a new random code_verifier each time (43 to 128 characters), use the S256 method, never plain, and let your OAuth library do it.",
+ "words": "pixy proof key code exchange oauth mobile app stolen code interception public client verifier challenge",
+ "image": "pictures/oauth-pkce.svg",
+ "url": "https://datatracker.ietf.org/doc/html/rfc7636",
+ "aka": [
+  "Proof Key for Code Exchange"
+ ],
+ "links": [
+  "oidc",
+  "token-binding",
+  "device-code-flow"
+ ],
+ "try": {
+  "off": "pictures/oauth-pkce-off.svg",
+  "on": "pictures/oauth-pkce-on.svg",
+  "see": "Someone grabs the login code. On, it’s useless without the app’s other half."
+ },
+ "colour": "#a793f5"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "openmls",
+ "topic": "private-messaging",
+ "name": "OpenMLS",
+ "when": "either",
+ "say": "Add standard group encryption in Rust",
+ "what": "An open-source Rust library for MLS, the group encryption standard. It handles keys and group changes. Accounts, message delivery, storage and screens are your job, and so is protecting who talks to whom.",
+ "tell": "Use OpenMLS with one of its crypto providers, store group state and private keys encrypted and durably, and apply commits in one agreed order. Read its release notes and security advisories before shipping, and test joining, removing and catching up after being offline. Its README lists only classical cipher suites, so don't promise post-quantum protection.",
+ "words": "mls library rust rfc 9420 group e2ee crate",
+ "image": "pictures/openmls.svg",
+ "url": "https://github.com/openmls/openmls",
+ "links": [
+  "mls",
+  "libsignal",
+  "post-quantum"
+ ],
+ "pick": "Pick this to add MLS inside your own Rust app.",
+ "ready": [
+  {
+   "name": "OpenMLS",
+   "by": "Phoenix R&D and CE Labs",
+   "url": "https://openmls.tech",
+   "code": "https://github.com/openmls/openmls",
+   "licence": "MIT",
+   "note": "Rust library for RFC 9420 groups."
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,57 @@
+{
+ "id": "tee-inference",
+ "topic": "private-ai",
+ "name": "TEE inference",
+ "when": "either",
+ "say": "Cloud AI that even the host cannot read",
+ "what": "The model runs inside a trusted execution environment, a part of the chip that walls memory off from the host and operator. Your app checks a signed proof first. You still trust the chip maker and the code inside, and physical attacks have broken it.",
+ "tell": "Run the model in a confidential VM or enclave. In the client, verify attestation against expected code measurements before sending anything, encrypt to a key held inside, and fail closed. State that physical and side-channel attacks remain.",
+ "words": "enclave ai confidential inference trusted execution environment attested llm private cloud api secure enclave",
+ "image": "pictures/tee-inference.svg",
+ "try": {
+  "off": "pictures/tee-inference-off.svg",
+  "on": "pictures/tee-inference-on.svg",
+  "see": "What the host sees when it peeks at the running model."
+ },
+ "url": "https://docs.tinfoil.sh/verification/verification-in-tinfoil",
+ "links": [
+  "tee",
+  "confidential-gpu"
+ ],
+ "pick": "A big model, normal speed, and the host locked out.",
+ "next": [
+  {
+   "ask": "Which service or platform?",
+   "of": [
+    "tinfoil",
+    "privatemode",
+    "dstack"
+   ]
+  },
+  {
+   "ask": "Which hardware?",
+   "of": [
+    "confidential-vm",
+    "nvidia-confidential-computing"
+   ]
+  },
+  {
+   "ask": "How will users check it?",
+   "of": [
+    "remote-attestation",
+    "attested-tls",
+    "response-signing"
+   ]
+  },
+  {
+   "ask": "What could still go wrong?",
+   "of": [
+    "physical-attack-tee",
+    "side-channel-attack",
+    "inference-side-channel"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

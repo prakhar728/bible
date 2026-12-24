@@ -1,0 +1,43 @@
+{
+ "id": "confidential-gpu",
+ "topic": "private-ai",
+ "name": "Confidential GPU",
+ "when": "either",
+ "say": "Lock the graphics card so others can’t peek",
+ "what": "A graphics processor with a confidential mode: it works with a confidential VM, encrypts data crossing between them and signs proof of its state. It needs matching hardware, and published memory-bus attacks with physical access have forged that proof.",
+ "tell": "Use a GPU and CPU pair that the vendor lists for confidential computing, such as NVIDIA H100 with AMD SEV-SNP or Intel TDX. Verify both the CPU and GPU attestation before releasing data or keys, and keep drivers and firmware current.",
+ "words": "gpu tee h100 confidential computing encrypted graphics private ai hardware cc mode",
+ "image": "pictures/confidential-gpu.svg",
+ "url": "https://developer.nvidia.com/blog/confidential-computing-on-h100-gpus-for-secure-and-trustworthy-ai/",
+ "ready": [
+  {
+   "name": "nvtrust",
+   "by": "NVIDIA",
+   "url": "https://docs.nvidia.com/nvtrust/index.html",
+   "code": "https://github.com/NVIDIA/nvtrust",
+   "licence": "Apache-2.0",
+   "note": "Tools to check NVIDIA GPU attestation."
+  }
+ ],
+ "links": [
+  "azure-confidential",
+  "physical-attack-tee"
+ ],
+ "pick": "Your locked-down model is too big for a processor alone.",
+ "next": [
+  {
+   "ask": "Which GPU setup?",
+   "of": [
+    "nvidia-confidential-computing"
+   ]
+  },
+  {
+   "ask": "How do you check it?",
+   "of": [
+    "remote-attestation",
+    "attestation-verifier"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

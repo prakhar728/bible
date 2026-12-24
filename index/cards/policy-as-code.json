@@ -1,0 +1,29 @@
+{
+ "id": "policy-as-code",
+ "topic": "identity-access",
+ "name": "Policy as code",
+ "when": "later",
+ "say": "Keep the access rules where we review code",
+ "what": "Writing permission and safety rules as files that are reviewed, tested and released like software, apart from the app’s code. Changes leave a history. A wrong rule now ships to everything at once.",
+ "tell": "Put access rules in version control, require review, write tests that include requests which must be refused, run them in CI, and release through the same pipeline as code. Log each decision with the rule version that made it.",
+ "words": "authorization rules in git policy files test permissions ci rego governance pbac",
+ "image": "pictures/policy-as-code.svg",
+ "url": "https://www.openpolicyagent.org/docs/policy-testing",
+ "links": [
+  "abac",
+  "audit-log",
+  "least-privilege"
+ ],
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "open-policy-agent",
+    "cedar",
+    "openfga",
+    "casbin"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

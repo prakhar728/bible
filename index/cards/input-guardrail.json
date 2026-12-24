@@ -1,0 +1,28 @@
+{
+ "id": "input-guardrail",
+ "topic": "ai-security",
+ "name": "Input guardrail",
+ "when": "later",
+ "say": "Check messages before the AI sees them",
+ "what": "A check on what goes into the model: rules or a second model that block or flag attacks, off-topic requests or private data. An extra layer only: clever attacks get through, and it can block innocent people.",
+ "tell": "First limit what the AI can reach and do. Then, before the model call, check length, format and topic, and screen for injection attempts and personal data, including in documents and tool results. Log what is blocked.",
+ "words": "prompt filter screen user message before model screening attack classifier",
+ "image": "pictures/input-guardrail.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+ "links": [
+  "guardrails",
+  "output-guardrail",
+  "pii-redaction"
+ ],
+ "pick": "An extra layer on what comes in. It will miss some.",
+ "next": [
+  {
+   "ask": "What does the checking?",
+   "of": [
+    "llama-guard",
+    "nemo-guardrails"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

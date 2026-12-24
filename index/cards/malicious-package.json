@@ -1,0 +1,28 @@
+{
+ "id": "malicious-package",
+ "topic": "security-testing",
+ "name": "Malicious package",
+ "when": "now",
+ "say": "A library that steals my keys",
+ "what": "A package made or hijacked to do harm: often it runs code the moment you install it and sends away passwords and tokens. A popular, trusted name can turn bad after a maintainer’s account is stolen.",
+ "tell": "Block install scripts unless you approve them (pnpm does by default), wait a few days before new releases, and keep secrets away from build steps. If one ran, assume every secret on that machine is stolen and replace them.",
+ "words": "malware npm pypi compromised library postinstall worm stealer",
+ "image": "pictures/malicious-package.svg",
+ "links": [
+  "typosquatting",
+  "supply-chain-attack",
+  "dependency-scanning"
+ ],
+ "url": "https://pnpm.io/supply-chain-security",
+ "next": [
+  {
+   "ask": "How do you lower the risk?",
+   "of": [
+    "dependency-pinning",
+    "lockfile-integrity"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

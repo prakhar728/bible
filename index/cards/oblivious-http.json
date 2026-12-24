@@ -1,0 +1,27 @@
+{
+ "id": "oblivious-http",
+ "topic": "privacy-tech",
+ "name": "Oblivious HTTP",
+ "when": "either",
+ "say": "Don't let the server see my IP address",
+ "what": "A request is sealed for the server and sent through a relay. The relay sees who you are but not what you sent; the server sees the message but not who. It fails if the two work together.",
+ "tell": "Use RFC 9458 with a relay run by someone independent of you, and a maintained library. Send nothing identifying inside the request: no cookies, user IDs or unique headers. Use a post-quantum hybrid key type if your library has one. Suit it to single, unlinked requests.",
+ "words": "ohttp gateway hide ip two hop proxy private telemetry anonymous request",
+ "image": "pictures/oblivious-http.svg",
+ "links": [
+  "ip-address-hiding",
+  "private-aggregation",
+  "post-quantum"
+ ],
+ "url": "https://www.rfc-editor.org/rfc/rfc9458.html",
+ "aka": [
+  "OHTTP"
+ ],
+ "try": {
+  "off": "pictures/oblivious-http-off.svg",
+  "on": "pictures/oblivious-http-on.svg",
+  "see": "Watch what reaches the server. On, the sender's name stays behind."
+ },
+ "pick": "Pick this to unlink your app's single requests from users.",
+ "colour": "#ee8db6"
+}

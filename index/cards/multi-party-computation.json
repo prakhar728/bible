@@ -1,0 +1,56 @@
+{
+ "id": "multi-party-computation",
+ "topic": "privacy-tech",
+ "name": "Multi-party computation",
+ "when": "either",
+ "say": "Compare salaries without telling anyone",
+ "what": "Several parties compute one result from inputs that each keeps secret. Only the agreed result comes out. The catch: they must stay online and talk a lot, and the result itself can still reveal things.",
+ "tell": "Name the parties, the exact output, and how many could cheat together before choosing a protocol. Use a maintained framework, never your own protocol. Run the parties on separately controlled machines: one operator holding all of them protects nothing.",
+ "words": "mpc smpc secure computation joint calculation millionaires problem secret inputs together",
+ "image": "pictures/multi-party-computation.svg",
+ "links": [
+  "mpc-threat-model",
+  "mpc-wallet"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Secure_multi-party_computation",
+ "aka": [
+  "MPC",
+  "Secure multi-party computation"
+ ],
+ "pick": "Pick this if several owners must combine data none will hand over.",
+ "next": [
+  {
+   "ask": "Which tool can you try it with?",
+   "of": [
+    "mp-spdz"
+   ]
+  },
+  {
+   "ask": "Is it one of these special jobs?",
+   "of": [
+    "private-set-intersection",
+    "private-aggregation",
+    "secure-multiparty-auction"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which building block?",
+   "of": [
+    "secret-sharing",
+    "garbled-circuit",
+    "oblivious-transfer"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "mpc-threat-model",
+    "differencing-attack"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

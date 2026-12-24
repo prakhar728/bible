@@ -1,0 +1,23 @@
+{
+ "id": "measurement-enclave",
+ "topic": "confidential-computing",
+ "name": "Code measurement",
+ "when": "later",
+ "say": "A fingerprint of exactly what got loaded",
+ "what": "The hardware hashes the code and starting settings as they load. Change one byte and the number changes, so you can demand exactly the build you approved. Data read in later is not covered.",
+ "tell": "Record the expected measurements when you build, publish them with the source, and compare them on every attestation. Update the allow list on each release and remove old versions. Measure or sign anything loaded after start, such as config and models.",
+ "words": "hash mrenclave pcr launch digest image fingerprint code identity",
+ "image": "pictures/measurement-enclave.svg",
+ "try": {
+  "off": "pictures/measurement-enclave-off.svg",
+  "on": "pictures/measurement-enclave-on.svg",
+  "see": "One part of the program changes. On, the fingerprint no longer fits."
+ },
+ "url": "https://docs.aws.amazon.com/enclaves/latest/user/set-up-attestation.html",
+ "links": [
+  "reproducible-build",
+  "attestation-quote",
+  "key-release-policy"
+ ],
+ "colour": "#56c7c0"
+}

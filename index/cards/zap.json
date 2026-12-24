@@ -1,0 +1,29 @@
+{
+ "id": "zap",
+ "topic": "security-testing",
+ "name": "ZAP",
+ "when": "either",
+ "say": "A free robot that probes my website",
+ "what": "An open-source web scanner that crawls your site, reads the traffic and, if you ask, attacks it to find common holes. Expect some false alarms, and help from you to get past logins.",
+ "tell": "Start with the ZAP baseline scan in CI: it spiders the site and only scans passively. Use the full or active scan only on a test copy, because it really attacks. Set up authentication so logged-in pages are covered. Only test systems you own or have written permission to test.",
+ "words": "zed attack proxy web scanner free spider crawl checkmarx owasp",
+ "image": "pictures/zap.svg",
+ "pick": "Pick this to explore a whole web app and find unknown holes.",
+ "ready": [
+  {
+   "name": "ZAP",
+   "by": "ZAP team with Checkmarx",
+   "url": "https://www.zaproxy.org",
+   "code": "https://github.com/zaproxy/zaproxy",
+   "licence": "Apache-2.0",
+   "note": "Desktop app, Docker scans and an API."
+  }
+ ],
+ "links": [
+  "nuclei",
+  "burp-suite",
+  "false-positive-triage"
+ ],
+ "url": "https://www.zaproxy.org/getting-started/",
+ "colour": "#f5a25d"
+}

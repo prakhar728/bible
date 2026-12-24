@@ -1,0 +1,42 @@
+{
+ "id": "verbose-errors",
+ "topic": "web-attacks",
+ "name": "Verbose error",
+ "when": "now",
+ "say": "The error page spills our code and database",
+ "what": "A crash shows the visitor the full stack trace, file paths, versions or the failed query. That's a free map for anyone looking for a way in. Debug mode left on is the usual cause.",
+ "tell": "In production, turn debug mode off and catch errors in one global handler. Show a short, plain message with a reference number; write the full details to your own logs, without passwords or tokens in them.",
+ "words": "debug mode left on information disclosure 500 page exception details leak",
+ "image": "pictures/verbose-errors.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html",
+ "pick": "Check this before you put anything online.",
+ "links": [
+  "stack-trace",
+  "try-catch"
+ ],
+ "try": {
+  "off": "pictures/verbose-errors-off.svg",
+  "on": "pictures/verbose-errors-on.svg",
+  "see": "The same crash. On, visitors get a polite note and a number."
+ },
+ "next": [
+  {
+   "ask": "Where do the details go?",
+   "of": [
+    "error-tracking",
+    "logging"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "zap",
+    "burp-suite",
+    "security-regression-test"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

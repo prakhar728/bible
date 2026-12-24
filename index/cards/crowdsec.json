@@ -1,0 +1,42 @@
+{
+ "id": "crowdsec",
+ "topic": "threat-response",
+ "name": "CrowdSec",
+ "when": "either",
+ "say": "Block bad visitors others already caught",
+ "what": "Reads your logs, spots attack behaviour and blocks the source with add-ons it calls bouncers. Users who share what they catch get a blocklist back. It detects; without a bouncer nothing is blocked.",
+ "tell": "Install the CrowdSec engine, add the collections for your web server and SSH, then install a bouncer to enforce decisions. Allowlist your own addresses, and decide whether you are happy to share attack signals.",
+ "words": "ip blocklist ban bots brute force fail2ban alternative community bouncer",
+ "image": "pictures/crowdsec.svg",
+ "try": {
+  "off": "pictures/crowdsec-off.svg",
+  "on": "pictures/crowdsec-on.svg",
+  "see": "One house is hit. On, the others are warned and put up shields."
+ },
+ "url": "https://docs.crowdsec.net/docs/intro/",
+ "ready": [
+  {
+   "name": "CrowdSec",
+   "by": "CrowdSec",
+   "url": "https://docs.crowdsec.net/docs/intro/",
+   "code": "https://github.com/crowdsecurity/crowdsec",
+   "licence": "MIT",
+   "note": "Shares attacker reports unless turned off."
+  },
+  {
+   "name": "Fail2Ban",
+   "by": "Fail2Ban team",
+   "url": "https://github.com/fail2ban/fail2ban",
+   "code": "https://github.com/fail2ban/fail2ban",
+   "licence": "GPL-2.0",
+   "note": "GPL. Simple local bans from log files."
+  }
+ ],
+ "links": [
+  "intrusion-detection",
+  "brute-force-lockout",
+  "ddos-protection"
+ ],
+ "pick": "Pick this to block bad IPs on a web server with little work.",
+ "colour": "#f98b74"
+}

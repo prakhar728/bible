@@ -1,0 +1,29 @@
+{
+ "id": "blind-signature",
+ "topic": "privacy-tech",
+ "name": "Blind signature",
+ "when": "later",
+ "say": "Stamp it without reading it",
+ "what": "A signer signs a hidden message; the owner then unhides it and holds a valid signature the signer can't trace to that request. Because the signer can't see it, limit what a signature is worth.",
+ "tell": "Use a standard scheme such as RSA blind signatures (RFC 9474) from a reviewed library. Use one key per meaning, such as one value or one election, expire keys, and record spent tokens so none is used twice.",
+ "words": "chaum digital cash unlinkable token sign hidden message envelope voting",
+ "image": "pictures/blind-signature.svg",
+ "links": [
+  "privacy-pass",
+  "anonymous-credential",
+  "digital-signature"
+ ],
+ "url": "https://www.rfc-editor.org/rfc/rfc9474.html",
+ "pick": "Pick this to hand out tokens you can't trace back.",
+ "ready": [
+  {
+   "name": "CIRCL",
+   "by": "Cloudflare",
+   "url": "https://github.com/cloudflare/circl",
+   "code": "https://github.com/cloudflare/circl",
+   "licence": "BSD-3-Clause",
+   "note": "Go. Has RSA blind signatures. Use care."
+  }
+ ],
+ "colour": "#ee8db6"
+}

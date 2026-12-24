@@ -1,0 +1,57 @@
+{
+ "id": "homomorphic-encryption",
+ "topic": "privacy-tech",
+ "name": "Homomorphic encryption",
+ "when": "either",
+ "say": "Do sums on data while it stays locked",
+ "what": "A server calculates on encrypted data and returns an encrypted result that only the key holder can open. It never sees the values. The catch: it is far slower than normal computing.",
+ "tell": "Use it only when the computing party must not see the inputs. Pick an established library, keep the secret key on the data owner's side, and measure speed on your real calculation first. It does not prove the server computed correctly.",
+ "words": "fhe compute on encrypted data blind server calculate without decrypting secret math cloud",
+ "image": "pictures/homomorphic-encryption.svg",
+ "links": [
+  "partially-homomorphic",
+  "fhevm",
+  "fhe-inference"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Homomorphic_encryption",
+ "aka": [
+  "Fully homomorphic encryption",
+  "FHE"
+ ],
+ "try": {
+  "off": "pictures/homomorphic-encryption-off.svg",
+  "on": "pictures/homomorphic-encryption-on.svg",
+  "see": "A server adds two numbers. On, it only ever holds locked boxes."
+ },
+ "pick": "Pick this if one server must compute and never see the inputs.",
+ "ready": [
+  {
+   "name": "Lattigo",
+   "by": "Tune Insight",
+   "url": "https://github.com/tuneinsight/lattigo",
+   "code": "https://github.com/tuneinsight/lattigo",
+   "licence": "Apache-2.0",
+   "note": "Go library, with multi-party versions too."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "openfhe",
+    "tfhe-rs",
+    "microsoft-seal"
+   ]
+  },
+  {
+   "ask": "Is a smaller tool enough?",
+   "of": [
+    "partially-homomorphic",
+    "fhe-bootstrapping",
+    "searchable-encryption"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

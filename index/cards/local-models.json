@@ -31,5 +31,35 @@
    "note": "No GPU needed. Each model has own terms."
   }
  ],
- "colour": "#78cc8f"
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What will run it?",
+   "of": [
+    "ollama",
+    "llama-cpp",
+    "vllm",
+    "webllm",
+    "litert-lm",
+    "transformers-js"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "on-device-model",
+    "self-hosted-model",
+    "browser-inference",
+    "air-gapped-ai"
+   ]
+  },
+  {
+   "ask": "What could still leak?",
+   "of": [
+    "prompt-logging",
+    "training-data-extraction"
+   ],
+   "maybe": true
+  }
+ ]
 }

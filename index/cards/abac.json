@@ -1,0 +1,33 @@
+{
+ "id": "abac",
+ "topic": "identity-access",
+ "name": "Attribute-based access",
+ "when": "either",
+ "say": "Only from work laptops, during office hours",
+ "what": "Permission decided by facts about the person, the thing and the moment, such as department, owner, time or device, instead of a fixed role. Flexible, but harder to answer “who can see this?”.",
+ "tell": "Write rules over named attributes of the user, the resource, the action and the context, and deny when an attribute is missing. Take attributes from trusted server data, never from the request body, and test each rule with an allowed and a refused case.",
+ "words": "abac rules conditions context based access policy attributes fine grained department time location",
+ "image": "pictures/abac.svg",
+ "url": "https://csrc.nist.gov/pubs/sp/800/162/upd2/final",
+ "aka": [
+  "ABAC",
+  "Attribute-based access control"
+ ],
+ "links": [
+  "roles-and-permissions",
+  "rebac",
+  "policy-as-code"
+ ],
+ "pick": "Pick this when rules depend on facts like time, place or status.",
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "cedar",
+    "open-policy-agent",
+    "casbin"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

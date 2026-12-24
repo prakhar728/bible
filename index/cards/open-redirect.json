@@ -1,0 +1,33 @@
+{
+ "id": "open-redirect",
+ "topic": "web-attacks",
+ "name": "Open redirect",
+ "when": "later",
+ "say": "My link sends people to a scam site",
+ "what": "A link on your site takes a “go here next” address and follows it anywhere. The link looks like yours, so people trust it, then land on a copy that asks for their password.",
+ "tell": "Don't redirect to a full address from the request. Accept only paths inside your site, or a short key that maps to known destinations. If you must leave, compare against an exact list or show a warning page first.",
+ "words": "redirect url parameter next return to scam link after login forward",
+ "image": "pictures/open-redirect.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html",
+ "pick": "Check this if a link or login takes a “next” address.",
+ "links": [
+  "input-allowlist",
+  "oauth-misconfig",
+  "phishing"
+ ],
+ "aka": [
+  "Unvalidated redirect"
+ ],
+ "next": [
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "zap",
+    "burp-suite",
+    "security-regression-test"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "spicedb",
+ "topic": "identity-access",
+ "name": "SpiceDB",
+ "when": "either",
+ "say": "A database just for who can see what",
+ "what": "An open-source permissions database, also modelled on Google’s Zanzibar. Apps write relationships and ask checks. Fresh changes can take a moment to show unless you ask for stronger consistency.",
+ "tell": "Define a SpiceDB schema, check it with zed validate and assertions in CI, write relationships when your data changes, and pass back the ZedToken where a just-removed permission must take effect at once.",
+ "words": "authzed zanzibar permissions database rebac fine grained authorization zed",
+ "image": "pictures/spicedb.svg",
+ "url": "https://authzed.com/docs/spicedb/getting-started/discovering-spicedb",
+ "links": [
+  "rebac",
+  "openfga"
+ ],
+ "pick": "Pick this when you need control over how fresh answers are.",
+ "ready": [
+  {
+   "name": "SpiceDB",
+   "by": "AuthZed",
+   "url": "https://authzed.com/spicedb",
+   "code": "https://github.com/authzed/spicedb",
+   "licence": "Apache-2.0",
+   "note": "Go server with gRPC and HTTP APIs."
+  }
+ ],
+ "colour": "#a793f5"
+}

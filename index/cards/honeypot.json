@@ -1,0 +1,35 @@
+{
+ "id": "honeypot",
+ "topic": "threat-response",
+ "name": "Honeypot",
+ "when": "later",
+ "say": "Set a trap and watch who pokes it",
+ "what": "A fake server or service that looks worth attacking and holds nothing real. Anyone touching it is worth a look. A badly isolated one can become a way into your real systems.",
+ "tell": "Run the decoy on its own network with no real data, keys or route to production. Block it from attacking others, send its logs elsewhere, and treat any connection from inside your network as urgent.",
+ "words": "decoy trap fake server lure deception attacker bait",
+ "image": "pictures/honeypot.svg",
+ "url": "https://en.wikipedia.org/wiki/Honeypot_(computing)",
+ "ready": [
+  {
+   "name": "OpenCanary",
+   "by": "Thinkst",
+   "url": "https://opencanary.readthedocs.io/en/latest/",
+   "code": "https://github.com/thinkst/opencanary",
+   "licence": "BSD-3-Clause",
+   "note": "Light fake services that alert when touched."
+  },
+  {
+   "name": "T-Pot",
+   "by": "Telekom Security",
+   "url": "https://github.com/telekom-security/tpotce",
+   "code": "https://github.com/telekom-security/tpotce",
+   "licence": "GPL-3.0",
+   "note": "Many honeypots in one box. GPL."
+  }
+ ],
+ "links": [
+  "honeytoken",
+  "intrusion-detection"
+ ],
+ "colour": "#f98b74"
+}

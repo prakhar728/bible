@@ -1,0 +1,27 @@
+{
+ "id": "gosec",
+ "topic": "security-testing",
+ "name": "gosec",
+ "when": "either",
+ "say": "Check my Go code for security holes",
+ "what": "A scanner for Go that reads the code’s structure and traces untrusted input to risky calls. It only reads Go, and like any scanner it raises some false alarms.",
+ "tell": "Run gosec ./... in CI. When a finding is fine, mark that line with a #nosec comment naming the rule and the reason. Also run govulncheck for known holes in the modules you use.",
+ "words": "golang security checker scan ast taint securego",
+ "image": "pictures/gosec.svg",
+ "pick": "Pick this for Go, alongside govulncheck.",
+ "ready": [
+  {
+   "name": "gosec",
+   "by": "securego",
+   "url": "https://securego.io",
+   "code": "https://github.com/securego/gosec",
+   "licence": "Apache-2.0",
+   "note": "Go only."
+  }
+ ],
+ "links": [
+  "semgrep"
+ ],
+ "url": "https://github.com/securego/gosec",
+ "colour": "#f5a25d"
+}

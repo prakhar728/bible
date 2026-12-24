@@ -1,0 +1,30 @@
+{
+ "id": "fhe-inference",
+ "topic": "private-ai",
+ "name": "Encrypted inference",
+ "when": "later",
+ "say": "Let AI work on data it can never unlock",
+ "what": "With fully homomorphic encryption the server computes on scrambled input and returns an answer only you can open. It is far too slow for chat: one 2026 test took about 18 seconds per token with an 8-billion-parameter model on eight high-end GPUs.",
+ "tell": "Use encrypted inference only for small models, such as a classifier or scorer, and measure latency and message size early. Keep the secret key on the client. It hides the data, not who is asking or when, and does not prove the right model ran.",
+ "words": "fully homomorphic encryption fhe ai compute on encrypted data blind server never decrypts",
+ "image": "pictures/fhe-inference.svg",
+ "url": "https://arxiv.org/abs/2601.18511",
+ "links": [
+  "homomorphic-encryption",
+  "tfhe-rs",
+  "concrete-ml"
+ ],
+ "pick": "Small model, very sensitive data, and slow is acceptable.",
+ "next": [
+  {
+   "ask": "Which toolkit?",
+   "of": [
+    "concrete-ml",
+    "openfhe",
+    "microsoft-seal",
+    "tfhe-rs"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

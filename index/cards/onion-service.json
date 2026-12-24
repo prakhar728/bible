@@ -1,0 +1,29 @@
+{
+ "id": "onion-service",
+ "topic": "private-messaging",
+ "name": "Onion service",
+ "when": "later",
+ "say": "Host a site without revealing where it is",
+ "what": "A site reachable only through Tor, at an address ending in .onion. It is designed so visitors and server don't learn each other's IP address. The site itself can still leak who runs it through its content, code or a slip in setup.",
+ "tell": "Run the web server listening only on localhost and publish it with Tor's onion service settings. Back up the service's private key, serve no outside scripts, fonts or images, strip server banners and error details, and keep the machine patched and separate from other sites.",
+ "words": "onion site hidden service .onion dark web host anonymously website",
+ "image": "pictures/onion-service.svg",
+ "url": "https://community.torproject.org/onion-services/overview/",
+ "links": [
+  "tor",
+  "secure-file-drop",
+  "ip-address-hiding"
+ ],
+ "pick": "Pick this when the server's location must stay hidden.",
+ "ready": [
+  {
+   "name": "OnionShare",
+   "by": "Micah Lee and team",
+   "url": "https://onionshare.org",
+   "code": "https://github.com/onionshare/onionshare",
+   "licence": "GPL-3.0",
+   "note": "Share files, chat or host over Tor. GPL."
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -10,7 +10,7 @@
  "say": "Ask for a code from my phone too",
  "what": "After the password, you prove it's you a second way, usually with a code from an app. A stolen password alone is no longer enough. People lose phones, so give them backup codes.",
  "seen": "GitHub requires it from people who contribute code.",
- "tell": "Add two-factor sign-in with authenticator-app codes (TOTP) or passkeys, not SMS alone. Ask on every way of signing in, encrypt TOTP secrets, give single-use recovery codes, limit wrong guesses, re-check identity before changes, and require it for admins.",
+ "tell": "Add two-factor sign-in with authenticator-app codes (TOTP) or passkeys, not SMS alone. Ask on every way of signing in, give single-use recovery codes, limit wrong guesses, and require it for admins. If users may be watched at home, warn that changes can alert that person.",
  "words": "2fa mfa multi factor verification code authenticator totp sms two step",
  "image": "pictures/two-factor.svg",
  "try": {
@@ -41,5 +41,30 @@
   "passkey",
   "password-reset"
  ],
- "colour": "#a793f5"
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "Which second step?",
+   "of": [
+    "passkey",
+    "security-key",
+    "totp"
+   ]
+  },
+  {
+   "ask": "What if they lose their phone?",
+   "of": [
+    "recovery-codes"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "sms-otp-risk",
+    "mfa-fatigue",
+    "sim-swap"
+   ],
+   "maybe": true
+  }
+ ]
 }

@@ -1,0 +1,24 @@
+{
+ "id": "tool-permission",
+ "topic": "ai-security",
+ "name": "Tool permission",
+ "when": "now",
+ "say": "Let it read my mail but never send",
+ "what": "Rules for what each of the agent’s tools may do, enforced by code outside the model. Read and write are separate grants. A broad tool such as a shell can quietly get round narrow rules.",
+ "tell": "Grant tools one by one, read-only by default, limited to named folders, records or addresses. Check every call in the code that runs it, with the current user’s rights, deny unknown tools, and do not let the agent edit its own permission settings.",
+ "words": "scopes whitelist read only access control agent tools restrict deny rules",
+ "image": "pictures/tool-permission.svg",
+ "try": {
+  "off": "pictures/tool-permission-off.svg",
+  "on": "pictures/tool-permission-on.svg",
+  "see": "It tries to delete. On, that tool is locked and the files stay."
+ },
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+ "links": [
+  "least-privilege",
+  "permission-rules",
+  "scoped-api-key"
+ ],
+ "pick": "Do this first: it shrinks every other risk.",
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "public-key-encryption",
+ "topic": "cryptography",
+ "name": "Public-key encryption",
+ "aka": [
+  "Asymmetric encryption"
+ ],
+ "when": "either",
+ "say": "Anyone can send me secrets, only I open them",
+ "what": "Two matching keys. The public one locks and can be shared with everyone; only the private one unlocks. It is slow and handles small amounts, and you must be sure the public key is really theirs.",
+ "tell": "Don't encrypt data directly with a public key. Use a hybrid scheme: age for files, or HPKE with a post-quantum suite for long-lived secrets (libsodium sealed boxes use X25519 only). Make sure the public key really is the recipient's.",
+ "words": "asymmetric public private key pair send secrets to someone lock with their key",
+ "image": "pictures/public-key-encryption.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Glossary/Public-key_cryptography",
+ "pick": "Pick this if senders must not be able to open it again.",
+ "links": [
+  "hybrid-encryption",
+  "digital-signature",
+  "certificate-authority"
+ ],
+ "next": [
+  {
+   "ask": "Which method?",
+   "of": [
+    "hpke",
+    "age-encryption",
+    "libsodium",
+    "rsa"
+   ]
+  },
+  {
+   "ask": "Need to share access later?",
+   "of": [
+    "proxy-re-encryption",
+    "attribute-based-encryption"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

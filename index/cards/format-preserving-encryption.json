@@ -1,0 +1,22 @@
+{
+ "id": "format-preserving-encryption",
+ "topic": "privacy-tech",
+ "name": "FPE",
+ "when": "later",
+ "say": "Encrypt a number but keep its shape",
+ "what": "Turns 16 digits into another 16 digits, so old databases and forms still accept it. Weak for small sets of values, and equal inputs can give equal outputs.",
+ "tell": "Use only when the format truly can't change. Use FF1 from a reviewed library, not FF3, which NIST's draft revision removes. Keep at least a million possible values, use a tweak per context, and protect the key in a key manager.",
+ "words": "ff1 keep length digits legacy column pan digits same format encrypt",
+ "image": "pictures/format-preserving-encryption.svg",
+ "links": [
+  "tokenisation-data",
+  "aes-gcm",
+  "data-masking"
+ ],
+ "url": "https://csrc.nist.gov/pubs/sp/800/38/g/r1/2pd",
+ "aka": [
+  "Format-preserving encryption"
+ ],
+ "pick": "Pick this for old systems that reject anything but digits.",
+ "colour": "#ee8db6"
+}

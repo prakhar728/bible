@@ -1,0 +1,29 @@
+{
+ "id": "gramine",
+ "topic": "confidential-computing",
+ "name": "Gramine",
+ "when": "either",
+ "say": "Run my Linux app in SGX without rewriting",
+ "what": "A library operating system that wraps an ordinary Linux program so it runs inside an SGX enclave. You describe allowed files and settings in a manifest, and mistakes there can open holes.",
+ "tell": "Start from a sample, test with gramine-direct, then gramine-sgx on real hardware. List trusted and encrypted files exactly in the manifest, keep sgx.debug false for production, and use its RA-TLS and secret provisioning.",
+ "words": "graphene libos manifest lift and shift sgx linux app",
+ "image": "pictures/gramine.svg",
+ "url": "https://gramine.readthedocs.io/en/stable/",
+ "ready": [
+  {
+   "name": "Gramine",
+   "by": "Gramine project",
+   "url": "https://gramine.readthedocs.io/en/stable/run-sample-application.html",
+   "code": "https://github.com/gramineproject/gramine",
+   "licence": "LGPL-3.0",
+   "note": "Linux apps on SGX. LGPL."
+  }
+ ],
+ "links": [
+  "intel-sgx",
+  "attested-tls",
+  "sealed-storage"
+ ],
+ "pick": "The usual first choice for an existing Linux app on SGX.",
+ "colour": "#56c7c0"
+}

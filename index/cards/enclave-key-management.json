@@ -1,0 +1,29 @@
+{
+ "id": "enclave-key-management",
+ "topic": "confidential-computing",
+ "name": "Enclave key service",
+ "when": "later",
+ "say": "Where does my locked box get its keys?",
+ "what": "Something outside the TEE, or in a TEE of its own, that checks attestation and hands each approved app its keys, so they survive restarts and new machines. It becomes your most sensitive part.",
+ "tell": "Never bake secrets into the image. Fetch them at start from a key service that checks attestation. Decide who can change its rules, how keys are backed up and rotated, and what happens when it is down.",
+ "words": "kms for enclaves key broker secrets provisioning kbs derive keys",
+ "image": "pictures/enclave-key-management.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/confidential-computing/concept-skr-attestation",
+ "links": [
+  "key-release-policy",
+  "sealed-storage",
+  "key-rotation"
+ ],
+ "next": [
+  {
+   "ask": "Which cloud or toolkit?",
+   "of": [
+    "dstack",
+    "confidential-containers",
+    "azure-confidential",
+    "aws-nitro-enclaves"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

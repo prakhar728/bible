@@ -19,5 +19,38 @@
   "key-rotation",
   "secrets-manager"
  ],
- "colour": "#f98b74"
+ "colour": "#f98b74",
+ "next": [
+  {
+   "ask": "How much should be locked?",
+   "of": [
+    "field-level-encryption",
+    "client-side-encryption"
+   ]
+  },
+  {
+   "ask": "Who keeps the key?",
+   "of": [
+    "kms",
+    "envelope-encryption",
+    "hsm",
+    "vault-openbao"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "nonce-reuse",
+    "roll-your-own-crypto"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "And on the way there?",
+   "of": [
+    "encryption-in-transit"
+   ],
+   "maybe": true
+  }
+ ]
 }

@@ -1,0 +1,36 @@
+{
+ "id": "burp-suite",
+ "topic": "security-testing",
+ "name": "Intercepting proxy",
+ "when": "either",
+ "say": "Stop a request mid-way and change it",
+ "what": "A tool that sits between your browser and a site, showing every request so you can pause, edit and resend it. It shows that hiding a button does not stop anyone sending what the button sends.",
+ "tell": "Run the proxy on your own machine, trust its certificate only in a test browser, then change IDs, prices and roles in requests and check that the server refuses. Remove the certificate afterwards. Burp Suite and mitmproxy both do this. Only test systems you own or have written permission to test.",
+ "words": "burp mitm proxy man in the middle edit request repeater traffic inspect caido",
+ "image": "pictures/burp-suite.svg",
+ "pick": "Pick this to test one screen or API by hand.",
+ "ready": [
+  {
+   "name": "mitmproxy",
+   "by": "mitmproxy team",
+   "url": "https://mitmproxy.org",
+   "code": "https://github.com/mitmproxy/mitmproxy",
+   "licence": "MIT",
+   "note": "Terminal and web view. Free."
+  },
+  {
+   "name": "ZAP",
+   "by": "ZAP team with Checkmarx",
+   "url": "https://www.zaproxy.org",
+   "code": "https://github.com/zaproxy/zaproxy",
+   "licence": "Apache-2.0",
+   "note": "Also intercepts, with a desktop app."
+  }
+ ],
+ "links": [
+  "dast",
+  "zap"
+ ],
+ "url": "https://docs.mitmproxy.org/stable/",
+ "colour": "#f5a25d"
+}

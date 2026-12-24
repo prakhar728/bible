@@ -1,0 +1,44 @@
+{
+ "id": "matrix-protocol",
+ "topic": "private-messaging",
+ "name": "Matrix",
+ "when": "either",
+ "say": "Chat on my own server, but reach others",
+ "what": "An open standard for chat where many servers share rooms, a bit like email. Messages can be end-to-end encrypted, but each server in a room keeps its history and can see who is in it, when people write, and usually the room's name.",
+ "tell": "Use an existing homeserver and a maintained SDK instead of writing the protocol (Synapse; matrix-rust-sdk or matrix-js-sdk). Turn encryption on for private rooms, build device verification and key backup from the start, and decide whether your server federates with others at all. For secrets that must last years, confirm post-quantum support first; we found none documented for its messages.",
+ "words": "federated chat element synapse homeserver self hosted rooms decentralised slack alternative",
+ "image": "pictures/matrix-protocol.svg",
+ "url": "https://matrix.org/docs/matrix-concepts/elements-of-matrix/",
+ "links": [
+  "group-encryption",
+  "metadata-messaging"
+ ],
+ "pick": "Pick this for team or community chat you can host yourself.",
+ "ready": [
+  {
+   "name": "Element Web",
+   "by": "Element",
+   "url": "https://github.com/element-hq/element-web",
+   "code": "https://github.com/element-hq/element-web",
+   "licence": "AGPL-3.0",
+   "note": "Finished web client. AGPL."
+  },
+  {
+   "name": "Synapse",
+   "by": "Element",
+   "url": "https://element-hq.github.io/synapse/latest/",
+   "code": "https://github.com/element-hq/synapse",
+   "licence": "AGPL-3.0",
+   "note": "Homeserver in Python. AGPL."
+  },
+  {
+   "name": "matrix-rust-sdk",
+   "by": "Matrix.org Foundation",
+   "url": "https://github.com/matrix-org/matrix-rust-sdk",
+   "code": "https://github.com/matrix-org/matrix-rust-sdk",
+   "licence": "Apache-2.0",
+   "note": "Build your own client in Rust."
+  }
+ ],
+ "colour": "#78cc8f"
+}

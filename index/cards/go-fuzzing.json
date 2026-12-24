@@ -1,0 +1,17 @@
+{
+ "id": "go-fuzzing",
+ "topic": "security-testing",
+ "name": "Go fuzzing",
+ "when": "either",
+ "say": "Fuzz my Go code with what Go has built in",
+ "what": "Go’s own test tool can fuzz: you write a FuzzXxx function and it invents inputs, guided by which code they reach. Arguments are limited to simple types such as text, bytes and numbers.",
+ "tell": "Add example inputs with f.Add, check a property that must always hold, then run go test -fuzz=FuzzName with -fuzztime in CI. Commit the failing inputs it saves under testdata so they run as ordinary tests.",
+ "words": "golang native fuzz test f.Fuzz testdata corpus built in",
+ "image": "pictures/go-fuzzing.svg",
+ "pick": "Pick this for Go: nothing extra to install.",
+ "links": [
+  "mutation-fuzz-harness"
+ ],
+ "url": "https://go.dev/doc/security/fuzz/",
+ "colour": "#f5a25d"
+}

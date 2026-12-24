@@ -1,0 +1,68 @@
+{
+ "id": "encrypted-notes",
+ "topic": "privacy-product",
+ "name": "Encrypted notes app",
+ "when": "either",
+ "say": "A notes app nobody else can read",
+ "what": "Notes are locked on the device and synced as scrambled data. Good for diaries and records. Search, sharing and web access get harder, and a forgotten password can mean the notes are gone.",
+ "tell": "Encrypt title, body, tags and attachments on the device. Search a local index, also locked at rest. Add an app lock, export to plain files, and recovery set up at first run. Keep note text out of logs, crash reports, previews and notifications.",
+ "words": "private notes diary journal secure notebook end to end notes app locked",
+ "image": "pictures/encrypted-notes.svg",
+ "pick": "A clear first product: one person, one set of data.",
+ "ready": [
+  {
+   "name": "Notesnook",
+   "by": "Streetwriters",
+   "url": "https://notesnook.com",
+   "code": "https://github.com/streetwriters/notesnook",
+   "licence": "GPL-3.0",
+   "note": "Encrypted notes, phone to desktop. GPL."
+  },
+  {
+   "name": "Standard Notes",
+   "by": "Standard Notes",
+   "url": "https://standardnotes.com",
+   "code": "https://github.com/standardnotes/app",
+   "licence": "AGPL-3.0",
+   "note": "Long-running encrypted notes. AGPL."
+  }
+ ],
+ "links": [
+  "local-first",
+  "markdown-editor",
+  "client-side-encryption"
+ ],
+ "url": "https://standardnotes.com/help/security/encryption",
+ "next": [
+  {
+   "ask": "Which library locks it?",
+   "of": [
+    "libsodium",
+    "web-crypto",
+    "age-encryption"
+   ]
+  },
+  {
+   "ask": "How do devices stay in step?",
+   "of": [
+    "encrypted-sync",
+    "local-first"
+   ]
+  },
+  {
+   "ask": "What if they forget?",
+   "of": [
+    "recovery-kit",
+    "key-recovery"
+   ]
+  },
+  {
+   "ask": "How can people check it?",
+   "of": [
+    "independent-audit",
+    "open-source-trust"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

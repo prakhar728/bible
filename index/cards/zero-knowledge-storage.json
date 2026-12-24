@@ -1,0 +1,43 @@
+{
+ "id": "zero-knowledge-storage",
+ "topic": "privacy-product",
+ "name": "Zero-access storage",
+ "when": "either",
+ "say": "Store their files without being able to look",
+ "what": "Your service keeps the data but holds no key that opens it. Often sold as “zero-knowledge”, which is a different thing in cryptography. File sizes, times and names can still show unless hidden too.",
+ "tell": "Derive or create keys on the device and store only locked data and locked keys. Never send the password or a readable key to the server, and offer no staff unlock. Encrypt names and metadata too, or say you don’t. Call it “we can’t read your files”, not “zero-knowledge proof”.",
+ "words": "zero knowledge no access encrypted cloud provider cannot read vault storage",
+ "image": "pictures/zero-knowledge-storage.svg",
+ "aka": [
+  "Zero-access encryption"
+ ],
+ "pick": "Pick this when you store people’s files or mail for them.",
+ "links": [
+  "client-side-encryption",
+  "encryption-at-rest",
+  "honest-but-curious"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Zero-knowledge_service",
+ "try": {
+  "off": "pictures/zero-knowledge-storage-off.svg",
+  "on": "pictures/zero-knowledge-storage-on.svg",
+  "see": "Staff open the same drawer. On, there is nothing they can read."
+ },
+ "next": [
+  {
+   "ask": "How can people check it?",
+   "of": [
+    "open-source-trust",
+    "independent-audit"
+   ]
+  },
+  {
+   "ask": "What if they forget the password?",
+   "of": [
+    "key-recovery",
+    "recovery-kit"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

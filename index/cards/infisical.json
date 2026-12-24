@@ -1,0 +1,39 @@
+{
+ "id": "infisical",
+ "topic": "infra-security",
+ "name": "Infisical",
+ "when": "either",
+ "say": "A simple dashboard for our app secrets",
+ "what": "A secrets manager with a web dashboard, per-environment values and syncing to hosts and CI. Easy to start, self-hosted or cloud. Some features, such as short-lived database logins, need a paid plan or licence.",
+ "tell": "Use Infisical to hold secrets per environment. Inject them when the app starts instead of committing files, give production access to as few people as possible, and use a separate machine identity for each service. Check which features your plan includes.",
+ "words": "team env variables manager ui sync vercel github dev staging production keys",
+ "image": "pictures/infisical.svg",
+ "url": "https://infisical.com/docs/documentation/getting-started/introduction",
+ "ready": [
+  {
+   "name": "Infisical",
+   "by": "Infisical",
+   "url": "https://infisical.com",
+   "code": "https://github.com/Infisical/infisical",
+   "licence": "MIT",
+   "note": "MIT, but ee/ folders are commercial."
+  }
+ ],
+ "links": [
+  "secrets-manager",
+  "env-file-leak",
+  "secret-scanning"
+ ],
+ "pick": "Pick this for an easy dashboard your whole team will use.",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How will you catch a leaked key?",
+   "of": [
+    "secret-scanning",
+    "gitleaks"
+   ],
+   "maybe": true
+  }
+ ]
+}

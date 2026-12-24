@@ -1,0 +1,28 @@
+{
+ "id": "codeql",
+ "topic": "security-testing",
+ "name": "CodeQL",
+ "when": "either",
+ "say": "Ask questions about how data moves",
+ "what": "GitHub’s code scanner: it turns your code into a database, then queries trace things like user input reaching a database call. Free for open-source code; private code needs a paid GitHub licence.",
+ "tell": "Open-source code on GitHub: switch on code scanning with the default setup. Private code needs GitHub Code Security, sold to organisations on Team or Enterprise plans; the free CodeQL terms do not cover it. Check your language is supported (PHP is not) and expect slower runs.",
+ "words": "github code scanning advanced security data flow taint query database",
+ "image": "pictures/codeql.svg",
+ "pick": "Pick this for open source on GitHub or deep data-flow tracing.",
+ "ready": [
+  {
+   "name": "CodeQL queries",
+   "by": "GitHub",
+   "url": "https://codeql.github.com",
+   "code": "https://github.com/github/codeql",
+   "licence": "MIT",
+   "note": "Queries only: the engine has its own terms."
+  }
+ ],
+ "links": [
+  "semgrep",
+  "static-analysis"
+ ],
+ "url": "https://codeql.github.com/docs/codeql-overview/about-codeql/",
+ "colour": "#f5a25d"
+}

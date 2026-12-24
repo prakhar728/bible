@@ -25,5 +25,42 @@
  "links": [
   "secret-scanning"
  ],
- "colour": "#f98b74"
+ "colour": "#f98b74",
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "osv-scanner",
+    "trivy",
+    "grype"
+   ]
+  },
+  {
+   "ask": "What do you do with the results?",
+   "of": [
+    "false-positive-triage",
+    "patch-management"
+   ]
+  },
+  {
+   "ask": "What else could go wrong?",
+   "of": [
+    "malicious-package",
+    "typosquatting",
+    "hallucinated-package",
+    "dependency-confusion"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you prove what you ship?",
+   "of": [
+    "sbom",
+    "provenance-attestation",
+    "slsa",
+    "sigstore"
+   ],
+   "maybe": true
+  }
+ ]
 }

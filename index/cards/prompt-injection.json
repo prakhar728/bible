@@ -32,5 +32,41 @@
    "note": "Red-team tests you can rerun."
   }
  ],
- "colour": "#78cc8f"
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Where could it come from?",
+   "of": [
+    "indirect-prompt-injection",
+    "tool-poisoning",
+    "rag-poisoning",
+    "memory-poisoning"
+   ]
+  },
+  {
+   "ask": "How do you limit the damage?",
+   "of": [
+    "tool-permission",
+    "human-approval",
+    "dual-llm",
+    "agent-sandbox"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "promptfoo-redteam",
+    "garak",
+    "pyrit"
+   ]
+  },
+  {
+   "ask": "What else adds a layer?",
+   "of": [
+    "input-guardrail",
+    "untrusted-content-marking"
+   ],
+   "maybe": true
+  }
+ ]
 }

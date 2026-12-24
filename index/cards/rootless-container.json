@@ -1,0 +1,27 @@
+{
+ "id": "rootless-container",
+ "topic": "infra-security",
+ "name": "Rootless container",
+ "when": "later",
+ "say": "If they break out, they are still nobody",
+ "what": "The container engine and containers run as an ordinary user, not the machine’s all-powerful root. An escape lands with far fewer rights. Some networking, storage and performance features are limited.",
+ "tell": "Run the container engine in rootless mode (Docker rootless mode or Podman as a normal user) and also run the process inside as a non-root user. Never use privileged mode or mount the engine’s socket into a container. Test low ports and storage early.",
+ "words": "non root user namespaces docker rootless podman privileged escape unprivileged",
+ "image": "pictures/rootless-container.svg",
+ "url": "https://docs.docker.com/engine/security/rootless/",
+ "links": [
+  "privilege-escalation",
+  "hardened-image"
+ ],
+ "pick": "Pick this so a container escape does not land as root.",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How will you check it stays on?",
+   "of": [
+    "cis-benchmark",
+    "admission-control"
+   ]
+  }
+ ]
+}

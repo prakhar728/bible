@@ -1,0 +1,29 @@
+{
+ "id": "key-transparency",
+ "topic": "private-messaging",
+ "name": "Key transparency",
+ "when": "later",
+ "say": "Catch the server if it swaps someone's key",
+ "what": "A public, append-only record of which key belongs to which account. Apps check it automatically, so a server that quietly hands out a fake key leaves evidence. It detects a swap rather than stopping it, and doesn't prove who owns a phone number.",
+ "tell": "Publish account keys in a verifiable, append-only directory. Have each app check the proofs for its contacts and watch its own entry, and make sure someone outside your company can audit the log. Keep manual key comparison for high-risk users. The IETF keytrans group is still writing the standard.",
+ "words": "auditable key directory verifiable log automatic key check contact key verification merkle akd",
+ "image": "pictures/key-transparency.svg",
+ "url": "https://signal.org/blog/automatic-key-verification/",
+ "links": [
+  "safety-number",
+  "merkle-tree"
+ ],
+ "seen": "Signal, WhatsApp and iMessage use it.",
+ "pick": "Pick this when users can't be expected to compare codes.",
+ "ready": [
+  {
+   "name": "AKD",
+   "by": "Meta",
+   "url": "https://github.com/facebook/akd",
+   "code": "https://github.com/facebook/akd",
+   "licence": "Apache-2.0",
+   "note": "Rust key directory. You add the storage."
+  }
+ ],
+ "colour": "#78cc8f"
+}

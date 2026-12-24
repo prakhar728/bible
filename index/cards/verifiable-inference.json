@@ -1,0 +1,28 @@
+{
+ "id": "verifiable-inference",
+ "topic": "private-ai",
+ "name": "Verifiable inference",
+ "when": "later",
+ "say": "Prove the answer came from that model",
+ "what": "Evidence that a particular model really produced a particular output, using a zero-knowledge proof or a signed record from attested hardware. Proofs for large models are very slow and costly. Neither shows the answer is true or that the prompt stayed private.",
+ "tell": "Decide what must be proved: model, input, code. Receipts from attested hardware are cheap but trust the chip. Zero-knowledge proofs suit small models; many use the BN254 curve, now treated as insecure, so pick another and check the project's notice.",
+ "words": "prove which model ran zkml zero knowledge proof of inference no cheap model swap receipt",
+ "image": "pictures/verifiable-inference.svg",
+ "url": "https://arxiv.org/abs/2404.16109",
+ "links": [
+  "bn254",
+  "response-signing",
+  "remote-attestation"
+ ],
+ "pick": "Users must check which model really answered.",
+ "next": [
+  {
+   "ask": "What kind of evidence?",
+   "of": [
+    "response-signing",
+    "zkml"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

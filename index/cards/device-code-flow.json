@@ -1,0 +1,22 @@
+{
+ "id": "device-code-flow",
+ "topic": "identity-access",
+ "name": "Device code sign-in",
+ "when": "either",
+ "say": "Log in on the TV using my phone",
+ "what": "For TVs, consoles and command-line tools that are awkward to type on: the screen shows a short code, you enter it on your phone and approve. Attackers can abuse it by sending you their code.",
+ "tell": "Use the OAuth device authorisation grant (RFC 8628) only for devices without a good browser or keyboard. Show the code and address clearly, expire codes, limit guesses, respect the polling interval, and tell people to approve only a code from their own screen.",
+ "words": "device tv login enter this code cli sign in smart tv activate pairing code oauth",
+ "image": "pictures/device-code-flow.svg",
+ "url": "https://datatracker.ietf.org/doc/html/rfc8628",
+ "aka": [
+  "Device authorization grant",
+  "Device flow"
+ ],
+ "links": [
+  "oidc",
+  "oauth-pkce",
+  "phishing"
+ ],
+ "colour": "#a793f5"
+}

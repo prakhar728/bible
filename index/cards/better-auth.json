@@ -1,0 +1,66 @@
+{
+ "id": "better-auth",
+ "topic": "identity-access",
+ "name": "Better Auth",
+ "when": "either",
+ "say": "Login code that lives inside my own app",
+ "what": "A TypeScript library for sign-up, sessions and more, with plugins for passkeys, two-factor, SSO and others. Your users stay in your database, and running it safely is your job. Vercel bought the company in 2026; it stays MIT.",
+ "tell": "Add Better Auth to your TypeScript app with its database adapter, turn on only the plugins you use, set a strong secret and real trusted origins, keep it updated, and protect every server route. With its SCIM plugin, also block sign-in for deactivated users.",
+ "words": "nextjs authjs nextauth self hosted login plugins node framework js",
+ "image": "pictures/better-auth.svg",
+ "url": "https://better-auth.com/docs/introduction",
+ "links": [
+  "auth-library",
+  "identity-provider",
+  "session-cookie"
+ ],
+ "pick": "Pick this for a TypeScript app that keeps its own users.",
+ "ready": [
+  {
+   "name": "Better Auth",
+   "by": "Better Auth (Vercel)",
+   "url": "https://better-auth.com",
+   "code": "https://github.com/better-auth/better-auth",
+   "licence": "MIT",
+   "note": "TypeScript. Plugins for most sign-in types."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How should people sign in?",
+   "of": [
+    "social-login",
+    "passkey",
+    "magic-link",
+    "single-sign-on"
+   ]
+  },
+  {
+   "ask": "A second step?",
+   "of": [
+    "totp",
+    "passkey"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Anything else?",
+   "of": [
+    "scoped-api-key",
+    "scim",
+    "recovery-codes"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-takeover",
+    "credential-stuffing",
+    "account-enumeration"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

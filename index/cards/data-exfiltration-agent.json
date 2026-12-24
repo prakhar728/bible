@@ -1,0 +1,39 @@
+{
+ "id": "data-exfiltration-agent",
+ "topic": "ai-security",
+ "name": "Agent data leak",
+ "when": "now",
+ "say": "Could my AI send my data to a stranger?",
+ "what": "A tricked agent carries private data out through any door it has: an email, a web request, even an image link that loads by itself. Asking the model to behave does not close those doors.",
+ "tell": "List every way output can leave: tools, links, images, network calls. Block or allowlist outside addresses, do not auto-load images or links written by the model, and require approval before anything is sent to a new recipient.",
+ "words": "exfiltration steal leak send out image link private data agent",
+ "image": "pictures/data-exfiltration-agent.svg",
+ "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM02_SensitiveInformationDisclosure.md",
+ "links": [
+  "lethal-trifecta",
+  "indirect-prompt-injection"
+ ],
+ "pick": "If it holds private data and can reach the internet.",
+ "next": [
+  {
+   "ask": "How do you close the doors?",
+   "of": [
+    "egress-filtering",
+    "tool-permission",
+    "human-approval",
+    "agent-sandbox",
+    "output-guardrail"
+   ]
+  },
+  {
+   "ask": "How do you test for it?",
+   "of": [
+    "promptfoo-redteam",
+    "garak",
+    "pyrit"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

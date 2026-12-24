@@ -1,0 +1,23 @@
+{
+ "id": "salt",
+ "topic": "cryptography",
+ "name": "Salt",
+ "when": "now",
+ "say": "Same password, different scrambled result",
+ "what": "A random value mixed into each password before hashing. Two people with the same password get different results, and attackers can't use one precomputed table for everyone. It need not be secret.",
+ "tell": "Give every password its own random salt of 16 bytes, stored beside the hash. Good password hashing libraries do this for you, so don't add one by hand unless the library asks. A salt does not make a weak password strong.",
+ "words": "random value per user rainbow table identical hashes add randomness",
+ "image": "pictures/salt.svg",
+ "try": {
+  "off": "pictures/salt-off.svg",
+  "on": "pictures/salt-on.svg",
+  "see": "Two people chose the same password. On, their stored codes no longer match."
+ },
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+ "links": [
+  "password-hashing",
+  "argon2",
+  "secure-random"
+ ],
+ "colour": "#74a9f7"
+}

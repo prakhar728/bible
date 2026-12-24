@@ -1,0 +1,55 @@
+{
+ "id": "bot-abuse",
+ "topic": "web-attacks",
+ "name": "Bot abuse",
+ "when": "now",
+ "say": "Bots are buying all the tickets",
+ "what": "Scripts use your site's normal features far faster than people: grabbing stock, making fake accounts, testing cards, scraping. Nothing is “broken”, so it's easy to miss.",
+ "tell": "Decide what one person should be able to do, then limit it by account, device and source. Add challenges only where abuse happens, verify email or payment for scarce things, watch the numbers, and leave a way in for real people and good bots.",
+ "words": "automated misuse scalping fake signups scraping stolen payment testing sneaker bots scripts",
+ "image": "pictures/bot-abuse.svg",
+ "url": "https://owasp.org/projects/automated-threats-to-web-applications",
+ "pick": "Check this if you sell scarce things or allow free sign-up.",
+ "links": [
+  "credential-stuffing",
+  "ddos-protection"
+ ],
+ "ready": [
+  {
+   "name": "ALTCHA",
+   "by": "ALTCHA",
+   "url": "https://altcha.org",
+   "code": "https://github.com/altcha-org/altcha",
+   "licence": "MIT",
+   "note": "Self-hosted proof-of-work challenge."
+  },
+  {
+   "name": "Anubis",
+   "by": "Techaro",
+   "url": "https://anubis.techaro.lol",
+   "code": "https://github.com/TecharoHQ/anubis",
+   "licence": "MIT",
+   "note": "Stops scrapers. Can block good bots too."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What slows them down?",
+   "of": [
+    "rate",
+    "captcha",
+    "web-application-firewall",
+    "honeypot-field"
+   ]
+  },
+  {
+   "ask": "How will you spot it?",
+   "of": [
+    "web-analytics",
+    "security-log"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

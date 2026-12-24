@@ -1,0 +1,23 @@
+{
+ "id": "cover-traffic",
+ "topic": "private-messaging",
+ "name": "Cover traffic",
+ "when": "later",
+ "say": "Send fake messages to hide the real ones",
+ "what": "Dummy messages sent all the time, built to look exactly like real ones, so an observer can't tell when you are really talking. It costs battery and data, and weak dummies can be filtered out.",
+ "tell": "Send fixed-size packets on a schedule that doesn't change when the user acts: a real message takes the place of a dummy. Encrypt both so relays outside the path can't tell them apart. Measure battery and data cost, and keep it going when idle.",
+ "words": "dummy traffic decoy padding noise constant rate fake messages chaff",
+ "image": "pictures/cover-traffic.svg",
+ "url": "https://arxiv.org/abs/1703.00536",
+ "links": [
+  "traffic-analysis",
+  "mixnet"
+ ],
+ "try": {
+  "off": "pictures/cover-traffic-off.svg",
+  "on": "pictures/cover-traffic-on.svg",
+  "see": "Off, the bursts show when you talk. On, a steady stream hides them."
+ },
+ "pick": "Pick this when the timing itself would give you away.",
+ "colour": "#78cc8f"
+}

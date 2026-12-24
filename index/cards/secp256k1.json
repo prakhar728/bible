@@ -1,0 +1,54 @@
+{
+ "id": "secp256k1",
+ "topic": "cryptography",
+ "name": "secp256k1",
+ "when": "either",
+ "say": "The curve behind Bitcoin and Ethereum keys",
+ "what": "One particular elliptic curve. Wallet keys on Bitcoin and Ethereum live on it. Outside blockchains it is less common, and browsers' built-in crypto does not offer it.",
+ "seen": "Bitcoin and Ethereum accounts use it.",
+ "tell": "Use it when a chain requires it, with a well-reviewed library such as libsecp256k1 or noble. Never write the curve maths yourself, and check keys and signatures from outside. Where you can, keep the signing method replaceable and check current guidance.",
+ "words": "koblitz elliptic curve bitcoin ethereum wallet key sec2",
+ "image": "pictures/secp256k1.svg",
+ "url": "https://en.bitcoin.it/wiki/Secp256k1",
+ "pick": "Pick this only when a blockchain requires it.",
+ "ready": [
+  {
+   "name": "libsecp256k1",
+   "by": "Bitcoin Core developers",
+   "url": "https://github.com/bitcoin-core/secp256k1",
+   "code": "https://github.com/bitcoin-core/secp256k1",
+   "licence": "MIT",
+   "note": "C library used by Bitcoin Core."
+  },
+  {
+   "name": "noble-curves",
+   "by": "Paul Miller",
+   "url": "https://paulmillr.com/noble/",
+   "code": "https://github.com/paulmillr/noble-curves",
+   "licence": "MIT",
+   "note": "JavaScript and TypeScript. Audited."
+  }
+ ],
+ "links": [
+  "post-quantum",
+  "ecdsa",
+  "private-key"
+ ],
+ "next": [
+  {
+   "ask": "Which signature on it?",
+   "of": [
+    "ecdsa",
+    "schnorr-signature"
+   ]
+  },
+  {
+   "ask": "Which library?",
+   "of": [
+    "noble-curves",
+    "rustcrypto"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

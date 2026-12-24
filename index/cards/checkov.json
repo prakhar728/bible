@@ -1,0 +1,28 @@
+{
+ "id": "checkov",
+ "topic": "security-testing",
+ "name": "Checkov",
+ "when": "either",
+ "say": "Check my Terraform for unsafe settings",
+ "what": "An open-source scanner with many ready checks for Terraform, CloudFormation, Kubernetes and other setup files. Some default findings will not matter to you, so expect to tune it.",
+ "tell": "Run checkov -d on your infrastructure folder in CI. Skip a check only with an inline comment giving the reason, and scan the Terraform plan too when values are only known there.",
+ "words": "prisma bridgecrew iac policy scanner cloudformation helm",
+ "image": "pictures/checkov.svg",
+ "pick": "Pick this for the widest set of ready infrastructure checks.",
+ "ready": [
+  {
+   "name": "Checkov",
+   "by": "Prisma Cloud (Bridgecrew)",
+   "url": "https://www.checkov.io",
+   "code": "https://github.com/bridgecrewio/checkov",
+   "licence": "Apache-2.0",
+   "note": "Custom checks in Python or YAML."
+  }
+ ],
+ "links": [
+  "iac-scanning",
+  "trivy"
+ ],
+ "url": "https://www.checkov.io/1.Welcome/What%20is%20Checkov.html",
+ "colour": "#f5a25d"
+}

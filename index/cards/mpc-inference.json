@@ -1,0 +1,29 @@
+{
+ "id": "mpc-inference",
+ "topic": "private-ai",
+ "name": "MPC inference",
+ "when": "later",
+ "say": "Split the secret so no one server knows it",
+ "what": "Secure multi-party computation: your input is cut into random-looking shares held by separate servers, which compute without seeing it. It fails if enough of them collude, and it is very slow: a 2023 test of a 7-billion model took 5 minutes a token.",
+ "tell": "Use it when independent operators can each run a server and will not collude. State how many may cheat and whether the protocol only handles curious servers or also lying ones. Benchmark over the real network before promising anything.",
+ "words": "secure multiparty computation shares several servers no single party sees secretflow private llm",
+ "image": "pictures/mpc-inference.svg",
+ "url": "https://arxiv.org/abs/2307.12533",
+ "ready": [
+  {
+   "name": "SPU",
+   "by": "SecretFlow",
+   "url": "https://www.secretflow.org.cn/docs/spu",
+   "code": "https://github.com/secretflow/spu",
+   "licence": "Apache-2.0",
+   "note": "Research-grade. Runs PUMA for LLaMA."
+  }
+ ],
+ "links": [
+  "multi-party-computation",
+  "secret-sharing",
+  "mp-spdz"
+ ],
+ "pick": "Separate organisations can each run a server. Very slow.",
+ "colour": "#a793f5"
+}

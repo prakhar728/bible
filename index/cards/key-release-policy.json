@@ -1,0 +1,26 @@
+{
+ "id": "key-release-policy",
+ "topic": "confidential-computing",
+ "name": "Attested key release",
+ "aka": [
+  "Secure key release"
+ ],
+ "when": "later",
+ "say": "Hand over the key only to the right code",
+ "what": "A key service gives out a key only when the attestation matches rules you wrote: this code, this signer, debug off, patched hardware. A loose rule undoes everything else.",
+ "tell": "Write the rule on measurements or an approved signer, not just “runs on real hardware”. Require debug off and a current TCB, bind the released key to the requester, and protect who may edit the rule. AWS KMS uses kms:RecipientAttestation conditions.",
+ "words": "secure key release kms policy condition pcr decrypt only approved code secret provisioning",
+ "image": "pictures/key-release-policy.svg",
+ "try": {
+  "off": "pictures/key-release-policy-off.svg",
+  "on": "pictures/key-release-policy-on.svg",
+  "see": "Changed code asks for the key. Off, it gets it. On, the key stays put."
+ },
+ "url": "https://docs.aws.amazon.com/kms/latest/developerguide/conditions-nitro-enclave.html",
+ "links": [
+  "enclave-key-management",
+  "kms",
+  "measurement-enclave"
+ ],
+ "colour": "#56c7c0"
+}

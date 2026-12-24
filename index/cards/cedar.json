@@ -1,0 +1,29 @@
+{
+ "id": "cedar",
+ "topic": "identity-access",
+ "name": "Cedar",
+ "when": "either",
+ "say": "Write who can do what in readable rules",
+ "what": "A small open-source policy language from AWS, now a CNCF sandbox project. Rules say permit or forbid; nothing is allowed unless a rule permits it, and any matching forbid wins. You pass it the facts to judge.",
+ "tell": "Keep Cedar policies and a schema in version control, validate policies against the schema in CI, and ask the Cedar engine before every protected action, passing the principal, action, resource and the data about them from your server.",
+ "words": "policy language aws verified permissions authorization rules forbid rust",
+ "image": "pictures/cedar.svg",
+ "url": "https://docs.cedarpolicy.com/",
+ "links": [
+  "abac",
+  "open-policy-agent",
+  "policy-as-code"
+ ],
+ "pick": "Pick this for app permissions you want people to read and check.",
+ "ready": [
+  {
+   "name": "Cedar",
+   "by": "Cedar (CNCF sandbox)",
+   "url": "https://www.cedarpolicy.com",
+   "code": "https://github.com/cedar-policy/cedar",
+   "licence": "Apache-2.0",
+   "note": "Rust library; validator included."
+  }
+ ],
+ "colour": "#a793f5"
+}

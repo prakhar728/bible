@@ -1,0 +1,28 @@
+{
+ "id": "mls",
+ "topic": "private-messaging",
+ "name": "Messaging Layer Security",
+ "when": "either",
+ "say": "Encrypt big group chats without them crawling",
+ "what": "An internet standard (MLS, RFC 9420) for end-to-end encrypted groups, from two members to thousands. Members share a tree of keys, so joining or leaving stays cheap. Your server must keep changes in order, and can still see traffic patterns.",
+ "tell": "Use an MLS library that follows RFC 9420. Plan the two server jobs it assumes: checking whose key is whose, and delivering group changes in one agreed order. Remove lost devices, and encrypt handshake messages. Its standard suites aren't post-quantum; ML-KEM and hybrid ones are still an IETF draft, so check what your library offers.",
+ "words": "mls rfc 9420 group key agreement standard treekem large rooms ietf",
+ "image": "pictures/mls.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc9420.html",
+ "links": [
+  "group-encryption",
+  "openmls",
+  "forward-secrecy"
+ ],
+ "pick": "Pick this for larger groups, or when you want an IETF standard.",
+ "next": [
+  {
+   "ask": "Build it with?",
+   "of": [
+    "openmls",
+    "xmtp"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

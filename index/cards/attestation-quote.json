@@ -1,0 +1,22 @@
+{
+ "id": "attestation-quote",
+ "topic": "confidential-computing",
+ "name": "Attestation quote",
+ "aka": [
+  "Attestation report",
+  "Attestation document"
+ ],
+ "when": "later",
+ "say": "The signed slip the chip hands you",
+ "what": "A small signed record holding fingerprints of the loaded code, security settings and patch level, plus a few bytes you choose. Old quotes can be replayed unless your fresh challenge is inside.",
+ "tell": "Ask for a quote that embeds your nonce or a hash of the connection's public key. Parse it with a maintained library, never by hand, verify the certificate chain and revocation, then apply your rules. Intel, AMD and AWS sign with elliptic-curve ECDSA, so keep the algorithm easy to swap and check current guidance.",
+ "words": "evidence report attestation document tdreport pcr signed proof nonce",
+ "image": "pictures/attestation-quote.svg",
+ "url": "https://gramine.readthedocs.io/en/stable/attestation.html",
+ "links": [
+  "post-quantum",
+  "attestation-verifier",
+  "measurement-enclave"
+ ],
+ "colour": "#56c7c0"
+}

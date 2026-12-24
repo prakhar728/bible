@@ -1,0 +1,77 @@
+{
+ "id": "owasp-top-10",
+ "topic": "web-attacks",
+ "name": "OWASP Top 10",
+ "when": "now",
+ "say": "What do sites usually get hacked by?",
+ "what": "A widely used list of the biggest kinds of web app risk, from a non-profit. The 2025 edition puts broken access control first. It is for awareness, not a full checklist or a certificate.",
+ "tell": "Read the current OWASP Top 10 (2025) and check your app against each entry, starting with access control, configuration and third-party code. For a testable checklist use OWASP ASVS.",
+ "words": "web security risks list most common vulnerabilities standard awareness hacked",
+ "image": "pictures/owasp-top-10.svg",
+ "url": "https://top10.owasp.org/2025/",
+ "pick": "Start here if you don't know what to worry about.",
+ "links": [
+  "security-headers"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "broken-access-control",
+    "sql-injection",
+    "xss",
+    "credential-stuffing",
+    "exposed-secrets",
+    "verbose-errors"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "asvs",
+    "zap",
+    "penetration-test",
+    "static-analysis",
+    "dependency-scanning"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Any tricks with input?",
+   "of": [
+    "ssrf",
+    "path-traversal",
+    "file-upload-attack",
+    "template-injection",
+    "command-injection",
+    "insecure-deserialisation",
+    "xxe",
+    "csv-injection",
+    "prototype-pollution",
+    "redos",
+    "mass-assignment",
+    "webhook-spoofing"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Any tricks with the browser or login?",
+   "of": [
+    "cors-misconfiguration",
+    "jwt-mistakes",
+    "session-fixation",
+    "samesite-cookie",
+    "clickjacking",
+    "race-condition-attack",
+    "business-logic-flaw",
+    "cache-poisoning",
+    "http-request-smuggling",
+    "subdomain-takeover",
+    "supply-chain-attack"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

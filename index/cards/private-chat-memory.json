@@ -1,0 +1,42 @@
+{
+ "id": "private-chat-memory",
+ "topic": "private-ai",
+ "name": "Encrypted chat history",
+ "when": "either",
+ "say": "Save my chats so only I can open them",
+ "what": "Past conversations are stored encrypted with a key only the user holds, so the server keeps unreadable blobs. The model still needs plain text while answering, and a lost key can mean lost history.",
+ "tell": "Encrypt history on the user's device before upload, never store the key on your server, and offer a recovery kit. Say clearly that the model server reads each chat while answering unless it runs locally or in an attested TEE.",
+ "words": "zero access encryption conversation history end to end ai memory only i can read saved chats",
+ "image": "pictures/private-chat-memory.svg",
+ "seen": "Proton’s Lumo keeps history with zero-access encryption.",
+ "try": {
+  "off": "pictures/private-chat-memory-off.svg",
+  "on": "pictures/private-chat-memory-on.svg",
+  "see": "What someone who steals the server’s database can read."
+ },
+ "url": "https://proton.me/support/lumo-privacy",
+ "links": [
+  "client-side-encryption",
+  "conversation-memory",
+  "zero-knowledge-storage"
+ ],
+ "pick": "Users want their old chats back, unread by you.",
+ "next": [
+  {
+   "ask": "How will you handle the key?",
+   "of": [
+    "recovery-kit",
+    "key-recovery",
+    "encrypted-sync"
+   ]
+  },
+  {
+   "ask": "How is deletion done?",
+   "of": [
+    "crypto-shredding",
+    "right-to-be-forgotten"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

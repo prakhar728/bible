@@ -1,0 +1,29 @@
+{
+ "id": "rsa",
+ "topic": "cryptography",
+ "name": "RSA",
+ "when": "either",
+ "say": "The old classic my partner's system wants",
+ "what": "The long-established public-key method for signing and locking small secrets. Its keys are large and wrong padding makes it unsafe. It is on the way out: NIST plans to retire it because of quantum computers.",
+ "tell": "Keep it only to work with existing systems: at least 2048-bit keys, OAEP to encrypt, PSS to sign, never raw RSA. For new work look to ML-KEM (encryption) and ML-DSA (signatures). NIST deprecates RSA after 2030 and disallows it after 2035.",
+ "words": "rivest shamir adleman 2048 4096 pkcs oaep pss legacy public key",
+ "image": "pictures/rsa.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc8017",
+ "pick": "Pick this mainly to work with older systems.",
+ "links": [
+  "ml-kem",
+  "ml-dsa",
+  "post-quantum"
+ ],
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "web-crypto",
+    "openssl",
+    "tink"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

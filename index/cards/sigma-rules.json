@@ -1,0 +1,19 @@
+{
+ "id": "sigma-rules",
+ "topic": "threat-response",
+ "name": "Sigma rule",
+ "when": "later",
+ "say": "Write an alert rule once, use it anywhere",
+ "what": "A shared text format for describing suspicious log events, which converter tools turn into your log system’s query language. Field names differ, so a converted rule still needs testing.",
+ "tell": "Write the rule in YAML with title, logsource, detection, condition, level and known false positives. Convert it with sigma-cli for your backend, test against a real sample event, and keep rules in git. Public rules from SigmaHQ use the Detection Rule License: keep the author credit.",
+ "words": "detection rule query portable detection as code log signature",
+ "image": "pictures/sigma-rules.svg",
+ "url": "https://sigmahq.io/docs/basics/rules.html",
+ "links": [
+  "yara",
+  "siem",
+  "mitre-attack"
+ ],
+ "pick": "Pick this to match patterns in logs.",
+ "colour": "#f98b74"
+}

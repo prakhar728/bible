@@ -1,0 +1,29 @@
+{
+ "id": "mitre-attack",
+ "topic": "threat-response",
+ "name": "MITRE ATT&CK",
+ "when": "later",
+ "say": "A big list of how hackers operate",
+ "what": "A free catalogue of attacker goals (tactics) and the ways they reach them (techniques), from real cases. Good for finding gaps in what you detect. Covering every square isn’t the point.",
+ "tell": "List the techniques that matter for your systems, mark which ones your logs and rules would notice, and close the worst gaps first. Tag each alert rule with its technique ID.",
+ "words": "attack matrix tactics techniques ttp framework adversary behaviour coverage",
+ "image": "pictures/mitre-attack.svg",
+ "url": "https://attack.mitre.org/",
+ "ready": [
+  {
+   "name": "ATT&CK Navigator",
+   "by": "MITRE",
+   "url": "https://mitre-attack.github.io/attack-navigator",
+   "code": "https://github.com/mitre-attack/attack-navigator",
+   "licence": "Apache-2.0",
+   "note": "Colour in what you cover."
+  }
+ ],
+ "links": [
+  "kill-chain",
+  "sigma-rules",
+  "threat-model"
+ ],
+ "pick": "Pick this for a detailed catalogue to check your coverage against.",
+ "colour": "#f98b74"
+}

@@ -1,0 +1,60 @@
+{
+ "id": "server-hardening",
+ "topic": "infra-security",
+ "name": "Server hardening",
+ "when": "now",
+ "say": "Make my server harder to break into",
+ "what": "Closing what you do not need and tightening what is left: secrets, network, running programs and backups. No single step is enough, so it works in layers.",
+ "tell": "Harden this system in layers. List what you are protecting first, then: move secrets out of code, close every port not in use, run programs with the fewest rights, keep software patched, and keep a backup an attacker cannot delete. Check the result against a hardening benchmark and write down what you skipped.",
+ "words": "lock down vps cloud secure setup protect infrastructure devops defence",
+ "image": "pictures/server-hardening.svg",
+ "url": "https://csrc.nist.gov/pubs/sp/800/123/final",
+ "links": [
+  "blast-radius",
+  "least-privilege",
+  "cloud-posture"
+ ],
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "Where will your secrets live?",
+   "of": [
+    "secrets-manager",
+    "sops",
+    "vault-openbao",
+    "infisical"
+   ]
+  },
+  {
+   "ask": "How will you fence the network?",
+   "of": [
+    "firewall",
+    "security-group",
+    "private-subnet",
+    "network-segmentation",
+    "egress-filtering"
+   ]
+  },
+  {
+   "ask": "How will you harden the machine?",
+   "of": [
+    "ssh",
+    "patch-management",
+    "cis-benchmark",
+    "mandatory-access-control",
+    "hardened-image",
+    "rootless-container",
+    "read-only-filesystem",
+    "seccomp"
+   ]
+  },
+  {
+   "ask": "How will data survive an attack?",
+   "of": [
+    "immutable-backup",
+    "3-2-1-backup-rule",
+    "restore-test"
+   ]
+  }
+ ]
+}

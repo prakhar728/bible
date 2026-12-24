@@ -1,0 +1,45 @@
+{
+ "id": "webhook-spoofing",
+ "topic": "web-attacks",
+ "name": "Webhook spoofing",
+ "when": "now",
+ "say": "Someone faked a “payment received” call",
+ "what": "Your webhook address is just a public URL. Anyone who learns it can send a made-up event, or replay a real one, and an app that believes it will ship goods nobody paid for.",
+ "tell": "Verify the sender's signature on the raw body before reading anything, reject old timestamps, and remember event IDs so a repeat does nothing. For money, confirm the status with the provider's API.",
+ "words": "fake event forged replay payment notification unverified endpoint",
+ "image": "pictures/webhook-spoofing.svg",
+ "url": "https://docs.stripe.com/webhooks",
+ "pick": "Check this if another service tells your app what happened.",
+ "links": [
+  "webhook",
+  "race-condition-attack"
+ ],
+ "ready": [
+  {
+   "name": "Standard Webhooks",
+   "by": "Standard Webhooks",
+   "url": "https://www.standardwebhooks.com",
+   "code": "https://github.com/standard-webhooks/standard-webhooks",
+   "licence": "Apache-2.0",
+   "note": "Signing spec and verify libraries."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "webhook-signature",
+    "unique-constraint"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "security-regression-test",
+    "secure-code-review"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

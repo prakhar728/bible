@@ -1,0 +1,34 @@
+{
+ "id": "gitleaks",
+ "topic": "security-testing",
+ "name": "Gitleaks",
+ "when": "either",
+ "say": "Sniff my git history for passwords",
+ "what": "A tool that searches files and git history for things shaped like keys and passwords. It now gets only security fixes: its author has moved on to a successor called Betterleaks.",
+ "tell": "Run gitleaks git on the full history, and as a pre-commit hook and CI check. Treat any found key as stolen: revoke it, then make a new one. Before trying Betterleaks, check its advisories: some of its npm pre-releases carried GitHub malware warnings in December 2026, which its author disputes.",
+ "words": "secret scanner betterleaks pre-commit leaked key git log",
+ "image": "pictures/gitleaks.svg",
+ "pick": "Pick this for a settled scanner that no longer grows.",
+ "ready": [
+  {
+   "name": "Gitleaks",
+   "by": "Zach Rice",
+   "url": "https://github.com/gitleaks/gitleaks",
+   "code": "https://github.com/gitleaks/gitleaks",
+   "licence": "MIT",
+   "note": "Stable. Security fixes only now."
+  }
+ ],
+ "links": [
+  "secret-scanning",
+  "secrets-manager",
+  "key-rotation"
+ ],
+ "try": {
+  "off": "pictures/gitleaks-off.svg",
+  "on": "pictures/gitleaks-on.svg",
+  "see": "A commit carrying a key heads out. On, the check stops it before it leaves."
+ },
+ "url": "https://github.com/gitleaks/gitleaks",
+ "colour": "#f5a25d"
+}

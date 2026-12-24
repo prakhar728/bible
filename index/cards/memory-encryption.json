@@ -1,0 +1,23 @@
+{
+ "id": "memory-encryption",
+ "topic": "confidential-computing",
+ "name": "Memory encryption",
+ "when": "later",
+ "say": "Scramble what's sitting in RAM",
+ "what": "The processor encrypts data as it leaves for memory and decrypts it on the way back, so a dump of RAM looks like noise. Encryption alone does not stop someone replaying or swapping old data.",
+ "tell": "Treat memory encryption as one layer, not the whole protection. Ask what else the hardware gives: access control against the hypervisor, integrity checks, protection against replay, and attestation. Intel and AMD do not promise safety against a device wired onto the memory bus.",
+ "words": "ram encryption data in use dram scramble cold boot sme tme",
+ "image": "pictures/memory-encryption.svg",
+ "try": {
+  "off": "pictures/memory-encryption-off.svg",
+  "on": "pictures/memory-encryption-on.svg",
+  "see": "The same memory, copied out. Off, you can read the card number. On, it is noise."
+ },
+ "url": "https://docs.kernel.org/arch/x86/amd-memory-encryption.html",
+ "links": [
+  "tee",
+  "physical-attack-tee",
+  "confidential-vm"
+ ],
+ "colour": "#56c7c0"
+}

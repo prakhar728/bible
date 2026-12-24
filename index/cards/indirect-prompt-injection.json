@@ -1,0 +1,71 @@
+{
+ "id": "indirect-prompt-injection",
+ "topic": "ai-security",
+ "name": "Indirect prompt injection",
+ "when": "now",
+ "say": "A web page told my AI what to do",
+ "what": "Orders hidden in something the AI reads, such as an email or web page, that it then follows. You never typed them and may not even see them. No filter or prompt stops it completely.",
+ "tell": "Treat every page, file, email and tool result as untrusted data. Assume some hidden instruction will get through: limit what the AI can reach and do, keep private data away from requests that read outside content, and ask a person before risky actions.",
+ "words": "hidden instructions email webpage document trick hijack xpia attack agent reads",
+ "image": "pictures/indirect-prompt-injection.svg",
+ "try": {
+  "off": "pictures/indirect-prompt-injection-off.svg",
+  "on": "pictures/indirect-prompt-injection-on.svg",
+  "see": "The same page. On, a hidden line in it takes over the assistant."
+ },
+ "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM01_PromptInjection.md",
+ "links": [
+  "prompt-injection",
+  "lethal-trifecta",
+  "untrusted-content-marking"
+ ],
+ "pick": "If your AI reads web pages, email or uploaded files.",
+ "ready": [
+  {
+   "name": "promptfoo",
+   "by": "Promptfoo (OpenAI)",
+   "url": "https://www.promptfoo.dev/docs/red-team/",
+   "code": "https://github.com/promptfoo/promptfoo",
+   "licence": "MIT",
+   "note": "Some attacks use its remote servers."
+  },
+  {
+   "name": "garak",
+   "by": "NVIDIA",
+   "url": "https://docs.garak.ai/garak",
+   "code": "https://github.com/NVIDIA/garak",
+   "licence": "Apache-2.0",
+   "note": "Probes a model or app for weak spots."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you limit the damage?",
+   "of": [
+    "tool-permission",
+    "human-approval",
+    "dual-llm",
+    "untrusted-content-marking",
+    "input-guardrail"
+   ]
+  },
+  {
+   "ask": "What could it lead to?",
+   "of": [
+    "data-exfiltration-agent",
+    "memory-poisoning"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you test for it?",
+   "of": [
+    "promptfoo-redteam",
+    "garak",
+    "pyrit"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "ssh-certificates",
+ "topic": "infra-security",
+ "name": "SSH certificate",
+ "when": "later",
+ "say": "Server logins that expire by themselves",
+ "what": "Instead of copying each person’s public key onto every server, servers trust one signing authority that issues logins with an expiry time and a list of allowed names. Guard the signing key above all.",
+ "tell": "Set up an SSH certificate authority and have servers trust its public key. Issue short-lived user certificates (start with about 16 hours or less; 16 is step-ca’s default) after single sign-on, sign host certificates too, remove old authorized_keys entries and keep the CA key in a vault or HSM. Keep the key type easy to change. Recent OpenSSH offers the hybrid post-quantum mldsa44-ed25519: check your CA tool and every client support it first.",
+ "words": "short lived keys authorized_keys offboarding expiring login signed access",
+ "image": "pictures/ssh-certificates.svg",
+ "url": "https://openbao.org/docs/secrets/ssh/signed-ssh-certificates/",
+ "ready": [
+  {
+   "name": "step-ca",
+   "by": "Smallstep",
+   "url": "https://smallstep.com/docs/step-ca/",
+   "code": "https://github.com/smallstep/certificates",
+   "licence": "Apache-2.0",
+   "note": "Issues SSH and TLS certificates."
+  }
+ ],
+ "links": [
+  "ssh",
+  "certificate-authority",
+  "post-quantum"
+ ],
+ "colour": "#74a9f7"
+}

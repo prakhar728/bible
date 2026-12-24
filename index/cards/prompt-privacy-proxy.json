@@ -1,0 +1,27 @@
+{
+ "id": "prompt-privacy-proxy",
+ "topic": "private-ai",
+ "name": "Privacy proxy",
+ "when": "either",
+ "say": "One checkpoint that cleans every AI request",
+ "what": "A service between your apps and the AI providers that can mask private details, block some requests, hide provider keys and control logging. It sees everything, so it becomes the thing to protect, and its detectors can miss things.",
+ "tell": "Send all model traffic through one proxy. Mask or block sensitive data there, keep provider keys only there, turn prompt logging off unless needed, fail closed if the detector is down, and stop apps calling providers directly.",
+ "words": "ai gateway dlp mask before openai company wide filter llm proxy",
+ "image": "pictures/prompt-privacy-proxy.svg",
+ "url": "https://developers.cloudflare.com/ai-gateway/features/dlp/",
+ "links": [
+  "presidio",
+  "proxy-server"
+ ],
+ "pick": "Many apps or teams, one place to enforce the rules.",
+ "next": [
+  {
+   "ask": "What should it do to private data?",
+   "of": [
+    "pii-redaction",
+    "reversible-tokenisation-ai"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

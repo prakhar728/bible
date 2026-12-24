@@ -1,0 +1,32 @@
+{
+ "id": "open-policy-agent",
+ "topic": "identity-access",
+ "name": "Open Policy Agent",
+ "when": "either",
+ "say": "One rule engine for apps and servers alike",
+ "what": "A general engine, OPA, that judges JSON you send it against rules written in a language called Rego. Used for APIs, Kubernetes and pipelines. Rego takes some getting used to, and your code must enforce the answer.",
+ "tell": "Write rules in Rego with a default of deny, test them with opa test in CI, run OPA next to the service that asks, and send it the user, action and resource as JSON. Treat no answer or an undefined answer as a refusal.",
+ "words": "opa rego policy engine k8s admission control authorization gatekeeper decisions cncf",
+ "image": "pictures/open-policy-agent.svg",
+ "url": "https://www.openpolicyagent.org/docs",
+ "aka": [
+  "OPA"
+ ],
+ "links": [
+  "policy-as-code",
+  "cedar",
+  "casbin"
+ ],
+ "pick": "Pick this when infrastructure needs rules too, not just the app.",
+ "ready": [
+  {
+   "name": "Open Policy Agent",
+   "by": "OPA (CNCF)",
+   "url": "https://www.openpolicyagent.org",
+   "code": "https://github.com/open-policy-agent/opa",
+   "licence": "Apache-2.0",
+   "note": "Go. Run as a server or a library."
+  }
+ ],
+ "colour": "#a793f5"
+}

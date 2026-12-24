@@ -1,0 +1,18 @@
+{
+ "id": "fhe-bootstrapping",
+ "topic": "privacy-tech",
+ "name": "FHE bootstrapping",
+ "when": "later",
+ "say": "Why does it slow down after more sums?",
+ "what": "Each operation on FHE data adds noise, and too much noise ruins the result. Bootstrapping cleans the noise so work can go on, and it is often the slowest step.",
+ "tell": "Count how many multiplications your calculation chains. Choose parameters with enough noise room, or bootstrap. Start from the library's recommended secure parameters and never shrink them by hand to gain speed. Test that results still decrypt correctly.",
+ "words": "noise budget ciphertext refresh multiplication depth slow programmable why wrong result",
+ "image": "pictures/fhe-bootstrapping.svg",
+ "links": [
+  "homomorphic-encryption",
+  "tfhe-rs",
+  "openfhe"
+ ],
+ "url": "https://docs.zama.org/tfhe-rs/get-started/security-and-cryptography",
+ "colour": "#ee8db6"
+}

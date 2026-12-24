@@ -1,0 +1,39 @@
+{
+ "id": "keccak-256",
+ "topic": "cryptography",
+ "name": "Keccak-256",
+ "when": "either",
+ "say": "The hash that Ethereum uses",
+ "what": "The original Keccak design that Ethereum adopted before the SHA-3 standard was final. It gives different results from SHA3-256, a very common source of addresses and signatures not matching.",
+ "seen": "Ethereum addresses are the last 20 bytes of one.",
+ "tell": "For anything Ethereum (addresses, function selectors, signed data) use a function named keccak256, not sha3_256. Test it on one known value from the chain before going further.",
+ "words": "ethereum hash sha3 mismatch solidity address selector sponge",
+ "image": "pictures/keccak-256.svg",
+ "url": "https://docs.soliditylang.org/en/latest/units-and-global-variables.html",
+ "pick": "Only when you must match Ethereum or a chain like it.",
+ "ready": [
+  {
+   "name": "noble-hashes",
+   "by": "Paul Miller",
+   "url": "https://paulmillr.com/noble/",
+   "code": "https://github.com/paulmillr/noble-hashes",
+   "licence": "MIT",
+   "note": "JavaScript and TypeScript hashes."
+  }
+ ],
+ "links": [
+  "sha-256",
+  "secp256k1",
+  "hash-function"
+ ],
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "noble-curves",
+    "rustcrypto"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

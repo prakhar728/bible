@@ -1,0 +1,39 @@
+{
+ "id": "intel-sgx",
+ "topic": "confidential-computing",
+ "name": "Intel SGX",
+ "when": "either",
+ "say": "Intel's locked box for one program",
+ "what": "Software Guard Extensions: Intel chips let a program open enclaves that the operating system cannot read. It lives on in Xeon server chips; Intel dropped it from newer desktop and laptop chips.",
+ "tell": "Use a Xeon server or cloud size that lists SGX (Azure rents some). People with access to the server’s memory wires are not kept out. Verify enclaves with DCAP attestation (the older EPID service is end of life), keep TCB checks on, and keep secret-dependent branches and memory access out of the code.",
+ "words": "sgx software guard extensions xeon intel lockbox processor",
+ "image": "pictures/intel-sgx.svg",
+ "url": "https://docs.kernel.org/arch/x86/sgx.html",
+ "links": [
+  "secure-enclave-app",
+  "side-channel-attack",
+  "physical-attack-tee"
+ ],
+ "pick": "One small program in an enclave, on Xeon servers.",
+ "next": [
+  {
+   "ask": "How will you build it?",
+   "of": [
+    "gramine",
+    "open-enclave",
+    "occlum",
+    "enarx-wasm-enclave"
+   ]
+  },
+  {
+   "ask": "What needs care?",
+   "of": [
+    "side-channel-attack",
+    "physical-attack-tee",
+    "microcode-update-tcb",
+    "rollback-attack-enclave"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "human-approval",
+ "topic": "ai-security",
+ "name": "Human approval step",
+ "when": "now",
+ "say": "Ask me before it sends or deletes anything",
+ "what": "The agent pauses before a risky tool call and waits for a person to say yes or no. Show too many prompts and people click yes without reading, so save them for actions that matter.",
+ "tell": "Require approval for actions that send, pay, delete or publish. Show the exact tool and values, tie the approval to that one call, and ask again if anything changes. Enforce it in the code that runs the tool, not in the prompt.",
+ "words": "confirm are you sure approve tool call pause before acting",
+ "image": "pictures/human-approval.svg",
+ "try": {
+  "off": "pictures/human-approval-off.svg",
+  "on": "pictures/human-approval-on.svg",
+  "see": "A payment on its way. On, it waits at the gate until a person taps yes."
+ },
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+ "links": [
+  "review",
+  "agent-audit-trail",
+  "tool-permission"
+ ],
+ "pick": "For actions you can’t undo.",
+ "ready": [
+  {
+   "name": "LangGraph",
+   "by": "LangChain",
+   "url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+   "code": "https://github.com/langchain-ai/langgraph",
+   "licence": "MIT",
+   "note": "Pauses a run until a person answers."
+  },
+  {
+   "name": "OpenAI Agents SDK",
+   "by": "OpenAI",
+   "url": "https://openai.github.io/openai-agents-python/human_in_the_loop/",
+   "code": "https://github.com/openai/openai-agents-python",
+   "licence": "MIT",
+   "note": "Mark tools that need a yes."
+  }
+ ],
+ "colour": "#ee8db6"
+}

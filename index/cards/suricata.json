@@ -1,0 +1,37 @@
+{
+ "id": "suricata",
+ "topic": "threat-response",
+ "name": "Suricata",
+ "when": "either",
+ "say": "Check network traffic for attacks",
+ "what": "An open-source engine that reads network packets and matches them against rules. It can warn or block. Encrypted traffic hides the contents, so it mostly sees who talks to whom.",
+ "tell": "Put Suricata where it can see the traffic, run it as detection first, update rules with suricata-update, ship its eve.json alerts to your log tool, and check that it isn’t dropping packets.",
+ "words": "network ids ips traffic inspection rules nsm sniffer",
+ "image": "pictures/suricata.svg",
+ "url": "https://docs.suricata.io/en/latest/what-is-suricata.html",
+ "ready": [
+  {
+   "name": "Suricata",
+   "by": "OISF",
+   "url": "https://suricata.io",
+   "code": "https://github.com/OISF/suricata",
+   "licence": "GPL-2.0",
+   "note": "GPL. Watches network traffic."
+  }
+ ],
+ "links": [
+  "intrusion-detection",
+  "sigma-rules"
+ ],
+ "pick": "Pick this to watch the network itself, not single machines.",
+ "next": [
+  {
+   "ask": "Where should its alerts go?",
+   "of": [
+    "wazuh",
+    "siem"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

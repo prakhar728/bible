@@ -1,0 +1,35 @@
+{
+ "id": "private-subnet",
+ "topic": "infra-security",
+ "name": "Private subnet",
+ "when": "now",
+ "say": "Hide my database from the internet",
+ "what": "A slice of your cloud network with no direct route to the internet, for databases and other back-room machines. Your own app can reach them; outsiders cannot connect straight in. They need a NAT to fetch updates.",
+ "tell": "Put databases, caches and internal services in private subnets with no public IP address. Expose only the load balancer or web front. Route outbound traffic through a NAT where it is needed, and set up a separate, logged way for administrators to get in.",
+ "words": "vpc no public ip internal back end database hidden cloud network aws",
+ "image": "pictures/private-subnet.svg",
+ "url": "https://docs.aws.amazon.com/vpc/latest/userguide/configure-subnets.html",
+ "links": [
+  "nat",
+  "security-group",
+  "network-segmentation"
+ ],
+ "pick": "Pick this for anything the public never needs to reach.",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How will you get in to fix things?",
+   "of": [
+    "bastion-host",
+    "mesh-vpn"
+   ]
+  },
+  {
+   "ask": "How will you check nothing is exposed?",
+   "of": [
+    "prowler",
+    "cloud-posture"
+   ]
+  }
+ ]
+}

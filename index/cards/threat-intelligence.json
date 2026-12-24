@@ -1,0 +1,52 @@
+{
+ "id": "threat-intelligence",
+ "topic": "threat-response",
+ "name": "Threat intelligence",
+ "when": "later",
+ "say": "Know what attackers are up to now",
+ "what": "Information about attackers, their methods and their known addresses or files, checked and explained so you can act. A raw list of bad IPs goes stale fast and isn’t intelligence by itself.",
+ "tell": "List what you most need to protect, subscribe only to sources about threats to it, load indicators into your alerts with an expiry date, and drop feeds that never lead to action.",
+ "words": "cti threat feeds indicators of compromise ioc bad ip list sharing misp",
+ "image": "pictures/threat-intelligence.svg",
+ "url": "https://csrc.nist.gov/glossary/term/threat_intelligence",
+ "ready": [
+  {
+   "name": "MISP",
+   "by": "MISP project",
+   "url": "https://www.misp-project.org/",
+   "code": "https://github.com/MISP/MISP",
+   "licence": "AGPL-3.0",
+   "note": "AGPL. Store and share indicators."
+  },
+  {
+   "name": "OpenCTI",
+   "by": "Filigran",
+   "url": "https://filigran.io/docs/opencti/",
+   "code": "https://github.com/OpenCTI-Platform/opencti",
+   "licence": "Apache-2.0",
+   "note": "Some features are paid Enterprise Edition."
+  }
+ ],
+ "links": [
+  "cve",
+  "zero-day"
+ ],
+ "next": [
+  {
+   "ask": "How do you hunt with it?",
+   "of": [
+    "sigma-rules",
+    "yara"
+   ]
+  },
+  {
+   "ask": "How do you map attacks?",
+   "of": [
+    "mitre-attack",
+    "kill-chain"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

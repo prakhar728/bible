@@ -1,0 +1,65 @@
+{
+ "id": "crypto-primitive",
+ "topic": "cryptography",
+ "name": "Cryptographic primitive",
+ "when": "now",
+ "say": "I need to lock or check my data. Which one?",
+ "what": "A primitive is one basic tool: locking data, signing it, fingerprinting it or storing passwords. Picking the wrong one is a common mistake: hiding something does not prove who sent it.",
+ "tell": "First write down the job: keep it secret, prove who sent it, detect changes, or check a password. Then use the highest-level call a maintained library offers for that job, with its default settings. For data sent between browser and server, use HTTPS and add nothing of your own.",
+ "words": "which algorithm should i use encryption basics building blocks toolbox secure my data",
+ "image": "pictures/crypto-primitive.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html",
+ "links": [
+  "hash-function",
+  "roll-your-own-crypto",
+  "https-certificate"
+ ],
+ "next": [
+  {
+   "ask": "What do you need to do?",
+   "of": [
+    "symmetric-encryption",
+    "password-hashing",
+    "hmac",
+    "sha-256",
+    "digital-signature",
+    "public-key-encryption"
+   ]
+  },
+  {
+   "ask": "Which library?",
+   "of": [
+    "libsodium",
+    "web-crypto",
+    "tink",
+    "rustcrypto",
+    "noble-curves",
+    "openssl"
+   ]
+  },
+  {
+   "ask": "How do two sides agree a key?",
+   "of": [
+    "diffie-hellman",
+    "x25519",
+    "key-derivation",
+    "hybrid-encryption",
+    "hpke",
+    "secure-random"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Ready for quantum computers?",
+   "of": [
+    "post-quantum",
+    "ml-kem",
+    "ml-dsa",
+    "harvest-now-decrypt-later",
+    "crypto-agility"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

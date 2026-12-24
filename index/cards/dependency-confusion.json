@@ -1,0 +1,36 @@
+{
+ "id": "dependency-confusion",
+ "topic": "web-attacks",
+ "name": "Dependency confusion",
+ "when": "later",
+ "say": "The install grabbed a stranger's package",
+ "what": "Your company uses a private package name. Someone publishes the same name on the public registry, often with a higher version, and a loosely set-up installer picks theirs and runs its code.",
+ "tell": "Publish private packages under a scope or namespace you own and tie that scope to your registry. Use one registry that fronts the public one (pip: don't mix in --extra-index-url). Commit the lockfile and install from it.",
+ "words": "supply chain public private package same name npm pip registry higher version",
+ "image": "pictures/dependency-confusion.svg",
+ "url": "https://pip.pypa.io/en/stable/cli/pip_install/",
+ "pick": "Check this if you install private packages by name.",
+ "links": [
+  "package-manager",
+  "typosquatting"
+ ],
+ "next": [
+  {
+   "ask": "What else helps?",
+   "of": [
+    "lockfile-integrity",
+    "dependency-pinning"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "dependency-scanning",
+    "osv-scanner"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

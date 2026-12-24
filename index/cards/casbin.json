@@ -1,0 +1,29 @@
+{
+ "id": "casbin",
+ "topic": "identity-access",
+ "name": "Casbin",
+ "when": "either",
+ "say": "A small permissions library inside my code",
+ "what": "An open-source library that checks access inside your own program. A model file sets the style, such as roles or attributes, and a policy lists the rules. It is in the Apache Incubator, not yet a full Apache project. Features differ by language.",
+ "tell": "Pick a Casbin model (RBAC, ABAC or ReBAC), keep the model file in version control, store policy in your database through an adapter, and call enforce on the server. With several copies of your app, make sure they all reload policy changes.",
+ "words": "authorization library acl rbac node go java python php enforcer apache",
+ "image": "pictures/casbin.svg",
+ "url": "https://casbin.apache.org/docs/overview/",
+ "links": [
+  "policy-as-code",
+  "roles-and-permissions",
+  "open-policy-agent"
+ ],
+ "pick": "Pick this for a library with no extra service to run.",
+ "ready": [
+  {
+   "name": "Apache Casbin",
+   "by": "Apache Casbin (incubating)",
+   "url": "https://casbin.apache.org",
+   "code": "https://github.com/apache/casbin",
+   "licence": "Apache-2.0",
+   "note": "Go; ports for Java, Node, Python, more."
+  }
+ ],
+ "colour": "#a793f5"
+}

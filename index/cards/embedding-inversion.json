@@ -1,0 +1,28 @@
+{
+ "id": "embedding-inversion",
+ "topic": "private-ai",
+ "name": "Embedding inversion",
+ "when": "later",
+ "say": "Can they turn the numbers back into text?",
+ "what": "Rebuilding text from its embedding. One study recovered 92% of 32-token inputs exactly, so a leaked vector database can leak the documents. Embeddings are not anonymised data.",
+ "tell": "Protect stored vectors like the original text: access control, encryption at rest, per-tenant separation, no vectors in logs or public APIs. Delete them when the source is deleted. Don't describe embedding as anonymising.",
+ "words": "leak reconstruct text vec2text stolen data breach privacy",
+ "image": "pictures/embedding-inversion.svg",
+ "url": "https://arxiv.org/abs/2310.06816",
+ "links": [
+  "embeddings",
+  "private-rag",
+  "encrypted-vector-search"
+ ],
+ "next": [
+  {
+   "ask": "How do you guard the vectors?",
+   "of": [
+    "encrypted-vector-search",
+    "permission-aware-rag",
+    "self-hosted-model"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

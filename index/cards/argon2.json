@@ -1,0 +1,52 @@
+{
+ "id": "argon2",
+ "topic": "cryptography",
+ "name": "Argon2id",
+ "when": "either",
+ "say": "Make password guessing very expensive",
+ "what": "A deliberately slow method that also needs lots of memory, so attackers' graphics cards can't try guesses in bulk. Set it too low and it protects little; too high and your own server struggles.",
+ "tell": "For stored passwords use Argon2id with at least 19 MiB of memory, 2 iterations and parallelism 1, raised as far as your server comfortably allows. Use a maintained library and keep the settings inside each stored hash.",
+ "words": "argon memory hard slow hashing brute force gpu cracking passwords",
+ "image": "pictures/argon2.svg",
+ "try": {
+  "off": "pictures/argon2-off.svg",
+  "on": "pictures/argon2-on.svg",
+  "see": "An attacker's chip tries guesses. On, each guess hogs memory, so far fewer fit."
+ },
+ "url": "https://www.rfc-editor.org/rfc/rfc9106",
+ "pick": "Safe default for passwords and passphrase keys.",
+ "ready": [
+  {
+   "name": "node-argon2",
+   "by": "ranisalt",
+   "url": "https://github.com/ranisalt/node-argon2",
+   "code": "https://github.com/ranisalt/node-argon2",
+   "licence": "MIT",
+   "note": "Node.js. Argon2id by default."
+  },
+  {
+   "name": "libsodium",
+   "by": "Frank Denis and others",
+   "url": "https://doc.libsodium.org",
+   "code": "https://github.com/jedisct1/libsodium",
+   "licence": "ISC",
+   "note": "C, with bindings for many languages."
+  }
+ ],
+ "links": [
+  "password-hashing",
+  "salt",
+  "key-derivation"
+ ],
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "libsodium",
+    "rustcrypto",
+    "openssl"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

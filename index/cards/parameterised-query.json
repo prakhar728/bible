@@ -1,0 +1,23 @@
+{
+ "id": "parameterised-query",
+ "topic": "web-attacks",
+ "name": "Parameterised query",
+ "when": "now",
+ "say": "Keep typed words out of my database command",
+ "what": "The command goes to the database with blank slots, and what people typed goes separately to fill them. The database never reads it as part of the command. Table and column names can't be slots.",
+ "tell": "Use placeholders for every value in every query, including raw queries inside an ORM; never join or format user input into SQL. For table names, column names and sort direction, map the input to a fixed list in your code.",
+ "words": "prepared statement bind variables placeholder question mark sql safe parameterized",
+ "image": "pictures/parameterised-query.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Query_Parameterization_Cheat_Sheet.html",
+ "pick": "The default for every query that uses someone's input.",
+ "links": [
+  "sql-injection",
+  "orm",
+  "input-allowlist"
+ ],
+ "aka": [
+  "Prepared statement",
+  "Parameterized query"
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "bandit",
+ "topic": "security-testing",
+ "name": "Bandit",
+ "when": "either",
+ "say": "Check my Python for silly security mistakes",
+ "what": "A small scanner for Python that reads each file and flags risky habits, such as running text as code or weak random numbers. It looks only at Python and cannot follow data through your whole app.",
+ "tell": "Run bandit -r over your source in CI. Record accepted findings in a baseline or with a comment that says why, instead of switching whole checks off.",
+ "words": "python security pycqa scan eval pickle hardcoded password",
+ "image": "pictures/bandit.svg",
+ "pick": "Pick this for a quick Python-only check.",
+ "ready": [
+  {
+   "name": "Bandit",
+   "by": "PyCQA",
+   "url": "https://bandit.readthedocs.io",
+   "code": "https://github.com/PyCQA/bandit",
+   "licence": "Apache-2.0",
+   "note": "Python only."
+  }
+ ],
+ "links": [
+  "semgrep",
+  "static-analysis"
+ ],
+ "url": "https://bandit.readthedocs.io/en/latest/",
+ "colour": "#f5a25d"
+}

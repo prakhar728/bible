@@ -1,0 +1,56 @@
+{
+ "id": "keycloak",
+ "topic": "identity-access",
+ "name": "Keycloak",
+ "when": "either",
+ "say": "A free login server we can run ourselves",
+ "what": "A long-established open-source identity server with single sign-on, OpenID Connect, SAML and connections to company directories. Very capable and very configurable, which also means a lot to learn and keep updated.",
+ "tell": "Run Keycloak in production mode behind HTTPS with a real database. Make one realm per separate user population, keep the master realm for administration only, keep its configuration in version control, and update soon after security releases.",
+ "words": "open source sso server java realm red hat self hosted login okta alternative cncf",
+ "image": "pictures/keycloak.svg",
+ "url": "https://www.keycloak.org/",
+ "links": [
+  "identity-provider",
+  "authentik",
+  "zitadel"
+ ],
+ "pick": "Pick this for the most proven, do-everything self-hosted choice.",
+ "ready": [
+  {
+   "name": "Keycloak",
+   "by": "Keycloak project (CNCF)",
+   "url": "https://www.keycloak.org/",
+   "code": "https://github.com/keycloak/keycloak",
+   "licence": "Apache-2.0",
+   "note": "Java. OIDC, SAML, admin console."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do apps talk to it?",
+   "of": [
+    "oidc",
+    "saml"
+   ]
+  },
+  {
+   "ask": "What will you switch on?",
+   "of": [
+    "phishing-resistant-mfa",
+    "scim",
+    "step-up-auth"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-takeover",
+    "phishing",
+    "oauth-misconfig"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

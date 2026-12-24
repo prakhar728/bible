@@ -1,0 +1,28 @@
+{
+ "id": "env-file-leak",
+ "topic": "infra-security",
+ "name": "Leaked .env file",
+ "when": "now",
+ "say": "Oh no, my passwords are on GitHub",
+ "what": "A .env file holds keys and passwords for your app. If it is committed, or served by the web server, anyone can copy them. Deleting the file later does not help: old history and copies still have it.",
+ "tell": "Add .env files to .gitignore before the first commit and commit only a .env.example with empty values. Never put a secret in a variable the browser bundle can see (Vite: VITE_, Next.js: NEXT_PUBLIC_). If one leaked, revoke and replace it first, then clean history.",
+ "words": "dotenv committed secret exposed pushed git history gitignore stolen credentials",
+ "image": "pictures/env-file-leak.svg",
+ "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository",
+ "links": [
+  "secret-scanning",
+  "key-rotation",
+  "exposed-secrets"
+ ],
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How do you stop a repeat?",
+   "of": [
+    "secret-scanning",
+    "secrets-manager",
+    "sops"
+   ]
+  }
+ ]
+}

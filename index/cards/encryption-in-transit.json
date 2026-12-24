@@ -1,0 +1,32 @@
+{
+ "id": "encryption-in-transit",
+ "topic": "infra-security",
+ "name": "Encryption in transit",
+ "when": "now",
+ "say": "Nobody can read it on the way there",
+ "what": "Data is scrambled while it travels, usually with TLS, so someone on the same Wi-Fi or network cannot read or change it. It says nothing about who can read it once it arrives.",
+ "tell": "Encrypt every connection, including ones inside your own network: HTTPS for users, TLS to databases, queues and other services. Allow TLS 1.3, and 1.2 only where needed. Verify the certificate and name, not just encrypt (PostgreSQL: sslmode=verify-full). For data that must stay secret for years, use hybrid post-quantum key agreement (X25519MLKEM768) where both ends support it.",
+ "words": "tls ssl https wire sniffing wifi eavesdrop database connection secure channel",
+ "image": "pictures/encryption-in-transit.svg",
+ "try": {
+  "off": "pictures/encryption-in-transit-off.svg",
+  "on": "pictures/encryption-in-transit-on.svg",
+  "see": "A snoop taps the wire. On, they only see scramble."
+ },
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html",
+ "links": [
+  "https-certificate",
+  "post-quantum",
+  "end-to-end-encryption"
+ ],
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How will services encrypt each other?",
+   "of": [
+    "mutual-tls",
+    "mesh-vpn"
+   ]
+  }
+ ]
+}

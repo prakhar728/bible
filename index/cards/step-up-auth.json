@@ -1,0 +1,33 @@
+{
+ "id": "step-up-auth",
+ "topic": "identity-access",
+ "name": "Step-up authentication",
+ "when": "later",
+ "say": "Ask again before the risky button",
+ "what": "People browse with a normal sign-in, and prove themselves again, or more strongly, just before something sensitive such as paying or changing the password. Ask too often and they stop reading what they approve.",
+ "tell": "List the sensitive actions, and for each require a recent or stronger sign-in, checked on the server from the time and method of authentication. Show what is being approved. For OAuth APIs, use the step-up challenge in RFC 9470.",
+ "words": "reauthenticate confirm identity again sudo mode sensitive action elevated verification mfa prompt",
+ "image": "pictures/step-up-auth.svg",
+ "url": "https://datatracker.ietf.org/doc/html/rfc9470",
+ "links": [
+  "risk-based-auth",
+  "two-factor",
+  "session-cookie"
+ ],
+ "try": {
+  "off": "pictures/step-up-auth-off.svg",
+  "on": "pictures/step-up-auth-on.svg",
+  "see": "Tap Pay. Off, it just goes. On, it asks for your fingerprint first."
+ },
+ "next": [
+  {
+   "ask": "What do you ask for?",
+   "of": [
+    "passkey",
+    "security-key",
+    "totp"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

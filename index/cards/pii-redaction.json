@@ -1,0 +1,43 @@
+{
+ "id": "pii-redaction",
+ "topic": "private-ai",
+ "name": "PII redaction",
+ "when": "now",
+ "say": "Remove names and numbers before sending",
+ "what": "Software finds personal details such as names, phone numbers and card numbers and blanks or replaces them before text reaches a model or a log. Automatic detection misses things, and the surrounding story can still identify someone.",
+ "tell": "Detect and mask personal data before it leaves your server, using patterns for fixed formats plus a name recogniser. Test on your own real-looking samples in every language you accept, count misses, and also mask logs. Never promise it catches everything.",
+ "words": "personal information remove scrub anonymize prompt names emails phone numbers filter dlp",
+ "image": "pictures/pii-redaction.svg",
+ "try": {
+  "off": "pictures/pii-redaction-off.svg",
+  "on": "pictures/pii-redaction-on.svg",
+  "see": "What the AI company receives from the same message."
+ },
+ "url": "https://presidio.dataprivacystack.org/",
+ "ready": [
+  {
+   "name": "Presidio",
+   "by": "Data Privacy Stack",
+   "url": "https://presidio.dataprivacystack.org/",
+   "code": "https://github.com/data-privacy-stack/presidio",
+   "licence": "MIT",
+   "note": "Python. Was Microsoft’s. Can miss things."
+  }
+ ],
+ "links": [
+  "redaction",
+  "reversible-tokenisation-ai",
+  "data-masking"
+ ],
+ "pick": "The model does not need the real details to do the job.",
+ "next": [
+  {
+   "ask": "Where does the detector run?",
+   "of": [
+    "presidio",
+    "prompt-privacy-proxy"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

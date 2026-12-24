@@ -1,0 +1,28 @@
+{
+ "id": "slsa",
+ "topic": "security-testing",
+ "name": "SLSA",
+ "when": "later",
+ "say": "How sure can we be of this build?",
+ "what": "A shared checklist, said “salsa”, with levels for how hard it is to tamper with a build. Build level 1 means a record of how it was made exists; higher levels make that record harder to fake.",
+ "tell": "Start with Build L1: have the build write provenance. For L2, build on a hosted service that signs it; L3 hardens the builder. Say which level and track you mean, and check what you download against it.",
+ "words": "supply chain levels for software artifacts salsa build integrity framework",
+ "image": "pictures/slsa.svg",
+ "links": [
+  "sbom",
+  "reproducible-build",
+  "supply-chain-attack"
+ ],
+ "url": "https://slsa.dev/spec/v1.2/build-track-basics",
+ "next": [
+  {
+   "ask": "How do you prove the build?",
+   "of": [
+    "provenance-attestation",
+    "sigstore"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "aws-sev-snp",
+ "topic": "confidential-computing",
+ "name": "SEV-SNP on Amazon EC2",
+ "when": "either",
+ "say": "Lock my whole AWS server, not a side room",
+ "what": "AWS can launch some AMD instance sizes with SEV-SNP, so the whole machine's memory is protected. It is limited: few instance families, two regions on shared hardware, and no Nitro Enclaves on the same instance.",
+ "tell": "Turn SEV-SNP on at launch; it cannot be added later. Use a listed m6a, c6a or r6a size: shared tenancy works in Ohio or Ireland for a surcharge, Dedicated Hosts elsewhere. Verify the signed report against AMD before releasing secrets.",
+ "words": "aws ec2 amazon whole instance m6a c6a r6a sev snp",
+ "image": "pictures/aws-sev-snp.svg",
+ "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/sev-snp.html",
+ "links": [
+  "confidential-vm",
+  "aws-nitro-enclaves",
+  "attestation-quote"
+ ],
+ "pick": "Already on AWS and want to move a whole Linux app unchanged.",
+ "next": [
+  {
+   "ask": "How will you check it?",
+   "of": [
+    "remote-attestation",
+    "attestation-verifier"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

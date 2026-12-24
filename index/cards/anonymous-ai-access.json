@@ -1,0 +1,34 @@
+{
+ "id": "anonymous-ai-access",
+ "topic": "private-ai",
+ "name": "Anonymous AI access",
+ "when": "either",
+ "say": "Ask AI without them knowing it was me",
+ "what": "A middle service removes your account and network address before the model provider gets the prompt. The words still arrive in full, so names you type identify you, and the middle service must be trusted not to keep the link.",
+ "tell": "Strip account IDs and IP addresses before forwarding, keep no link between user and prompt, and prove paid access with unlinkable tokens if you can. Tell users that the text itself is visible and can reveal who they are.",
+ "words": "no account private chat hide ip untraceable ai duck.ai unlinkable",
+ "image": "pictures/anonymous-ai-access.svg",
+ "seen": "Duck.ai strips your IP address before asking the model.",
+ "try": {
+  "off": "pictures/anonymous-ai-access-off.svg",
+  "on": "pictures/anonymous-ai-access-on.svg",
+  "see": "What arrives at the provider along with the question."
+ },
+ "url": "https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy",
+ "links": [
+  "oblivious-http",
+  "privacy-pass",
+  "anonymous-signup"
+ ],
+ "pick": "Hide who asks, not what is asked.",
+ "next": [
+  {
+   "ask": "How is the link broken?",
+   "of": [
+    "oblivious-http",
+    "privacy-pass"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

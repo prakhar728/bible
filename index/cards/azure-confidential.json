@@ -1,0 +1,29 @@
+{
+ "id": "azure-confidential",
+ "topic": "confidential-computing",
+ "name": "Azure confidential VMs",
+ "when": "either",
+ "say": "Rent a locked virtual machine from Microsoft",
+ "what": "Azure rents confidential VMs on AMD SEV-SNP and Intel TDX, some with NVIDIA GPUs, plus separate SGX sizes. Some usual features, such as live migration, are not supported.",
+ "tell": "Choose a confidential VM size in a region that has it, turn on confidential OS disk encryption, verify attestation, and use Key Vault secure key release for secrets. Check the current limits list before moving production over.",
+ "words": "azure cvm microsoft cloud dcasv dcesv key vault",
+ "image": "pictures/azure-confidential.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/confidential-computing/confidential-vm-overview",
+ "links": [
+  "confidential-vm",
+  "key-release-policy",
+  "google-confidential-vm"
+ ],
+ "pick": "On Azure, or you want TDX, SEV-SNP, SGX and GPUs in one cloud.",
+ "next": [
+  {
+   "ask": "Which chip?",
+   "of": [
+    "amd-sev-snp",
+    "intel-tdx",
+    "intel-sgx"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

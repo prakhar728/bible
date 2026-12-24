@@ -1,0 +1,29 @@
+{
+ "id": "hpke",
+ "topic": "cryptography",
+ "name": "HPKE",
+ "when": "later",
+ "say": "A ready-made way to encrypt to a public key",
+ "what": "A standard recipe that joins key exchange, key derivation and encryption so you don't assemble them yourself. It does not hide message length, order or replay messages for you, or give forward secrecy.",
+ "seen": "MLS and Oblivious HTTP are built on it.",
+ "tell": "Use a maintained RFC 9180 library with the same suite on both sides. For secrets that must last, choose a post-quantum hybrid such as X-Wing where your library has it, not X25519 alone. Bind context into info and add your own replay protection.",
+ "words": "hybrid public key encryption rfc 9180 kem encapsulation standard",
+ "image": "pictures/hpke.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc9180",
+ "pick": "Safe default for new public-key encryption in apps.",
+ "links": [
+  "post-quantum",
+  "hybrid-encryption",
+  "mls"
+ ],
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "tink",
+    "openssl"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

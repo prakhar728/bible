@@ -1,0 +1,65 @@
+{
+ "id": "tee",
+ "topic": "confidential-computing",
+ "name": "TEE",
+ "aka": [
+  "Trusted execution environment"
+ ],
+ "when": "later",
+ "say": "Run my code where even the host can't look",
+ "what": "A trusted execution environment: a part of the chip that keeps code and data away from the operating system, the admins and the cloud around it. You still trust the chip maker and your own code.",
+ "tell": "Before choosing hardware, write down the secret, who must not see it, and whether the attacker may touch the machine. Then run the sensitive code in a TEE and release secrets to it only after remote attestation passes. A TEE does not fix bugs in that code.",
+ "words": "confidential computing secure hardware protected area data in use cloud cannot see",
+ "image": "pictures/tee.svg",
+ "try": {
+  "off": "pictures/tee-off.svg",
+  "on": "pictures/tee-on.svg",
+  "see": "The admin looks into the server. On, the program sits in a shut box they can't see into."
+ },
+ "url": "https://en.wikipedia.org/wiki/Trusted_execution_environment",
+ "links": [
+  "remote-attestation",
+  "memory-encryption",
+  "private-inference"
+ ],
+ "next": [
+  {
+   "ask": "Whole machine or one program?",
+   "of": [
+    "confidential-vm",
+    "secure-enclave-app",
+    "confidential-containers"
+   ]
+  },
+  {
+   "ask": "What could still go wrong?",
+   "of": [
+    "threat-model-tee",
+    "side-channel-attack",
+    "physical-attack-tee"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you check it is real?",
+   "of": [
+    "remote-attestation",
+    "measurement-enclave",
+    "root-of-trust",
+    "measured-boot"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "On a phone or laptop?",
+   "of": [
+    "apple-secure-enclave",
+    "android-strongbox",
+    "arm-trustzone",
+    "tpm"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

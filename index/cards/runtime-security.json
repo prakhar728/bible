@@ -1,0 +1,46 @@
+{
+ "id": "runtime-security",
+ "topic": "infra-security",
+ "name": "Runtime threat detection",
+ "when": "later",
+ "say": "Tell me if something odd starts running",
+ "what": "Watches programs while they run and raises an alarm on suspicious behaviour, such as a shell opening inside a web server. It catches what scans before launch miss. Untuned, it buries you in alerts.",
+ "tell": "Watch running hosts and containers for unexpected processes, file changes and connections. Start with the standard rules, tune out known-good behaviour, send alerts to a place someone reads, and write down what to do for the serious ones.",
+ "words": "ebpf monitor containers behaviour alerts intrusion shell spawned live detection",
+ "image": "pictures/runtime-security.svg",
+ "url": "https://falco.org/docs/",
+ "ready": [
+  {
+   "name": "Falco",
+   "by": "Falco project (CNCF)",
+   "url": "https://falco.org",
+   "code": "https://github.com/falcosecurity/falco",
+   "licence": "Apache-2.0",
+   "note": "Detects and alerts."
+  },
+  {
+   "name": "Tetragon",
+   "by": "Cilium project",
+   "url": "https://tetragon.io",
+   "code": "https://github.com/cilium/tetragon",
+   "licence": "Apache-2.0",
+   "note": "Detects, and can also block."
+  }
+ ],
+ "links": [
+  "falco",
+  "endpoint-detection",
+  "containment"
+ ],
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "Where will the alerts go?",
+   "of": [
+    "siem",
+    "playbook-soar"
+   ],
+   "maybe": true
+  }
+ ]
+}

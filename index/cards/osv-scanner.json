@@ -1,0 +1,40 @@
+{
+ "id": "osv-scanner",
+ "topic": "security-testing",
+ "name": "OSV-Scanner",
+ "when": "either",
+ "say": "Check my lockfile against known holes",
+ "what": "Google’s open-source scanner that reads your lockfiles and compares the exact versions with the public OSV database. It only knows holes that have been reported.",
+ "tell": "Run it on the whole repository in CI and on a daily or weekly schedule, since new holes appear in old versions. Upgrade what it flags, and record anything you ignore with a reason and a review date.",
+ "words": "osv.dev google library vulnerability scanner lockfile sca",
+ "image": "pictures/osv-scanner.svg",
+ "pick": "Pick this for your code’s packages across many languages.",
+ "ready": [
+  {
+   "name": "OSV-Scanner",
+   "by": "Google",
+   "url": "https://google.github.io/osv-scanner/",
+   "code": "https://github.com/google/osv-scanner",
+   "licence": "Apache-2.0",
+   "note": "Reads many kinds of lockfile."
+  }
+ ],
+ "links": [
+  "dependency-scanning",
+  "trivy",
+  "grype"
+ ],
+ "url": "https://google.github.io/osv-scanner/",
+ "next": [
+  {
+   "ask": "What do the numbers mean?",
+   "of": [
+    "cve",
+    "cvss",
+    "epss"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

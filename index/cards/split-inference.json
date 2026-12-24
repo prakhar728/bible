@@ -1,0 +1,19 @@
+{
+ "id": "split-inference",
+ "topic": "private-ai",
+ "name": "Split inference",
+ "when": "later",
+ "say": "Do the first part here, the rest over there",
+ "what": "The first layers of a model run on your device and only their number outputs go to a server that finishes the job. It saves hardware, but it is not strong privacy: research shows the server can often rebuild the prompt from those numbers.",
+ "tell": "Treat activations sent off the device as sensitive as the text itself. Use split inference to share the computing load, not as your privacy promise. If privacy matters, run it all locally or put the server part in an attested TEE.",
+ "words": "split computing layers edge cloud collaborative inference share model across machines intermediate activations",
+ "image": "pictures/split-inference.svg",
+ "url": "https://arxiv.org/abs/2503.09291",
+ "links": [
+  "on-device-model",
+  "tee-inference",
+  "embedding-inversion"
+ ],
+ "pick": "To share the work. Do not rely on it to hide prompts.",
+ "colour": "#a793f5"
+}

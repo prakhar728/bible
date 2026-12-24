@@ -1,0 +1,41 @@
+{
+ "id": "dependency-pinning",
+ "topic": "security-testing",
+ "name": "Dependency pinning",
+ "when": "now",
+ "say": "Don’t let a package change under me",
+ "what": "Writing down the exact version, or fingerprint, of everything you use, so each build gets the same thing. The catch: pinned versions also keep their old holes until you update them.",
+ "tell": "Commit the lockfile, pin CI actions to a full commit SHA and images by digest, and let a bot open update pull requests you review. Wait a little before taking brand new releases: pnpm waits one day by default.",
+ "words": "pin version lock sha digest exact renovate dependabot cooldown",
+ "image": "pictures/dependency-pinning.svg",
+ "pick": "Pick this to stop surprise new versions reaching your build.",
+ "ready": [
+  {
+   "name": "Renovate",
+   "by": "Mend",
+   "url": "https://docs.renovatebot.com",
+   "code": "https://github.com/renovatebot/renovate",
+   "licence": "AGPL-3.0",
+   "note": "Update pull requests. AGPL."
+  },
+  {
+   "name": "Dependabot core",
+   "by": "GitHub",
+   "url": "https://docs.github.com/en/code-security/dependabot",
+   "code": "https://github.com/dependabot/dependabot-core",
+   "licence": "MIT",
+   "note": "Built into GitHub."
+  }
+ ],
+ "links": [
+  "lockfile-integrity",
+  "patch-management"
+ ],
+ "try": {
+  "off": "pictures/dependency-pinning-off.svg",
+  "on": "pictures/dependency-pinning-on.svg",
+  "see": "A new version appears upstream. On, your build keeps the one you chose."
+ },
+ "url": "https://docs.github.com/en/actions/reference/security/secure-use",
+ "colour": "#f5a25d"
+}

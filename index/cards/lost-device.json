@@ -1,0 +1,23 @@
+{
+ "id": "lost-device",
+ "topic": "threat-response",
+ "name": "Remote wipe",
+ "when": "now",
+ "say": "I lost my phone. Erase it from here",
+ "what": "Locks or erases a lost phone or laptop over the internet. It has to be set up beforehand, and an offline device is only erased once it connects again. Erasing can’t be undone.",
+ "tell": "Require screen lock, disk encryption and find-my or device management on work devices. On loss: lock first, end that device’s sessions, change exposed passwords, then erase. Keep backups and say what a wipe removes.",
+ "words": "lost stolen phone laptop erase remotely find my device mdm lock",
+ "image": "pictures/lost-device.svg",
+ "try": {
+  "off": "pictures/lost-device-off.svg",
+  "on": "pictures/lost-device-on.svg",
+  "see": "A thief has the phone. On, you erase it and there is nothing to see."
+ },
+ "url": "https://support.apple.com/guide/icloud/erase-a-device-mmfc0ef36f/icloud",
+ "links": [
+  "session-revocation",
+  "device-trust",
+  "encryption-at-rest"
+ ],
+ "colour": "#f98b74"
+}

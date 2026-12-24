@@ -1,0 +1,27 @@
+{
+ "id": "garak",
+ "topic": "ai-security",
+ "name": "garak",
+ "when": "later",
+ "say": "Scan a model for known weak spots",
+ "what": "NVIDIA’s open-source command-line scanner that fires many prepared probes at a model or app and reports which got through. It covers known weaknesses, and a full run can mean many paid calls.",
+ "tell": "Run garak against your model or endpoint, starting with probes that match your risks. Test a staging copy you are allowed to attack, set a call budget, read the failing examples by hand, and rerun after changes.",
+ "words": "llm vulnerability scanner nvidia probes command line red team",
+ "image": "pictures/garak.svg",
+ "url": "https://docs.garak.ai/garak",
+ "links": [
+  "ai-red-teaming"
+ ],
+ "pick": "Broad scan with ready-made probes, run from a terminal.",
+ "ready": [
+  {
+   "name": "garak",
+   "by": "NVIDIA",
+   "url": "https://docs.garak.ai/garak",
+   "code": "https://github.com/NVIDIA/garak",
+   "licence": "Apache-2.0",
+   "note": "Probes a model or app for weak spots."
+  }
+ ],
+ "colour": "#ee8db6"
+}

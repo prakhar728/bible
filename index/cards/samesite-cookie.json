@@ -1,0 +1,24 @@
+{
+ "id": "samesite-cookie",
+ "topic": "web-attacks",
+ "name": "SameSite cookie",
+ "when": "now",
+ "say": "Don't send my login along from other sites",
+ "what": "A setting on a cookie that tells the browser whether to send it when another site makes the request. It blunts forged requests and some framing tricks. Pages on your own other subdomains count as the same site.",
+ "tell": "Set SameSite=Lax on session cookies (Strict if people never need to arrive logged in from a link), with Secure and HttpOnly. Use None only for cookies that must work across sites. Keep your CSRF protection too; this is an extra layer.",
+ "words": "same site lax strict none cross site cookie attribute forged third party",
+ "image": "pictures/samesite-cookie.svg",
+ "url": "https://web.dev/articles/samesite-cookies-explained",
+ "pick": "Set this on any login cookie. Lax suits most sites.",
+ "links": [
+  "csrf",
+  "httponly-cookie",
+  "session-cookie"
+ ],
+ "try": {
+  "off": "pictures/samesite-cookie-off.svg",
+  "on": "pictures/samesite-cookie-on.svg",
+  "see": "Another site fires a request at yours. On, the login cookie stays behind."
+ },
+ "colour": "#f98b74"
+}

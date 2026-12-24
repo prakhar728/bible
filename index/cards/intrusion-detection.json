@@ -1,0 +1,56 @@
+{
+ "id": "intrusion-detection",
+ "topic": "threat-response",
+ "name": "Intrusion detection",
+ "aka": [
+  "IDS",
+  "Intrusion detection system"
+ ],
+ "when": "later",
+ "say": "Ring the alarm if someone breaks in",
+ "what": "Watches traffic or machines for known attack patterns and odd behaviour, and warns you. Detection only warns; a blocking version can also stop real users by mistake.",
+ "tell": "Decide what to watch: network traffic, server logs or files. Start in alert-only mode, tune away false alarms, update the rules automatically, and only then block. Name who answers an alert.",
+ "words": "ids ips alarm notice detect attack network monitoring signatures hids nids",
+ "image": "pictures/intrusion-detection.svg",
+ "url": "https://en.wikipedia.org/wiki/Intrusion_detection_system",
+ "links": [
+  "web-application-firewall",
+  "honeypot"
+ ],
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "crowdsec",
+    "suricata",
+    "wazuh"
+   ]
+  },
+  {
+   "ask": "What if it goes off?",
+   "of": [
+    "containment",
+    "incident-response-plan"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "alert-fatigue"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What sort of trap or watcher?",
+   "of": [
+    "honeypot",
+    "honeytoken",
+    "falco",
+    "runtime-security"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

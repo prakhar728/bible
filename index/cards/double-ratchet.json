@@ -1,0 +1,23 @@
+{
+ "id": "double-ratchet",
+ "topic": "private-messaging",
+ "name": "Double Ratchet",
+ "when": "either",
+ "say": "One stolen key shouldn't open every message",
+ "what": "Every message gets a fresh key, and new key material is mixed in as replies go back and forth. A thief with today's keys can't work out older ones. Messages saved on a seized phone are still readable.",
+ "tell": "Use the Double Ratchet from a reviewed library; don't build it from the diagram. Delete each message key after use, cap how many skipped keys you keep, and persist ratchet state safely so a restored copy never reuses a key. It needs a first shared secret, for example from PQXDH. Signal now mixes in a post-quantum ratchet (the Triple Ratchet): use that where your library offers it.",
+ "words": "changing keys every message self healing ratchet post compromise security chat",
+ "image": "pictures/double-ratchet.svg",
+ "url": "https://signal.org/docs/specifications/doubleratchet/",
+ "links": [
+  "forward-secrecy",
+  "signal-protocol",
+  "post-quantum"
+ ],
+ "try": {
+  "off": "pictures/double-ratchet-off.svg",
+  "on": "pictures/double-ratchet-on.svg",
+  "see": "A thief grabs one key. Off, it opens every message. On, it opens just one."
+ },
+ "colour": "#78cc8f"
+}

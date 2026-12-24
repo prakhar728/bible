@@ -1,0 +1,33 @@
+{
+ "id": "encrypted-sync",
+ "topic": "privacy-product",
+ "name": "Encrypted sync",
+ "when": "either",
+ "say": "Same notes on all devices, unreadable to us",
+ "what": "Each device locks changes before sending them, and the others unlock them. Your server only passes blobs around. The hard parts are adding a new device and merging two edits.",
+ "tell": "Encrypt each change on the device and sync only ciphertext. Add a new device by approving it from an old one or by entering a recovery key. Merge on the devices, since the server cannot. Show the sync state, and plan how to remove a lost device.",
+ "words": "sync between devices end to end encrypted multi device notes across phones",
+ "image": "pictures/encrypted-sync.svg",
+ "pick": "Pick this if people use more than one device.",
+ "links": [
+  "local-first",
+  "multi-device-encryption",
+  "crdt"
+ ],
+ "url": "https://standardnotes.com/help/3/how-does-standard-notes-secure-my-notes",
+ "try": {
+  "off": "pictures/encrypted-sync-off.svg",
+  "on": "pictures/encrypted-sync-on.svg",
+  "see": "The same note crosses your server. On, the server can’t read it."
+ },
+ "next": [
+  {
+   "ask": "How do they get back in?",
+   "of": [
+    "key-recovery",
+    "recovery-kit"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

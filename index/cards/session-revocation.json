@@ -8,7 +8,7 @@
  "when": "later",
  "say": "Log me out on all my other devices",
  "what": "Ends logins that are still open elsewhere, for a lost phone or a changed password. It only works if the server can cancel a login, which plain signed tokens can't do on their own.",
- "tell": "Let people see their active sessions and end one or all others. Revoke them on password change or reset, keep sessions (or a token version) on the server so this takes effect, and notify the account owner.",
+ "tell": "Let people see their active sessions and end one or all others. Revoke them on password change or reset, keep sessions on the server so this takes effect, and notify the owner. If users may be watched at home, warn first that ending a session can alert that person.",
  "words": "sign out everywhere logout all devices active sessions lost phone kick out",
  "image": "pictures/session-revocation.svg",
  "try": {
@@ -32,5 +32,16 @@
   "password-reset",
   "refresh-token"
  ],
- "colour": "#a793f5"
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "When would you use it?",
+   "of": [
+    "account-takeover",
+    "lost-device",
+    "scim"
+   ],
+   "maybe": true
+  }
+ ]
 }

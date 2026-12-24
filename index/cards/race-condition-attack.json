@@ -1,0 +1,46 @@
+{
+ "id": "race-condition-attack",
+ "topic": "web-attacks",
+ "name": "Double-spend race",
+ "when": "now",
+ "say": "They clicked twice and spent it twice",
+ "what": "Someone sends two requests at almost the same moment, on purpose. Both check the balance before either has taken the money, so both pass. It works on coupons, stock and votes too.",
+ "tell": "Make check and change one step: a single conditional update, or a transaction with a row lock or serializable isolation, retried on conflict. Add unique constraints for once-only things and idempotency keys for payments. Test with parallel requests.",
+ "words": "parallel double click coupon reuse limit overrun simultaneous spend twice",
+ "image": "pictures/race-condition-attack.svg",
+ "url": "https://portswigger.net/web-security/race-conditions",
+ "pick": "Check this if something can be used up: money, stock, codes.",
+ "links": [
+  "race",
+  "business-logic-flaw"
+ ],
+ "aka": [
+  "Limit overrun"
+ ],
+ "try": {
+  "off": "pictures/race-condition-attack-off.svg",
+  "on": "pictures/race-condition-attack-on.svg",
+  "see": "Two buys hit 10 coins at once. On, only one goes through."
+ },
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "atomic-operation",
+    "unique-constraint",
+    "transaction",
+    "optimistic-locking"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "burp-suite",
+    "security-regression-test",
+    "penetration-test"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

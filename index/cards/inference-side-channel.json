@@ -1,0 +1,37 @@
+{
+ "id": "inference-side-channel",
+ "topic": "private-ai",
+ "name": "Token length leak",
+ "when": "later",
+ "say": "Can spies guess the chat from packet sizes?",
+ "what": "When replies stream token by token, someone watching the network can read packet sizes and timing, even though the content is encrypted. Researchers rebuilt some replies and guessed topics. Padding and batching reduce it, not remove it.",
+ "tell": "Pad streamed chunks to random or fixed sizes and send several tokens together, or send the whole reply at once where that is acceptable. Check what your provider does, and don't treat HTTPS alone as hiding the subject.",
+ "words": "side channel streaming message size eavesdrop encrypted traffic network sniffing subject",
+ "image": "pictures/inference-side-channel.svg",
+ "aka": [
+  "Token-length side channel"
+ ],
+ "try": {
+  "off": "pictures/inference-side-channel-off.svg",
+  "on": "pictures/inference-side-channel-on.svg",
+  "see": "What a watcher of the wire can measure from each packet."
+ },
+ "url": "https://arxiv.org/abs/2511.03675",
+ "links": [
+  "side-channel-attack",
+  "streaming",
+  "private-inference"
+ ],
+ "pick": "Replies stream over networks others can watch.",
+ "next": [
+  {
+   "ask": "Where else can it leak?",
+   "of": [
+    "prompt-logging",
+    "side-channel-attack"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

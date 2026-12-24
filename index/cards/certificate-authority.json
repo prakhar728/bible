@@ -1,0 +1,32 @@
+{
+ "id": "certificate-authority",
+ "topic": "cryptography",
+ "name": "Certificate authority",
+ "aka": [
+  "CA"
+ ],
+ "when": "later",
+ "say": "Who says this public key is really theirs?",
+ "what": "A trusted organisation that checks who controls a name and signs a certificate linking it to a public key. Browsers trust a fixed list of them, so a careless or hacked one affects many sites.",
+ "seen": "Let's Encrypt is a free one.",
+ "tell": "For public websites use a public authority with automatic renewal, and check your chain avoids P-256 authority keys, which Chrome plans to stop trusting. For internal ones keep the root key offline and plan renewal and revocation.",
+ "words": "ca root trust chain signed certificates pki public key infrastructure",
+ "image": "pictures/certificate-authority.svg",
+ "url": "https://letsencrypt.org/how-it-works/",
+ "ready": [
+  {
+   "name": "step-ca",
+   "by": "Smallstep",
+   "url": "https://smallstep.com/docs/step-ca/",
+   "code": "https://github.com/smallstep/certificates",
+   "licence": "Apache-2.0",
+   "note": "Run your own CA. Use 0.30.0 or later."
+  }
+ ],
+ "links": [
+  "https-certificate",
+  "post-quantum",
+  "certificate-automation"
+ ],
+ "colour": "#74a9f7"
+}

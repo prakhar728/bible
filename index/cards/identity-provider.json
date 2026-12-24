@@ -1,0 +1,57 @@
+{
+ "id": "identity-provider",
+ "topic": "identity-access",
+ "name": "Identity provider",
+ "when": "either",
+ "say": "One place that handles everyone’s sign-in",
+ "what": "The service that checks who someone is and then vouches for them to other apps. Buy it or run your own. It becomes the most important lock you have: if it’s down or broken into, so is everything behind it.",
+ "tell": "Use one identity provider for all your apps and connect them with OpenID Connect or SAML. Require strong MFA for its admins, keep backups and a tested emergency account, and if you host it yourself, plan who applies security updates and how fast.",
+ "words": "idp login server auth server sso server okta auth0 entra central accounts federation",
+ "image": "pictures/identity-provider.svg",
+ "url": "https://csrc.nist.gov/glossary/term/identity_provider",
+ "aka": [
+  "IdP"
+ ],
+ "links": [
+  "single-sign-on",
+  "auth-library",
+  "break-glass"
+ ],
+ "next": [
+  {
+   "ask": "Run your own? Which one?",
+   "of": [
+    "keycloak",
+    "authentik",
+    "zitadel",
+    "ory"
+   ]
+  },
+  {
+   "ask": "How do apps talk to it?",
+   "of": [
+    "oidc",
+    "saml"
+   ]
+  },
+  {
+   "ask": "What else should it do?",
+   "of": [
+    "scim",
+    "phishing-resistant-mfa",
+    "risk-based-auth"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-takeover",
+    "phishing",
+    "mfa-fatigue"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

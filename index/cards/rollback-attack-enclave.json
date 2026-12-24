@@ -1,0 +1,26 @@
+{
+ "id": "rollback-attack-enclave",
+ "topic": "confidential-computing",
+ "name": "Rollback protection",
+ "aka": [
+  "Rollback attack"
+ ],
+ "when": "later",
+ "say": "Stop them feeding it yesterday's save file",
+ "what": "Whoever controls the disk can put back an older, still valid copy of your data, undoing a spent balance or a used-up password attempt. Encryption does not notice; you need a freshness check.",
+ "tell": "Treat stored state as possibly old. Keep a version number or state hash somewhere the host cannot rewind, such as your own server, several independent machines or a ledger, and refuse to run on a mismatch. Also block two copies running at once.",
+ "words": "replay old state freshness monotonic counter rewind restore old copy",
+ "image": "pictures/rollback-attack-enclave.svg",
+ "try": {
+  "off": "pictures/rollback-attack-enclave-off.svg",
+  "on": "pictures/rollback-attack-enclave-on.svg",
+  "see": "The host restores an old file with 3 tries left. Off, it is accepted. On, refused."
+ },
+ "url": "https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/matetic",
+ "links": [
+  "sealed-storage",
+  "threat-model-tee",
+  "secure-enclave-app"
+ ],
+ "colour": "#56c7c0"
+}

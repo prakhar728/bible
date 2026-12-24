@@ -1,0 +1,35 @@
+{
+ "id": "coraza",
+ "topic": "infra-security",
+ "name": "Coraza",
+ "when": "either",
+ "say": "A free firewall for my website requests",
+ "what": "An open-source web application firewall engine written in Go, run by OWASP. It reads ModSecurity-style rules and works with the OWASP Core Rule Set, inside Caddy, Envoy and other servers. You tune it yourself.",
+ "tell": "Run Coraza with the OWASP Core Rule Set through the connector for your server or proxy. Begin in detection-only mode, fix false alarms with targeted exclusions rather than raising the anomaly threshold, then block. Update the rules when releases come out.",
+ "words": "owasp waf engine modsecurity replacement core rule set golang caddy envoy",
+ "image": "pictures/coraza.svg",
+ "url": "https://coraza.io/docs/tutorials/introduction/",
+ "ready": [
+  {
+   "name": "Coraza",
+   "by": "OWASP Coraza team",
+   "url": "https://coraza.io",
+   "code": "https://github.com/corazawaf/coraza",
+   "licence": "Apache-2.0",
+   "note": "Go engine with server connectors."
+  },
+  {
+   "name": "OWASP Core Rule Set",
+   "by": "OWASP CRS team",
+   "url": "https://coreruleset.org",
+   "code": "https://github.com/coreruleset/coreruleset",
+   "licence": "Apache-2.0",
+   "note": "The ready-made attack rules."
+  }
+ ],
+ "links": [
+  "web-application-firewall"
+ ],
+ "pick": "Pick this to run your own filter, free, in Caddy or Envoy.",
+ "colour": "#74a9f7"
+}

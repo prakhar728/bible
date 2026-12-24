@@ -1,0 +1,28 @@
+{
+ "id": "browser-inference",
+ "topic": "private-ai",
+ "name": "In-browser model",
+ "when": "either",
+ "say": "Run the AI inside the web page itself",
+ "what": "The page downloads a model and runs it on the visitor's machine, on the graphics chip through WebGPU or on the processor. Text can stay there, but the site's own code can still read it. Downloads are large and old devices struggle.",
+ "tell": "Load the model in a web worker, show download size and progress, and cache it. Check for WebGPU and offer a plain fallback message. Send no typed text to your server or analytics, and serve scripts you control, since any script on the page can read it.",
+ "words": "webgpu llm in browser client side ai javascript no server web page wasm",
+ "image": "pictures/browser-inference.svg",
+ "url": "https://webllm.mlc.ai/docs/",
+ "links": [
+  "on-device-model",
+  "third-party-scripts",
+  "progressive-web-app"
+ ],
+ "pick": "No install: visitors just open a page.",
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "webllm",
+    "transformers-js"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

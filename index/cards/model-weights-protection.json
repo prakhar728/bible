@@ -1,0 +1,35 @@
+{
+ "id": "model-weights-protection",
+ "topic": "private-ai",
+ "name": "Weight encryption",
+ "when": "later",
+ "say": "Stop people copying my model",
+ "what": "Keeping model files encrypted and releasing the key only to hardware that proves it runs approved code. It protects against copying from disk or by the host. It can't stop users studying a model through its answers, and hardware attacks remain.",
+ "tell": "Encrypt weights at rest and in transit. Keep the key in a key service that releases it only after attestation matches an approved build, decrypt only inside the TEE, rotate keys, and rate-limit the API against copying by questions.",
+ "words": "protect model ip theft encrypted weights key release on customer hardware on-prem licensing",
+ "image": "pictures/model-weights-protection.svg",
+ "url": "https://www.anthropic.com/research/confidential-inference-trusted-vms",
+ "links": [
+  "key-release-policy",
+  "model-extraction",
+  "confidential-gpu"
+ ],
+ "pick": "The model itself is what you must protect.",
+ "next": [
+  {
+   "ask": "Who gets the key?",
+   "of": [
+    "key-release-policy",
+    "remote-attestation"
+   ]
+  },
+  {
+   "ask": "Where does it run?",
+   "of": [
+    "confidential-gpu",
+    "confidential-containers"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "ssrf",
+ "topic": "web-attacks",
+ "name": "SSRF",
+ "when": "now",
+ "say": "It fetched an address inside our own network",
+ "what": "Your server fetches a link someone gave it, for a preview, import or webhook. They point it at things only your server can reach, such as internal pages or cloud settings.",
+ "tell": "Where you can, fetch only from a fixed list of hosts. Otherwise allow only https, resolve the name and refuse private, loopback and link-local addresses, connect only to the address you checked, turn off redirects or check each hop, and limit what that server can reach on the network.",
+ "words": "server side request forgery fetch url internal metadata link preview image from link",
+ "image": "pictures/ssrf.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html",
+ "pick": "Check this if your server fetches links people give it.",
+ "links": [
+  "metadata-service",
+  "webhook"
+ ],
+ "aka": [
+  "Server-side request forgery"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "input-allowlist",
+    "egress-filtering",
+    "network-segmentation"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "burp-suite",
+    "zap",
+    "semgrep"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

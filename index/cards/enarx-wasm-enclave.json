@@ -1,0 +1,29 @@
+{
+ "id": "enarx-wasm-enclave",
+ "topic": "confidential-computing",
+ "name": "WebAssembly enclave",
+ "when": "either",
+ "say": "Compile once, run it inside the locked box",
+ "what": "Your code is compiled to WebAssembly and a small runtime inside the TEE runs it, so the same file can move between setups. The Enarx project built this but has had no release since 2023.",
+ "tell": "Use a maintained runtime: WAMR builds for SGX. Do not start a new project on Enarx. Remember that attestation usually measures the runtime, so check the WebAssembly module's own hash or signature before running it.",
+ "words": "wasm enarx wamr portable sandbox binary",
+ "image": "pictures/enarx-wasm-enclave.svg",
+ "url": "https://github.com/bytecodealliance/wasm-micro-runtime/blob/main/doc/linux_sgx.md",
+ "ready": [
+  {
+   "name": "WAMR",
+   "by": "Bytecode Alliance",
+   "url": "https://github.com/bytecodealliance/wasm-micro-runtime/blob/main/doc/linux_sgx.md",
+   "code": "https://github.com/bytecodealliance/wasm-micro-runtime",
+   "licence": "Apache-2.0",
+   "note": "Small runtime with an SGX build."
+  }
+ ],
+ "links": [
+  "intel-sgx",
+  "measurement-enclave",
+  "wasm-sandbox"
+ ],
+ "pick": "Your code compiles to WebAssembly and should stay portable.",
+ "colour": "#56c7c0"
+}

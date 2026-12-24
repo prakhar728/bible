@@ -1,0 +1,33 @@
+{
+ "id": "device-trust",
+ "topic": "identity-access",
+ "name": "Device posture",
+ "when": "later",
+ "say": "Only let healthy work laptops in",
+ "what": "Before granting access, check the device itself: is it managed, encrypted, up to date? A right password on a risky machine is then not enough. Tell people what is checked, and give them a way to fix it.",
+ "tell": "Require a few clear checks for sensitive apps, such as disk encryption, a screen lock and a supported OS version, using your device management tool or access proxy. Warn before you block, show how to fix each failure, and collect only what you need.",
+ "words": "device trust compliance check managed laptop mdm conditional access byod encrypted os version",
+ "image": "pictures/device-trust.svg",
+ "url": "https://developers.cloudflare.com/cloudflare-one/reusable-components/posture-checks/client-checks/disk-encryption/",
+ "links": [
+  "mobile-device-management",
+  "zero-trust",
+  "risk-based-auth"
+ ],
+ "ready": [
+  {
+   "name": "Fleet",
+   "by": "Fleet Device Management",
+   "url": "https://fleetdm.com",
+   "code": "https://github.com/fleetdm/fleet",
+   "licence": "MIT",
+   "note": "Uses osquery. The ee folder is paid."
+  }
+ ],
+ "try": {
+  "off": "pictures/device-trust-off.svg",
+  "on": "pictures/device-trust-on.svg",
+  "see": "An out-of-date laptop knocks. Off, it walks in. On, the gate stops it."
+ },
+ "colour": "#a793f5"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "chacha20-poly1305",
+ "topic": "cryptography",
+ "name": "ChaCha20-Poly1305",
+ "when": "either",
+ "say": "A fast lock for cheap chips and phones",
+ "what": "A cipher and tamper check that runs fast and evenly in plain software, without special AES hardware. It has the same short nonce rule as AES-GCM: never repeat one with the same key.",
+ "tell": "Use the IETF version from RFC 8439: 256-bit key, 12-byte nonce that never repeats under that key. A counter per key works well. If you can only pick nonces at random, use XChaCha20-Poly1305 instead.",
+ "words": "chacha poly1305 stream cipher software fast mobile no aes hardware rfc 8439",
+ "image": "pictures/chacha20-poly1305.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc8439",
+ "pick": "No AES hardware? Pick this. Under FIPS rules use AES-GCM.",
+ "links": [
+  "xchacha20",
+  "aes-gcm",
+  "nonce-reuse"
+ ],
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "libsodium",
+    "noble-curves",
+    "rustcrypto",
+    "openssl",
+    "tink"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,63 @@
+{
+ "id": "siem",
+ "topic": "threat-response",
+ "name": "SIEM",
+ "aka": [
+  "Security information and event management"
+ ],
+ "when": "later",
+ "say": "Put all my security alerts in one place",
+ "what": "Gathers logs from servers, apps and devices, links related events and raises alerts. It only sees what you send it, and somebody has to read what it says.",
+ "tell": "Send sign-in, admin, server and firewall logs to one SIEM with synced clocks. Start with a few rules you will act on, give each an owner, and check that a test event really raises an alert.",
+ "words": "security information log management monitoring soc dashboard correlation alerts central",
+ "image": "pictures/siem.svg",
+ "url": "https://en.wikipedia.org/wiki/Security_information_and_event_management",
+ "ready": [
+  {
+   "name": "Wazuh",
+   "by": "Wazuh",
+   "url": "https://wazuh.com",
+   "code": "https://github.com/wazuh/wazuh",
+   "licence": "GPL-2.0",
+   "note": "GPL-2.0, engine AGPL-3.0. SIEM plus agent."
+  }
+ ],
+ "links": [
+  "wazuh"
+ ],
+ "next": [
+  {
+   "ask": "What goes into it?",
+   "of": [
+    "security-log",
+    "audit-log",
+    "intrusion-detection",
+    "endpoint-detection"
+   ]
+  },
+  {
+   "ask": "What should set off an alert?",
+   "of": [
+    "sigma-rules",
+    "impossible-travel",
+    "anomaly-detection-security"
+   ]
+  },
+  {
+   "ask": "What if it goes off?",
+   "of": [
+    "containment",
+    "incident-response-plan"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "alert-fatigue"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

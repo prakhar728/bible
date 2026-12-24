@@ -1,0 +1,26 @@
+{
+ "id": "traffic-analysis",
+ "topic": "private-messaging",
+ "name": "Traffic analysis",
+ "when": "later",
+ "say": "Can they guess things even if it's encrypted?",
+ "what": "Learning from the shape of traffic rather than its contents: who sends, when, how much and how often. Encryption alone doesn't stop it, and anyone who sees both ends of a relay path gets very far.",
+ "tell": "Assume a watcher sees sizes and timing. Pad messages to a few fixed sizes, avoid sending the instant something happens where it matters (typing dots, read receipts), and add delays or dummy traffic for high-risk users. State which watcher you do not defend against.",
+ "words": "timing attack correlation pattern of life message sizes fingerprinting surveillance",
+ "image": "pictures/traffic-analysis.svg",
+ "url": "https://en.wikipedia.org/wiki/Traffic_analysis",
+ "links": [
+  "metadata-messaging",
+  "onion-routing"
+ ],
+ "next": [
+  {
+   "ask": "How do you blunt it?",
+   "of": [
+    "cover-traffic",
+    "mixnet"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

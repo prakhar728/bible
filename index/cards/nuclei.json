@@ -1,0 +1,29 @@
+{
+ "id": "nuclei",
+ "topic": "security-testing",
+ "name": "Nuclei",
+ "when": "either",
+ "say": "Check my servers for known problems",
+ "what": "A scanner that runs ready-written templates, each testing for one known hole or mistake, across many addresses. It finds what somebody has already described, not new flaws in your own logic.",
+ "tell": "Point it only at your own hosts, with a request limit so you do not knock them over. Read community templates before running them, especially ones that run code, and keep both Nuclei and its templates updated. Only test systems you own or have written permission to test.",
+ "words": "template scanner projectdiscovery known holes misconfiguration hosts",
+ "image": "pictures/nuclei.svg",
+ "pick": "Pick this to sweep many hosts for known holes, fast.",
+ "ready": [
+  {
+   "name": "Nuclei",
+   "by": "ProjectDiscovery",
+   "url": "https://docs.projectdiscovery.io/opensource/nuclei/overview",
+   "code": "https://github.com/projectdiscovery/nuclei",
+   "licence": "MIT",
+   "note": "Cloud upload is optional."
+  }
+ ],
+ "links": [
+  "zap",
+  "attack-surface",
+  "false-positive-triage"
+ ],
+ "url": "https://docs.projectdiscovery.io/opensource/nuclei/overview",
+ "colour": "#f5a25d"
+}

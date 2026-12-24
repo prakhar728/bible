@@ -1,0 +1,36 @@
+{
+ "id": "attack-surface",
+ "topic": "security-testing",
+ "name": "Attack surface",
+ "when": "later",
+ "say": "All the places someone could get in",
+ "what": "Everything an outsider can reach or send data to: pages, APIs, open ports, uploads, admin screens, old test servers. Less of it means less to defend, but things you forgot still count.",
+ "tell": "Write down every entry point and who can use it, look for forgotten subdomains and services, and switch off what nobody needs. Check the list again when you add a feature or vendor. Only test systems you own or have written permission to test.",
+ "words": "exposed entry points reduce recon asset discovery ports",
+ "image": "pictures/attack-surface.svg",
+ "ready": [
+  {
+   "name": "Subfinder",
+   "by": "ProjectDiscovery",
+   "url": "https://docs.projectdiscovery.io/opensource/subfinder/overview",
+   "code": "https://github.com/projectdiscovery/subfinder",
+   "licence": "MIT",
+   "note": "Finds subdomains from public sources."
+  },
+  {
+   "name": "Amass",
+   "by": "OWASP",
+   "url": "https://owasp.org/projects/amass",
+   "code": "https://github.com/owasp-amass/amass",
+   "licence": "Apache-2.0",
+   "note": "Maps internet-facing assets."
+  }
+ ],
+ "links": [
+  "threat-model",
+  "subdomain-takeover",
+  "nuclei"
+ ],
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Attack_Surface_Analysis_Cheat_Sheet.html",
+ "colour": "#f5a25d"
+}

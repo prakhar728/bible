@@ -1,0 +1,42 @@
+{
+ "id": "phishing-resistant-mfa",
+ "topic": "identity-access",
+ "name": "Phishing-resistant MFA",
+ "when": "now",
+ "say": "A login fake websites can’t steal",
+ "what": "A second proof tied to the real website’s address, as passkeys and security keys are (the FIDO2 and WebAuthn standards). Typed codes and approve buttons can be passed to a fake site; this can’t.",
+ "tell": "Require passkeys or FIDO2 security keys for admins first, then everyone. Turn off weaker fallbacks for those accounts, or an attacker just picks them. Give people two authenticators and a careful recovery process.",
+ "words": "fido2 webauthn unphishable strong two factor anti-phishing hardware key mfa",
+ "image": "pictures/phishing-resistant-mfa.svg",
+ "url": "https://www.cisa.gov/mfa",
+ "links": [
+  "phishing",
+  "two-factor",
+  "recovery-codes"
+ ],
+ "ready": [
+  {
+   "name": "SimpleWebAuthn",
+   "by": "Matthew Miller",
+   "url": "https://simplewebauthn.dev",
+   "code": "https://github.com/MasterKale/SimpleWebAuthn",
+   "licence": "MIT",
+   "note": "TypeScript WebAuthn, server and browser."
+  }
+ ],
+ "try": {
+  "off": "pictures/phishing-resistant-mfa-off.svg",
+  "on": "pictures/phishing-resistant-mfa-on.svg",
+  "see": "A fake site asks. Off, the typed code is handed over. On, nothing works there."
+ },
+ "next": [
+  {
+   "ask": "Which kind?",
+   "of": [
+    "passkey",
+    "security-key"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

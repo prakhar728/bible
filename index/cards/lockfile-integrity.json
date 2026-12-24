@@ -1,0 +1,23 @@
+{
+ "id": "lockfile-integrity",
+ "topic": "security-testing",
+ "name": "Lockfile check",
+ "when": "now",
+ "say": "Install exactly what was tested",
+ "what": "Making the installer obey the lockfile and compare each download’s fingerprint with the recorded one. It catches swapped files, but not a package that was already bad when you first locked it.",
+ "tell": "In CI use the strict install: npm ci, or pip install --require-hashes. Fail if the lockfile and manifest disagree, and read lockfile changes in review, watching for new packages and odd download addresses.",
+ "words": "npm ci frozen lockfile hash integrity require-hashes",
+ "image": "pictures/lockfile-integrity.svg",
+ "pick": "Pick this so CI installs only what the lockfile records.",
+ "links": [
+  "dependency-pinning",
+  "subresource-integrity"
+ ],
+ "try": {
+  "off": "pictures/lockfile-integrity-off.svg",
+  "on": "pictures/lockfile-integrity-on.svg",
+  "see": "One download has been swapped. On, its fingerprint does not match and it stops."
+ },
+ "url": "https://docs.npmjs.com/cli/v11/commands/npm-ci/",
+ "colour": "#f5a25d"
+}

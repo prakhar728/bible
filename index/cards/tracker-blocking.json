@@ -1,0 +1,57 @@
+{
+ "id": "tracker-blocking",
+ "topic": "privacy-product",
+ "name": "Tracker blocking",
+ "when": "either",
+ "say": "Block the hidden trackers while browsing",
+ "what": "A browser or add-on stops requests to known tracking companies. It protects the person using it, not your server. Lists miss new trackers, and blocking can break parts of a page.",
+ "tell": "If you build a blocker: block by maintained lists, show what was blocked, and give a one-tap pause per site. If you build a site: test it with a blocker on, and make sure sign-up, payment and content still work without analytics.",
+ "words": "ad blocker block trackers extension ublock privacy badger pihole",
+ "image": "pictures/tracker-blocking.svg",
+ "aka": [
+  "Tracking protection",
+  "Content blocking"
+ ],
+ "pick": "Pick this if the person, not the site, must defend themselves.",
+ "ready": [
+  {
+   "name": "uBlock Origin",
+   "by": "Raymond Hill",
+   "url": "https://github.com/gorhill/uBlock",
+   "code": "https://github.com/gorhill/uBlock",
+   "licence": "GPL-3.0",
+   "note": "GPL. Chrome needs uBlock Origin Lite now."
+  },
+  {
+   "name": "Privacy Badger",
+   "by": "EFF",
+   "url": "https://privacybadger.org",
+   "code": "https://github.com/EFForg/privacybadger",
+   "licence": "GPL-3.0",
+   "note": "GPL. Learns to block hidden trackers."
+  }
+ ],
+ "links": [
+  "third-party-scripts",
+  "cross-site-tracking",
+  "global-privacy-control"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/Privacy/Guides/Firefox_tracking_protection",
+ "try": {
+  "off": "pictures/tracker-blocking-off.svg",
+  "on": "pictures/tracker-blocking-on.svg",
+  "see": "The same page is loading. On, the trackers never get the call."
+ },
+ "next": [
+  {
+   "ask": "What are you blocking?",
+   "of": [
+    "cross-site-tracking",
+    "browser-fingerprinting",
+    "third-party-scripts"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

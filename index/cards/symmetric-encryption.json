@@ -1,0 +1,52 @@
+{
+ "id": "symmetric-encryption",
+ "topic": "cryptography",
+ "name": "Symmetric encryption",
+ "aka": [
+  "Secret-key encryption"
+ ],
+ "when": "now",
+ "say": "Lock it and unlock it with the same key",
+ "what": "One secret key both scrambles and unscrambles. It is fast and fine for large files. The hard part is getting the key to the other side, and keeping it away from the data.",
+ "tell": "Use an authenticated cipher (AES-GCM or XChaCha20-Poly1305) through a maintained library. Make the key with the library's key generator, never from a typed password directly. Keep the key out of the code and the database.",
+ "words": "secret key encrypt decrypt same key lock file cipher private data scramble",
+ "image": "pictures/symmetric-encryption.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Glossary/Symmetric-key_cryptography",
+ "pick": "Pick this if the same app or person locks and unlocks.",
+ "links": [
+  "encryption-at-rest",
+  "public-key-encryption",
+  "key-derivation"
+ ],
+ "next": [
+  {
+   "ask": "Which cipher?",
+   "of": [
+    "aes-gcm",
+    "xchacha20",
+    "chacha20-poly1305"
+   ]
+  },
+  {
+   "ask": "Which library?",
+   "of": [
+    "libsodium",
+    "web-crypto",
+    "tink",
+    "rustcrypto",
+    "noble-curves",
+    "age-encryption"
+   ]
+  },
+  {
+   "ask": "What goes wrong without care?",
+   "of": [
+    "ecb-penguin",
+    "nonce-reuse",
+    "authenticated-encryption"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

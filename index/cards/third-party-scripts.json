@@ -1,0 +1,34 @@
+{
+ "id": "third-party-scripts",
+ "topic": "privacy-product",
+ "name": "Third-party script audit",
+ "when": "now",
+ "say": "What is all this stuff loading on my site?",
+ "what": "A check of every outside script, font, video and widget your pages load: who it is, what it can see and whether you need it. A third-party script can read the page and may change without telling you.",
+ "tell": "Open the browser’s network tab and list every outside domain. Remove what you don’t use, self-host fonts and libraries, pin files with Subresource Integrity, set a Content Security Policy, and keep outside code off login and payment pages. Repeat at each release.",
+ "words": "trackers on my website tags pixels widgets embeds remove google fonts tag manager",
+ "image": "pictures/third-party-scripts.svg",
+ "pick": "Do this first on an existing site.",
+ "links": [
+  "tracker-blocking",
+  "cross-site-tracking",
+  "supply-chain-attack"
+ ],
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Third_Party_Javascript_Management_Cheat_Sheet.html",
+ "try": {
+  "off": "pictures/third-party-scripts-off.svg",
+  "on": "pictures/third-party-scripts-on.svg",
+  "see": "The same page. On, only the scripts it needs can send data out."
+ },
+ "next": [
+  {
+   "ask": "Which browser rules enforce it?",
+   "of": [
+    "content-security-policy",
+    "subresource-integrity"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

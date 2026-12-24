@@ -1,0 +1,56 @@
+{
+ "id": "zitadel",
+ "topic": "identity-access",
+ "name": "ZITADEL",
+ "when": "either",
+ "say": "Each customer company gets its own login",
+ "what": "An open-source identity platform built around organisations, so each business customer can have its own users and sign-in settings. It is AGPL-licensed, which matters if you change it and offer it as a service.",
+ "tell": "Model each customer as a ZITADEL organisation, connect apps with OpenID Connect or SAML, and use its API to create organisations when customers sign up. Read the AGPL-3.0 licence and its exceptions before you modify and host it.",
+ "words": "b2b multi tenant identity saas sso organisations self hosted auth platform go",
+ "image": "pictures/zitadel.svg",
+ "url": "https://zitadel.com/docs",
+ "links": [
+  "identity-provider",
+  "multi-tenancy",
+  "keycloak"
+ ],
+ "pick": "Pick this for business software where every customer is separate.",
+ "ready": [
+  {
+   "name": "ZITADEL",
+   "by": "ZITADEL",
+   "url": "https://zitadel.com",
+   "code": "https://github.com/zitadel/zitadel",
+   "licence": "AGPL-3.0",
+   "note": "Go. AGPL; some folders Apache or MIT."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do apps talk to it?",
+   "of": [
+    "oidc",
+    "saml"
+   ]
+  },
+  {
+   "ask": "What do customers ask for?",
+   "of": [
+    "scim",
+    "passkey",
+    "device-code-flow"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-takeover",
+    "phishing",
+    "oauth-misconfig"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

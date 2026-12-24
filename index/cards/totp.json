@@ -1,0 +1,50 @@
+{
+ "id": "totp",
+ "topic": "identity-access",
+ "name": "Authenticator app code",
+ "when": "now",
+ "say": "The six numbers that keep changing",
+ "what": "An app and the site share a secret, and both work out a short code from it and the current time, usually every 30 seconds. It works offline and beats texted codes, but a fake site can still ask for it.",
+ "tell": "Implement TOTP (RFC 6238) with a maintained library: show a QR code, confirm one code before switching it on, use 30-second steps, allow at most one step of delay, refuse a reused code, limit attempts, encrypt the secret, and give recovery codes.",
+ "words": "totp google authenticator otp 6 digit code two factor app rotating code qr setup",
+ "image": "pictures/totp.svg",
+ "url": "https://datatracker.ietf.org/doc/html/rfc6238",
+ "aka": [
+  "TOTP",
+  "Time-based one-time password"
+ ],
+ "links": [
+  "two-factor",
+  "phishing-resistant-mfa",
+  "sms-otp-risk"
+ ],
+ "pick": "Pick this as the easy second step when passkeys aren’t possible.",
+ "ready": [
+  {
+   "name": "otp",
+   "by": "Paul Querna",
+   "url": "https://pkg.go.dev/github.com/pquerna/otp",
+   "code": "https://github.com/pquerna/otp",
+   "licence": "Apache-2.0",
+   "note": "Go library for TOTP codes and QR setup."
+  }
+ ],
+ "next": [
+  {
+   "ask": "If the phone is lost?",
+   "of": [
+    "recovery-codes",
+    "security-key"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "phishing",
+    "lost-device"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

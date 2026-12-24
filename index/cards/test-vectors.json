@@ -1,0 +1,31 @@
+{
+ "id": "test-vectors",
+ "topic": "cryptography",
+ "name": "Test vectors",
+ "aka": [
+  "Known-answer tests"
+ ],
+ "when": "later",
+ "say": "Check my crypto code gives the right answers",
+ "what": "Known inputs with the correct outputs, including nasty bad ones that must be rejected. Passing shows your code matches on those cases, not that it is secure.",
+ "tell": "Run the published vectors from the standard and Wycheproof against every algorithm you use or wrap, in CI. Include the invalid cases, and fail the build if any is accepted.",
+ "words": "known answer tests wycheproof expected output conformance kat",
+ "image": "pictures/test-vectors.svg",
+ "url": "https://github.com/C2SP/wycheproof",
+ "ready": [
+  {
+   "name": "Wycheproof",
+   "by": "C2SP",
+   "url": "https://github.com/C2SP/wycheproof",
+   "code": "https://github.com/C2SP/wycheproof",
+   "licence": "Apache-2.0",
+   "note": "Edge-case vectors as JSON files."
+  }
+ ],
+ "links": [
+  "roll-your-own-crypto",
+  "unit-test",
+  "rustcrypto"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "csv-injection",
+ "topic": "web-attacks",
+ "name": "CSV injection",
+ "when": "later",
+ "say": "My export ran a formula in their Excel",
+ "what": "Spreadsheet programs treat a cell starting with = + - or @ as a formula. If users' text goes into your CSV export, opening it can run their formula and leak data from the sheet.",
+ "tell": "When exporting user text, quote every field, double any quotes, and prefix cells that start with = + - @, a tab or a line break with an apostrophe or tab. No fix suits every program, so test in the ones your users open.",
+ "words": "formula injection spreadsheet export excel sheets cell equals sign download",
+ "image": "pictures/csv-injection.svg",
+ "url": "https://community.owasp.org/attacks/CSV_Injection",
+ "pick": "Check this if people download your data as a spreadsheet.",
+ "links": [
+  "csv-export",
+  "csv-quoting",
+  "output-encoding"
+ ],
+ "aka": [
+  "Formula injection"
+ ],
+ "next": [
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "security-regression-test",
+    "secure-code-review"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

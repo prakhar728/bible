@@ -1,0 +1,38 @@
+{
+ "id": "file-upload-attack",
+ "topic": "web-attacks",
+ "name": "Unsafe file upload",
+ "when": "now",
+ "say": "Their “photo” was really a program",
+ "what": "An upload form takes whatever arrives. A file that is really code, or one crafted to break the reader, lands where your server or other visitors will open it. The file name and type label can lie.",
+ "tell": "Allow only the extensions you need and check the content, not just the Content-Type header. Make your own file names, cap the size, store uploads outside the web root or in separate storage, never execute them, and scan if you can.",
+ "words": "upload form web shell fake image double extension profile picture attachment dangerous",
+ "image": "pictures/file-upload-attack.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html",
+ "pick": "Check this if people can upload anything.",
+ "links": [
+  "file-upload",
+  "path-traversal"
+ ],
+ "next": [
+  {
+   "ask": "Which layers do you add?",
+   "of": [
+    "input-allowlist",
+    "file-upload-scanning",
+    "presigned-url",
+    "sandboxing"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "burp-suite",
+    "zap",
+    "penetration-test"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,55 @@
+{
+ "id": "false-positive-triage",
+ "topic": "security-testing",
+ "name": "Finding triage",
+ "when": "later",
+ "say": "The scanner shouted 400 things. Now what?",
+ "what": "Sorting findings into real, not real, and real but accepted for now, with an owner and a reason. Skip it and people stop reading the report; rush it and a true hole gets dismissed.",
+ "tell": "Check whether the code path is reachable, then record one outcome: fix by a date, false positive with proof, or accepted by someone allowed to accept it, with a review date. Fail builds on new findings only.",
+ "words": "alert noise false alarm suppress pile prioritise vex baseline",
+ "image": "pictures/false-positive-triage.svg",
+ "aka": [
+  "Triage"
+ ],
+ "ready": [
+  {
+   "name": "DefectDojo",
+   "by": "DefectDojo",
+   "url": "https://owasp.org/projects/defectdojo",
+   "code": "https://github.com/DefectDojo/django-DefectDojo",
+   "licence": "BSD-3-Clause",
+   "note": "Gathers results from many scanners."
+  }
+ ],
+ "links": [
+  "epss",
+  "alert-fatigue",
+  "static-analysis"
+ ],
+ "try": {
+  "off": "pictures/false-positive-triage-off.svg",
+  "on": "pictures/false-positive-triage-on.svg",
+  "see": "Alarms pile up. On, they are sorted and the one real one stands out."
+ },
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.html",
+ "next": [
+  {
+   "ask": "What do you do about a real one?",
+   "of": [
+    "security-regression-test",
+    "patch-management",
+    "key-rotation"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which goes first?",
+   "of": [
+    "epss",
+    "cvss"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

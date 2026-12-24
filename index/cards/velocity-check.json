@@ -1,0 +1,34 @@
+{
+ "id": "velocity-check",
+ "topic": "threat-response",
+ "name": "Velocity check",
+ "when": "later",
+ "say": "Too many tries in a short time? Stop them",
+ "what": "Counts how often something happens per card, account or device in a time window and acts past a limit, such as five cards tried in a minute. Set it too tight and busy honest users are caught.",
+ "tell": "Count attempts per card, account, IP and device over a short and a long window, counting failures too. Start with limits above normal busy use, ask for an extra check before blocking, and tune from real data.",
+ "words": "rate rules testing stolen cards too many attempts per hour limit fraud",
+ "image": "pictures/velocity-check.svg",
+ "try": {
+  "off": "pictures/velocity-check-off.svg",
+  "on": "pictures/velocity-check-on.svg",
+  "see": "Someone tries card after card. On, only three a minute get in."
+ },
+ "url": "https://docs.stripe.com/radar/rules/reference",
+ "links": [
+  "rate",
+  "fraud-detection",
+  "bot-abuse"
+ ],
+ "pick": "Pick this first: simple counting rules that are easy to explain.",
+ "next": [
+  {
+   "ask": "What is it part of?",
+   "of": [
+    "fraud-detection",
+    "anomaly-detection-security"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

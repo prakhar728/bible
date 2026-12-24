@@ -1,0 +1,48 @@
+{
+ "id": "differential-privacy",
+ "topic": "privacy-tech",
+ "name": "Differential privacy",
+ "when": "either",
+ "say": "Share stats that can't expose one person",
+ "what": "Carefully sized random noise is added to results, so they look almost the same with or without any one person. Totals over big groups stay useful; small groups get blurry, and each release spends privacy.",
+ "tell": "Use a tested library, not hand-rolled noise. Define what one person is in the data, limit how much each can contribute, choose epsilon and record it. Publish only the noisy results and keep raw data locked.",
+ "words": "dp epsilon noise private statistics safe aggregates census release numbers",
+ "image": "pictures/differential-privacy.svg",
+ "links": [
+  "privacy-budget",
+  "local-differential-privacy",
+  "opendp"
+ ],
+ "url": "https://csrc.nist.gov/pubs/sp/800/226/final",
+ "aka": [
+  "DP"
+ ],
+ "seen": "The US 2020 census added noise this way.",
+ "try": {
+  "off": "pictures/differential-privacy-off.svg",
+  "on": "pictures/differential-privacy-on.svg",
+  "see": "One person leaves. Off, the change in total is exactly their value."
+ },
+ "pick": "Pick this to publish numbers or charts about many people.",
+ "ready": [
+  {
+   "name": "Google differential privacy",
+   "by": "Google",
+   "url": "https://github.com/google/differential-privacy",
+   "code": "https://github.com/google/differential-privacy",
+   "licence": "Apache-2.0",
+   "note": "C++, Go, Java. Noisy counts and sums."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How much noise, and where?",
+   "of": [
+    "privacy-budget",
+    "local-differential-privacy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

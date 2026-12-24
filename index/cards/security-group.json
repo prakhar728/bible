@@ -1,0 +1,33 @@
+{
+ "id": "security-group",
+ "topic": "infra-security",
+ "name": "Security group",
+ "when": "now",
+ "say": "Only open the doors I actually need",
+ "what": "A cloud firewall wrapped around a server or service, listing what may connect in and out. Amazon’s start with nothing allowed in and everything allowed out. One careless rule open to the whole world undoes it.",
+ "tell": "Allow inbound traffic only on the ports the service really serves. Never open SSH, RDP or a database to 0.0.0.0/0 (the whole internet); refer to the calling service’s group instead of IP ranges where the cloud allows it. Delete unused rules and narrow outbound ones.",
+ "words": "inbound rules aws cloud instance allow 0.0.0.0/0 open 22 exposed",
+ "image": "pictures/security-group.svg",
+ "try": {
+  "off": "pictures/security-group-off.svg",
+  "on": "pictures/security-group-on.svg",
+  "see": "Strangers try the doors. On, only the web door opens."
+ },
+ "url": "https://docs.aws.amazon.com/vpc/latest/userguide/security-group-rules.html",
+ "links": [
+  "firewall",
+  "private-subnet",
+  "network-policy"
+ ],
+ "pick": "Start here on a cloud server: close every unused port.",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How will you check it stays closed?",
+   "of": [
+    "prowler",
+    "iac-scanning"
+   ]
+  }
+ ]
+}

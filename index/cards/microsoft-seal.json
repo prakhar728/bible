@@ -1,0 +1,29 @@
+{
+ "id": "microsoft-seal",
+ "topic": "privacy-tech",
+ "name": "Microsoft SEAL",
+ "when": "either",
+ "say": "Encrypted sums in C++ or .NET",
+ "what": "Microsoft's library for adding and multiplying encrypted whole numbers (BFV, BGV) or approximate decimals (CKKS). Smaller in scope than others, and it expects you to choose parameters.",
+ "tell": "Use SEAL 4.4 or later, which its makers call a critical security update. Pick BFV or BGV for exact values and CKKS only where small errors are fine. Read its SECURITY.md before production; the old NuGet package is not updated.",
+ "words": "seal microsoft c++ dotnet c# bfv bgv ckks library encrypted arithmetic",
+ "image": "pictures/microsoft-seal.svg",
+ "links": [
+  "openfhe",
+  "tfhe-rs",
+  "homomorphic-encryption"
+ ],
+ "url": "https://github.com/microsoft/SEAL",
+ "pick": "Pick this for C++ or .NET and simple adding and multiplying.",
+ "ready": [
+  {
+   "name": "Microsoft SEAL",
+   "by": "Microsoft",
+   "url": "https://github.com/microsoft/SEAL",
+   "code": "https://github.com/microsoft/SEAL",
+   "licence": "MIT",
+   "note": "Well-known C++ library. Use 4.4 or later."
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "admission-control",
+ "topic": "infra-security",
+ "name": "Admission control",
+ "when": "later",
+ "say": "Refuse bad setups before they start",
+ "what": "A checkpoint in Kubernetes that inspects every request to create or change something and can change or reject it. It stops risky setups from ever running. A broken or unreachable checkpoint can block all deployments.",
+ "tell": "Enforce cluster rules at admission: no privileged pods, only images from your registry, required resource limits and labels. Start in audit or warn mode, fix what is already running, then enforce. Decide what happens if a policy webhook is down.",
+ "words": "k8s webhooks policy gate reject deployment validating mutating cluster rules",
+ "image": "pictures/admission-control.svg",
+ "try": {
+  "off": "pictures/admission-control-off.svg",
+  "on": "pictures/admission-control-on.svg",
+  "see": "A risky pod asks to run. On, the gate turns it away."
+ },
+ "url": "https://kubernetes.io/docs/reference/access-authn-authz/admission-controllers/",
+ "links": [
+  "policy-as-code",
+  "kubernetes",
+  "kyverno"
+ ],
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "What will check each request?",
+   "of": [
+    "pod-security-standards",
+    "kyverno",
+    "open-policy-agent"
+   ]
+  }
+ ]
+}

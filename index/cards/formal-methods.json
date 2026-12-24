@@ -1,0 +1,42 @@
+{
+ "id": "formal-methods",
+ "topic": "security-testing",
+ "name": "Formal verification",
+ "when": "later",
+ "say": "Prove it can never happen, not just test",
+ "what": "Writing down what must always be true and using a tool to prove it for all cases, or show one that breaks it. The proof is only as good as that statement and the model checked.",
+ "tell": "Keep it for small, costly-to-get-wrong parts: protocols, money rules, permission logic. State the property in plain words first. TLA+ checks designs, Dafny verifies code written in it, Kani checks Rust.",
+ "words": "formal methods proof model checking specification mathematically prove correct",
+ "image": "pictures/formal-methods.svg",
+ "ready": [
+  {
+   "name": "TLA+ tools",
+   "by": "TLA+ project",
+   "url": "https://lamport.azurewebsites.net/tla/tla.html",
+   "code": "https://github.com/tlaplus/tlaplus",
+   "licence": "MIT",
+   "note": "Checks designs of concurrent systems."
+  },
+  {
+   "name": "Dafny",
+   "by": "Dafny team",
+   "url": "https://dafny.org",
+   "code": "https://github.com/dafny-lang/dafny",
+   "licence": "MIT",
+   "note": "A language with a built-in verifier."
+  },
+  {
+   "name": "Kani",
+   "by": "Kani team",
+   "url": "https://model-checking.github.io/kani/",
+   "code": "https://github.com/model-checking/kani",
+   "licence": "Apache-2.0",
+   "note": "Model checker for Rust."
+  }
+ ],
+ "links": [
+  "formal-verification-contract"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Formal_verification",
+ "colour": "#f5a25d"
+}

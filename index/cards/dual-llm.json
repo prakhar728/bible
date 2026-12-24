@@ -1,0 +1,18 @@
+{
+ "id": "dual-llm",
+ "topic": "ai-security",
+ "name": "Dual LLM pattern",
+ "when": "later",
+ "say": "Let one AI read the risky stuff, not act",
+ "what": "Two models: one with tools that never sees untrusted text, and a locked-up one that reads it and has no tools. Code passes results along as labels such as $summary. Strong, but harder to build and less flexible.",
+ "tell": "Split the work: a privileged model plans and calls tools from the user’s request only; a quarantined model, with no tools, processes outside content. Keep its output in variables your code substitutes, never paste it back into the planner’s prompt.",
+ "words": "quarantined privileged two models camel pattern design defence",
+ "image": "pictures/dual-llm.svg",
+ "url": "https://simonwillison.net/2023/Apr/25/dual-llm-pattern/",
+ "links": [
+  "indirect-prompt-injection",
+  "structured-output"
+ ],
+ "pick": "When you can design the whole app around it.",
+ "colour": "#ee8db6"
+}

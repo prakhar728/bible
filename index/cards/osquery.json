@@ -1,0 +1,36 @@
+{
+ "id": "osquery",
+ "topic": "threat-response",
+ "name": "osquery",
+ "when": "either",
+ "say": "Ask all my computers a question",
+ "what": "Lets you query a computer like a database: what is running, what is installed, who is logged in. Great for checking many machines. On its own it only answers; it doesn’t block anything.",
+ "tell": "Run osqueryd with scheduled queries for new startup items, listening ports, installed software and disk encryption. Send results to a central log store, and use a fleet manager if you have many machines.",
+ "words": "sql computers query endpoint visibility fleet processes installed software",
+ "image": "pictures/osquery.svg",
+ "url": "https://osquery.readthedocs.io/en/stable/",
+ "ready": [
+  {
+   "name": "osquery",
+   "by": "osquery project",
+   "url": "https://osquery.io",
+   "code": "https://github.com/osquery/osquery",
+   "licence": "Apache-2.0",
+   "note": "Or GPL-2.0, your choice."
+  },
+  {
+   "name": "Fleet",
+   "by": "Fleet",
+   "url": "https://fleetdm.com",
+   "code": "https://github.com/fleetdm/fleet",
+   "licence": "MIT",
+   "note": "Manages osquery; ee/ folder is paid."
+  }
+ ],
+ "links": [
+  "endpoint-detection",
+  "siem"
+ ],
+ "pick": "Pick this to ask questions with SQL, not to block attacks.",
+ "colour": "#f98b74"
+}

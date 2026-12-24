@@ -1,0 +1,23 @@
+{
+ "id": "nonce-reuse",
+ "topic": "cryptography",
+ "name": "Nonce reuse",
+ "when": "now",
+ "say": "I used the same starting number twice",
+ "what": "A nonce is a number meant to be used once with a key. Repeat it and two messages can be compared to leak their contents; with AES-GCM, forgeries can follow too.",
+ "tell": "Never repeat a nonce under one key. Use a random 24-byte nonce (XChaCha20) or a counter that survives restarts and is not shared between servers. After restoring a backup or cloning a machine, change the key if a counter could rewind.",
+ "words": "same iv twice initialization vector repeated keystream leak mistake",
+ "image": "pictures/nonce-reuse.svg",
+ "try": {
+  "off": "pictures/nonce-reuse-off.svg",
+  "on": "pictures/nonce-reuse-on.svg",
+  "see": "Lay two locked pages on top of each other. On, a repeated nonce lets the words show."
+ },
+ "url": "https://www.rfc-editor.org/rfc/rfc5116",
+ "links": [
+  "xchacha20",
+  "secure-random",
+  "aes-gcm"
+ ],
+ "colour": "#74a9f7"
+}

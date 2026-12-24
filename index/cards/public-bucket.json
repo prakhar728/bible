@@ -1,0 +1,28 @@
+{
+ "id": "public-bucket",
+ "topic": "infra-security",
+ "name": "Public bucket",
+ "when": "now",
+ "say": "Anyone with the link can see our files",
+ "what": "A cloud storage bucket left readable, or even writable, by the whole internet. A classic way for customer files to leak. New Amazon S3 buckets block public access by default, but settings and policies can open them.",
+ "tell": "Keep buckets private and switch on the account-wide public access block. Share single files with short-lived signed links, serve public website files through a CDN or a bucket used for nothing else, and scan for public buckets regularly.",
+ "words": "s3 open storage leak exposed files data breach misconfigured blob acl",
+ "image": "pictures/public-bucket.svg",
+ "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html",
+ "links": [
+  "object-storage",
+  "cloud-posture",
+  "least-privilege"
+ ],
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How will you catch the next one?",
+   "of": [
+    "prowler",
+    "cloud-posture"
+   ],
+   "maybe": true
+  }
+ ]
+}

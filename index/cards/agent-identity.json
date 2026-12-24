@@ -1,0 +1,28 @@
+{
+ "id": "agent-identity",
+ "topic": "identity-access",
+ "name": "Agent identity",
+ "when": "later",
+ "say": "Know which bot did that, and for whom",
+ "what": "Giving each AI agent its own identity, owner and permissions, instead of letting it use a person’s login. Then you can see what it did and switch it off. Standards here are still young.",
+ "tell": "Give each agent its own identity with a named human owner, only the permissions its task needs, and short-lived tokens. When it acts for a user, keep both identities in the token and the log, require approval for risky actions, and make it easy to disable.",
+ "words": "bot login non human identity llm permissions mcp authorization nhi agent id",
+ "image": "pictures/agent-identity.svg",
+ "url": "https://learn.microsoft.com/en-us/entra/agent-id/what-are-agent-identities",
+ "links": [
+  "least-privilege",
+  "audit-log",
+  "service-account"
+ ],
+ "next": [
+  {
+   "ask": "How does the agent get access?",
+   "of": [
+    "delegated-access",
+    "workload-identity",
+    "scoped-api-key"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

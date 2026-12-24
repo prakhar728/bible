@@ -1,0 +1,36 @@
+{
+ "id": "excessive-agency",
+ "topic": "ai-security",
+ "name": "Excessive agency",
+ "when": "now",
+ "say": "My bot can do far more than it needs",
+ "what": "An AI given more tools, access or freedom than its job needs. Then a wrong guess or a planted instruction can do real damage: deleting, sending, buying. The fix is giving it less.",
+ "tell": "Give the agent only the tools the task needs, each with the narrowest access, acting as the current user. Remove open-ended tools such as “run any command”, check permissions in the service being called, and require approval for high-impact actions.",
+ "words": "too much power permissions autonomy agent deleted my files over privileged tools",
+ "image": "pictures/excessive-agency.svg",
+ "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM03_ExcessiveAgency.md",
+ "links": [
+  "least-privilege",
+  "tool-calling"
+ ],
+ "pick": "If it can send, delete, pay or change things.",
+ "next": [
+  {
+   "ask": "How do you rein it in?",
+   "of": [
+    "tool-permission",
+    "human-approval",
+    "agent-sandbox"
+   ]
+  },
+  {
+   "ask": "How do you test for it?",
+   "of": [
+    "promptfoo-redteam",
+    "garak"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

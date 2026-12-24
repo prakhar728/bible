@@ -1,0 +1,29 @@
+{
+ "id": "opacus",
+ "topic": "private-ai",
+ "name": "Opacus",
+ "when": "either",
+ "say": "Add privacy noise to my PyTorch training",
+ "what": "A library that turns ordinary PyTorch training into differentially private training and keeps track of the privacy spent. Not every layer is supported, training uses more memory and accuracy usually drops.",
+ "tell": "Wrap the model, optimiser and data loader with Opacus's PrivacyEngine, fix any unsupported layers its checker reports, choose a clipping norm and target epsilon and delta, and report the final values with the accuracy.",
+ "words": "pytorch differential privacy library privacyengine dp training epsilon",
+ "image": "pictures/opacus.svg",
+ "url": "https://opacus.ai",
+ "ready": [
+  {
+   "name": "Opacus",
+   "by": "Meta",
+   "url": "https://opacus.ai",
+   "code": "https://github.com/meta-pytorch/opacus",
+   "licence": "Apache-2.0",
+   "note": "Private training for PyTorch."
+  }
+ ],
+ "links": [
+  "dp-sgd",
+  "differential-privacy",
+  "opendp"
+ ],
+ "pick": "You already train with PyTorch.",
+ "colour": "#a793f5"
+}

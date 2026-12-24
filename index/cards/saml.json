@@ -1,0 +1,34 @@
+{
+ "id": "saml",
+ "topic": "identity-access",
+ "name": "SAML",
+ "when": "either",
+ "say": "The big client wants their company login",
+ "what": "An older sign-in standard based on signed XML messages, still what many large companies ask for. It works, but checking the signatures is notoriously easy to get wrong, so never write that part yourself.",
+ "tell": "Support SAML 2.0 when business customers need it. Use a maintained library or identity provider, never your own XML checking. Verify the signature, issuer, audience, timestamps and replay, and set each customer up as their own connection.",
+ "words": "saml2 enterprise sso assertion okta company login metadata service provider corporate",
+ "image": "pictures/saml.svg",
+ "url": "https://en.wikipedia.org/wiki/SAML_2.0",
+ "aka": [
+  "Security Assertion Markup Language"
+ ],
+ "links": [
+  "oidc",
+  "single-sign-on",
+  "scim"
+ ],
+ "pick": "Pick this when a customer’s IT team asks for it by name.",
+ "next": [
+  {
+   "ask": "Who speaks SAML for you?",
+   "of": [
+    "keycloak",
+    "authentik",
+    "zitadel",
+    "better-auth",
+    "ory"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

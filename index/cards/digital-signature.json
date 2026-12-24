@@ -1,0 +1,46 @@
+{
+ "id": "digital-signature",
+ "topic": "cryptography",
+ "name": "Digital signature",
+ "when": "now",
+ "say": "Prove it was me and nobody edited it",
+ "what": "You sign with a private key; anyone with the public key can check it. It shows who signed and that nothing changed. It hides nothing, and means little if people have the wrong public key.",
+ "tell": "Sign the exact bytes, including what it is for (app, network, expiry) so it can't be replayed. Verify before reading. Publish public keys through a trusted channel and plan key replacement. Keep the method swappable; for years-long trust look at ML-DSA.",
+ "words": "sign verify authenticity public key proof who sent it tamper evident",
+ "image": "pictures/digital-signature.svg",
+ "try": {
+  "off": "pictures/digital-signature-off.svg",
+  "on": "pictures/digital-signature-on.svg",
+  "see": "Someone changes the amount after signing. On, the check fails."
+ },
+ "url": "https://en.wikipedia.org/wiki/Digital_signature",
+ "pick": "Pick this if anyone must be able to check it.",
+ "links": [
+  "post-quantum",
+  "e-signature",
+  "hmac"
+ ],
+ "next": [
+  {
+   "ask": "Which signature method?",
+   "of": [
+    "ed25519",
+    "ml-dsa",
+    "ecdsa",
+    "rsa",
+    "schnorr-signature",
+    "bls-signature"
+   ]
+  },
+  {
+   "ask": "What should you know first?",
+   "of": [
+    "test-vectors",
+    "constant-time",
+    "secp256k1"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

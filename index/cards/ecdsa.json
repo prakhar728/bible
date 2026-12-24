@@ -1,0 +1,31 @@
+{
+ "id": "ecdsa",
+ "topic": "cryptography",
+ "name": "ECDSA",
+ "when": "either",
+ "say": "The older curve signature many systems expect",
+ "what": "A widely deployed elliptic-curve signature, used in certificates and blockchains. Each signature needs a secret number: reuse or guessable values can expose the private key.",
+ "tell": "Use it when a standard or chain requires it, with a library that derives the per-signature number deterministically (RFC 6979) or has a tested random source. Don't treat signature bytes as a unique id. Make the algorithm easy to swap and check current guidance.",
+ "words": "elliptic curve signing p256 es256 nist signature k value",
+ "image": "pictures/ecdsa.svg",
+ "url": "https://csrc.nist.gov/pubs/fips/186-5/final",
+ "pick": "Pick this when the other system requires it.",
+ "links": [
+  "post-quantum",
+  "secp256k1",
+  "secure-random"
+ ],
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "web-crypto",
+    "openssl",
+    "noble-curves",
+    "rustcrypto",
+    "tink"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

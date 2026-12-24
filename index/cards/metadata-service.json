@@ -1,0 +1,28 @@
+{
+ "id": "metadata-service",
+ "topic": "infra-security",
+ "name": "Instance metadata service",
+ "when": "later",
+ "say": "Can someone steal my server’s cloud keys?",
+ "what": "A private address every cloud server can ask for facts about itself, including temporary credentials. If your app can be tricked into fetching a URL, an attacker may get those keys.",
+ "tell": "Require the token-based version of the metadata service (AWS: IMDSv2) and keep its hop limit as low as your setup allows. Give the server’s role very few rights, and stop user-supplied URLs from reaching link-local and private addresses.",
+ "words": "imds 169.254.169.254 imdsv2 ssrf cloud credentials role stolen ec2",
+ "image": "pictures/metadata-service.svg",
+ "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-service.html",
+ "links": [
+  "ssrf",
+  "workload-identity",
+  "least-privilege"
+ ],
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "How do you protect it?",
+   "of": [
+    "least-privilege",
+    "egress-filtering",
+    "input-allowlist"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "k-anonymity",
+ "topic": "privacy-tech",
+ "name": "K-anonymity",
+ "when": "either",
+ "say": "Blur rows so nobody stands out",
+ "what": "Each record is blurred until it matches at least k-1 others on details such as age and postcode. It can still leak: if a whole group shares a diagnosis, or outsiders know more than you guessed, people are exposed.",
+ "tell": "List the columns an outsider could know, then widen or suppress them until every combination has at least k rows. Pick k for your data and the rules where you are; there is no safe default. Check sensitive values differ in each group, and review before any second release.",
+ "words": "generalise suppress group blend in quasi identifiers l-diversity crowd table release",
+ "image": "pictures/k-anonymity.svg",
+ "links": [
+  "data-anonymization",
+  "reidentification",
+  "differential-privacy"
+ ],
+ "url": "https://en.wikipedia.org/wiki/K-anonymity",
+ "seen": "Have I Been Pwned uses it to check passwords privately.",
+ "try": {
+  "off": "pictures/k-anonymity-off.svg",
+  "on": "pictures/k-anonymity-on.svg",
+  "see": "Look for the one who is 34. On, several rows look exactly alike."
+ },
+ "pick": "Pick this when you must hand over rows, not just totals.",
+ "ready": [
+  {
+   "name": "ARX",
+   "by": "ARX team",
+   "url": "https://arx.deidentifier.org/",
+   "code": "https://github.com/arx-deidentifier/arx",
+   "licence": "Apache-2.0",
+   "note": "Desktop tool and Java library."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "reidentification",
+    "differencing-attack"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

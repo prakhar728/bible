@@ -1,0 +1,29 @@
+{
+ "id": "wireguard",
+ "topic": "private-messaging",
+ "name": "WireGuard",
+ "when": "either",
+ "say": "Make my own fast VPN",
+ "what": "A small, modern VPN protocol: each end has a key pair and packets travel encrypted over UDP. It doesn't disguise itself, so a network can block it, whoever runs the other end sees where you go, and by default it isn't post-quantum.",
+ "tell": "Generate a key pair per device and never copy private keys between them. List each peer's allowed addresses, open one UDP port on the server, add a keepalive for peers behind NAT, and remove a lost device's key. For long-lived secrets add a pre-shared key per peer. Not an anonymity or censorship tool.",
+ "words": "tunnel self hosted server peer keys wg",
+ "image": "pictures/wireguard.svg",
+ "url": "https://www.wireguard.com/",
+ "links": [
+  "vpn",
+  "mesh-vpn",
+  "post-quantum"
+ ],
+ "pick": "Pick this to run your own VPN between machines you control.",
+ "ready": [
+  {
+   "name": "wireguard-go",
+   "by": "WireGuard project",
+   "url": "https://www.wireguard.com/",
+   "code": "https://github.com/WireGuard/wireguard-go",
+   "licence": "MIT",
+   "note": "Userspace version in Go."
+  }
+ ],
+ "colour": "#78cc8f"
+}

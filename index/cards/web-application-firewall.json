@@ -1,0 +1,44 @@
+{
+ "id": "web-application-firewall",
+ "topic": "infra-security",
+ "name": "Web application firewall",
+ "aka": [
+  "WAF"
+ ],
+ "when": "later",
+ "say": "Block attacks before they reach my app",
+ "what": "A filter in front of a website that inspects each request and blocks ones that look like attacks. It buys time and stops common probes, but it can be bypassed, can block real users, and does not fix the bug.",
+ "tell": "Put a web application firewall in front of the app. Start with a standard rule set in log-only mode, review false alarms, then switch to blocking. Add narrow temporary rules for known holes and still fix the code. Keep the app unreachable except through the filter.",
+ "words": "waf filter malicious traffic virtual patch modsecurity owasp rules cloudflare",
+ "image": "pictures/web-application-firewall.svg",
+ "try": {
+  "off": "pictures/web-application-firewall-off.svg",
+  "on": "pictures/web-application-firewall-on.svg",
+  "see": "One request carries an attack. On, the filter stops it at the door."
+ },
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Virtual_Patching_Cheat_Sheet.html",
+ "links": [
+  "coraza",
+  "ddos-protection",
+  "firewall"
+ ],
+ "pick": "Add this to block common attacks while you fix the code.",
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "What can still get through?",
+   "of": [
+    "business-logic-flaw",
+    "broken-access-control"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which one can you run yourself?",
+   "of": [
+    "coraza"
+   ],
+   "maybe": true
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "spiffe",
+ "topic": "identity-access",
+ "name": "SPIFFE",
+ "when": "later",
+ "say": "Every service gets its own ID card",
+ "what": "An open standard for naming services and issuing them short-lived certificates or tokens automatically, wherever they run. SPIRE is its reference system. Powerful for many services, heavy for a few.",
+ "tell": "Give each workload a SPIFFE ID and let SPIRE issue and rotate its identity after checking where it runs. Services accept only the IDs they expect. Plan the SPIRE server as critical infrastructure, with backups and more than one instance.",
+ "words": "spire svid service identity certificates workload attestation cncf k8s",
+ "image": "pictures/spiffe.svg",
+ "url": "https://spiffe.io/docs/latest/spiffe-about/overview/",
+ "links": [
+  "workload-identity",
+  "mutual-tls",
+  "zero-trust"
+ ],
+ "pick": "Pick this for many services across clusters or clouds.",
+ "ready": [
+  {
+   "name": "SPIRE",
+   "by": "SPIFFE project (CNCF)",
+   "url": "https://spiffe.io",
+   "code": "https://github.com/spiffe/spire",
+   "licence": "Apache-2.0",
+   "note": "Go. Issues and rotates SPIFFE identities."
+  }
+ ],
+ "colour": "#a793f5"
+}

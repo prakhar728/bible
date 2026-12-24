@@ -1,0 +1,24 @@
+{
+ "id": "tokenisation-data",
+ "topic": "privacy-tech",
+ "name": "Data tokenisation",
+ "when": "either",
+ "say": "Keep real ID numbers in one locked place",
+ "what": "A sensitive value is swapped for a meaningless token; the real one sits in a guarded vault. Other systems work with the token. The vault becomes the thing to protect.",
+ "tell": "Make tokens random, not derived from the value. Keep the vault separate, encrypted and audited, allow only a few services to turn tokens back, and rate-limit that. For card payments, let your payment provider do it.",
+ "words": "token vault swap sensitive value stand-in national id ssn detokenise pci",
+ "image": "pictures/tokenisation-data.svg",
+ "links": [
+  "tokenization",
+  "data-masking",
+  "envelope-encryption"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Tokenization_(data_security)",
+ "try": {
+  "off": "pictures/tokenisation-data-off.svg",
+  "on": "pictures/tokenisation-data-on.svg",
+  "see": "A thief copies your app database. On, it holds only stand-ins."
+ },
+ "pick": "Pick this if a few services must get the real value back.",
+ "colour": "#ee8db6"
+}

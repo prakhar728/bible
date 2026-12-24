@@ -1,0 +1,26 @@
+{
+ "id": "ecb-penguin",
+ "topic": "cryptography",
+ "name": "ECB mode",
+ "aka": [
+  "Electronic codebook"
+ ],
+ "when": "now",
+ "say": "Why can I still see the picture in it?",
+ "what": "The simplest way to run a block cipher: each block is locked on its own, so identical blocks look identical afterwards and patterns show through. It should not be used for real data.",
+ "tell": "Never use ECB. Look for \"ECB\" in code and library settings, including defaults that pick it when you name only AES, and replace it with an authenticated mode such as AES-GCM, then re-encrypt old data.",
+ "words": "electronic codebook pattern leak penguin block cipher mistake aes default",
+ "image": "pictures/ecb-penguin.svg",
+ "try": {
+  "off": "pictures/ecb-penguin-off.svg",
+  "on": "pictures/ecb-penguin-on.svg",
+  "see": "The same picture locked two ways. On (ECB), the shape still shows."
+ },
+ "url": "https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation",
+ "links": [
+  "authenticated-encryption",
+  "aes-gcm",
+  "symmetric-encryption"
+ ],
+ "colour": "#74a9f7"
+}

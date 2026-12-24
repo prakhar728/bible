@@ -1,0 +1,35 @@
+{
+ "id": "oauth-misconfig",
+ "topic": "web-attacks",
+ "name": "OAuth redirect mistake",
+ "when": "later",
+ "say": "“Sign in with” sent the code to a stranger",
+ "what": "After sign-in, the provider sends a one-time code back to an address you registered. Allow wildcards or loose matching, or skip the protections, and someone else can receive it or swap in their own.",
+ "tell": "Register exact redirect addresses, with no wildcards or open redirects behind them. Use the authorization code flow with PKCE, tie each response to the browser that started it (state or nonce), and use a well-kept library.",
+ "words": "oauth redirect uri wildcard authorization code stolen state parameter sign in with hole",
+ "image": "pictures/oauth-misconfig.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc9700.html",
+ "pick": "Check this if you added “Sign in with” buttons.",
+ "links": [
+  "social-login",
+  "open-redirect"
+ ],
+ "next": [
+  {
+   "ask": "What protects the sign-in?",
+   "of": [
+    "oauth-pkce",
+    "auth-library"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "burp-suite",
+    "penetration-test"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

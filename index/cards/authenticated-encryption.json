@@ -1,0 +1,26 @@
+{
+ "id": "authenticated-encryption",
+ "topic": "cryptography",
+ "name": "Authenticated encryption",
+ "aka": [
+  "AEAD"
+ ],
+ "when": "now",
+ "say": "Stop anyone changing the locked data",
+ "what": "Encryption that also seals the data: if a single bit was altered, opening it fails. Plain encryption only hides, so an attacker may change what it says without ever reading it.",
+ "tell": "Use an authenticated mode or call (AES-GCM, ChaCha20-Poly1305, libsodium secretbox). If verification fails, return an error and use none of the output. Put context such as the user or record id in the associated data, so a sealed value cannot be moved elsewhere.",
+ "words": "aead tamper proof integrity seal tag modified ciphertext detect changes",
+ "image": "pictures/authenticated-encryption.svg",
+ "try": {
+  "off": "pictures/authenticated-encryption-off.svg",
+  "on": "pictures/authenticated-encryption-on.svg",
+  "see": "Someone edits the locked message. On, the broken seal gets it rejected."
+ },
+ "url": "https://en.wikipedia.org/wiki/Authenticated_encryption",
+ "links": [
+  "aes-gcm",
+  "chacha20-poly1305",
+  "hmac"
+ ],
+ "colour": "#74a9f7"
+}

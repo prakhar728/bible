@@ -1,0 +1,33 @@
+{
+ "id": "security-key",
+ "topic": "identity-access",
+ "name": "Security key",
+ "when": "either",
+ "say": "A little USB key I tap to log in",
+ "what": "A small physical device that holds a login secret and signs only for the real site. Plug it in or tap it, then touch. Very hard to steal remotely, but it can be lost, so register two.",
+ "tell": "Support security keys through WebAuthn. Ask people to register at least two, let them name and remove each one, require a PIN or other user check for sensitive accounts, and never make a single key the only way back in.",
+ "words": "yubikey hardware key usb fido tap token physical two factor titan solokey nitrokey",
+ "image": "pictures/security-key.svg",
+ "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+ "aka": [
+  "Hardware security key",
+  "FIDO2 key"
+ ],
+ "links": [
+  "passkey",
+  "recovery-codes",
+  "break-glass"
+ ],
+ "pick": "Pick this for admins and high-value accounts.",
+ "ready": [
+  {
+   "name": "SimpleWebAuthn",
+   "by": "Matthew Miller",
+   "url": "https://simplewebauthn.dev",
+   "code": "https://github.com/MasterKale/SimpleWebAuthn",
+   "licence": "MIT",
+   "note": "Add security key sign-in to your site."
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "permission-aware-rag",
+ "topic": "private-ai",
+ "name": "Permission-aware RAG",
+ "when": "now",
+ "say": "Only answer from files that person may see",
+ "what": "Search results are filtered by the asker's access rights before anything reaches the model. Without this, a bot can quote a payroll file to anyone. Permissions copied from another system can go stale, so revoking access must reach the index.",
+ "tell": "Store an owner or access list with every chunk, check the signed-in user's rights at query time, and put only allowed passages in the prompt. Never rely on the model to withhold. Test with two users, and after removing access.",
+ "words": "access control documents bot leaks salary authorization filter retrieval acl per user",
+ "image": "pictures/permission-aware-rag.svg",
+ "aka": [
+  "RAG authorization"
+ ],
+ "try": {
+  "off": "pictures/permission-aware-rag-off.svg",
+  "on": "pictures/permission-aware-rag-on.svg",
+  "see": "A new starter asks about pay. Watch which pages reach the AI."
+ },
+ "url": "https://openfga.dev/docs/modeling/agents/rag-authorization",
+ "ready": [
+  {
+   "name": "OpenFGA",
+   "by": "OpenFGA",
+   "url": "https://openfga.dev",
+   "code": "https://github.com/openfga/openfga",
+   "licence": "Apache-2.0",
+   "note": "Per-document permission checks."
+  },
+  {
+   "name": "SpiceDB",
+   "by": "AuthZed",
+   "url": "https://authzed.com/spicedb",
+   "code": "https://github.com/authzed/spicedb",
+   "licence": "Apache-2.0",
+   "note": "Permissions database, Zanzibar style."
+  }
+ ],
+ "links": [
+  "roles-and-permissions",
+  "row-level-security"
+ ],
+ "next": [
+  {
+   "ask": "How do you filter?",
+   "of": [
+    "row-level-security"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

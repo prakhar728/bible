@@ -1,0 +1,26 @@
+{
+ "id": "attested-tls",
+ "topic": "confidential-computing",
+ "name": "Attested TLS",
+ "aka": [
+  "RA-TLS"
+ ],
+ "when": "later",
+ "say": "Make sure my connection ends inside the box",
+ "what": "A secure connection tied to attestation, so you know the other end of the encryption is the checked code and not a proxy in front of it. There is no single finished standard yet.",
+ "tell": "Bind the TLS key to the attestation by putting a hash of its public key in the quote, and terminate TLS inside the TEE. Verify both before sending data. Use a maintained design such as RA-TLS in Gramine; the IETF SEAT group is working on a standard.",
+ "words": "ratls secure channel end inside connection proof https",
+ "image": "pictures/attested-tls.svg",
+ "try": {
+  "off": "pictures/attested-tls-off.svg",
+  "on": "pictures/attested-tls-on.svg",
+  "see": "Off, encryption stops at a box in front that reads it. On, it ends inside the enclave."
+ },
+ "url": "https://datatracker.ietf.org/wg/seat/about/",
+ "links": [
+  "remote-attestation",
+  "attestation-quote",
+  "tee-inference"
+ ],
+ "colour": "#56c7c0"
+}

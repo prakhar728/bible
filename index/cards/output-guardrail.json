@@ -1,0 +1,33 @@
+{
+ "id": "output-guardrail",
+ "topic": "ai-security",
+ "name": "Output guardrail",
+ "when": "later",
+ "say": "Check the answer before anyone sees it",
+ "what": "A check on what comes out of the model, before it reaches a person, page or program. It can hide keys or personal data and refuse unsafe text. An extra layer: it misses things, and streaming sends words early.",
+ "tell": "Treat model output as untrusted input. Validate its format, escape it before showing it in HTML, never run it as code or SQL directly, scan for secrets and personal data, and hold back high-risk streamed text until it has passed.",
+ "words": "response filter moderation before display redact answer sanitise improper output handling",
+ "image": "pictures/output-guardrail.svg",
+ "try": {
+  "off": "pictures/output-guardrail-off.svg",
+  "on": "pictures/output-guardrail-on.svg",
+  "see": "The reply holds a secret key. On, it is blacked out before it leaves."
+ },
+ "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM10_ImproperOutputHandling.md",
+ "links": [
+  "guardrails",
+  "input-guardrail",
+  "xss"
+ ],
+ "pick": "An extra layer before anything leaves. It can miss.",
+ "next": [
+  {
+   "ask": "What does the checking?",
+   "of": [
+    "llama-guard",
+    "nemo-guardrails"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

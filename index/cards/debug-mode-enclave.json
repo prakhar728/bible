@@ -1,0 +1,23 @@
+{
+ "id": "debug-mode-enclave",
+ "topic": "confidential-computing",
+ "name": "Enclave debug mode",
+ "when": "now",
+ "say": "I left the test switch on. Is it locked?",
+ "what": "A debug TEE lets the operator look inside, so it protects nothing. It still runs your code and can look fine in testing. Attestation shows the difference, but only if your check reads it.",
+ "tell": "Ship production builds with debug off, and make the verifier and key rules reject debug evidence. Test that rejection. Nitro: debug or console mode gives all-zero PCRs. Gramine: keep sgx.debug false. Confidential Space: never use the debug image on real data.",
+ "words": "debug flag console development build insecure pcr zero testing",
+ "image": "pictures/debug-mode-enclave.svg",
+ "try": {
+  "off": "pictures/debug-mode-enclave-off.svg",
+  "on": "pictures/debug-mode-enclave-on.svg",
+  "see": "Same box, same secret. With debug on, the admin can look straight in."
+ },
+ "url": "https://docs.cloud.google.com/confidential-computing/confidential-space/docs/confidential-space-images",
+ "links": [
+  "key-release-policy",
+  "enclave-logging",
+  "attestation-verifier"
+ ],
+ "colour": "#56c7c0"
+}

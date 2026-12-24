@@ -1,0 +1,21 @@
+{
+ "id": "key-derivation",
+ "topic": "cryptography",
+ "name": "Key derivation",
+ "aka": [
+  "KDF"
+ ],
+ "when": "either",
+ "say": "Turn a password into a real key",
+ "what": "Makes strong keys from other material. A password needs a slow, salted method such as Argon2id. A secret that is already random needs a quick one such as HKDF. Mixing them up is the trap.",
+ "tell": "From a password: Argon2id with a random salt, and store the salt and settings. From a strong secret (a key exchange result or master key): HKDF, with a different label for each purpose, so one key is never used for two jobs.",
+ "words": "kdf hkdf pbkdf2 scrypt passphrase to key stretch subkeys derive",
+ "image": "pictures/key-derivation.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc5869",
+ "links": [
+  "argon2",
+  "salt",
+  "diffie-hellman"
+ ],
+ "colour": "#74a9f7"
+}

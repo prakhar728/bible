@@ -1,0 +1,56 @@
+{
+ "id": "mcp-security",
+ "topic": "ai-security",
+ "name": "MCP server risk",
+ "when": "now",
+ "say": "Is it safe to plug in that MCP server?",
+ "what": "An MCP server is someone else’s code and text wired into your AI. It may hide instructions, ask for too much access, or change after you approved it. A local one can run commands on your computer.",
+ "tell": "Install servers only from makers you trust, read what they run and which access they ask for, pin the version, review changed tool descriptions, give each its own narrow token, and sandbox local servers and scanners.",
+ "words": "connector third party tool server trust untrusted integration",
+ "image": "pictures/mcp-security.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html",
+ "links": [
+  "mcp",
+  "tool-poisoning"
+ ],
+ "pick": "If your AI plugs into MCP servers.",
+ "ready": [
+  {
+   "name": "MCP Scanner",
+   "by": "Cisco AI Defense",
+   "url": "https://github.com/cisco-ai-defense/mcp-scanner",
+   "code": "https://github.com/cisco-ai-defense/mcp-scanner",
+   "licence": "Apache-2.0",
+   "note": "Scans MCP servers for threats."
+  },
+  {
+   "name": "Agent Scan",
+   "by": "Snyk",
+   "url": "https://github.com/snyk/agent-scan",
+   "code": "https://github.com/snyk/agent-scan",
+   "licence": "Apache-2.0",
+   "note": "Runs your MCP servers; sends data to Snyk."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you limit it?",
+   "of": [
+    "tool-permission",
+    "human-approval",
+    "agent-sandbox",
+    "credential-broker"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "tool-poisoning",
+    "data-exfiltration-agent",
+    "indirect-prompt-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

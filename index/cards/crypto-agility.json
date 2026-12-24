@@ -1,0 +1,21 @@
+{
+ "id": "crypto-agility",
+ "topic": "cryptography",
+ "name": "Crypto agility",
+ "aka": [
+  "Cryptographic agility"
+ ],
+ "when": "later",
+ "say": "Swap the algorithm without a rewrite",
+ "what": "Building so that a weak or outdated method can be replaced without breaking everything. Too many choices is its own danger: attackers may push both sides to the weakest one.",
+ "tell": "Keep cryptography behind one small module, and store a version or key id with every ciphertext and signature. Accept only an explicit list of methods, and test reading old data while writing with the new one.",
+ "words": "algorithm switch version ciphertext replace upgrade cryptographic agility",
+ "image": "pictures/crypto-agility.svg",
+ "url": "https://csrc.nist.gov/pubs/cswp/39/considerations-for-achieving-cryptographic-agility/final",
+ "links": [
+  "key-rotation",
+  "post-quantum",
+  "tink"
+ ],
+ "colour": "#74a9f7"
+}

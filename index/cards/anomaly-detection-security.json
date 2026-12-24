@@ -1,0 +1,28 @@
+{
+ "id": "anomaly-detection-security",
+ "topic": "threat-response",
+ "name": "Unusual activity alert",
+ "when": "later",
+ "say": "Tell me when something looks weird",
+ "what": "Learns or sets what normal looks like, then flags what doesn’t fit, such as a huge download at 3am. It catches surprises that fixed rules miss, and also plenty of harmless oddities.",
+ "tell": "Pick a few signals (sign-ins, downloads, payments, API calls), record a normal baseline per user, and alert on big departures from it. Review false alarms weekly and adjust. Ask for a second check before blocking anyone.",
+ "words": "weird activity spike strange behaviour baseline ueba suspicious",
+ "image": "pictures/anomaly-detection-security.svg",
+ "url": "https://en.wikipedia.org/wiki/Anomaly_detection",
+ "links": [
+  "impossible-travel",
+  "fraud-detection",
+  "velocity-check"
+ ],
+ "pick": "Pick this to catch things no rule was written for.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "alert-fatigue"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

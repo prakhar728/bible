@@ -1,0 +1,23 @@
+{
+ "id": "push-notification-privacy",
+ "topic": "private-messaging",
+ "name": "Push notification leak",
+ "when": "now",
+ "say": "Don't let notifications show my messages",
+ "what": "Pushes travel through Apple's or Google's servers and then sit on the lock screen and in the phone's storage. Even with the text hidden, they learn which app buzzed you and when.",
+ "tell": "Send no message text or names in the push: send a silent or generic ping and let the app fetch and decrypt on the device (iOS: a notification service extension). Offer \"hide previews\", keep sensitive text off the lock screen by default, and clear old notifications.",
+ "words": "notification preview lock screen apns fcm leak hide content",
+ "image": "pictures/push-notification-privacy.svg",
+ "url": "https://www.eff.org/deeplinks/2026/04/how-push-notifications-can-betray-your-privacy-and-what-do-about-it",
+ "links": [
+  "push-notification",
+  "metadata-messaging"
+ ],
+ "try": {
+  "off": "pictures/push-notification-privacy-off.svg",
+  "on": "pictures/push-notification-privacy-on.svg",
+  "see": "Off, the lock screen spills the message. On, it only says one arrived."
+ },
+ "pick": "Pick this: every private app with notifications needs it.",
+ "colour": "#78cc8f"
+}

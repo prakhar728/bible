@@ -1,0 +1,28 @@
+{
+ "id": "afl-plus-plus",
+ "topic": "security-testing",
+ "name": "AFL++",
+ "when": "either",
+ "say": "Hammer my C program with strange input",
+ "what": "A fuzzer for compiled programs that mutates inputs and keeps the ones reaching new code, so it digs deeper over time. It needs hours of running and works best on Linux.",
+ "tell": "Build the target with the AFL++ compiler and AddressSanitizer, start from a few small valid files, and run it for hours in a throwaway machine or container. Note the licence: afl-fuzz is AGPL.",
+ "words": "american fuzzy lop afl coverage guided fuzzer c c++ binary crash",
+ "image": "pictures/afl-plus-plus.svg",
+ "pick": "Pick this for C or C++, or binaries without source.",
+ "ready": [
+  {
+   "name": "AFL++",
+   "by": "AFLplusplus team",
+   "url": "https://aflplus.plus",
+   "code": "https://github.com/AFLplusplus/AFLplusplus",
+   "licence": "AGPL-3.0",
+   "note": "AGPL. Linked-in runtime is Apache-2.0."
+  }
+ ],
+ "links": [
+  "mutation-fuzz-harness",
+  "fuzz-testing"
+ ],
+ "url": "https://aflplus.plus/",
+ "colour": "#f5a25d"
+}

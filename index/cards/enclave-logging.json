@@ -1,0 +1,18 @@
+{
+ "id": "enclave-logging",
+ "topic": "confidential-computing",
+ "name": "Enclave logs",
+ "when": "later",
+ "say": "How do I debug it without leaking secrets?",
+ "what": "You cannot log in to look, so you rely on logs the enclave sends out. Anything printed, including error text and request bodies, leaves the protected area in plain sight of the host.",
+ "tell": "Send only an allow list of fields: codes, counts and timings. Confidential Space: set the log_redirect policy to never, or leave its debugonly default. Never log inputs, keys or raw exceptions. Encrypt detailed logs to a key the host does not hold, and remember that log size and timing can leak too.",
+ "words": "observability debugging print leak stdout logs outside host",
+ "image": "pictures/enclave-logging.svg",
+ "links": [
+  "debug-mode-enclave",
+  "log-scrubbing",
+  "side-channel-attack"
+ ],
+ "url": "https://docs.cloud.google.com/confidential-computing/confidential-space/docs/create-customize-workloads",
+ "colour": "#56c7c0"
+}

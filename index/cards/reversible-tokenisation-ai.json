@@ -1,0 +1,34 @@
+{
+ "id": "reversible-tokenisation-ai",
+ "topic": "private-ai",
+ "name": "Pseudonymised prompt",
+ "when": "either",
+ "say": "Swap real names for fake ones, then back",
+ "what": "Real details are replaced with stand-ins before the model sees them, then swapped back in the reply. The list matching them stays with you. Context can still give people away, and the model may mangle a stand-in so it can't be restored.",
+ "tell": "Replace each detected value with a consistent placeholder per conversation, keep the mapping in your own short-lived store, restore it only in the reply to the same user, and handle placeholders the model altered. Use a current release of any library. This is still personal data under GDPR.",
+ "words": "placeholder unmask restore names reversible anonymisation token mapping llm privacy vault",
+ "image": "pictures/reversible-tokenisation-ai.svg",
+ "try": {
+  "off": "pictures/reversible-tokenisation-ai-off.svg",
+  "on": "pictures/reversible-tokenisation-ai-on.svg",
+  "see": "The model sees Person A. You still see the real name."
+ },
+ "url": "https://docs.litellm.ai/docs/proxy/guardrails/pii_masking_v2",
+ "ready": [
+  {
+   "name": "Presidio",
+   "by": "Data Privacy Stack",
+   "url": "https://presidio.dataprivacystack.org/",
+   "code": "https://github.com/data-privacy-stack/presidio",
+   "licence": "MIT",
+   "note": "Python. Was Microsoft’s. Can miss things."
+  }
+ ],
+ "links": [
+  "pseudonymisation",
+  "tokenisation-data",
+  "pii-redaction"
+ ],
+ "pick": "The reply must still say the real names.",
+ "colour": "#a793f5"
+}

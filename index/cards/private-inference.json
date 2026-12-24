@@ -1,0 +1,71 @@
+{
+ "id": "private-inference",
+ "topic": "private-ai",
+ "name": "Private inference",
+ "when": "either",
+ "say": "Use AI without anyone reading what I type",
+ "what": "Running a model so that fewer parties can see your prompt: on your own device, on your own server, or inside locked hardware. Each protects against different people, and none makes a careless app private.",
+ "tell": "First write down who must not see the prompt: the AI company, the cloud host, your own staff. Choose the lightest option that stops them. Say in the app who can still read it, and check logs, analytics and backups too, since they often keep copies.",
+ "words": "confidential ai private ai app private llm keep prompts secret privacy preserving nobody reads my chat",
+ "image": "pictures/private-inference.svg",
+ "try": {
+  "off": "pictures/private-inference-off.svg",
+  "on": "pictures/private-inference-on.svg",
+  "see": "The same question. On, only the two ends can read it."
+ },
+ "url": "https://security.apple.com/blog/private-cloud-compute/",
+ "links": [
+  "local-models",
+  "threat-model",
+  "data-map"
+ ],
+ "next": [
+  {
+   "ask": "Who must not see the prompt?",
+   "of": [
+    "on-device-model",
+    "tee-inference",
+    "self-hosted-model",
+    "private-cloud-compute",
+    "zero-data-retention",
+    "fhe-inference",
+    "mpc-inference",
+    "split-inference"
+   ]
+  },
+  {
+   "ask": "Hide private details before sending?",
+   "of": [
+    "pii-redaction",
+    "reversible-tokenisation-ai",
+    "prompt-privacy-proxy",
+    "anonymous-ai-access"
+   ]
+  },
+  {
+   "ask": "What else touches the data?",
+   "of": [
+    "private-rag",
+    "private-chat-memory",
+    "prompt-logging",
+    "inference-side-channel"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Will you train it on private data?",
+   "of": [
+    "federated-learning",
+    "dp-sgd",
+    "opacus",
+    "secure-aggregation",
+    "synthetic-data-privacy",
+    "no-training-optout",
+    "machine-unlearning",
+    "flower"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

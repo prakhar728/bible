@@ -1,0 +1,27 @@
+{
+ "id": "atheris",
+ "topic": "security-testing",
+ "name": "Atheris",
+ "when": "either",
+ "say": "Fuzz my Python code",
+ "what": "Google’s fuzzer for Python and for C extensions, built on libFuzzer. It supports Linux and macOS and newer Python versions, so check yours before planning around it.",
+ "tell": "Import the code under test with instrumentation on, write a TestOneInput function that accepts any bytes, and catch only the errors you expect, so real crashes show. Run it for a set time in CI.",
+ "words": "python fuzzer google libfuzzer native extension TestOneInput",
+ "image": "pictures/atheris.svg",
+ "pick": "Pick this for Python and its C extensions.",
+ "ready": [
+  {
+   "name": "Atheris",
+   "by": "Google",
+   "url": "https://github.com/google/atheris",
+   "code": "https://github.com/google/atheris",
+   "licence": "Apache-2.0",
+   "note": "Linux and macOS."
+  }
+ ],
+ "links": [
+  "mutation-fuzz-harness"
+ ],
+ "url": "https://github.com/google/atheris",
+ "colour": "#f5a25d"
+}

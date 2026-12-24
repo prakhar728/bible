@@ -1,0 +1,24 @@
+{
+ "id": "tamper-evident-log",
+ "topic": "threat-response",
+ "name": "Tamper-evident log",
+ "when": "later",
+ "say": "Prove nobody edited the history",
+ "what": "Each entry is sealed with a fingerprint that depends on the ones before, so a change shows up. It doesn’t stop edits, and you must keep a copy of the latest seal somewhere the editor can’t reach.",
+ "tell": "Chain each log entry to the hash of the previous one, or use a Merkle-tree transparency log. Publish or store the latest hash on a separate system, and run a scheduled job that verifies the chain and alerts on a mismatch.",
+ "words": "hash chain immutable merkle transparency log integrity unchangeable history proof",
+ "image": "pictures/tamper-evident-log.svg",
+ "try": {
+  "off": "pictures/tamper-evident-log-off.svg",
+  "on": "pictures/tamper-evident-log-on.svg",
+  "see": "One old entry gets edited. On, every seal after it breaks."
+ },
+ "url": "https://transparency.dev/",
+ "links": [
+  "append-only-log",
+  "security-log",
+  "audit-log"
+ ],
+ "pick": "Pick this when you must show others the log was not changed.",
+ "colour": "#f98b74"
+}

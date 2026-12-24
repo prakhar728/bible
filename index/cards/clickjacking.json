@@ -1,0 +1,38 @@
+{
+ "id": "clickjacking",
+ "topic": "web-attacks",
+ "name": "Clickjacking",
+ "when": "later",
+ "say": "They clicked my button without seeing it",
+ "what": "Another site loads yours in an invisible frame and lines its own tempting button up over your real one. The visitor thinks they are claiming a prize but is pressing yours, logged in as themselves.",
+ "tell": "Send Content-Security-Policy: frame-ancestors 'none' (or 'self', or the exact sites allowed to embed you), plus X-Frame-Options for old browsers. Set SameSite=Lax or Strict on session cookies, and confirm dangerous actions.",
+ "words": "invisible iframe overlay ui redress frame embed hidden button likejacking",
+ "image": "pictures/clickjacking.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/Clickjacking",
+ "pick": "Check this if one click in your app does something big.",
+ "links": [
+  "embedded-widget",
+  "samesite-cookie"
+ ],
+ "aka": [
+  "UI redressing"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "security-headers",
+    "content-security-policy"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "zap",
+    "burp-suite"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

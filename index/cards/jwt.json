@@ -26,5 +26,23 @@
   "refresh-token",
   "session-cookie"
  ],
- "colour": "#a793f5"
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "How long should it last?",
+   "of": [
+    "refresh-token",
+    "session-revocation"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "jwt-mistakes",
+    "session-hijacking"
+   ],
+   "maybe": true
+  }
+ ]
 }

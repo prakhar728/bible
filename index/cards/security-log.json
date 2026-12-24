@@ -1,0 +1,37 @@
+{
+ "id": "security-log",
+ "topic": "threat-response",
+ "name": "Security logging",
+ "when": "now",
+ "say": "Write down who tried to get in",
+ "what": "Recording sign-ins, failures, permission changes and admin actions, with time, who and where from. Without it you can’t tell what happened. Logging passwords or tokens creates a new leak.",
+ "tell": "Log sign-in successes and failures, denied access, permission changes and admin actions with time (UTC), user, source IP and result. Never log passwords, tokens or card numbers. Strip line breaks from user input, and restrict who can read the logs.",
+ "words": "security events login history failed attempts record trail forensics",
+ "image": "pictures/security-log.svg",
+ "try": {
+  "off": "pictures/security-log-off.svg",
+  "on": "pictures/security-log-on.svg",
+  "see": "People go through the door. On, each try is written down, failures too."
+ },
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html",
+ "links": [
+  "audit-log"
+ ],
+ "next": [
+  {
+   "ask": "Where should the logs go?",
+   "of": [
+    "siem",
+    "wazuh"
+   ]
+  },
+  {
+   "ask": "How do you stop edits to them?",
+   "of": [
+    "tamper-evident-log",
+    "append-only-log"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

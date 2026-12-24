@@ -1,0 +1,22 @@
+{
+ "id": "private-aggregation",
+ "topic": "privacy-tech",
+ "name": "Private measurement",
+ "when": "either",
+ "say": "Count usage without tracking each person",
+ "what": "Each device splits its report between two servers that only ever reveal the combined total. Neither alone sees a person's value. It breaks if both collude, and totals can still need noise.",
+ "tell": "Look at the IETF Distributed Aggregation Protocol (DAP, still a draft). Have the two aggregators run by different organisations, set a minimum batch size and add differential privacy. Chrome is retiring its own Privacy Sandbox measurement APIs.",
+ "words": "dap prio telemetry two servers aggregate only metrics ads counting",
+ "image": "pictures/private-aggregation.svg",
+ "links": [
+  "differential-privacy",
+  "secret-sharing",
+  "privacy-friendly-analytics"
+ ],
+ "url": "https://datatracker.ietf.org/doc/draft-ietf-ppm-dap/",
+ "aka": [
+  "Privacy-preserving measurement"
+ ],
+ "pick": "Pick this for totals from many devices with no trusted collector.",
+ "colour": "#ee8db6"
+}

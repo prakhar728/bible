@@ -1,0 +1,18 @@
+{
+ "id": "mandatory-access-control",
+ "topic": "infra-security",
+ "name": "Mandatory access control",
+ "when": "later",
+ "say": "Keep each program on a short leash",
+ "what": "System-wide rules, set by an administrator, for what each program may touch, which the program cannot override. AppArmor and SELinux do this on Linux. Wrong rules cause puzzling “permission denied” errors.",
+ "tell": "Keep the AppArmor or SELinux system your Linux ships with switched on in enforcing mode. Do not disable it to fix a denial: read the log and add the narrow rule needed. Try new profiles in complain or permissive mode first, then enforce.",
+ "words": "apparmor selinux lsm linux security module confine profile permission denied mac",
+ "image": "pictures/mandatory-access-control.svg",
+ "url": "https://en.wikipedia.org/wiki/Mandatory_access_control",
+ "links": [
+  "seccomp",
+  "least-privilege"
+ ],
+ "pick": "Use what your Linux ships with: AppArmor or SELinux.",
+ "colour": "#74a9f7"
+}

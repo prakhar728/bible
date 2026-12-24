@@ -1,0 +1,29 @@
+{
+ "id": "semgrep",
+ "topic": "security-testing",
+ "name": "Semgrep",
+ "when": "either",
+ "say": "Search my code for risky patterns",
+ "what": "A code scanner whose rules look like the code they hunt for, in many languages, without building the project. The free engine sees less across files than the paid product, so some bugs slip by.",
+ "tell": "Run it on every pull request and fail only on new findings. Add a rule of your own for each mistake your team repeats. Check the rule licence: the maintained rules are for your own internal use.",
+ "words": "code scanner grep rules pattern sast opengrep polyglot lint security",
+ "image": "pictures/semgrep.svg",
+ "pick": "Pick this first: quick, many languages, easy rules of your own.",
+ "ready": [
+  {
+   "name": "Semgrep",
+   "by": "Semgrep",
+   "url": "https://semgrep.dev",
+   "code": "https://github.com/semgrep/semgrep",
+   "licence": "LGPL-2.1",
+   "note": "Rules licensed apart. --metrics=off: no stats"
+  }
+ ],
+ "links": [
+  "codeql",
+  "static-analysis",
+  "false-positive-triage"
+ ],
+ "url": "https://docs.semgrep.dev/supported-languages",
+ "colour": "#f5a25d"
+}

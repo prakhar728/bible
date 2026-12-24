@@ -1,0 +1,26 @@
+{
+ "id": "microcode-update-tcb",
+ "topic": "confidential-computing",
+ "name": "TCB update",
+ "aka": [
+  "TCB recovery"
+ ],
+ "when": "later",
+ "say": "The chip had a flaw. Is it patched now?",
+ "what": "The TCB is the hardware and firmware your security rests on. When a flaw is fixed, microcode or firmware is updated and attestation shows the new version, so you can refuse machines that lag behind.",
+ "tell": "Check the patch level in every attestation against the maker's current data (a hosted verifier's default may lag it), decide in advance how long an out-of-date machine is tolerated, and test that your verifier really rejects it afterwards. Watch the maker's security bulletins.",
+ "words": "tcb recovery microcode firmware patch level out of date svn security update",
+ "image": "pictures/microcode-update-tcb.svg",
+ "try": {
+  "off": "pictures/microcode-update-tcb-off.svg",
+  "on": "pictures/microcode-update-tcb-on.svg",
+  "see": "An unpatched server asks in. Off, it is let through. On, it is turned away."
+ },
+ "url": "https://learn.microsoft.com/en-us/azure/attestation/custom-tcb-baseline-enforcement",
+ "links": [
+  "attestation-verifier",
+  "remote-attestation",
+  "side-channel-attack"
+ ],
+ "colour": "#56c7c0"
+}
