@@ -1,0 +1,31 @@
+{
+ "id": "bot-conversation-state",
+ "topic": "chat-bots",
+ "name": "Conversation steps",
+ "when": "now",
+ "say": "It forgets what we were just talking about",
+ "what": "Each message reaches a bot on its own. To ask name, then date, then time, your code must remember which step each person is on. Kept only in memory, it is lost on restart.",
+ "tell": "Store the current step and answers per user and chat in a database, not in a variable. Give every flow a cancel command and a timeout, handle unexpected input, and check each answer before moving on.",
+ "words": "wizard multi step remember context session fsm dialog",
+ "image": "pictures/bot-conversation-state.svg",
+ "url": "https://docs.aiogram.dev/en/latest/dispatcher/finite_state_machine/index.html",
+ "colour": "#74a9f7",
+ "try": {
+  "off": "pictures/bot-conversation-state-off.svg",
+  "on": "pictures/bot-conversation-state-on.svg",
+  "see": "The same answers. Off, it asks the first question again. On, it moves on."
+ },
+ "links": [
+  "bot-form",
+  "finite-state-machine"
+ ],
+ "next": [
+  {
+   "ask": "Where is the step kept?",
+   "of": [
+    "sqlite",
+    "redis"
+   ]
+  }
+ ]
+}

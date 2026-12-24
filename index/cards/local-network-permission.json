@@ -1,0 +1,17 @@
+{
+ "id": "local-network-permission",
+ "topic": "mobile-security",
+ "name": "Local network permission",
+ "when": "either",
+ "say": "Why does it ask to find devices on my Wi-Fi?",
+ "what": "Reaching printers, TVs or other gadgets on the home network needs the person’s permission on iPhone, and on Android for apps targeting Android 17. If refused, discovery and local connections fail.",
+ "tell": "Ask only when the person starts a feature that needs it. iOS: add NSLocalNetworkUsageDescription, plus NSBonjourServices if you browse for Bonjour services. Android, targeting 17+: request ACCESS_LOCAL_NETWORK. Handle refusal with a clear message and a way to Settings.",
+ "words": "lan wifi devices bonjour discovery chromecast smart home prompt access_local_network",
+ "image": "pictures/local-network-permission.svg",
+ "links": [
+  "permission-prompt",
+  "app-permission-minimum"
+ ],
+ "url": "https://developer.apple.com/documentation/technotes/tn3179-understanding-local-network-privacy",
+ "colour": "#ee8db6"
+}

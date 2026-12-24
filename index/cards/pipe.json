@@ -1,0 +1,23 @@
+{
+ "id": "pipe",
+ "topic": "cli-tools",
+ "name": "Pipe",
+ "when": "now",
+ "say": "Feed one command straight into another",
+ "what": "The | symbol sends what one program prints into the next one’s input, so small tools chain together. By default many shells report only the last step’s success, hiding earlier failures.",
+ "tell": "Make the tool work in a pipe: read stdin, write plain results to stdout and everything else to stderr, and do not colour or animate when output is not a terminal. In bash scripts use set -o pipefail so a failing step is noticed.",
+ "words": "pipeline vertical bar chain commands combine filter unix",
+ "image": "pictures/pipe.svg",
+ "try": {
+  "off": "pictures/pipe-off.svg",
+  "on": "pictures/pipe-on.svg",
+  "see": "Off, one command saves a file and you open it with the next. On, data just flows."
+ },
+ "links": [
+  "stdin-stdout",
+  "jq",
+  "json-output"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Pipeline_(Unix)",
+ "colour": "#78cc8f"
+}

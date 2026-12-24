@@ -1,0 +1,33 @@
+{
+ "id": "query-depth-limit",
+ "topic": "api-tools",
+ "name": "Query depth limit",
+ "when": "now",
+ "say": "Stop someone asking for friends of friends",
+ "what": "Refuses a GraphQL query that nests deeper than a number you choose, before running it. Without it one request can loop through related data and swamp the server. A wide, shallow query can still be costly.",
+ "tell": "Reject queries deeper than a set limit (start with about 6 to 10, after checking your own app’s deepest real query). Also limit aliases, query cost and list sizes, and rate limit. With Yoga or Apollo Server, GraphQL Armor adds the depth, alias and cost limits.",
+ "words": "nested query attack denial of service complexity max depth armor security",
+ "image": "pictures/query-depth-limit.svg",
+ "try": {
+  "off": "pictures/query-depth-limit-off.svg",
+  "on": "pictures/query-depth-limit-on.svg",
+  "see": "A very deep query. Off, it digs on and the server overheats. On, refused."
+ },
+ "url": "https://graphql.org/learn/security/",
+ "ready": [
+  {
+   "name": "GraphQL Armor",
+   "by": "Escape",
+   "url": "https://escape.tech/graphql-armor/",
+   "code": "https://github.com/Escape-Technologies/graphql-armor",
+   "licence": "MIT",
+   "note": "For Apollo Server, Yoga and Envelop."
+  }
+ ],
+ "links": [
+  "persisted-queries",
+  "rate",
+  "n-plus-one-graphql"
+ ],
+ "colour": "#f5a25d"
+}

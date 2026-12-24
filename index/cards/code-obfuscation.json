@@ -1,0 +1,22 @@
+{
+ "id": "code-obfuscation",
+ "topic": "mobile-security",
+ "name": "Code obfuscation",
+ "when": "later",
+ "say": "Make my app harder to read if unpacked",
+ "what": "Names in the shipped code are scrambled so a curious person has a harder time following it. It slows people down and hides nothing for good: text, web addresses and keys can still be found.",
+ "tell": "Turn on optimisation for release builds (Android: R8), test the release build well, and keep the mapping file so crash reports stay readable. Never rely on it to protect a secret or a rule; move those to the server.",
+ "words": "minify proguard r8 scramble names protect source reverse engineer hide code",
+ "image": "pictures/code-obfuscation.svg",
+ "try": {
+  "off": "pictures/code-obfuscation-off.svg",
+  "on": "pictures/code-obfuscation-on.svg",
+  "see": "Same code. On, the names no longer tell a reader what each part does."
+ },
+ "links": [
+  "hardcoded-secret-app",
+  "reverse-engineering-check"
+ ],
+ "url": "https://developer.android.com/topic/performance/app-optimization/enable-app-optimization",
+ "colour": "#ee8db6"
+}

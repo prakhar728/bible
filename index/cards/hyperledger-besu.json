@@ -1,0 +1,45 @@
+{
+ "id": "hyperledger-besu",
+ "topic": "appchains",
+ "name": "Besu",
+ "when": "either",
+ "say": "A private Ethereum-style chain for firms",
+ "what": "An open-source Ethereum client in Java that can also run private networks, where approved validators take turns. Solidity and Ethereum tools work. It stalls if more than a third of validators stop.",
+ "tell": "For a private network use QBFT with validators run by different organisations (start with at least four). Set a unique chain ID, turn on node and account permissioning, and keep the admin rules agreed in writing.",
+ "words": "hyperledger qbft ibft enterprise private permissioned consortium",
+ "image": "pictures/hyperledger-besu.svg",
+ "url": "https://docs.besu-eth.org/private-networks",
+ "links": [
+  "proof-of-authority",
+  "private-blockchain",
+  "chain-id"
+ ],
+ "pick": "Pick for a members-only chain with Ethereum tools.",
+ "ready": [
+  {
+   "name": "Besu",
+   "by": "LF Decentralized Trust",
+   "url": "https://docs.besu-eth.org/private-networks",
+   "code": "https://github.com/besu-eth/besu",
+   "licence": "Apache-2.0",
+   "note": "Java. Public or private Ethereum networks."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you test contracts?",
+   "of": [
+    "foundry",
+    "hardhat"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

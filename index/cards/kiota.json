@@ -1,0 +1,28 @@
+{
+ "id": "kiota",
+ "topic": "api-tools",
+ "name": "Kiota",
+ "when": "either",
+ "say": "Generate just the slice of an API I use",
+ "what": "Microsoft’s command-line tool that writes a typed client from an OpenAPI description, and can include only the parts you pick. The code leans on Kiota’s own support libraries.",
+ "tell": "Use Microsoft’s Kiota 1.35.0 or newer (not the npm package named kiota, which is flagged as malware). Generate for your language, limit it to the paths you call, commit the lock file, and add the Kiota runtime libraries.",
+ "words": "microsoft client maker openapi csharp dotnet subset of endpoints trim",
+ "image": "pictures/kiota.svg",
+ "url": "https://learn.microsoft.com/en-us/openapi/kiota/overview",
+ "ready": [
+  {
+   "name": "Kiota",
+   "by": "Microsoft",
+   "url": "https://learn.microsoft.com/en-us/openapi/kiota/overview",
+   "code": "https://github.com/microsoft/kiota",
+   "licence": "MIT",
+   "note": "Seven languages."
+  }
+ ],
+ "links": [
+  "openapi",
+  "api-client-generation"
+ ],
+ "pick": "Pick this for .NET, or to call a small part of a big API.",
+ "colour": "#f5a25d"
+}

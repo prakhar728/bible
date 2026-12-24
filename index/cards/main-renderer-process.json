@@ -1,0 +1,21 @@
+{
+ "id": "main-renderer-process",
+ "topic": "desktop-kits",
+ "name": "Main and renderer",
+ "when": "now",
+ "say": "Why can’t my button read files?",
+ "what": "Electron apps run in separate parts: one main process with access to the computer, and a renderer for each window that only shows web pages. A frozen page need not take down the app, but they must pass messages.",
+ "tell": "Keep files, system calls and app lifecycle in the main process; keep the renderer as an ordinary web page. Connect them through a preload script with a few named actions. Don’t turn on Node integration to skip this.",
+ "words": "main process renderer process preload multi process node browser window",
+ "image": "pictures/main-renderer-process.svg",
+ "url": "https://www.electronjs.org/docs/latest/tutorial/process-model",
+ "aka": [
+  "Process model"
+ ],
+ "links": [
+  "ipc-bridge",
+  "context-isolation",
+  "electron"
+ ],
+ "colour": "#a793f5"
+}

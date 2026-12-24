@@ -1,0 +1,24 @@
+{
+ "id": "sentry-node",
+ "topic": "appchains",
+ "name": "Sentry node",
+ "when": "either",
+ "say": "Hide my validator from attackers",
+ "what": "A public node placed in front of your validator. The validator talks only to its sentries over private links, so a flood of junk traffic hits them instead. It needs extra machines and careful network settings.",
+ "tell": "Run at least two sentries with different providers or networks. Give the validator no public address, turn peer exchange off on it, and list its ID as private on the sentries. Alert when a sentry drops.",
+ "words": "architecture private peers front node cosmos flood shield",
+ "image": "pictures/sentry-node.svg",
+ "url": "https://docs.cosmos.network/cometbft/latest/docs/core/Validators",
+ "links": [
+  "remote-signer",
+  "ddos-protection",
+  "full-node"
+ ],
+ "pick": "Pick for any validator that guards real value.",
+ "try": {
+  "off": "pictures/sentry-node-off.svg",
+  "on": "pictures/sentry-node-on.svg",
+  "see": "Off, shots hit the validator. On, two guard nodes in front take them."
+ },
+ "colour": "#a793f5"
+}

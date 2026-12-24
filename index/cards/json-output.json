@@ -1,0 +1,23 @@
+{
+ "id": "json-output",
+ "topic": "cli-tools",
+ "name": "JSON output",
+ "when": "either",
+ "say": "Let other programs read my tool’s results",
+ "what": "A --json setting that prints results as structured data instead of a table made for eyes. Scripts can then rely on field names. Once published, changing those names breaks people.",
+ "tell": "Add --json to commands that report data. Print only valid JSON on stdout, send messages to stderr, and keep field names stable. Say so with a non-zero exit code on failure. Keep the normal output readable for people.",
+ "words": "machine readable structured --json scripting parse data format",
+ "image": "pictures/json-output.svg",
+ "try": {
+  "off": "pictures/json-output-off.svg",
+  "on": "pictures/json-output-on.svg",
+  "see": "A script wants the size. Off, it grabs the wrong word. On, it asks by name."
+ },
+ "links": [
+  "jq",
+  "json",
+  "pipe"
+ ],
+ "url": "https://clig.dev/#output",
+ "colour": "#78cc8f"
+}

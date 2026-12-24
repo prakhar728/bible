@@ -1,0 +1,28 @@
+{
+ "id": "json-schema",
+ "topic": "api-tools",
+ "name": "JSON Schema",
+ "when": "now",
+ "say": "Check the data is the right shape",
+ "what": "A way to write down, in JSON itself, what fields some data must have and what type each one is. A validator then checks real data against it. It checks shape, not whether the facts are true.",
+ "tell": "Write a JSON Schema for data that crosses a boundary (requests, replies, config files), say which draft it uses ($schema, such as 2020-12), and validate with a library before using the data (JavaScript: Ajv). Set required fields and decide whether extra ones are allowed.",
+ "words": "validate shape rules fields types contract structure check config draft",
+ "image": "pictures/json-schema.svg",
+ "url": "https://json-schema.org/overview/what-is-jsonschema",
+ "ready": [
+  {
+   "name": "Ajv",
+   "by": "Ajv team",
+   "url": "https://ajv.js.org",
+   "code": "https://github.com/ajv-validator/ajv",
+   "licence": "MIT",
+   "note": "Fast validator for JavaScript."
+  }
+ ],
+ "links": [
+  "openapi",
+  "zod",
+  "structured-output"
+ ],
+ "colour": "#f5a25d"
+}

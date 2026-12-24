@@ -1,0 +1,23 @@
+{
+ "id": "cursor-pagination",
+ "topic": "api-tools",
+ "name": "Cursor pagination",
+ "when": "now",
+ "say": "Next page without repeats or gaps",
+ "what": "Each page comes with a marker meaning “carry on after this item”, so new rows do not shift things about. You cannot jump straight to page 40.",
+ "tell": "Sort by a stable, unique key (add the id as a tie-break), return an opaque next cursor with each page, query for rows after it, and cap the page size. Omit the cursor when there are no more results.",
+ "words": "keyset seek page token starting after offset duplicates load more",
+ "image": "pictures/cursor-pagination.svg",
+ "try": {
+  "off": "pictures/cursor-pagination-off.svg",
+  "on": "pictures/cursor-pagination-on.svg",
+  "see": "A new row arrives between pages. Off, one row shows twice. On, it doesn’t."
+ },
+ "url": "https://google.aip.dev/158",
+ "links": [
+  "pagination",
+  "index",
+  "infinite-scroll"
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "cleartext-traffic",
+ "topic": "mobile-security",
+ "name": "Cleartext traffic",
+ "when": "now",
+ "say": "Is my app sending things unencrypted?",
+ "what": "Data sent over plain HTTP or another unprotected connection can be read and changed by others on the way, such as on a shared Wi-Fi. Phones block much of it by default, until an exception is added.",
+ "tell": "Use HTTPS for every address, including images and SDK calls. Remove blanket exceptions (iOS: App Transport Security; Android: cleartextTrafficPermitted) and never ship code that accepts any certificate. Raw sockets need TLS added by you.",
+ "words": "http not https plaintext unencrypted app transport security ats sniffing public wifi",
+ "image": "pictures/cleartext-traffic.svg",
+ "links": [
+  "encryption-in-transit",
+  "certificate-pinning",
+  "https-certificate"
+ ],
+ "url": "https://developer.android.com/privacy-and-security/risks/cleartext-communications",
+ "aka": [
+  "Cleartext communication"
+ ],
+ "pick": "Check this if the app talks to any server.",
+ "colour": "#ee8db6"
+}

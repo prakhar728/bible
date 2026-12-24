@@ -1,0 +1,38 @@
+{
+ "id": "electron-builder",
+ "topic": "desktop-kits",
+ "name": "electron-builder",
+ "when": "later",
+ "say": "Turn my Electron app into installers",
+ "what": "A widely used community tool that packages an Electron app into Mac, Windows and Linux downloads, signs them and adds self-updating. Its settings are many, so test each output.",
+ "tell": "Use electron-builder: set the targets per system, sign Windows builds, sign and notarise Mac builds, and use electron-updater for updates. On Mac, keep the zip target beside dmg so updates work. Build in CI.",
+ "words": "package nsis dmg release distribute electron-updater build setup",
+ "image": "pictures/electron-builder.svg",
+ "url": "https://www.electron.build/",
+ "pick": "Pick it for many targets and built-in self-update.",
+ "links": [
+  "electron",
+  "installer",
+  "auto-update"
+ ],
+ "ready": [
+  {
+   "name": "electron-builder",
+   "by": "electron-userland",
+   "url": "https://www.electron.build",
+   "code": "https://github.com/electron-userland/electron-builder",
+   "licence": "MIT",
+   "note": "Installers and updates for Electron."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will Windows trust it?",
+   "of": [
+    "windows-code-signing",
+    "microsoft-store"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

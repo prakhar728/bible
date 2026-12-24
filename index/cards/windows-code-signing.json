@@ -1,0 +1,26 @@
+{
+ "id": "windows-code-signing",
+ "topic": "desktop-kits",
+ "name": "Authenticode signing",
+ "when": "later",
+ "say": "Put my name on my Windows download",
+ "what": "Signing a Windows app or installer so people see who made it and Windows can tell it wasn’t changed. A new signed app may still get a warning until it earns trust.",
+ "tell": "Sign every .exe and installer in the release build, with the same identity each time and a timestamp. Microsoft suggests its Artifact Signing service (only in some countries) or a certificate from an authority. Don’t pay extra for EV to skip warnings.",
+ "words": "windows certificate sign exe publisher trusted signing signtool azure ev ov",
+ "image": "pictures/windows-code-signing.svg",
+ "url": "https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/code-signing-options",
+ "aka": [
+  "Windows code signing"
+ ],
+ "links": [
+  "code-signing",
+  "smartscreen",
+  "microsoft-store"
+ ],
+ "try": {
+  "off": "pictures/windows-code-signing-off.svg",
+  "on": "pictures/windows-code-signing-on.svg",
+  "see": "The same download. On, it says who made it."
+ },
+ "colour": "#a793f5"
+}

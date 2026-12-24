@@ -1,0 +1,23 @@
+{
+ "id": "fail-closed",
+ "topic": "secure-coding",
+ "name": "Fail closed",
+ "when": "now",
+ "say": "If the check breaks, keep the door shut",
+ "what": "When a safety check crashes or times out, the answer is no. The other way, failing open, lets everyone through. The price: a broken check stops honest people too.",
+ "tell": "Treat an error, timeout or missing answer from a permission or safety check as refused. Start from deny and allow only on a clear yes. Roll back half-finished changes, log the failure and alert someone. Where people’s physical safety depends on it, ask a professional.",
+ "words": "fail secure fail open deny by default error means no crash lets people in",
+ "image": "pictures/fail-closed.svg",
+ "url": "https://top10.owasp.org/2025/A10_2025-Mishandling_of_Exceptional_Conditions/",
+ "try": {
+  "off": "pictures/fail-closed-off.svg",
+  "on": "pictures/fail-closed-on.svg",
+  "see": "The check loses power. On, the gate stays down."
+ },
+ "links": [
+  "secure-default",
+  "broken-access-control",
+  "circuit-breaker"
+ ],
+ "colour": "#78cc8f"
+}

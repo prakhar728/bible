@@ -1,0 +1,29 @@
+{
+ "id": "bats",
+ "topic": "cli-tools",
+ "name": "Bats",
+ "when": "either",
+ "say": "Test that my shell script still works",
+ "what": "A testing tool for bash: each test runs a command and checks what it printed and how it exited. It can test any program, though complex setups get awkward in bash.",
+ "tell": "Write .bats tests that call the script with run, then assert on status and output. Give each test its own temporary folder, never real files, and run them in CI next to ShellCheck.",
+ "words": "automated testing system shell tests tap assert check my script",
+ "image": "pictures/bats.svg",
+ "ready": [
+  {
+   "name": "bats-core",
+   "by": "bats-core team",
+   "url": "https://bats-core.readthedocs.io/en/stable/",
+   "code": "https://github.com/bats-core/bats-core",
+   "licence": "MIT",
+   "note": "Bash 3.2 or newer."
+  }
+ ],
+ "links": [
+  "shellcheck",
+  "shell-script",
+  "snapshot-test"
+ ],
+ "pick": "Pick this to test shell scripts.",
+ "url": "https://bats-core.readthedocs.io/en/stable/",
+ "colour": "#78cc8f"
+}

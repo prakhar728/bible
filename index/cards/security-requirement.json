@@ -1,0 +1,36 @@
+{
+ "id": "security-requirement",
+ "topic": "secure-coding",
+ "name": "Security requirement",
+ "when": "now",
+ "say": "Write down what must never happen",
+ "what": "A plain, testable sentence about safety, such as “only the owner can open an invoice”. It gives builders something to build and testers something to check. A vague one like “be secure” helps nobody.",
+ "tell": "For each feature write what must always be true, in words a test can check: who may do what, what is logged, what happens on failure. Put each one in the ticket with a test. OWASP ASVS gives ready-made requirements to pick from.",
+ "words": "non functional rules must never happen specification acceptance done means",
+ "image": "pictures/security-requirement.svg",
+ "url": "https://owaspsamm.org/model/design/security-requirements/",
+ "links": [
+  "asvs",
+  "security-check"
+ ],
+ "next": [
+  {
+   "ask": "How do you picture misuse?",
+   "of": [
+    "abuse-case",
+    "threat-model"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you prove it holds?",
+   "of": [
+    "security-regression-test",
+    "secure-code-review",
+    "penetration-test"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

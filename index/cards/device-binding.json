@@ -1,0 +1,19 @@
+{
+ "id": "device-binding",
+ "topic": "mobile-security",
+ "name": "Device binding",
+ "when": "either",
+ "say": "A stolen login shouldn’t work elsewhere",
+ "what": "The login is tied to a key made inside one phone’s secure hardware that can’t be copied out. A copied token is useless without it. New phones need a safe way to enrol again.",
+ "tell": "Create a key pair in secure hardware (iOS Secure Enclave; Android Keystore), register the public key at sign-in, and have the server require signatures for sensitive requests. Let people remove old devices. Keep the signature algorithm easy to swap, and check current guidance.",
+ "words": "bind login to one phone hardware key trusted device copied token stolen session",
+ "image": "pictures/device-binding.svg",
+ "links": [
+  "token-binding",
+  "app-attestation",
+  "post-quantum"
+ ],
+ "url": "https://developer.apple.com/documentation/security/protecting-keys-with-the-secure-enclave",
+ "pick": "Pick this to tie a login to one phone, as banking apps do.",
+ "colour": "#ee8db6"
+}

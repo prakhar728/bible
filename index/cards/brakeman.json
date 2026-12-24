@@ -1,0 +1,19 @@
+{
+ "id": "brakeman",
+ "topic": "secure-coding",
+ "name": "Brakeman",
+ "when": "either",
+ "say": "Check my Rails app for security holes",
+ "what": "A scanner that reads Ruby on Rails source without running it and flags risky spots. It gives false alarms and misses some things. Its licence is free for your own code but not for commercial resale.",
+ "tell": "Run brakeman from the app folder in CI and fail on new warnings. Read each with its confidence level, fix the code, and ignore only with a written reason. Check the licence before building it into a product or service.",
+ "words": "static scanner vulnerabilities injection xss warnings before deploy",
+ "image": "pictures/brakeman.svg",
+ "url": "https://brakemanscanner.org/docs/",
+ "pick": "Pick this for any Ruby on Rails app.",
+ "links": [
+  "static-analysis",
+  "semgrep",
+  "false-positive-triage"
+ ],
+ "colour": "#78cc8f"
+}

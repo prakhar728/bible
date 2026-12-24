@@ -1,0 +1,23 @@
+{
+ "id": "app-switcher-blur",
+ "topic": "mobile-security",
+ "name": "App switcher blur",
+ "when": "later",
+ "say": "Hide my screen in the recent apps view",
+ "what": "Phones keep a small picture of each app for the app switcher. Cover or blur private content as your app leaves the front, so balances and messages don’t sit in that preview.",
+ "tell": "When the app is about to leave the foreground, cover sensitive content and remove the cover on return (iOS: scene lifecycle callbacks). Android 13+: setRecentsScreenshotEnabled(false), or FLAG_SECURE. Test it on a real phone.",
+ "words": "recents preview multitasking thumbnail privacy screen hide background",
+ "image": "pictures/app-switcher-blur.svg",
+ "try": {
+  "off": "pictures/app-switcher-blur-off.svg",
+  "on": "pictures/app-switcher-blur-on.svg",
+  "see": "The app switcher. On, the balance in your app’s preview can’t be read."
+ },
+ "links": [
+  "screenshot-blocking",
+  "session-timeout-mobile"
+ ],
+ "url": "https://developer.apple.com/documentation/uikit/preparing-your-ui-to-run-in-the-background",
+ "pick": "Cheap, and worth it if the app shows balances or messages.",
+ "colour": "#ee8db6"
+}

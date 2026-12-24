@@ -1,0 +1,40 @@
+{
+ "id": "chain-upgrade",
+ "topic": "appchains",
+ "name": "Chain upgrade",
+ "when": "later",
+ "say": "Get every node to change on the same block",
+ "what": "Changing a running chain's software or rules. The operators agree on a moment, often a block height, and all switch there. Those who miss it stop or split off, and a faulty migration can halt everyone.",
+ "tell": "Announce the height well ahead, ship one tagged release with a checksum, rehearse it on a copy of live state, confirm operators are ready, and write the roll-back plan before the day.",
+ "words": "network upgrade software proposal upgrade height coordinated release",
+ "image": "pictures/chain-upgrade.svg",
+ "url": "https://docs.cosmos.network/sdk/latest/guides/upgrades/upgrade",
+ "links": [
+  "fork-hard-soft",
+  "chain-halt-plan",
+  "cosmovisor"
+ ],
+ "try": {
+  "off": "pictures/chain-upgrade-off.svg",
+  "on": "pictures/chain-upgrade-on.svg",
+  "see": "Off, nodes that switch late split away. On, all change at the flag."
+ },
+ "next": [
+  {
+   "ask": "How does the switch happen?",
+   "of": [
+    "cosmovisor",
+    "runtime-upgrade"
+   ]
+  },
+  {
+   "ask": "What if it fails?",
+   "of": [
+    "chain-halt-plan",
+    "incident-response-plan"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

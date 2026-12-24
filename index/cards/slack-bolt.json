@@ -1,0 +1,36 @@
+{
+ "id": "slack-bolt",
+ "topic": "chat-bots",
+ "name": "Slack Bolt",
+ "when": "either",
+ "say": "The official kit for building Slack apps",
+ "what": "Slack's own framework for JavaScript, Python and Java. You say which event, command or button to listen for, and it handles the request checking and tokens.",
+ "tell": "Use Bolt. Call ack() first in every command, action and view handler, then do slow work, since Slack waits only 3 seconds. Keep the bot token and signing secret in environment variables. Socket Mode is handy for local work and internal apps.",
+ "words": "bolt framework ack listener slackapi official kit",
+ "image": "pictures/slack-bolt.svg",
+ "url": "https://docs.slack.dev/tools/bolt-js/concepts/acknowledge/",
+ "colour": "#74a9f7",
+ "pick": "The safe default for a Slack-only app.",
+ "ready": [
+  {
+   "name": "Bolt for JavaScript",
+   "by": "Slack",
+   "url": "https://docs.slack.dev/tools/bolt-js/",
+   "code": "https://github.com/slackapi/bolt-js",
+   "licence": "MIT",
+   "note": "Official, for Node.js."
+  },
+  {
+   "name": "Bolt for Python",
+   "by": "Slack",
+   "url": "https://docs.slack.dev/tools/bolt-python/",
+   "code": "https://github.com/slackapi/bolt-python",
+   "licence": "MIT",
+   "note": "Official, for Python."
+  }
+ ],
+ "links": [
+  "slack-app",
+  "bot-deferred-reply"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "validator-manager",
+ "topic": "appchains",
+ "name": "Validator Manager",
+ "when": "now",
+ "say": "A contract that says who may validate",
+ "what": "Contracts that keep the list of an Avalanche L1's validators and their weight. One version lets an owner pick them; others let people stake. Whoever controls it controls the chain.",
+ "tell": "Start with the owner-controlled (proof of authority) version unless you truly need open staking. Put the owner in a multisig, record every add and remove, keep enough weight online, and audit any change to the contracts.",
+ "words": "poa pos acp-99 guest list contract set",
+ "image": "pictures/validator-manager.svg",
+ "url": "https://build.avax.network/docs/avalanche-l1s/validator-manager/contract",
+ "links": [
+  "avalanche-l1",
+  "proof-of-authority",
+  "validator-onboarding"
+ ],
+ "next": [
+  {
+   "ask": "Who holds the owner key?",
+   "of": [
+    "multisig",
+    "kms-signing"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "key-compromise"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

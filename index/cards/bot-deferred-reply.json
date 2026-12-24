@@ -1,0 +1,22 @@
+{
+ "id": "bot-deferred-reply",
+ "topic": "chat-bots",
+ "name": "Reply later",
+ "when": "now",
+ "say": "It says the command failed but it is working",
+ "what": "Chat apps wait only a few seconds for an answer to a command or tap. So the bot first says “got it” or shows it's thinking, then sends the real result when ready.",
+ "tell": "Acknowledge within 3 seconds, then do the slow work in the background. Discord: send a deferred response, then edit it within 15 minutes. Slack: ack(), then use response_url or post a message. Tell people if the work fails.",
+ "words": "defer acknowledge ack timeout interaction failed thinking slow 3 seconds",
+ "image": "pictures/bot-deferred-reply.svg",
+ "url": "https://docs.discord.com/developers/interactions/receiving-and-responding",
+ "colour": "#74a9f7",
+ "try": {
+  "off": "pictures/bot-deferred-reply-off.svg",
+  "on": "pictures/bot-deferred-reply-on.svg",
+  "see": "The same slow job. Off, the app gives up. On, it shows thinking, then answers."
+ },
+ "links": [
+  "job-queue",
+  "typing-indicator"
+ ]
+}

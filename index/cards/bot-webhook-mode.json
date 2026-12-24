@@ -1,0 +1,26 @@
+{
+ "id": "bot-webhook-mode",
+ "topic": "chat-bots",
+ "name": "Webhook or polling",
+ "when": "now",
+ "say": "How does my bot hear new messages?",
+ "what": "Either your bot keeps asking the chat service for news (long polling), or the service calls your web address when something happens (webhook). Polling is simpler; webhooks suit hosts that sleep when idle.",
+ "tell": "Start with long polling while building: no public address needed. Use a webhook on serverless hosting, verify each request's signature or secret, and reply fast. Telegram allows only one of the two at a time. Discord bots usually hold a Gateway connection instead.",
+ "words": "getupdates socket mode url push pull receive updates",
+ "image": "pictures/bot-webhook-mode.svg",
+ "url": "https://grammy.dev/guide/deployment-types",
+ "colour": "#74a9f7",
+ "links": [
+  "bot-hosting",
+  "webhook-signature"
+ ],
+ "next": [
+  {
+   "ask": "Which way?",
+   "of": [
+    "long-polling",
+    "webhook"
+   ]
+  }
+ ]
+}

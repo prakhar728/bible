@@ -1,0 +1,43 @@
+{
+ "id": "dash-plotly",
+ "topic": "chart-tools",
+ "name": "Dash",
+ "aka": [
+  "Plotly Dash"
+ ],
+ "when": "either",
+ "say": "A Python dashboard with my own controls",
+ "what": "A Python framework from Plotly for web dashboards: you lay out charts and controls, then write functions that update them when something changes. More wiring than Streamlit, more control.",
+ "tell": "Describe the page in app.layout and update it with callbacks. Do not keep per-user data in global variables. Turn debug off when live and serve app.server with a production server such as gunicorn. Refresh on a timer with dcc.Interval.",
+ "words": "dashboard callbacks web app analytics controls filters internal tool",
+ "image": "pictures/dash-plotly.svg",
+ "url": "https://dash.plotly.com/basic-callbacks",
+ "ready": [
+  {
+   "name": "Dash",
+   "by": "Plotly",
+   "url": "https://dash.plotly.com",
+   "code": "https://github.com/plotly/dash",
+   "licence": "MIT",
+   "note": "Python. Paid hosting is extra."
+  }
+ ],
+ "links": [
+  "plotly",
+  "streamlit",
+  "dashboard-filters"
+ ],
+ "pick": "Pick this for a Python dashboard that will grow.",
+ "next": [
+  {
+   "ask": "What else must it handle?",
+   "of": [
+    "live-chart",
+    "chart-responsive",
+    "chart-accessibility"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

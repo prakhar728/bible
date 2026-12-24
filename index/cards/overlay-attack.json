@@ -1,0 +1,21 @@
+{
+ "id": "overlay-attack",
+ "topic": "mobile-security",
+ "name": "Overlay attack",
+ "when": "later",
+ "say": "Something is drawing on top of my app",
+ "what": "On Android, another app lays a fake or see-through layer over yours so a tap lands somewhere the person didn’t mean, or what they type is captured.",
+ "tell": "Android: on sign-in and payment screens set filterTouchesWhenObscured, and for partly covered buttons also ignore touches flagged FLAG_WINDOW_IS_PARTIALLY_OBSCURED. Android 12+: call setHideOverlayWindows(true) with the HIDE_OVERLAY_WINDOWS permission. Android 14+: mark sensitive views accessibilityDataSensitive against abusive accessibility services. Show what is being approved before the final tap.",
+ "words": "tapjacking screen overlay fake window on top android banking malware draw over apps",
+ "image": "pictures/overlay-attack.svg",
+ "links": [
+  "clickjacking",
+  "screenshot-blocking"
+ ],
+ "url": "https://developer.android.com/privacy-and-security/risks/tapjacking",
+ "aka": [
+  "Tapjacking"
+ ],
+ "pick": "Check this if a single tap can pay or grant access.",
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "bundler-audit",
+ "topic": "secure-coding",
+ "name": "bundler-audit",
+ "when": "either",
+ "say": "Do my Ruby gems have known holes?",
+ "what": "Checks Gemfile.lock for gem versions with published advisories and for insecure download sources. It does not scan your own code, and is only as current as its copy of the advisory database.",
+ "tell": "Run bundle-audit check --update in CI so the advisory database is fresh. Upgrade flagged gems; if you ignore an advisory, write down why and look again later.",
+ "words": "gemfile lock vulnerable dependencies advisory outdated bundle",
+ "image": "pictures/bundler-audit.svg",
+ "url": "https://github.com/rubysec/bundler-audit",
+ "pick": "Pick this for Ruby gems; Brakeman reads your Rails code.",
+ "ready": [
+  {
+   "name": "bundler-audit",
+   "by": "RubySec",
+   "url": "https://github.com/rubysec/bundler-audit",
+   "code": "https://github.com/rubysec/bundler-audit",
+   "licence": "GPL-3.0",
+   "note": "Ruby. GPL."
+  }
+ ],
+ "links": [
+  "dependency-review",
+  "cve",
+  "osv-scanner"
+ ],
+ "colour": "#78cc8f"
+}

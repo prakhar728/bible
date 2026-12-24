@@ -1,0 +1,53 @@
+{
+ "id": "click-python",
+ "topic": "cli-tools",
+ "name": "Click",
+ "when": "either",
+ "say": "Turn my Python function into a command",
+ "what": "A Python library where labels written above a function declare its options and arguments, and help, prompts, colour and completion come with it. You declare each input yourself.",
+ "tell": "Build the command line with Click: one decorated function per command, grouped with click.group, a help string on every option, and click.testing.CliRunner for tests. Print with click.echo. Click does not read NO_COLOR, so check it before colouring.",
+ "words": "decorators options parser pallets script cli library",
+ "image": "pictures/click-python.svg",
+ "ready": [
+  {
+   "name": "Click",
+   "by": "Pallets",
+   "url": "https://click.palletsprojects.com",
+   "code": "https://github.com/pallets/click",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Mature, with completion."
+  }
+ ],
+ "links": [
+  "typer",
+  "argparse"
+ ],
+ "pick": "Pick this for mature, many-command Python tools.",
+ "url": "https://click.palletsprojects.com/en/stable/",
+ "next": [
+  {
+   "ask": "How will people get it?",
+   "of": [
+    "pipx",
+    "uv",
+    "homebrew-formula"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "pytest",
+    "snapshot-test"
+   ]
+  },
+  {
+   "ask": "Want nicer output?",
+   "of": [
+    "rich-python",
+    "textual"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

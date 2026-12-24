@@ -1,0 +1,39 @@
+{
+ "id": "bot-ai",
+ "topic": "chat-bots",
+ "name": "AI chat bot",
+ "when": "either",
+ "say": "Make my bot answer in its own words",
+ "what": "A chat bot that passes messages to a language model and posts the reply. It handles odd phrasing well, but can state wrong things, be talked into mischief and run up a bill.",
+ "tell": "Say it is an AI. Answer only when addressed, limit replies and spend per user, never let chat text grant new powers, and switch off mass pings. Offer a person. Read the app's AI rules first (WhatsApp allows general assistants only in listed countries; Slack bans training on its data).",
+ "words": "chatgpt claude llm assistant smart replies gpt agent answer questions",
+ "image": "pictures/bot-ai.svg",
+ "url": "https://docs.slack.dev/ai/developing-agents/",
+ "colour": "#74a9f7",
+ "links": [
+  "rag",
+  "human-handoff",
+  "ai-spend-limit"
+ ],
+ "next": [
+  {
+   "ask": "Which chat app?",
+   "of": [
+    "discord-bot",
+    "telegram-bot",
+    "slack-app",
+    "teams-app",
+    "whatsapp-business"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "prompt-injection",
+    "system-prompt-leak",
+    "excessive-agency"
+   ],
+   "maybe": true
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "slack-app",
+ "topic": "chat-bots",
+ "name": "Slack app",
+ "when": "either",
+ "say": "Add a helper to our work Slack",
+ "what": "A bot or tool installed into a Slack workspace, with only the scopes someone approved. It can answer messages, add commands and show pop-up forms. Selling it to other companies brings Slack's review.",
+ "tell": "Create the app at api.slack.com/apps, request the fewest bot scopes, and check every request's signature with the signing secret (Socket Mode needs no public URL). Acknowledge within 3 seconds. Use Socket Mode only for apps not going into the Marketplace.",
+ "words": "slack bot workspace integration work office marketplace coworker assistant",
+ "image": "pictures/slack-app.svg",
+ "url": "https://docs.slack.dev/quickstart/",
+ "colour": "#74a9f7",
+ "pick": "Pick this if it is for people at work who use Slack.",
+ "links": [
+  "bot-permission-scope",
+  "chat-alert"
+ ],
+ "next": [
+  {
+   "ask": "Which toolkit?",
+   "of": [
+    "slack-bolt",
+    "chat-sdk"
+   ]
+  },
+  {
+   "ask": "How will people use it?",
+   "of": [
+    "slash-command",
+    "bot-button",
+    "bot-form"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "always-on-process",
+    "serverless-function"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "exposed-secrets",
+    "bot-rate-limit"
+   ],
+   "maybe": true
+  }
+ ]
+}

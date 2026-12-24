@@ -1,0 +1,44 @@
+{
+ "id": "live-chart",
+ "topic": "chart-tools",
+ "name": "Live chart",
+ "when": "either",
+ "say": "The line should move as data arrives",
+ "what": "A chart that updates by itself while new readings come in, without reloading. Old points must be dropped or grouped, or the page slowly grows heavy.",
+ "tell": "Append new points to the existing chart and keep a fixed window. Redraw at most a few times a second however fast data arrives, pause in hidden tabs, show when the last update came and say so when the connection drops.",
+ "words": "realtime real time streaming updating moving graph monitoring ticker refresh",
+ "image": "pictures/live-chart.svg",
+ "try": {
+  "off": "pictures/live-chart-off.svg",
+  "on": "pictures/live-chart-on.svg",
+  "see": "The sensor keeps reading. On, the line follows; off, it stays as loaded."
+ },
+ "url": "https://echarts.apache.org/handbook/en/how-to/data/dynamic-data/",
+ "links": [
+  "uplot",
+  "polling",
+  "server-sent-events"
+ ],
+ "pick": "Use when people watch it while things happen.",
+ "next": [
+  {
+   "ask": "How does new data arrive?",
+   "of": [
+    "server-sent-events",
+    "ws",
+    "polling"
+   ]
+  },
+  {
+   "ask": "Which library?",
+   "of": [
+    "echarts",
+    "uplot",
+    "chart-js",
+    "lightweight-charts"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

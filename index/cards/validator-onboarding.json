@@ -1,0 +1,36 @@
+{
+ "id": "validator-onboarding",
+ "topic": "appchains",
+ "name": "Validator onboarding",
+ "when": "now",
+ "say": "How does someone new help run the chain?",
+ "what": "The steps for adding an operator: set up and sync a node, create keys, then get admitted by stake, vote or an owner. Too few independent operators and the chain is one company in disguise.",
+ "tell": "Publish a checklist: hardware, software version, sync, key setup, how to join and leave, who to call. Rehearse on a testnet first. Keep one operator from holding a third of the power, and make keys replaceable.",
+ "words": "add node gentx new member admission",
+ "image": "pictures/validator-onboarding.svg",
+ "url": "https://docs.cosmos.network/hub/latest/validators/README",
+ "links": [
+  "validator",
+  "state-sync",
+  "post-quantum"
+ ],
+ "next": [
+  {
+   "ask": "How do you protect a validator?",
+   "of": [
+    "remote-signer",
+    "sentry-node"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "slashing",
+    "sybil-attack",
+    "key-compromise"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

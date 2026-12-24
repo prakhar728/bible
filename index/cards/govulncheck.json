@@ -1,0 +1,29 @@
+{
+ "id": "govulncheck",
+ "topic": "secure-coding",
+ "name": "govulncheck",
+ "when": "either",
+ "say": "Do known holes actually reach my Go code?",
+ "what": "The Go team’s checker: it looks up known vulnerabilities and then whether your code really calls the affected functions, so there is less noise. It only knows reported holes, for the build settings you scan.",
+ "tell": "Run govulncheck ./... in CI with a current Go version and fix what it shows with a call path first. It sends module paths that have known holes to the Go vulnerability database, not your code; use -db for another database.",
+ "words": "golang vulnerable modules reachability call graph scan go.mod",
+ "image": "pictures/govulncheck.svg",
+ "url": "https://go.dev/doc/security/vuln/",
+ "pick": "Pick this for Go: it shows which holes your code reaches.",
+ "ready": [
+  {
+   "name": "govulncheck",
+   "by": "Go team",
+   "url": "https://go.dev/doc/tutorial/govulncheck",
+   "code": "https://github.com/golang/vuln",
+   "licence": "BSD-3-Clause",
+   "note": "Go. Source or compiled binaries."
+  }
+ ],
+ "links": [
+  "dependency-review",
+  "cve",
+  "osv-scanner"
+ ],
+ "colour": "#78cc8f"
+}

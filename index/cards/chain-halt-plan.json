@@ -1,0 +1,42 @@
+{
+ "id": "chain-halt-plan",
+ "topic": "appchains",
+ "name": "Chain halt plan",
+ "when": "now",
+ "say": "What do we do if the chain just stops?",
+ "what": "A written plan for a chain that stops making blocks: who notices, who calls the operators, how to restart, and what users are told. Stopping for good is worse: tokens bridged over IBC can be stuck for ever.",
+ "tell": "Alert when no new block arrives. Keep operator contacts off-chain, rehearse a coordinated restart on a testnet, decide who can order an emergency stop, and give users notice to withdraw before any planned shutdown.",
+ "words": "chain stopped no blocks halted outage emergency restart wind down shutdown",
+ "image": "pictures/chain-halt-plan.svg",
+ "url": "https://docs.cosmos.network/hub/latest/delegators/chain-wind-down",
+ "links": [
+  "incident-response-plan",
+  "status-communication",
+  "ibc"
+ ],
+ "aka": [
+  "Emergency runbook"
+ ],
+ "try": {
+  "off": "pictures/chain-halt-plan-off.svg",
+  "on": "pictures/chain-halt-plan-on.svg",
+  "see": "Off, everyone runs about. On, the list is worked through and blocks resume."
+ },
+ "next": [
+  {
+   "ask": "How will you hear about it?",
+   "of": [
+    "heartbeat-monitor",
+    "uptime-monitoring"
+   ]
+  },
+  {
+   "ask": "Where is the procedure?",
+   "of": [
+    "runbook",
+    "incident-response-plan"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "pip-audit",
+ "topic": "secure-coding",
+ "name": "pip-audit",
+ "when": "either",
+ "say": "Do my Python packages have holes?",
+ "what": "A tool from the Python Packaging Authority that checks an environment or requirements file against known-vulnerability data. It does not read your code or catch malicious packages.",
+ "tell": "Run pip-audit against your pinned requirements or virtual environment in CI. Treat it like installing: do not point it at a requirements file you would not install. --fix can upgrade affected packages; run your tests after.",
+ "words": "requirements vulnerable dependencies pypi osv scan virtualenv",
+ "image": "pictures/pip-audit.svg",
+ "url": "https://github.com/pypa/pip-audit",
+ "pick": "Pick this for Python projects.",
+ "ready": [
+  {
+   "name": "pip-audit",
+   "by": "PyPA",
+   "url": "https://pypi.org/project/pip-audit/",
+   "code": "https://github.com/pypa/pip-audit",
+   "licence": "Apache-2.0",
+   "note": "Python. Can also write an SBOM."
+  }
+ ],
+ "links": [
+  "dependency-review",
+  "cve",
+  "osv-scanner"
+ ],
+ "colour": "#78cc8f"
+}

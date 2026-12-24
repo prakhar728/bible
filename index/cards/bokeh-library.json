@@ -1,0 +1,40 @@
+{
+ "id": "bokeh-library",
+ "topic": "chart-tools",
+ "name": "Bokeh (Python)",
+ "when": "either",
+ "say": "Python charts I can zoom in the browser",
+ "what": "A Python library that makes interactive charts and dashboards for the web browser, including large or streaming data. Callbacks written in Python need a running Bokeh server.",
+ "tell": "Make a figure(), add renderers such as line or scatter, then show() or save() to HTML. Plain HTML output can use only JavaScript callbacks; run bokeh serve when interactions must run Python.",
+ "words": "interactive zoom pan server streaming widgets glyphs html",
+ "image": "pictures/bokeh-library.svg",
+ "url": "https://docs.bokeh.org/en/latest/docs/first_steps.html",
+ "ready": [
+  {
+   "name": "Bokeh",
+   "by": "Bokeh team",
+   "url": "https://bokeh.org",
+   "code": "https://github.com/bokeh/bokeh",
+   "licence": "BSD-3-Clause",
+   "note": "Python to the browser."
+  }
+ ],
+ "links": [
+  "plotly",
+  "matplotlib",
+  "live-chart"
+ ],
+ "pick": "Pick this for live or heavy interaction from Python.",
+ "next": [
+  {
+   "ask": "What else must it handle?",
+   "of": [
+    "live-chart",
+    "big-data-chart",
+    "chart-accessibility"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

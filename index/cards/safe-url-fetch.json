@@ -1,0 +1,42 @@
+{
+ "id": "safe-url-fetch",
+ "topic": "secure-coding",
+ "name": "Safe URL fetch",
+ "when": "now",
+ "say": "Fetch their link, but not my own network",
+ "what": "Before your server opens an address a user gave, it checks where that address really leads and refuses private and internal places. A name can change where it points, so checking the text alone is not enough.",
+ "tell": "If the set of sites is known, allow only those. Otherwise allow only http and https, resolve the name, refuse private, loopback, link-local and other special addresses, connect only to the address you checked, and do not follow redirects blindly.",
+ "words": "link preview import by address server side request internal ip cloud",
+ "image": "pictures/safe-url-fetch.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html",
+ "try": {
+  "off": "pictures/safe-url-fetch-off.svg",
+  "on": "pictures/safe-url-fetch-on.svg",
+  "see": "A link points inside your network. On, a guard turns it back."
+ },
+ "links": [
+  "ssrf",
+  "webhook",
+  "metadata-service"
+ ],
+ "next": [
+  {
+   "ask": "What else stands in the way?",
+   "of": [
+    "egress-filtering",
+    "network-segmentation"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "zap",
+    "burp-suite",
+    "semgrep"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

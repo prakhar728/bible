@@ -1,0 +1,19 @@
+{
+ "id": "npx-run",
+ "topic": "cli-tools",
+ "name": "Run without installing",
+ "when": "either",
+ "say": "Let people try it with one command",
+ "what": "npx fetches a package from npm, runs its command and leaves it out of your project. Easy to try, but it runs a stranger’s code, so one mistyped name can run the wrong one.",
+ "tell": "Publish with a bin entry in package.json and a #!/usr/bin/env node first line, and document npx <exact-name>. Offer npm install -g <name> for daily use. Tell people to check the name and pin a version in scripts. CI needs --yes to skip the question.",
+ "words": "npx exec try once run package node temporary",
+ "image": "pictures/npx-run.svg",
+ "links": [
+  "trusted-publishing",
+  "shebang-line",
+  "npm"
+ ],
+ "pick": "Pick this for Node tools used now and then.",
+ "url": "https://docs.npmjs.com/cli/v11/commands/npx",
+ "colour": "#78cc8f"
+}

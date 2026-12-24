@@ -1,0 +1,25 @@
+{
+ "id": "exported-component",
+ "topic": "mobile-security",
+ "name": "Exported component",
+ "when": "now",
+ "say": "Can other apps open my app’s inner screens?",
+ "what": "On Android, a screen, service or receiver marked exported can be started by any app on the phone. One left open by mistake can skip your sign-in screen or hand out data.",
+ "tell": "Android: set android:exported on every activity, service, receiver and provider, false unless another app truly needs it. For the ones that must be open, check who is calling or require a permission, and distrust all data they receive.",
+ "words": "android exported true activity service receiver provider intent manifest open to other apps",
+ "image": "pictures/exported-component.svg",
+ "try": {
+  "off": "pictures/exported-component-off.svg",
+  "on": "pictures/exported-component-on.svg",
+  "see": "A side door into your app. Open, a stranger walks in. Closed, they cannot."
+ },
+ "links": [
+  "deep-link-hijack"
+ ],
+ "url": "https://developer.android.com/privacy-and-security/risks/android-exported",
+ "aka": [
+  "android:exported"
+ ],
+ "pick": "Check this on every Android app before release.",
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "parachain",
+ "topic": "appchains",
+ "name": "Parachain",
+ "when": "either",
+ "say": "My own chain, guarded by a bigger one",
+ "what": "A chain that plugs into Polkadot's central relay chain, whose validators check its blocks. You get security without recruiting your own validator set, but you must buy time on the relay chain and keep your block producers running.",
+ "tell": "Build with the Polkadot SDK, rehearse on a local network and a testnet, then register and buy coretime. Run more than one collator (block producer) and budget for coretime renewals.",
+ "words": "shared security collator slot substrate kusama",
+ "image": "pictures/parachain.svg",
+ "url": "https://developers.polkadot.com/reference/parachains/",
+ "links": [
+  "substrate",
+  "coretime",
+  "xcm"
+ ],
+ "pick": "Pick for your own rules without finding validators.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "zombienet",
+    "chopsticks"
+   ]
+  },
+  {
+   "ask": "What will it need?",
+   "of": [
+    "coretime",
+    "runtime-upgrade",
+    "xcm",
+    "chain-cost"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "spectral",
+ "topic": "api-tools",
+ "name": "Spectral",
+ "when": "later",
+ "say": "Spell-check my API description",
+ "what": "A linter for API files: it reads OpenAPI, AsyncAPI or Arazzo and flags mistakes and broken house rules. It judges the file, not whether your server behaves that way.",
+ "tell": "Run Spectral in CI on the API description with a rules file in the repository (start from the built-in OpenAPI or AsyncAPI rules and add your naming rules; its built-in AsyncAPI rules cover version 2 only, not 3). Fail the build on errors. If you use its Docker image, it sends a startup ping unless DO_NOT_TRACK=1.",
+ "words": "api lint openapi style guide rules governance check spec naming",
+ "image": "pictures/spectral.svg",
+ "url": "https://github.com/stoplightio/spectral",
+ "ready": [
+  {
+   "name": "Spectral",
+   "by": "Stoplight",
+   "url": "https://github.com/stoplightio/spectral",
+   "code": "https://github.com/stoplightio/spectral",
+   "licence": "Apache-2.0",
+   "note": "CLI and library. Custom rules."
+  },
+  {
+   "name": "vacuum",
+   "by": "Dave Shanley",
+   "url": "https://quobix.com/vacuum/",
+   "code": "https://github.com/daveshanley/vacuum",
+   "licence": "MIT",
+   "note": "Fast OpenAPI linter written in Go."
+  }
+ ],
+ "links": [
+  "openapi",
+  "asyncapi",
+  "contract-breaking-check"
+ ],
+ "colour": "#f5a25d"
+}

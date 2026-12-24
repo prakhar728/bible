@@ -1,0 +1,35 @@
+{
+ "id": "install-script-risk",
+ "topic": "secure-coding",
+ "name": "Install script risk",
+ "when": "now",
+ "say": "Can installing a package run things?",
+ "what": "Yes: many package managers let a package run a script while installing, on your laptop or build server, before you use it. Newer versions of several block this by default. Code can still run when you import it.",
+ "tell": "Use a current package manager with install scripts off unless allowed (npm 12, pnpm and Bun block dependency scripts by default, with Bun trusting a built-in list). Approve only the few that need building, and recheck on upgrades. pip: --only-binary :all: avoids source builds.",
+ "words": "postinstall preinstall lifecycle scripts setup.py ran code allowscripts",
+ "image": "pictures/install-script-risk.svg",
+ "url": "https://blog.github.com/changelog/2026-07-08-npm-install-time-security-and-gat-bypass2fa-deprecation/",
+ "try": {
+  "off": "pictures/install-script-risk-off.svg",
+  "on": "pictures/install-script-risk-on.svg",
+  "see": "A package arrives with a hidden script. On, the script is held back."
+ },
+ "seen": "npm 12 turned dependency install scripts off by default.",
+ "links": [
+  "malicious-package",
+  "supply-chain-attack",
+  "ci-secret"
+ ],
+ "next": [
+  {
+   "ask": "What else lowers the risk?",
+   "of": [
+    "dependency-pinning",
+    "dependency-review",
+    "least-privilege"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

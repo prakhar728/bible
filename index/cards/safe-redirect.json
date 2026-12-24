@@ -1,0 +1,34 @@
+{
+ "id": "safe-redirect",
+ "topic": "secure-coding",
+ "name": "Safe redirect",
+ "when": "now",
+ "say": "After login, send them only to my pages",
+ "what": "The app only forwards people to places it has approved, not to whatever address the link carries. Simple string checks are easy to fool, so compare the parsed address.",
+ "tell": "Best: take a short key such as next=billing and map it to a URL on the server. If a path must come in, use your framework’s local-redirect helper. For outside sites, parse the URL and match scheme, host and port exactly against a list, never by prefix or suffix.",
+ "words": "return url next parameter forward after sign in send back allowed destinations",
+ "image": "pictures/safe-redirect.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html",
+ "try": {
+  "off": "pictures/safe-redirect-off.svg",
+  "on": "pictures/safe-redirect-on.svg",
+  "see": "A link asks to forward you to a copycat site. On, you land on your own."
+ },
+ "links": [
+  "open-redirect",
+  "oauth-misconfig",
+  "input-allowlist"
+ ],
+ "next": [
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "zap",
+    "burp-suite",
+    "security-regression-test"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

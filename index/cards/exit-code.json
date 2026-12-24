@@ -1,0 +1,26 @@
+{
+ "id": "exit-code",
+ "topic": "cli-tools",
+ "name": "Exit code",
+ "aka": [
+  "Exit status",
+  "Return code"
+ ],
+ "when": "now",
+ "say": "Tell my script whether it worked",
+ "what": "A small number a program leaves behind when it ends. 0 means success, anything else means failure, and scripts decide what to do from it. Print an error but exit 0 and they carry on.",
+ "tell": "Exit with 0 only when the job fully succeeded and a non-zero code otherwise. Give the few failures callers care about their own codes and list them in the help. Keep your own codes below 126, since shells use higher ones for their own failures.",
+ "words": "return code exit status failed success error number $?",
+ "image": "pictures/exit-code.svg",
+ "try": {
+  "off": "pictures/exit-code-off.svg",
+  "on": "pictures/exit-code-on.svg",
+  "see": "The build breaks. Off, it still says 0 and gets published. On, it says 1 and stops."
+ },
+ "links": [
+  "stdin-stdout",
+  "shell-script"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Exit_status",
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "welcome-bot",
+ "topic": "chat-bots",
+ "name": "Welcome bot",
+ "when": "later",
+ "say": "Greet people when they join",
+ "what": "A bot that notices a new member and posts a short hello with where to start. It only works if the platform tells it about joins, and a long wall of text gets ignored.",
+ "tell": "Post one short greeting with the next step, in a welcome channel rather than a private message. Discord: needs the Server Members intent. Telegram: handle new_chat_members or chat_member updates. Slack: listen for team_join. Group joins that arrive together.",
+ "words": "greet new member joined hello onboarding intro auto message",
+ "image": "pictures/welcome-bot.svg",
+ "url": "https://docs.discord.com/developers/events/gateway-events#guild-member-add",
+ "colour": "#74a9f7",
+ "ready": [
+  {
+   "name": "Red",
+   "by": "Cog-Creators",
+   "url": "https://docs.discord.red",
+   "code": "https://github.com/Cog-Creators/Red-DiscordBot",
+   "licence": "GPL-3.0",
+   "note": "Self-hosted Discord bot with welcomes. GPL."
+  }
+ ],
+ "try": {
+  "off": "pictures/welcome-bot-off.svg",
+  "on": "pictures/welcome-bot-on.svg",
+  "see": "The same person walks in. Off, silence. On, a hello and where to start."
+ },
+ "links": [
+  "bot-moderation",
+  "gateway-intent"
+ ],
+ "next": [
+  {
+   "ask": "Which chat app?",
+   "of": [
+    "discord-bot",
+    "telegram-bot",
+    "slack-app"
+   ]
+  }
+ ]
+}

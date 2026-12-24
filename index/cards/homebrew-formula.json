@@ -1,0 +1,29 @@
+{
+ "id": "homebrew-formula",
+ "topic": "cli-tools",
+ "name": "Homebrew formula",
+ "when": "either",
+ "say": "Let Mac and Linux people brew install it",
+ "what": "A short Ruby recipe saying where to download a tool and how to install it. Put it in your own repository (a tap) or apply to Homebrew’s main one, which has entry rules.",
+ "tell": "Make a tap repository named homebrew-<something> with a formula that points at a versioned release with its SHA-256 and has a test. Users may need to trust a third-party tap (brew trust). GoReleaser now generates casks, not formulae.",
+ "words": "brew install tap recipe macos linux package distribution",
+ "image": "pictures/homebrew-formula.svg",
+ "ready": [
+  {
+   "name": "Homebrew",
+   "by": "Homebrew maintainers",
+   "url": "https://brew.sh",
+   "code": "https://github.com/Homebrew/brew",
+   "licence": "BSD-2-Clause",
+   "note": "macOS and Linux. Sends anonymous usage data."
+  }
+ ],
+ "links": [
+  "homebrew-cask",
+  "checksum",
+  "package-manager"
+ ],
+ "pick": "Pick this when your users already use brew.",
+ "url": "https://docs.brew.sh/Formula-Cookbook",
+ "colour": "#78cc8f"
+}

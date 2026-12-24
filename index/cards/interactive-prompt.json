@@ -1,0 +1,30 @@
+{
+ "id": "interactive-prompt",
+ "topic": "cli-tools",
+ "name": "Interactive prompt",
+ "when": "either",
+ "say": "Ask me questions instead of me typing flags",
+ "what": "The program stops to ask, with typed answers, menus or yes/no. Friendly for first-timers, but it freezes scripts and CI jobs that have nobody there to answer.",
+ "tell": "Ask only when stdin is a terminal and the answer was not given as a flag. Every question must have a matching flag. Offer --no-input, and when it cannot ask, fail at once naming the flag to use. Hide typed passwords. Let Ctrl+C cancel cleanly.",
+ "words": "question wizard setup menu select yes no ask input",
+ "image": "pictures/interactive-prompt.svg",
+ "links": [
+  "cli-flag",
+  "confirm-destructive",
+  "interrupt-signal"
+ ],
+ "url": "https://clig.dev/#interactivity",
+ "next": [
+  {
+   "ask": "What will draw the questions?",
+   "of": [
+    "clack",
+    "click-python",
+    "rich-python",
+    "ink",
+    "bubble-tea"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

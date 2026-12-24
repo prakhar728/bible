@@ -1,0 +1,40 @@
+{
+ "id": "lightweight-charts",
+ "topic": "chart-tools",
+ "name": "Lightweight Charts",
+ "when": "either",
+ "say": "Price charts like a trading app",
+ "what": "TradingView’s small library for financial charts: candles, lines and areas with smooth pan and zoom. It is made for prices over time, not pies or general dashboards.",
+ "tell": "Call createChart, then chart.addSeries(CandlestickSeries) and setData with times in order. Add new ticks with series.update, not setData. You must show TradingView’s notice (NOTICE file) and a link on a public page; the attributionLogo option covers the link.",
+ "words": "tradingview candles stock crypto price ticker financial ohlc trading",
+ "image": "pictures/lightweight-charts.svg",
+ "url": "https://tradingview.github.io/lightweight-charts/docs",
+ "ready": [
+  {
+   "name": "Lightweight Charts",
+   "by": "TradingView",
+   "url": "https://www.tradingview.com/lightweight-charts/",
+   "code": "https://github.com/tradingview/lightweight-charts",
+   "licence": "Apache-2.0",
+   "note": "Canvas. Credit TradingView."
+  }
+ ],
+ "links": [
+  "candlestick-chart",
+  "live-chart",
+  "uplot"
+ ],
+ "pick": "Pick this for price and candle charts.",
+ "next": [
+  {
+   "ask": "What else must it handle?",
+   "of": [
+    "live-chart",
+    "chart-responsive",
+    "chart-accessibility"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

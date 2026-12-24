@@ -1,0 +1,23 @@
+{
+ "id": "confirm-destructive",
+ "topic": "cli-tools",
+ "name": "Confirm before deleting",
+ "when": "now",
+ "say": "Ask before my command wipes anything",
+ "what": "A check before a command does something hard to undo: type y, or for big things type the name. Ask about everything and people answer yes without reading.",
+ "tell": "Before deleting or overwriting, say exactly what will be affected and ask. For severe actions make them type the name. Offer --force or --confirm=name for scripts; with no terminal and no flag, refuse. Offer a dry run too, and an undo where you can.",
+ "words": "are you sure delete warning --force --yes safety guard",
+ "image": "pictures/confirm-destructive.svg",
+ "try": {
+  "off": "pictures/confirm-destructive-off.svg",
+  "on": "pictures/confirm-destructive-on.svg",
+  "see": "Delete a folder. Off, it goes at once. On, you must type its name first."
+ },
+ "links": [
+  "dry-run",
+  "undo-not-confirm",
+  "interactive-prompt"
+ ],
+ "url": "https://clig.dev/#arguments-and-flags",
+ "colour": "#78cc8f"
+}

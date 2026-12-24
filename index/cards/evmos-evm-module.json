@@ -1,0 +1,58 @@
+{
+ "id": "evmos-evm-module",
+ "topic": "appchains",
+ "name": "EVM module",
+ "when": "either",
+ "say": "Run Ethereum contracts on my Cosmos chain",
+ "what": "A module that puts the Ethereum Virtual Machine inside a Cosmos chain, so Solidity contracts and Ethereum wallets work there. It is now called Cosmos EVM and grew from evmOS. You still run the validators.",
+ "tell": "Use Cosmos EVM (the cosmos/evm repository), starting from its evmd example chain. Do not start on old Evmos code. Pick both chain IDs, decide who may deploy contracts, and test contracts against your own chain, not only Ethereum.",
+ "words": "evmos evmos-os ethermint cosmos appchain metamask smart contracts",
+ "image": "pictures/evmos-evm-module.svg",
+ "url": "https://docs.cosmos.network/evm/latest/documentation/overview",
+ "links": [
+  "cosmos-sdk",
+  "evm-compatible",
+  "chain-id"
+ ],
+ "pick": "Pick if your users need Solidity on a chain you run.",
+ "aka": [
+  "Cosmos EVM"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you test contracts?",
+   "of": [
+    "foundry",
+    "hardhat"
+   ]
+  },
+  {
+   "ask": "What will it need?",
+   "of": [
+    "genesis-file",
+    "validator-onboarding",
+    "ibc-relayer",
+    "chain-upgrade",
+    "block-explorer-self",
+    "chain-cost"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "reentrancy",
+    "access-control-bug"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

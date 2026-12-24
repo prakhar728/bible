@@ -1,0 +1,73 @@
+{
+ "id": "desktop-framework",
+ "topic": "desktop-kits",
+ "name": "Desktop framework",
+ "when": "now",
+ "say": "What do I build a computer app with?",
+ "what": "A toolkit for making apps that run on a computer, with their own windows, menus and files. Some cover Mac, Windows and Linux from one codebase; others serve one system and feel more at home there.",
+ "tell": "Before writing screens, choose a desktop framework: list the systems to support, the language the team knows, whether the screens should be web pages, and how small the download must be. Build and test on every system you promise.",
+ "words": "gui toolkit computer application windows mac linux program cross platform",
+ "image": "pictures/desktop-framework.svg",
+ "url": "https://en.wikipedia.org/wiki/Widget_toolkit",
+ "links": [
+  "system-webview",
+  "installer",
+  "electron"
+ ],
+ "next": [
+  {
+   "ask": "Which kit, for one system or all?",
+   "of": [
+    "electron",
+    "tauri",
+    "flutter-desktop",
+    "avalonia",
+    "qt",
+    "pyside",
+    "compose-desktop",
+    "wails",
+    "swiftui",
+    "winui",
+    "dotnet-wpf",
+    "gtk"
+   ]
+  },
+  {
+   "ask": "What must it do on the computer?",
+   "of": [
+    "file-dialog",
+    "system-notification",
+    "native-menus",
+    "menu-bar-app",
+    "global-hotkey",
+    "launch-at-login",
+    "file-association"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will people get it?",
+   "of": [
+    "installer",
+    "store-vs-direct",
+    "microsoft-store",
+    "winget",
+    "homebrew-cask",
+    "flatpak",
+    "appimage",
+    "snap-package",
+    "portable-app"
+   ]
+  },
+  {
+   "ask": "What stops warnings and old copies?",
+   "of": [
+    "code-signing",
+    "notarization",
+    "windows-code-signing",
+    "auto-update"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

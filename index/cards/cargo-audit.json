@@ -1,0 +1,29 @@
+{
+ "id": "cargo-audit",
+ "topic": "secure-coding",
+ "name": "cargo audit",
+ "when": "either",
+ "say": "Do my Rust crates have holes?",
+ "what": "A Cargo add-on from RustSec that compares Cargo.lock with the RustSec database of reported problems in crates. It does not inspect your own code.",
+ "tell": "Run cargo audit in CI and on a schedule, since new advisories appear for old code. Only run Cargo on projects you trust; for someone else’s, pass its lockfile with --file from outside the project folder.",
+ "words": "crates vulnerable dependencies rustsec advisory cargo.lock",
+ "image": "pictures/cargo-audit.svg",
+ "url": "https://rustsec.org/",
+ "pick": "Pick this for a quick Rust check of known holes.",
+ "links": [
+  "dependency-review",
+  "cve",
+  "osv-scanner"
+ ],
+ "next": [
+  {
+   "ask": "Want more than a manual check?",
+   "of": [
+    "cargo-deny",
+    "dependabot"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "dataloader",
+ "topic": "api-tools",
+ "name": "DataLoader",
+ "when": "now",
+ "say": "Fetch them all in one trip, not one by one",
+ "what": "Collects the separate “get item 1, get item 2” calls made at the same moment and sends them as one batch. It also remembers results for that request. It is not a shared cache.",
+ "tell": "Create new loaders for every request, so one user never sees another’s data. The batch function must return one result per key, in the same order as the keys. Use it in every resolver that fetches a related record.",
+ "words": "batching loader resolver batch keys too many database calls facebook",
+ "image": "pictures/dataloader.svg",
+ "try": {
+  "off": "pictures/dataloader-off.svg",
+  "on": "pictures/dataloader-on.svg",
+  "see": "Four posts need authors. Off, four trips to the database. On, one."
+ },
+ "url": "https://github.com/graphql/dataloader",
+ "ready": [
+  {
+   "name": "DataLoader",
+   "by": "GraphQL Foundation",
+   "url": "https://github.com/graphql/dataloader",
+   "code": "https://github.com/graphql/dataloader",
+   "licence": "MIT",
+   "note": "The reference version, for JavaScript."
+  }
+ ],
+ "links": [
+  "n-plus-one-graphql",
+  "n-plus-1-query",
+  "batch-endpoint"
+ ],
+ "colour": "#f5a25d"
+}

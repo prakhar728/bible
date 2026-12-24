@@ -1,0 +1,19 @@
+{
+ "id": "nuget-audit",
+ "topic": "secure-coding",
+ "name": "NuGet Audit",
+ "when": "either",
+ "say": "Do my .NET packages have known holes?",
+ "what": "Built into .NET’s package restore: it warns when a package you use has a known vulnerability. Older targets check only the packages you asked for unless you widen it, and warnings are easy to scroll past.",
+ "tell": "Keep NuGetAudit on, set NuGetAuditMode to all so indirect packages are included (the default when targeting .NET 10 or higher), and treat the warnings as errors in CI. Record a reason for each suppressed advisory.",
+ "words": "dotnet c# csharp vulnerable packages restore warning nu1903",
+ "image": "pictures/nuget-audit.svg",
+ "url": "https://learn.microsoft.com/en-us/nuget/concepts/auditing-packages",
+ "pick": "Pick this for .NET: it runs when you restore.",
+ "links": [
+  "dependency-review",
+  "cve",
+  "osv-scanner"
+ ],
+ "colour": "#78cc8f"
+}

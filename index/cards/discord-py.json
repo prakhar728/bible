@@ -1,0 +1,39 @@
+{
+ "id": "discord-py",
+ "topic": "chat-bots",
+ "name": "discord.py",
+ "when": "either",
+ "say": "Write my Discord bot in Python",
+ "what": "A Python library for Discord bots, built on async code. You write small functions for commands and events. Slash commands must be synced with Discord before people see them.",
+ "tell": "Use the current discord.py with a supported Python. Prefer app (slash) commands, sync them deliberately rather than on every start, never block the event loop, and load the token from the environment.",
+ "words": "discord library rapptz async cogs snake",
+ "image": "pictures/discord-py.svg",
+ "url": "https://discordpy.readthedocs.io/en/stable/intro.html",
+ "colour": "#74a9f7",
+ "pick": "Pick this if you write Python.",
+ "ready": [
+  {
+   "name": "discord.py",
+   "by": "Rapptz",
+   "url": "https://discordpy.readthedocs.io",
+   "code": "https://github.com/Rapptz/discord.py",
+   "licence": "MIT",
+   "note": "Python, async."
+  }
+ ],
+ "links": [
+  "discord-bot",
+  "gateway-intent"
+ ],
+ "next": [
+  {
+   "ask": "Where will it stay awake?",
+   "of": [
+    "always-on-process",
+    "railway",
+    "fly-io",
+    "hetzner"
+   ]
+  }
+ ]
+}

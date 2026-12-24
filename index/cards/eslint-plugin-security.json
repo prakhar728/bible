@@ -1,0 +1,29 @@
+{
+ "id": "eslint-plugin-security",
+ "topic": "secure-coding",
+ "name": "eslint-plugin-security",
+ "when": "either",
+ "say": "Warn me about risky JavaScript as I type",
+ "what": "Extra ESLint rules that point at dangerous habits in Node code, such as running built strings as code. Its own page warns of many false alarms, and it does not follow data through your app.",
+ "tell": "Add the recommended config to your ESLint setup. Have a person judge each warning, and disable a single line with a reason rather than a whole rule. Pair it with a scanner that traces data, such as CodeQL or Semgrep.",
+ "words": "node lint rules eval child process editor warnings squiggle",
+ "image": "pictures/eslint-plugin-security.svg",
+ "url": "https://github.com/eslint-community/eslint-plugin-security",
+ "pick": "Pick this if ESLint already runs on your JavaScript.",
+ "ready": [
+  {
+   "name": "eslint-plugin-security",
+   "by": "ESLint Community",
+   "url": "https://github.com/eslint-community/eslint-plugin-security",
+   "code": "https://github.com/eslint-community/eslint-plugin-security",
+   "licence": "Apache-2.0",
+   "note": "Node.js. Expect false alarms."
+  }
+ ],
+ "links": [
+  "static-analysis",
+  "semgrep",
+  "false-positive-triage"
+ ],
+ "colour": "#78cc8f"
+}

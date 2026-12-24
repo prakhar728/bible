@@ -1,0 +1,33 @@
+{
+ "id": "chain-id",
+ "topic": "appchains",
+ "name": "Chain ID",
+ "when": "now",
+ "say": "A number so wallets know which chain it is",
+ "what": "An identifier written into signed transactions, so one signed for your chain cannot be replayed on another. Reusing someone else's confuses wallets and weakens that protection.",
+ "tell": "Pick an unused ID (EVM chains: check chainlist.org and register it in ethereum-lists/chains). Give testnet and mainnet different IDs. Cosmos EVM needs two: a text one for Cosmos and a number for Ethereum tools.",
+ "words": "eip-155 network id replay protection chainlist add network metamask",
+ "image": "pictures/chain-id.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-155",
+ "links": [
+  "cross-chain-replay",
+  "genesis-file",
+  "network-switching"
+ ],
+ "ready": [
+  {
+   "name": "Chain list data",
+   "by": "ethereum-lists",
+   "url": "https://chainid.network/",
+   "code": "https://github.com/ethereum-lists/chains",
+   "licence": "MIT",
+   "note": "Registry of EVM chain IDs."
+  }
+ ],
+ "try": {
+  "off": "pictures/chain-id-off.svg",
+  "on": "pictures/chain-id-on.svg",
+  "see": "Off, a slip signed for chain 1 also works on chain 2. On, chain 2 refuses it."
+ },
+ "colour": "#a793f5"
+}

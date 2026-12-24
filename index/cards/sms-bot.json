@@ -1,0 +1,28 @@
+{
+ "id": "sms-bot",
+ "topic": "chat-bots",
+ "name": "SMS bot",
+ "when": "either",
+ "say": "Reply to text messages automatically",
+ "what": "A program with its own phone number that answers ordinary texts. It works on any phone, with no app. Each message costs money, and texting people needs their consent, under rules that differ by country.",
+ "tell": "Rent a number from an SMS provider, receive texts by webhook and check the provider's signature. Text only people who agreed or wrote first, name yourself, and honour STOP. US 10-digit numbers must be registered (A2P 10DLC). Check each country's rules first.",
+ "words": "text message auto reply phone number no internet texting keyword",
+ "image": "pictures/sms-bot.svg",
+ "url": "https://www.twilio.com/docs/usage/webhooks/messaging-webhooks",
+ "colour": "#74a9f7",
+ "pick": "Pick this if people have no chat app or no internet.",
+ "links": [
+  "twilio",
+  "opt-in-messages",
+  "sms-alert"
+ ],
+ "next": [
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "serverless-function",
+    "always-on-process"
+   ]
+  }
+ ]
+}

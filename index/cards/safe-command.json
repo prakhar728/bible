@@ -1,0 +1,34 @@
+{
+ "id": "safe-command",
+ "topic": "secure-coding",
+ "name": "Safe command running",
+ "when": "now",
+ "say": "Run a tool on their file name, safely",
+ "what": "Your program starts another program and hands it each argument separately, so no shell reads the text as orders. A value starting with a dash can still be read as an option.",
+ "tell": "Prefer a library over calling a program. If you must, pass the program and a list of arguments without a shell, fix the program name in code, check each value, and put -- before user values where the tool supports it. Python: keep shell=False; Windows .bat files may still use a shell.",
+ "words": "subprocess shell false exec argument list spawn convert user filename",
+ "image": "pictures/safe-command.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html",
+ "try": {
+  "off": "pictures/safe-command-off.svg",
+  "on": "pictures/safe-command-on.svg",
+  "see": "A file name hides a second order. On, it stays just a name."
+ },
+ "links": [
+  "command-injection",
+  "input-allowlist",
+  "shell-script"
+ ],
+ "next": [
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "semgrep",
+    "codeql",
+    "zap"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

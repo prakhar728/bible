@@ -1,0 +1,22 @@
+{
+ "id": "bot-rate-limit",
+ "topic": "chat-bots",
+ "name": "Bot rate limit",
+ "when": "now",
+ "say": "My bot gets cut off when it sends too much",
+ "what": "Chat apps cap how fast a bot may send. Go over and you get error 429 and a wait time. Hammering on can get the bot blocked. The exact limits differ by app and change.",
+ "tell": "Send through a queue, wait as long as Retry-After says, then retry. Don't hard-code limits (Discord says so). Telegram: about 1 message a second per chat, 20 a minute per group, 30 a second overall. Slack: about 1 a second per channel.",
+ "words": "429 too many flood wait retry after throttled spam blocked",
+ "image": "pictures/bot-rate-limit.svg",
+ "url": "https://docs.discord.com/developers/topics/rate-limits",
+ "colour": "#74a9f7",
+ "try": {
+  "off": "pictures/bot-rate-limit-off.svg",
+  "on": "pictures/bot-rate-limit-on.svg",
+  "see": "The same six messages. Off, they hit the wall at once. On, they take turns."
+ },
+ "links": [
+  "rate",
+  "job-queue"
+ ]
+}

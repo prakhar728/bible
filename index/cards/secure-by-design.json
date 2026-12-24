@@ -1,0 +1,53 @@
+{
+ "id": "secure-by-design",
+ "topic": "secure-coding",
+ "name": "Secure by design",
+ "when": "now",
+ "say": "Build it safe from the start, not later",
+ "what": "Safety is decided while you plan, not patched on before launch: what to protect, what each part may do, and safe starting settings. It costs thought early, and it never removes the need to test.",
+ "tell": "Before writing code, list what the app must protect, who must not get at it and every place outside data comes in. Make the safe behaviour the built-in one, give each part only the access it needs, and revisit this when a feature changes.",
+ "words": "security from day one planning architecture shift left principles cisa pledge bolt on later",
+ "image": "pictures/secure-by-design.svg",
+ "url": "https://www.cisa.gov/securebydesign",
+ "seen": "CISA asks software makers to sign a Secure by Design pledge.",
+ "links": [
+  "secure-coding",
+  "least-privilege",
+  "dependency-review"
+ ],
+ "next": [
+  {
+   "ask": "What do you write down first?",
+   "of": [
+    "security-requirement",
+    "threat-model",
+    "abuse-case"
+   ]
+  },
+  {
+   "ask": "What do outsiders send you?",
+   "of": [
+    "input-validation",
+    "safe-file-handling",
+    "safe-url-fetch",
+    "safe-redirect",
+    "safe-deserialisation",
+    "safe-command",
+    "safe-regex"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which rules shape the whole thing?",
+   "of": [
+    "ownership-check",
+    "secure-default",
+    "fail-closed",
+    "defence-in-depth",
+    "memory-safety"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

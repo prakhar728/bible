@@ -1,0 +1,36 @@
+{
+ "id": "safe-deserialisation",
+ "topic": "secure-coding",
+ "name": "Safe data loading",
+ "when": "now",
+ "say": "Read their saved file without running it",
+ "what": "Load outside data with a format and loader that can only produce plain values, never live objects or code. You lose some convenience: you rebuild your own objects from the values yourself.",
+ "tell": "Use a data-only format such as JSON and check its shape against a schema. Never feed untrusted bytes to loaders that rebuild objects. Python: no pickle; use yaml.safe_load. .NET: not BinaryFormatter. PHP: json_decode, not unserialize.",
+ "words": "import parse config pickle unserialize load objects untrusted data",
+ "image": "pictures/safe-deserialisation.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Deserialization_Cheat_Sheet.html",
+ "links": [
+  "insecure-deserialisation",
+  "pickle-risk",
+  "input-validation"
+ ],
+ "next": [
+  {
+   "ask": "Which format will you accept?",
+   "of": [
+    "json",
+    "protobuf"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "semgrep",
+    "codeql",
+    "secure-code-review"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

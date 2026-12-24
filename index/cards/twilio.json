@@ -1,0 +1,36 @@
+{
+ "id": "twilio",
+ "topic": "chat-bots",
+ "name": "Twilio",
+ "when": "either",
+ "say": "Send and receive texts from my code",
+ "what": "A paid service that rents phone numbers and lets code send and receive SMS, WhatsApp and calls. You pay as you use it, and carriers can require registration before texts get through.",
+ "tell": "Keep credentials in environment variables and prefer API keys. Validate the X-Twilio-Signature header on every webhook with the official helper. Collect and keep proof of consent, honour STOP, and set up country registration before launch.",
+ "words": "sms api phone number texting provider verify messaging cloud communications",
+ "image": "pictures/twilio.svg",
+ "url": "https://www.twilio.com/docs/messaging",
+ "colour": "#74a9f7",
+ "ready": [
+  {
+   "name": "twilio-node",
+   "by": "Twilio",
+   "url": "https://www.twilio.com/docs/libraries/node",
+   "code": "https://github.com/twilio/twilio-node",
+   "licence": "MIT",
+   "note": "Official JavaScript helper; service is paid."
+  },
+  {
+   "name": "twilio-python",
+   "by": "Twilio",
+   "url": "https://www.twilio.com/docs/libraries/python",
+   "code": "https://github.com/twilio/twilio-python",
+   "licence": "MIT",
+   "note": "Official Python helper; service is paid."
+  }
+ ],
+ "links": [
+  "sms-bot",
+  "opt-in-messages",
+  "webhook-signature"
+ ]
+}

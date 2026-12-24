@@ -1,0 +1,23 @@
+{
+ "id": "hardened-runtime",
+ "topic": "desktop-kits",
+ "name": "Hardened Runtime",
+ "when": "later",
+ "say": "Stop others sneaking code into my app",
+ "what": "A macOS protection that blocks tricks such as injecting code or tampering with a running app’s memory. Apple requires it for notarised apps, and it can break unusual features like run-time code generation.",
+ "tell": "Turn on Hardened Runtime for every Mac release. If something stops working, add only the exact exception entitlement it needs and note why. Test the signed, notarised build on another Mac.",
+ "words": "mac protection code injection notarisation jit library validation security",
+ "image": "pictures/hardened-runtime.svg",
+ "url": "https://developer.apple.com/documentation/security/hardened-runtime",
+ "links": [
+  "notarization",
+  "mac-sandbox-entitlement",
+  "code-signing"
+ ],
+ "try": {
+  "off": "pictures/hardened-runtime-off.svg",
+  "on": "pictures/hardened-runtime-on.svg",
+  "see": "Foreign code is pushed at the app. On, it bounces off."
+ },
+ "colour": "#a793f5"
+}

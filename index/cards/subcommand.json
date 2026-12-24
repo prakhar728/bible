@@ -1,0 +1,32 @@
+{
+ "id": "subcommand",
+ "topic": "cli-tools",
+ "name": "Subcommand",
+ "when": "either",
+ "say": "One tool with several actions, like git add",
+ "what": "A verb typed after the tool’s name that picks one job, each with its own settings and help. It keeps a big tool tidy, but renaming one later breaks other people’s scripts.",
+ "tell": "Split the tool into subcommands once it does more than one job. Keep verbs and nouns consistent, give each its own --help, and use the same flag names across them. Do not guess an unknown one or accept any shortened form.",
+ "words": "verbs actions git add nested commands modes",
+ "image": "pictures/subcommand.svg",
+ "links": [
+  "help-text",
+  "command-line-tool"
+ ],
+ "url": "https://clig.dev/#subcommands",
+ "next": [
+  {
+   "ask": "Which library reads them?",
+   "of": [
+    "commander-js",
+    "click-python",
+    "cobra",
+    "clap-rust",
+    "typer",
+    "yargs",
+    "argparse",
+    "oclif"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

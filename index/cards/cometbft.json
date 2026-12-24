@@ -1,0 +1,49 @@
+{
+ "id": "cometbft",
+ "topic": "appchains",
+ "name": "CometBFT",
+ "when": "either",
+ "say": "Get my computers to agree on each block",
+ "what": "An engine that makes many computers agree on the same list of transactions, even if some lie. You write the app; it handles the voting and networking. It stops if more than a third of the voting power is offline.",
+ "tell": "Use CometBFT for consensus and connect your app to it through ABCI. Keep the app fully deterministic, so every node computes the same result. Run validators on separate machines and alert when voting power drops.",
+ "words": "tendermint consensus engine bft cosmos voting",
+ "image": "pictures/cometbft.svg",
+ "url": "https://docs.cosmos.network/cometbft/latest/docs/introduction/intro",
+ "links": [
+  "abci",
+  "chain-halt-plan",
+  "byzantine-fault-tolerance"
+ ],
+ "pick": "The usual engine under Cosmos chains.",
+ "aka": [
+  "Tendermint Core (its predecessor)"
+ ],
+ "ready": [
+  {
+   "name": "CometBFT",
+   "by": "CometBFT team",
+   "url": "https://docs.cosmos.network/cometbft",
+   "code": "https://github.com/cometbft/cometbft",
+   "licence": "Apache-2.0",
+   "note": "Go. Successor to Tendermint Core."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What do you build the app with?",
+   "of": [
+    "cosmos-sdk",
+    "evmos-evm-module"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "slashing",
+    "key-compromise"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "context-isolation",
+ "topic": "desktop-kits",
+ "name": "Context isolation",
+ "when": "now",
+ "say": "Stop web scripts reaching my app’s powers",
+ "what": "An Electron setting that keeps your preload script’s world apart from the web page’s. A bad script on the page can’t tamper with it. It is on by default, but a careless bridge can still undo it.",
+ "tell": "Leave contextIsolation on, Node integration off and the renderer sandbox on. Give the page only specific functions through contextBridge, never ipcRenderer itself or a general send. Load only content you trust.",
+ "words": "preload contextbridge security setting nodeintegration renderer",
+ "image": "pictures/context-isolation.svg",
+ "url": "https://www.electronjs.org/docs/latest/tutorial/context-isolation",
+ "links": [
+  "ipc-bridge",
+  "xss",
+  "main-renderer-process"
+ ],
+ "try": {
+  "off": "pictures/context-isolation-off.svg",
+  "on": "pictures/context-isolation-on.svg",
+  "see": "A bad script reaches for the key. On, a wall stops it."
+ },
+ "colour": "#a793f5"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "find-sec-bugs",
+ "topic": "secure-coding",
+ "name": "Find Security Bugs",
+ "when": "either",
+ "say": "Scan my Java code for security bugs",
+ "what": "A plug-in for the SpotBugs checker that looks through compiled Java for security mistakes in web apps. It needs a build first, and like any scanner it raises false alarms and misses logic flaws.",
+ "tell": "Add the plug-in to SpotBugs in your Maven, Gradle or IDE setup and run it on the built classes in CI. Triage the existing findings once, then fail the build only on new ones.",
+ "words": "jvm spotbugs findbugs owasp scanner compiled classes",
+ "image": "pictures/find-sec-bugs.svg",
+ "url": "https://find-sec-bugs.github.io/",
+ "pick": "Pick this for Java apps already built with Maven or Gradle.",
+ "ready": [
+  {
+   "name": "Find Security Bugs",
+   "by": "OWASP Find Security Bugs",
+   "url": "https://find-sec-bugs.github.io/",
+   "code": "https://github.com/find-sec-bugs/find-sec-bugs",
+   "licence": "LGPL-3.0",
+   "note": "SpotBugs plug-in for Java. LGPL."
+  }
+ ],
+ "links": [
+  "static-analysis",
+  "semgrep",
+  "false-positive-triage"
+ ],
+ "colour": "#78cc8f"
+}

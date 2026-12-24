@@ -1,0 +1,28 @@
+{
+ "id": "debug-build-leak",
+ "topic": "mobile-security",
+ "name": "Debug build leak",
+ "when": "now",
+ "say": "Test switches and logs left in the release",
+ "what": "A release that still allows debugging, prints tokens to the log or carries test menus and server addresses gives a curious person an easy way in.",
+ "tell": "Check the release build, not the one on your desk: debuggable off, no personal data or tokens in logs, test screens and accounts removed, web views not inspectable. Strip extra log calls (Android: R8 rules).",
+ "words": "debuggable true logcat verbose test menu staging left in production",
+ "image": "pictures/debug-build-leak.svg",
+ "links": [
+  "verbose-errors",
+  "log-scrubbing"
+ ],
+ "url": "https://developer.android.com/privacy-and-security/risks/log-info-disclosure",
+ "pick": "Check this before every release.",
+ "next": [
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "mobsf",
+    "reverse-engineering-check"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

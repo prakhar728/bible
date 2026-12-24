@@ -1,0 +1,28 @@
+{
+ "id": "cosmos-module",
+ "topic": "appchains",
+ "name": "Cosmos SDK module",
+ "when": "either",
+ "say": "Add my own rules inside the chain itself",
+ "what": "A self-contained piece of a Cosmos chain: its own stored data, the actions it accepts and the queries it answers. Your logic runs as part of the chain, not as a contract, so a bug in it is a chain bug that needs an upgrade to fix.",
+ "tell": "Reuse standard modules first and write your own only for what they cannot do. Check who sends every message, keep execution deterministic and cheap in block hooks, add simulation tests, and ship changes through a chain upgrade with a migration.",
+ "words": "cosmos x/ module keeper msgserver custom chain logic",
+ "image": "pictures/cosmos-module.svg",
+ "url": "https://docs.cosmos.network/sdk/latest/learn/concepts/modules",
+ "links": [
+  "cosmos-sdk",
+  "chain-upgrade",
+  "cosmwasm"
+ ],
+ "pick": "Pick when the rule must be part of the chain, not a contract.",
+ "next": [
+  {
+   "ask": "How will you ship changes?",
+   "of": [
+    "chain-upgrade",
+    "cosmovisor"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

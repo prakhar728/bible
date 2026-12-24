@@ -1,0 +1,38 @@
+{
+ "id": "sigma-js",
+ "topic": "chart-tools",
+ "name": "Sigma.js",
+ "when": "either",
+ "say": "Show a huge web of connections",
+ "what": "A JavaScript library that draws large networks with WebGL, the graphics chip way, keeping thousands of dots movable. It draws; the graph data and layouts come from a companion library, graphology.",
+ "tell": "Install sigma and graphology. Give every node x, y, size and colour (run a graphology layout such as ForceAtlas2 first), and give the container a set width and height. Version 4 changed styling, so check that examples match your version.",
+ "words": "sigmajs gpu large network graphology thousands of nodes hairball explorer",
+ "image": "pictures/sigma-js.svg",
+ "url": "https://www.sigmajs.org/",
+ "ready": [
+  {
+   "name": "Sigma.js",
+   "by": "Sigma.js team",
+   "url": "https://www.sigmajs.org",
+   "code": "https://github.com/jacomyal/sigma.js",
+   "licence": "MIT",
+   "note": "WebGL. Big graphs."
+  }
+ ],
+ "links": [
+  "network-graph",
+  "cytoscape"
+ ],
+ "pick": "Pick this for networks with thousands of nodes.",
+ "next": [
+  {
+   "ask": "What else must it handle?",
+   "of": [
+    "chart-responsive",
+    "chart-accessibility"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

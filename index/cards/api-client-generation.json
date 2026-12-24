@@ -1,0 +1,28 @@
+{
+ "id": "api-client-generation",
+ "topic": "api-tools",
+ "name": "Generated client",
+ "when": "either",
+ "say": "Write the fetching code for me",
+ "what": "A tool reads your API’s description and writes the code that calls it, with the right names and types. A wrong field then fails while you build, not in front of users. Run it again after every change.",
+ "tell": "Generate the client from the OpenAPI file (or GraphQL schema) as a build step, never edit the generated files by hand, and regenerate and type-check in CI whenever the description changes.",
+ "words": "codegen code generation typed client autogenerate api calls types from spec",
+ "image": "pictures/api-client-generation.svg",
+ "url": "https://learn.microsoft.com/en-us/openapi/kiota/overview",
+ "links": [
+  "openapi",
+  "stainless",
+  "trpc"
+ ],
+ "next": [
+  {
+   "ask": "Which generator?",
+   "of": [
+    "openapi-generator",
+    "hey-api",
+    "kiota"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

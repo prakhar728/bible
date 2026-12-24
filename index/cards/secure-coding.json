@@ -1,0 +1,60 @@
+{
+ "id": "secure-coding",
+ "topic": "secure-coding",
+ "name": "Secure coding",
+ "when": "now",
+ "say": "Make sure my code is safe",
+ "what": "Writing code so the common attacks have nothing to grab: check what comes in, check who is asking, watch what you borrow and have it checked. Tools catch some mistakes; none can prove code is safe.",
+ "tell": "Run a code scanner and a package checker for your language on every change. Treat all outside input as untrusted, check permission on every request, keep secrets out of the code, and review new packages and AI-written code before merging.",
+ "words": "is my app secure hacker proof safety appsec harden beginner vibe coded",
+ "image": "pictures/secure-coding.svg",
+ "url": "https://en.wikipedia.org/wiki/Secure_coding",
+ "links": [
+  "secure-by-design",
+  "security-check",
+  "secret-scanning"
+ ],
+ "next": [
+  {
+   "ask": "Which checker fits your language?",
+   "of": [
+    "semgrep",
+    "codeql",
+    "eslint-plugin-security",
+    "bandit",
+    "brakeman",
+    "gosec",
+    "find-sec-bugs"
+   ]
+  },
+  {
+   "ask": "Which habits does your app need?",
+   "of": [
+    "ownership-check",
+    "input-validation",
+    "parameterised-query",
+    "output-encoding",
+    "safe-file-handling",
+    "safe-url-fetch",
+    "secure-default",
+    "error-message-leak"
+   ]
+  },
+  {
+   "ask": "Using packages from strangers?",
+   "of": [
+    "dependency-review",
+    "install-script-risk"
+   ]
+  },
+  {
+   "ask": "How is it reviewed before shipping?",
+   "of": [
+    "secure-code-review",
+    "ai-generated-code-review",
+    "penetration-test"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

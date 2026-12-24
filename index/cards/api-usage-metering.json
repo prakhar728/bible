@@ -1,0 +1,36 @@
+{
+ "id": "api-usage-metering",
+ "topic": "api-tools",
+ "name": "API usage meter",
+ "when": "later",
+ "say": "Count who calls it, so I can charge or cap",
+ "what": "Records each use per customer and adds it up, to bill by use or enforce a quota. Retries and lost events make the numbers wrong, so every event needs its own ID.",
+ "tell": "Record a usage event with a unique id, customer and time for each billable call, send it outside the request path, drop duplicates by id, and show customers the same totals you bill. Keep rate limiting separate.",
+ "words": "metering billing per request count calls quota events usage based charge by api call",
+ "image": "pictures/api-usage-metering.svg",
+ "url": "https://openmeter.io/docs/metering/overview",
+ "ready": [
+  {
+   "name": "OpenMeter",
+   "by": "Kong",
+   "url": "https://openmeter.io",
+   "code": "https://github.com/openmeterio/openmeter",
+   "licence": "Apache-2.0",
+   "note": "Meters events. Its cloud is now Kong’s."
+  },
+  {
+   "name": "Lago",
+   "by": "Lago",
+   "url": "https://getlago.com",
+   "code": "https://github.com/getlago/lago",
+   "licence": "AGPL-3.0",
+   "note": "Metering plus billing. AGPL; has analytics."
+  }
+ ],
+ "links": [
+  "usage-based-billing",
+  "usage-quota",
+  "rate"
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "graphviz",
+ "topic": "chart-tools",
+ "name": "Graphviz",
+ "when": "either",
+ "say": "Arrange my boxes and arrows for me",
+ "what": "An old, dependable tool: you list what connects to what in the DOT language and it works out where everything goes. Output is a still picture with a plain look.",
+ "tell": "Write a .dot file and render with a layout engine: dot for hierarchies, neato or fdp for spring-style networks, sfdp for large ones. Example: dot -Tsvg graph.dot -o graph.svg. Do not place nodes by hand unless you must.",
+ "words": "dot language automatic layout hierarchy directed graph picture neato",
+ "image": "pictures/graphviz.svg",
+ "try": {
+  "off": "pictures/graphviz-off.svg",
+  "on": "pictures/graphviz-on.svg",
+  "see": "Same boxes and arrows. On, it places them so no lines cross."
+ },
+ "url": "https://graphviz.org/doc/info/command.html",
+ "links": [
+  "mermaid",
+  "topological-sort",
+  "network-graph"
+ ],
+ "pick": "Pick this when a script must lay out a graph.",
+ "colour": "#78cc8f"
+}

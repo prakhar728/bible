@@ -1,0 +1,26 @@
+{
+ "id": "ipc-bridge",
+ "topic": "desktop-kits",
+ "name": "IPC",
+ "when": "now",
+ "say": "Let my web page ask the computer to save",
+ "what": "Inter-process communication: the page sends a named message to the trusted part of the app, which does the job and replies. Every action you open this way is a door, so check what comes through.",
+ "tell": "Expose one narrow function per action (Electron: ipcRenderer.invoke behind contextBridge; Tauri: commands with invoke). In the trusted side, validate the arguments and who sent them. Never pass a raw command or file path through unchecked.",
+ "words": "ipc preload invoke command message contextbridge frontend backend",
+ "image": "pictures/ipc-bridge.svg",
+ "url": "https://www.electronjs.org/docs/latest/tutorial/ipc",
+ "aka": [
+  "Inter-process communication"
+ ],
+ "links": [
+  "main-renderer-process",
+  "context-isolation",
+  "input-validation"
+ ],
+ "try": {
+  "off": "pictures/ipc-bridge-off.svg",
+  "on": "pictures/ipc-bridge-on.svg",
+  "see": "The page asks to save. On, the message crosses and the file appears."
+ },
+ "colour": "#a793f5"
+}

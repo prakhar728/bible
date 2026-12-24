@@ -1,0 +1,51 @@
+{
+ "id": "whatsapp-business",
+ "topic": "chat-bots",
+ "name": "WhatsApp Business",
+ "when": "either",
+ "say": "Let customers chat with us on WhatsApp",
+ "what": "Meta's official way for a business to message customers from software. People must opt in before you contact them, free-form replies have a 24-hour window, and messages outside it use approved templates.",
+ "tell": "Use the official WhatsApp Business Platform (Cloud API), directly or through a provider, never an unofficial library on a personal account. Record opt-in, honour opt-outs, and give a clear way to reach a person. A general AI assistant can't be your main offer except in countries Meta lists.",
+ "words": "whatsapp api cloud api meta business messaging customers orders support chat",
+ "image": "pictures/whatsapp-business.svg",
+ "url": "https://whatsappbusiness.com/policy/",
+ "colour": "#74a9f7",
+ "pick": "Pick this if your customers already message on WhatsApp.",
+ "links": [
+  "bot-hosting",
+  "message-window",
+  "opt-in-messages"
+ ],
+ "next": [
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "twilio",
+    "chat-sdk"
+   ]
+  },
+  {
+   "ask": "How will people answer?",
+   "of": [
+    "bot-button",
+    "bot-form"
+   ]
+  },
+  {
+   "ask": "How do they reach a person?",
+   "of": [
+    "human-handoff",
+    "contact-form",
+    "callback-request"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "self-bot",
+    "webhook-spoofing"
+   ],
+   "maybe": true
+  }
+ ]
+}

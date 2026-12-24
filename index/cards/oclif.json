@@ -1,0 +1,46 @@
+{
+ "id": "oclif",
+ "topic": "cli-tools",
+ "name": "oclif",
+ "when": "either",
+ "say": "A big Node command tool with plugins",
+ "what": "A Node.js framework from Salesforce that generates a whole tool project: one file per command, help, tests and plugins people can add. More structure than a small script needs.",
+ "tell": "Scaffold with oclif generate, one class per command with declared flags and args. Use plugin-autocomplete for completion (bash, zsh, PowerShell). Require a supported LTS version of Node.",
+ "words": "node framework salesforce plugins scaffold enterprise",
+ "image": "pictures/oclif.svg",
+ "ready": [
+  {
+   "name": "oclif",
+   "by": "Salesforce",
+   "url": "https://oclif.io",
+   "code": "https://github.com/oclif/oclif",
+   "licence": "MIT",
+   "note": "Node. Scaffolds a whole CLI project."
+  }
+ ],
+ "links": [
+  "commander-js",
+  "shell-completion"
+ ],
+ "pick": "Pick this for a large tool others can extend.",
+ "url": "https://oclif.io/docs/introduction",
+ "next": [
+  {
+   "ask": "How will people get it?",
+   "of": [
+    "npx-run",
+    "npm",
+    "homebrew-formula"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "vitest",
+    "node-test-runner",
+    "snapshot-test"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

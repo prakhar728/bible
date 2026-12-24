@@ -1,0 +1,36 @@
+{
+ "id": "ibc-relayer",
+ "topic": "appchains",
+ "name": "IBC relayer",
+ "when": "now",
+ "say": "Something has to carry messages across",
+ "what": "A separate program that watches two chains linked by IBC and delivers the packets between them. The chains do not send anything by themselves. If nobody runs it, transfers sit waiting until they time out.",
+ "tell": "Run or arrange a relayer for every channel before launch. Cosmos docs point to Hermes (no new release since September 2025); the Go relayer (cosmos/relayer) is archived. Fund its accounts on both chains, alert on stuck packets and on light clients close to expiry.",
+ "words": "hermes packets cosmos interchain channel stuck transfer courier",
+ "image": "pictures/ibc-relayer.svg",
+ "url": "https://hermes.informal.systems/",
+ "links": [
+  "ibc",
+  "cometbft",
+  "light-client-bridge"
+ ],
+ "aka": [
+  "Relayer"
+ ],
+ "ready": [
+  {
+   "name": "Hermes",
+   "by": "Informal Systems",
+   "url": "https://hermes.informal.systems/",
+   "code": "https://github.com/informalsystems/hermes",
+   "licence": "Apache-2.0",
+   "note": "Rust. No new release since September 2025."
+  }
+ ],
+ "try": {
+  "off": "pictures/ibc-relayer-off.svg",
+  "on": "pictures/ibc-relayer-on.svg",
+  "see": "Off, the letter waits on its island. On, a courier keeps carrying it over."
+ },
+ "colour": "#a793f5"
+}

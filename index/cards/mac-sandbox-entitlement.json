@@ -1,0 +1,26 @@
+{
+ "id": "mac-sandbox-entitlement",
+ "topic": "desktop-kits",
+ "name": "App entitlement",
+ "when": "later",
+ "say": "Ask macOS for the camera permission",
+ "what": "A line stamped into an app’s signature saying which protected things it may use. Without it the system refuses. On a Mac, even the camera can need one, plus the person’s yes.",
+ "tell": "Declare only the entitlements the app really uses, in its .entitlements file (Xcode: Signing & Capabilities). For camera or microphone also write a plain usage message (NSCameraUsageDescription, NSMicrophoneUsageDescription): without it the app is stopped. Test the signed release build, not just the debug one.",
+ "words": "entitlements plist capability permission signing camera microphone",
+ "image": "pictures/mac-sandbox-entitlement.svg",
+ "url": "https://developer.apple.com/documentation/bundleresources/entitlements",
+ "aka": [
+  "Entitlements"
+ ],
+ "links": [
+  "app-sandbox",
+  "hardened-runtime",
+  "notarization"
+ ],
+ "try": {
+  "off": "pictures/mac-sandbox-entitlement-off.svg",
+  "on": "pictures/mac-sandbox-entitlement-on.svg",
+  "see": "The app asks for the camera. On, it has the slip and the lens opens."
+ },
+ "colour": "#a793f5"
+}

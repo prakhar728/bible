@@ -1,0 +1,24 @@
+{
+ "id": "state-sync",
+ "topic": "appchains",
+ "name": "State sync",
+ "when": "later",
+ "say": "Set up a new node without replaying years",
+ "what": "A new node downloads a recent snapshot of the chain's state, checks it against a trusted block hash and carries on from there. It is far quicker than replaying every block, but it has no older history.",
+ "tell": "For a new node use state sync or a checked snapshot. Get the trust height and hash from two independent sources you choose. Offer snapshots from your own nodes, and keep at least one archive node if anyone needs old data.",
+ "words": "fast sync new node catch up quickly trust height",
+ "image": "pictures/state-sync.svg",
+ "url": "https://docs.cosmos.network/cometbft/latest/docs/core/state-sync",
+ "links": [
+  "full-node",
+  "archive-node",
+  "validator-onboarding"
+ ],
+ "pick": "Pick to get a node running fast without old history.",
+ "try": {
+  "off": "pictures/state-sync-off.svg",
+  "on": "pictures/state-sync-on.svg",
+  "see": "Off, it walks block by block. On, it jumps to a recent snapshot."
+ },
+ "colour": "#a793f5"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "connect-rpc",
+ "topic": "api-tools",
+ "name": "Connect",
+ "when": "either",
+ "say": "Typed calls that work in the browser too",
+ "what": "A set of libraries from a .proto file: the server speaks gRPC, gRPC-Web and Connect’s own simple HTTP protocol, so browsers need no translating proxy. You still write and generate from Protocol Buffers.",
+ "tell": "Define services in .proto files, generate code with Buf, and serve them with Connect (TypeScript: @connectrpc/connect; Go: connect-go). Set deadlines on calls, and run a breaking-change check on the .proto files.",
+ "words": "connectrpc browser rpc buf typed calls without proxy http",
+ "image": "pictures/connect-rpc.svg",
+ "url": "https://connectrpc.com/docs/introduction/",
+ "ready": [
+  {
+   "name": "Connect for ECMAScript",
+   "by": "Connect authors",
+   "url": "https://connectrpc.com",
+   "code": "https://github.com/connectrpc/connect-es",
+   "licence": "Apache-2.0",
+   "note": "Browser and Node."
+  },
+  {
+   "name": "Connect for Go",
+   "by": "Connect authors",
+   "url": "https://connectrpc.com",
+   "code": "https://github.com/connectrpc/connect-go",
+   "licence": "Apache-2.0",
+   "note": "Built on net/http."
+  }
+ ],
+ "links": [
+  "grpc",
+  "protobuf",
+  "contract-breaking-check"
+ ],
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "integration-test",
+    "bruno-api",
+    "postman"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

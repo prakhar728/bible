@@ -1,0 +1,34 @@
+{
+ "id": "progress-cli",
+ "topic": "cli-tools",
+ "name": "Terminal progress",
+ "when": "now",
+ "say": "Show it’s still working, not frozen",
+ "what": "A spinner, counter or bar that redraws on one line while a long job runs. Without it people assume it has hung. In a saved log, the redrawing can turn into pages of junk.",
+ "tell": "Print something right away, then a bar with a count when the total is known and a spinner with the current step when it is not. Draw on stderr, stop animating when it is not a terminal, and if a step fails, show its full log.",
+ "words": "loading percent download status waiting eta spinning",
+ "image": "pictures/progress-cli.svg",
+ "try": {
+  "off": "pictures/progress-cli-off.svg",
+  "on": "pictures/progress-cli-on.svg",
+  "see": "Same upload. Off, a lone cursor. On, you can see how far it has got."
+ },
+ "links": [
+  "stdin-stdout"
+ ],
+ "url": "https://clig.dev/#output",
+ "next": [
+  {
+   "ask": "What will draw it?",
+   "of": [
+    "rich-python",
+    "clack",
+    "click-python",
+    "ink",
+    "bubble-tea",
+    "ratatui"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

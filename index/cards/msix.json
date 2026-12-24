@@ -1,0 +1,33 @@
+{
+ "id": "msix",
+ "topic": "desktop-kits",
+ "name": "MSIX",
+ "when": "later",
+ "say": "Install and remove leaving no mess",
+ "what": "Microsoft’s modern package format for Windows apps: clean installs and removals, updates that fetch only what changed, and a required signature. Some older apps need changes to fit in it.",
+ "tell": "Package as MSIX if the app can run in it: declare its identity and only the capabilities it needs, don’t write into the install folder, sign the package, and test install, update and uninstall on a clean machine.",
+ "words": "windows package appx uninstall clean identity modern",
+ "image": "pictures/msix.svg",
+ "url": "https://learn.microsoft.com/en-us/windows/msix/overview",
+ "pick": "Pick it for the Store or managed company PCs.",
+ "links": [
+  "installer",
+  "microsoft-store",
+  "windows-code-signing"
+ ],
+ "try": {
+  "off": "pictures/msix-off.svg",
+  "on": "pictures/msix-on.svg",
+  "see": "Removing the app. On, nothing is left behind."
+ },
+ "next": [
+  {
+   "ask": "How will people get it?",
+   "of": [
+    "microsoft-store",
+    "winget"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "interrupt-signal",
+ "topic": "cli-tools",
+ "name": "Ctrl+C handling",
+ "aka": [
+  "SIGINT"
+ ],
+ "when": "now",
+ "say": "Stop it cleanly when I press Ctrl+C",
+ "what": "Ctrl+C sends an interrupt signal. A program can catch it to tidy up before stopping; by default it just dies, perhaps mid-write. A forced kill can’t be caught at all.",
+ "tell": "Handle SIGINT and SIGTERM: say you are stopping, clean up with a time limit, quit on a second press, and exit with 130 for SIGINT. Write files to a temporary name and rename when complete, so a kill never leaves half a file.",
+ "words": "sigint cancel abort quit stop kill cleanup sigterm",
+ "image": "pictures/interrupt-signal.svg",
+ "try": {
+  "off": "pictures/interrupt-signal-off.svg",
+  "on": "pictures/interrupt-signal-on.svg",
+  "see": "Press Ctrl+C while saving. Off, half a file is left. On, it finishes tidily."
+ },
+ "links": [
+  "exit-code",
+  "graceful-shutdown"
+ ],
+ "url": "https://clig.dev/#signals",
+ "colour": "#78cc8f"
+}

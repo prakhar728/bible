@@ -1,0 +1,32 @@
+{
+ "id": "error-message-leak",
+ "topic": "secure-coding",
+ "name": "Quiet error messages",
+ "when": "now",
+ "say": "Show “oops”, not my code and database",
+ "what": "Visitors get a short, friendly message with a reference code, while the full details go to your own logs. Hide too much from yourself and bugs become hard to trace.",
+ "tell": "Add one global error handler that returns a generic message and a request ID, and logs the stack trace on the server without passwords or tokens. Turn debug mode off in production. Make sign-in failures look the same whether the account exists or not.",
+ "words": "generic error page hide details reference code debug mode off production leak",
+ "image": "pictures/error-message-leak.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html",
+ "try": {
+  "off": "pictures/error-message-leak-off.svg",
+  "on": "pictures/error-message-leak-on.svg",
+  "see": "The same crash. On, the visitor sees only a code; the details go to your log."
+ },
+ "links": [
+  "verbose-errors",
+  "log-scrubbing",
+  "account-enumeration"
+ ],
+ "next": [
+  {
+   "ask": "Where do the details go?",
+   "of": [
+    "error-tracking",
+    "logging"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

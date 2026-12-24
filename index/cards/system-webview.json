@@ -1,0 +1,36 @@
+{
+ "id": "system-webview",
+ "topic": "desktop-kits",
+ "name": "System web view",
+ "when": "later",
+ "say": "Use the browser already on their computer",
+ "what": "The web engine the operating system provides, which an app can use to show its screens: WebView2 on Windows, WebKit on Mac and Linux. Downloads shrink, but pages may behave differently on each.",
+ "tell": "Draw web screens in the system web view (Tauri, Wails and Neutralinojs do). Test on every system and on old supported versions, check new CSS and JavaScript features first, and make sure the WebView2 runtime is present on Windows.",
+ "words": "webview2 wkwebview webkitgtk embedded browser engine small size native",
+ "image": "pictures/system-webview.svg",
+ "url": "https://v2.tauri.app/reference/webview-versions/",
+ "aka": [
+  "WebView"
+ ],
+ "links": [
+  "electron",
+  "app-size",
+  "tauri"
+ ],
+ "try": {
+  "off": "pictures/system-webview-off.svg",
+  "on": "pictures/system-webview-on.svg",
+  "see": "Same app. On, it borrows the computer’s web engine and arrives sooner."
+ },
+ "next": [
+  {
+   "ask": "Which kit uses it?",
+   "of": [
+    "tauri",
+    "wails",
+    "neutralino"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

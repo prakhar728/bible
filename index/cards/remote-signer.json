@@ -1,0 +1,46 @@
+{
+ "id": "remote-signer",
+ "topic": "appchains",
+ "name": "Remote signer",
+ "when": "now",
+ "say": "Keep the signing key off the busy server",
+ "what": "The validator's key lives in a separate, locked-down machine or hardware module, and the node asks it for signatures. A break-in on the node then does not hand over the key. Two signers using one key can get you slashed.",
+ "tell": "Use a remote signer: one node, one signer, a private firewalled link, and never restore its state file from a backup. Cosmos: TMKMS is long used; Cosmos KMS is very new, so rehearse it on a testnet; Horcrux is archived. Check current guidance on the key's curve.",
+ "words": "tmkms cosmos kms horcrux signing key hsm double sign protection",
+ "image": "pictures/remote-signer.svg",
+ "url": "https://docs.cosmos.network/hub/latest/validators/remote-signing",
+ "links": [
+  "sentry-node",
+  "kms-signing",
+  "post-quantum"
+ ],
+ "aka": [
+  "Key management system (KMS)"
+ ],
+ "try": {
+  "off": "pictures/remote-signer-off.svg",
+  "on": "pictures/remote-signer-on.svg",
+  "see": "Off, a thief reaches the key on the server. On, it sits in its own safe."
+ },
+ "ready": [
+  {
+   "name": "TMKMS",
+   "by": "iqlusion",
+   "url": "https://github.com/iqlusioninc/tmkms",
+   "code": "https://github.com/iqlusioninc/tmkms",
+   "licence": "Apache-2.0",
+   "note": "Rust. Signer for CometBFT chains."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "slashing",
+    "key-compromise"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

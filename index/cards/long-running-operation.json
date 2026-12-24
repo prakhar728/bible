@@ -1,0 +1,23 @@
+{
+ "id": "long-running-operation",
+ "topic": "api-tools",
+ "name": "Long-running job",
+ "when": "now",
+ "say": "This takes ages, don’t leave them hanging",
+ "what": "The server answers at once with “accepted” and an address for checking progress, then does the work afterwards. The caller has to check back or be told when it is done.",
+ "tell": "For work that may take more than a few seconds, reply 202 Accepted with a status URL in Location and a Retry-After hint. Let that URL report running, succeeded (with the result) or failed, keep it for a while, and accept an idempotency key so retries do not start a second job.",
+ "words": "202 accepted async request reply status endpoint operation progress slow report export timeout",
+ "image": "pictures/long-running-operation.svg",
+ "try": {
+  "off": "pictures/long-running-operation-off.svg",
+  "on": "pictures/long-running-operation-on.svg",
+  "see": "A slow report. Off, the line drops first. On, they get a ticket and collect it."
+ },
+ "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/asynchronous-request-reply",
+ "links": [
+  "job-queue",
+  "polling",
+  "idem"
+ ],
+ "colour": "#f5a25d"
+}

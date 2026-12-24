@@ -1,0 +1,53 @@
+{
+ "id": "teams-app",
+ "topic": "chat-bots",
+ "name": "Microsoft Teams app",
+ "when": "either",
+ "say": "A helper inside our company’s Teams",
+ "what": "A bot, tab or add-on that lives in Microsoft Teams. A bot can answer in chats and channels. Sharing it with your company needs a Teams admin's approval; the public store needs Microsoft's.",
+ "tell": "Build with the Teams SDK (TypeScript, C# or Python); Microsoft's Bot Framework SDK is archived. In channels, expect only messages that mention the bot unless more access is granted. To post alerts, use the Workflows app: old Office 365 connectors are retired.",
+ "words": "msteams office 365 microsoft bot company work tab agent enterprise",
+ "image": "pictures/teams-app.svg",
+ "url": "https://learn.microsoft.com/en-us/microsoftteams/platform/teams-sdk-overview",
+ "colour": "#74a9f7",
+ "pick": "Pick this if your organisation lives in Microsoft 365.",
+ "ready": [
+  {
+   "name": "Teams SDK",
+   "by": "Microsoft",
+   "url": "https://microsoft.github.io/teams-sdk/",
+   "code": "https://github.com/microsoft/teams-sdk",
+   "licence": "MIT",
+   "note": "Official toolkit: TypeScript, C#, Python."
+  }
+ ],
+ "links": [
+  "chat-sdk",
+  "slack-app"
+ ],
+ "next": [
+  {
+   "ask": "How will people use it?",
+   "of": [
+    "slash-command",
+    "bot-button",
+    "bot-form"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "azure",
+    "always-on-process"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "exposed-secrets",
+    "bot-rate-limit"
+   ],
+   "maybe": true
+  }
+ ]
+}

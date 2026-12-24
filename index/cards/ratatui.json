@@ -1,0 +1,44 @@
+{
+ "id": "ratatui",
+ "topic": "cli-tools",
+ "name": "Ratatui",
+ "when": "either",
+ "say": "Draw a terminal dashboard in Rust",
+ "what": "A Rust library for building terminal screens from widgets such as lists, charts and gauges. You write the loop that reads keys and redraws, which is freedom and also work.",
+ "tell": "Use Ratatui with its default terminal backend: keep app state in one place, redraw each frame from it, handle key events in one loop, and restore the terminal on exit and panic. Snapshot-test the rendered screen.",
+ "words": "tui widgets charts gauges full screen crate dashboard",
+ "image": "pictures/ratatui.svg",
+ "ready": [
+  {
+   "name": "Ratatui",
+   "by": "Ratatui team",
+   "url": "https://ratatui.rs",
+   "code": "https://github.com/ratatui/ratatui",
+   "licence": "MIT",
+   "note": "Rust widgets and layout."
+  }
+ ],
+ "links": [
+  "clap-rust",
+  "text-user-interface"
+ ],
+ "pick": "Pick this for a fast full screen app in Rust.",
+ "url": "https://ratatui.rs/",
+ "next": [
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "cargo-test",
+    "snapshot-test"
+   ]
+  },
+  {
+   "ask": "How will people get it?",
+   "of": [
+    "single-binary",
+    "homebrew-formula"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "custom-gas-token",
+ "topic": "appchains",
+ "name": "Custom gas token",
+ "when": "either",
+ "say": "Let people pay fees in my own coin",
+ "what": "Your chain charges fees in a coin you choose instead of ETH or another default. Users must first get that coin, and on a rollup you may still pay the parent chain in its coin, so prices can drift apart.",
+ "tell": "Decide this before launch: it is hard to change. Check your kit's limits (OP Stack: set at genesis, 18 decimals only; Arbitrum: an ERC-20 on the parent chain). Plan how new users get their first coins. Rules on issuing a coin differ by country: ask a professional.",
+ "words": "own gas coin fee token pay gas in usdc cgt",
+ "image": "pictures/custom-gas-token.svg",
+ "url": "https://docs.optimism.io/op-stack/features/custom-gas-token",
+ "links": [
+  "native-token",
+  "fee-abstraction",
+  "gas-fee"
+ ],
+ "next": [
+  {
+   "ask": "Which kit is the chain?",
+   "of": [
+    "op-stack",
+    "arbitrum-orbit",
+    "zk-stack",
+    "avalanche-l1",
+    "cosmos-sdk"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

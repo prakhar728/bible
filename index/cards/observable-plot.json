@@ -1,0 +1,40 @@
+{
+ "id": "observable-plot",
+ "topic": "chart-tools",
+ "name": "Observable Plot",
+ "when": "either",
+ "say": "Explore my data in a few lines",
+ "what": "A short, tidy JavaScript library from the D3 team: pick marks such as dots or bars, name the columns, and get a chart. Good for looking at data. It has less built-in interaction than some.",
+ "tell": "Call Plot.plot({marks: [Plot.barY(data, {x: \"day\", y: \"count\"})]}) and append the result to the page. It returns a new SVG each time, so replace the old one when data changes. In React, render it in an effect and remove it on cleanup.",
+ "words": "exploratory analysis concise marks quick look notebook eda",
+ "image": "pictures/observable-plot.svg",
+ "url": "https://observablehq.github.io/plot/getting-started",
+ "ready": [
+  {
+   "name": "Observable Plot",
+   "by": "Observable",
+   "url": "https://observablehq.github.io/plot/",
+   "code": "https://github.com/observablehq/plot",
+   "licence": "ISC",
+   "note": "JavaScript. SVG."
+  }
+ ],
+ "links": [
+  "d3",
+  "vega-lite",
+  "histogram"
+ ],
+ "pick": "Pick this to look through data fast in JavaScript.",
+ "next": [
+  {
+   "ask": "What else must it handle?",
+   "of": [
+    "chart-responsive",
+    "chart-accessibility",
+    "chart-export"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

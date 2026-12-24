@@ -1,0 +1,52 @@
+{
+ "id": "clap-rust",
+ "topic": "cli-tools",
+ "name": "clap",
+ "when": "either",
+ "say": "Read command options in a Rust program",
+ "what": "The popular Rust library for command lines: describe your inputs as a struct and it parses them, checks types, writes help and suggests fixes. It adds to compile time and file size.",
+ "tell": "Use clap with the derive feature: a Parser struct, Subcommand enums, and doc comments as help text. Generate completion scripts with clap_complete.",
+ "words": "crates.io parser derive arguments crate options library",
+ "image": "pictures/clap-rust.svg",
+ "ready": [
+  {
+   "name": "clap",
+   "by": "clap maintainers",
+   "url": "https://docs.rs/clap",
+   "code": "https://github.com/clap-rs/clap",
+   "licence": "Apache-2.0",
+   "note": "Rust. Also offered under MIT."
+  }
+ ],
+ "links": [
+  "ratatui",
+  "rust-lang"
+ ],
+ "pick": "The usual choice for a Rust command tool.",
+ "url": "https://docs.rs/clap/latest/clap/",
+ "next": [
+  {
+   "ask": "How will people get it?",
+   "of": [
+    "single-binary",
+    "homebrew-formula"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "cargo-test",
+    "snapshot-test"
+   ]
+  },
+  {
+   "ask": "Want more than plain lines?",
+   "of": [
+    "progress-cli",
+    "ratatui"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "runtime-upgrade",
+ "topic": "appchains",
+ "name": "Runtime upgrade",
+ "when": "either",
+ "say": "Change my chain's rules without a hard fork",
+ "what": "On a Polkadot SDK chain the rules are a program stored on the chain itself. A vote or admin key replaces it, and nodes pick up the new one. Easy to ship, and just as easy to break the whole chain.",
+ "tell": "Bump the runtime version, include storage migrations and dry-run the upgrade against a copy of live state first. Replace any single sudo key with governance or a multisig before real value, and write down how you would recover.",
+ "words": "forkless wasm substrate set code sudo governance",
+ "image": "pictures/runtime-upgrade.svg",
+ "url": "https://developers.polkadot.com/parachains/runtime-maintenance/runtime-upgrades/",
+ "links": [
+  "chopsticks",
+  "chain-upgrade",
+  "upgradeable-contract"
+ ],
+ "aka": [
+  "Forkless upgrade"
+ ],
+ "next": [
+  {
+   "ask": "How will you rehearse it?",
+   "of": [
+    "chopsticks",
+    "zombienet"
+   ]
+  },
+  {
+   "ask": "Who can trigger it?",
+   "of": [
+    "governance-vote",
+    "multisig"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

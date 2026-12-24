@@ -1,0 +1,29 @@
+{
+ "id": "composer-audit",
+ "topic": "secure-coding",
+ "name": "composer audit",
+ "when": "either",
+ "say": "Do my PHP packages have known holes?",
+ "what": "Composer’s built-in command: it reports packages with security advisories, plus abandoned ones and ones flagged as malware. A clean result means nothing is reported, not that nothing is wrong.",
+ "tell": "Keep Composer up to date (2.10 added malware blocking and security fixes) and run composer audit --locked in CI so it checks what the lock file will install. Fail on findings, plan replacements for abandoned packages, and note why when you skip one.",
+ "words": "vulnerable dependencies packagist abandoned malware composer.lock check",
+ "image": "pictures/composer-audit.svg",
+ "url": "https://getcomposer.org/doc/03-cli.md#audit",
+ "pick": "Pick this for PHP projects.",
+ "ready": [
+  {
+   "name": "Composer",
+   "by": "Composer team",
+   "url": "https://getcomposer.org/doc/03-cli.md#audit",
+   "code": "https://github.com/composer/composer",
+   "licence": "MIT",
+   "note": "PHP. Audit is built in."
+  }
+ ],
+ "links": [
+  "dependency-review",
+  "cve",
+  "osv-scanner"
+ ],
+ "colour": "#78cc8f"
+}

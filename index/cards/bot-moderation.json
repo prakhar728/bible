@@ -1,0 +1,50 @@
+{
+ "id": "bot-moderation",
+ "topic": "chat-bots",
+ "name": "Moderation bot",
+ "when": "later",
+ "say": "Delete spam in our group automatically",
+ "what": "A bot that removes spam and abuse, warns or times out members and logs what it did. Word filters make mistakes, so people need a way to appeal.",
+ "tell": "Use the app's built-in filters first (Discord: AutoMod). Give the bot only the delete and restrict rights it needs, log every action with the reason, start by flagging rather than banning, and let a human moderator undo it.",
+ "words": "automod anti spam ban kick mute raid admin filter bad words",
+ "image": "pictures/bot-moderation.svg",
+ "url": "https://docs.discord.com/developers/resources/auto-moderation",
+ "colour": "#74a9f7",
+ "ready": [
+  {
+   "name": "Red",
+   "by": "Cog-Creators",
+   "url": "https://docs.discord.red",
+   "code": "https://github.com/Cog-Creators/Red-DiscordBot",
+   "licence": "GPL-3.0",
+   "note": "Self-hosted Discord bot, Python. GPL."
+  },
+  {
+   "name": "YAGPDB",
+   "by": "botlabs-gg",
+   "url": "https://yagpdb.xyz",
+   "code": "https://github.com/botlabs-gg/yagpdb",
+   "licence": "MIT",
+   "note": "Discord. Hosted, or run it yourself (Go)."
+  }
+ ],
+ "try": {
+  "off": "pictures/bot-moderation-off.svg",
+  "on": "pictures/bot-moderation-on.svg",
+  "see": "The same chat. Off, junk piles up. On, the junk goes and real talk stays."
+ },
+ "links": [
+  "welcome-bot",
+  "group-bot"
+ ],
+ "next": [
+  {
+   "ask": "What should spot bad posts?",
+   "of": [
+    "automated-moderation",
+    "llama-guard"
+   ],
+   "maybe": true
+  }
+ ]
+}

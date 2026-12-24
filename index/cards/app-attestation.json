@@ -1,0 +1,28 @@
+{
+ "id": "app-attestation",
+ "topic": "mobile-security",
+ "name": "App attestation",
+ "when": "either",
+ "say": "Is that really my app calling my server?",
+ "what": "Apple or Google vouch that a request comes from your unchanged app on a genuine device, and your server checks the proof. It makes faking costlier; it is not certainty, and some honest phones will fail.",
+ "tell": "Have the server issue a one-time challenge and verify the proof itself. Ask only before valuable actions. Start by logging results without blocking anyone, then decide what a failure means: more checks or a limit, not a dead end.",
+ "words": "genuine app check bots fake client emulator modified api abuse device check",
+ "image": "pictures/app-attestation.svg",
+ "links": [
+  "app-attest-apple",
+  "play-integrity",
+  "jailbreak-reality"
+ ],
+ "url": "https://developer.apple.com/documentation/devicecheck/establishing-your-app-s-integrity",
+ "pick": "Pick this when bots or changed copies of your app could cost you.",
+ "next": [
+  {
+   "ask": "Which phone?",
+   "of": [
+    "app-attest-apple",
+    "play-integrity"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

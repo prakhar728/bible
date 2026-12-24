@@ -1,0 +1,64 @@
+{
+ "id": "mobile-app-security",
+ "topic": "mobile-security",
+ "name": "Mobile app security",
+ "when": "now",
+ "say": "Make my phone app hard to break into",
+ "what": "Protecting what your app stores, sends and lets other apps touch. The phone belongs to the user, so anything inside your app can be read or changed. Real rules belong on your server.",
+ "tell": "List what the app holds and what would hurt if it leaked. Check every permission and rule on the server, never only in the app. Keep tokens in the phone’s secure storage, use HTTPS only, ship no server secrets, and test the release build against OWASP MASVS.",
+ "words": "phone app safety ios android hacking protect secure my app appsec mobile",
+ "image": "pictures/mobile-app-security.svg",
+ "links": [
+  "threat-model",
+  "data-map",
+  "owasp-masvs"
+ ],
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Mobile_Application_Security_Cheat_Sheet.html",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "insecure-local-storage",
+    "app-backup-leak",
+    "hardcoded-secret-app",
+    "cleartext-traffic",
+    "app-repackaging",
+    "deep-link-hijack",
+    "exported-component",
+    "webview-risk",
+    "clipboard-leak",
+    "sdk-data-leak",
+    "debug-build-leak",
+    "overlay-attack"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What should your server check?",
+   "of": [
+    "app-attestation",
+    "device-binding"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What if the phone is lost?",
+   "of": [
+    "session-revocation",
+    "biometric-unlock",
+    "session-timeout-mobile"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you check it?",
+   "of": [
+    "mobsf",
+    "reverse-engineering-check",
+    "mobile-pentest",
+    "dependency-scanning"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

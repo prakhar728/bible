@@ -1,0 +1,27 @@
+{
+ "id": "certificate-pinning",
+ "topic": "mobile-security",
+ "name": "Certificate pinning",
+ "when": "either",
+ "say": "Only talk to my real server, no impostors",
+ "what": "The app carries a fingerprint of the key it expects and refuses any other, even one a trusted authority signed. The catch: change keys carelessly and installed apps stop connecting. Apple and Google say most apps should not pin.",
+ "tell": "Do not pin by default: normal HTTPS checks are enough for most apps. If a rule or high risk needs it, pin public keys (iOS: NSPinnedDomains; Android: Network Security Configuration pin-set), include a backup pin, and plan how to recover when keys change.",
+ "words": "ssl tls pin public key mitm man in the middle fake certificate proxy",
+ "image": "pictures/certificate-pinning.svg",
+ "try": {
+  "off": "pictures/certificate-pinning-off.svg",
+  "on": "pictures/certificate-pinning-on.svg",
+  "see": "An impostor has a certificate the phone trusts. Pinned, the app refuses it."
+ },
+ "links": [
+  "cleartext-traffic",
+  "certificate-automation",
+  "mutual-tls"
+ ],
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Pinning_Cheat_Sheet.html",
+ "aka": [
+  "SSL pinning",
+  "Identity pinning"
+ ],
+ "colour": "#ee8db6"
+}

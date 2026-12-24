@@ -1,0 +1,23 @@
+{
+ "id": "clipboard-leak",
+ "topic": "mobile-security",
+ "name": "Clipboard leak",
+ "when": "later",
+ "say": "A copied password stays where others see it",
+ "what": "Copied text sits in a shared place: it can show in a keyboard preview, be pasted by other apps the person opens, or sync to another device. Passwords, codes and card numbers are the risk.",
+ "tell": "Avoid copy buttons for secrets where you can. If you must, mark it sensitive (Android: EXTRA_IS_SENSITIVE) and on iOS set pasteboard options localOnly and expirationDate. Offer autofill so people need not copy at all.",
+ "words": "copy paste pasteboard password otp code leaked universal clipboard",
+ "image": "pictures/clipboard-leak.svg",
+ "try": {
+  "off": "pictures/clipboard-leak-off.svg",
+  "on": "pictures/clipboard-leak-on.svg",
+  "see": "A copied password. On, the preview is hidden and it is set to expire."
+ },
+ "links": [
+  "keyboard-cache",
+  "clipboard-api"
+ ],
+ "url": "https://developer.android.com/privacy-and-security/risks/secure-clipboard-handling",
+ "pick": "Check this if your app shows or copies codes or keys.",
+ "colour": "#ee8db6"
+}

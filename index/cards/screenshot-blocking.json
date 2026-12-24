@@ -1,0 +1,26 @@
+{
+ "id": "screenshot-blocking",
+ "topic": "mobile-security",
+ "name": "Screenshot blocking",
+ "when": "later",
+ "say": "Stop screenshots of the private screen",
+ "what": "Android lets an app mark a window so it can’t be captured or cast. iPhone has no documented switch for that: it tells the app after a screenshot, and while the screen is recorded or mirrored. Nothing stops a second camera.",
+ "tell": "Protect only screens showing secrets such as recovery phrases or card numbers. Android: set FLAG_SECURE on that window. iOS: keep secrets masked until the person asks to see them, hide them while sceneCaptureState (iOS 17+) reports recording or mirroring, and never promise that screenshots are impossible.",
+ "words": "flag_secure prevent screen capture recording banking privacy screencast",
+ "image": "pictures/screenshot-blocking.svg",
+ "try": {
+  "off": "pictures/screenshot-blocking-off.svg",
+  "on": "pictures/screenshot-blocking-on.svg",
+  "see": "A screenshot of a balance. Blocked, the picture comes out empty."
+ },
+ "links": [
+  "app-switcher-blur",
+  "keyboard-cache"
+ ],
+ "url": "https://developer.android.com/security/fraud-prevention/activities",
+ "aka": [
+  "FLAG_SECURE"
+ ],
+ "pick": "For screens showing recovery phrases or card numbers.",
+ "colour": "#ee8db6"
+}

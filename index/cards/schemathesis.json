@@ -1,0 +1,29 @@
+{
+ "id": "schemathesis",
+ "topic": "api-tools",
+ "name": "Schemathesis",
+ "when": "later",
+ "say": "Throw weird requests at my API for me",
+ "what": "A free tool that reads your API’s description, makes up many odd requests and reports crashes and replies that don’t match. It only knows what the description says, and its requests really create and delete data.",
+ "tell": "Run Schemathesis against a development or staging server, never production: schemathesis run <URL of the OpenAPI file or GraphQL endpoint>. Give it a test account’s token, fix server errors first, and run it in CI alongside your own tests.",
+ "words": "fuzz api property based testing openapi random input crash finder 500 errors",
+ "image": "pictures/schemathesis.svg",
+ "url": "https://github.com/schemathesis/schemathesis",
+ "ready": [
+  {
+   "name": "Schemathesis",
+   "by": "Schemathesis",
+   "url": "https://schemathesis.readthedocs.io/en/stable/",
+   "code": "https://github.com/schemathesis/schemathesis",
+   "licence": "MIT",
+   "note": "OpenAPI and GraphQL, gRPC too."
+  }
+ ],
+ "links": [
+  "fuzz-testing",
+  "openapi",
+  "contract-testing-api"
+ ],
+ "pick": "Pick this to find crashes you didn’t think to test.",
+ "colour": "#f5a25d"
+}

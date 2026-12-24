@@ -1,0 +1,28 @@
+{
+ "id": "shellcheck",
+ "topic": "cli-tools",
+ "name": "ShellCheck",
+ "when": "now",
+ "say": "Check my shell script for mistakes",
+ "what": "A tool that reads sh and bash scripts without running them and points out bugs, such as a variable that splits on spaces. It can’t tell whether the script does what you meant.",
+ "tell": "Run ShellCheck on every shell script, in the editor and in CI, and fix the warnings. Silence one only with a disable comment that says why. It covers sh and bash, not fish or zsh.",
+ "words": "lint quoting script errors warnings",
+ "image": "pictures/shellcheck.svg",
+ "ready": [
+  {
+   "name": "ShellCheck",
+   "by": "koalaman and contributors",
+   "url": "https://www.shellcheck.net",
+   "code": "https://github.com/koalaman/shellcheck",
+   "licence": "GPL-3.0",
+   "note": "Checks sh and bash. GPL."
+  }
+ ],
+ "links": [
+  "shell-script",
+  "bash",
+  "bats"
+ ],
+ "url": "https://www.shellcheck.net/",
+ "colour": "#78cc8f"
+}

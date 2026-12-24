@@ -1,0 +1,27 @@
+{
+ "id": "canvas-vs-svg",
+ "topic": "chart-tools",
+ "name": "Canvas or SVG",
+ "when": "either",
+ "say": "Should the chart be shapes or pixels?",
+ "what": "SVG keeps every bar and label as a real element: sharp at any zoom and easy to style. Canvas paints pixels once: quicker with huge numbers of shapes, but invisible to screen readers.",
+ "tell": "Use SVG for modest charts that need styling, sharp zoom or text. Use canvas when there are many shapes (ECharts suggests it above about a thousand). Scale a canvas for high-density screens, and give it a text alternative.",
+ "words": "renderer vector pixels bitmap sharp blurry performance elements which",
+ "image": "pictures/canvas-vs-svg.svg",
+ "url": "https://echarts.apache.org/handbook/en/best-practices/canvas-vs-svg/",
+ "links": [
+  "big-data-chart",
+  "echarts",
+  "d3"
+ ],
+ "next": [
+  {
+   "ask": "Which one?",
+   "of": [
+    "svg",
+    "html-canvas"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

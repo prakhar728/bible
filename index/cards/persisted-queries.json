@@ -1,0 +1,23 @@
+{
+ "id": "persisted-queries",
+ "topic": "api-tools",
+ "name": "Persisted queries",
+ "when": "later",
+ "say": "Only allow the queries my app really sends",
+ "what": "Your app’s GraphQL queries are registered at build time and then sent as a short ID; the server refuses anything else. Also called trusted documents. It cannot work for a public API where strangers write queries.",
+ "tell": "For first-party GraphQL clients, extract every operation at build time, give the server the list keyed by hash, and reject unregistered operations (Yoga: @graphql-yoga/plugin-persisted-operations). Keep old entries while old app versions are live. Automatic persisted queries only save bandwidth and are not a lock.",
+ "words": "trusted documents safelist hash registered operations security allow listing",
+ "image": "pictures/persisted-queries.svg",
+ "try": {
+  "off": "pictures/persisted-queries-off.svg",
+  "on": "pictures/persisted-queries-on.svg",
+  "see": "A stranger’s query arrives. Off, it runs. On, only listed ones get through."
+ },
+ "url": "https://graphql.org/learn/security/",
+ "links": [
+  "query-depth-limit",
+  "graphql-yoga",
+  "apollo"
+ ],
+ "colour": "#f5a25d"
+}

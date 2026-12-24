@@ -1,0 +1,20 @@
+{
+ "id": "abci",
+ "topic": "appchains",
+ "name": "ABCI",
+ "when": "later",
+ "say": "The plug between consensus and my app",
+ "what": "Application Blockchain Interface: the set of calls CometBFT makes to your app to check, propose and run transactions. It lets the app be separate from the voting. If two nodes' apps answer differently, those nodes drop out of agreement.",
+ "tell": "Implement ABCI only through a framework (Cosmos SDK: BaseApp already does it). If you write your own, make block execution deterministic: no local clock, randomness, unordered map loops or outside calls.",
+ "words": "tendermint app callbacks finalizeblock checktx prepareproposal",
+ "image": "pictures/abci.svg",
+ "url": "https://docs.cosmos.network/sdk/latest/guides/abci/abci",
+ "links": [
+  "cometbft",
+  "cosmos-module"
+ ],
+ "aka": [
+  "Application Blockchain Interface"
+ ],
+ "colour": "#a793f5"
+}

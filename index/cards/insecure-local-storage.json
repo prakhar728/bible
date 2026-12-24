@@ -1,0 +1,27 @@
+{
+ "id": "insecure-local-storage",
+ "topic": "mobile-security",
+ "name": "Insecure local storage",
+ "when": "now",
+ "say": "My app saves passwords in a plain file",
+ "what": "Tokens, passwords or private data kept in ordinary settings files, caches or shared folders, where backups, other software or whoever holds the phone may read them.",
+ "tell": "List everything the app writes to disk, including caches and logs. Put tokens and keys in secure storage, keep private files in app-only folders, and delete them on sign-out. Don’t store what you don’t need.",
+ "words": "plain text token sharedpreferences userdefaults database file data at rest readable",
+ "image": "pictures/insecure-local-storage.svg",
+ "links": [
+  "secure-storage-mobile",
+  "app-backup-leak"
+ ],
+ "url": "https://mas.owasp.org/MASVS/05-MASVS-STORAGE/",
+ "pick": "Check this first: nearly every app saves something private.",
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "secure-storage-mobile",
+    "data-minimisation"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

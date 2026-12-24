@@ -1,0 +1,18 @@
+{
+ "id": "telegram-serverless",
+ "topic": "chat-bots",
+ "name": "Telegram Serverless",
+ "when": "either",
+ "say": "Run my bot’s code on Telegram itself",
+ "what": "Telegram's own new hosting for bot and Mini App code: JavaScript that runs when an update or scheduled task arrives, with a small database. No server to rent, but it only serves Telegram and runs no outside packages.",
+ "tell": "Use the tgcloud CLI and keep handlers short; put slow or later work in tasks. A failed task is not retried, so make that your job. Keep the project in git, review database migrations, and check current limits and terms before depending on it.",
+ "words": "tgcloud hosting no server free host botfather cloud",
+ "image": "pictures/telegram-serverless.svg",
+ "url": "https://core.telegram.org/bots/serverless",
+ "colour": "#74a9f7",
+ "pick": "Pick this for a Telegram-only bot with no server of yours.",
+ "links": [
+  "telegram-bot",
+  "serverless-function"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "play-integrity",
+ "topic": "mobile-security",
+ "name": "Play Integrity",
+ "when": "either",
+ "say": "Let Google vouch that my Android app is real",
+ "what": "Google’s API that tells your server whether a request looks like it comes from your app, installed by Play, on a certified Android device. Treat its verdict as one signal among others, not proof.",
+ "tell": "Android: use standard requests, put a hash of the request in requestHash, and read the verdict on your server, not in the app. Check the hash and package name. The default limit is 10,000 requests a day per app, so ask only when it matters.",
+ "words": "google play integrity api safetynet replacement genuine android verdict tamper",
+ "image": "pictures/play-integrity.svg",
+ "links": [
+  "app-attestation",
+  "app-attest-apple"
+ ],
+ "url": "https://developer.android.com/google/play/integrity/overview",
+ "aka": [
+  "Play Integrity API"
+ ],
+ "pick": "Pick this for Android apps published through Google Play.",
+ "colour": "#ee8db6"
+}

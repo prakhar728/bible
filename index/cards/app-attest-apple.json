@@ -1,0 +1,21 @@
+{
+ "id": "app-attest-apple",
+ "topic": "mobile-security",
+ "name": "App Attest",
+ "when": "either",
+ "say": "Let Apple vouch that my iPhone app is real",
+ "what": "Apple’s service in the DeviceCheck framework. The app makes a key in the Secure Enclave, Apple certifies it, and the app signs important requests. Not every device or app extension supports it.",
+ "tell": "iOS: check DCAppAttestService isSupported, create one key per user per device, attest it against a server challenge, verify it on the server and then check signed requests and their counter. Plan for reinstalls making new keys, and roll out gradually.",
+ "words": "devicecheck dcappattestservice ios genuine assertion",
+ "image": "pictures/app-attest-apple.svg",
+ "links": [
+  "app-attestation",
+  "play-integrity"
+ ],
+ "url": "https://developer.apple.com/documentation/devicecheck/establishing-your-app-s-integrity",
+ "aka": [
+  "DCAppAttestService"
+ ],
+ "pick": "Pick this for apps on Apple devices.",
+ "colour": "#ee8db6"
+}

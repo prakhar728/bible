@@ -1,0 +1,53 @@
+{
+ "id": "telegram-bot",
+ "topic": "chat-bots",
+ "name": "Telegram bot",
+ "when": "either",
+ "say": "I want a bot people message on Telegram",
+ "what": "An account run by your code, made in a chat with BotFather. People find it by name and press Start. It can't message a person first: they have to start the chat. In groups, it posts only where it has been added.",
+ "tell": "Create the bot with @BotFather and keep its token secret. Handle /start and /help, and publish your command list. Receive updates by long polling or a webhook, not both. Message only people who wrote to the bot or chats that added it.",
+ "words": "botfather telegram automated account commands start channel helper",
+ "image": "pictures/telegram-bot.svg",
+ "url": "https://core.telegram.org/bots/features",
+ "colour": "#74a9f7",
+ "pick": "Pick this for a free, quick bot with rich buttons.",
+ "links": [
+  "telegram-stars",
+  "group-bot",
+  "bot-token"
+ ],
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "grammy",
+    "aiogram",
+    "python-telegram-bot"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "always-on-process",
+    "telegram-serverless",
+    "serverless-function"
+   ]
+  },
+  {
+   "ask": "How will people use it?",
+   "of": [
+    "slash-command",
+    "bot-button",
+    "telegram-mini-app"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "exposed-secrets",
+    "bot-rate-limit"
+   ],
+   "maybe": true
+  }
+ ]
+}

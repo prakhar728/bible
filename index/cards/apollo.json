@@ -1,0 +1,48 @@
+{
+ "id": "apollo",
+ "topic": "api-tools",
+ "name": "Apollo",
+ "when": "either",
+ "say": "A well-known kit for doing GraphQL",
+ "what": "A family of GraphQL tools: Apollo Server answers queries and Apollo Client asks for them and remembers the answers. Some parts, such as the Router that joins services, are under the Elastic licence, not an open-source one.",
+ "tell": "JavaScript/TypeScript: build the server with @apollo/server and the front end with Apollo Client. Give every object a stable id so the client cache stays correct, check permissions in resolvers, and create DataLoader instances per request.",
+ "words": "apollographql server and client library graphos caching front end queries",
+ "image": "pictures/apollo.svg",
+ "url": "https://www.apollographql.com/docs/apollo-server",
+ "ready": [
+  {
+   "name": "Apollo Server",
+   "by": "Apollo",
+   "url": "https://www.apollographql.com/docs/apollo-server",
+   "code": "https://github.com/apollographql/apollo-server",
+   "licence": "MIT",
+   "note": "GraphQL server for Node."
+  }
+ ],
+ "links": [
+  "graphql",
+  "graphql-federation"
+ ],
+ "pick": "Pick this if you also want its client and hosted tools.",
+ "next": [
+  {
+   "ask": "How do you protect it?",
+   "of": [
+    "query-depth-limit",
+    "persisted-queries",
+    "rate"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "integration-test",
+    "schemathesis",
+    "bruno-api",
+    "hoppscotch"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

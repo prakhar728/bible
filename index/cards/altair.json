@@ -1,0 +1,42 @@
+{
+ "id": "altair",
+ "topic": "chart-tools",
+ "name": "Vega-Altair",
+ "aka": [
+  "Altair"
+ ],
+ "when": "either",
+ "say": "In Python: say which column goes where",
+ "what": "A Python library where you state which columns go on which axis and colour, and Vega-Lite draws it, with interaction if you want. By default it refuses to embed more than 5,000 rows.",
+ "tell": "alt.Chart(df).mark_point().encode(x=\"weight:Q\", y=\"price:Q\", color=\"kind:N\"). For more than 5,000 rows aggregate first or enable the vegafusion data transformer rather than just switching the limit off. Saving PNG or SVG needs vl-convert-python.",
+ "words": "declarative grammar of graphics vega interactive notebook selection pydata",
+ "image": "pictures/altair.svg",
+ "url": "https://altair-viz.github.io/getting_started/overview.html",
+ "ready": [
+  {
+   "name": "Vega-Altair",
+   "by": "Vega-Altair team",
+   "url": "https://altair-viz.github.io",
+   "code": "https://github.com/vega/altair",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Not Altair Engineering."
+  }
+ ],
+ "links": [
+  "vega-lite",
+  "seaborn",
+  "jupyter-notebook"
+ ],
+ "pick": "Pick this for tidy, interactive charts in notebooks.",
+ "next": [
+  {
+   "ask": "Show it in a web app?",
+   "of": [
+    "streamlit",
+    "gradio"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

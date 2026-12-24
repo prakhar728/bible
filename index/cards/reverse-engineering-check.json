@@ -1,0 +1,19 @@
+{
+ "id": "reverse-engineering-check",
+ "topic": "mobile-security",
+ "name": "Reverse engineering check",
+ "when": "either",
+ "say": "What can someone see inside my app file?",
+ "what": "Opening your own release package as an outsider would, to see which keys, addresses, messages and code names it gives away. It shows what to move to the server.",
+ "tell": "On your own release build only, list the files and search them and the compiled text for keys, internal addresses, test accounts and personal data. Rotate anything secret you find, move it server-side, and repeat before big releases.",
+ "words": "apk ipa unpack decompile what is visible strings self review",
+ "image": "pictures/reverse-engineering-check.svg",
+ "links": [
+  "code-obfuscation",
+  "hardcoded-secret-app",
+  "secret-scanning"
+ ],
+ "url": "https://mas.owasp.org/MASVS/11-MASVS-RESILIENCE/",
+ "pick": "Pick this to see what a stranger can read, at little cost.",
+ "colour": "#ee8db6"
+}

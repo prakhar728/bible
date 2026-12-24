@@ -1,0 +1,51 @@
+{
+ "id": "plotly",
+ "topic": "chart-tools",
+ "name": "Plotly",
+ "when": "either",
+ "say": "Let me zoom and hover on my data",
+ "what": "A charting library for JavaScript, Python and R with hover, zoom and saving built in, including 3D and scientific charts. Handy for exploring, but the download for a web page is large.",
+ "tell": "Python: plotly.express for a quick figure, fig.show() or fig.write_html(). JavaScript: Plotly.newPlot(element, data, layout). For very many points use WebGL traces such as scattergl, and remember browsers allow only about 8 to 16 WebGL contexts per page.",
+ "words": "interactive hover zoom pan 3d scientific plotly.js scattergl",
+ "image": "pictures/plotly.svg",
+ "url": "https://plotly.com/javascript/getting-started/",
+ "ready": [
+  {
+   "name": "Plotly.js",
+   "by": "Plotly",
+   "url": "https://plotly.com/javascript/",
+   "code": "https://github.com/plotly/plotly.js",
+   "licence": "MIT",
+   "note": "Also used from Python and R."
+  }
+ ],
+ "links": [
+  "dash-plotly",
+  "altair",
+  "bokeh-library"
+ ],
+ "pick": "Pick this for interactive charts straight from Python or R.",
+ "next": [
+  {
+   "ask": "Show it in a web app?",
+   "of": [
+    "dash-plotly",
+    "streamlit",
+    "gradio"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What else must it handle?",
+   "of": [
+    "chart-responsive",
+    "chart-accessibility",
+    "chart-export",
+    "live-chart",
+    "big-data-chart"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

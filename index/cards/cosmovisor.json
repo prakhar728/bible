@@ -1,0 +1,24 @@
+{
+ "id": "cosmovisor",
+ "topic": "appchains",
+ "name": "Cosmovisor",
+ "when": "either",
+ "say": "Swap the node software at upgrade time",
+ "what": "A small program that runs your Cosmos node and switches to the new binary when the chain reaches an agreed upgrade height. Without it, the node stops there until someone does the swap by hand.",
+ "tell": "Run validators under Cosmovisor. Put the new binary in its upgrade folder before the height, check its checksum, and rehearse on a testnet. Leave automatic download off on validators, and keep a way to roll back your data.",
+ "words": "auto upgrade binary swap upgrade height node process manager cosmos",
+ "image": "pictures/cosmovisor.svg",
+ "url": "https://docs.cosmos.network/sdk/latest/guides/upgrades/cosmovisor",
+ "links": [
+  "chain-upgrade",
+  "cosmos-sdk",
+  "validator-onboarding"
+ ],
+ "pick": "The usual helper for Cosmos node upgrades.",
+ "try": {
+  "off": "pictures/cosmovisor-off.svg",
+  "on": "pictures/cosmovisor-on.svg",
+  "see": "At the flag, off: the node stops. On: the new part slides in and it carries on."
+ },
+ "colour": "#a793f5"
+}

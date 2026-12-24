@@ -1,0 +1,27 @@
+{
+ "id": "webview-risk",
+ "topic": "mobile-security",
+ "name": "WebView risk",
+ "when": "either",
+ "say": "Is it safe to show a web page inside my app?",
+ "what": "A WebView shows web content inside your app. If you give it a bridge to native code or access to files, a bad page or injected script can use them too.",
+ "tell": "Load only your own https pages in it and open other sites in the system browser. Android: avoid addJavascriptInterface for untrusted content and keep file access off. Expose the fewest functions to the page and check every message.",
+ "words": "web view hybrid js native in app browser wkwebview cordova injection",
+ "image": "pictures/webview-risk.svg",
+ "links": [
+  "xss",
+  "content-security-policy"
+ ],
+ "url": "https://developer.android.com/privacy-and-security/risks/insecure-webview-native-bridges",
+ "pick": "Check this if your app shows any web page inside itself.",
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "input-allowlist",
+    "content-security-policy"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

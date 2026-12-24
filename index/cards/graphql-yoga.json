@@ -1,0 +1,49 @@
+{
+ "id": "graphql-yoga",
+ "topic": "api-tools",
+ "name": "GraphQL Yoga",
+ "when": "either",
+ "say": "A light GraphQL server that runs anywhere",
+ "what": "A ready-to-run GraphQL server for JavaScript and TypeScript, made by The Guild, that works on Node and many other runtimes. You still design the schema and protect it yourself.",
+ "tell": "Use createYoga with a schema (written with createSchema or Pothos). Create per-request loaders in the context, check permissions in resolvers, and before going public add limits on query depth and cost.",
+ "words": "the-guild envelop node serverless edge lightweight server library",
+ "image": "pictures/graphql-yoga.svg",
+ "url": "https://the-guild.dev/graphql/yoga-server/docs",
+ "ready": [
+  {
+   "name": "GraphQL Yoga",
+   "by": "The Guild",
+   "url": "https://the-guild.dev/graphql/yoga-server",
+   "code": "https://github.com/graphql-hive/graphql-yoga",
+   "licence": "MIT",
+   "note": "Plugins through Envelop."
+  }
+ ],
+ "links": [
+  "pothos",
+  "dataloader",
+  "graphql"
+ ],
+ "pick": "Pick this for a small server that fits many runtimes.",
+ "next": [
+  {
+   "ask": "How do you protect it?",
+   "of": [
+    "query-depth-limit",
+    "persisted-queries",
+    "rate"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "integration-test",
+    "schemathesis",
+    "bruno-api",
+    "hoppscotch"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

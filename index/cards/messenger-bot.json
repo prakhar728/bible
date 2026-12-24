@@ -1,0 +1,36 @@
+{
+ "id": "messenger-bot",
+ "topic": "chat-bots",
+ "name": "Messenger bot",
+ "when": "either",
+ "say": "Auto-answer messages to our Facebook page",
+ "what": "Software that replies when people message your Facebook Page or Instagram professional account. The person has to start the chat and replies usually have 24 hours. Serving other businesses' Pages needs Meta's app review.",
+ "tell": "Use the Messenger Platform with a Page access token and webhooks. Reply only to people who messaged first, within the 24-hour window (longer only for Meta's listed cases). Say it is automated where law requires, and offer a person.",
+ "words": "facebook messenger instagram dm auto reply page inbox meta",
+ "image": "pictures/messenger-bot.svg",
+ "url": "https://developers.facebook.com/documentation/business-messaging/messenger-platform/overview",
+ "colour": "#74a9f7",
+ "pick": "Pick this if customers find you on Facebook or Instagram.",
+ "links": [
+  "message-window",
+  "human-handoff",
+  "bot-button"
+ ],
+ "next": [
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "serverless-function",
+    "always-on-process"
+   ]
+  },
+  {
+   "ask": "How do they reach a person?",
+   "of": [
+    "human-handoff",
+    "contact-form",
+    "callback-request"
+   ]
+  }
+ ]
+}

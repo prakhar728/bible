@@ -1,0 +1,60 @@
+{
+ "id": "avalanche-l1",
+ "topic": "appchains",
+ "name": "Avalanche L1",
+ "when": "either",
+ "say": "A separate chain on Avalanche with my rules",
+ "what": "A chain with its own validators, fees and access rules that registers on Avalanche's platform chain and can message other Avalanche chains. Formerly called a Subnet. You must supply and pay for the validators.",
+ "tell": "Test on Fuji first. Pick who validates, the gas coin and who may deploy or transact, then create the L1 with the Builder Console or Platform CLI (the older Avalanche CLI is in maintenance only). Keep validator-manager admin keys in a multisig.",
+ "words": "subnet avax custom chain fuji sovereign l1 subnet-evm",
+ "image": "pictures/avalanche-l1.svg",
+ "url": "https://build.avax.network/docs/avalanche-l1s",
+ "links": [
+  "avalanche",
+  "app-chain",
+  "validator-manager"
+ ],
+ "pick": "Pick for your own EVM chain with chosen validators.",
+ "aka": [
+  "Subnet (old name)"
+ ],
+ "ready": [
+  {
+   "name": "AvalancheGo",
+   "by": "Ava Labs",
+   "url": "https://build.avax.network/docs/nodes",
+   "code": "https://github.com/ava-labs/avalanchego",
+   "licence": "BSD-3-Clause",
+   "note": "The node software your validators run."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do validators join?",
+   "of": [
+    "validator-manager",
+    "validator-onboarding"
+   ]
+  },
+  {
+   "ask": "What will it need?",
+   "of": [
+    "genesis-file",
+    "custom-gas-token",
+    "avalanche-icm",
+    "block-explorer-self",
+    "chain-cost",
+    "chain-halt-plan"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which contract language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

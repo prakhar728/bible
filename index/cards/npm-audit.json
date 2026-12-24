@@ -1,0 +1,19 @@
+{
+ "id": "npm-audit",
+ "topic": "secure-coding",
+ "name": "npm audit",
+ "when": "either",
+ "say": "Do my JavaScript packages have holes?",
+ "what": "npm’s own command: it sends your dependency list to the registry and reports versions with known security advisories. It says nothing about unreported or freshly planted harm, and many alerts may not affect you.",
+ "tell": "Run npm audit in CI and pick a failing level with --audit-level. Read what npm audit fix would change and run your tests; --force can jump major versions. npm audit signatures checks that downloads are signed by the registry.",
+ "words": "node vulnerable dependencies package-lock advisories fix vulnerabilities found",
+ "image": "pictures/npm-audit.svg",
+ "url": "https://docs.npmjs.com/cli/commands/npm-audit",
+ "pick": "Pick this for JavaScript projects that use npm.",
+ "links": [
+  "dependency-review",
+  "cve",
+  "osv-scanner"
+ ],
+ "colour": "#78cc8f"
+}

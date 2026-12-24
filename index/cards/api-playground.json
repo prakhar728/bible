@@ -1,0 +1,36 @@
+{
+ "id": "api-playground",
+ "topic": "api-tools",
+ "name": "API playground",
+ "when": "later",
+ "say": "Let people try my API in the browser",
+ "what": "A page where someone fills in a request, presses send and sees the real reply, with no setup. Real calls change real data, so point it at test data or a sandbox.",
+ "tell": "Add an interactive “try it” page generated from the API description. Point it at a sandbox with fake data, use short-lived test keys, never pre-fill a real secret, and rate limit it.",
+ "words": "try it out interactive docs test console send request in browser sandbox graphiql explorer",
+ "image": "pictures/api-playground.svg",
+ "url": "https://swagger.io/open-source/swagger-ui/",
+ "ready": [
+  {
+   "name": "GraphiQL",
+   "by": "GraphQL Foundation",
+   "url": "https://github.com/graphql/graphiql",
+   "code": "https://github.com/graphql/graphiql",
+   "licence": "MIT",
+   "note": "For GraphQL APIs."
+  }
+ ],
+ "links": [
+  "api-portal",
+  "rate"
+ ],
+ "next": [
+  {
+   "ask": "Which tool for an OpenAPI file?",
+   "of": [
+    "scalar-docs",
+    "swagger-ui"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

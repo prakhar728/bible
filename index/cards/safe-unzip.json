@@ -1,0 +1,18 @@
+{
+ "id": "safe-unzip",
+ "topic": "secure-coding",
+ "name": "Safe unzipping",
+ "when": "now",
+ "say": "Open their zip without filling my disk",
+ "what": "Archives can hold names that point outside the folder, links, huge numbers of files, or a tiny download that swells enormously. Unpack with limits, into an empty folder. Built-in helpers catch only part of this.",
+ "tell": "Unpack into a fresh folder. Reject entries with absolute paths, “..” or links, and stop once file count, unpacked size or time passes your limit, counting real bytes rather than the sizes the archive claims. Python tarfile: filter=\"data\", plus your own limits.",
+ "words": "zip bomb zip slip archive extract decompression tar import folder upload",
+ "image": "pictures/safe-unzip.svg",
+ "url": "https://docs.python.org/3/library/tarfile.html#tarfile-extraction-filter",
+ "links": [
+  "zip-archive",
+  "safe-file-handling",
+  "path-traversal"
+ ],
+ "colour": "#78cc8f"
+}

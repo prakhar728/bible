@@ -1,0 +1,29 @@
+{
+ "id": "goreleaser",
+ "topic": "cli-tools",
+ "name": "GoReleaser",
+ "when": "either",
+ "say": "Publish downloads for every system at once",
+ "what": "A tool that builds a release for many systems from one config file, adds checksums and uploads it. It started with Go and also builds some other languages. Some features are paid.",
+ "tell": "Add a .goreleaser.yaml, try it with a snapshot release, then run it in CI when you push a version tag. Publish checksums and sign where you can. Its Homebrew support now produces casks.",
+ "words": "release pipeline cross compile build publish binaries tags ci",
+ "image": "pictures/goreleaser.svg",
+ "ready": [
+  {
+   "name": "GoReleaser",
+   "by": "GoReleaser team",
+   "url": "https://goreleaser.com",
+   "code": "https://github.com/goreleaser/goreleaser",
+   "licence": "MIT",
+   "note": "Free core; paid Pro edition exists."
+  }
+ ],
+ "links": [
+  "release-tag",
+  "checksum",
+  "provenance-attestation"
+ ],
+ "pick": "Pick this to release compiled tools from CI.",
+ "url": "https://goreleaser.com/",
+ "colour": "#78cc8f"
+}

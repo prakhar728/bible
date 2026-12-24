@@ -1,0 +1,50 @@
+{
+ "id": "echarts",
+ "topic": "chart-tools",
+ "name": "Apache ECharts",
+ "when": "either",
+ "say": "Lots of chart types, ready to go",
+ "what": "A large free library with many kinds of chart, zooming and tooltips built in, drawn on canvas or SVG. Charts are set up with one big options object, and finding the right option takes reading.",
+ "tell": "Give the chart box a set width and height, call echarts.init on it, then setOption. Call resize() when the box changes (a ResizeObserver works). Turn on aria: {enabled: true}. Use 6.1.0 or newer. Prefer the canvas renderer above about a thousand items; SVG uses less memory on phones.",
+ "words": "echarts apache many chart types options object canvas dashboard zoom interactive",
+ "image": "pictures/echarts.svg",
+ "url": "https://echarts.apache.org/handbook/en/get-started/",
+ "ready": [
+  {
+   "name": "Apache ECharts",
+   "by": "Apache",
+   "url": "https://echarts.apache.org",
+   "code": "https://github.com/apache/echarts",
+   "licence": "Apache-2.0",
+   "note": "Any framework. Canvas or SVG."
+  }
+ ],
+ "links": [
+  "chart-js",
+  "highcharts",
+  "heatmap"
+ ],
+ "pick": "Pick this for many chart types or lots of data.",
+ "next": [
+  {
+   "ask": "Draw with SVG or canvas?",
+   "of": [
+    "html-canvas",
+    "svg"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What else must it handle?",
+   "of": [
+    "chart-responsive",
+    "chart-accessibility",
+    "chart-export",
+    "live-chart",
+    "big-data-chart"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "api-portal",
+ "topic": "api-tools",
+ "name": "Developer portal",
+ "when": "later",
+ "say": "A place for outside developers to sign up",
+ "what": "One site where people who use your API read the docs, get their keys, try calls and see their usage. It is a product of its own and goes stale if nobody looks after it.",
+ "tell": "Put a getting-started guide, the generated reference, self-service API keys (shown once, revocable), usage and limits, a changelog and a way to get help in one place. Test the first-call guide from a fresh account.",
+ "words": "api docs site get api keys developer hub onboarding external developers api store",
+ "image": "pictures/api-portal.svg",
+ "url": "https://en.wikipedia.org/wiki/API_management",
+ "links": [
+  "stainless",
+  "sdk",
+  "changelog-page"
+ ],
+ "next": [
+  {
+   "ask": "What shows the reference?",
+   "of": [
+    "scalar-docs",
+    "swagger-ui"
+   ]
+  },
+  {
+   "ask": "How do you limit callers?",
+   "of": [
+    "api-key",
+    "rate",
+    "api-usage-metering"
+   ]
+  },
+  {
+   "ask": "Which library do callers get?",
+   "of": [
+    "openapi-generator",
+    "kiota",
+    "hey-api"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you change it safely?",
+   "of": [
+    "api-versioning",
+    "contract-breaking-check",
+    "api-deprecation"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

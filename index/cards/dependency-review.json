@@ -1,0 +1,61 @@
+{
+ "id": "dependency-review",
+ "topic": "secure-coding",
+ "name": "Dependency review",
+ "when": "now",
+ "say": "Look before I add someone else’s code",
+ "what": "A check when a package is added or updated: who makes it, how alive it is, what else it pulls in and whether it has known holes. It cannot spot every planted trap.",
+ "tell": "Before adding a package, check the exact name, repository, maintainers, last release, licence, install scripts and how many others it drags in. In each pull request, read the lockfile changes and fail on known serious holes. Ask whether a few lines of your own would do.",
+ "words": "vet package new library lockfile diff before installing vendor code trust",
+ "image": "pictures/dependency-review.svg",
+ "url": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependency-review",
+ "ready": [
+  {
+   "name": "Dependency Review Action",
+   "by": "GitHub",
+   "url": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependency-review",
+   "code": "https://github.com/actions/dependency-review-action",
+   "licence": "MIT",
+   "note": "GitHub PRs. Private repos need a paid plan."
+  }
+ ],
+ "links": [
+  "supply-chain-attack",
+  "dependency-scanning",
+  "sbom"
+ ],
+ "next": [
+  {
+   "ask": "Which checker for your language?",
+   "of": [
+    "npm-audit",
+    "pip-audit",
+    "govulncheck",
+    "cargo-audit",
+    "bundler-audit",
+    "composer-audit",
+    "nuget-audit",
+    "osv-scanner"
+   ]
+  },
+  {
+   "ask": "How do you control updates?",
+   "of": [
+    "dependency-pinning",
+    "lockfile-integrity",
+    "dependabot"
+   ]
+  },
+  {
+   "ask": "What could slip in?",
+   "of": [
+    "install-script-risk",
+    "malicious-package",
+    "typosquatting",
+    "hallucinated-package"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

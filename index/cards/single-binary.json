@@ -1,0 +1,40 @@
+{
+ "id": "single-binary",
+ "topic": "cli-tools",
+ "name": "Single binary",
+ "aka": [
+  "Standalone executable"
+ ],
+ "when": "either",
+ "say": "Give people one file that just runs",
+ "what": "The whole program packed into one file that runs without installing Python or Node first. Easy to hand out, but you need one per system and chip, and computers may warn about it.",
+ "tell": "Build one executable per operating system and chip: Go (go build), Rust (cargo build --release), Bun (bun build --compile). Publish checksums. Sign, and notarise on macOS, to reduce warnings. Node’s own single-executable feature is still marked in development.",
+ "words": "standalone executable one file exe no install portable compile",
+ "image": "pictures/single-binary.svg",
+ "links": [
+  "checksum",
+  "goreleaser"
+ ],
+ "pick": "Pick this when users have no language installed.",
+ "url": "https://nodejs.org/api/single-executable-applications.html",
+ "next": [
+  {
+   "ask": "Which language builds it?",
+   "of": [
+    "go-lang",
+    "rust-lang",
+    "bun"
+   ]
+  },
+  {
+   "ask": "How will computers trust it?",
+   "of": [
+    "code-signing",
+    "notarization",
+    "checksum"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

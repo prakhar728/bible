@@ -1,0 +1,36 @@
+{
+ "id": "contract-breaking-check",
+ "topic": "api-tools",
+ "name": "Breaking change check",
+ "when": "later",
+ "say": "Warn me before I break other people’s apps",
+ "what": "Compares the new API description with the old one on every change and flags removals, renames and type changes that would break callers. It only sees what the description says, not a change in behaviour.",
+ "tell": "In CI, compare the API description on each pull request with the released one and block merging on breaking changes unless a person approves. OpenAPI: oasdiff breaking. Protobuf: buf breaking.",
+ "words": "oasdiff buf breaking diff compare spec backwards compatibility removed field ci gate",
+ "image": "pictures/contract-breaking-check.svg",
+ "url": "https://buf.build/docs/breaking/",
+ "ready": [
+  {
+   "name": "oasdiff",
+   "by": "oasdiff",
+   "url": "https://www.oasdiff.com",
+   "code": "https://github.com/oasdiff/oasdiff",
+   "licence": "Apache-2.0",
+   "note": "For OpenAPI. Paid review service too."
+  },
+  {
+   "name": "Buf",
+   "by": "Buf",
+   "url": "https://buf.build/docs/breaking/",
+   "code": "https://github.com/bufbuild/buf",
+   "licence": "Apache-2.0",
+   "note": "For Protobuf files."
+  }
+ ],
+ "links": [
+  "api-versioning",
+  "contract-testing-api",
+  "spectral"
+ ],
+ "colour": "#f5a25d"
+}

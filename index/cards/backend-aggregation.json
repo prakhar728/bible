@@ -1,0 +1,23 @@
+{
+ "id": "backend-aggregation",
+ "topic": "api-tools",
+ "name": "API aggregation",
+ "when": "later",
+ "say": "One call instead of five from the phone",
+ "what": "A layer takes one request, asks several services and sends back a single combined answer, so the phone makes fewer trips. If one slow service is waited for, everything is slow.",
+ "tell": "Add one endpoint that calls the services in parallel with a timeout for each, returns what succeeded and says what is missing, and contains no business rules. Put it close to those services.",
+ "words": "combine calls composite endpoint fan out chatty client fewer round trips gateway",
+ "image": "pictures/backend-aggregation.svg",
+ "try": {
+  "off": "pictures/backend-aggregation-off.svg",
+  "on": "pictures/backend-aggregation-on.svg",
+  "see": "One screen, three services. Off, the phone calls each. On, it calls once."
+ },
+ "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/gateway-aggregation",
+ "links": [
+  "backend-for-frontend",
+  "batch-endpoint",
+  "graphql"
+ ],
+ "colour": "#f5a25d"
+}

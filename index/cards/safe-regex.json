@@ -1,0 +1,33 @@
+{
+ "id": "safe-regex",
+ "topic": "secure-coding",
+ "name": "Safe pattern matching",
+ "when": "either",
+ "say": "Stop one odd input freezing my server",
+ "what": "Some text-checking patterns take wildly longer on certain inputs. An engine whose time grows only in line with the input avoids this, but gives up features such as back-references.",
+ "tell": "Cap input length before matching. For patterns that meet outside text, use a linear-time engine such as RE2 (Go’s regexp and Rust’s regex work this way) and never run a user’s own pattern on a backtracking one. Otherwise avoid nested repeats and set a timeout.",
+ "words": "catastrophic regex timeout linear time slow validation hang cpu",
+ "image": "pictures/safe-regex.svg",
+ "url": "https://community.owasp.org/attacks/Regular_expression_Denial_of_Service_-_ReDoS",
+ "try": {
+  "off": "pictures/safe-regex-off.svg",
+  "on": "pictures/safe-regex-on.svg",
+  "see": "The same long input. On, the engine reads it once and is done."
+ },
+ "ready": [
+  {
+   "name": "RE2",
+   "by": "Google",
+   "url": "https://github.com/google/re2/wiki/Syntax",
+   "code": "https://github.com/google/re2",
+   "licence": "BSD-3-Clause",
+   "note": "C++. No back-references or lookaround."
+  }
+ ],
+ "links": [
+  "redos",
+  "regular-expression",
+  "input-validation"
+ ],
+ "colour": "#78cc8f"
+}

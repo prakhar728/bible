@@ -1,0 +1,45 @@
+{
+ "id": "api-first",
+ "topic": "api-tools",
+ "name": "API-first design",
+ "when": "either",
+ "say": "Agree what the API looks like, then build",
+ "what": "You write and agree the API’s description before writing the code, so screen and server can be built side by side. It takes more thought at the start, and the description must be updated when plans change.",
+ "tell": "Before implementing, write the API contract (OpenAPI for HTTP, .proto for gRPC, a schema for GraphQL) and review it with whoever will call it. Mock it for the screen work, build the server to it, and fail CI when code and contract differ.",
+ "words": "contract first design first spec first plan the endpoints before coding agree frontend backend parallel",
+ "image": "pictures/api-first.svg",
+ "url": "https://opensource.zalando.com/restful-api-guidelines/#api-first",
+ "links": [
+  "api-portal",
+  "mock-api"
+ ],
+ "next": [
+  {
+   "ask": "Describe it with?",
+   "of": [
+    "openapi",
+    "graphql",
+    "protobuf",
+    "asyncapi"
+   ]
+  },
+  {
+   "ask": "How do you check the description?",
+   "of": [
+    "spectral",
+    "contract-breaking-check"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "integration-test",
+    "schemathesis",
+    "contract-testing-api",
+    "bruno-api"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

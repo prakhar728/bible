@@ -1,0 +1,18 @@
+{
+ "id": "n-plus-one-graphql",
+ "topic": "api-tools",
+ "name": "GraphQL N+1",
+ "when": "now",
+ "say": "My query hits the database hundreds of times",
+ "what": "Each field has its own small function, so asking for 100 posts and their authors can mean one lookup for the list and then one per post. It hides until the data grows.",
+ "tell": "Never fetch related records directly inside a per-item resolver. Batch them with a loader made per request (or your library’s equivalent), and count database queries per request in tests.",
+ "words": "resolver slow many lookups nested fields list performance batching",
+ "image": "pictures/n-plus-one-graphql.svg",
+ "url": "https://graphql.org/learn/performance/",
+ "links": [
+  "dataloader",
+  "n-plus-1-query",
+  "query-depth-limit"
+ ],
+ "colour": "#f5a25d"
+}

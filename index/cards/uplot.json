@@ -1,0 +1,40 @@
+{
+ "id": "uplot",
+ "topic": "chart-tools",
+ "name": "uPlot",
+ "when": "either",
+ "say": "Thousands of points, still quick",
+ "what": "A tiny, very fast canvas library for time series, lines, bars and price bars. It skips animations and data processing on purpose, and its documentation is thin.",
+ "tell": "Pass data as arrays of numbers, one for x (times in seconds by default) and one per series, sorted by x. Update with setData instead of rebuilding. Sum or group data before it arrives. Its README warns it may struggle beyond about 100,000 points in view.",
+ "words": "fast time series canvas performance tiny lightweight telemetry sensor",
+ "image": "pictures/uplot.svg",
+ "url": "https://github.com/leeoniya/uPlot#readme",
+ "ready": [
+  {
+   "name": "uPlot",
+   "by": "Leon Sorokin",
+   "url": "https://leeoniya.github.io/uPlot/demos/index.html",
+   "code": "https://github.com/leeoniya/uPlot",
+   "licence": "MIT",
+   "note": "Canvas. Any framework."
+  }
+ ],
+ "links": [
+  "big-data-chart",
+  "live-chart",
+  "line-chart"
+ ],
+ "pick": "Pick this for big or fast time series.",
+ "next": [
+  {
+   "ask": "What else must it handle?",
+   "of": [
+    "live-chart",
+    "chart-responsive",
+    "chart-accessibility"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

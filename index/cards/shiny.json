@@ -1,0 +1,29 @@
+{
+ "id": "shiny",
+ "topic": "chart-tools",
+ "name": "Shiny",
+ "when": "either",
+ "say": "Turn my R analysis into a web app",
+ "what": "A framework from Posit that turns R or Python code into an interactive web app with no HTML needed. Outputs refresh by themselves when inputs change. It needs a server running to serve users.",
+ "tell": "Split the app into ui and server. Read inputs inside render functions so only what depends on them recalculates. Load large data once outside the server function, validate inputs, and pick where to host before sharing.",
+ "words": "posit rstudio dashboard reactive web app rshiny interactive report",
+ "image": "pictures/shiny.svg",
+ "url": "https://shiny.posit.co/",
+ "ready": [
+  {
+   "name": "Shiny",
+   "by": "Posit",
+   "url": "https://shiny.posit.co",
+   "code": "https://github.com/rstudio/shiny",
+   "licence": "MIT",
+   "note": "For R. Also a Python version."
+  }
+ ],
+ "links": [
+  "ggplot2",
+  "r-language",
+  "streamlit"
+ ],
+ "pick": "Pick this to share an R analysis as an app.",
+ "colour": "#78cc8f"
+}

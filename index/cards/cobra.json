@@ -1,0 +1,52 @@
+{
+ "id": "cobra",
+ "topic": "cli-tools",
+ "name": "Cobra",
+ "when": "either",
+ "say": "Build a command tool in Go",
+ "what": "The widely used Go library for tools with subcommands: it handles flags, help, suggestions and completion scripts. Its generated layout can feel heavy for a tiny tool.",
+ "tell": "Use Cobra: one Command per verb, RunE that returns errors, argument checks with its Args validators, and its built-in completion command. Exit non-zero from main when Execute fails.",
+ "words": "golang commands flags parser spf13 library completion",
+ "image": "pictures/cobra.svg",
+ "ready": [
+  {
+   "name": "Cobra",
+   "by": "spf13 and contributors",
+   "url": "https://cobra.dev",
+   "code": "https://github.com/spf13/cobra",
+   "licence": "Apache-2.0",
+   "note": "Go. Help and completion built in."
+  }
+ ],
+ "links": [
+  "bubble-tea",
+  "go-lang"
+ ],
+ "pick": "The usual choice for a Go tool with subcommands.",
+ "url": "https://cobra.dev/",
+ "next": [
+  {
+   "ask": "What builds the downloads?",
+   "of": [
+    "goreleaser",
+    "single-binary"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "go-test",
+    "snapshot-test"
+   ]
+  },
+  {
+   "ask": "Want more than plain lines?",
+   "of": [
+    "progress-cli",
+    "bubble-tea"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

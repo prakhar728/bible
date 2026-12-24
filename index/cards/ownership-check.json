@@ -1,0 +1,42 @@
+{
+ "id": "ownership-check",
+ "topic": "secure-coding",
+ "name": "Ownership check",
+ "when": "now",
+ "say": "Only let people open their own stuff",
+ "what": "On every request the server asks whether this person may touch this exact record, not merely whether they are signed in. It is easy to forget on one route, so build it into how you fetch data.",
+ "tell": "Look records up through the signed-in user (their invoices, then the ID) on every read, change and delete, taking the user from the session, never from the request. Refuse by default. Long random IDs help but are no substitute. Test with two accounts.",
+ "words": "object level authorization change the id in the url see other users data",
+ "image": "pictures/ownership-check.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html",
+ "try": {
+  "off": "pictures/ownership-check-off.svg",
+  "on": "pictures/ownership-check-on.svg",
+  "see": "A visitor asks for a neighbour’s box. On, only their own opens."
+ },
+ "links": [
+  "broken-access-control",
+  "least-privilege",
+  "fail-closed"
+ ],
+ "next": [
+  {
+   "ask": "Where else can the rule live?",
+   "of": [
+    "row-level-security",
+    "roles-and-permissions"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "security-regression-test",
+    "burp-suite",
+    "penetration-test"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

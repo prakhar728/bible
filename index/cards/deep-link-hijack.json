@@ -1,0 +1,33 @@
+{
+ "id": "deep-link-hijack",
+ "topic": "mobile-security",
+ "name": "Deep link hijack",
+ "when": "now",
+ "say": "Another app could grab my app’s links",
+ "what": "Several apps can claim the same custom link such as myapp://, so a lookalike may receive what was meant for yours, login codes included. Links tied to your web domain prove they are yours.",
+ "tell": "Use verified https links (iOS: Universal Links; Android: App Links with autoVerify). Treat every incoming link as untrusted input, never act on money or account changes from a link alone, and use PKCE for sign-in that returns to the app.",
+ "words": "url scheme intercept lookalike app links intent filter login code stolen",
+ "image": "pictures/deep-link-hijack.svg",
+ "try": {
+  "off": "pictures/deep-link-hijack-off.svg",
+  "on": "pictures/deep-link-hijack-on.svg",
+  "see": "A link meant for your app. Unverified, a lookalike takes it. Verified, it cannot."
+ },
+ "links": [
+  "deep-link",
+  "universal-links",
+  "oauth-pkce"
+ ],
+ "url": "https://developer.android.com/privacy-and-security/risks/unsafe-use-of-deeplinks",
+ "pick": "Check this if a link can open your app or finish a sign-in.",
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "universal-links",
+    "oauth-pkce"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

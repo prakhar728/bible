@@ -1,0 +1,23 @@
+{
+ "id": "field-selection",
+ "topic": "api-tools",
+ "name": "Field selection",
+ "when": "later",
+ "say": "Send only the bits I ask for",
+ "what": "The caller names the fields it wants and the reply leaves out the rest, saving data on slow connections. Google calls the list a field mask. More shapes of reply mean more to test and cache.",
+ "tell": "Accept an optional list of fields (for example ?fields=id,name), allow only known names, return the full default view when it is missing, and never let it reveal fields the caller may not see.",
+ "words": "sparse fieldsets field mask partial response fields parameter overfetching response size",
+ "image": "pictures/field-selection.svg",
+ "try": {
+  "off": "pictures/field-selection-off.svg",
+  "on": "pictures/field-selection-on.svg",
+  "see": "The app needs a name and a photo. Off, the whole record comes. On, just those."
+ },
+ "url": "https://google.aip.dev/157",
+ "links": [
+  "graphql",
+  "query-parameters",
+  "rest-api"
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bot-hosting",
+ "topic": "chat-bots",
+ "name": "Keeping a bot awake",
+ "when": "now",
+ "say": "My bot stops when I close my laptop",
+ "what": "A bot is a program that must be running somewhere to answer. One that holds a connection open needs an always-on server. One that uses webhooks can run only when a message arrives.",
+ "tell": "Run connection-based bots (Discord Gateway, long polling, Slack Socket Mode) on an always-on process that restarts after crashes. Run webhook bots on serverless or a web service. Run one copy unless you designed for more, and keep data outside the process.",
+ "words": "hosting 24/7 offline sleeping vps server deploy stays online uptime",
+ "image": "pictures/bot-hosting.svg",
+ "url": "https://grammy.dev/guide/deployment-types",
+ "colour": "#74a9f7",
+ "try": {
+  "off": "pictures/bot-hosting-off.svg",
+  "on": "pictures/bot-hosting-on.svg",
+  "see": "The same message. Off, the laptop is shut and nothing comes back. On, it answers."
+ },
+ "links": [
+  "bot-webhook-mode",
+  "free-tier"
+ ],
+ "next": [
+  {
+   "ask": "What kind of home?",
+   "of": [
+    "always-on-process",
+    "serverless-function",
+    "telegram-serverless"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "hyperledger-fabric",
+ "topic": "appchains",
+ "name": "Hyperledger Fabric",
+ "when": "either",
+ "say": "A shared ledger where some data stays private",
+ "what": "A permissioned ledger for known organisations, with contracts in Go, Java or JavaScript. Channels and private data let some members see what others cannot. No coin, but plenty of setup: certificates, peers and ordering nodes.",
+ "tell": "Model the organisations first, then channels and endorsement rules. Use a BFT ordering service if members do not trust whoever orders; Raft only survives crashes. Keep personal data off the ledger.",
+ "words": "fabric chaincode channels enterprise consortium private data lf decentralized trust",
+ "image": "pictures/hyperledger-fabric.svg",
+ "url": "https://hyperledger-fabric.readthedocs.io/en/latest/whatis.html",
+ "links": [
+  "private-blockchain",
+  "hyperledger-besu",
+  "byzantine-fault-tolerance"
+ ],
+ "pick": "Pick when members must hide data from each other.",
+ "ready": [
+  {
+   "name": "Hyperledger Fabric",
+   "by": "LF Decentralized Trust",
+   "url": "https://hyperledger-fabric.readthedocs.io/",
+   "code": "https://github.com/hyperledger/fabric",
+   "licence": "Apache-2.0",
+   "note": "Go. Contracts in Go, Java or Node.js."
+  }
+ ],
+ "colour": "#a793f5"
+}

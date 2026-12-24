@@ -1,0 +1,42 @@
+{
+ "id": "memory-safety",
+ "topic": "secure-coding",
+ "name": "Memory safety",
+ "when": "either",
+ "say": "Stop bugs that scribble over memory",
+ "what": "Some languages stop code reading or writing memory it does not own, a large source of serious holes in C and C++. It does not fix logic mistakes, and unsafe blocks or C libraries can bring the problem back.",
+ "tell": "For new code that handles outside data, prefer a memory-safe language such as Rust, Go, Java, C# or Swift. Where C or C++ must stay, test with sanitizers and fuzzing and shrink the code that touches raw input. Rust: review every unsafe block.",
+ "words": "buffer overflow use after free crash segfault corrupt pointer unsafe c cpp out of bounds",
+ "image": "pictures/memory-safety.svg",
+ "url": "https://www.cisa.gov/resources-tools/resources/case-memory-safe-roadmaps",
+ "try": {
+  "off": "pictures/memory-safety-off.svg",
+  "on": "pictures/memory-safety-on.svg",
+  "see": "Too much data arrives. On, it stops at the edge of its own space."
+ },
+ "links": [
+  "cpp",
+  "ownership-borrowing"
+ ],
+ "next": [
+  {
+   "ask": "Which safe language?",
+   "of": [
+    "rust-lang",
+    "go-lang",
+    "java",
+    "csharp",
+    "swift-lang"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Still have C or C++?",
+   "of": [
+    "fuzz-testing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

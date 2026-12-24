@@ -1,0 +1,38 @@
+{
+ "id": "electron-forge",
+ "topic": "desktop-kits",
+ "name": "Electron Forge",
+ "when": "later",
+ "say": "The official way to ship my Electron app",
+ "what": "The Electron project’s own tool to start, package and publish an app: it makes installers for each system and can upload them. Fewer knobs than some community tools.",
+ "tell": "Use Electron Forge: create the project with its template, add one maker per format you ship, set up macOS notarisation and Windows signing, and publish with a publisher such as GitHub. Make each system’s build on that system.",
+ "words": "package make publish makers squirrel official tool release",
+ "image": "pictures/electron-forge.svg",
+ "url": "https://forge.electronjs.org/",
+ "pick": "The official choice; a sensible default for Electron.",
+ "links": [
+  "electron",
+  "installer",
+  "auto-update"
+ ],
+ "ready": [
+  {
+   "name": "Electron Forge",
+   "by": "the Electron team",
+   "url": "https://forge.electronjs.org",
+   "code": "https://github.com/electron/forge",
+   "licence": "MIT",
+   "note": "Official packaging and publishing."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will Windows trust it?",
+   "of": [
+    "windows-code-signing",
+    "microsoft-store"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

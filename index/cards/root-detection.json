@@ -1,0 +1,31 @@
+{
+ "id": "root-detection",
+ "topic": "mobile-security",
+ "name": "Root detection",
+ "when": "later",
+ "say": "Spot a phone whose owner unlocked it",
+ "what": "The app looks for signs that Android is rooted or an iPhone jailbroken, which weakens the protections apps rely on. The checks can be hidden or fooled, and some people root their own phones for good reasons.",
+ "tell": "Treat the result as a hint, not a verdict. Decide what risky features do on a flagged phone, such as warn or ask for more proof, and explain it. Keep the real checks on the server, and consider app attestation for stronger evidence.",
+ "words": "jailbreak detection rooted phone magisk su check tampered os",
+ "image": "pictures/root-detection.svg",
+ "links": [
+  "jailbreak-reality",
+  "app-attestation"
+ ],
+ "url": "https://mas.owasp.org/MASVS/controls/MASVS-RESILIENCE-1/",
+ "aka": [
+  "Jailbreak detection"
+ ],
+ "pick": "A quick local hint. The easiest of these to fool.",
+ "ready": [
+  {
+   "name": "RootBeer",
+   "by": "Scott Alexander-Bown, Mat Rollings",
+   "url": "https://github.com/scottyab/rootbeer",
+   "code": "https://github.com/scottyab/rootbeer",
+   "licence": "Apache-2.0",
+   "note": "Android only. A hint, and can be fooled."
+  }
+ ],
+ "colour": "#ee8db6"
+}

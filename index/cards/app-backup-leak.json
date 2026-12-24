@@ -1,0 +1,18 @@
+{
+ "id": "app-backup-leak",
+ "topic": "mobile-security",
+ "name": "Backup leak",
+ "when": "later",
+ "say": "Private app data ends up in phone backups",
+ "what": "Phones copy app data to the cloud or a new device. Tokens and private files can travel with it and turn up somewhere you didn’t expect.",
+ "tell": "Decide what may be restored elsewhere. Android: exclude secrets with dataExtractionRules (and fullBackupContent for older versions). iOS: use ThisDeviceOnly Keychain items and mark re-creatable files isExcludedFromBackup. Test a restore.",
+ "words": "allowbackup icloud auto restore new phone data copied",
+ "image": "pictures/app-backup-leak.svg",
+ "links": [
+  "secure-storage-mobile",
+  "insecure-local-storage",
+  "encrypted-backup"
+ ],
+ "url": "https://developer.android.com/privacy-and-security/risks/backup-best-practices",
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "discord-bot",
+ "topic": "chat-bots",
+ "name": "Discord bot",
+ "when": "either",
+ "say": "I want a helper inside our Discord server",
+ "what": "An automated account you add to a server. It can run commands, post and manage things, but only where it's been given access. Reading ordinary messages needs extra permission.",
+ "tell": "Create an app in the Discord Developer Portal and use its bot account. Start with slash commands, request only the permissions and intents needed, and keep the token in an environment variable. Never automate a normal user account.",
+ "words": "discord server commands community app helper music games",
+ "image": "pictures/discord-bot.svg",
+ "url": "https://docs.discord.com/developers/quick-start/getting-started",
+ "colour": "#74a9f7",
+ "pick": "Pick this if your people already hang out on Discord.",
+ "links": [
+  "bot-verification",
+  "bot-permission-scope",
+  "self-bot"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "discord-js",
+    "discord-py"
+   ]
+  },
+  {
+   "ask": "How will people use it?",
+   "of": [
+    "slash-command",
+    "bot-button",
+    "bot-form"
+   ]
+  },
+  {
+   "ask": "Where will it stay awake?",
+   "of": [
+    "always-on-process",
+    "railway",
+    "fly-io",
+    "hetzner"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "exposed-secrets",
+    "gateway-intent",
+    "bot-rate-limit"
+   ],
+   "maybe": true
+  }
+ ]
+}

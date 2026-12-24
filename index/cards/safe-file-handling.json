@@ -1,0 +1,50 @@
+{
+ "id": "safe-file-handling",
+ "topic": "secure-coding",
+ "name": "Safe file handling",
+ "when": "now",
+ "say": "Let people upload files without trouble",
+ "what": "Your app, not the sender, picks the file’s name and place, and checks its size and type before anything opens it. This shuts out most file tricks, though a file can still carry something harmful inside.",
+ "tell": "Generate the stored name yourself and keep the original only as a label. Store uploads outside the public web folder, cap size and count, allow only the types you need and check the content, not just the extension. Go: os.Root keeps file access inside one folder.",
+ "words": "upload filename sanitize folder escape dot dot slash attachment storage rename photo",
+ "image": "pictures/safe-file-handling.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html",
+ "try": {
+  "off": "pictures/safe-file-handling-off.svg",
+  "on": "pictures/safe-file-handling-on.svg",
+  "see": "A sneaky file name arrives. On, the app gives it a new one and it stays put."
+ },
+ "links": [
+  "path-traversal",
+  "file-upload-attack"
+ ],
+ "next": [
+  {
+   "ask": "Where will the files live?",
+   "of": [
+    "object-storage",
+    "presigned-url"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What else do you add?",
+   "of": [
+    "safe-unzip",
+    "file-upload-scanning",
+    "input-allowlist"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "zap",
+    "burp-suite",
+    "semgrep"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

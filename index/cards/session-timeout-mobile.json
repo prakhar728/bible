@@ -1,0 +1,27 @@
+{
+ "id": "session-timeout-mobile",
+ "topic": "mobile-security",
+ "name": "App timeout",
+ "when": "later",
+ "say": "Ask them to sign in again after a while",
+ "what": "After a quiet spell or a set time, the app locks or signs out, so a phone left on a table doesn’t stay open. Too short and people give up on the app.",
+ "tell": "Set idle and overall limits by risk and enforce them on the server. OWASP gives 2 to 5 minutes idle for high-value web apps and 15 to 30 for low-risk ones: start there and test. Count time spent in the background too.",
+ "words": "auto logout inactivity idle lock expire banking sign out after minutes",
+ "image": "pictures/session-timeout-mobile.svg",
+ "try": {
+  "off": "pictures/session-timeout-mobile-off.svg",
+  "on": "pictures/session-timeout-mobile-on.svg",
+  "see": "A phone left alone. On, it locks itself; off, the balance stays up."
+ },
+ "links": [
+  "biometric-unlock",
+  "session-revocation",
+  "app-switcher-blur"
+ ],
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
+ "aka": [
+  "Idle timeout"
+ ],
+ "pick": "Pick this for banking, health or shared phones.",
+ "colour": "#ee8db6"
+}

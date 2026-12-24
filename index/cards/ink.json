@@ -1,0 +1,53 @@
+{
+ "id": "ink",
+ "topic": "cli-tools",
+ "name": "Ink",
+ "when": "either",
+ "say": "Build my terminal screen with React",
+ "what": "React for the terminal: you write components with flexbox layout and Ink draws them as text that updates live. A lot of machinery if you only print a few lines.",
+ "tell": "Use Ink when the terminal screen has several live parts and you already write React. Lay out with Box and Text, handle keys with useInput, and render plain output when not in a terminal. Its colour library, Chalk, ignores NO_COLOR, so check that yourself.",
+ "words": "components cli jsx node live output renderer",
+ "image": "pictures/ink.svg",
+ "ready": [
+  {
+   "name": "Ink",
+   "by": "Vadim Demedes and others",
+   "url": "https://github.com/vadimdemedes/ink",
+   "code": "https://github.com/vadimdemedes/ink",
+   "licence": "MIT",
+   "note": "React for the terminal. Needs Node 22+."
+  }
+ ],
+ "links": [
+  "text-user-interface"
+ ],
+ "pick": "Pick this if you think in React components.",
+ "url": "https://github.com/vadimdemedes/ink",
+ "next": [
+  {
+   "ask": "What reads the flags?",
+   "of": [
+    "commander-js",
+    "yargs"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "vitest",
+    "node-test-runner",
+    "snapshot-test"
+   ]
+  },
+  {
+   "ask": "How will people get it?",
+   "of": [
+    "npx-run",
+    "npm",
+    "single-binary"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

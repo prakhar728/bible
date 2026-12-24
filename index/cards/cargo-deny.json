@@ -1,0 +1,29 @@
+{
+ "id": "cargo-deny",
+ "topic": "secure-coding",
+ "name": "cargo-deny",
+ "when": "either",
+ "say": "Ban risky or wrongly licensed Rust crates",
+ "what": "A Cargo add-on that checks your whole crate tree against rules you set: known advisories, allowed licences, banned or duplicate crates and where code may come from. The rules need writing and upkeep.",
+ "tell": "Run cargo deny init, then edit the config: list the licences you accept, the registries and Git sources you trust and crates you ban. Run cargo deny check in CI. Its licence check is not legal advice.",
+ "words": "licence rules ban crate policy duplicate sources supply chain lint",
+ "image": "pictures/cargo-deny.svg",
+ "url": "https://embarkstudios.github.io/cargo-deny/",
+ "pick": "Pick this for Rust rules on licences, sources and bans too.",
+ "ready": [
+  {
+   "name": "cargo-deny",
+   "by": "Embark Studios",
+   "url": "https://embarkstudios.github.io/cargo-deny/",
+   "code": "https://github.com/EmbarkStudios/cargo-deny",
+   "licence": "Apache-2.0",
+   "note": "Rust. MIT or Apache-2.0."
+  }
+ ],
+ "links": [
+  "dependency-review",
+  "cve",
+  "osv-scanner"
+ ],
+ "colour": "#78cc8f"
+}

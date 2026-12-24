@@ -1,0 +1,57 @@
+{
+ "id": "sandboxed-code",
+ "topic": "secure-coding",
+ "name": "Running untrusted code",
+ "when": "either",
+ "say": "Let people run their own code on my site",
+ "what": "Code from strangers, plug-ins or an AI runs walled off from your files, keys and network, with limits on time and memory. No wall is perfect, and a plain container is a thin one.",
+ "tell": "Never run outside code in your own app’s process. Put each job in an isolated sandbox with no secrets, no network unless needed, a read-only base and hard limits on CPU, memory, time and output, then throw it away. Keep the sandbox software updated.",
+ "words": "code runner online judge user scripts plugins isolate execute strangers jail",
+ "image": "pictures/sandboxed-code.svg",
+ "url": "https://gvisor.dev/docs/",
+ "ready": [
+  {
+   "name": "gVisor",
+   "by": "Google",
+   "url": "https://gvisor.dev/docs/",
+   "code": "https://github.com/google/gvisor",
+   "licence": "Apache-2.0",
+   "note": "Linux. Runs with Docker and Kubernetes."
+  },
+  {
+   "name": "Firecracker",
+   "by": "Amazon Web Services",
+   "url": "https://firecracker-microvm.github.io/",
+   "code": "https://github.com/firecracker-microvm/firecracker",
+   "licence": "Apache-2.0",
+   "note": "MicroVMs. Needs Linux with KVM."
+  }
+ ],
+ "links": [
+  "agent-sandbox",
+  "sandboxing",
+  "least-privilege"
+ ],
+ "next": [
+  {
+   "ask": "Which wall?",
+   "of": [
+    "microvm",
+    "gvisor",
+    "wasm-sandbox",
+    "code-execution-sandbox"
+   ]
+  },
+  {
+   "ask": "What else do you lock down?",
+   "of": [
+    "egress-filtering",
+    "seccomp",
+    "read-only-filesystem",
+    "rootless-container"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "seaborn",
+ "topic": "chart-tools",
+ "name": "seaborn",
+ "when": "either",
+ "say": "Statistics charts in Python, no fuss",
+ "what": "A Python library on top of Matplotlib that draws distributions, comparisons and trends from a table in one call, with good default styles. Images are still pictures; for details you use Matplotlib.",
+ "tell": "Pass a pandas DataFrame with one row per observation and name the columns: sns.boxplot(data=df, x=\"group\", y=\"value\"). Say what error bars show. Fine-tune and save through the Matplotlib figure and axes.",
+ "words": "statistics distribution violin pairplot regression sns research",
+ "image": "pictures/seaborn.svg",
+ "url": "https://seaborn.pydata.org/tutorial/introduction.html",
+ "ready": [
+  {
+   "name": "seaborn",
+   "by": "Michael Waskom",
+   "url": "https://seaborn.pydata.org",
+   "code": "https://github.com/mwaskom/seaborn",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Built on Matplotlib."
+  }
+ ],
+ "links": [
+  "matplotlib",
+  "box-plot",
+  "altair"
+ ],
+ "pick": "Pick this for statistics plots for a report or paper.",
+ "next": [
+  {
+   "ask": "Show it in a web app?",
+   "of": [
+    "streamlit",
+    "gradio"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

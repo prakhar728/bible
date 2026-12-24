@@ -1,0 +1,23 @@
+{
+ "id": "bot-button",
+ "topic": "chat-bots",
+ "name": "Bot button",
+ "when": "now",
+ "say": "Let them tap an answer instead of typing",
+ "what": "Buttons under a bot's message. A tap tells the bot exactly what was chosen, so there's no guessing at spelling. Old messages keep their buttons, so a late tap must still make sense.",
+ "tell": "Offer a few clear buttons with a short ID each (Telegram: 1 to 64 bytes). Acknowledge every tap at once (Telegram: answerCallbackQuery; Slack and Discord: within 3 seconds). Check who tapped and whether the choice is still valid, then update the message.",
+ "words": "inline keyboard quick reply tap options choices menu",
+ "image": "pictures/bot-button.svg",
+ "url": "https://core.telegram.org/bots/features#inline-keyboards",
+ "colour": "#74a9f7",
+ "try": {
+  "off": "pictures/bot-button-off.svg",
+  "on": "pictures/bot-button-on.svg",
+  "see": "The same question. Off, they type and the bot guesses. On, one tap."
+ },
+ "links": [
+  "bot-form",
+  "slash-command",
+  "bot-deferred-reply"
+ ]
+}

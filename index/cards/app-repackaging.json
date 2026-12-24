@@ -1,0 +1,31 @@
+{
+ "id": "app-repackaging",
+ "topic": "mobile-security",
+ "name": "App repackaging",
+ "when": "later",
+ "say": "Someone could ship a changed copy of my app",
+ "what": "A person takes your app, alters it, signs it again and hands it out, for example with payments removed or spyware added. Signing alone doesn’t stop the copy existing.",
+ "tell": "Treat modified copies as certain to exist. Keep entitlements and value on the server, use app attestation for sensitive requests, and tell users where the real app is published. Watch other stores for copies and report them.",
+ "words": "tampering modded apk cracked resign fake version of my app piracy",
+ "image": "pictures/app-repackaging.svg",
+ "links": [
+  "app-attestation",
+  "code-obfuscation",
+  "code-signing"
+ ],
+ "url": "https://mas.owasp.org/MASVS/controls/MASVS-RESILIENCE-2/",
+ "aka": [
+  "App tampering"
+ ],
+ "pick": "Check this if your app sells features or handles money.",
+ "next": [
+  {
+   "ask": "How do you limit the harm?",
+   "of": [
+    "app-attestation",
+    "code-obfuscation"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

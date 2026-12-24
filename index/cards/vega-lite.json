@@ -1,0 +1,40 @@
+{
+ "id": "vega-lite",
+ "topic": "chart-tools",
+ "name": "Vega-Lite",
+ "when": "either",
+ "say": "Describe the chart, don’t code it",
+ "what": "You write a short JSON description saying which data goes across, up and into colour, and it draws the chart. Great for standard statistical charts; odd custom designs are harder.",
+ "tell": "Write a Vega-Lite spec: data, a mark, and an encoding that maps fields to x, y and colour with the right types (quantitative, ordinal, nominal, temporal). Render it with vega-embed. Keep the spec as plain JSON so it can be saved and checked.",
+ "words": "spec grammar of graphics declarative vega chart description generated",
+ "image": "pictures/vega-lite.svg",
+ "url": "https://vega.github.io/vega-lite/",
+ "ready": [
+  {
+   "name": "Vega-Lite",
+   "by": "UW Interactive Data Lab and others",
+   "url": "https://vega.github.io/vega-lite/",
+   "code": "https://github.com/vega/vega-lite",
+   "licence": "BSD-3-Clause",
+   "note": "JSON specs. Any web page."
+  }
+ ],
+ "links": [
+  "altair",
+  "observable-plot",
+  "ggplot2"
+ ],
+ "pick": "Pick this when charts are saved or generated as JSON.",
+ "next": [
+  {
+   "ask": "What else must it handle?",
+   "of": [
+    "chart-responsive",
+    "chart-accessibility",
+    "chart-export"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

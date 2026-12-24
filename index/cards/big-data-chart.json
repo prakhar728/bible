@@ -1,0 +1,35 @@
+{
+ "id": "big-data-chart",
+ "topic": "chart-tools",
+ "name": "Charting many points",
+ "when": "later",
+ "say": "My chart freezes with all that data",
+ "what": "A screen is only so many pixels wide, so a million points mostly cover each other and stall the page. Thin or group the data to what can be seen, then fetch detail when people zoom.",
+ "tell": "Reduce before drawing: aggregate on the server, or downsample keeping peaks and dips (min-max or LTTB; Chart.js has a decimation plugin for line charts). Draw on canvas or WebGL, turn animation off and load finer data on zoom.",
+ "words": "million rows slow lag downsampling decimation lttb aggregation performance freeze huge",
+ "image": "pictures/big-data-chart.svg",
+ "try": {
+  "off": "pictures/big-data-chart-off.svg",
+  "on": "pictures/big-data-chart-on.svg",
+  "see": "Same readings. On, far fewer points keep the highs and lows, and the cursor glides."
+ },
+ "url": "https://www.chartjs.org/docs/latest/configuration/decimation.html",
+ "links": [
+  "canvas-vs-svg",
+  "uplot",
+  "web-worker"
+ ],
+ "pick": "Needed once the page stutters or data keeps growing.",
+ "next": [
+  {
+   "ask": "Which fast library?",
+   "of": [
+    "uplot",
+    "echarts",
+    "plotly",
+    "lightweight-charts"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

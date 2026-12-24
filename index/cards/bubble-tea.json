@@ -1,0 +1,44 @@
+{
+ "id": "bubble-tea",
+ "topic": "cli-tools",
+ "name": "Bubble Tea",
+ "when": "either",
+ "say": "A lively full-screen terminal app in Go",
+ "what": "A Go framework where your app holds its state, updates it when a key or message arrives, and redraws the screen. Clean to follow, but simple screens need some ceremony.",
+ "tell": "Use Bubble Tea: keep all state in the model, change it only in Update, draw in View, and do slow work in commands. Use the Bubbles components for inputs and lists. Import the current major version (charm.land/bubbletea/v2).",
+ "words": "golang tui charm elm architecture model update view framework",
+ "image": "pictures/bubble-tea.svg",
+ "ready": [
+  {
+   "name": "Bubble Tea",
+   "by": "Charm",
+   "url": "https://github.com/charmbracelet/bubbletea",
+   "code": "https://github.com/charmbracelet/bubbletea",
+   "licence": "MIT",
+   "note": "Go. Version 2 is current."
+  }
+ ],
+ "links": [
+  "cobra",
+  "text-user-interface"
+ ],
+ "pick": "Pick this for an interactive screen in Go.",
+ "url": "https://github.com/charmbracelet/bubbletea",
+ "next": [
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "go-test",
+    "snapshot-test"
+   ]
+  },
+  {
+   "ask": "What builds the downloads?",
+   "of": [
+    "goreleaser",
+    "single-binary"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

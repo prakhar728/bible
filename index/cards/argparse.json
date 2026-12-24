@@ -1,0 +1,43 @@
+{
+ "id": "argparse",
+ "topic": "cli-tools",
+ "name": "argparse",
+ "when": "either",
+ "say": "Read options in Python with nothing extra",
+ "what": "The command-line reader built into Python: declare arguments and it parses them, converts types, reports mistakes and writes help. Bigger tools with many subcommands get wordy.",
+ "tell": "Use argparse when you want no dependencies: add_argument with type, default and help for each input, add_subparsers for subcommands, and parser.error for bad combinations. For Tab completion add the argcomplete package.",
+ "words": "standard library built in sys.argv no dependencies stdlib parser",
+ "image": "pictures/argparse.svg",
+ "links": [
+  "click-python",
+  "typer"
+ ],
+ "pick": "The safe default for small Python scripts: built in.",
+ "url": "https://docs.python.org/3/library/argparse.html",
+ "next": [
+  {
+   "ask": "How will people get it?",
+   "of": [
+    "pipx",
+    "uv",
+    "homebrew-formula"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "pytest",
+    "snapshot-test"
+   ]
+  },
+  {
+   "ask": "Want nicer output?",
+   "of": [
+    "rich-python",
+    "textual"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

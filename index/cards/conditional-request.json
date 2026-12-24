@@ -1,0 +1,22 @@
+{
+ "id": "conditional-request",
+ "topic": "api-tools",
+ "name": "Conditional request",
+ "when": "later",
+ "say": "Only send it again if it changed",
+ "what": "The browser says which copy it has, using a tag called an ETag, and the server answers “not changed” with no body. The same tags stop two people overwriting each other’s edits.",
+ "tell": "Send an ETag (or Last-Modified) on responses. Answer a matching If-None-Match with 304. For updates, require If-Match and reply 412 Precondition Failed when the record has changed since it was read.",
+ "words": "etag if none match if match 304 not modified 412 revalidate lost update",
+ "image": "pictures/conditional-request.svg",
+ "try": {
+  "off": "pictures/conditional-request-off.svg",
+  "on": "pictures/conditional-request-on.svg",
+  "see": "Same file, asked again. Off, the whole thing resends. On, a tiny “unchanged”."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Conditional_requests",
+ "links": [
+  "browser-cache",
+  "optimistic-locking"
+ ],
+ "colour": "#f5a25d"
+}

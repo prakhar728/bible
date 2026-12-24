@@ -1,0 +1,28 @@
+{
+ "id": "sdk-data-leak",
+ "topic": "mobile-security",
+ "name": "SDK data leak",
+ "when": "now",
+ "say": "That ad library may send my users’ data",
+ "what": "Code from others runs inside your app with the same permissions. It can collect and send data you didn’t plan, and you still answer for it to users and the stores.",
+ "tell": "Keep a list of every SDK, why it is there and what it collects. Remove unused ones, start them only after any needed consent (rules differ by country), pass the least data, and update them. Check privacy manifests (iOS) and the Google Play SDK Index.",
+ "words": "outside library tracking analytics ads collects data supply chain",
+ "image": "pictures/sdk-data-leak.svg",
+ "links": [
+  "privacy-manifest",
+  "privacy-label",
+  "dependency-scanning"
+ ],
+ "url": "https://support.google.com/googleplay/android-developer/answer/13326895",
+ "pick": "Check this if you use ads, analytics or any outside kit.",
+ "next": [
+  {
+   "ask": "How do you keep it in check?",
+   "of": [
+    "dependency-review",
+    "privacy-manifest"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

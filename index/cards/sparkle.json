@@ -1,0 +1,34 @@
+{
+ "id": "sparkle",
+ "topic": "desktop-kits",
+ "name": "Sparkle",
+ "when": "later",
+ "say": "Update my Mac app from my own site",
+ "what": "A widely used open-source updater for Mac apps you distribute yourself. The app reads a small feed, downloads the new version, checks its signature and swaps itself. Not for App Store builds.",
+ "tell": "Add the latest Sparkle 2 to the Mac app and keep it updated: publish an appcast feed over HTTPS, sign every update with its EdDSA key and keep that key secret. Keep the signing method easy to change and check current cryptography guidance. Test updating from the last release.",
+ "words": "mac update framework appcast self update outside app store delta",
+ "image": "pictures/sparkle.svg",
+ "url": "https://sparkle-project.org/documentation/",
+ "pick": "Pick it for a native Mac app sold outside the store.",
+ "links": [
+  "auto-update",
+  "notarization",
+  "post-quantum"
+ ],
+ "ready": [
+  {
+   "name": "Sparkle",
+   "by": "Sparkle Project",
+   "url": "https://sparkle-project.org",
+   "code": "https://github.com/sparkle-project/Sparkle",
+   "licence": "MIT",
+   "note": "Mac updates. Some bundled parts differ."
+  }
+ ],
+ "try": {
+  "off": "pictures/sparkle-off.svg",
+  "on": "pictures/sparkle-on.svg",
+  "see": "A new version is out. On, the app fetches it and changes."
+ },
+ "colour": "#a793f5"
+}
