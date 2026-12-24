@@ -1,0 +1,18 @@
+{
+ "id": "fault-injection",
+ "topic": "secure-hardware",
+ "name": "Fault injection",
+ "when": "later",
+ "say": "Glitch the chip so it skips the check",
+ "what": "Someone with the device disturbs its power, clock or light at just the right moment, so a check is skipped or goes wrong. Good code and chips make this much harder, not impossible.",
+ "tell": "Assume attackers may hold the device. Turn on your bootloader’s fault hardening (MCUboot and TF-M have profiles), check critical conditions twice, fail closed, and use a chip with voltage and clock monitors. Do not put one secret shared by every device where a single glitched unit can leak it.",
+ "words": "glitching voltage glitch power glitch laser attack skip instruction hardware attack",
+ "image": "pictures/fault-injection.svg",
+ "url": "https://trustedfirmware-m.readthedocs.io/en/latest/design_docs/tfm_physical_attack_mitigation.html",
+ "links": [
+  "secure-element",
+  "side-channel-attack",
+  "secure-boot"
+ ],
+ "colour": "#f5a25d"
+}

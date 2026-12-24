@@ -1,0 +1,27 @@
+{
+ "id": "manual-review-queue",
+ "topic": "fraud-abuse",
+ "name": "Manual review queue",
+ "aka": [
+  "Review queue"
+ ],
+ "when": "later",
+ "say": "Let a person check the doubtful ones",
+ "what": "Unclear cases wait in a list for someone to approve or refuse. People catch what rules miss, but it costs time, and a slow queue keeps honest customers waiting.",
+ "tell": "Send only the in-between cases here. Show the reviewer the clues and related history, set a time limit, record each decision and reason, and feed outcomes back into the rules. Note whether money has already been taken: a review may need to refund, not just refuse.",
+ "words": "human check hold for review case management fraud analyst approve reject pending orders",
+ "image": "pictures/manual-review-queue.svg",
+ "url": "https://docs.stripe.com/radar/transaction-reviews",
+ "try": {
+  "off": "pictures/manual-review-queue-off.svg",
+  "on": "pictures/manual-review-queue-on.svg",
+  "see": "A doubtful one, marked ?. Off, it goes straight through. On, someone looks first."
+ },
+ "pick": "Pick this when a wrong automatic decision would cost a lot.",
+ "links": [
+  "human-review-ai",
+  "fraud-appeal",
+  "fraud-rules"
+ ],
+ "colour": "#ee8db6"
+}

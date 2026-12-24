@@ -1,0 +1,24 @@
+{
+ "id": "firmware-anti-rollback",
+ "topic": "secure-hardware",
+ "name": "Firmware anti-rollback",
+ "when": "either",
+ "say": "Don’t let old buggy versions come back",
+ "what": "The device remembers a security version number and refuses anything lower, even if it is properly signed. Raise the number too early and you cannot go back to a working build.",
+ "tell": "Keep a security counter separate from the release number, raise it only for security fixes, and store it where software cannot lower it. Confirm the new firmware works first. Build it in before shipping. Hardware counters run out (ESP32 eFuse: 32 raises at most, often fewer on newer chips; MCUboot: MCUBOOT_HW_ROLLBACK_PROT).",
+ "words": "security counter old firmware version older release blocked fuse",
+ "image": "pictures/firmware-anti-rollback.svg",
+ "url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/ota.html",
+ "links": [
+  "firmware-signing",
+  "ota-update",
+  "secure-boot"
+ ],
+ "pick": "Build it in before shipping; raise the number only for real holes.",
+ "try": {
+  "off": "pictures/firmware-anti-rollback-off.svg",
+  "on": "pictures/firmware-anti-rollback-on.svg",
+  "see": "An old signed version is offered. Off, it installs. On, it is turned away."
+ },
+ "colour": "#f5a25d"
+}

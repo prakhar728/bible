@@ -1,0 +1,33 @@
+{
+ "id": "jupiter-swap",
+ "topic": "defi-deep",
+ "name": "Jupiter",
+ "when": "either",
+ "say": "Add coin swapping to my Solana app",
+ "what": "A swap router for Solana: it can split one trade across several exchanges and returns a transaction to sign. The quote is not a promise, and thin tokens can cost far more than expected.",
+ "tell": "Use Jupiter's Swap API v2 (/order and /execute, or /build for your own instructions); the older Ultra and v1 paths are superseded. Keep the API key on your server, show price impact and minimum received, and never pick a token by its symbol alone. Rules differ by country.",
+ "words": "jup sol token swap aggregator metis route split dex",
+ "image": "pictures/jupiter-swap.svg",
+ "url": "https://developers.jup.ag/docs/swap",
+ "try": {
+  "off": "pictures/jupiter-swap-off.svg",
+  "on": "pictures/jupiter-swap-on.svg",
+  "see": "The same swap. Off, one exchange takes it all. On, it splits across three."
+ },
+ "links": [
+  "dex-aggregator",
+  "price-impact"
+ ],
+ "pick": "The usual first look for swaps on Solana.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "sandwich-attack",
+    "honeypot-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

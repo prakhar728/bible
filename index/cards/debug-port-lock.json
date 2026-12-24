@@ -1,0 +1,23 @@
+{
+ "id": "debug-port-lock",
+ "topic": "secure-hardware",
+ "name": "Debug port lock",
+ "when": "now",
+ "say": "Close the back door on the circuit board",
+ "what": "Chips have test connections such as JTAG or SWD that can read memory and take control. Locking them before shipping stops easy extraction. It is often permanent, and determined lab attacks may still get in.",
+ "tell": "In production, disable JTAG/SWD and restrict the serial download mode, using the chip’s own fuses or protection level (ESP32: JTAG is disabled when secure boot or flash encryption is on). Try it on spare units first, because fuses cannot be undone, and decide how you will diagnose returns.",
+ "words": "jtag swd disable readout protection efuse download mode test pins",
+ "image": "pictures/debug-port-lock.svg",
+ "url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32c6/security/security.html",
+ "links": [
+  "flash-encryption",
+  "secure-boot"
+ ],
+ "pick": "Do this on every shipped unit, after testing it on spares.",
+ "try": {
+  "off": "pictures/debug-port-lock-off.svg",
+  "on": "pictures/debug-port-lock-on.svg",
+  "see": "A probe clips onto the test pins. Off, memory pours out. On, nothing does."
+ },
+ "colour": "#f5a25d"
+}

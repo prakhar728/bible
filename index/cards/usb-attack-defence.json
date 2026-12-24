@@ -1,0 +1,32 @@
+{
+ "id": "usb-attack-defence",
+ "topic": "secure-hardware",
+ "name": "USB attack defence",
+ "when": "later",
+ "say": "Stop a strange USB stick taking over",
+ "what": "A USB gadget can pretend to be a keyboard and type commands the moment it is plugged in. Defences allow only known devices. A list by device details can be fooled, so people still matter.",
+ "tell": "Do not plug in found or gifted drives. Turn off autorun, keep the system updated, and on managed computers allow only approved USB devices (Linux: USBGuard; create the allow list before starting it or you can lock out your own keyboard). Ask your IT team what applies at work.",
+ "words": "badusb rubber ducky usb drop flash drive keyboard injection device control",
+ "image": "pictures/usb-attack-defence.svg",
+ "url": "https://en.wikipedia.org/wiki/BadUSB",
+ "links": [
+  "security-check",
+  "air-gap"
+ ],
+ "ready": [
+  {
+   "name": "USBGuard",
+   "by": "USBGuard team",
+   "url": "https://usbguard.github.io/",
+   "code": "https://github.com/USBGuard/usbguard",
+   "licence": "GPL-2.0",
+   "note": "Linux allow list for USB devices. GPL."
+  }
+ ],
+ "try": {
+  "off": "pictures/usb-attack-defence-off.svg",
+  "on": "pictures/usb-attack-defence-on.svg",
+  "see": "An unknown stick starts typing commands. On, the port refuses it."
+ },
+ "colour": "#f5a25d"
+}

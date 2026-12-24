@@ -17,11 +17,25 @@
  "pick": "Pick this to earn interest or borrow without selling your coins.",
  "next": [
   {
-   "ask": "What kind of loan?",
+   "ask": "Use one that exists?",
    "of": [
-    "overcollateralised",
-    "flash-loan"
+    "aave",
+    "morpho",
+    "compound-finance",
+    "euler-lending",
+    "kamino"
    ]
+  },
+  {
+   "ask": "What must it limit?",
+   "of": [
+    "loan-to-value",
+    "supply-cap",
+    "interest-rate-curve",
+    "health-factor",
+    "isolated-market"
+   ],
+   "maybe": true
   },
   {
    "ask": "What could go wrong?",
@@ -34,24 +48,13 @@
    "maybe": true
   },
   {
-   "ask": "What keeps the loans safe?",
+   "ask": "How will you check it?",
    "of": [
-    "collateral",
-    "health-factor",
-    "liquidation",
-    "isolated-market",
-    "utilisation-rate"
-   ],
-   "maybe": true
-  },
-  {
-   "ask": "What will people ask about?",
-   "of": [
-    "apr-vs-apy",
-    "total-value-locked",
-    "protocol-fee"
-   ],
-   "maybe": true
+    "fork-testing",
+    "invariant-testing",
+    "smart-contract-audit",
+    "defi-simulation"
+   ]
   }
  ],
  "colour": "#56c7c0"

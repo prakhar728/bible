@@ -1,0 +1,33 @@
+{
+ "id": "draw-call",
+ "topic": "unity-godot",
+ "name": "Draw call",
+ "when": "later",
+ "say": "Lots of objects on screen make it slow",
+ "what": "One order from the processor to the graphics chip to draw something. Thousands of separate orders, especially with different materials, cost more than you would expect. Grouping them helps.",
+ "tell": "Check the count of draw calls in the profiler or frame statistics. If high, share materials, pack sprites into atlases and draw repeated meshes together (Unity URP: keep the SRP Batcher on and try the GPU Resident Drawer). Measure before and after.",
+ "words": "batching batch setpass materials cpu rendering overhead optimise graphics",
+ "image": "pictures/draw-call.svg",
+ "try": {
+  "off": "pictures/draw-call-off.svg",
+  "on": "pictures/draw-call-on.svg",
+  "see": "Sixteen coins. Off, the chip gets an order per coin. On, one order draws them all."
+ },
+ "url": "https://docs.unity.com/en-us/engine/6000.7/manual/analysis/graphics-performance-profiling/reduce-draw-calls/optimizing-draw-calls",
+ "links": [
+  "game-profiler",
+  "instancing",
+  "sprite-sheet"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "How will you cut them?",
+   "of": [
+    "sprite-sheet",
+    "instancing"
+   ],
+   "maybe": true
+  }
+ ]
+}

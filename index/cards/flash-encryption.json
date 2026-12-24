@@ -1,0 +1,24 @@
+{
+ "id": "flash-encryption",
+ "topic": "secure-hardware",
+ "name": "Flash encryption",
+ "when": "either",
+ "say": "Stop people reading my code off the chip",
+ "what": "The contents of the storage chip are encrypted with a key held inside the processor, so reading the memory directly gives noise. It does not by itself prove the code is genuine or protect secrets while running.",
+ "tell": "Turn it on together with secure boot. For production use the release mode, not development mode, which still lets plain firmware be flashed. Prefer a key generated on each device, never one shared key (ESP32: flash encryption; enable it before secure boot v2 when doing it from a host).",
+ "words": "firmware readout protection encrypt memory dump copy product storage",
+ "image": "pictures/flash-encryption.svg",
+ "url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/security/flash-encryption.html",
+ "links": [
+  "secure-boot",
+  "debug-port-lock",
+  "encryption-at-rest"
+ ],
+ "pick": "Add this when the stored code or settings are worth stealing.",
+ "try": {
+  "off": "pictures/flash-encryption-off.svg",
+  "on": "pictures/flash-encryption-on.svg",
+  "see": "Someone clips a reader onto the memory. Off, words. On, scrambled noise."
+ },
+ "colour": "#f5a25d"
+}

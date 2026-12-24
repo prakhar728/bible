@@ -1,0 +1,47 @@
+{
+ "id": "compound-finance",
+ "topic": "defi-deep",
+ "name": "Compound",
+ "when": "either",
+ "say": "Post many coins, borrow just one",
+ "what": "A long-running lending protocol. In Compound III each market lends a single base token, and you may post several others as collateral, which earn no interest. Some older markets are being wound down.",
+ "tell": "Use Compound III (Comet), not the deprecated v2. Read the market's base asset, collateral factors and supply caps from the contract, and check it is still active on your chain. Show liquidation risk before borrowing. Rules differ by country.",
+ "words": "compound comet compound iii money market one borrow asset",
+ "image": "pictures/compound-finance.svg",
+ "url": "https://docs.compound.xyz/",
+ "links": [
+  "defi-lending",
+  "supply-cap",
+  "liquidation"
+ ],
+ "pick": "For a simple market: many collaterals, one token to borrow.",
+ "next": [
+  {
+   "ask": "Which limits do you need to watch?",
+   "of": [
+    "health-factor",
+    "loan-to-value",
+    "interest-rate-curve",
+    "supply-cap"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "fork-testing",
+    "simulation-transaction"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "bad-debt",
+    "oracle-manipulation",
+    "liquidation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

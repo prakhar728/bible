@@ -1,0 +1,64 @@
+{
+ "id": "fraud-prevention",
+ "topic": "fraud-abuse",
+ "name": "Fraud prevention",
+ "when": "later",
+ "say": "Stop people ripping off my app",
+ "what": "The mix of checks that spots and stops cheating: fake accounts, stolen cards, false claims and scams. No check catches everything, and every one can also turn away honest people.",
+ "tell": "List how money, free offers and messages can be abused in this product. Start with the checks your payment and sign-in providers include, add limits, a review queue and an appeal route, and track fraud lost and good users blocked. After each incident, note what got through and adjust.",
+ "words": "anti fraud cheating cheaters scammers protect my business money loss risk abuse",
+ "image": "pictures/fraud-prevention.svg",
+ "url": "https://docs.stripe.com/risk/fraud/fraud-types",
+ "links": [
+  "fraud-detection",
+  "fraud-false-positive",
+  "postmortem"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "stolen-card",
+    "card-testing-attack",
+    "fake-signup",
+    "account-takeover",
+    "friendly-fraud",
+    "refund-abuse",
+    "promo-abuse",
+    "sms-pumping",
+    "impersonation-scam",
+    "push-payment-scam",
+    "click-fraud"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you notice it?",
+   "of": [
+    "velocity-check",
+    "fraud-rules",
+    "risk-score",
+    "fraud-graph"
+   ]
+  },
+  {
+   "ask": "What if something looks risky?",
+   "of": [
+    "step-up-auth",
+    "manual-review-queue"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you protect users from scams?",
+   "of": [
+    "scam-warning",
+    "report-and-block",
+    "payee-name-check",
+    "payment-delay-check"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

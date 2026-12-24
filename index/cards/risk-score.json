@@ -1,0 +1,34 @@
+{
+ "id": "risk-score",
+ "topic": "fraud-abuse",
+ "name": "Risk score",
+ "when": "either",
+ "say": "Give each order a how-dodgy-is-it number",
+ "what": "Many clues are boiled down to one number for how likely something is to be fraud. You choose what happens at each level. A high number is a guess, not proof, and the reasons can be hard to explain.",
+ "tell": "Score each sign-up or payment from a few clues, or use your provider’s score. Set three bands: allow, check further, block. Log the clues behind every score, and re-check the cut-off points against real outcomes, including honest people you turned away.",
+ "words": "fraud score scoring points suspicious level threshold rating likelihood",
+ "image": "pictures/risk-score.svg",
+ "url": "https://docs.stripe.com/radar/transaction-risk-prevention",
+ "try": {
+  "off": "pictures/risk-score-off.svg",
+  "on": "pictures/risk-score-on.svg",
+  "see": "Two parcels. Off, both go in. On, a dial reads each and stops the risky one."
+ },
+ "pick": "Pick this when single yes-or-no rules miss too much.",
+ "links": [
+  "fraud-rules",
+  "velocity-check",
+  "fraud-false-positive"
+ ],
+ "next": [
+  {
+   "ask": "What if the score is high?",
+   "of": [
+    "step-up-auth",
+    "manual-review-queue",
+    "three-d-secure"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

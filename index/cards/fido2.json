@@ -1,0 +1,46 @@
+{
+ "id": "fido2",
+ "topic": "secure-hardware",
+ "name": "FIDO2",
+ "when": "now",
+ "say": "The standard behind login keys and passkeys",
+ "what": "A pair of standards: WebAuthn lets a website ask for a signature, and CTAP lets the computer talk to a security key or phone. The signature only works for the real site. Plan what happens when a device is lost.",
+ "tell": "For sign-in, use a maintained WebAuthn server library rather than parsing responses yourself. Check the origin, site ID and challenge every time, let people register more than one authenticator, and accept a configurable list of signature algorithms so you can add post-quantum ones later.",
+ "words": "webauthn ctap u2f passwordless login authenticator standard origin bound",
+ "image": "pictures/fido2.svg",
+ "url": "https://developers.yubico.com/WebAuthn/",
+ "links": [
+  "passkey",
+  "security-key",
+  "post-quantum"
+ ],
+ "ready": [
+  {
+   "name": "SimpleWebAuthn",
+   "by": "Matthew Miller",
+   "url": "https://simplewebauthn.dev",
+   "code": "https://github.com/MasterKale/SimpleWebAuthn",
+   "licence": "MIT",
+   "note": "TypeScript, browser and server."
+  },
+  {
+   "name": "libfido2",
+   "by": "Yubico",
+   "url": "https://developers.yubico.com/libfido2/",
+   "code": "https://github.com/Yubico/libfido2",
+   "licence": "BSD-2-Clause",
+   "note": "C library and tools to talk to keys."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What will people sign in with?",
+   "of": [
+    "passkey",
+    "security-key",
+    "open-source-hardware-key"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

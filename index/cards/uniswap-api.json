@@ -1,0 +1,45 @@
+{
+ "id": "uniswap-api",
+ "topic": "defi-deep",
+ "name": "Uniswap API",
+ "when": "either",
+ "say": "Add Uniswap swapping to my own app",
+ "what": "A hosted service that quotes a swap, checks the token approval and builds the transaction for the wallet to sign. You need an API key, and it can't stop the price moving.",
+ "tell": "Call the Uniswap API from your server: check approval (Permit2), quote, then swap or order. Set a slippage limit, show minimum received, and simulate before the wallet prompt. Read which chains and order types it supports today. Rules differ by country.",
+ "words": "uniswap trading api swap integrate hosted",
+ "image": "pictures/uniswap-api.svg",
+ "url": "https://developers.uniswap.org/docs/trading/swapping-api/getting-started",
+ "links": [
+  "uniswapx",
+  "slippage-tolerance",
+  "dex-aggregator"
+ ],
+ "pick": "For swaps routed by Uniswap, its pools and UniswapX.",
+ "next": [
+  {
+   "ask": "What must you limit?",
+   "of": [
+    "slippage-tolerance",
+    "token-approval"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you try it safely?",
+   "of": [
+    "simulation-transaction",
+    "fork-testing"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "approval-phishing",
+    "sandwich-attack",
+    "honeypot-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

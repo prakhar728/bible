@@ -1,0 +1,40 @@
+{
+ "id": "kamino",
+ "topic": "defi-deep",
+ "name": "Kamino Lend",
+ "when": "either",
+ "say": "Borrow against my coins on Solana",
+ "what": "A lending protocol on Solana: you supply tokens to earn interest, or post them as collateral and borrow others. A falling price can get your collateral sold, and the program or a price feed can fail.",
+ "tell": "Integrate with the klend-sdk TypeScript package instead of writing lending code, and name the market: each has its own tokens and limits. Show the liquidation point before borrowing. The program is under the Business Source License, so read it. Rules differ by country.",
+ "words": "klend kamino borrowing lender money market sol defi",
+ "image": "pictures/kamino.svg",
+ "url": "https://github.com/Kamino-Finance/klend",
+ "links": [
+  "defi-lending",
+  "health-factor",
+  "liquidation"
+ ],
+ "pick": "For lending on Solana. The EVM options don't run there.",
+ "next": [
+  {
+   "ask": "Which limits do you need to watch?",
+   "of": [
+    "health-factor",
+    "loan-to-value",
+    "interest-rate-curve",
+    "supply-cap"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "bad-debt",
+    "oracle-manipulation",
+    "liquidation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "card-address-check",
+ "topic": "fraud-abuse",
+ "name": "CVC and address check",
+ "aka": [
+  "AVS check",
+  "CVC check"
+ ],
+ "when": "now",
+ "say": "Does the postcode match their card?",
+ "what": "At payment, the card’s bank compares the security code and billing address with its records. A mismatch is a warning sign, but typos and recent moves cause it too, and not every country supports it.",
+ "tell": "Collect the security code, postcode and billing address, and never store the security code. Use the results as rules: block or review a failed code, and review a failed address rather than always refusing it. Wallets and saved-card charges may skip the check.",
+ "words": "avs cvv security code zip code billing address verification three digits",
+ "image": "pictures/card-address-check.svg",
+ "url": "https://docs.stripe.com/risk/fraud/verification",
+ "try": {
+  "off": "pictures/card-address-check-off.svg",
+  "on": "pictures/card-address-check-on.svg",
+  "see": "A card with the wrong details. Off, it pays. On, the bank’s record stops it."
+ },
+ "pick": "Pick this first: built into card payments and barely felt.",
+ "links": [
+  "stolen-card",
+  "fraud-rules",
+  "three-d-secure"
+ ],
+ "colour": "#ee8db6"
+}

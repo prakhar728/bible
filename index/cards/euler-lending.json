@@ -1,0 +1,55 @@
+{
+ "id": "euler-lending",
+ "topic": "defi-deep",
+ "name": "Euler",
+ "when": "either",
+ "say": "Set up my own lending market",
+ "what": "A toolkit of lending vaults that can accept one another as collateral. Builders choose oracles, limits and rates for each. A new market is only as safe as those choices, and linked vaults share trouble.",
+ "tell": "Start from Euler's vault kit, not your own lending code; parts are under the Business Source License, so read it. Set each vault's oracle, limits, caps and rate model, say who can change them, and test liquidations on a fork. Check who runs a vault today. Rules differ by country.",
+ "words": "euler v2 evk evc modular vaults permissionless lending market",
+ "image": "pictures/euler-lending.svg",
+ "url": "https://docs.euler.finance/",
+ "links": [
+  "isolated-market",
+  "erc-4626",
+  "risk-parameter"
+ ],
+ "pick": "For building your own market with your own settings.",
+ "next": [
+  {
+   "ask": "Where do prices come from?",
+   "of": [
+    "price-feed",
+    "twap-oracle"
+   ]
+  },
+  {
+   "ask": "Which limits do you need to watch?",
+   "of": [
+    "health-factor",
+    "loan-to-value",
+    "interest-rate-curve",
+    "supply-cap"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you check it?",
+   "of": [
+    "fork-testing",
+    "invariant-testing",
+    "smart-contract-audit"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "bad-debt",
+    "oracle-manipulation",
+    "liquidation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

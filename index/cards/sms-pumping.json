@@ -1,0 +1,44 @@
+{
+ "id": "sms-pumping",
+ "topic": "fraud-abuse",
+ "name": "SMS pumping",
+ "aka": [
+  "Artificially inflated traffic"
+ ],
+ "when": "later",
+ "say": "My text message bill suddenly exploded",
+ "what": "Bots ask your form to text codes to numbers where the fraudsters earn a share of the fee. You pay for every message. A clue is a burst to similar numbers with codes never entered.",
+ "tell": "Rate-limit code requests per number, prefix, address and device, with longer waits on each retry. Turn off countries you do not serve, turn on your provider’s pumping protection, and alert when sent codes stop being completed. Offer app codes or passkeys instead.",
+ "words": "sms fraud otp bombing toll fraud artificially inflated traffic verification cost spike",
+ "image": "pictures/sms-pumping.svg",
+ "url": "https://www.twilio.com/docs/glossary/what-is-sms-pumping-fraud",
+ "try": {
+  "off": "pictures/sms-pumping-off.svg",
+  "on": "pictures/sms-pumping-on.svg",
+  "see": "Off, texts pour out and the money jar drains. On, a gate holds them back."
+ },
+ "links": [
+  "sms-otp-risk",
+  "bot-abuse"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "rate",
+    "phone-reputation",
+    "captcha",
+    "velocity-check"
+   ]
+  },
+  {
+   "ask": "What could replace texts?",
+   "of": [
+    "passkey",
+    "totp"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

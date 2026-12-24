@@ -1,0 +1,28 @@
+{
+ "id": "game-profiler",
+ "topic": "unity-godot",
+ "name": "Game profiler",
+ "when": "later",
+ "say": "Why does my game stutter?",
+ "what": "A tool in the engine that records where each frame’s time goes: scripts, physics or drawing. Numbers from inside the editor mislead, so check a real build on the real device.",
+ "tell": "Before optimising, record the slow moment with the engine’s profiler (Unity: Profiler window, attached to a build; Godot: Debugger > Profiler, which skips C#). Fix the biggest cost first, then measure again.",
+ "words": "fps drops lag spike performance frame time cpu gpu slow",
+ "image": "pictures/game-profiler.svg",
+ "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/the_profiler.html",
+ "links": [
+  "profiler",
+  "delta-time",
+  "build-size-game"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "What might be slowing it?",
+   "of": [
+    "draw-call",
+    "garbage-collection"
+   ],
+   "maybe": true
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "random-number-hardware",
+ "topic": "secure-hardware",
+ "name": "Hardware randomness",
+ "when": "either",
+ "say": "Real dice inside the chip",
+ "what": "A circuit that turns physical noise into random bits. It is used to seed secure generators. On some chips it is only truly random when a noise source is switched on, so read the manual.",
+ "tell": "Get randomness from the operating system or the vendor’s secure call, not from a raw register. Check the conditions for true randomness (ESP32: Wi-Fi, Bluetooth or the ADC noise source must be on). Check this wherever your code makes keys, such as at first start-up. Never seed from the clock.",
+ "words": "trng hrng true entropy noise source physical dice",
+ "image": "pictures/random-number-hardware.svg",
+ "url": "https://en.wikipedia.org/wiki/Hardware_random_number_generator",
+ "aka": [
+  "TRNG",
+  "Hardware random number generator"
+ ],
+ "links": [
+  "secure-random",
+  "weak-randomness"
+ ],
+ "colour": "#f5a25d"
+}

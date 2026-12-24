@@ -1,0 +1,24 @@
+{
+ "id": "nfc-tag-security",
+ "topic": "secure-hardware",
+ "name": "NFC tag security",
+ "when": "either",
+ "say": "Stop someone copying my tap tag",
+ "what": "A plain tag hands the same data to anyone, so it is easy to copy. A secure tag adds a new code to every tap for your server to check. Someone who taps the real one can still save unused codes, and a genuine tag can be moved.",
+ "tell": "Never trust a tag’s ID or a fixed link as proof. Use a tag with per-tap message authentication (such as NTAG 424 DNA), verify the code on your server, refuse any read counter that is not higher than the last one, change the factory keys, and give each tag its own key. A genuine tag can still be peeled off and moved.",
+ "words": "sticker copy anti counterfeit product authentication ntag 424 replay sun",
+ "image": "pictures/nfc-tag-security.svg",
+ "url": "https://github.com/nfc-developer/sdm-backend",
+ "links": [
+  "nfc",
+  "device-identity",
+  "tamper-evidence"
+ ],
+ "try": {
+  "off": "pictures/nfc-tag-security-off.svg",
+  "on": "pictures/nfc-tag-security-on.svg",
+  "see": "A copy of an old tap. Off, it is accepted. On, the server sees a stale code."
+ },
+ "pick": "Pick this when buyers should check by tapping a phone.",
+ "colour": "#f5a25d"
+}

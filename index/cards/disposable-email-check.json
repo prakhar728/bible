@@ -1,0 +1,26 @@
+{
+ "id": "disposable-email-check",
+ "topic": "fraud-abuse",
+ "name": "Throwaway email check",
+ "aka": [
+  "Disposable email blocklist"
+ ],
+ "when": "either",
+ "say": "Block those ten-minute email addresses",
+ "what": "Compares the part after the @ with a list of temporary inbox services. It stops lazy junk accounts, but lists are never complete, and some honest people use these to protect their privacy.",
+ "tell": "At sign-up, check the email domain against a maintained list, matching exactly and ignoring capitals. The open disposable-email-domains list is one source. Update it on a schedule, keep your own allow list, and say clearly why an address was refused. Do not treat a match as proof of fraud.",
+ "words": "temp mail burner email fake email domain blocklist temporary inbox mailinator",
+ "image": "pictures/disposable-email-check.svg",
+ "url": "https://github.com/disposable-email-domains/disposable-email-domains",
+ "try": {
+  "off": "pictures/disposable-email-check-off.svg",
+  "on": "pictures/disposable-email-check-on.svg",
+  "see": "A dashed, throwaway letter arrives. On, it lands in the bin, not the inbox."
+ },
+ "pick": "Pick this if junk accounts come from temporary inboxes. Cheap.",
+ "links": [
+  "email-verification",
+  "fake-signup"
+ ],
+ "colour": "#ee8db6"
+}

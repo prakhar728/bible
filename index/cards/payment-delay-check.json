@@ -1,0 +1,24 @@
+{
+ "id": "payment-delay-check",
+ "topic": "fraud-abuse",
+ "name": "Fraud payment delay",
+ "when": "later",
+ "say": "Hold a suspicious payment for a bit",
+ "what": "A payment that looks like a scam waits while the bank checks and talks to the sender. The pause can break the scammer’s hurry, but it also holds up real, urgent payments.",
+ "tell": "Delay only when there are real grounds, tell the sender at once what is held and what to do, and release or refuse within the legal limit. UK banks may take up to 4 business days; rules differ elsewhere, so check yours with a professional.",
+ "words": "hold transfer cooling off pause new payee delayed payment bank investigation time to think",
+ "image": "pictures/payment-delay-check.svg",
+ "url": "https://www.fca.org.uk/publications/finalised-guidance/fg24-6-guidance-firms-enables-risk-based-approach-payments",
+ "try": {
+  "off": "pictures/payment-delay-check-off.svg",
+  "on": "pictures/payment-delay-check-on.svg",
+  "see": "Off, the coin reaches the stranger at once. On, it waits and can come back."
+ },
+ "pick": "Pick this when money can’t be pulled back once sent.",
+ "links": [
+  "push-payment-scam",
+  "scam-warning",
+  "manual-review-queue"
+ ],
+ "colour": "#ee8db6"
+}

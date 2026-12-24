@@ -1,0 +1,30 @@
+{
+ "id": "gmx",
+ "topic": "defi-deep",
+ "name": "GMX",
+ "when": "either",
+ "say": "Long or short against a pool, on-chain",
+ "what": "A running perpetual and swap exchange where orders fill at oracle prices against deposit pools. There is a TypeScript SDK. High leverage can wipe out a deposit, and pool depositors can lose too.",
+ "tell": "Integrate with the GMX SDK. Show the liquidation price, open, borrowing and funding fees and price impact before an order, and that orders execute a step after signing. Check which chains it serves, and whether the law lets your users trade perps at all.",
+ "words": "gmx perps gm glv pool gmx v2 onchain futures",
+ "image": "pictures/gmx.svg",
+ "url": "https://docs.gmx.io/docs/intro",
+ "links": [
+  "peer-to-pool-perps",
+  "perpetual-futures",
+  "auto-deleveraging"
+ ],
+ "pick": "To build on an existing pool-based perps venue.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "liquidation",
+    "oracle-manipulation",
+    "bad-debt"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

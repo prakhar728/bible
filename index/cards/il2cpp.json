@@ -1,0 +1,18 @@
+{
+ "id": "il2cpp",
+ "topic": "unity-godot",
+ "name": "IL2CPP",
+ "when": "later",
+ "say": "Why is my Unity iPhone build so slow to make?",
+ "what": "Unity’s way of turning C# into C++ and then native code before the game ships. iOS needs it. Builds take longer, and code reached only by reflection can be stripped away and fail at run time.",
+ "tell": "Use IL2CPP where required (iOS) and for Android releases. Test release builds on a device. Keep reflection-only code with [Preserve] on each member used (on a class it keeps only the type and its default constructor) or link.xml. Keep debug symbols.",
+ "words": "scripting backend aot compile native code stripping reflection ios android",
+ "image": "pictures/il2cpp.svg",
+ "url": "https://docs.unity.com/en-us/engine/6000.7/manual/programming-environment/scripting-backends/il2cpp",
+ "links": [
+  "build-size-game",
+  "error-tracking",
+  "testflight"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "state-machine-animation",
+ "topic": "unity-godot",
+ "name": "Animation state machine",
+ "when": "now",
+ "say": "Switch from idle to run to jump cleanly",
+ "what": "A map of animation clips and the rules for moving between them, driven by values like speed or on-ground. It blends the changes for you. Too many arrows become a tangle.",
+ "tell": "Set up idle, run, jump and fall as states and switch on parameters from the movement code (Unity: Animator Controller; Godot: AnimationTree with a state machine). Keep transitions few and short so controls stay responsive.",
+ "words": "animator controller animationtree blend idle walk clips mecanim",
+ "image": "pictures/state-machine-animation.svg",
+ "try": {
+  "off": "pictures/state-machine-animation-off.svg",
+  "on": "pictures/state-machine-animation-on.svg",
+  "see": "The runner speeds off. Off, they glide stiffly. On, their legs switch to running."
+ },
+ "url": "https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html",
+ "links": [
+  "finite-state-machine",
+  "sprite-sheet",
+  "tween-engine"
+ ],
+ "pick": "Pick this for a character with idle, run and jump clips.",
+ "colour": "#a793f5"
+}

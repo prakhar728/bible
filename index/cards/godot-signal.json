@@ -1,0 +1,23 @@
+{
+ "id": "godot-signal",
+ "topic": "unity-godot",
+ "name": "Godot signal",
+ "when": "now",
+ "say": "Tell the health bar when I get hit",
+ "what": "A node announces that something happened, and whoever connected to it reacts. The sender needs no reference to the listeners. Many hidden connections can make the flow hard to trace.",
+ "tell": "When one node must react to another, declare a signal and emit it (GDScript: signal health_changed(value), health_changed.emit(hp)), then connect it from the listener or a parent. Children signal up; parents call methods down. Do not poll in _process.",
+ "words": "emit listen notify button pressed message between nodes",
+ "image": "pictures/godot-signal.svg",
+ "try": {
+  "off": "pictures/godot-signal-off.svg",
+  "on": "pictures/godot-signal-on.svg",
+  "see": "A hit lands. Off, the bar never hears about it. On, it drops at once."
+ },
+ "url": "https://docs.godotengine.org/en/stable/getting_started/step_by_step/signals.html",
+ "links": [
+  "observer-pattern",
+  "godot-node",
+  "godot-autoload"
+ ],
+ "colour": "#a793f5"
+}

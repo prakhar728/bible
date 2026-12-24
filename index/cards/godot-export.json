@@ -1,0 +1,30 @@
+{
+ "id": "godot-export",
+ "topic": "unity-godot",
+ "name": "Godot export",
+ "when": "later",
+ "say": "Turn my Godot game into a real app",
+ "what": "Godot packs the game into a build for Windows, a phone, the web and more, using a preset per target. You must install export templates, some targets need extra tools, and C# games can’t export to the web.",
+ "tell": "Install the export templates that match your editor version, make one export preset per target and test a build early. For automation: godot --headless --export-release \"Preset name\" path. Do not commit .godot/export_credentials.cfg.",
+ "words": "build apk exe release templates preset publish package windows android",
+ "image": "pictures/godot-export.svg",
+ "url": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html",
+ "links": [
+  "godot",
+  "build-size-game",
+  "notarization"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "Where will people play it?",
+   "of": [
+    "game-build-export",
+    "itch-io",
+    "steam-release",
+    "phone-game-release",
+    "console-release"
+   ]
+  }
+ ]
+}

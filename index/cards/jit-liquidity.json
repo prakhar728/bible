@@ -1,0 +1,26 @@
+{
+ "id": "jit-liquidity",
+ "topic": "defi-deep",
+ "name": "Just-in-time liquidity",
+ "aka": [
+  "JIT liquidity"
+ ],
+ "when": "later",
+ "say": "Money that appears just for one big trade",
+ "what": "Someone watching pending trades adds a large deposit just before a big swap and removes it right after. The trader gets a better price; the steady depositors earn less of that fee.",
+ "tell": "Don't count on it: treat it as a rare bonus on very large swaps. If you supply liquidity, include it when judging fee income. A Uniswap v4 hook can change how a pool treats it, but needs an audit.",
+ "words": "jit mint burn around a swap big trade lp sniping",
+ "image": "pictures/jit-liquidity.svg",
+ "url": "https://blog.uniswap.org/jit-liquidity",
+ "try": {
+  "off": "pictures/jit-liquidity-off.svg",
+  "on": "pictures/jit-liquidity-on.svg",
+  "see": "A big swap hits the price. On, extra money arrives first and softens it."
+ },
+ "links": [
+  "concentrated-liquidity",
+  "mev",
+  "uniswap-hooks"
+ ],
+ "colour": "#56c7c0"
+}

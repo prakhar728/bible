@@ -1,0 +1,22 @@
+{
+ "id": "matter-attestation",
+ "topic": "secure-hardware",
+ "name": "Matter certificate",
+ "when": "later",
+ "say": "Prove my smart bulb is the genuine article",
+ "what": "Every Matter device carries its own certificate chained to an approved authority. The app adding it checks the chain, so it can warn about fakes or uncertified units. Test certificates are only for development.",
+ "tell": "Give each production unit its own Device Attestation Certificate and private key, issued through an approved authority, plus the certification declaration from the Connectivity Standards Alliance. Never ship the SDK’s test certificates. Matter uses P-256 today: keep updates possible and check current guidance.",
+ "words": "dac device attestation genuine smart home csa pai paa",
+ "image": "pictures/matter-attestation.svg",
+ "url": "https://developers.home.google.com/matter/primer/attestation",
+ "aka": [
+  "Device Attestation Certificate"
+ ],
+ "links": [
+  "matter",
+  "certificate-authority",
+  "post-quantum"
+ ],
+ "pick": "You need this if you sell a smart home device as Matter.",
+ "colour": "#f5a25d"
+}

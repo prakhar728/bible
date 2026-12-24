@@ -1,0 +1,28 @@
+{
+ "id": "java-card",
+ "topic": "secure-hardware",
+ "name": "Java Card",
+ "when": "later",
+ "say": "Write my own little app onto a chip card",
+ "what": "A cut-down Java for smart cards and secure elements. Several small apps, called applets, share a chip behind walls. The language and libraries are small, and cards differ in what they support.",
+ "tell": "Check the exact card’s Java Card version and supported algorithms before writing the applet, since support varies and some functions are vendor-specific. Test in the simulator, then on real cards. Change the default card-management keys before issuing anything.",
+ "words": "applet jcop programming globalplatform embedded app plastic cap file",
+ "image": "pictures/java-card.svg",
+ "url": "https://docs.oracle.com/en/java/javacard/index.html",
+ "links": [
+  "smart-card",
+  "secure-element"
+ ],
+ "pick": "Pick this when no ready-made card does what you need.",
+ "ready": [
+  {
+   "name": "GlobalPlatformPro",
+   "by": "Martin Paljak",
+   "url": "https://github.com/martinpaljak/GlobalPlatformPro/wiki",
+   "code": "https://github.com/martinpaljak/GlobalPlatformPro",
+   "licence": "LGPL-3.0",
+   "note": "Loads applets and manages card keys."
+  }
+ ],
+ "colour": "#f5a25d"
+}

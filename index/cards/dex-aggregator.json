@@ -25,6 +25,31 @@
  "pick": "For swaps: add it instead of building your own pools.",
  "next": [
   {
+   "ask": "Which swap service?",
+   "of": [
+    "uniswap-api",
+    "zeroex-api",
+    "jupiter-swap",
+    "uniswapx",
+    "cow-protocol"
+   ]
+  },
+  {
+   "ask": "What must you limit?",
+   "of": [
+    "slippage-tolerance",
+    "token-approval"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you try it safely?",
+   "of": [
+    "simulation-transaction",
+    "fork-testing"
+   ]
+  },
+  {
    "ask": "What could go wrong?",
    "of": [
     "sandwich-attack",

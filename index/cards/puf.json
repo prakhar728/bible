@@ -1,0 +1,21 @@
+{
+ "id": "puf",
+ "topic": "secure-hardware",
+ "name": "Chip fingerprint",
+ "when": "later",
+ "say": "Every chip has its own built-in fingerprint",
+ "what": "A physical unclonable function (PUF) turns tiny manufacturing differences into a secret or ID unique to that chip. Readings are slightly noisy, so it needs error correction, and some designs can be modelled by attackers.",
+ "tell": "Use the PUF built into your chip or its vendor’s library, not a home-made one. Derive keys from it with the provided error correction, test across temperature and voltage, and check published attacks on that PUF type. Record each device’s public key at the factory.",
+ "words": "puf physical unclonable silicon id unique identity sram",
+ "image": "pictures/puf.svg",
+ "url": "https://en.wikipedia.org/wiki/Physical_unclonable_function",
+ "aka": [
+  "Physical unclonable function"
+ ],
+ "links": [
+  "root-of-trust",
+  "device-identity"
+ ],
+ "pick": "Pick this if your chip has one and you want no stored master secret.",
+ "colour": "#f5a25d"
+}

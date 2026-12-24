@@ -1,0 +1,23 @@
+{
+ "id": "collision-layer",
+ "topic": "unity-godot",
+ "name": "Collision layer",
+ "when": "now",
+ "say": "My bullets keep hitting my own player",
+ "what": "Each object goes on a named layer, and you choose which layers can touch which. Friends pass through, enemies get hit. A wrong tick looks like a physics bug, so name layers clearly.",
+ "tell": "Name layers (player, enemy, player shot, world) and allow only the pairs that should touch. Unity: Layer Collision Matrix in Project Settings. Godot: collision_layer is what I am, collision_mask is what I look for.",
+ "words": "collision mask friendly fire ignore pass through filter layers",
+ "image": "pictures/collision-layer.svg",
+ "try": {
+  "off": "pictures/collision-layer-off.svg",
+  "on": "pictures/collision-layer-on.svg",
+  "see": "A shot passes your friend. Off, it bursts on them. On, it reaches the enemy."
+ },
+ "url": "https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html",
+ "links": [
+  "collision-detection",
+  "raycast-game",
+  "trigger-zone"
+ ],
+ "colour": "#a793f5"
+}

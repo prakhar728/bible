@@ -1,0 +1,43 @@
+{
+ "id": "unity-gameobject",
+ "topic": "unity-godot",
+ "name": "GameObject",
+ "when": "now",
+ "say": "What is every thing in a Unity game?",
+ "what": "Every thing in a Unity scene is a GameObject: a container that does little by itself. Components you add give it looks, physics and behaviour. Finding objects by name from code gets fragile.",
+ "tell": "Compose behaviour from small components on GameObjects rather than one large script. Set references in the Inspector with serialized fields, not repeated Find calls. Turn anything placed more than once into a prefab.",
+ "words": "transform object hierarchy inspector empty basics entity",
+ "image": "pictures/unity-gameobject.svg",
+ "url": "https://docs.unity.com/en-us/engine/6000.7/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object",
+ "links": [
+  "monobehaviour",
+  "prefab",
+  "unity"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "How will it move?",
+   "of": [
+    "character-controller",
+    "rigidbody"
+   ]
+  },
+  {
+   "ask": "How will it notice things?",
+   "of": [
+    "trigger-zone",
+    "raycast-game"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will it animate?",
+   "of": [
+    "state-machine-animation",
+    "tween-engine"
+   ],
+   "maybe": true
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "device-identity",
+ "topic": "secure-hardware",
+ "name": "Device identity",
+ "when": "now",
+ "say": "How does my server know it’s my gadget?",
+ "what": "Each device holds its own private key and a certificate, and proves it has the key when it connects. You can block one device without touching the rest. A stolen key still impersonates that one.",
+ "tell": "Give every device its own certificate and private key, keep the key in protected hardware, and authenticate with it over TLS (mutual TLS), with an algorithm you can change later. Keep a list of devices, support renewal and revocation from day one, and do not treat a serial number or MAC address as proof.",
+ "words": "x509 unique iot authentication fleet devid who is this",
+ "image": "pictures/device-identity.svg",
+ "url": "https://docs.aws.amazon.com/iot/latest/developerguide/x509-client-certs.html",
+ "links": [
+  "mutual-tls",
+  "secure-provisioning",
+  "post-quantum"
+ ],
+ "next": [
+  {
+   "ask": "Where does its private key live?",
+   "of": [
+    "secure-element",
+    "tpm",
+    "puf"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

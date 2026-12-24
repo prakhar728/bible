@@ -1,0 +1,47 @@
+{
+ "id": "aave",
+ "topic": "defi-deep",
+ "name": "Aave",
+ "when": "either",
+ "say": "The big place to borrow against my coins",
+ "what": "A large lending protocol: people supply coins into shared pools and borrow against collateral. V4 splits it into central hubs and separate spokes. You can be liquidated, and contracts or price feeds can fail.",
+ "tell": "Build with AaveKit or call the contracts directly, and say whether you use V3 or V4. Show health factor, the liquidation point and the current rate before borrowing, and handle a withdrawal blocked because the money is lent out. Rules differ by country.",
+ "words": "aave lend borrow pool atoken overcollateralised v3 v4 hub spoke",
+ "image": "pictures/aave.svg",
+ "url": "https://aave.com/docs/aave-v4",
+ "links": [
+  "defi-lending",
+  "health-factor",
+  "flash-loan"
+ ],
+ "pick": "For deep shared pools and well-worn tooling.",
+ "next": [
+  {
+   "ask": "Which limits do you need to watch?",
+   "of": [
+    "health-factor",
+    "loan-to-value",
+    "interest-rate-curve",
+    "supply-cap"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "fork-testing",
+    "simulation-transaction"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "bad-debt",
+    "oracle-manipulation",
+    "liquidation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

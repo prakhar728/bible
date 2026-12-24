@@ -1,0 +1,30 @@
+{
+ "id": "stripe-radar",
+ "topic": "fraud-abuse",
+ "name": "Stripe Radar",
+ "when": "either",
+ "say": "Use Stripe’s built-in fraud blocker",
+ "what": "Stripe’s own screening: it scores payments, blocks the riskiest and lets you add rules and reviews. Some features cost extra or are missing in some countries, and you still carry the loss if fraud slips by.",
+ "tell": "Send Stripe as much checkout detail as you can by using Stripe Checkout or its payment form, keep the default blocking on, and add rules only for fraud you have seen, testing them on past payments first. Check which features your plan and country include.",
+ "words": "payments fraud tool radar rules risky payments machine learning screening",
+ "image": "pictures/stripe-radar.svg",
+ "url": "https://docs.stripe.com/radar",
+ "pick": "Pick this if you already take payments with Stripe.",
+ "links": [
+  "stripe",
+  "risk-score",
+  "card-testing-attack"
+ ],
+ "next": [
+  {
+   "ask": "What if a payment looks risky?",
+   "of": [
+    "manual-review-queue",
+    "three-d-secure",
+    "fraud-rules"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

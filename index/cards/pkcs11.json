@@ -1,0 +1,49 @@
+{
+ "id": "pkcs11",
+ "topic": "secure-hardware",
+ "name": "PKCS #11",
+ "when": "later",
+ "say": "One way to talk to any key box",
+ "what": "A standard programming interface, also called Cryptoki, for smart cards, HSMs and other devices that hold keys. Code can move between devices, but each vendor supplies its own driver and supports different algorithms.",
+ "tell": "Load the vendor’s PKCS #11 module through a maintained wrapper in your language, look up keys by ID or label, and keep the PIN out of code. Test in CI with a software token (SoftHSM), which gives no hardware protection, then confirm the mechanisms on the real device.",
+ "words": "cryptoki token hsm driver api softhsm smartcard module pkcs",
+ "image": "pictures/pkcs11.svg",
+ "url": "https://docs.oasis-open.org/pkcs11/pkcs11-spec/v3.1/os/pkcs11-spec-v3.1-os.html",
+ "aka": [
+  "Cryptoki"
+ ],
+ "links": [
+  "hsm",
+  "smart-card",
+  "cloud-hsm"
+ ],
+ "ready": [
+  {
+   "name": "SoftHSM",
+   "by": "OpenDNSSEC project",
+   "url": "https://github.com/softhsm/SoftHSMv2",
+   "code": "https://github.com/softhsm/SoftHSMv2",
+   "licence": "BSD-2-Clause",
+   "note": "Software stand-in for testing."
+  },
+  {
+   "name": "OpenSC",
+   "by": "OpenSC project",
+   "url": "https://github.com/OpenSC/OpenSC/wiki",
+   "code": "https://github.com/OpenSC/OpenSC",
+   "licence": "LGPL-2.1",
+   "note": "PKCS #11 module for smart cards."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What holds the keys behind it?",
+   "of": [
+    "smart-card",
+    "hsm",
+    "cloud-hsm"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

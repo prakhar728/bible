@@ -1,0 +1,23 @@
+{
+ "id": "mark-price",
+ "topic": "defi-deep",
+ "name": "Mark price",
+ "when": "later",
+ "say": "Don't wipe me out over one weird trade",
+ "what": "The price an exchange uses to judge your position, blended from outside markets and its own order book instead of the last trade. It resists sudden spikes, but it can differ from what you can sell at.",
+ "tell": "Use a mark price built from several independent sources for liquidations and unrealised profit, never the last trade alone. Show it next to the last price, say what feeds it, and pause when sources go stale.",
+ "words": "fair price wick spike perps last price unfair wipeout",
+ "image": "pictures/mark-price.svg",
+ "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/robust-price-indices",
+ "try": {
+  "off": "pictures/mark-price-off.svg",
+  "on": "pictures/mark-price-on.svg",
+  "see": "One freak trade spikes the price. Off, your position is wiped. On, it survives."
+ },
+ "links": [
+  "price-feed",
+  "oracle-manipulation",
+  "stale-price-feed"
+ ],
+ "colour": "#56c7c0"
+}

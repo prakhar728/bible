@@ -1,0 +1,18 @@
+{
+ "id": "save-system-engine",
+ "topic": "unity-godot",
+ "name": "Save system",
+ "when": "now",
+ "say": "Where should my game keep the save file?",
+ "what": "The code that writes progress into a folder the game may write to, and reads it back. It needs a version number and a plan for broken files. Players can open and edit local saves.",
+ "tell": "Write versioned data (such as JSON) to Unity’s Application.persistentDataPath or Godot’s user:// folder. Keep PlayerPrefs for settings; it is not encrypted. Write a temporary file, then replace, and test loading old saves.",
+ "words": "save load file user:// persistentdatapath playerprefs slot progress",
+ "image": "pictures/save-system-engine.svg",
+ "url": "https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html",
+ "links": [
+  "save-game",
+  "autosave",
+  "checkpoint"
+ ],
+ "colour": "#a793f5"
+}

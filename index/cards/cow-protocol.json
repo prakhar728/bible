@@ -1,0 +1,42 @@
+{
+ "id": "cow-protocol",
+ "topic": "defi-deep",
+ "name": "CoW Protocol",
+ "when": "either",
+ "say": "Match my trade with someone wanting it back",
+ "what": "You sign what you will accept, and competing solvers fill batches of orders. Two opposite trades can swap directly, without a pool. An order may also expire unfilled.",
+ "tell": "Integrate with the CoW trading SDK or its widget. Show sell amount, minimum received, receiver and expiry before signing, then show the order as waiting, filled or expired. Token approval is a separate step: keep it narrow. Rules differ by country.",
+ "words": "cowswap coincidence of wants batch solvers intent gasless peer matching",
+ "image": "pictures/cow-protocol.svg",
+ "url": "https://docs.cow.fi/cow-protocol",
+ "try": {
+  "off": "pictures/cow-protocol-off.svg",
+  "on": "pictures/cow-protocol-on.svg",
+  "see": "Off, both traders go through the pool and lose a slice. On, they swap directly."
+ },
+ "links": [
+  "intent-based-trading",
+  "batch-auction",
+  "solver"
+ ],
+ "pick": "For signed orders that wait for a fair batch, not an instant fill.",
+ "next": [
+  {
+   "ask": "What must you limit?",
+   "of": [
+    "slippage-tolerance",
+    "token-approval"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "approval-phishing",
+    "signature-replay"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

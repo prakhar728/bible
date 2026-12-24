@@ -1,0 +1,28 @@
+{
+ "id": "version-control-games",
+ "topic": "unity-godot",
+ "name": "Git for games",
+ "when": "now",
+ "say": "Back up my game without breaking scenes",
+ "what": "Git with rules suited to engines: leave out generated folders, keep Unity’s .meta files, and store big art and sound with Git LFS. Two people editing one scene can still collide.",
+ "tell": "Add the engine’s .gitignore before the first commit (Unity: ignore Library/ and Temp/, commit every .meta file; Godot: ignore .godot/). Set up Git LFS for large binaries first. Split work into scenes or prefabs to avoid merge clashes.",
+ "words": "gitignore meta files lfs project repo conflict history",
+ "image": "pictures/version-control-games.svg",
+ "url": "https://docs.godotengine.org/en/stable/tutorials/best_practices/version_control_systems.html",
+ "links": [
+  "git-lfs",
+  "gitignore",
+  "repository"
+ ],
+ "ready": [
+  {
+   "name": "github/gitignore",
+   "by": "GitHub",
+   "url": "https://github.com/github/gitignore",
+   "code": "https://github.com/github/gitignore",
+   "licence": "CC0-1.0",
+   "note": "Ready Unity.gitignore and Godot.gitignore."
+  }
+ ],
+ "colour": "#a793f5"
+}

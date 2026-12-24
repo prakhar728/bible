@@ -1,0 +1,52 @@
+{
+ "id": "peer-to-pool-perps",
+ "topic": "defi-deep",
+ "name": "Peer-to-pool perps",
+ "when": "either",
+ "say": "Trade against a shared pot, not a person",
+ "what": "A perpetual exchange where traders take positions against a pool of deposits at an outside oracle price, with no order book. Depositors are the other side: they can lose when traders win.",
+ "tell": "Price from a fast, well-guarded oracle, cap open interest and trader profit against pool size, and charge the crowded side. Tell depositors they are the counterparty. Model a one-way market before launch. Rules differ by country.",
+ "words": "pool perps lp counterparty synthetic futures",
+ "image": "pictures/peer-to-pool-perps.svg",
+ "url": "https://docs.gmx.io/docs/providing-liquidity",
+ "links": [
+  "perpetual-futures",
+  "on-chain-order-book",
+  "open-interest"
+ ],
+ "pick": "No order book to fill, but depositors carry the risk.",
+ "next": [
+  {
+   "ask": "Where do prices come from?",
+   "of": [
+    "price-feed",
+    "mark-price"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "fork-testing",
+    "defi-simulation",
+    "invariant-testing"
+   ]
+  },
+  {
+   "ask": "Who checks it from outside?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "oracle-manipulation",
+    "bad-debt",
+    "stale-price-feed"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

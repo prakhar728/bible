@@ -1,0 +1,64 @@
+{
+ "id": "morpho",
+ "topic": "defi-deep",
+ "name": "Morpho",
+ "when": "either",
+ "say": "Tiny separate lending markets I can pick",
+ "what": "A lending protocol where each market pairs one collateral with one loan token, with rules fixed at creation. Vaults can spread deposits across markets. Anyone can open a market, including a bad one.",
+ "tell": "Before using a market, check its collateral, loan token, price oracle, liquidation LTV and rate model: none can be changed later. For vaults, show the curator, fees and caps. Rules differ by country.",
+ "words": "morpho blue isolated market curated vaults lend borrow fixed rules",
+ "image": "pictures/morpho.svg",
+ "url": "https://docs.morpho.org/learn/concepts/blue/",
+ "ready": [
+  {
+   "name": "Morpho Blue",
+   "by": "Morpho",
+   "url": "https://docs.morpho.org/learn/concepts/blue/",
+   "code": "https://github.com/morpho-org/morpho-blue",
+   "licence": "GPL-2.0",
+   "note": "Lending core; main file GPL, most else MIT"
+  }
+ ],
+ "links": [
+  "isolated-market",
+  "vault-curator",
+  "defi-lending"
+ ],
+ "pick": "For isolated markets with fixed rules, or curated vaults on top.",
+ "next": [
+  {
+   "ask": "Where do prices come from?",
+   "of": [
+    "price-feed",
+    "twap-oracle"
+   ]
+  },
+  {
+   "ask": "Which limits do you need to watch?",
+   "of": [
+    "health-factor",
+    "loan-to-value",
+    "interest-rate-curve",
+    "supply-cap"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "fork-testing",
+    "simulation-transaction"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "bad-debt",
+    "oracle-manipulation",
+    "liquidation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

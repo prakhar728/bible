@@ -1,0 +1,19 @@
+{
+ "id": "cloud-hsm",
+ "topic": "secure-hardware",
+ "name": "Cloud HSM",
+ "when": "later",
+ "say": "Rent a key safe in the cloud",
+ "what": "A hardware security module run in a provider’s data centre. Keys are made and used inside it. You pay for it, and depending on the service, you may have to manage users and backups yourself.",
+ "tell": "Use a cloud HSM only when a rule or contract needs keys in certified hardware; otherwise start with the provider’s ordinary key service. Check which certification and mode you get, which algorithms it supports, and who can create, use, back up and delete keys (AWS CloudHSM, Google Cloud HSM).",
+ "words": "managed hsm rented hardware fips cloudhsm compliance vault",
+ "image": "pictures/cloud-hsm.svg",
+ "url": "https://docs.aws.amazon.com/cloudhsm/latest/userguide/introduction.html",
+ "links": [
+  "kms",
+  "hsm",
+  "pkcs11"
+ ],
+ "pick": "Pick this when rules demand certified hardware, not your own rack.",
+ "colour": "#f5a25d"
+}

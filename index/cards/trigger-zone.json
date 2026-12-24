@@ -1,0 +1,24 @@
+{
+ "id": "trigger-zone",
+ "topic": "unity-godot",
+ "name": "Trigger zone",
+ "when": "now",
+ "say": "Open the door when I walk near it",
+ "what": "An invisible area that notices things entering or leaving without blocking them. Use it for coins, doors and level ends. It only reports things that have the right kind of body and layer.",
+ "tell": "Use an overlap area, not a solid collider (Unity: a collider with Is Trigger, with a Rigidbody on one side, then OnTriggerEnter, or OnTriggerEnter2D in 2D; Godot: Area2D or 3D and body_entered). Filter by layer so only the player sets it off.",
+ "words": "collider area2d ontriggerenter pickup sensor proximity coin door",
+ "image": "pictures/trigger-zone.svg",
+ "try": {
+  "off": "pictures/trigger-zone-off.svg",
+  "on": "pictures/trigger-zone-on.svg",
+  "see": "The hero walks up to a door. On, stepping into the marked area opens it."
+ },
+ "url": "https://docs.godotengine.org/en/stable/tutorials/physics/using_area_2d.html",
+ "links": [
+  "collision-layer",
+  "checkpoint",
+  "aggro"
+ ],
+ "colour": "#a793f5",
+ "pick": "Pick this to know when something walks in."
+}

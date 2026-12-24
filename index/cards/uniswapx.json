@@ -1,0 +1,47 @@
+{
+ "id": "uniswapx",
+ "topic": "defi-deep",
+ "name": "UniswapX",
+ "when": "either",
+ "say": "Let others compete to fill my swap",
+ "what": "You sign an order, and fillers compete to deliver it. After a quote round, the price slides from better to worse until one takes it. No gas on a failed fill, but it may not fill, and it isn't on every chain.",
+ "tell": "Offer UniswapX through the Uniswap API where the chain supports it, with a plain pool swap as the fallback. Show the worst price the user accepts and the expiry, and track the order until filled or expired. Orders use Permit2 signatures, so show clearly what is signed. Rules differ by country.",
+ "words": "uniswap intents fillers gasless signed order declining price",
+ "image": "pictures/uniswapx.svg",
+ "url": "https://developers.uniswap.org/docs/liquidity/uniswapx/overview",
+ "ready": [
+  {
+   "name": "UniswapX",
+   "by": "Uniswap Labs",
+   "url": "https://developers.uniswap.org/docs/liquidity/uniswapx/overview",
+   "code": "https://github.com/Uniswap/UniswapX",
+   "licence": "GPL-3.0",
+   "note": "Order contracts to read and build on. GPL"
+  }
+ ],
+ "links": [
+  "intent-based-trading",
+  "dutch-auction",
+  "solver"
+ ],
+ "pick": "For gasless swaps where fillers compete and speed varies.",
+ "next": [
+  {
+   "ask": "What must you limit?",
+   "of": [
+    "slippage-tolerance",
+    "token-approval"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "approval-phishing",
+    "signature-replay"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "defi-simulation",
+ "topic": "defi-deep",
+ "name": "DeFi simulation",
+ "aka": [
+  "Stress testing"
+ ],
+ "when": "later",
+ "say": "Crash the market on paper before launch",
+ "what": "Running a model of your protocol through price crashes, rushes to withdraw and greedy traders to see what breaks. It only tests the behaviour you thought of, so passing is not proof of safety.",
+ "tell": "Model crashes, thin liquidity, late or wrong prices and slow liquidators, with agents that act in self-interest. Record bad debt and who cannot withdraw, then replay the worst cases against the real contracts on a fork.",
+ "words": "stress test agent based model economic risk scenario monte carlo",
+ "image": "pictures/defi-simulation.svg",
+ "url": "https://www.gauntlet.xyz/resources/gauntlets-parameter-recommendation-methodology",
+ "links": [
+  "risk-parameter",
+  "monte-carlo-simulation",
+  "fork-testing"
+ ],
+ "next": [
+  {
+   "ask": "How will you check the real code?",
+   "of": [
+    "fork-testing",
+    "invariant-testing",
+    "fuzz-testing-contracts"
+   ]
+  },
+  {
+   "ask": "Who checks it from outside?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

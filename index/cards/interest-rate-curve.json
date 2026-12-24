@@ -1,0 +1,27 @@
+{
+ "id": "interest-rate-curve",
+ "topic": "defi-deep",
+ "name": "Interest rate curve",
+ "aka": [
+  "Interest rate model",
+  "Kink model"
+ ],
+ "when": "later",
+ "say": "Make borrowing pricier as cash runs out",
+ "what": "A rule that sets the borrow rate from how much of the pool is lent out. It rises gently, then steeply past a target, so people repay or deposit. It can jump suddenly on borrowers.",
+ "tell": "Set the rate from utilisation with a gentle slope up to a target and a much steeper one above it, per asset. Show borrowers the current rate and that it can change, and simulate a run on the pool before choosing numbers.",
+ "words": "kink model borrow rate slope utilisation optimal adaptive irm",
+ "image": "pictures/interest-rate-curve.svg",
+ "url": "https://aave.com/docs/aave-v3/smart-contracts/interest-rate-strategy",
+ "try": {
+  "off": "pictures/interest-rate-curve-off.svg",
+  "on": "pictures/interest-rate-curve-on.svg",
+  "see": "Same rush to borrow. Off, the pool empties. On, the steep price stops it short."
+ },
+ "links": [
+  "utilisation-rate",
+  "defi-lending",
+  "risk-parameter"
+ ],
+ "colour": "#56c7c0"
+}

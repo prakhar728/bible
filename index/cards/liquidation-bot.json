@@ -1,0 +1,38 @@
+{
+ "id": "liquidation-bot",
+ "topic": "defi-deep",
+ "name": "Liquidation bot",
+ "aka": [
+  "Liquidator",
+  "Keeper"
+ ],
+ "when": "later",
+ "say": "Who sells the collateral when it drops?",
+ "what": "A program that watches loans and, when one crosses the line, repays it and takes collateral at a discount. Protocols rely on outsiders running them; if none acts in time, losses pile up.",
+ "tell": "Don't assume someone will liquidate: run your own bot as a backstop, watch gas and depth, and test a crash on a fork. Simulate each call before sending. Running one can lose money to faster rivals and failed transactions.",
+ "words": "keeper liquidator searcher underwater loan bonus watcher",
+ "image": "pictures/liquidation-bot.svg",
+ "url": "https://docs.compound.xyz/liquidation/",
+ "try": {
+  "off": "pictures/liquidation-bot-off.svg",
+  "on": "pictures/liquidation-bot-on.svg",
+  "see": "A loan goes underwater. Off, nobody acts. On, a bot clears it at once."
+ },
+ "links": [
+  "liquidation",
+  "flash-loan",
+  "mev"
+ ],
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "fork-testing",
+    "foundry",
+    "anvil"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

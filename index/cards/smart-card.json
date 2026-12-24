@@ -1,0 +1,30 @@
+{
+ "id": "smart-card",
+ "topic": "secure-hardware",
+ "name": "Smart card",
+ "when": "either",
+ "say": "A bank-style chip card that signs things",
+ "what": "A plastic card with a small computer in it. The key stays on the card, which signs or decrypts after a PIN. You need a contact or contactless reader, and a plan for lost cards.",
+ "tell": "Talk to the card through a standard interface such as PKCS #11 instead of raw commands. Generate keys on the card, require a PIN, limit wrong tries, and plan issuing, replacing and revoking cards before you hand any out. Keep the signing algorithm replaceable.",
+ "words": "id badge piv pin reader contactless icc plastic identity",
+ "image": "pictures/smart-card.svg",
+ "url": "https://en.wikipedia.org/wiki/Smart_card",
+ "seen": "SIM cards and chip bank cards.",
+ "links": [
+  "java-card",
+  "pkcs11",
+  "post-quantum"
+ ],
+ "pick": "Pick this when people must carry their key, such as staff badges.",
+ "ready": [
+  {
+   "name": "OpenSC",
+   "by": "OpenSC project",
+   "url": "https://github.com/OpenSC/OpenSC/wiki",
+   "code": "https://github.com/OpenSC/OpenSC",
+   "licence": "LGPL-2.1",
+   "note": "Tools and PKCS #11 driver for many cards."
+  }
+ ],
+ "colour": "#f5a25d"
+}

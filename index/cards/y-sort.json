@@ -1,0 +1,23 @@
+{
+ "id": "y-sort",
+ "topic": "unity-godot",
+ "name": "Y-sorting",
+ "when": "later",
+ "say": "Walk behind the tree, then in front of it",
+ "what": "In a top-down 2D game, draw things lower on the screen over things higher up, so a character can pass behind a tree. It goes wrong when each sprite’s sort point isn’t at its feet.",
+ "tell": "Sort by vertical position with each object’s origin at its feet. Godot: turn on y_sort_enabled on the parent and keep the same z_index. Unity 2D: set Transparency Sort Mode to Custom Axis (0, 1, 0); in URP it is on the 2D Renderer asset.",
+ "words": "draw order depth top down overlap behind in front layering",
+ "image": "pictures/y-sort.svg",
+ "try": {
+  "off": "pictures/y-sort-off.svg",
+  "on": "pictures/y-sort-on.svg",
+  "see": "The hero walks round a tree. On, the leaves hide them while they are behind it."
+ },
+ "url": "https://docs.godotengine.org/en/stable/classes/class_canvasitem.html",
+ "links": [
+  "top-down-movement",
+  "tilemap",
+  "2d-game"
+ ],
+ "colour": "#a793f5"
+}

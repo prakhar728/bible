@@ -1,0 +1,37 @@
+{
+ "id": "secure-provisioning",
+ "topic": "secure-hardware",
+ "name": "Secure provisioning",
+ "when": "now",
+ "say": "Give each new gadget its own keys safely",
+ "what": "The factory or first-boot step that puts keys, certificates and settings into each device and locks it. A leak or shortcut here undermines every security feature added later.",
+ "tell": "Give each device a unique key, ideally generated inside it so it never exists elsewhere. Do not ship one shared password or key. Record each identity, lock debug access as the last step, and if devices claim their identity at first boot, restrict that claim credential tightly and watch for misuse (AWS IoT: fleet provisioning).",
+ "words": "factory flashing enrollment onboarding devices manufacturing keys burn efuse",
+ "image": "pictures/secure-provisioning.svg",
+ "url": "https://docs.aws.amazon.com/iot/latest/developerguide/provision-wo-cert.html",
+ "links": [
+  "device-identity",
+  "secure-element",
+  "random-number-hardware"
+ ],
+ "next": [
+  {
+   "ask": "Where will each device keep its key?",
+   "of": [
+    "secure-element",
+    "tpm",
+    "puf"
+   ]
+  },
+  {
+   "ask": "What do you lock before shipping?",
+   "of": [
+    "secure-boot",
+    "flash-encryption",
+    "debug-port-lock",
+    "firmware-anti-rollback"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

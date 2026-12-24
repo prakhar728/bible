@@ -1,0 +1,32 @@
+{
+ "id": "composability",
+ "topic": "defi-deep",
+ "name": "Composability",
+ "aka": [
+  "Money legos"
+ ],
+ "when": "later",
+ "say": "Build on other apps like toy bricks",
+ "what": "One contract can call others, so apps stack: deposit here, borrow there, swap elsewhere, all in one transaction. A fault or change in any piece underneath can break or drain everything above it.",
+ "tell": "List every outside contract you call, who can upgrade it and what happens if it pauses, fails or returns nonsense. Treat their output as untrusted, limit approvals, and test against a fork of the real chain.",
+ "words": "money legos stacking protocols plug together contracts building blocks",
+ "image": "pictures/composability.svg",
+ "url": "https://ethereum.org/en/developers/docs/smart-contracts/composability/",
+ "links": [
+  "arbitrary-external-call",
+  "flash-loan",
+  "fork-testing"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "arbitrary-external-call",
+    "read-only-reentrancy",
+    "flash-loan-attack"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

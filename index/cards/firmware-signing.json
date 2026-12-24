@@ -1,0 +1,55 @@
+{
+ "id": "firmware-signing",
+ "topic": "secure-hardware",
+ "name": "Firmware signing",
+ "when": "now",
+ "say": "Only install updates that really came from me",
+ "what": "You sign each update with a private key and the device checks it with the public key before running it. It is only as safe as that key and the code doing the check.",
+ "tell": "Sign every image and verify it in the bootloader, not only in the app. Keep the private key off build machines and laptops (MCUboot: imgtool accepts a signature made elsewhere), plan how to replace it, and make the algorithm swappable: long-lived devices should have a route to post-quantum signatures where your bootloader supports them.",
+ "words": "signed update ota verify image bootloader fake authentic releases",
+ "image": "pictures/firmware-signing.svg",
+ "url": "https://docs.mcuboot.com/imgtool.html",
+ "links": [
+  "ota-update",
+  "secure-boot",
+  "post-quantum"
+ ],
+ "ready": [
+  {
+   "name": "MCUboot",
+   "by": "MCUboot project",
+   "url": "https://docs.mcuboot.com/",
+   "code": "https://github.com/mcu-tools/mcuboot",
+   "licence": "Apache-2.0",
+   "note": "Secure bootloader for 32-bit chips."
+  }
+ ],
+ "try": {
+  "off": "pictures/firmware-signing-off.svg",
+  "on": "pictures/firmware-signing-on.svg",
+  "see": "A sealed and an unsealed package arrive. On, only the sealed one gets in."
+ },
+ "pick": "Do this first: every update should be signed.",
+ "next": [
+  {
+   "ask": "Where will the signing key live?",
+   "of": [
+    "kms",
+    "cloud-hsm",
+    "hsm",
+    "air-gap"
+   ]
+  },
+  {
+   "ask": "What else should you lock down?",
+   "of": [
+    "secure-boot",
+    "firmware-anti-rollback",
+    "debug-port-lock",
+    "flash-encryption"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

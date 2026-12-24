@@ -1,0 +1,43 @@
+{
+ "id": "godot-node",
+ "topic": "unity-godot",
+ "name": "Godot node",
+ "when": "now",
+ "say": "What are the pieces a Godot game is made of?",
+ "what": "A node is one building block with one job, such as showing a picture or playing a sound. You stack nodes into a tree and save a useful group as a scene. Too many in one scene gets hard to follow.",
+ "tell": "Build each thing from small nodes with one job each, for example a CharacterBody2D with Sprite2D, CollisionShape2D and Camera2D children. Save anything reused as its own scene and keep one script on its root unless a part needs its own.",
+ "words": "sprite2d node2d building add child parts components basics",
+ "image": "pictures/godot-node.svg",
+ "url": "https://docs.godotengine.org/en/stable/getting_started/step_by_step/nodes_and_scenes.html",
+ "links": [
+  "scene-tree",
+  "godot-signal",
+  "godot"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "How will it move?",
+   "of": [
+    "character-controller",
+    "rigidbody"
+   ]
+  },
+  {
+   "ask": "How will it notice things?",
+   "of": [
+    "trigger-zone",
+    "raycast-game"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will it animate?",
+   "of": [
+    "state-machine-animation",
+    "tween-engine"
+   ],
+   "maybe": true
+  }
+ ]
+}

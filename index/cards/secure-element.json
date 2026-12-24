@@ -1,0 +1,53 @@
+{
+ "id": "secure-element",
+ "topic": "secure-hardware",
+ "name": "Secure element",
+ "when": "either",
+ "say": "A tiny chip that guards my device’s keys",
+ "what": "A small chip built to resist tampering. It keeps keys and uses them inside itself, so your main program only gets the result. It cannot tell whether the program asking is honest.",
+ "tell": "Keep the device’s private key inside a secure element: generate it there, never export it, send it data to sign. Parts to compare: NXP SE050, Microchip ATECC608C (not the older A or B), Infineon OPTIGA Trust M, TROPIC01. Read the part’s advisories. Keep the algorithm easy to change; check current guidance.",
+ "words": "tamper resistant vault gadget storage iot embedded coprocessor esim",
+ "image": "pictures/secure-element.svg",
+ "url": "https://en.wikipedia.org/wiki/Secure_element",
+ "links": [
+  "secure-provisioning",
+  "tropic01",
+  "post-quantum"
+ ],
+ "pick": "Pick this to protect a key inside a gadget you are building.",
+ "next": [
+  {
+   "ask": "What do you lock before shipping?",
+   "of": [
+    "secure-boot",
+    "debug-port-lock",
+    "flash-encryption"
+   ]
+  },
+  {
+   "ask": "How will updates stay safe?",
+   "of": [
+    "firmware-signing",
+    "firmware-anti-rollback"
+   ]
+  },
+  {
+   "ask": "What could a thief with it try?",
+   "of": [
+    "fault-injection",
+    "side-channel-attack"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How can buyers tell it’s genuine?",
+   "of": [
+    "tamper-evidence",
+    "nfc-tag-security",
+    "matter-attestation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

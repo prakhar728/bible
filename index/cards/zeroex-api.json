@@ -1,0 +1,45 @@
+{
+ "id": "zeroex-api",
+ "topic": "defi-deep",
+ "name": "0x Swap API",
+ "when": "either",
+ "say": "One request that finds me a swap price",
+ "what": "A hosted service that checks many exchanges and hands your app a transaction for the user to sign. You need an API key, depend on their servers, and the price can still move before it lands.",
+ "tell": "Use 0x Swap API v2 from your server so the API key stays secret. Show the minimum amount received before signing, simulate, and approve only the spender the quote names (AllowanceHolder by default), never the Settler contract. Rules differ by country.",
+ "words": "0x matcha aggregator best rate api token swap many exchanges",
+ "image": "pictures/zeroex-api.svg",
+ "url": "https://docs.0x.org/evm/0x-swap-api/introduction",
+ "links": [
+  "dex-aggregator",
+  "slippage-tolerance",
+  "uniswap-api"
+ ],
+ "pick": "For swaps across many EVM exchanges through one hosted API.",
+ "next": [
+  {
+   "ask": "What must you limit?",
+   "of": [
+    "slippage-tolerance",
+    "token-approval"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you try it safely?",
+   "of": [
+    "simulation-transaction",
+    "fork-testing"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "approval-phishing",
+    "sandwich-attack",
+    "honeypot-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

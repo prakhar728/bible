@@ -1,0 +1,23 @@
+{
+ "id": "fixed-update",
+ "topic": "unity-godot",
+ "name": "Fixed update",
+ "when": "now",
+ "say": "Physics should behave the same on any PC",
+ "what": "A loop that steps at a set rate, apart from how fast frames are drawn. Physics belongs there. A slow frame may run several steps and a fast one none, so motion can look jerky without smoothing.",
+ "tell": "Put forces and physics movement in the fixed step (Unity: FixedUpdate, default every 0.02 s; Godot: _physics_process, default 60 per second). Read one-off button presses in the frame loop and smooth visuals with physics interpolation.",
+ "words": "fixedupdate physics_process timestep tick jitter jump height",
+ "image": "pictures/fixed-update.svg",
+ "try": {
+  "off": "pictures/fixed-update-off.svg",
+  "on": "pictures/fixed-update-on.svg",
+  "see": "The same jump on a fast and a slow computer. On, both reach the same height."
+ },
+ "url": "https://docs.unity.com/en-us/engine/6000.7/manual/scripting/managing-time-and-frame-rate/fixed-updates",
+ "links": [
+  "delta-time",
+  "time-step",
+  "game-loop"
+ ],
+ "colour": "#a793f5"
+}
