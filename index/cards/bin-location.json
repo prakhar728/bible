@@ -1,0 +1,36 @@
+{
+ "id": "bin-location",
+ "topic": "stock",
+ "name": "Bin location",
+ "aka": [
+  "Storage location"
+ ],
+ "when": "later",
+ "say": "Which shelf did we put it on?",
+ "what": "A short address for every spot in the storeroom, such as aisle B, shelf 3, saved against each item. Anyone can find things, not just the person who put them away. Move something without updating it and it's lost.",
+ "tell": "Give every shelf a code (aisle-rack-shelf), label it, and store item quantities per code. Show the code on pick lists and searches. Make putting away and moving a two-scan job: the item, then the shelf.",
+ "words": "shelf code aisle storage slot storeroom where is it putaway",
+ "image": "pictures/bin-location.svg",
+ "try": {
+  "off": "pictures/bin-location-off.svg",
+  "on": "pictures/bin-location-on.svg",
+  "see": "One box to find. On, its shelf code takes you straight there."
+ },
+ "url": "https://www.odoo.com/documentation/18.0/applications/inventory_and_mrp/inventory/warehouses_storage/inventory_management/use_locations.html",
+ "ready": [
+  {
+   "name": "OpenBoxes",
+   "by": "OpenBoxes community",
+   "url": "https://openboxes.com/features/",
+   "code": "https://github.com/openboxes/openboxes",
+   "licence": "EPL-1.0",
+   "note": "Zones and bins, with printed labels."
+  }
+ ],
+ "links": [
+  "pick-list",
+  "multi-location-stock",
+  "stocktake"
+ ],
+ "colour": "#f5a25d"
+}

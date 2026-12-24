@@ -1,0 +1,37 @@
+{
+ "id": "stock-rotation",
+ "topic": "stock",
+ "name": "Stock rotation",
+ "aka": [
+  "First in, first out",
+  "First expired, first out"
+ ],
+ "when": "now",
+ "say": "Sell the oldest ones first",
+ "what": "Put new goods behind old ones so the old leave first (FIFO), or go by expiry date (FEFO). It cuts waste. It only works if shelves and staff actually follow it.",
+ "tell": "Record the date received, and the expiry date if there is one, for each delivery. When picking, suggest the earliest expiry first, otherwise the oldest delivery. Warn about stock close to its date.",
+ "words": "first in first out expiry old stock waste rotate shelf fifo fefo",
+ "image": "pictures/stock-rotation.svg",
+ "try": {
+  "off": "pictures/stock-rotation-off.svg",
+  "on": "pictures/stock-rotation-on.svg",
+  "see": "The number is the day it goes off. On, the older carton leaves first."
+ },
+ "url": "https://en.wikipedia.org/wiki/Stock_rotation",
+ "ready": [
+  {
+   "name": "ERPNext",
+   "by": "Frappe",
+   "url": "https://docs.frappe.io/erpnext/pick-list",
+   "code": "https://github.com/frappe/erpnext",
+   "licence": "GPL-3.0",
+   "note": "Pick lists choose oldest or nearest expiry."
+  }
+ ],
+ "links": [
+  "batch-tracking",
+  "expiry-tracker",
+  "fifo-queue"
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "product-barcode",
+ "topic": "stock",
+ "name": "EAN / UPC barcode",
+ "aka": [
+  "International Article Number",
+  "Universal Product Code",
+  "GTIN"
+ ],
+ "when": "later",
+ "say": "Put scannable stripes on my products",
+ "what": "The stripes on shop goods, holding a number whose last digit catches misreads. Scanning gives only that number; your app looks up the name and price. Selling through other shops usually needs an official number from GS1.",
+ "tell": "Store the barcode number as text (leading zeros matter) and validate the check digit. Draw it as SVG with white space each side and the digits underneath. For codes used only inside your own business, use a number that can't be mistaken for another company's.",
+ "words": "bar code label gtin stripes print check digit retail gs1",
+ "image": "pictures/product-barcode.svg",
+ "url": "https://en.wikipedia.org/wiki/International_Article_Number",
+ "ready": [
+  {
+   "name": "JsBarcode",
+   "by": "Johan Lindell",
+   "url": "https://github.com/lindell/JsBarcode/wiki",
+   "code": "https://github.com/lindell/JsBarcode",
+   "licence": "MIT",
+   "note": "JavaScript. Draws EAN, UPC, Code 128."
+  },
+  {
+   "name": "bwip-js",
+   "by": "Mark Warren",
+   "url": "https://github.com/metafloor/bwip-js/wiki",
+   "code": "https://github.com/metafloor/bwip-js",
+   "licence": "MIT",
+   "note": "JavaScript. 100+ code types, SVG or PNG."
+  }
+ ],
+ "links": [
+  "barcode-scanner",
+  "sku",
+  "label-sheet"
+ ],
+ "colour": "#f5a25d"
+}

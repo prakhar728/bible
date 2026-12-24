@@ -1,0 +1,45 @@
+{
+ "id": "batch-tracking",
+ "topic": "stock",
+ "name": "Batch tracking",
+ "aka": [
+  "Lot tracking",
+  "Lot number"
+ ],
+ "when": "later",
+ "say": "If one lot is bad, find where it all went",
+ "what": "Goods made or received together share a batch (lot) number, kept through storage and sale. A recall can then pull just the bad lot. One skipped scan leaves a gap in the trail.",
+ "tell": "Capture a batch number (and expiry date) when goods arrive or are made, and record it on every movement and sale. Add a lookup: batch number to current stock and every customer who received it. Which goods must be traced depends on law and country.",
+ "words": "lot number recall traceability food medicine trace expiry",
+ "image": "pictures/batch-tracking.svg",
+ "try": {
+  "off": "pictures/batch-tracking-off.svg",
+  "on": "pictures/batch-tracking-on.svg",
+  "see": "One batch is faulty. On, only those jars come off the shelves."
+ },
+ "url": "https://en.wikipedia.org/wiki/Lot_number",
+ "ready": [
+  {
+   "name": "OpenBoxes",
+   "by": "OpenBoxes community",
+   "url": "https://openboxes.com/features/",
+   "code": "https://github.com/openboxes/openboxes",
+   "licence": "EPL-1.0",
+   "note": "Finds recalled lots across all locations."
+  },
+  {
+   "name": "InvenTree",
+   "by": "InvenTree team",
+   "url": "https://docs.inventree.org/en/stable/stock/expiry/",
+   "code": "https://github.com/inventree/InvenTree",
+   "licence": "MIT",
+   "note": "Batch codes and expiry dates on stock."
+  }
+ ],
+ "links": [
+  "stock-rotation",
+  "serial-number",
+  "audit-log"
+ ],
+ "colour": "#f5a25d"
+}

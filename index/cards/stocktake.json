@@ -1,0 +1,40 @@
+{
+ "id": "stocktake",
+ "topic": "stock",
+ "name": "Stocktake",
+ "aka": [
+  "Stock count",
+  "Physical inventory"
+ ],
+ "when": "later",
+ "say": "Count what is really on the shelves",
+ "what": "Counting the goods by hand or scanner and comparing with what the records say. The gap shows loss, damage or typing mistakes. Sales made while you count will muddle it.",
+ "tell": "Make a count screen: pick a shelf or group, enter or scan what is there, then show the differences before anything changes. Save who counted and when, and record the correction as its own entry. Allow counting a small part at a time (cycle counting).",
+ "words": "count inventory audit stock check shrinkage missing items reconcile cycle count",
+ "image": "pictures/stocktake.svg",
+ "url": "https://en.wikipedia.org/wiki/Stock-taking",
+ "ready": [
+  {
+   "name": "ERPNext",
+   "by": "Frappe",
+   "url": "https://docs.frappe.io/erpnext/stock-reconciliation",
+   "code": "https://github.com/frappe/erpnext",
+   "licence": "GPL-3.0",
+   "note": "Matches book stock to the count. GPL."
+  },
+  {
+   "name": "OpenBoxes",
+   "by": "OpenBoxes community",
+   "url": "https://openboxes.com/features/",
+   "code": "https://github.com/openboxes/openboxes",
+   "licence": "EPL-1.0",
+   "note": "Warehouse app with cycle counting."
+  }
+ ],
+ "links": [
+  "bin-location",
+  "abc-analysis",
+  "audit-log"
+ ],
+ "colour": "#f5a25d"
+}

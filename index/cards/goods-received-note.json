@@ -1,0 +1,41 @@
+{
+ "id": "goods-received-note",
+ "topic": "stock",
+ "name": "Goods received note",
+ "aka": [
+  "GRN",
+  "Purchase receipt",
+  "Goods receipt"
+ ],
+ "when": "later",
+ "say": "Check the delivery matches what we ordered",
+ "what": "A record of what actually arrived, counted at the door, including anything short or broken. It stops you paying for goods you never got. It is only useful if someone counts before signing it off.",
+ "tell": "When a delivery arrives, show the purchase order lines and ask for quantity received and quantity damaged. Add only good items to stock, keep the rest as still due, and flag differences before the bill is paid.",
+ "words": "grn receiving delivery check goods in short damaged arrived",
+ "image": "pictures/goods-received-note.svg",
+ "url": "https://docs.frappe.io/erpnext/purchase-receipt",
+ "ready": [
+  {
+   "name": "OpenBoxes",
+   "by": "OpenBoxes community",
+   "url": "https://openboxes.com/features/",
+   "code": "https://github.com/openboxes/openboxes",
+   "licence": "EPL-1.0",
+   "note": "Receive shipments against orders."
+  },
+  {
+   "name": "ERPNext",
+   "by": "Frappe",
+   "url": "https://docs.frappe.io/erpnext/purchase-receipt",
+   "code": "https://github.com/frappe/erpnext",
+   "licence": "GPL-3.0",
+   "note": "Records accepted and rejected amounts."
+  }
+ ],
+ "links": [
+  "purchase-order",
+  "stocktake",
+  "accounts-payable"
+ ],
+ "colour": "#f5a25d"
+}

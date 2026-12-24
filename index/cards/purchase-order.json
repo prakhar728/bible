@@ -1,0 +1,39 @@
+{
+ "id": "purchase-order",
+ "topic": "stock",
+ "name": "Purchase order",
+ "aka": [
+  "PO"
+ ],
+ "when": "later",
+ "say": "Send my supplier a proper order",
+ "what": "A numbered document from buyer to seller: what, how many, at what price, to where. It gives both sides something to check the delivery and the bill against. A contract forms once the seller accepts, unless one already exists.",
+ "tell": "Create purchase orders with a unique number, supplier, lines with quantity and agreed price, delivery address and date wanted. Track sent, confirmed, part received, received. Keep sent orders unchanged; make a revision instead.",
+ "words": "po buy from supplier order form procurement wholesale vendor",
+ "image": "pictures/purchase-order.svg",
+ "url": "https://en.wikipedia.org/wiki/Purchase_order",
+ "ready": [
+  {
+   "name": "InvenTree",
+   "by": "InvenTree team",
+   "url": "https://docs.inventree.org/en/stable/purchasing/purchase_order/",
+   "code": "https://github.com/inventree/InvenTree",
+   "licence": "MIT",
+   "note": "Orders to suppliers, received into stock."
+  },
+  {
+   "name": "ERPNext",
+   "by": "Frappe",
+   "url": "https://docs.frappe.io/erpnext/purchase-order",
+   "code": "https://github.com/frappe/erpnext",
+   "licence": "GPL-3.0",
+   "note": "Links quotes, receipts and bills. GPL."
+  }
+ ],
+ "links": [
+  "goods-received-note",
+  "reorder-point",
+  "accounts-payable"
+ ],
+ "colour": "#f5a25d"
+}

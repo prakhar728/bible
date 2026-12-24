@@ -1,0 +1,36 @@
+{
+ "id": "multi-location-stock",
+ "topic": "stock",
+ "name": "Multi-location stock",
+ "when": "later",
+ "say": "How many are in the shop and in the van?",
+ "what": "Stock counted separately for each place, with moves between them recorded. You can promise the right thing from the right place. Every move someone forgets to record makes two places wrong.",
+ "tell": "Store quantity per item per location, never one global number. A transfer takes from one and adds to the other, with an in-transit state if it takes time. Show the total and the split, and choose a location for each order.",
+ "words": "warehouses branches sites transfer between stores van per place",
+ "image": "pictures/multi-location-stock.svg",
+ "url": "https://docs.frappe.io/erpnext/warehouse",
+ "ready": [
+  {
+   "name": "OpenBoxes",
+   "by": "OpenBoxes community",
+   "url": "https://openboxes.com/features/",
+   "code": "https://github.com/openboxes/openboxes",
+   "licence": "EPL-1.0",
+   "note": "Stock across sites, with transfers."
+  },
+  {
+   "name": "InvenTree",
+   "by": "InvenTree team",
+   "url": "https://docs.inventree.org/en/stable/stock/",
+   "code": "https://github.com/inventree/InvenTree",
+   "licence": "MIT",
+   "note": "Nested locations, and moves are logged."
+  }
+ ],
+ "links": [
+  "bin-location",
+  "inventory-reservation",
+  "stocktake"
+ ],
+ "colour": "#f5a25d"
+}

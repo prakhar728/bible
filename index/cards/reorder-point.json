@@ -1,0 +1,44 @@
+{
+ "id": "reorder-point",
+ "topic": "stock",
+ "name": "Reorder point",
+ "aka": [
+  "Reorder level"
+ ],
+ "when": "later",
+ "say": "Tell me when it is time to buy more",
+ "what": "The stock level that triggers a new order: what you expect to sell while waiting for delivery, plus a spare amount. Set it once and forget it, and it goes stale as sales change.",
+ "tell": "Give each item a reorder point = average daily use × days the supplier takes, plus safety stock. When free stock plus stock already on order drops to it, flag the item once. Let people edit the numbers per item.",
+ "words": "reorder level restock replenish minimum running out buy again par",
+ "image": "pictures/reorder-point.svg",
+ "try": {
+  "off": "pictures/reorder-point-off.svg",
+  "on": "pictures/reorder-point-on.svg",
+  "see": "Each sale takes one away. On, more is ordered before the shelf is empty."
+ },
+ "url": "https://en.wikipedia.org/wiki/Reorder_point",
+ "ready": [
+  {
+   "name": "ERPNext",
+   "by": "Frappe",
+   "url": "https://docs.frappe.io/erpnext/item",
+   "code": "https://github.com/frappe/erpnext",
+   "licence": "GPL-3.0",
+   "note": "Can raise a buying request by itself. GPL."
+  },
+  {
+   "name": "InvenTree",
+   "by": "InvenTree team",
+   "url": "https://docs.inventree.org/en/stable/part/notification/",
+   "code": "https://github.com/inventree/InvenTree",
+   "licence": "MIT",
+   "note": "Emails when stock falls below a minimum."
+  }
+ ],
+ "links": [
+  "safety-stock",
+  "purchase-order",
+  "low-stock-badge"
+ ],
+ "colour": "#f5a25d"
+}
