@@ -10,10 +10,12 @@ def go(o):
     if o.get('image'): o['svg'] = drawing(o.pop('image'))
     for k in ('off', 'on'):
         if str(o.get('try', {}).get(k, '')).startswith('pictures/'): o['try'][k] = drawing(o['try'][k])
-    for k in o.get('kinds', []): go(k)
+    for k in o.get('kinds', []):
+        if isinstance(k, dict): go(k)
 world = json.loads(read('world.json'))
 for w in world if isinstance(world, list) else [world]:
-    for t in w['topics']: go(t)
+    if w.get('pool') is True: w['pool'] = json.loads(read('pool.json'))
+    for t in w['topics'] + w.get('pool', []): go(t)
 page = read('index.html'); tag = '<script id="data" type="application/json">'; a = page.find(tag)
 if a < 0: sys.exit('index.html has no place for the data. Copy canvas.html again.')
 open(out, 'w', encoding='utf-8').write(page[:a + len(tag)] + json.dumps(world, ensure_ascii=False).replace('</', '<\\/') + page[page.index('</script>', a):])

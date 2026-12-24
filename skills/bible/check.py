@@ -51,6 +51,17 @@ def card_problems(o, folder='.', any_colour=False):
         if len(t.get('see', '')) > 90: w.append('try: see is over 90 characters')
     if not isinstance(o.get('aka', []), list) or len(o.get('aka', [])) > 3: e.append('aka must be a list of up to 3 names')
     if len(o.get('seen', '')) > 70: w.append('seen is over 70 characters')
+    if len(o.get('pick', '')) > 70: w.append('pick is over 70 characters')
+    n = o.get('next', [])
+    if not isinstance(n, list) or len(n) > 4: e.append('next must be a list of up to 4 questions')
+    else:
+        for q in n:
+            of = q.get('of') if isinstance(q, dict) else None
+            if not of or not isinstance(of, list) or not all(isinstance(x, str) for x in of): e.append('each next needs ask, and of: a list of ids'); continue
+            if not q.get('ask'): e.append('next is missing ask')
+            if len(q.get('ask', '')) > 40: w.append('next: ask is over 40 characters')
+            if len(of) > 12: e.append('next: at most 12 options in one question')
+            if len(set(of)) < len(of) or i in of: e.append('next: an option is repeated, or is the card itself')
     r = o.get('ready', [])
     if len(r) > 3: e.append('at most 3 ready items')
     for q in r:
@@ -74,12 +85,28 @@ def canvas(path):
             ids.add(i)
             if not top:
                 cards.append(o); a, b = card_problems(o, os.path.dirname(path) or '.', True); e.extend(a); warn.extend(b)
-            for k in o.get('kinds', []): go(k, False)
+            for k in o.get('kinds', []):
+                if isinstance(k, dict): go(k, False)
         for t in w['topics']: go(t, True)
-        for o in cards:
+        own = len(cards)
+        if w.get('pool') is True:
+            try: w['pool'] = json.load(open(os.path.join(os.path.dirname(path) or '.', 'pool.json')))
+            except Exception as x: e.append(f'pool.json: {x}'); w['pool'] = []
+        for o in w.get('pool', []): go(o, False)
+        reach, todo = set(), cards[:own]
+        for o in todo:  # grows while it runs: follow every question from the cards people see first
+            if o['id'] in reach: continue
+            reach.add(o['id'])
+            for q in o.get('next', []) + [{'ask': 'Which kind?', 'of': [k for k in o.get('kinds', []) if isinstance(k, str)]}]:
+                found = [c for c in cards if c['id'] in q['of']]; todo += found
+                if q['of'] and not found: warn.append(f"{o['id']}: none of the options for “{q['ask']}” are here, so it won't be asked")
+        lost = [o['id'] for o in cards[own:] if o['id'] not in reach]
+        if lost: warn.append('in the pool, but no question leads there: ' + ', '.join(lost))
+        if len(w.get('pool', [])) > 150: e.append(f"{len(w['pool'])} cards in the pool is too many")
+        for o in cards[:own]:
             e += [f"{o['id']}: links to missing {l}" for l in o.get('links', []) if l not in ids]
         e += [f'guide: missing {g}' for g in w.get('guide', []) if g not in ids]
-        if len(cards) > 30: e.append(f'{len(cards)} entries is too many')
+        if own > 30: e.append(f'{own} entries is too many')
     if warn: print('Could be better:\n  ' + '\n  '.join(warn))
     print('\n'.join(e) or 'Cards: fine')
     return bool(e)

@@ -35,6 +35,18 @@ A card helps someone who knows what they want but not what it's called. One card
 
 Look at other dictionaries and docs to learn, but write every word and draw every picture yourself. Never copy text, pictures or animations. Don't collect content from sites whose terms forbid it, such as hypercho.com.
 
+## Next questions (`next`) and `pick`
+Some cards open up another choice. Pick Solana, and the next question is which language. Pick Anchor, and it's how to test it. Following the questions turns a pile of cards into a plan.
+
+```json
+"next": [{ "ask": "Which language?", "of": ["anchor", "pinocchio", "solana-native-rust"] }],
+"pick": "Pick this if it's your first Solana program."
+```
+- `ask`: a short, plain question, 40 characters at most. Ask in the order someone would really decide.
+- `of`: 2 to 12 ids, the usual choice first. Every option must truly work with this card: check it in the docs. Only one real option? Use `links` instead.
+- At most 4 questions, and none is better than a forced one. A card needs `next` only if choosing it really leaves something to decide.
+- `pick` goes on cards that are options: when to choose this one over the others, 70 characters at most. Be honest, and say so when one is the safe default.
+
 ## Already built (`ready`)
 Up to 3 polished, working, open-source versions, best first. Many cards need none: don't force it.
 - `url` shows it working if such a page exists, otherwise its docs. `code` is the repository.

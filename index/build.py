@@ -2,12 +2,14 @@
 """Checks every card and rebuilds find.txt and the card counts.
   python3 index/build.py                 check and rebuild the index
   python3 index/build.py --folder DIR    only check DIR/cards and DIR/pictures (new cards, before adding them)
+  add --planned FILE                     links and next may also name ids listed in FILE (first word of each line)
   add --online                           also open every link and re-read every licence from GitHub (needs gh)"""
 import concurrent.futures as cf, glob, json, os, re, subprocess, sys
 here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(here, '../skills/bible'))
 from check import card_problems
-if any(x.startswith('-') and x not in ('--folder', '--online') for x in sys.argv[1:]): sys.exit(__doc__)
+if any(x.startswith('-') and x not in ('--folder', '--online', '--planned') for x in sys.argv[1:]): sys.exit(__doc__)
 new = sys.argv[sys.argv.index('--folder') + 1] if '--folder' in sys.argv else None
+plan = {l.split()[0] for l in open(sys.argv[sys.argv.index('--planned') + 1]) if l.strip()} if '--planned' in sys.argv else set()
 root = new or here; E, W, cards = [], [], {}
 topics = json.load(open(f'{here}/topics.json')); T = {t['id']: t for t in topics}
 have = {os.path.basename(p)[:-5]: p for p in glob.glob(f'{here}/cards/*.json')}
@@ -32,7 +34,10 @@ for i, o in cards.items():
     for k in ('links', 'kinds'):
         for l in o.get(k, []):
             if not isinstance(l, str): E.append(f'{i}: {k} must be a list of ids')
-            elif l not in cards and l not in have: E.append(f'{i}: {k} names missing card {l}')
+            elif l not in cards and l not in have and l not in plan: E.append(f'{i}: {k} names missing card {l}')
+    for q in o.get('next', []):
+        for l in q.get('of', []):
+            if l not in cards and l not in have and l not in plan: E.append(f'{i}: next names missing card {l}')
 used = {o['image'] for o in cards.values() if 'image' in o} | {o['try'][k] for o in cards.values() if 'try' in o for k in ('off', 'on') if k in o['try']}
 E += [f'pictures/{os.path.basename(p)} is not used' for p in glob.glob(f'{root}/pictures/*') if 'pictures/' + os.path.basename(p) not in used]
 if '--online' in sys.argv:

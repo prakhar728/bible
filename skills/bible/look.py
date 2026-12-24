@@ -7,6 +7,9 @@ chrome = next((c for c in ('/Applications/Google Chrome.app/Contents/MacOS/Googl
 if not chrome: sys.exit('Chrome was not found, so nothing was drawn.')
 world = json.load(open(f'{folder}/world.json', encoding='utf-8'))
 
+for w in world if isinstance(world, list) else [world]:
+    if w.get('pool') is True: w['pool'] = json.load(open(f'{folder}/pool.json', encoding='utf-8'))
+
 def shoot(name, page, w, h, *more):
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:
         open(f'{d}/p.html', 'w', encoding='utf-8').write(page)

@@ -1,8 +1,10 @@
 #!/bin/sh
 # Reads the shared index. Needs curl and tar.
 #   get.sh find "spread out requests" "live updates"   cards that match, best first
-#   get.sh names [part]                                every card in the index, just ids, topic by topic, in parts
-#   get.sh topics                                      the list of topics
+#   get.sh areas                                       every topic, one line each, with what it's about
+#   get.sh names <topic-id> <topic-id> ...             the cards in those topics, just ids and names
+#   get.sh tree <id> [levels]                          the choices a card opens: Solana, then languages, then test tools
+#   get.sh pool <folder> <id>:<levels> ...             puts a card and all the options under it in <folder>/pool.json
 #   get.sh topic <topic-id>                            every card in one topic, one line each
 #   get.sh cards <folder> <id> <id> ...                prints those cards, saves their pictures in <folder>/pictures
 # Searching happens on this computer: what you search for is never sent anywhere.
@@ -24,14 +26,13 @@ load() {
 file() { cat "$BIBLE_INDEX/$1" 2>/dev/null; }
 lost() { echo "Could not reach the shared index." >&2; exit 1; }
 cmd=$1; [ $# -gt 0 ] && shift
-case $cmd in names|topics|topic|find|cards) load || lost;; esac
+case $cmd in names|areas|tree|pool|topic|find|cards) load || lost;; esac
 case $cmd in
-names) all=$(file find.txt) || lost
+areas) t=$(file topics.json) || lost; printf '%s\n' "$t" | sed -n 's/^{"id": "\([^"]*\)", "name": "\([^"]*\)", "about": "\([^"]*\)",.* "cards": \([1-9][0-9]*\).*/\1 | \2 | \4 cards | \3/p';;
+names) [ $# -gt 0 ] || { echo "Say which topics. Run areas to see them." >&2; exit 2; }; all=$(file find.txt) || lost
   # The name is added only where the id doesn't already say it.
-  printf '%s\n' "$all" | awk -F' [|] ' '{n=tolower($3);gsub(/[^a-z0-9]+/,"-",n);gsub(/^-|-$/,"",n);x=$1;if(n!=$1)x=x" ("$3")";if($2!=t){printf "%s%s: %s",(NR>1?"\n":""),$2,x;t=$2}else printf ", %s",x}END{print ""}' |
-  # Claude sees only the first 30,000 characters of an answer, so a long list comes in parts.
-  awk -v want="${1:-1}" 'BEGIN{p=1}{if(n&&n+length($0)>24000){p++;n=0}n+=length($0)+1;if(p==want)print}END{if(want<p)print "Part " want " of " p ". Not finished: now run names " want+1;else if(p>1)print "Part " want " of " p ". That is all."}';;
-topics) file topics.json || lost;;
+  for t in "$@"; do ok "$t" || exit 2; printf '%s\n' "$all" | awk -F' [|] ' -v t="$t" '$2==t{n=tolower($3);gsub(/[^a-z0-9]+/,"-",n);gsub(/^-|-$/,"",n);printf "%s%s",(c++?", ":t": "),(n==$1?$1:$1" ("$3")")}END{print c?"":"No such topic: "t}'; done;;
+tree|pool) command -v python3 >/dev/null 2>&1 || { echo "This needs Python 3." >&2; exit 1; }; python3 "$(dirname "$0")/branch.py" "$BIBLE_INDEX" "$cmd" "$@";;
 topic) ok "$1" || exit 2; all=$(file find.txt) || lost; printf '%s\n' "$all" | awk -F' [|] ' -v t="$1" '$2==t';;
 find) all=$(file find.txt) || lost
   for q in "$@"; do echo "# $q"; printf '%s\n' "$all" | awk -F' [|] ' -v q="$q" '
@@ -45,4 +46,4 @@ cards) dir=$1; shift; mkdir -p "$dir/pictures" || exit 1; bad=0
   for id in "$@"; do ok "$id" || { bad=1; continue; }
     c=$(file "cards/$id.json") && [ -n "$c" ] || { echo "No card: $id" >&2; bad=1; continue; }
     printf '%s\n' "$c"; for p in $(printf '%s' "$c" | grep -o '"pictures/[A-Za-z0-9_-]*\.[a-z]*"' | tr -d '"'); do cp "$BIBLE_INDEX/$p" "$dir/$p" || bad=1; done; done; exit $bad;;
-*) sed -n '2,9p' "$0" | sed 's/^# *//'; exit 2;; esac
+*) sed -n '2,11p' "$0" | sed 's/^# *//'; exit 2;; esac
