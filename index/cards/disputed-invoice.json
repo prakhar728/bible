@@ -1,0 +1,26 @@
+{
+ "id": "disputed-invoice",
+ "topic": "money",
+ "name": "Disputed invoice",
+ "aka": [
+  "Invoice dispute"
+ ],
+ "when": "now",
+ "say": "Stop chasing, they say the bill is wrong",
+ "what": "A bill the customer questions. Put it on hold so automatic reminders stop while a person sorts it out. Forget the hold and it can sit unpaid for good. Debt collectors may have legal duties here.",
+ "tell": "Add a “Disputed” state to invoices with the reason, date and owner. While set, send no reminders and add no late charges to the disputed amount. Show these on a list with a follow-up date. Resolve by resuming, correcting with a credit note, or cancelling. Check the local rules on disputed debts.",
+ "words": "put on hold pause reminders query complaint wrong bill customer refuses to pay contest stop chasing",
+ "image": "pictures/disputed-invoice.svg",
+ "try": {
+  "off": "pictures/disputed-invoice-off.svg",
+  "on": "pictures/disputed-invoice-on.svg",
+  "see": "On the right, a disputed bill. With the hold, the reminders stop arriving."
+ },
+ "url": "https://docs.upflow.io/en-us/core-entities/invoices/invoice-disputes",
+ "links": [
+  "reminder",
+  "accounts-receivable",
+  "status-labels"
+ ],
+ "colour": "#78cc8f"
+}
