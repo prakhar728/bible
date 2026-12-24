@@ -1,0 +1,39 @@
+{
+ "id": "netbird",
+ "topic": "private-networks",
+ "name": "NetBird",
+ "when": "either",
+ "say": "A device network with rules I set on a screen",
+ "what": "An open-source private network over WireGuard with a web dashboard for who may reach what. You can use the company’s cloud or host all of it. Devices connect directly when they can and through a relay when they can’t.",
+ "tell": "Group devices and allow only the pairs that need to talk; turn on sign-in with your identity provider. Self-hosting means running management, signal and relay yourself. Its ML-KEM post-quantum option is experimental and off by default: test it before relying on it.",
+ "words": "self hosted dashboard access control overlay device network",
+ "image": "pictures/netbird.svg",
+ "pick": "Pick this if you want the whole stack open and self-hostable.",
+ "ready": [
+  {
+   "name": "NetBird",
+   "by": "NetBird",
+   "url": "https://github.com/netbirdio/netbird",
+   "code": "https://github.com/netbirdio/netbird",
+   "licence": "BSD-3-Clause",
+   "note": "Server folders are AGPL."
+  }
+ ],
+ "links": [
+  "mesh-vpn",
+  "zero-trust",
+  "post-quantum"
+ ],
+ "url": "https://docs.netbird.io/about-netbird/how-netbird-works",
+ "next": [
+  {
+   "ask": "Need to reach beyond your devices?",
+   "of": [
+    "exit-node",
+    "subnet-router"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

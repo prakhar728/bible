@@ -1,0 +1,29 @@
+{
+ "id": "openvpn",
+ "topic": "private-networks",
+ "name": "OpenVPN",
+ "when": "either",
+ "say": "A VPN that can get through strict firewalls",
+ "what": "A long-established VPN that secures the link with TLS and runs over UDP or TCP, so it gets through many networks. It has more settings than WireGuard, and more to get wrong. It can still be recognised and blocked.",
+ "tell": "Use a current OpenVPN, a certificate per device from your own authority, have clients check the server’s. Prefer UDP; use TCP on port 443 only where needed. With OpenSSL 3.5 or newer on both ends, hybrid post-quantum X25519MLKEM768 is normally offered by default: check the log. Set tls-groups only to require or limit groups, and keep any your certificates need. Laws on these tools differ by country: check before relying on one.",
+ "words": "ovpn ssl tcp 443 legacy corporate office tunnel",
+ "image": "pictures/openvpn.svg",
+ "pick": "Pick this if a network blocks UDP, or old gear only speaks this.",
+ "ready": [
+  {
+   "name": "OpenVPN",
+   "by": "OpenVPN Inc and contributors",
+   "url": "https://openvpn.net/community/",
+   "code": "https://github.com/OpenVPN/openvpn",
+   "licence": "GPL-2.0",
+   "note": "The community server and client. GPL."
+  }
+ ],
+ "links": [
+  "wireguard",
+  "certificate-authority",
+  "post-quantum"
+ ],
+ "url": "https://openvpn.net/community-docs/how-to/",
+ "colour": "#ee8db6"
+}

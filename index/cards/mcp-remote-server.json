@@ -1,0 +1,44 @@
+{
+ "id": "mcp-remote-server",
+ "topic": "mcp-build",
+ "name": "Remote MCP server",
+ "when": "later",
+ "say": "One link everyone can connect to",
+ "what": "A server hosted on the web that people add by its address, with nothing to install. You now run a public service: sign-in, rate limits, uptime and other people’s data are your job.",
+ "tell": "Serve one HTTPS endpoint over Streamable HTTP, check the Origin header, require sign-in for anything private, check permissions on every request and limit call rates. Keep no per-connection state, so any copy of the server can answer.",
+ "words": "hosted cloud online web url connector no install shared server",
+ "image": "pictures/mcp-remote-server.svg",
+ "url": "https://modelcontextprotocol.io/docs/2026-07-28/develop/connect-remote-servers",
+ "links": [
+  "mcp-streamable-http",
+  "mcp-authorisation",
+  "mcp-gateway"
+ ],
+ "pick": "When many people need it, or it holds shared data.",
+ "next": [
+  {
+   "ask": "How do people sign in?",
+   "of": [
+    "mcp-authorisation",
+    "scoped-api-key"
+   ]
+  },
+  {
+   "ask": "How do people add it?",
+   "of": [
+    "mcp-config",
+    "mcp-registry"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "mcp-token-passthrough",
+    "mcp-security",
+    "indirect-prompt-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "dns-leak",
+ "topic": "private-networks",
+ "name": "DNS leak",
+ "when": "now",
+ "say": "My VPN is on but lookups slip past it",
+ "what": "Your device asks an outside name server which sites you want, going around the VPN. Your provider or the local network can then see the names, even though the pages themselves go through the tunnel.",
+ "tell": "Send DNS through the tunnel to the VPN’s resolver, cover IPv6, and check custom or browser DNS settings don’t go elsewhere without you meaning it. Test with a leak checker on each system, including right after reconnecting.",
+ "words": "lookups outside tunnel isp sees sites leak test",
+ "image": "pictures/dns-leak.svg",
+ "links": [
+  "dns",
+  "encrypted-dns",
+  "kill-switch-vpn"
+ ],
+ "url": "https://mullvad.net/en/help/dns-leaks",
+ "colour": "#ee8db6"
+}

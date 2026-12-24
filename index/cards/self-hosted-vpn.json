@@ -1,0 +1,78 @@
+{
+ "id": "self-hosted-vpn",
+ "topic": "private-networks",
+ "name": "Your own VPN",
+ "when": "either",
+ "say": "Run the VPN server myself",
+ "what": "A VPN server on a machine you control, at home or rented. No VPN company sees your traffic, but the host or home provider carrying it onward can, you must patch it, and an address only you use is easy to link to you.",
+ "tell": "Run an established VPN on a small server, one key per device, admin page never open to the internet. Turn on automatic security updates and remove lost devices. Check the host’s terms. It protects the path to your server, not your anonymity. Keep the VPN easy to replace and check current post-quantum guidance. Laws on these tools differ by country: check before relying on one.",
+ "words": "self host vps personal tunnel diy own",
+ "image": "pictures/self-hosted-vpn.svg",
+ "pick": "Pick this to control the server yourself, not to hide in a crowd.",
+ "ready": [
+  {
+   "name": "Algo",
+   "by": "Trail of Bits",
+   "url": "https://github.com/trailofbits/algo",
+   "code": "https://github.com/trailofbits/algo",
+   "licence": "AGPL-3.0",
+   "note": "Scripts for your own VPN server. AGPL."
+  },
+  {
+   "name": "wg-easy",
+   "by": "wg-easy team",
+   "url": "https://wg-easy.github.io/wg-easy/latest/",
+   "code": "https://github.com/wg-easy/wg-easy",
+   "licence": "AGPL-3.0",
+   "note": "WireGuard with a web page. AGPL."
+  },
+  {
+   "name": "PiVPN",
+   "by": "PiVPN community",
+   "url": "https://github.com/pivpn/pivpn",
+   "code": "https://github.com/pivpn/pivpn",
+   "licence": "MIT",
+   "note": "Raspberry Pi. Best-effort upkeep."
+  }
+ ],
+ "links": [
+  "vpn",
+  "vpn-limits",
+  "post-quantum"
+ ],
+ "url": "https://github.com/trailofbits/algo",
+ "next": [
+  {
+   "ask": "Which VPN software?",
+   "of": [
+    "wireguard",
+    "openvpn"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "virtual-private-server",
+    "home-server"
+   ]
+  },
+  {
+   "ask": "What could still leak?",
+   "of": [
+    "dns-leak",
+    "webrtc-leak",
+    "browser-fingerprinting"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What else should it handle?",
+   "of": [
+    "kill-switch-vpn",
+    "split-tunnel"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

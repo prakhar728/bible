@@ -1,0 +1,37 @@
+{
+ "id": "vpn-limits",
+ "topic": "private-networks",
+ "name": "What a VPN hides",
+ "when": "now",
+ "say": "Does a VPN really make me invisible?",
+ "what": "No. A VPN hides your traffic from the local network and your internet provider, and shows sites the VPN’s address. The VPN’s operator takes over that view, and cookies, logins and fingerprinting still identify you.",
+ "tell": "Say plainly what the VPN covers: the path to the VPN server. List who still sees what: the operator sees destinations, sites see your account, cookies and browser. Never promise anonymity. Keep HTTPS on, and treat a no-logs claim as a claim unless checked. Laws on these tools differ by country: check before relying on one.",
+ "words": "myth anonymous incognito private tracking provider sees trust",
+ "image": "pictures/vpn-limits.svg",
+ "links": [
+  "vpn",
+  "no-logs",
+  "public-wifi-risk"
+ ],
+ "url": "https://ssd.eff.org/module/choosing-vpn-thats-right-you",
+ "next": [
+  {
+   "ask": "What could still leak?",
+   "of": [
+    "dns-leak",
+    "webrtc-leak",
+    "browser-fingerprinting"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Need more than a VPN?",
+   "of": [
+    "tor",
+    "multi-party-relay"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

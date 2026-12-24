@@ -1,0 +1,49 @@
+{
+ "id": "mcp-tool",
+ "topic": "mcp-build",
+ "name": "MCP tool",
+ "when": "now",
+ "say": "Let the AI actually do things in my app",
+ "what": "One action your server offers, with a name, a description and typed inputs. The model decides when to call it, so a person should be able to say no to anything that matters.",
+ "tell": "Give each tool a clear name, a description and an inputSchema, and check the arguments again in your code. Report failures in the result with isError so the model can retry. Ask before anything that writes, sends, pays or deletes.",
+ "words": "action command call capability verb endpoint for ai",
+ "image": "pictures/mcp-tool.svg",
+ "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+ "links": [
+  "tool-calling",
+  "mcp-resource",
+  "mcp-prompt"
+ ],
+ "pick": "When the model should do something or look something up.",
+ "next": [
+  {
+   "ask": "What should you get right?",
+   "of": [
+    "tool-description-writing",
+    "tool-error-for-ai",
+    "tool-result-size",
+    "tool-annotation"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "command-injection",
+    "tool-poisoning",
+    "indirect-prompt-injection",
+    "excessive-agency"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "tool-permission",
+    "human-approval"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

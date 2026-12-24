@@ -1,0 +1,19 @@
+{
+ "id": "masque",
+ "topic": "private-networks",
+ "name": "MASQUE",
+ "when": "later",
+ "say": "A proxy that looks like normal web traffic",
+ "what": "A set of internet standards for carrying other traffic, including UDP and whole IP packets, inside HTTP, usually over HTTP/3. It lets a proxy share the web’s port. The proxy still sees where you go unless you add a second hop.",
+ "tell": "Use a maintained library rather than writing it: RFC 9298 proxies UDP and RFC 9484 proxies IP. Require sign-in so it isn’t an open proxy, limit destinations, offer a fallback where UDP is blocked, and prefer hybrid post-quantum TLS if both ends have it. Laws on these tools differ by country: check before relying on one.",
+ "words": "connect-udp connect-ip http3 quic proxy tunnel over https",
+ "image": "pictures/masque.svg",
+ "pick": "Pick this if you are building the proxy and want web standards.",
+ "links": [
+  "http3",
+  "multi-party-relay",
+  "post-quantum"
+ ],
+ "url": "https://datatracker.ietf.org/wg/masque/about/",
+ "colour": "#ee8db6"
+}

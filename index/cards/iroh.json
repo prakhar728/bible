@@ -1,0 +1,29 @@
+{
+ "id": "iroh",
+ "topic": "private-networks",
+ "name": "iroh",
+ "when": "either",
+ "say": "Connect two devices by key, not by address",
+ "what": "A Rust library where each device has a key as its name. It opens an encrypted QUIC connection, directly if it can and through a relay if not. Its free public relays are rate-limited and meant for development.",
+ "tell": "Use iroh 1.7 or newer, which prefers hybrid post-quantum key exchange; identity keys are still classical, so keep them replaceable. Run or rent your own relays for production, protect each device’s secret key, and check the other end’s key before trusting it.",
+ "words": "dial public key p2p quic direct connection number0",
+ "image": "pictures/iroh.svg",
+ "pick": "Pick this to link your app’s devices directly with little code.",
+ "ready": [
+  {
+   "name": "iroh",
+   "by": "n0 (number 0)",
+   "url": "https://docs.iroh.computer/what-is-iroh",
+   "code": "https://github.com/n0-computer/iroh",
+   "licence": "Apache-2.0",
+   "note": "Rust. Direct links with relay fallback."
+  }
+ ],
+ "links": [
+  "hole-punching",
+  "peer-to-peer",
+  "post-quantum"
+ ],
+ "url": "https://docs.iroh.computer/what-is-iroh",
+ "colour": "#ee8db6"
+}

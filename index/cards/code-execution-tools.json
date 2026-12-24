@@ -1,0 +1,38 @@
+{
+ "id": "code-execution-tools",
+ "topic": "mcp-build",
+ "name": "Tools as code",
+ "when": "later",
+ "say": "Let it write a script to use the tools",
+ "what": "The model writes code that calls your tools, so big in-between results stay in the sandbox and only the answer comes back. It needs a safe place to run code, which is real work.",
+ "tell": "Present tools as functions in a sandbox with no network or files beyond what the task needs, plus time and memory limits. Let code filter and join data and print only results. Keep approval for destructive calls, even when they come from a script.",
+ "words": "code mode programmatic script orchestrate sandbox intermediate results",
+ "image": "pictures/code-execution-tools.svg",
+ "try": {
+  "off": "pictures/code-execution-tools-off.svg",
+  "on": "pictures/code-execution-tools-on.svg",
+  "see": "Moving data between two tools. On, it never passes through the model."
+ },
+ "url": "https://www.anthropic.com/research/code-execution-with-mcp",
+ "links": [
+  "tool-search",
+  "code-execution-sandbox",
+  "tool-result-size"
+ ],
+ "aka": [
+  "Code mode",
+  "Programmatic tool calling"
+ ],
+ "pick": "Big data passes between tools, and you can sandbox code.",
+ "next": [
+  {
+   "ask": "Where does the code run?",
+   "of": [
+    "code-execution-sandbox",
+    "agent-sandbox",
+    "wasm-sandbox"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

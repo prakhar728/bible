@@ -1,0 +1,45 @@
+{
+ "id": "mcp-sdk-typescript",
+ "topic": "mcp-build",
+ "name": "MCP TypeScript SDK",
+ "when": "either",
+ "say": "Build the connector in JavaScript",
+ "what": "The official kit for MCP servers and clients on Node or Bun. Version 2 is the current line and is split into separate server and client packages; lots of older examples use version 1.",
+ "tell": "Install @modelcontextprotocol/server, create an McpServer, add tools with registerTool and a schema such as Zod, then serve over stdio or HTTP. Don’t copy code that imports @modelcontextprotocol/sdk into a new project: that is version 1.",
+ "words": "node nodejs library official kit js ts",
+ "image": "pictures/mcp-sdk-typescript.svg",
+ "url": "https://ts.sdk.modelcontextprotocol.io/v2/",
+ "links": [
+  "mcp-sdk-python",
+  "fastmcp",
+  "mcp-apps"
+ ],
+ "pick": "If your app or team already writes JavaScript.",
+ "ready": [
+  {
+   "name": "MCP TypeScript SDK",
+   "by": "Model Context Protocol",
+   "url": "https://ts.sdk.modelcontextprotocol.io/v2/",
+   "code": "https://github.com/modelcontextprotocol/typescript-sdk",
+   "licence": "Apache-2.0",
+   "note": "Official. Older contributions stay MIT."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Runs on their computer or yours?",
+   "of": [
+    "mcp-stdio",
+    "mcp-remote-server"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "mcp-inspector",
+    "mcp-testing"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

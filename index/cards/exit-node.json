@@ -1,0 +1,24 @@
+{
+ "id": "exit-node",
+ "topic": "private-networks",
+ "name": "Exit node",
+ "when": "either",
+ "say": "Browse as if I were at home",
+ "what": "One of your devices sends your web traffic out for you, so sites see its address and the café only sees a tunnel. Whoever runs that device’s network can now see where you go, and if it is off, you can’t get out.",
+ "tell": "Offer a device that stays on as an exit node, approve it, and choose it on the client. Check DNS and IPv6 go through it too. Allow only people you trust, since their traffic leaves under your address. Laws on these tools differ by country: check before relying on one.",
+ "words": "route all traffic through home full tunnel travel exit server public ip",
+ "image": "pictures/exit-node.svg",
+ "try": {
+  "off": "pictures/exit-node-off.svg",
+  "on": "pictures/exit-node-on.svg",
+  "see": "Watch the address the website sees. On, it is your home’s."
+ },
+ "pick": "Pick this to send your ordinary web traffic through your device.",
+ "links": [
+  "split-tunnel",
+  "subnet-router",
+  "dns-leak"
+ ],
+ "url": "https://tailscale.com/docs/features/exit-nodes",
+ "colour": "#ee8db6"
+}

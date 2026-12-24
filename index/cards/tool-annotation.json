@@ -1,0 +1,24 @@
+{
+ "id": "tool-annotation",
+ "topic": "mcp-build",
+ "name": "Tool annotations",
+ "when": "later",
+ "say": "Mark which tools can break things",
+ "what": "Little labels on a tool: only reads, may destroy, safe to repeat, reaches the outside world. Apps use them to decide when to ask first. They are claims by the server, not proof.",
+ "tell": "Set readOnlyHint, destructiveHint, idempotentHint and openWorldHint honestly; unset, a tool counts as possibly destructive and open-world. As a client, ignore them from servers you don’t trust, and enforce real limits in code.",
+ "words": "readonlyhint destructivehint hints dangerous flags mark read write delete",
+ "image": "pictures/tool-annotation.svg",
+ "try": {
+  "off": "pictures/tool-annotation-off.svg",
+  "on": "pictures/tool-annotation-on.svg",
+  "see": "Read runs straight away. On, delete stops and asks first."
+ },
+ "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+ "links": [
+  "tool-permission",
+  "human-approval",
+  "mcp-tool"
+ ],
+ "pick": "When some tools change or delete things.",
+ "colour": "#a793f5"
+}

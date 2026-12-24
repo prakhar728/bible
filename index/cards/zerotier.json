@@ -1,0 +1,28 @@
+{
+ "id": "zerotier",
+ "topic": "private-networks",
+ "name": "ZeroTier",
+ "when": "either",
+ "say": "Make faraway machines act like one LAN",
+ "what": "Software that gives distant devices one virtual network switch, so things that expect to be on the same local network can work. Traffic is mostly direct, with a slow free relay. The company’s root servers help devices find each other.",
+ "tell": "Create a private network, approve each device by hand, and remove lost ones. Use it when you need local-network behaviour; otherwise a simpler VPN will do. The network controller code has its own non-open licence: read it, and the plan terms, before business use.",
+ "words": "virtual ethernet lan overlay sdn games",
+ "image": "pictures/zerotier.svg",
+ "pick": "Pick this when apps need to think they share one local network.",
+ "ready": [
+  {
+   "name": "ZeroTierOne",
+   "by": "ZeroTier",
+   "url": "https://github.com/zerotier/ZeroTierOne",
+   "code": "https://github.com/zerotier/ZeroTierOne",
+   "licence": "MPL-2.0",
+   "note": "Controller part is source-available only."
+  }
+ ],
+ "links": [
+  "mesh-vpn",
+  "local-network"
+ ],
+ "url": "https://docs.zerotier.com/protocol/",
+ "colour": "#ee8db6"
+}

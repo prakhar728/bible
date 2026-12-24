@@ -1,0 +1,39 @@
+{
+ "id": "headscale",
+ "topic": "private-networks",
+ "name": "Headscale",
+ "when": "either",
+ "say": "Use Tailscale but run the server myself",
+ "what": "An open-source stand-in for Tailscale’s central server, the part that introduces devices and hands out keys. You use Tailscale’s apps with it. It covers one network, for personal or small-group use, and uptime is on you.",
+ "tell": "Put it on a server with a public address behind HTTPS, keep it updated, back up its database and keys, and use a Headscale release that matches your client versions (Tailscale 1.106 clients need 0.29.8 or newer). Read its feature list first: not everything in Tailscale is there. Check current post-quantum guidance for your client versions.",
+ "words": "self hosted control server coordination own open source",
+ "image": "pictures/headscale.svg",
+ "pick": "Pick this to keep the coordination server in your own hands.",
+ "ready": [
+  {
+   "name": "Headscale",
+   "by": "Kristoffer Dalby and Juan Font",
+   "url": "https://github.com/juanfont/headscale",
+   "code": "https://github.com/juanfont/headscale",
+   "licence": "BSD-3-Clause",
+   "note": "Not made by Tailscale Inc."
+  }
+ ],
+ "links": [
+  "tailscale",
+  "mesh-vpn",
+  "post-quantum"
+ ],
+ "url": "https://headscale.net/stable/",
+ "next": [
+  {
+   "ask": "Need to reach beyond your devices?",
+   "of": [
+    "exit-node",
+    "subnet-router"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

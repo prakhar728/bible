@@ -1,0 +1,43 @@
+{
+ "id": "agent-skill-build",
+ "topic": "mcp-build",
+ "name": "Building a skill",
+ "when": "now",
+ "say": "How do I write a skill that works?",
+ "what": "Writing a folder with a SKILL.md file: steps, examples and helper scripts an agent loads when the task comes up. It needs no server, but it grants no new access either.",
+ "tell": "Do the task once with the agent, note what you had to explain, and write only that. Give it a clear name and a description saying what it does and when to use it, keep SKILL.md under 500 lines, move detail to other files and test on fresh tasks.",
+ "words": "write skill.md teach agent instructions playbook custom workflow create",
+ "image": "pictures/agent-skill-build.svg",
+ "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices",
+ "links": [
+  "skill-scripts",
+  "skill-triggering",
+  "agent-skills"
+ ],
+ "next": [
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "agent-eval",
+    "agent-trace"
+   ]
+  },
+  {
+   "ask": "How do you share it?",
+   "of": [
+    "claude-plugin",
+    "mcp-skills"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "skill-supply-chain",
+    "prompt-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

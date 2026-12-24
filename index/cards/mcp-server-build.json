@@ -1,0 +1,50 @@
+{
+ "id": "mcp-server-build",
+ "topic": "mcp-build",
+ "name": "Building an MCP server",
+ "when": "later",
+ "say": "I want to make my own AI connector",
+ "what": "Writing the program that hands your data and actions to AI apps through the Model Context Protocol. The code is short. The hard parts are choosing what to offer, who may use it, and keeping it safe.",
+ "tell": "Start with one official SDK and a few task-shaped tools. Run it over stdio on your own machine first, try it in MCP Inspector, and only then host it over Streamable HTTP with sign-in. Check every input and give it the least access that works.",
+ "words": "create write own integration develop custom server let use my app",
+ "image": "pictures/mcp-server-build.svg",
+ "url": "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server",
+ "links": [
+  "mcp-server",
+  "agent-skill-build",
+  "api-to-mcp"
+ ],
+ "next": [
+  {
+   "ask": "Which language or kit?",
+   "of": [
+    "mcp-sdk-typescript",
+    "mcp-sdk-python",
+    "fastmcp"
+   ]
+  },
+  {
+   "ask": "Runs on their computer or yours?",
+   "of": [
+    "mcp-stdio",
+    "mcp-remote-server"
+   ]
+  },
+  {
+   "ask": "What will it offer?",
+   "of": [
+    "mcp-tool",
+    "mcp-resource",
+    "mcp-prompt"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "mcp-inspector",
+    "mcp-testing"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "p2p-libp2p",
+ "topic": "private-networks",
+ "name": "libp2p",
+ "when": "either",
+ "say": "Building blocks for apps with no server",
+ "what": "A toolkit for programs to find and talk to each other directly: transports, encryption, hole punching and relays you can mix. It is flexible but has many parts, and peers can learn each other’s IP address.",
+ "tell": "Use a maintained implementation and only the modules you need. Treat every peer as untrusted, limit connections and message sizes, run your own bootstrap and relay nodes for production, and check what key exchange your version offers against current post-quantum guidance.",
+ "words": "peer to peer networking toolkit dht gossipsub decentralised",
+ "image": "pictures/p2p-libp2p.svg",
+ "pick": "Pick this for many peers, several languages or gossip.",
+ "ready": [
+  {
+   "name": "rust-libp2p",
+   "by": "libp2p project",
+   "url": "https://libp2p.io/",
+   "code": "https://github.com/libp2p/rust-libp2p",
+   "licence": "MIT",
+   "note": "Rust implementation."
+  },
+  {
+   "name": "go-libp2p",
+   "by": "libp2p project",
+   "url": "https://libp2p.io/",
+   "code": "https://github.com/libp2p/go-libp2p",
+   "licence": "MIT",
+   "note": "Go implementation."
+  },
+  {
+   "name": "js-libp2p",
+   "by": "libp2p project",
+   "url": "https://libp2p.io/",
+   "code": "https://github.com/libp2p/js-libp2p",
+   "licence": "Apache-2.0",
+   "note": "JavaScript, for browsers and Node."
+  }
+ ],
+ "links": [
+  "peer-to-peer",
+  "hole-punching",
+  "sybil-attack"
+ ],
+ "url": "https://libp2p.io/docs",
+ "colour": "#ee8db6"
+}

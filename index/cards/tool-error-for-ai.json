@@ -1,0 +1,24 @@
+{
+ "id": "tool-error-for-ai",
+ "topic": "mcp-build",
+ "name": "Errors an AI can use",
+ "when": "now",
+ "say": "It keeps retrying the same broken call",
+ "what": "An error written so the model can fix its next try: what was wrong, what is allowed, what to do instead. “Error 400” teaches it nothing.",
+ "tell": "For bad input or a failed action, return a normal result with isError true and say which field failed, the expected format and a next step. Keep protocol errors for malformed requests. Don’t leak stack traces, keys or other people’s data in the message.",
+ "words": "iserror recover self correct validation retry exception message",
+ "image": "pictures/tool-error-for-ai.svg",
+ "try": {
+  "off": "pictures/tool-error-for-ai-off.svg",
+  "on": "pictures/tool-error-for-ai-on.svg",
+  "see": "A wrong date. On, the error says the format, and the second try works."
+ },
+ "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+ "links": [
+  "mcp-tool",
+  "tool-description-writing",
+  "error-message"
+ ],
+ "pick": "When calls fail and the model can’t recover.",
+ "colour": "#a793f5"
+}

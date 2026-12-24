@@ -1,0 +1,18 @@
+{
+ "id": "mcp-conformance",
+ "topic": "mcp-build",
+ "name": "MCP conformance tests",
+ "when": "later",
+ "say": "Does my server follow the rules properly?",
+ "what": "An official test runner that plays the other side of the connection and marks what your server or client gets wrong. It checks the protocol, not whether your tools are any good.",
+ "tell": "Start your server over HTTP and run npx @modelcontextprotocol/conformance server --url with its address. Add it to CI, pick the spec version you claim to support, and list known failures in a baseline file so new ones stand out.",
+ "words": "spec compliance protocol check standard certification compatibility suite",
+ "image": "pictures/mcp-conformance.svg",
+ "url": "https://github.com/modelcontextprotocol/conformance",
+ "links": [
+  "mcp-testing",
+  "mcp-inspector"
+ ],
+ "pick": "Before others rely on it, especially your own protocol code.",
+ "colour": "#a793f5"
+}

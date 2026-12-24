@@ -1,0 +1,29 @@
+{
+ "id": "nebula",
+ "topic": "private-networks",
+ "name": "Nebula",
+ "when": "either",
+ "say": "My own device network with its own ID cards",
+ "what": "A self-hosted private network where each machine carries a certificate that you sign, saying who it is and which groups it is in. A “lighthouse” helps machines find each other. You look after the signing key and renewals.",
+ "tell": "Keep the certificate authority key offline, give certificates an expiry and renew them, run at least one lighthouse with a fixed public address, and write firewall rules by group. Set the same cipher on every node. It uses elliptic curves: keep a path to swap, and check current guidance.",
+ "words": "overlay certificate slack defined networking self hosted",
+ "image": "pictures/nebula.svg",
+ "pick": "Pick this for many servers with rules built into certificates.",
+ "ready": [
+  {
+   "name": "Nebula",
+   "by": "Slack and contributors",
+   "url": "https://nebula.defined.net/docs/",
+   "code": "https://github.com/slackhq/nebula",
+   "licence": "MIT",
+   "note": "Server and device network. No web screen."
+  }
+ ],
+ "links": [
+  "mesh-vpn",
+  "certificate-authority",
+  "post-quantum"
+ ],
+ "url": "https://nebula.defined.net/docs/",
+ "colour": "#ee8db6"
+}

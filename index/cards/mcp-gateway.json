@@ -1,0 +1,54 @@
+{
+ "id": "mcp-gateway",
+ "topic": "mcp-build",
+ "name": "MCP gateway",
+ "when": "later",
+ "say": "One front door for all our AI connectors",
+ "what": "A service between your AI apps and many MCP servers. One address, one place for sign-in, permissions and logs. It also becomes one thing that can break, or leak everything.",
+ "tell": "Add one only when several servers or teams need the same rules. Keep each server’s credentials apart, allow tools per user, log calls without secrets, prefix tool names so they can’t collide, and check it supports your protocol version.",
+ "words": "proxy aggregator hub central manage many servers company",
+ "image": "pictures/mcp-gateway.svg",
+ "url": "https://github.com/agentgateway/agentgateway",
+ "links": [
+  "mcp-remote-server",
+  "audit-log",
+  "tool-permission"
+ ],
+ "ready": [
+  {
+   "name": "agentgateway",
+   "by": "agentgateway",
+   "url": "https://agentgateway.dev",
+   "code": "https://github.com/agentgateway/agentgateway",
+   "licence": "Apache-2.0",
+   "note": "Proxy for MCP, agents and model calls."
+  },
+  {
+   "name": "ContextForge",
+   "by": "IBM",
+   "url": "https://ibm.github.io/mcp-context-forge/",
+   "code": "https://github.com/IBM/mcp-context-forge",
+   "licence": "Apache-2.0",
+   "note": "Also turns REST and gRPC APIs into tools."
+  },
+  {
+   "name": "MCP Gateway",
+   "by": "Microsoft",
+   "url": "https://github.com/microsoft/mcp-gateway",
+   "code": "https://github.com/microsoft/mcp-gateway",
+   "licence": "MIT",
+   "note": "Kubernetes. 2026 spec only; sends data."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Too many tools behind it?",
+   "of": [
+    "tool-search",
+    "code-execution-tools"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

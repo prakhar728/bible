@@ -1,0 +1,35 @@
+{
+ "id": "multi-party-relay",
+ "topic": "private-networks",
+ "name": "Two-hop relay",
+ "when": "either",
+ "say": "No single company sees both me and the site",
+ "what": "Traffic goes through two relays run by different parties: the first knows who you are but not where you go, the second the reverse. It fails if they work together, or one party runs both.",
+ "tell": "Use relays run by separate organisations with a written no-collusion agreement. Encrypt the inner request so the first relay can’t read it, and add no identifying headers. It does not stop timing analysis by someone watching both ends. Laws on these tools differ by country: check before relying on one.",
+ "words": "double hop multi-hop proxy split knowledge privacy partitioning",
+ "image": "pictures/multi-party-relay.svg",
+ "try": {
+  "off": "pictures/multi-party-relay-off.svg",
+  "on": "pictures/multi-party-relay-on.svg",
+  "see": "What each middleman knows. On, one has the sender, the other the address."
+ },
+ "aka": [
+  "Multi-hop proxy"
+ ],
+ "links": [
+  "onion-routing",
+  "oblivious-http"
+ ],
+ "url": "https://www.rfc-editor.org/rfc/rfc9614.html",
+ "next": [
+  {
+   "ask": "Which one will you use?",
+   "of": [
+    "private-relay",
+    "oblivious-http",
+    "masque"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

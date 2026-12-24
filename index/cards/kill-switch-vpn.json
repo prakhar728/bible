@@ -1,0 +1,23 @@
+{
+ "id": "kill-switch-vpn",
+ "topic": "private-networks",
+ "name": "VPN kill switch",
+ "when": "later",
+ "say": "Stop the internet if the VPN drops",
+ "what": "Blocks traffic whenever the VPN is down, so nothing slips out the ordinary way. You have no internet until the tunnel is back. The catch: some don’t cover restarts or a manual disconnect, and some system traffic can still slip past.",
+ "tell": "Block all traffic outside the tunnel with the system firewall or the platform’s setting (Android: Always-on VPN plus “Block connections without VPN”), before the tunnel starts and after it fails. Cover IPv6 and DNS. Test by cutting the connection and restarting, and offer a clear way out.",
+ "words": "killswitch lockdown always on leak drop disconnect",
+ "image": "pictures/kill-switch-vpn.svg",
+ "try": {
+  "off": "pictures/kill-switch-vpn-off.svg",
+  "on": "pictures/kill-switch-vpn-on.svg",
+  "see": "The tunnel breaks. On, traffic waits at a shut gate instead of spilling out."
+ },
+ "links": [
+  "vpn",
+  "dns-leak",
+  "split-tunnel"
+ ],
+ "url": "https://protonvpn.com/support/what-is-kill-switch",
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "mcp-authorisation",
+ "topic": "mcp-build",
+ "name": "MCP sign-in",
+ "when": "later",
+ "say": "Make people log in before it sees their data",
+ "what": "The standard way an AI app gets permission to use a hosted server for someone. It is OAuth: the person logs in, and the app gets a token meant for that server only. Local stdio servers don’t use it.",
+ "tell": "Use an existing identity provider instead of writing your own. Publish protected resource metadata, require PKCE, reject any token not issued for your server, and give tools narrow scopes. Your SDK has helpers: don’t hand-write token checks.",
+ "words": "oauth login authentication authorization permission consent token account",
+ "image": "pictures/mcp-authorisation.svg",
+ "url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/authorization",
+ "links": [
+  "mcp-client-id-metadata",
+  "oauth-pkce",
+  "scoped-api-key"
+ ],
+ "pick": "When each person has their own data or rights.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "mcp-token-passthrough",
+    "oauth-misconfig"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

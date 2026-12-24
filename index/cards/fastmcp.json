@@ -1,0 +1,44 @@
+{
+ "id": "fastmcp",
+ "topic": "mcp-build",
+ "name": "FastMCP",
+ "when": "either",
+ "say": "The quickest way to a Python server",
+ "what": "A separate Python framework by Prefect, built on the same idea as the official kit with much more on top: servers built from an API file, proxies, sign-in helpers and screens. It changes quickly.",
+ "tell": "Install fastmcp, create a FastMCP server, decorate functions with tool and call run. Pin a current version: older ones had serious holes. Don’t mix it with the official mcp package’s MCPServer. In JavaScript, npm’s “fastmcp” is another author’s library.",
+ "words": "framework rapid from openapi batteries library",
+ "image": "pictures/fastmcp.svg",
+ "url": "https://gofastmcp.com",
+ "links": [
+  "mcp-sdk-python",
+  "api-to-mcp"
+ ],
+ "pick": "If you want batteries included, such as OpenAPI or proxies.",
+ "ready": [
+  {
+   "name": "FastMCP",
+   "by": "Prefect",
+   "url": "https://gofastmcp.com",
+   "code": "https://github.com/PrefectHQ/fastmcp",
+   "licence": "Apache-2.0",
+   "note": "Python. Servers, clients and apps."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Runs on their computer or yours?",
+   "of": [
+    "mcp-stdio",
+    "mcp-remote-server"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "mcp-inspector",
+    "mcp-testing"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

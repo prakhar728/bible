@@ -1,0 +1,19 @@
+{
+ "id": "mcp-streamable-http",
+ "topic": "mcp-build",
+ "name": "Streamable HTTP",
+ "when": "later",
+ "say": "Put my AI connector on a web address",
+ "what": "The standard web transport: every message is a normal HTTP POST to one address, answered with JSON or a stream. Since the 2026-07-28 version there are no sessions, and older apps may still expect them.",
+ "tell": "Let your SDK do it. Check Origin on every connection, bind to localhost when testing locally, and keep state in your own store behind an ID that a tool passes back. Test with the apps you care about, as some still use an older protocol version.",
+ "words": "http transport post sse stream web endpoint stateless replaces",
+ "image": "pictures/mcp-streamable-http.svg",
+ "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http",
+ "links": [
+  "mcp-remote-server",
+  "mcp-transport",
+  "mcp-state-handle"
+ ],
+ "pick": "The one to use for anything reached over the web.",
+ "colour": "#a793f5"
+}

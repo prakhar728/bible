@@ -1,0 +1,37 @@
+{
+ "id": "hole-punching",
+ "topic": "private-networks",
+ "name": "Hole punching",
+ "when": "either",
+ "say": "Connect two computers both behind routers",
+ "what": "Both sides learn each other’s public address from a helper, then send at the same moment, so each router treats the other as a reply and lets it in. Some networks defeat it, so keep a relay as a backup.",
+ "tell": "Exchange addresses through a server both can reach, send from both sides at once, prefer UDP, keep the mapping alive, and fall back to a relay when it fails. Use a library rather than hand-rolling it. Peers see each other’s IP address.",
+ "words": "traversal udp punch through direct connection behind",
+ "image": "pictures/hole-punching.svg",
+ "try": {
+  "off": "pictures/hole-punching-off.svg",
+  "on": "pictures/hole-punching-on.svg",
+  "see": "Two walls. On, both push out together and then talk straight across."
+ },
+ "aka": [
+  "UDP hole punching",
+  "NAT hole punching"
+ ],
+ "links": [
+  "nat",
+  "stun-and-turn",
+  "relay-server"
+ ],
+ "url": "https://tailscale.com/blog/how-nat-traversal-works",
+ "next": [
+  {
+   "ask": "What will do it for you?",
+   "of": [
+    "iroh",
+    "p2p-libp2p",
+    "webrtc"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

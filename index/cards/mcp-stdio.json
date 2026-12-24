@@ -1,0 +1,48 @@
+{
+ "id": "mcp-stdio",
+ "topic": "mcp-build",
+ "name": "Local (stdio) server",
+ "when": "either",
+ "say": "Just run it on my own computer",
+ "what": "The AI app starts your server as a program and they talk through its input and output. No network or sign-in, but it runs with your account’s access, so it can read what you can.",
+ "tell": "Write only protocol messages to standard output: send logs to standard error, or the connection breaks. Read secrets from environment variables, not arguments in shared files. Pin the version people install, and sandbox it if it touches more than it needs.",
+ "words": "stdin stdout local process desktop offline no hosting subprocess",
+ "image": "pictures/mcp-stdio.svg",
+ "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio",
+ "links": [
+  "mcp-remote-server",
+  "mcp-config",
+  "mcp-transport"
+ ],
+ "aka": [
+  "stdio transport"
+ ],
+ "pick": "Start here: easiest to build, and your data stays put.",
+ "next": [
+  {
+   "ask": "How do people get it?",
+   "of": [
+    "mcp-config",
+    "mcp-bundle",
+    "mcp-registry"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "mcp-security",
+    "command-injection"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "agent-sandbox",
+    "least-privilege"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

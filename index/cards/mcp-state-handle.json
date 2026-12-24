@@ -1,0 +1,21 @@
+{
+ "id": "mcp-state-handle",
+ "topic": "mcp-build",
+ "name": "State handle",
+ "when": "later",
+ "say": "Remember my basket between tool calls",
+ "what": "MCP keeps no memory between requests. So one tool makes a thing and returns its ID, and the model passes that ID back to later tools, like a cloakroom ticket.",
+ "tell": "Return an opaque, hard-to-guess ID from a create tool and require it in the tools that follow. Check on every call that this user owns it: knowing the ID is not permission. Say in the description how long it lasts, and return a clear error once it expires.",
+ "words": "session remember id ticket stateless cart context across",
+ "image": "pictures/mcp-state-handle.svg",
+ "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+ "links": [
+  "mcp-tool",
+  "mcp-streamable-http",
+  "tool-error-for-ai"
+ ],
+ "aka": [
+  "Explicit handle"
+ ],
+ "colour": "#a793f5"
+}

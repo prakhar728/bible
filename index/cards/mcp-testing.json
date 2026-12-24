@@ -1,0 +1,29 @@
+{
+ "id": "mcp-testing",
+ "topic": "mcp-build",
+ "name": "Testing an MCP server",
+ "when": "now",
+ "say": "How do I know it works before I share it?",
+ "what": "Three different checks: does the code work, does it follow the protocol, and does a real model pick the right tool and finish the job. Passing the first two says nothing about the third.",
+ "tell": "Write automated tests that call each tool through an in-memory client, including bad input and missing rights. Then give a model realistic tasks and read what it called and why. Run both in CI, and check the raw messages in MCP Inspector.",
+ "words": "quality check verify eval unit integration ci does it work",
+ "image": "pictures/mcp-testing.svg",
+ "url": "https://py.sdk.modelcontextprotocol.io/get-started/testing/",
+ "links": [
+  "mcp-inspector",
+  "agent-eval",
+  "integration-test"
+ ],
+ "pick": "The habit to set up before anyone else relies on it.",
+ "next": [
+  {
+   "ask": "Which check next?",
+   "of": [
+    "mcp-inspector",
+    "mcp-conformance",
+    "agent-eval"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

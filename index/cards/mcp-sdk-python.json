@@ -1,0 +1,45 @@
+{
+ "id": "mcp-sdk-python",
+ "topic": "mcp-build",
+ "name": "MCP Python SDK",
+ "when": "either",
+ "say": "Build the connector in Python",
+ "what": "The official kit for MCP servers and clients. Type hints and docstrings become the tool descriptions. Version 2 calls the server class MCPServer, so older examples that import FastMCP from it need changes.",
+ "tell": "Install mcp[cli], create an MCPServer, and decorate functions with tool, resource or prompt. Give every argument a type and every tool a real docstring. Test with an in-memory Client, and run it over stdio or Streamable HTTP.",
+ "words": "library official kit starlette py package server",
+ "image": "pictures/mcp-sdk-python.svg",
+ "url": "https://py.sdk.modelcontextprotocol.io/",
+ "links": [
+  "fastmcp",
+  "mcp-sdk-typescript",
+  "python-language"
+ ],
+ "pick": "Official Python choice: close to the specification.",
+ "ready": [
+  {
+   "name": "MCP Python SDK",
+   "by": "Model Context Protocol",
+   "url": "https://py.sdk.modelcontextprotocol.io/",
+   "code": "https://github.com/modelcontextprotocol/python-sdk",
+   "licence": "MIT",
+   "note": "Official kit for servers and clients."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Runs on their computer or yours?",
+   "of": [
+    "mcp-stdio",
+    "mcp-remote-server"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "mcp-inspector",
+    "mcp-testing"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

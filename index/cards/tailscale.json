@@ -1,0 +1,47 @@
+{
+ "id": "tailscale",
+ "topic": "private-networks",
+ "name": "Tailscale",
+ "when": "either",
+ "say": "Link all my devices without touching routers",
+ "what": "An app that joins your devices into a private network over WireGuard, usually directly, with a relay when it must. Its company’s server introduces the devices, so your login account and that server are part of what you trust.",
+ "tell": "Install it on each device, turn on two-step sign-in, write access rules instead of letting every device reach every other, and remove lost ones. Update to 1.106 or later on both ends for hybrid post-quantum key exchange. Check current plan limits.",
+ "words": "tailnet overlay home lab magicdns private devices",
+ "image": "pictures/tailscale.svg",
+ "pick": "Pick this for the least setup: the usual first choice.",
+ "ready": [
+  {
+   "name": "Tailscale",
+   "by": "Tailscale",
+   "url": "https://tailscale.com",
+   "code": "https://github.com/tailscale/tailscale",
+   "licence": "BSD-3-Clause",
+   "note": "Its server and some apps are closed."
+  }
+ ],
+ "links": [
+  "mesh-vpn",
+  "hole-punching",
+  "post-quantum"
+ ],
+ "url": "https://tailscale.com/docs/concepts/what-is-tailscale",
+ "next": [
+  {
+   "ask": "Need to reach beyond your devices?",
+   "of": [
+    "exit-node",
+    "subnet-router"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Want less trust in their server?",
+   "of": [
+    "tailnet-lock",
+    "headscale"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

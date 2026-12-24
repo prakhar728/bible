@@ -1,0 +1,54 @@
+{
+ "id": "api-to-mcp",
+ "topic": "mcp-build",
+ "name": "Turning an API into tools",
+ "when": "later",
+ "say": "Turn my existing API into an AI connector",
+ "what": "Wrapping endpoints you already have as MCP tools. Generators do it in minutes, but one tool per endpoint usually gives the model a long, confusing menu.",
+ "tell": "Generate a first draft from the OpenAPI file if you like, then cut it down: a few tools named after jobs people want, merged steps, short results. Keep write actions behind approval, and use a server-side credential, never the caller’s token passed through.",
+ "words": "openapi swagger rest wrapper convert generate from endpoints existing backend",
+ "image": "pictures/api-to-mcp.svg",
+ "url": "https://gofastmcp.com/docs/integrations/openapi",
+ "links": [
+  "openapi",
+  "tool-design",
+  "mcp-server-build"
+ ],
+ "ready": [
+  {
+   "name": "FastMCP",
+   "by": "Prefect",
+   "url": "https://gofastmcp.com",
+   "code": "https://github.com/PrefectHQ/fastmcp",
+   "licence": "Apache-2.0",
+   "note": "Python. Servers, clients and apps."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which kit?",
+   "of": [
+    "fastmcp",
+    "mcp-sdk-typescript",
+    "mcp-sdk-python"
+   ]
+  },
+  {
+   "ask": "Too many tools? What then?",
+   "of": [
+    "tool-search",
+    "code-execution-tools"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "mcp-token-passthrough",
+    "indirect-prompt-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

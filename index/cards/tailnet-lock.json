@@ -1,0 +1,23 @@
+{
+ "id": "tailnet-lock",
+ "topic": "private-networks",
+ "name": "Tailnet Lock",
+ "when": "later",
+ "say": "No new device joins unless I sign it",
+ "what": "A Tailscale setting where your own trusted devices must sign each newcomer, so a hacked or dishonest coordination server can’t quietly slip one in. Lose the disablement secrets and you may never be able to switch it off.",
+ "tell": "Enable it with at least two signing devices, store the disablement secrets offline in two safe places, and check that every node lists the same signing keys. Practise adding a device. Check it is included in your plan.",
+ "words": "signing nodes approve new device trust coordination",
+ "image": "pictures/tailnet-lock.svg",
+ "try": {
+  "off": "pictures/tailnet-lock-off.svg",
+  "on": "pictures/tailnet-lock-on.svg",
+  "see": "A stranger’s device arrives. On, it has no signature and stays out."
+ },
+ "links": [
+  "tailscale",
+  "headscale",
+  "key-rotation"
+ ],
+ "url": "https://tailscale.com/docs/features/tailnet-lock",
+ "colour": "#ee8db6"
+}

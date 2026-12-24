@@ -1,0 +1,26 @@
+{
+ "id": "mcp-transport",
+ "topic": "mcp-build",
+ "name": "MCP transport",
+ "when": "either",
+ "say": "How do the AI and my server talk?",
+ "what": "The pipe that carries messages between app and server. There are two standard ones: stdio for a program started on the same machine, and Streamable HTTP for a server reached over the web.",
+ "tell": "Use stdio when the server needs things on the user’s own machine, and Streamable HTTP when many people share one hosted server. Keep tool logic separate from the transport so you can offer both. Don’t start on the deprecated HTTP+SSE transport.",
+ "words": "connection protocol channel wire local or web how it connects sse",
+ "image": "pictures/mcp-transport.svg",
+ "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports",
+ "links": [
+  "mcp-server-build",
+  "mcp-remote-server"
+ ],
+ "next": [
+  {
+   "ask": "Which pipe?",
+   "of": [
+    "mcp-stdio",
+    "mcp-streamable-http"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "mcp-apps",
+ "topic": "mcp-build",
+ "name": "MCP Apps",
+ "when": "later",
+ "say": "Show a real chart inside the chat",
+ "what": "An official add-on that lets a tool return a small web page, shown in a locked-down frame inside the conversation: forms, charts, dashboards. Not every app can show it.",
+ "tell": "Declare a ui:// resource holding the HTML and link the tool to it with _meta.ui.resourceUri. Always return a useful text result too, for apps without support. Treat messages from the frame as user input and ask for as few outside domains as possible.",
+ "words": "interactive ui widget inside dashboard form iframe visual",
+ "image": "pictures/mcp-apps.svg",
+ "try": {
+  "off": "pictures/mcp-apps-off.svg",
+  "on": "pictures/mcp-apps-on.svg",
+  "see": "Sales by region. On, the answer is a chart you can click, not a wall of text."
+ },
+ "url": "https://modelcontextprotocol.io/extensions/apps/overview",
+ "links": [
+  "mcp-tool",
+  "agent-ui-streaming"
+ ],
+ "ready": [
+  {
+   "name": "MCP Apps (ext-apps)",
+   "by": "Model Context Protocol",
+   "url": "https://apps.extensions.modelcontextprotocol.io/api/",
+   "code": "https://github.com/modelcontextprotocol/ext-apps",
+   "licence": "Apache-2.0",
+   "note": "Official spec, SDK and examples. Some MIT."
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "encrypted-dns",
+ "topic": "private-networks",
+ "name": "Encrypted DNS",
+ "when": "now",
+ "say": "Stop others reading which sites I look up",
+ "what": "Looks up website names inside an encrypted connection, so the Wi-Fi owner or provider can’t read or change those lookups. The name server you pick still sees every name, and the network can often still tell which sites you connect to.",
+ "tell": "Turn it on in the system or browser with a resolver whose privacy policy you accept. Use strict mode where falling back to plain DNS would be a risk, and check it does not bypass a VPN or a work network’s own names. Laws on these tools differ by country: check before relying on one.",
+ "words": "private lookups secure resolver doh dot snoop",
+ "image": "pictures/encrypted-dns.svg",
+ "try": {
+  "off": "pictures/encrypted-dns-off.svg",
+  "on": "pictures/encrypted-dns-on.svg",
+  "see": "The same question. On, the watcher sees only a sealed envelope."
+ },
+ "kinds": [
+  "dns-over-https",
+  "dns-over-tls"
+ ],
+ "links": [
+  "dns",
+  "encrypted-client-hello",
+  "dns-leak"
+ ],
+ "url": "https://developers.cloudflare.com/1.1.1.1/encryption/",
+ "next": [
+  {
+   "ask": "Which kind?",
+   "of": [
+    "dns-over-https",
+    "dns-over-tls"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

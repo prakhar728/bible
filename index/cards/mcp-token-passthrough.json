@@ -1,0 +1,18 @@
+{
+ "id": "mcp-token-passthrough",
+ "topic": "mcp-build",
+ "name": "Token passthrough",
+ "when": "now",
+ "say": "It hands my login straight to another API",
+ "what": "A server takes the token the app sent and reuses it to call some other service. It looks handy, but skips that service’s checks and blurs who did what. The MCP rules forbid it.",
+ "tell": "Accept only tokens issued for your MCP server. To call another API, get a separate token for that API, for example with its own OAuth consent, and store it per user on the server. Never forward the incoming Authorization header.",
+ "words": "forward token reuse credentials proxy audience mistake confused deputy",
+ "image": "pictures/mcp-token-passthrough.svg",
+ "url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices",
+ "links": [
+  "mcp-authorisation",
+  "mcp-remote-server",
+  "scoped-api-key"
+ ],
+ "colour": "#a793f5"
+}

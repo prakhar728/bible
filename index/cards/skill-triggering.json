@@ -1,0 +1,23 @@
+{
+ "id": "skill-triggering",
+ "topic": "mcp-build",
+ "name": "When a skill wakes up",
+ "when": "now",
+ "say": "I made a skill and it never gets used",
+ "what": "At the start an agent sees only each skill’s name and description, and picks by those. Vague wording means it sleeps; too broad and it barges in. The rest loads only once chosen.",
+ "tell": "Write the description in the third person with what it does, when to use it and the words people really type, the main case first. Test requests that should and shouldn’t fire it. Claude Code: disable-model-invocation: true makes it run only when you ask.",
+ "words": "not triggering description activation invoke ignored automatic",
+ "image": "pictures/skill-triggering.svg",
+ "try": {
+  "off": "pictures/skill-triggering-off.svg",
+  "on": "pictures/skill-triggering-on.svg",
+  "see": "“Make me an invoice.” On, the matching folder lights up and opens."
+ },
+ "url": "https://code.claude.com/docs/en/skills",
+ "links": [
+  "agent-skill-build",
+  "agent-skills",
+  "tool-description-writing"
+ ],
+ "colour": "#a793f5"
+}

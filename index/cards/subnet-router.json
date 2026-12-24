@@ -1,0 +1,19 @@
+{
+ "id": "subnet-router",
+ "topic": "private-networks",
+ "name": "Subnet router",
+ "when": "either",
+ "say": "Reach the printer that can’t run the app",
+ "what": "One device on your home or office network passes traffic to everything else there, so printers, cameras and old boxes are reachable without installing anything on them. The last hop is not covered by the VPN’s encryption.",
+ "tell": "Pick an always-on machine on that network, enable IP forwarding with a firewall that denies forwarding by default, advertise only the address ranges needed, approve them, and limit who may use them. Watch for two sites using the same address range.",
+ "words": "advertise routes lan access gateway nas printer site to site",
+ "image": "pictures/subnet-router.svg",
+ "pick": "Pick this to reach a whole network, not just apps’ own devices.",
+ "links": [
+  "exit-node",
+  "local-network",
+  "mesh-vpn"
+ ],
+ "url": "https://tailscale.com/docs/features/subnet-routers",
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "dns-over-tls",
+ "topic": "private-networks",
+ "name": "DNS over TLS",
+ "when": "either",
+ "say": "Encrypt name lookups for my whole phone",
+ "what": "Name lookups sent over their own encrypted connection, on port 853. Android uses it for Private DNS. Because it has its own port, a network can easily spot it and block it.",
+ "tell": "Point the device or router at a resolver by its host name so the certificate is checked (Android: Private DNS). Strict mode fails rather than send plain text; opportunistic mode may fall back. Allow port 853 where you control the firewall.",
+ "words": "dot 853 private android resolver lookup",
+ "image": "pictures/dns-over-tls.svg",
+ "pick": "Pick this to set it once for a whole device or router.",
+ "aka": [
+  "DoT"
+ ],
+ "links": [
+  "encrypted-dns",
+  "dns-over-https"
+ ],
+ "url": "https://en.wikipedia.org/wiki/DNS_over_TLS",
+ "colour": "#ee8db6"
+}
