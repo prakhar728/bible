@@ -1,0 +1,29 @@
+{
+ "id": "helios",
+ "topic": "node-running",
+ "name": "Helios",
+ "when": "either",
+ "say": "Check what the RPC tells me is true",
+ "what": "A light client that sits between your app and an RPC provider and checks the answers against the chain. It syncs in seconds and stores almost nothing. It covers Ethereum and some OP Stack chains, and still needs a provider for data.",
+ "tell": "Point Helios at an execution RPC that supports eth_getProof, then send your app to its local endpoint. Give it a recent checkpoint from a source you trust (under two weeks old) and set your own consensus RPC if you don't want the default one.",
+ "words": "verify rpc answers trustless wallet local endpoint a16z wasm trust",
+ "image": "pictures/helios.svg",
+ "url": "https://github.com/a16z/helios",
+ "ready": [
+  {
+   "name": "Helios",
+   "by": "a16z crypto",
+   "url": "https://github.com/a16z/helios",
+   "code": "https://github.com/a16z/helios",
+   "licence": "MIT",
+   "note": "Rust, also compiles to WebAssembly."
+  }
+ ],
+ "pick": "Pick this to verify answers without storing the chain.",
+ "links": [
+  "light-client",
+  "rpc-provider",
+  "state-trie"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "ipad-layout",
+ "topic": "ios-deep",
+ "name": "iPad layout",
+ "when": "later",
+ "say": "Don’t just stretch my phone app on iPad",
+ "what": "Using the bigger screen well, usually with a list beside the thing you picked. iPad windows can be resized, so the layout must cope with any width, from narrow to full screen.",
+ "tell": "Design by available width, not device name. NavigationSplitView gives columns that collapse to a stack when narrow. Support every orientation, resizing, keyboard and pointer. Don’t rely on UIRequiresFullScreen: iOS 27 no longer lets it block resizing.",
+ "words": "tablet split view two column resize multitasking stretched adaptive ipados",
+ "image": "pictures/ipad-layout.svg",
+ "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-ipados",
+ "try": {
+  "off": "pictures/ipad-layout-off.svg",
+  "on": "pictures/ipad-layout-on.svg",
+  "see": "The same screen on an iPad. One is only stretched."
+ },
+ "links": [
+  "swift-ui-ios",
+  "responsive-breakpoints",
+  "safe-area"
+ ],
+ "next": [
+  {
+   "ask": "How do people move around?",
+   "of": [
+    "sidebar",
+    "bottom-tab-bar"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

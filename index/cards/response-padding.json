@@ -1,0 +1,26 @@
+{
+ "id": "response-padding",
+ "topic": "private-inference-deep",
+ "name": "Response padding",
+ "aka": [
+  "Stream obfuscation"
+ ],
+ "when": "later",
+ "say": "Make every reply look the same size",
+ "what": "Junk is added to streamed pieces, or several words are sent together, so packet sizes say less about the text. It weakens attacks but none of the tested tricks stopped them completely, and it costs bandwidth.",
+ "tell": "Pad streamed chunks to fixed or random sizes, or batch several tokens per chunk. OpenAI's API adds an obfuscation field to streams by default: leave include_obfuscation on. Padding doesn't hide timing, so pace chunks or skip streaming for very sensitive use.",
+ "words": "obfuscation token batching hide reply length streaming side channel defence",
+ "image": "pictures/response-padding.svg",
+ "try": {
+  "off": "pictures/response-padding-off.svg",
+  "on": "pictures/response-padding-on.svg",
+  "see": "Off, chunk sizes trace the words. On, every packet is the same size."
+ },
+ "url": "https://arxiv.org/abs/2511.03675",
+ "links": [
+  "inference-side-channel",
+  "timing-token-leak",
+  "streaming"
+ ],
+ "colour": "#a793f5"
+}

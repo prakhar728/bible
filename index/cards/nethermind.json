@@ -1,0 +1,29 @@
+{
+ "id": "nethermind",
+ "topic": "node-running",
+ "name": "Nethermind",
+ "when": "either",
+ "say": "An Ethereum node that isn't Geth, in C#",
+ "what": "Ethereum execution client built on .NET, for Linux, Windows and macOS. It can be extended with plugins and has a built-in status page. Like every client it has its own bugs and its own settings to learn.",
+ "tell": "Run it beside a consensus client; snap sync is on by default. Keep JSON-RPC private. Newly synced nodes leave out very old block history, so turn that off if your app needs it.",
+ "words": "dotnet csharp c sharp execution client windows plugins minority el",
+ "image": "pictures/nethermind.svg",
+ "url": "https://docs.nethermind.io",
+ "ready": [
+  {
+   "name": "Nethermind",
+   "by": "Nethermind",
+   "url": "https://docs.nethermind.io",
+   "code": "https://github.com/NethermindEth/nethermind",
+   "licence": "GPL-3.0",
+   "note": "C#, .NET. README says LGPL-3.0."
+  }
+ ],
+ "pick": "Pick this to move off Geth, or if your team knows .NET.",
+ "links": [
+  "execution-consensus-pair",
+  "client-diversity",
+  "node-disk-pruning"
+ ],
+ "colour": "#74a9f7"
+}

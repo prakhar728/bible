@@ -1,0 +1,42 @@
+{
+ "id": "tca",
+ "topic": "ios-deep",
+ "name": "Composable Architecture",
+ "when": "either",
+ "say": "One strict pattern for all my app’s state",
+ "what": "A popular open-source library from Point-Free. Every change is an action that goes through one function, which updates the state the screen shows. Very testable, with more code and new ideas to learn.",
+ "tell": "Use it only if the team wants this pattern. Model each feature as State, Action and a reducer, run outside work as effects, and test with TestStore. It updates often: pin a version and read the migration guides before upgrading.",
+ "words": "tca redux unidirectional reducer store point-free architecture teststore",
+ "image": "pictures/tca.svg",
+ "url": "https://github.com/pointfreeco/swift-composable-architecture",
+ "aka": [
+  "TCA"
+ ],
+ "links": [
+  "swiftui-state",
+  "redux-toolkit",
+  "swift-package"
+ ],
+ "pick": "Big apps whose team wants strict, testable state.",
+ "ready": [
+  {
+   "name": "Composable Architecture",
+   "by": "Point-Free",
+   "url": "https://swiftpackageindex.com/pointfreeco/swift-composable-architecture",
+   "code": "https://github.com/pointfreeco/swift-composable-architecture",
+   "licence": "MIT",
+   "note": "Swift library with many example apps."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "swift-testing",
+    "xcuitest"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "kv-cache-leak",
+ "topic": "private-inference-deep",
+ "name": "Cache side channel",
+ "aka": [
+  "Prefix cache timing attack"
+ ],
+ "when": "now",
+ "say": "Can a fast reply reveal what others typed?",
+ "what": "Servers reuse work when two prompts start the same way, so a match answers sooner. If users share that cache, someone can guess text and time the reply to learn whether another person sent it. Sealed hardware doesn't stop this.",
+ "tell": "Never share a prompt cache between customers or users who must not learn about each other. Give each its own secret cache salt, or turn prefix caching off. Check that your gateway doesn't let callers set another user's salt, and ask your provider how its cache is scoped.",
+ "words": "prefix caching timing attack shared prompts multi tenant leak guess speed",
+ "image": "pictures/kv-cache-leak.svg",
+ "seen": "A 2025 audit found caches shared across users at seven APIs.",
+ "url": "https://docs.vllm.ai/en/latest/usage/security/",
+ "links": [
+  "cache-salting",
+  "prompt-caching",
+  "inference-side-channel"
+ ],
+ "colour": "#a793f5"
+}

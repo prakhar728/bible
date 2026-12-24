@@ -1,0 +1,41 @@
+{
+ "id": "replace-class",
+ "topic": "starknet-deep",
+ "name": "Contract upgrade by class",
+ "when": "later",
+ "say": "Fix a bug without a new address",
+ "what": "A contract can swap which code it runs and keep its address and stored data, with no proxy. Whoever may call the upgrade controls everything in it, and new code that reads old storage differently can wreck the data.",
+ "tell": "Use OpenZeppelin’s Upgradeable component and guard the upgrade with owner or role control, ideally a multisig behind a delay. Never rename or retype stored fields. Rehearse on a fork and emit an event, or leave the function out to stay fixed.",
+ "words": "upgradeable replace_class syscall proxy patch code update deployed contract",
+ "image": "pictures/replace-class.svg",
+ "url": "https://www.starknet.io/cairo-book/ch103-03-upgradeability.html",
+ "links": [
+  "openzeppelin-cairo",
+  "starknet-class-hash",
+  "access-control-contract"
+ ],
+ "try": {
+  "off": "pictures/replace-class-off.svg",
+  "on": "pictures/replace-class-on.svg",
+  "see": "Off, the fix lands at a new address. On, only the code is swapped."
+ },
+ "next": [
+  {
+   "ask": "How will you guard the upgrade?",
+   "of": [
+    "access-control-contract",
+    "multisig",
+    "timelock"
+   ]
+  },
+  {
+   "ask": "How will you check the new code?",
+   "of": [
+    "fork-testing",
+    "smart-contract-audit"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "rules-of-hooks",
+ "topic": "react-deep",
+ "name": "Rules of Hooks",
+ "when": "now",
+ "say": "It broke when I put a hook inside an “if”",
+ "what": "React matches each hook to its saved value by the order you call them. So call them at the top of a component, the same ones every time: never inside conditions, loops or after an early return.",
+ "tell": "Call hooks only at the top level of function components and custom hooks. Put the condition inside the hook, or split the component in two. Turn on eslint-plugin-react-hooks and do not silence its warnings.",
+ "words": "conditional call order rendered more than previous early return",
+ "image": "pictures/rules-of-hooks.svg",
+ "url": "https://react.dev/reference/rules/rules-of-hooks",
+ "seen": "React: “Rendered more hooks than during the previous render”.",
+ "links": [
+  "react-hook",
+  "custom-hook"
+ ],
+ "colour": "#74a9f7"
+}

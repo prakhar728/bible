@@ -1,0 +1,29 @@
+{
+ "id": "hilt",
+ "topic": "android-deep",
+ "name": "Hilt",
+ "when": "either",
+ "say": "Stop me wiring every object by hand",
+ "what": "Google’s recommended tool for handing each class the things it needs. You label classes, and it writes the wiring while the app builds. A missing piece fails the build, but the errors can be puzzling.",
+ "tell": "Add Hilt with KSP. Mark the Application class @HiltAndroidApp, screens’ entry points @AndroidEntryPoint and ViewModels @HiltViewModel. Prefer constructor injection, and use modules only for interfaces and outside libraries. In tests, swap real modules for fakes.",
+ "words": "dagger di inject annotations wiring android dependencies boilerplate",
+ "image": "pictures/hilt.svg",
+ "url": "https://developer.android.com/training/dependency-injection/hilt-android",
+ "pick": "Google’s default. Checked when the app builds.",
+ "ready": [
+  {
+   "name": "Dagger and Hilt",
+   "by": "Google",
+   "url": "https://dagger.dev/hilt/",
+   "code": "https://github.com/google/dagger",
+   "licence": "Apache-2.0",
+   "note": "Android. Generates the wiring at build."
+  }
+ ],
+ "links": [
+  "dependency-injection",
+  "koin",
+  "viewmodel-android"
+ ],
+ "colour": "#78cc8f"
+}

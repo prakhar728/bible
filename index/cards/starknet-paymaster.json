@@ -1,0 +1,24 @@
+{
+ "id": "starknet-paymaster",
+ "topic": "starknet-deep",
+ "name": "Starknet paymaster",
+ "when": "later",
+ "say": "Let users pay no fee, or pay in dollars",
+ "what": "A service that sends the user’s signed action and settles the fee. Either your app pays, or the user pays in another token such as a stablecoin. Your budget can be drained by bots, and users now rely on that service being up.",
+ "tell": "Use a SNIP-29 paymaster (avnu hosts one, and its code is open) through starknet.js. Sponsor only listed contracts and functions, limit each user and each day, keep the API key on your server, and fall back to the user paying if it fails.",
+ "words": "gasless gasfree sponsor fees pay gas in usdt free avnu snip-29",
+ "image": "pictures/starknet-paymaster.svg",
+ "url": "https://docs.avnu.fi/docs/paymaster/index",
+ "links": [
+  "paymaster",
+  "gasless-transaction",
+  "starknet-fees"
+ ],
+ "pick": "Pick this if new users have no STRK for fees.",
+ "try": {
+  "off": "pictures/starknet-paymaster-off.svg",
+  "on": "pictures/starknet-paymaster-on.svg",
+  "see": "A new user holds no coins. Off, the gate stays shut. On, a sponsor pays."
+ },
+ "colour": "#a793f5"
+}

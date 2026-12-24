@@ -1,0 +1,74 @@
+{
+ "id": "erc-721a",
+ "topic": "nft-apps",
+ "name": "ERC-721A",
+ "when": "either",
+ "say": "Make minting five cost about like one",
+ "what": "A widely used version of ERC-721 code, made by the Azuki team, that saves gas when one buyer mints many at once. The catch: some of that cost moves to later transfers.",
+ "tell": "Use ERC721A when buyers often mint several in one go. Cap the batch size per mint, because very large batches make the first later transfer expensive. Compare gas for mint and transfer against plain ERC-721 before choosing.",
+ "words": "batch mint gas saving azuki cheap minting multiple erc721 optimised",
+ "image": "pictures/erc-721a.svg",
+ "url": "https://github.com/chiru-labs/ERC721A/blob/main/docs/design.md",
+ "pick": "Pick this when people mint several at once.",
+ "ready": [
+  {
+   "name": "ERC721A",
+   "by": "Chiru Labs",
+   "url": "https://chiru-labs.github.io/ERC721A/",
+   "code": "https://github.com/chiru-labs/ERC721A",
+   "licence": "MIT",
+   "note": "Solidity. Cheap batch mints."
+  }
+ ],
+ "links": [
+  "erc-721",
+  "openzeppelin-contracts"
+ ],
+ "try": {
+  "off": "pictures/erc-721a-off.svg",
+  "on": "pictures/erc-721a-on.svg",
+  "see": "Five are minted. The bar is the fee: much shorter with batch minting."
+ },
+ "next": [
+  {
+   "ask": "How do you keep the sale fair?",
+   "of": [
+    "allowlist",
+    "reveal-nft",
+    "provenance-hash"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What can holders do with it?",
+   "of": [
+    "token-gating",
+    "burn-to-redeem",
+    "erc-4907",
+    "token-bound-account"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What about resales?",
+   "of": [
+    "royalties-nft",
+    "erc-721c",
+    "seaport",
+    "nft-marketplace-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "nft-bot-protection",
+    "reentrancy",
+    "access-control-bug",
+    "nft-wash-trading"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

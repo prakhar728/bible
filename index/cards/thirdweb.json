@@ -1,0 +1,63 @@
+{
+ "id": "thirdweb",
+ "topic": "nft-apps",
+ "name": "thirdweb",
+ "when": "either",
+ "say": "NFT tools without writing the contract",
+ "what": "A company's toolkit for EVM chains: token and NFT contracts you deploy from a dashboard, and an SDK with wallet login and file upload. Its products have changed a lot lately, and its old contracts repository is archived.",
+ "tell": "Deploy from the Tokens dashboard, not the older Contracts one, after checking the feature is still supported. Keep the contract address and admin keys yourself, test on a test network, and keep the secret key on the server.",
+ "words": "no code contracts drop marketplace dashboard web3 toolkit developer",
+ "image": "pictures/thirdweb.svg",
+ "url": "https://portal.thirdweb.com/tokens",
+ "pick": "Pick this for ready contracts plus one SDK on EVM chains.",
+ "ready": [
+  {
+   "name": "thirdweb SDK",
+   "by": "thirdweb",
+   "url": "https://portal.thirdweb.com",
+   "code": "https://github.com/thirdweb-dev/js",
+   "licence": "Apache-2.0",
+   "note": "TypeScript. Uses thirdweb hosted services."
+  }
+ ],
+ "links": [
+  "openzeppelin-contracts",
+  "embedded-wallet"
+ ],
+ "next": [
+  {
+   "ask": "How do you keep the sale fair?",
+   "of": [
+    "allowlist",
+    "reveal-nft"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What can holders do with it?",
+   "of": [
+    "token-gating",
+    "burn-to-redeem"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What about resales?",
+   "of": [
+    "royalties-nft",
+    "nft-marketplace-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "nft-bot-protection",
+    "key-compromise",
+    "nft-spam"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

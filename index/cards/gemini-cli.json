@@ -1,0 +1,56 @@
+{
+ "id": "gemini-cli",
+ "topic": "ai-coding",
+ "name": "Gemini CLI",
+ "when": "either",
+ "say": "Google's AI helper in the black window",
+ "what": "Google's open-source terminal agent. Since June 2026 free and personal Google AI accounts were moved to Antigravity CLI instead. Gemini CLI remains for company Code Assist licences and some API keys.",
+ "tell": "Check the account first: with a personal or free Google account use Antigravity CLI instead. With a Gemini Code Assist Standard or Enterprise licence, run Gemini CLI in the project folder, keep rules in GEMINI.md, turn sandboxing on and review changes.",
+ "words": "google gemini code assist command line agy moved replaced",
+ "image": "pictures/gemini-cli.svg",
+ "url": "https://github.com/google-gemini/gemini-cli",
+ "ready": [
+  {
+   "name": "Gemini CLI",
+   "by": "Google",
+   "url": "https://geminicli.com/docs/",
+   "code": "https://github.com/google-gemini/gemini-cli",
+   "licence": "Apache-2.0",
+   "note": "Company licences and API keys only now."
+  }
+ ],
+ "links": [
+  "antigravity",
+  "coding-agent",
+  "agents-md"
+ ],
+ "pick": "Pick this only if your company has a Gemini Code Assist licence.",
+ "next": [
+  {
+   "ask": "How do you get back if it breaks?",
+   "of": [
+    "commit",
+    "branch",
+    "git-worktree"
+   ]
+  },
+  {
+   "ask": "How do you check its work?",
+   "of": [
+    "test-as-guardrail",
+    "ai-generated-code-review",
+    "screenshot-feedback"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "hallucinated-package",
+    "prompt-injection",
+    "secret-in-prompt"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

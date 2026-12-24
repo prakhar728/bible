@@ -1,0 +1,33 @@
+{
+ "id": "icloud-sync",
+ "topic": "ios-deep",
+ "name": "iCloud sync",
+ "when": "later",
+ "say": "Same stuff on their iPhone and iPad",
+ "what": "Keeping your app’s data the same across one person’s Apple devices through their iCloud account. It takes their storage space, is not instant, and does not reach Android.",
+ "tell": "Decide what must sync. SwiftData or Core Data can sync whole records; iCloud key-value storage suits a few small settings. With SwiftData, avoid unique constraints and required relationships. Keep working with no iCloud account and test on two real devices.",
+ "words": "sync between devices ipad mac apple account across devices not syncing",
+ "image": "pictures/icloud-sync.svg",
+ "url": "https://developer.apple.com/documentation/swiftdata/syncing-model-data-across-a-persons-devices",
+ "try": {
+  "off": "pictures/icloud-sync-off.svg",
+  "on": "pictures/icloud-sync-on.svg",
+  "see": "An item is ticked on the phone. Watch the iPad."
+ },
+ "links": [
+  "cloudkit",
+  "offline-mode",
+  "local-first"
+ ],
+ "next": [
+  {
+   "ask": "What holds your data?",
+   "of": [
+    "swiftdata",
+    "core-data",
+    "cloudkit"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

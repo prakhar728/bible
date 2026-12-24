@@ -1,0 +1,29 @@
+{
+ "id": "react-context",
+ "topic": "react-deep",
+ "name": "Context",
+ "when": "later",
+ "say": "Every screen needs to know the theme",
+ "what": "Lets a piece near the top hand a value to anything below it, however deep, with no passing through the middle. Every reader redraws when the value changes, so busy data suits it badly.",
+ "tell": "Use context for values many distant components read and that rarely change, such as theme, language or the signed-in user. Split unrelated values into separate contexts. Try plain props or passing components as children first.",
+ "words": "usecontext createcontext provider theme share values deeply global without passing",
+ "image": "pictures/react-context.svg",
+ "url": "https://react.dev/learn/passing-data-deeply-with-context",
+ "pick": "Pick this for values that rarely change. It is built in.",
+ "links": [
+  "prop-drilling",
+  "global-state"
+ ],
+ "next": [
+  {
+   "ask": "Changes often? Which store instead?",
+   "of": [
+    "zustand",
+    "jotai",
+    "redux-toolkit"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

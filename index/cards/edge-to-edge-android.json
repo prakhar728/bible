@@ -1,0 +1,25 @@
+{
+ "id": "edge-to-edge-android",
+ "topic": "android-deep",
+ "name": "Edge to edge",
+ "aka": [
+  "Edge-to-edge"
+ ],
+ "when": "now",
+ "say": "My button is hiding behind the system bar",
+ "what": "Your app draws behind the status bar and navigation bar, to the very edges of the screen. Apps targeting Android 15 get this whether they planned it or not, so controls need padding.",
+ "tell": "Call enableEdgeToEdge in the activity and pad content with window insets (Compose: Scaffold’s padding, safeDrawingPadding). Let backgrounds and lists scroll behind the bars but keep buttons and text clear. Check with gesture and three-button navigation.",
+ "words": "insets status bar overlap navigation bar cut off full screen android 15 behind",
+ "image": "pictures/edge-to-edge-android.svg",
+ "try": {
+  "off": "pictures/edge-to-edge-android-off.svg",
+  "on": "pictures/edge-to-edge-android-on.svg",
+  "see": "On, the list runs behind the bars while the button stays clear."
+ },
+ "url": "https://developer.android.com/develop/ui/compose/system/insets",
+ "links": [
+  "safe-area",
+  "play-target-sdk"
+ ],
+ "colour": "#78cc8f"
+}

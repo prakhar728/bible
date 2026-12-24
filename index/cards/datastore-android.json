@@ -1,0 +1,22 @@
+{
+ "id": "datastore-android",
+ "topic": "android-deep",
+ "name": "DataStore",
+ "aka": [
+  "Jetpack DataStore"
+ ],
+ "when": "now",
+ "say": "Remember that they picked dark mode",
+ "what": "Jetpack’s small on-phone store for settings, saved in the background and read as a stream. It replaces SharedPreferences. It is not for big lists or searching.",
+ "tell": "Use Preferences DataStore for simple settings, or typed DataStore with a schema. Create one instance per file, update through updateData or edit, and keep values immutable. It is not encrypted: protect tokens separately, and use Room for records.",
+ "words": "settings preferences sharedpreferences key value save choice remember option",
+ "image": "pictures/datastore-android.svg",
+ "url": "https://developer.android.com/topic/libraries/architecture/datastore",
+ "pick": "For settings and small values, not lists.",
+ "links": [
+  "room-android",
+  "secure-storage-mobile",
+  "kotlin-flow"
+ ],
+ "colour": "#78cc8f"
+}

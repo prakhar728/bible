@@ -1,0 +1,18 @@
+{
+ "id": "reproducible-model-image",
+ "topic": "private-inference-deep",
+ "name": "Reproducible model image",
+ "when": "later",
+ "say": "Prove which model files are inside",
+ "what": "The model weights are packed into a read-only disk that anyone can rebuild byte for byte. Its fingerprint is checked as the files are read and tied to the attestation. It shows which files loaded, not that the model behaves well.",
+ "tell": "Pin the model by exact revision, build a read-only image with fixed tool versions, and put its dm-verity root hash in the measured configuration. Publish the recipe so others can rebuild it and compare. Tinfoil's Modelwrap does this for Hugging Face models.",
+ "words": "model weights hash dm-verity pinned revision measured disk modelwrap",
+ "image": "pictures/reproducible-model-image.svg",
+ "url": "https://github.com/tinfoilsh/modelwrap",
+ "links": [
+  "reproducible-build",
+  "verifiable-model-identity",
+  "model-supply-chain"
+ ],
+ "colour": "#a793f5"
+}

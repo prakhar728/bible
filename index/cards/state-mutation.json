@@ -1,0 +1,23 @@
+{
+ "id": "state-mutation",
+ "topic": "react-deep",
+ "name": "Mutating state",
+ "when": "now",
+ "say": "I changed the list but nothing happened",
+ "what": "Editing an object or list already held in state, instead of making a new one. React compares the old and new value, sees the very same thing, and may skip redrawing.",
+ "tell": "Treat state as read-only. Copy objects with spread, build arrays with map, filter or spread instead of push or splice, and copy every level you change. For deeply nested data, consider a helper such as Immer.",
+ "words": "mutate state push splice directly screen not updating same reference immutable update",
+ "image": "pictures/state-mutation.svg",
+ "try": {
+  "off": "pictures/state-mutation-off.svg",
+  "on": "pictures/state-mutation-on.svg",
+  "see": "Add an item. Off, the same box is edited and the screen ignores it. On, it updates."
+ },
+ "url": "https://react.dev/learn/updating-objects-in-state",
+ "links": [
+  "immutable-data",
+  "component-state",
+  "react-reducer"
+ ],
+ "colour": "#74a9f7"
+}

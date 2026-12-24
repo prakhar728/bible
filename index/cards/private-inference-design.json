@@ -1,0 +1,43 @@
+{
+ "id": "private-inference-design",
+ "topic": "private-inference-deep",
+ "name": "Private inference design",
+ "when": "now",
+ "say": "Plan an AI feature nobody can snoop on",
+ "what": "The set of choices that decide who can read a prompt: where the model runs, who hosts it, how the app checks it and what still leaks. Each answer changes the next, so decide them in order.",
+ "tell": "Write down who must not read the prompt before choosing anything. Then pick the design, the hardware, the host and the check the app makes before sending. List what still leaks, and word the privacy claim last so it matches what you built.",
+ "words": "confidential ai architecture secure llm plan no one reads prompts blueprint",
+ "image": "pictures/private-inference-design.svg",
+ "url": "https://security.apple.com/blog/private-cloud-compute/",
+ "links": [
+  "prompt-threat-model",
+  "private-ai-claims",
+  "private-inference"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "Who may see the prompts?",
+   "of": [
+    "on-device-model",
+    "tee-inference",
+    "zero-data-retention",
+    "on-device-first",
+    "self-hosted-model",
+    "private-cloud-compute",
+    "fhe-inference"
+   ]
+  },
+  {
+   "ask": "What could still leak?",
+   "of": [
+    "kv-cache-leak",
+    "timing-token-leak",
+    "inference-side-channel",
+    "private-tool-use",
+    "prompt-logging"
+   ],
+   "maybe": true
+  }
+ ]
+}

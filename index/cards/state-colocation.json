@@ -1,0 +1,37 @@
+{
+ "id": "state-colocation",
+ "topic": "react-deep",
+ "name": "Where state lives",
+ "when": "now",
+ "say": "Where should I keep this piece of data?",
+ "what": "Keep each piece of memory as close as possible to the parts that use it. Kept too high, one keystroke redraws half the app; kept too low, two parts can’t agree.",
+ "tell": "Put state in the component that uses it. If two need it, move it to their closest shared parent. Filters and tabs worth sharing belong in the address, server data in a data-loading library. Use context or a store only when distant parts truly need it.",
+ "words": "where to put state lift down local or global placement architecture",
+ "image": "pictures/state-colocation.svg",
+ "try": {
+  "off": "pictures/state-colocation-off.svg",
+  "on": "pictures/state-colocation-on.svg",
+  "see": "One key press. Off, state sits at the top and all redraws. On, only one part does."
+ },
+ "url": "https://kentcdodds.com/blog/state-colocation-will-make-your-react-app-faster",
+ "links": [
+  "component-state",
+  "state-management",
+  "rerender"
+ ],
+ "pick": "Start here: move data down next to what uses it.",
+ "next": [
+  {
+   "ask": "Who needs this data?",
+   "of": [
+    "component-state",
+    "lifting-state-up",
+    "url-state",
+    "server-state",
+    "react-context",
+    "global-state"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

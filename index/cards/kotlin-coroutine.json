@@ -1,0 +1,29 @@
+{
+ "id": "kotlin-coroutine",
+ "topic": "android-deep",
+ "name": "Coroutine",
+ "when": "now",
+ "say": "Wait for the server without freezing",
+ "what": "A piece of work that can pause while it waits and carry on later, without holding up the thread. Code still reads top to bottom. Slow work that never pauses still blocks.",
+ "tell": "Use suspend functions for network and disk work, launch them from a scope tied to a lifetime (viewModelScope, lifecycleScope), and move blocking calls to Dispatchers.IO. Avoid GlobalScope. Cancellation only works if the code checks for it or suspends.",
+ "words": "async await background suspend dispatchers non blocking concurrency ui freezes",
+ "image": "pictures/kotlin-coroutine.svg",
+ "url": "https://kotlinlang.org/docs/coroutines-basics.html",
+ "pick": "The recommended way to do waiting work on Android.",
+ "ready": [
+  {
+   "name": "kotlinx.coroutines",
+   "by": "JetBrains",
+   "url": "https://kotlinlang.org/docs/coroutines-overview.html",
+   "code": "https://github.com/Kotlin/kotlinx.coroutines",
+   "licence": "Apache-2.0",
+   "note": "The coroutine library for Kotlin."
+  }
+ ],
+ "links": [
+  "kotlin-flow",
+  "anr",
+  "viewmodel-android"
+ ],
+ "colour": "#78cc8f"
+}

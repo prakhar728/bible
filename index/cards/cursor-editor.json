@@ -1,0 +1,57 @@
+{
+ "id": "cursor-editor",
+ "topic": "ai-coding",
+ "name": "Cursor, now Grok Build",
+ "aka": [
+  "Grok Build",
+  "Cursor"
+ ],
+ "when": "either",
+ "say": "A code editor with the AI built right in",
+ "what": "A code editor where an agent plans, edits and runs commands beside your files, with a terminal version too. Since 30 November 2026 Cursor is called Grok Build; its maker is now part of SpaceX. Older guides still say Cursor.",
+ "tell": "Open the project folder in Grok Build (formerly Cursor). Keep project rules in AGENTS.md or the rules settings, use Plan Mode for larger work, and review the changes before accepting. Commit first: its checkpoints are not a replacement for git.",
+ "words": "cursor grok build anysphere spacex ide vs code alternative ai editor tab",
+ "image": "pictures/cursor-editor.svg",
+ "url": "https://grok.com/news/cursor-is-now-grok-build",
+ "links": [
+  "coding-agent",
+  "copilot-coding",
+  "devin-desktop"
+ ],
+ "pick": "Pick this if you want to watch and edit the files yourself.",
+ "next": [
+  {
+   "ask": "Where do your project rules go?",
+   "of": [
+    "agents-md",
+    "project-memory-file"
+   ]
+  },
+  {
+   "ask": "How do you get back if it breaks?",
+   "of": [
+    "commit",
+    "branch",
+    "git-worktree"
+   ]
+  },
+  {
+   "ask": "How do you check its work?",
+   "of": [
+    "test-as-guardrail",
+    "ai-generated-code-review",
+    "screenshot-feedback"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "hallucinated-package",
+    "prompt-injection",
+    "secret-in-prompt"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

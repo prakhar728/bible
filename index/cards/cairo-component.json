@@ -1,0 +1,23 @@
+{
+ "id": "cairo-component",
+ "topic": "starknet-deep",
+ "name": "Cairo component",
+ "when": "later",
+ "say": "Reuse one feature in many contracts",
+ "what": "A ready module with its own stored data, events and functions that you plug into a contract, such as ownership or a token. It can’t be deployed by itself: its code becomes part of your contract, including any mistake in it.",
+ "tell": "Put shared logic in a #[starknet::component] and embed it with component!, giving it its own substorage and event variant. Prefer OpenZeppelin’s components over writing your own. Test it through a small mock contract.",
+ "words": "module mixin reuse embed composability substorage ownable shared code",
+ "image": "pictures/cairo-component.svg",
+ "url": "https://www.starknet.io/cairo-book/ch103-02-00-composability-and-components.html",
+ "links": [
+  "openzeppelin-cairo",
+  "starknet-storage",
+  "cairo"
+ ],
+ "try": {
+  "off": "pictures/cairo-component-off.svg",
+  "on": "pictures/cairo-component-on.svg",
+  "see": "The same feature, typed out twice by hand or snapped in as one tested block."
+ },
+ "colour": "#a793f5"
+}

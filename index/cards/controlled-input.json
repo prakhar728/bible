@@ -1,0 +1,34 @@
+{
+ "id": "controlled-input",
+ "topic": "react-deep",
+ "name": "Controlled input",
+ "when": "now",
+ "say": "Only let them type what I allow",
+ "what": "A text box whose contents come from your app’s state, so every keystroke goes through your code, which can check or reshape it. You must update the state at once, or typing freezes.",
+ "tell": "Give the input both value and onChange, and set the state in the same handler, synchronously. Never switch between undefined and a string. If you only need the value on submit, leave the box uncontrolled with defaultValue and a name, and read it from the form data.",
+ "words": "controlled value onchange uncontrolled form field format typing",
+ "image": "pictures/controlled-input.svg",
+ "try": {
+  "off": "pictures/controlled-input-off.svg",
+  "on": "pictures/controlled-input-on.svg",
+  "see": "Digits only. Off, letters slip into the box. On, they bounce off."
+ },
+ "url": "https://react.dev/reference/react-dom/components/input",
+ "links": [
+  "form-library",
+  "form-actions",
+  "input-validation"
+ ],
+ "next": [
+  {
+   "ask": "A whole form? What handles it?",
+   "of": [
+    "form-actions",
+    "react-hook-form",
+    "tanstack-form"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

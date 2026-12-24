@@ -1,0 +1,53 @@
+{
+ "id": "antigravity",
+ "topic": "ai-coding",
+ "name": "Antigravity",
+ "when": "either",
+ "say": "Google's app where agents do the coding",
+ "what": "Google's coding agent, as a desktop app, a terminal tool and editor extensions. It can write a plan for you to approve, then edit, run and check in a built-in browser. Use is capped by your Google AI plan.",
+ "tell": "Open the project in Antigravity, keep rules in AGENTS.md or GEMINI.md, read the implementation plan before pressing Proceed, set permissions for commands, and review the diff before keeping it.",
+ "words": "google agy agent manager gemini command line successor desktop agents",
+ "image": "pictures/antigravity.svg",
+ "url": "https://antigravity.google/docs/overview",
+ "links": [
+  "gemini-cli",
+  "coding-agent",
+  "plan-mode"
+ ],
+ "pick": "Pick this if you use a personal Google AI account.",
+ "next": [
+  {
+   "ask": "Where do your project rules go?",
+   "of": [
+    "agents-md",
+    "project-memory-file"
+   ]
+  },
+  {
+   "ask": "How do you get back if it breaks?",
+   "of": [
+    "commit",
+    "branch",
+    "git-worktree"
+   ]
+  },
+  {
+   "ask": "How do you check its work?",
+   "of": [
+    "test-as-guardrail",
+    "ai-generated-code-review",
+    "screenshot-feedback"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "hallucinated-package",
+    "prompt-injection",
+    "secret-in-prompt"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "seaport",
+ "topic": "nft-apps",
+ "name": "Seaport",
+ "when": "either",
+ "say": "Swap my NFT for their money, all or nothing",
+ "what": "An open marketplace protocol from OpenSea. A seller signs an order listing what they give and what they must get, and the contract swaps both at once or not at all. A careless signature can give away a lot.",
+ "tell": "Use the published Seaport contract and seaport-js instead of writing your own swap. Show every offered item, payment, recipient and end time before signing. Give users a way to cancel one order, and all open orders by raising their counter.",
+ "words": "marketplace protocol orders offers listings swap buy sell opensea contract",
+ "image": "pictures/seaport.svg",
+ "url": "https://docs.opensea.io/docs/seaport",
+ "pick": "Pick this when you'd rather not write your own trading contract.",
+ "ready": [
+  {
+   "name": "Seaport",
+   "by": "OpenSea",
+   "url": "https://docs.opensea.io/docs/seaport",
+   "code": "https://github.com/ProjectOpenSea/seaport",
+   "licence": "MIT",
+   "note": "EVM contracts; seaport-js builds orders."
+  }
+ ],
+ "links": [
+  "nft-marketplace-contract",
+  "opensea-api",
+  "typed-data-signing"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "approval-phishing",
+    "signature-replay"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

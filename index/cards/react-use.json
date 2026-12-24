@@ -1,0 +1,18 @@
+{
+ "id": "react-use",
+ "topic": "react-deep",
+ "name": "use()",
+ "when": "later",
+ "say": "Wait for the data right inside the piece",
+ "what": "The use() function reads a promise or a context while rendering. With a promise, the nearest Suspense stand-in shows until it arrives. A promise created fresh on every render shows the stand-in again and again.",
+ "tell": "Read promises with use() only if they are cached or created outside rendering, for example passed down from a server component or a framework loader. Put a Suspense boundary and an error boundary above. Unlike hooks, use() may be called inside an if or a loop.",
+ "words": "use api promise await while rendering react19 read conditionally",
+ "image": "pictures/react-use.svg",
+ "url": "https://react.dev/reference/react/use",
+ "links": [
+  "suspense",
+  "server-components",
+  "error-boundary"
+ ],
+ "colour": "#74a9f7"
+}

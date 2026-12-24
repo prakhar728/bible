@@ -1,0 +1,23 @@
+{
+ "id": "app-group",
+ "topic": "ios-deep",
+ "name": "App group",
+ "when": "either",
+ "say": "My widget can’t see my app’s data",
+ "what": "A shared locker that your app, its widgets and extensions can all open. Without one, each keeps its own private storage. Only apps and extensions from your own developer team can join.",
+ "tell": "Turn on the App Groups capability for every target that needs the data, using the same group ID (it starts with “group.”). Then use UserDefaults(suiteName:) or the group’s shared folder. Don’t expect the widget to redraw until you ask it to reload.",
+ "words": "shared container widget data between targets suite group. not updating",
+ "image": "pictures/app-group.svg",
+ "url": "https://developer.apple.com/documentation/xcode/configuring-app-groups",
+ "try": {
+  "off": "pictures/app-group-off.svg",
+  "on": "pictures/app-group-on.svg",
+  "see": "The app saves a new number. Watch whether it reaches the widget."
+ },
+ "links": [
+  "home-screen-widget",
+  "share-extension",
+  "userdefaults"
+ ],
+ "colour": "#74a9f7"
+}

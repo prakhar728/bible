@@ -1,0 +1,23 @@
+{
+ "id": "metadata-freeze",
+ "topic": "nft-apps",
+ "name": "Metadata freeze",
+ "when": "later",
+ "say": "Promise the picture will never be swapped",
+ "what": "Locking a token's name and file link so nobody, the creator included, can change them. It only helps if the file behind the link can't change either, and a mistake stays for good.",
+ "tell": "Check every file first, then remove or permanently lock the functions that change the URI, and point to content-addressed or permanent storage. On Solana's Metaplex Core, add the ImmutableMetadata plugin. Say publicly whether metadata is frozen.",
+ "words": "immutable lock permanent uri cannot change rug swap image frozen",
+ "image": "pictures/metadata-freeze.svg",
+ "url": "https://www.metaplex.com/docs/smart-contracts/core/plugins/immutable-metadata",
+ "links": [
+  "nft-metadata",
+  "dynamic-nft",
+  "nft-storage-choice"
+ ],
+ "try": {
+  "off": "pictures/metadata-freeze-off.svg",
+  "on": "pictures/metadata-freeze-on.svg",
+  "see": "Someone tries to swap the art. Off, it changes. On, the lock holds."
+ },
+ "colour": "#ee8db6"
+}

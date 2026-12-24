@@ -1,0 +1,28 @@
+{
+ "id": "react-compiler",
+ "topic": "react-deep",
+ "name": "React Compiler",
+ "when": "either",
+ "say": "Make it faster without me hand-tuning it",
+ "what": "A build step that reads your components and adds the caching for you, so unchanged parts aren’t worked out again. It skips code that breaks React’s rules, and it won’t fix a slow server.",
+ "tell": "Turn on React Compiler with your framework’s or bundler’s setting, together with the React hooks linter, and fix what it reports. On an existing app, roll it out gradually and test before removing hand-written useMemo or useCallback. It supports React 17 and newer.",
+ "words": "auto babel forget automatic usememo usecallback optimise speed",
+ "image": "pictures/react-compiler.svg",
+ "url": "https://react.dev/learn/react-compiler/introduction",
+ "pick": "The default choice for new apps: it does the caching for you.",
+ "ready": [
+  {
+   "name": "React Compiler",
+   "by": "React team",
+   "url": "https://react.dev/learn/react-compiler/installation",
+   "code": "https://github.com/react/react",
+   "licence": "MIT",
+   "note": "Babel plugin, set up through your bundler."
+  }
+ ],
+ "links": [
+  "memoisation-react",
+  "rerender"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "swr-library",
+ "topic": "react-deep",
+ "name": "SWR library",
+ "when": "either",
+ "say": "Show what we had while you fetch new",
+ "what": "A small React library for loading server data. It shows the saved copy at once, asks the server again, then swaps in the fresh answer. People may briefly see old data.",
+ "tell": "Load server data with useSWR(key, fetcher): make the key unique per request, make the fetcher throw on a failed response, and handle loading and error states. After a change, call mutate so the screen refreshes. Do not copy the data into your own state.",
+ "words": "useswr data fetching revalidate refetch on focus reload fresh stale data",
+ "image": "pictures/swr-library.svg",
+ "url": "https://swr.vercel.app/docs/getting-started",
+ "pick": "Pick this for a small, simple way to load and cache data.",
+ "ready": [
+  {
+   "name": "SWR",
+   "by": "Vercel",
+   "url": "https://swr.vercel.app",
+   "code": "https://github.com/vercel/swr",
+   "licence": "MIT",
+   "note": "For React. Small, with a shared cache."
+  }
+ ],
+ "links": [
+  "stale-while-revalidate",
+  "server-state",
+  "tanstack-query"
+ ],
+ "colour": "#74a9f7"
+}

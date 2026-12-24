@@ -1,0 +1,29 @@
+{
+ "id": "opensea-api",
+ "topic": "nft-apps",
+ "name": "OpenSea API",
+ "when": "either",
+ "say": "Show marketplace listings in my own app",
+ "what": "OpenSea's web service for reading collections, NFTs, listings and offers, and for building trades. It needs a key and limits how often you may ask, and it is one company's service with its own terms.",
+ "tell": "Call it from your server, never with the key in browser or phone code. Read the rate-limit headers, wait after a 429 and cache traits and collection details. Free instant keys expire after 7 days, so create a full key for a real app.",
+ "words": "marketplace listings offers floor collection data rate limit developer",
+ "image": "pictures/opensea-api.svg",
+ "url": "https://docs.opensea.io/reference/api-keys",
+ "pick": "Pick this to read or create OpenSea listings and offers.",
+ "ready": [
+  {
+   "name": "OpenSea SDK",
+   "by": "OpenSea",
+   "url": "https://docs.opensea.io/reference/api-overview",
+   "code": "https://github.com/ProjectOpenSea/opensea-sdk",
+   "licence": "MIT",
+   "note": "TypeScript. Needs an OpenSea API key."
+  }
+ ],
+ "links": [
+  "seaport",
+  "nft-api",
+  "rate"
+ ],
+ "colour": "#ee8db6"
+}

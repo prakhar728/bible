@@ -1,0 +1,19 @@
+{
+ "id": "workmanager",
+ "topic": "android-deep",
+ "name": "WorkManager",
+ "when": "now",
+ "say": "Upload it even if they close the app",
+ "what": "Android’s tool for jobs that must get done later, even after the app closes or the phone restarts, such as uploading photos. You can ask for Wi-Fi or charging first. It won’t run at an exact minute.",
+ "tell": "Put each job in a Worker, make it safe to run twice, set constraints and a retry backoff, and enqueue it under a unique name so it isn’t queued twice. Repeating work runs at most every 15 minutes. For alarms at an exact time, use AlarmManager.",
+ "words": "run later periodic task sync later survive reboot schedule upload jobscheduler",
+ "image": "pictures/workmanager.svg",
+ "url": "https://developer.android.com/develop/background-work/background-tasks/persistent",
+ "pick": "The usual choice for work that can wait a bit.",
+ "links": [
+  "background-sync",
+  "foreground-service",
+  "doze-mode"
+ ],
+ "colour": "#78cc8f"
+}

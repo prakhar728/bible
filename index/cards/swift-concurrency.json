@@ -1,0 +1,23 @@
+{
+ "id": "swift-concurrency",
+ "topic": "ios-deep",
+ "name": "Swift concurrency",
+ "when": "now",
+ "say": "Stop the screen freezing while it loads",
+ "what": "Swift’s built-in way to do slow work, such as downloading, without blocking the screen: async, await, tasks and actors. Its checks catch most data races while you build, and the errors take some learning.",
+ "tell": "Use async/await for slow work and start it from .task in SwiftUI. Keep screen code on the main actor, move heavy work off it, and protect shared data with an actor. Turn on the Swift 6 language mode for data-race checks.",
+ "words": "async await actor mainactor task background ui hang sendable data race",
+ "image": "pictures/swift-concurrency.svg",
+ "url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/concurrency/",
+ "try": {
+  "off": "pictures/swift-concurrency-off.svg",
+  "on": "pictures/swift-concurrency-on.svg",
+  "see": "Both download the same file. Watch the list under the finger."
+ },
+ "links": [
+  "swift-lang",
+  "instruments-profiler",
+  "memory-leak"
+ ],
+ "colour": "#74a9f7"
+}

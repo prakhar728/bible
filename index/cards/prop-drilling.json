@@ -1,0 +1,29 @@
+{
+ "id": "prop-drilling",
+ "topic": "react-deep",
+ "name": "Prop drilling",
+ "when": "later",
+ "say": "I’m passing this down through five layers",
+ "what": "Handing a value through pieces that don’t use it, only so it reaches one deep down. It isn’t a bug and is easy to follow, but long chains make every change touch many files.",
+ "tell": "Accept a few layers of props. When it hurts, first pass ready-made elements in as children so the middle layers need not know the value. Then use context for rarely changing values, or a small store for busy ones.",
+ "words": "passing values deeply threading through layers middle pieces problem",
+ "image": "pictures/prop-drilling.svg",
+ "url": "https://react.dev/learn/passing-data-deeply-with-context",
+ "links": [
+  "props",
+  "state-colocation"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "children-prop",
+    "react-context",
+    "zustand",
+    "jotai"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

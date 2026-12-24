@@ -1,0 +1,24 @@
+{
+ "id": "use-transition",
+ "topic": "react-deep",
+ "name": "Transition",
+ "when": "later",
+ "say": "Keep it clickable while the new tab loads",
+ "what": "You mark an update as not urgent, so React prepares it in the background and lets newer clicks interrupt it. The old screen stays until the new one is ready. It doesn’t make the work itself faster.",
+ "tell": "Wrap slow view changes in startTransition, from useTransition if you want an isPending flag to show progress. Do not use it for the text of an input. After an await, wrap the following state updates in startTransition again.",
+ "words": "usetransition starttransition ispending non-urgent update interruptible responsive",
+ "image": "pictures/use-transition.svg",
+ "try": {
+  "off": "pictures/use-transition-off.svg",
+  "on": "pictures/use-transition-on.svg",
+  "see": "Tap a slow tab, then another. Off, the second tap waits. On, it wins at once."
+ },
+ "url": "https://react.dev/reference/react/useTransition",
+ "links": [
+  "use-deferred-value",
+  "suspense",
+  "interaction-to-next-paint"
+ ],
+ "pick": "Pick this when your own click starts the slow change.",
+ "colour": "#74a9f7"
+}

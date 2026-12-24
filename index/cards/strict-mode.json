@@ -1,0 +1,19 @@
+{
+ "id": "strict-mode",
+ "topic": "react-deep",
+ "name": "Strict Mode",
+ "when": "now",
+ "say": "Why does everything run twice?",
+ "what": "A development-only check that deliberately draws components twice and sets up, tears down and sets up effects again, to flush out hidden bugs. The live site does not do this.",
+ "tell": "Leave <StrictMode> on. If running twice breaks something, fix the cause: keep rendering pure, and give each effect a cleanup that fully undoes it. Do not add flags to make an effect run only once.",
+ "words": "useeffect runs twice double console log twice development strictmode",
+ "image": "pictures/strict-mode.svg",
+ "url": "https://react.dev/reference/react/StrictMode",
+ "seen": "A new React app logs your messages twice.",
+ "links": [
+  "effect-hook",
+  "effect-cleanup",
+  "pure-function"
+ ],
+ "colour": "#74a9f7"
+}

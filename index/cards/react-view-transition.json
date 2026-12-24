@@ -1,0 +1,24 @@
+{
+ "id": "react-view-transition",
+ "topic": "react-deep",
+ "name": "ViewTransition",
+ "when": "either",
+ "say": "Animate the change from one view to the next",
+ "what": "React’s wrapper around the browser’s view transitions: items fade, move or grow between two states. Only updates marked as a Transition animate, it works on web pages only, and you must handle reduced motion.",
+ "tell": "With React 19.3 or newer, wrap the changing part in <ViewTransition> and make the change inside startTransition, or through Suspense. Give matching elements the same unique name to morph one into the other. Turn motion off under prefers-reduced-motion in CSS.",
+ "words": "viewtransition react19 morph page animation between screens",
+ "image": "pictures/react-view-transition.svg",
+ "try": {
+  "off": "pictures/react-view-transition-off.svg",
+  "on": "pictures/react-view-transition-on.svg",
+  "see": "A thumbnail opens. Off, it jumps to full size. On, it grows there."
+ },
+ "url": "https://react.dev/reference/react/ViewTransition",
+ "pick": "Pick this for moving between screens with no extra library.",
+ "links": [
+  "view-transitions",
+  "shared-element-transition",
+  "use-transition"
+ ],
+ "colour": "#74a9f7"
+}

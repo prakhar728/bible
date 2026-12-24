@@ -1,0 +1,39 @@
+{
+ "id": "cairo-security",
+ "topic": "starknet-deep",
+ "name": "Cairo mistakes",
+ "when": "now",
+ "say": "How do Cairo contracts get hacked?",
+ "what": "The usual holes: anyone can call an admin function, setup can be run twice, a message from Ethereum isn’t checked, felt maths wraps around, or a loop grows until the contract stops working. Proofs don’t catch any of these.",
+ "tell": "List every function that changes money, settings or code and test that strangers are refused. Allow setup once. Check the sender in every l1_handler, use integer types for maths, cap loops, check token transfer results, and get an outside review.",
+ "words": "vulnerabilities hacks bugs audit pitfalls security exploit initializer contract safety",
+ "image": "pictures/cairo-security.svg",
+ "url": "https://www.starknet.io/cairo-book/ch104-01-general-recommendations.html",
+ "links": [
+  "cairo-felt",
+  "l1-l2-messaging",
+  "smart-contract-audit"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "reentrancy",
+    "denial-of-service-contract",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "openzeppelin-cairo",
+    "cairo-testing",
+    "smart-contract-audit",
+    "bug-bounty-contract"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

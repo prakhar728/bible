@@ -1,0 +1,18 @@
+{
+ "id": "cairo-executable",
+ "topic": "starknet-deep",
+ "name": "Cairo program proof",
+ "when": "later",
+ "say": "Prove my code gave this answer",
+ "what": "Cairo can also run programs outside any contract and prove the run, so others can check it without redoing it. Scarb warns that the Stwo prover does not yet guarantee soundness, so don’t rest money on your own proofs without expert review.",
+ "tell": "Add an executable target and one #[executable] function, run scarb execute, then scarb prove and scarb verify. Check which program and public inputs were proved. The soundness warning is about Stwo itself, not just Scarb. Don’t assume a proof hides inputs.",
+ "words": "provable computation off chain execute receipt zk run verify",
+ "image": "pictures/cairo-executable.svg",
+ "url": "https://docs.swmansion.com/scarb/docs/extensions/prove-and-verify.html",
+ "links": [
+  "stwo",
+  "zkvm",
+  "public-inputs"
+ ],
+ "colour": "#a793f5"
+}

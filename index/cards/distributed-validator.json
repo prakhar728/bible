@@ -1,0 +1,24 @@
+{
+ "id": "distributed-validator",
+ "topic": "node-running",
+ "name": "Distributed validator",
+ "when": "later",
+ "say": "Keep validating if one machine dies",
+ "what": "One validator run by a group of machines. Each holds only a share of the key, and enough of them, such as 3 of 4, must agree to sign. One can fail or be hacked without stopping the rest. It adds cost and coordination.",
+ "tell": "Use an established DVT system (Obol, SSV), put the machines in different places with different clients, create the shares with its key ceremony, and test losing one machine on a testnet first. Check each project's current terms and fees.",
+ "words": "dvt obol charon ssv key shares cluster threshold",
+ "image": "pictures/distributed-validator.svg",
+ "try": {
+  "off": "pictures/distributed-validator-off.svg",
+  "on": "pictures/distributed-validator-on.svg",
+  "see": "One machine fails. Off, the validator stops. On, the other three still sign."
+ },
+ "url": "https://ethereum.org/staking/dvt/",
+ "pick": "Pick this so one broken machine can't stop you or leak the key.",
+ "links": [
+  "threshold-signature",
+  "validator-key-safety",
+  "client-diversity"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "react-activity",
+ "topic": "react-deep",
+ "name": "Activity",
+ "when": "later",
+ "say": "Hide the tab but keep what I typed",
+ "what": "A wrapper that hides part of the screen without throwing it away, so typed text and scroll position come back. Its effects are stopped while hidden, and hidden content still uses memory.",
+ "tell": "Wrap panels people switch back to in <Activity mode={visible ? \"visible\" : \"hidden\"}> (React 19.2 or newer) instead of removing them. Check that effects clean up properly, and pause video or audio yourself in a layout effect cleanup, since hidden elements stay in the page.",
+ "words": "keep state hidden tab preserve offscreen keep alive display none",
+ "image": "pictures/react-activity.svg",
+ "try": {
+  "off": "pictures/react-activity-off.svg",
+  "on": "pictures/react-activity-on.svg",
+  "see": "Switch tabs and come back. Off, the typed text is gone. On, it waited."
+ },
+ "url": "https://react.dev/reference/react/Activity",
+ "links": [
+  "component-state",
+  "effect-cleanup"
+ ],
+ "colour": "#74a9f7"
+}

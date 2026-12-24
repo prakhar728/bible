@@ -1,0 +1,18 @@
+{
+ "id": "private-billing",
+ "topic": "private-inference-deep",
+ "name": "Billing without prompts",
+ "when": "later",
+ "say": "Charge for usage without reading anything",
+ "what": "If the gateway can't read prompts, it can't count words in them. The sealed server reports just the numbers: tokens, model and time. Those still say something about what a user is doing.",
+ "tell": "Count tokens inside the attested server and send the gateway only totals, model name and a request ID, in headers or a signed receipt. Bill from those, never by decrypting. Keep as little per user as billing needs, delete it on a schedule, and list these fields in your privacy notice.",
+ "words": "usage metering token count encrypted gateway charge without content quota",
+ "image": "pictures/private-billing.svg",
+ "url": "https://docs.tinfoil.sh/guides/proxy-server",
+ "links": [
+  "usage-based-billing",
+  "private-token-ai",
+  "encrypted-prompt"
+ ],
+ "colour": "#a793f5"
+}

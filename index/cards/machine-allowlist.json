@@ -1,0 +1,27 @@
+{
+ "id": "machine-allowlist",
+ "topic": "private-inference-deep",
+ "name": "Machine allowlist",
+ "aka": [
+  "Machine ID pinning"
+ ],
+ "when": "later",
+ "say": "Only talk to servers we know are locked up",
+ "what": "Besides checking the proof, the app accepts only named physical chips, such as those in a data centre with guards. It blunts stolen or forged proofs from elsewhere, but you now trust whoever writes the list.",
+ "tell": "Pin the hardware IDs from the attestation to an allow list built where you control or audit physical access, ship the list with the verifier, and remove machines quickly. Keep the firmware and revocation checks: this adds to them.",
+ "words": "machine id pin allowed chips physical attack defence tee.fail known hardware only",
+ "image": "pictures/machine-allowlist.svg",
+ "seen": "Privatemode lists it as its answer to the TEE.fail attack.",
+ "try": {
+  "off": "pictures/machine-allowlist-off.svg",
+  "on": "pictures/machine-allowlist-on.svg",
+  "see": "Off, a forged proof from an unknown machine passes. On, its ID isn't listed."
+ },
+ "url": "https://docs.privatemode.ai/security/hw-integrity/",
+ "links": [
+  "physical-attack-tee",
+  "microcode-update-tcb",
+  "gpu-attestation"
+ ],
+ "colour": "#a793f5"
+}

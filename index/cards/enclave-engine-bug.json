@@ -1,0 +1,29 @@
+{
+ "id": "enclave-engine-bug",
+ "topic": "private-inference-deep",
+ "name": "Bug inside the enclave",
+ "when": "now",
+ "say": "What if the locked box has a hole inside?",
+ "what": "Sealed hardware keeps the host out, not an attacker who breaks the software inside through the requests it accepts. The proof still passes, because the flawed code is exactly the code that was expected.",
+ "tell": "Treat the model server as exposed: patch it, turn off admin and weight-loading routes, allow only the calls you use, require keys on internal ones and block outbound traffic. Keep logs and other systems out of its reach, and publish which release fixes each flaw.",
+ "words": "inference server vulnerability rce admin api attestation passes anyway breach hacked",
+ "image": "pictures/enclave-engine-bug.svg",
+ "seen": "NEAR AI reported one such break-in in November 2026.",
+ "url": "https://near.ai/blog/security-incident-report-sglang-vulnerability",
+ "links": [
+  "tee-inference",
+  "security-check",
+  "threat-model-tee"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "How do you limit the damage?",
+   "of": [
+    "egress-filtering",
+    "network-segmentation",
+    "no-operator-access"
+   ]
+  }
+ ]
+}

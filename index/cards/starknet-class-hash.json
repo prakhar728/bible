@@ -1,0 +1,18 @@
+{
+ "id": "starknet-class-hash",
+ "topic": "starknet-deep",
+ "name": "Class hash",
+ "when": "either",
+ "say": "The long ID of my contract’s code",
+ "what": "On Starknet the code (a class) is registered once, and contracts are deployed from it. The class hash is the fingerprint of that code. Many contracts can share one class, each with its own address and storage.",
+ "tell": "Declare the built class first, then deploy instances by its class hash. Record each hash with the source commit and compiler version that made it, and verify the source on an explorer. Changing any code gives a new hash.",
+ "words": "declare deploy instance fingerprint code id contract identifier blueprint",
+ "image": "pictures/starknet-class-hash.svg",
+ "url": "https://www.starknet.io/cairo-book/ch100-01-contracts-classes-and-instances.html",
+ "links": [
+  "replace-class",
+  "cairo-sierra",
+  "source-verification"
+ ],
+ "colour": "#a793f5"
+}

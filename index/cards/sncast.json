@@ -1,0 +1,46 @@
+{
+ "id": "sncast",
+ "topic": "starknet-deep",
+ "name": "sncast",
+ "when": "now",
+ "say": "Put my contract on Starknet by command",
+ "what": "The command-line tool in Starknet Foundry: create accounts, declare and deploy contracts, call them and verify the source. It signs only with Stark-curve keys, directly or through a Ledger.",
+ "tell": "Deploy with sncast: declare the contract, then deploy its class hash. Keep the key in an encrypted keystore or a Ledger, never on the command line or in git. Put network and account in snfoundry.toml, and rehearse on Sepolia first.",
+ "words": "cli deploy declare invoke call script command line snfoundry",
+ "image": "pictures/sncast.svg",
+ "url": "https://foundry-rs.github.io/starknet-foundry/starknet/sncast-overview.html",
+ "links": [
+  "starknet-foundry",
+  "starknet-class-hash",
+  "starkli"
+ ],
+ "pick": "The usual command-line tool for Starknet today.",
+ "ready": [
+  {
+   "name": "Starknet Foundry",
+   "by": "foundry-rs",
+   "url": "https://foundry-rs.github.io/starknet-foundry/",
+   "code": "https://github.com/foundry-rs/starknet-foundry",
+   "licence": "MIT",
+   "note": "Includes sncast and the snforge tester."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you rehearse it?",
+   "of": [
+    "starknet-devnet",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "What after deploying?",
+   "of": [
+    "source-verification",
+    "mainnet-launch-checklist"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

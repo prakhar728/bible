@@ -1,0 +1,31 @@
+{
+ "id": "compose-state",
+ "topic": "android-deep",
+ "name": "Compose state",
+ "aka": [
+  "State in Compose"
+ ],
+ "when": "now",
+ "say": "The screen should change when my data does",
+ "what": "A value that Jetpack Compose watches. Change it and the parts of the screen that read it are drawn again by themselves. A plain variable changes nothing on screen.",
+ "tell": "Keep changing values in observable state (mutableStateOf with remember, or a StateFlow collected with collectAsStateWithLifecycle). Pass values down and events up (state hoisting). Use rememberSaveable for small things that must survive rotation or the app being restarted by the system.",
+ "words": "mutablestateof remember screen not updating refresh value ui does not change hoisting",
+ "image": "pictures/compose-state.svg",
+ "url": "https://developer.android.com/develop/ui/compose/state",
+ "links": [
+  "recomposition",
+  "process-death",
+  "jetpack-compose"
+ ],
+ "next": [
+  {
+   "ask": "Where does the screen’s data live?",
+   "of": [
+    "viewmodel-android",
+    "datastore-android",
+    "room-android"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

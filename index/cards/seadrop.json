@@ -1,0 +1,66 @@
+{
+ "id": "seadrop",
+ "topic": "nft-apps",
+ "name": "SeaDrop",
+ "when": "either",
+ "say": "A drop page on OpenSea with ready contracts",
+ "what": "OpenSea's open-source contracts for first sales on EVM chains: timed stages, allowlists and per-wallet limits, used by its Studio drop pages. A new version is still in development.",
+ "tell": "Use the deployed version OpenSea supports for your token type, not the unaudited v3. Set every stage, price and limit, include the required public stage, rehearse on a test network, and check current platform fees.",
+ "words": "opensea studio drop primary sale presale stages mint page public",
+ "image": "pictures/seadrop.svg",
+ "url": "https://docs.opensea.io/docs/seadrop",
+ "pick": "Pick this to sell on an OpenSea drop page from your own contract.",
+ "ready": [
+  {
+   "name": "SeaDrop",
+   "by": "OpenSea",
+   "url": "https://docs.opensea.io/docs/seadrop",
+   "code": "https://github.com/ProjectOpenSea/seadrop",
+   "licence": "MIT",
+   "note": "Solidity. Powers OpenSea drops."
+  }
+ ],
+ "links": [
+  "allowlist",
+  "nft-mint",
+  "seaport"
+ ],
+ "next": [
+  {
+   "ask": "How do you keep the sale fair?",
+   "of": [
+    "allowlist",
+    "reveal-nft",
+    "provenance-hash"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What can holders do with it?",
+   "of": [
+    "token-gating",
+    "burn-to-redeem",
+    "token-bound-account"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Where can holders resell it?",
+   "of": [
+    "seaport",
+    "nft-marketplace-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "nft-bot-protection",
+    "nft-wash-trading",
+    "nft-spam"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

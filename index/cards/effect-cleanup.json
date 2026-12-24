@@ -1,0 +1,34 @@
+{
+ "id": "effect-cleanup",
+ "topic": "react-deep",
+ "name": "Effect cleanup",
+ "when": "now",
+ "say": "Stop the timer when I leave the page",
+ "what": "The function an effect hands back to undo what it started: close the connection, clear the timer, remove the listener. It runs before the effect runs again and when the piece is removed.",
+ "tell": "Every effect that subscribes, connects or starts a timer must return a function that undoes exactly that. For fetches inside effects, abort the request or ignore a late answer, so an old reply cannot overwrite a new one.",
+ "words": "cleanup return useeffect unsubscribe clearinterval abortcontroller unmount leak",
+ "image": "pictures/effect-cleanup.svg",
+ "try": {
+  "off": "pictures/effect-cleanup-off.svg",
+  "on": "pictures/effect-cleanup-on.svg",
+  "see": "Leave the room. Off, the tap keeps running. On, it shuts itself off."
+ },
+ "url": "https://react.dev/learn/synchronizing-with-effects",
+ "links": [
+  "effect-hook",
+  "memory-leak",
+  "strict-mode"
+ ],
+ "next": [
+  {
+   "ask": "Fetching data? What can do it for you?",
+   "of": [
+    "tanstack-query",
+    "swr-library",
+    "server-components"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

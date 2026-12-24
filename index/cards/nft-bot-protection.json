@@ -1,0 +1,32 @@
+{
+ "id": "nft-bot-protection",
+ "topic": "nft-apps",
+ "name": "Bots at mint",
+ "when": "now",
+ "say": "Stop bots grabbing the whole drop",
+ "what": "Scripts can call a mint contract directly and take many items before people click. A per-wallet limit helps, but one bot can use many wallets, and a check only on your web page is simply skipped.",
+ "tell": "Enforce rules in the contract or program: an allowlist, a per-wallet cap, or a signature your server gives only after its own checks. Keep unrevealed traits off public links. Solana: Candy Guard's third-party signer and bot tax.",
+ "words": "snipe sniping mint bots drop sold out instantly guard scripts",
+ "image": "pictures/nft-bot-protection.svg",
+ "url": "https://www.metaplex.com/docs/smart-contracts/core-candy-machine/anti-bot-protection-best-practices",
+ "links": [
+  "bot-abuse",
+  "sybil-attack",
+  "nft-mint"
+ ],
+ "try": {
+  "off": "pictures/nft-bot-protection-off.svg",
+  "on": "pictures/nft-bot-protection-on.svg",
+  "see": "Three buyers and a bot want three items. See who ends up with them."
+ },
+ "next": [
+  {
+   "ask": "What makes it fairer?",
+   "of": [
+    "allowlist",
+    "reveal-nft"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

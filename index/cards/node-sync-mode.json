@@ -1,0 +1,23 @@
+{
+ "id": "node-sync-mode",
+ "topic": "node-running",
+ "name": "Sync mode",
+ "when": "later",
+ "say": "Why does my new node take so long?",
+ "what": "How a new node catches up. Full sync replays every block from the start and checks each step. Snap sync downloads a recent copy of the state and carries on from there: far quicker, with more taken on trust.",
+ "tell": "Keep the client's default unless you have a reason. Geth: snap sync is the default; --syncmode full replays everything. Either way the node is not ready until it reports it has finished syncing, so wait before using it.",
+ "words": "sync full sync initial catch up download days slow first start",
+ "image": "pictures/node-sync-mode.svg",
+ "try": {
+  "off": "pictures/node-sync-mode-off.svg",
+  "on": "pictures/node-sync-mode-on.svg",
+  "see": "Off, it replays every block. On, it fetches recent state and only follows the newest."
+ },
+ "url": "https://geth.ethereum.org/docs/fundamentals/sync-modes",
+ "links": [
+  "checkpoint-sync",
+  "snapshot-sync-node",
+  "full-node"
+ ],
+ "colour": "#74a9f7"
+}

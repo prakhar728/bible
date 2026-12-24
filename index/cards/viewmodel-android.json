@@ -1,0 +1,35 @@
+{
+ "id": "viewmodel-android",
+ "topic": "android-deep",
+ "name": "ViewModel",
+ "when": "now",
+ "say": "Don’t lose my data when I rotate the phone",
+ "what": "A holder for one screen’s data and logic that outlives the screen being rebuilt, for example on rotation. It does not survive the system killing the app to free memory.",
+ "tell": "Give each screen a ViewModel that exposes one read-only state object and takes events as function calls. Start slow work in viewModelScope. Keep Context and UI objects out of it. Save what must survive process death with SavedStateHandle or on disk.",
+ "words": "rotate screen lose data mvvm screen logic state holder configuration change survive",
+ "image": "pictures/viewmodel-android.svg",
+ "url": "https://developer.android.com/topic/libraries/architecture/viewmodel",
+ "pick": "The usual home for a screen’s data and logic.",
+ "links": [
+  "process-death",
+  "kotlin-coroutine"
+ ],
+ "next": [
+  {
+   "ask": "How does the screen watch it?",
+   "of": [
+    "kotlin-flow",
+    "compose-state"
+   ]
+  },
+  {
+   "ask": "Who hands it what it needs?",
+   "of": [
+    "hilt",
+    "koin"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "checkpoint-sync",
+ "topic": "node-running",
+ "name": "Checkpoint sync",
+ "when": "now",
+ "say": "Start my node from today, not from 2015",
+ "what": "An Ethereum consensus client starts from a recent finalized state given by a node you trust, and follows the chain within minutes instead of replaying it for days. A wrong source could put you on the wrong chain.",
+ "tell": "Give the consensus client a checkpoint sync URL (Lighthouse, Prysm, Teku: --checkpoint-sync-url) from a source you trust. Then compare its finalized root with a second, unrelated provider before relying on it.",
+ "words": "weak subjectivity trusted endpoint finalized state quick start genesis days syncing",
+ "image": "pictures/checkpoint-sync.svg",
+ "try": {
+  "off": "pictures/checkpoint-sync-off.svg",
+  "on": "pictures/checkpoint-sync-on.svg",
+  "see": "Off, the node grinds from the very first block. On, it starts at a trusted flag near now."
+ },
+ "url": "https://prysm.offchainlabs.com/docs/setup/checkpoint-sync/",
+ "links": [
+  "execution-consensus-pair",
+  "finality",
+  "node-sync-mode"
+ ],
+ "colour": "#74a9f7"
+}

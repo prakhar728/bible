@@ -1,0 +1,29 @@
+{
+ "id": "geth",
+ "topic": "node-running",
+ "name": "Geth",
+ "when": "either",
+ "say": "Give me the Ethereum node most people use",
+ "what": "Ethereum execution client written in Go, long the most widely used. Guides and tools for it are everywhere. That popularity is also the catch: a serious bug in a very common client affects far more of the network.",
+ "tell": "Run it beside a consensus client. The default snap sync makes a full node. Keep JSON-RPC on localhost. Check client diversity figures first: if Geth is still the biggest share, validators should pick another execution client.",
+ "words": "golang execution client el default standard reference",
+ "image": "pictures/geth.svg",
+ "url": "https://geth.ethereum.org/docs/getting-started",
+ "ready": [
+  {
+   "name": "Geth",
+   "by": "go-ethereum team",
+   "url": "https://geth.ethereum.org",
+   "code": "https://github.com/ethereum/go-ethereum",
+   "licence": "LGPL-3.0",
+   "note": "Go. The programs in cmd/ are GPL-3.0."
+  }
+ ],
+ "pick": "Pick this for the most guides and tools around it.",
+ "links": [
+  "execution-consensus-pair",
+  "client-diversity",
+  "node-sync-mode"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "private-tool-use",
+ "topic": "private-inference-deep",
+ "name": "Private tool calls",
+ "when": "now",
+ "say": "Will a web search give my question away?",
+ "what": "A sealed model that searches the web or calls a tool sends words out of the seal. The search company or tool sees the query, even if it doesn't learn who asked.",
+ "tell": "Make each outside tool opt-in and say which company receives what. Call tools from inside the attested server, share one account so users aren't told apart, strip personal details from queries, choose providers that keep nothing, and treat results as untrusted input.",
+ "words": "agent web search leak mcp query leaves the box third-party lookup",
+ "image": "pictures/private-tool-use.svg",
+ "try": {
+  "off": "pictures/private-tool-use-off.svg",
+  "on": "pictures/private-tool-use-on.svg",
+  "see": "Off, the raw question goes to the search company. On, details are stripped first."
+ },
+ "url": "https://docs.tinfoil.sh/guides/web-search",
+ "links": [
+  "web-search-tool",
+  "local-redaction",
+  "prompt-injection"
+ ],
+ "colour": "#a793f5"
+}

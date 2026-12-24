@@ -1,0 +1,55 @@
+{
+ "id": "prompt-threat-model",
+ "topic": "private-inference-deep",
+ "name": "Who can see the prompt",
+ "when": "now",
+ "say": "Who can actually read what my users type?",
+ "what": "A list of every party a prompt passes: the device, your server, gateways, logs, the model host, the model company and any tools. Each design hides it from some of them and not others.",
+ "tell": "Draw the path of one prompt and its reply. At every stop, write who can read it, change it or keep it, including your own staff, crash reports, analytics, tracing and search tools. Mark who must not see it, then choose the design that stops exactly those.",
+ "words": "who reads my chats data journey trust boundary exposure map llm",
+ "image": "pictures/prompt-threat-model.svg",
+ "try": {
+  "off": "pictures/prompt-threat-model-off.svg",
+  "on": "pictures/prompt-threat-model-on.svg",
+  "see": "Off, every stop reads the message. On, only the sealed model at the end can."
+ },
+ "url": "https://docs.privatemode.ai/security/",
+ "links": [
+  "threat-model",
+  "threat-model-tee",
+  "data-map"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "Which design fits that list?",
+   "of": [
+    "on-device-first",
+    "tee-llm-serving",
+    "private-inference-provider",
+    "self-hosted-model",
+    "zero-data-retention",
+    "fhe-inference",
+    "mpc-inference"
+   ]
+  },
+  {
+   "ask": "Also hide who is asking?",
+   "of": [
+    "anonymous-ai-access",
+    "ohttp-inference",
+    "private-token-ai"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Strip private details first?",
+   "of": [
+    "local-redaction",
+    "pii-redaction",
+    "reversible-tokenisation-ai"
+   ],
+   "maybe": true
+  }
+ ]
+}

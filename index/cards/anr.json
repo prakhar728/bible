@@ -1,0 +1,30 @@
+{
+ "id": "anr",
+ "topic": "android-deep",
+ "name": "Not responding",
+ "aka": [
+  "ANR",
+  "Application Not Responding"
+ ],
+ "when": "now",
+ "say": "It froze and asked me to close the app",
+ "what": "Android’s “isn’t responding” box. It appears when the app’s main thread is stuck, for instance not answering a touch for 5 seconds. Too many of these lowers how visible the app is on Play.",
+ "tell": "Keep the main thread for drawing and touches: move network, disk and heavy sums off it, and don’t wait on locks there. Read the traces in Android vitals. Play’s overall limit for user-seen freezes is 0.47% of daily users.",
+ "words": "freeze hang frozen app isnt responding close wait dialog stuck",
+ "image": "pictures/anr.svg",
+ "url": "https://developer.android.com/topic/performance/vitals/anr",
+ "links": [
+  "logcat",
+  "crash-reporting-mobile"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "kotlin-coroutine",
+    "workmanager"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

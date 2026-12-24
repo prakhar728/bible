@@ -1,0 +1,19 @@
+{
+ "id": "unmeasured-input",
+ "topic": "private-inference-deep",
+ "name": "Unmeasured input",
+ "when": "later",
+ "say": "The box checked out, but what got in after?",
+ "what": "Attestation fingerprints only what it measures. Settings, variables or hardware tables loaded afterwards can change what the code does while the proof still looks right.",
+ "tell": "List everything the machine reads at boot and run time. Measure it, or treat it as hostile and validate it strictly: environment variables, config files, firmware tables, mounted disks, model files. Write tests that tamper with each and expect refusal.",
+ "words": "attestation gap config injection environment settings acpi loaded after audit finding",
+ "image": "pictures/unmeasured-input.svg",
+ "seen": "Trail of Bits found it in WhatsApp's design; Meta fixed it.",
+ "url": "https://blog.trailofbits.com/2026/04/07/what-we-learned-about-tee-security-from-auditing-whatsapps-private-inference/",
+ "links": [
+  "measurement-enclave",
+  "remote-attestation",
+  "reproducible-model-image"
+ ],
+ "colour": "#a793f5"
+}

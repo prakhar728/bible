@@ -1,0 +1,18 @@
+{
+ "id": "starknet-storage",
+ "topic": "starknet-deep",
+ "name": "Starknet storage",
+ "when": "either",
+ "say": "Where does my contract remember things?",
+ "what": "Each contract keeps its own numbered slots that last between transactions. You declare named fields, maps and lists, and the compiler works out the slots. Anything never written reads as zero, and you cannot loop over the keys of a map.",
+ "tell": "Declare state in the #[storage] struct; use Map for lookups and Vec when you need to walk through items. Treat zero as “not set” on purpose. Writing costs fees, so store little and emit events for history. Never put secrets there: it is public.",
+ "words": "storage map vec persist state remember contract memory keep data",
+ "image": "pictures/starknet-storage.svg",
+ "url": "https://www.starknet.io/cairo-book/ch101-01-00-contract-storage.html",
+ "links": [
+  "starknet-events",
+  "contract-storage",
+  "replace-class"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "agave-validator",
+ "topic": "node-running",
+ "name": "Agave",
+ "when": "either",
+ "say": "Run a Solana node",
+ "what": "The main Solana software, maintained by Anza, for validators that vote and for RPC nodes that only answer requests. It needs server-class hardware and a fast public connection, far beyond a home computer.",
+ "tell": "Decide first: validator or RPC node. Plan on 256 GB of RAM or more and several NVMe drives. A voting validator pays a fee every epoch (1.6 SOL, set by SIMD-357) whatever it earns. Keep the withdrawer key off the server and practise on testnet.",
+ "words": "anza agave-validator vote leader sol server rpc admission ticket",
+ "image": "pictures/agave-validator.svg",
+ "url": "https://docs.anza.xyz/operations/validator-or-rpc-node",
+ "ready": [
+  {
+   "name": "Agave",
+   "by": "Anza",
+   "url": "https://docs.anza.xyz",
+   "code": "https://github.com/anza-xyz/agave",
+   "licence": "Apache-2.0",
+   "note": "Rust. Validator and RPC node."
+  }
+ ],
+ "pick": "Pick this for Solana: the usual validator and RPC software.",
+ "links": [
+  "validator",
+  "snapshot-sync-node",
+  "rpc-exposure"
+ ],
+ "next": [
+  {
+   "ask": "What else must you set up?",
+   "of": [
+    "snapshot-sync-node",
+    "node-monitoring",
+    "rpc-exposure",
+    "validator-key-safety"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

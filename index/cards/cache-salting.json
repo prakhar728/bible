@@ -1,0 +1,23 @@
+{
+ "id": "cache-salting",
+ "topic": "private-inference-deep",
+ "name": "Cache salting",
+ "when": "now",
+ "say": "Stop users sharing each other's shortcuts",
+ "what": "A secret value is mixed into the cache's lookup key, so only requests with the same secret reuse work. Others never get a fast match. You save less, and it is not a full wall between tenants.",
+ "tell": "Send a long random cache_salt per user or per trust group on every request (vLLM supports it), set it in your gateway so callers can't pick someone else's, and don't log it. Never use a user ID or name as the salt.",
+ "words": "cache_salt per tenant isolate shared prefix reuse secret key fix",
+ "image": "pictures/cache-salting.svg",
+ "try": {
+  "off": "pictures/cache-salting-off.svg",
+  "on": "pictures/cache-salting-on.svg",
+  "see": "Off, a guess gets a fast hit from someone else's work. On, it starts from scratch."
+ },
+ "url": "https://docs.vllm.ai/en/latest/usage/security/",
+ "links": [
+  "kv-cache-leak",
+  "prompt-caching",
+  "salt"
+ ],
+ "colour": "#a793f5"
+}

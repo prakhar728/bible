@@ -1,0 +1,53 @@
+{
+ "id": "run-a-node",
+ "topic": "node-running",
+ "name": "Run a node",
+ "when": "later",
+ "say": "Do I need to run my own node?",
+ "what": "Your own computer follows the chain and checks it, not a company's server: more private, harder to cut off, and it helps keep the chain honest. Most apps don't need this: a rented endpoint is enough.",
+ "tell": "Start with an RPC provider. Run your own only for a reason you can name: privacy, reliability, helping secure the chain, or validating. Then pick the chain, its programs and a machine that meets their guide, plan who updates and watches it, and keep RPC private.",
+ "words": "self host own server infrastructure sync verify myself home setup",
+ "image": "pictures/run-a-node.svg",
+ "url": "https://ethereum.org/developers/docs/nodes-and-clients/run-a-node/",
+ "links": [
+  "node-sync-mode",
+  "node-monitoring",
+  "rpc-node"
+ ],
+ "next": [
+  {
+   "ask": "Run, rent or just verify?",
+   "of": [
+    "rpc-provider",
+    "full-node",
+    "helios"
+   ]
+  },
+  {
+   "ask": "Which chain is it for?",
+   "of": [
+    "execution-consensus-pair",
+    "agave-validator",
+    "bitcoin-core"
+   ]
+  },
+  {
+   "ask": "What must you plan first?",
+   "of": [
+    "node-hardware",
+    "node-cost"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Staking too? How?",
+   "of": [
+    "delegation-stake",
+    "validator",
+    "liquid-staking"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

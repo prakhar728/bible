@@ -1,0 +1,48 @@
+{
+ "id": "private-inference-provider",
+ "topic": "private-inference-deep",
+ "name": "Private inference provider",
+ "when": "either",
+ "say": "Just give me an AI API that can't read me",
+ "what": "A company that runs open models in attested hardware behind an ordinary API, with an SDK that checks the proof. You skip the hardware work, get only their models, and still trust their code and the chip makers.",
+ "tell": "Call it through its own SDK or proxy so the check really happens. Confirm each model you use runs inside their enclaves rather than being passed to an outside company. Read what metadata they see and their past incident reports, and keep your own logs free of prompts.",
+ "words": "confidential ai api hosted llm service vendor attested endpoint openai compatible",
+ "image": "pictures/private-inference-provider.svg",
+ "url": "https://docs.privatemode.ai/security/",
+ "links": [
+  "tee-inference",
+  "private-ai-claims",
+  "private-inference-latency"
+ ],
+ "pick": "Pick this to skip running sealed hardware yourself.",
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "Which one?",
+   "of": [
+    "tinfoil",
+    "privatemode",
+    "near-ai-cloud"
+   ]
+  },
+  {
+   "ask": "How does your app check it?",
+   "of": [
+    "client-side-verifier",
+    "attested-tls",
+    "response-signing"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "enclave-engine-bug",
+    "physical-attack-tee",
+    "kv-cache-leak",
+    "private-tool-use",
+    "inference-side-channel"
+   ],
+   "maybe": true
+  }
+ ]
+}

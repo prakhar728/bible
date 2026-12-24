@@ -1,0 +1,21 @@
+{
+ "id": "l1-l2-messaging",
+ "topic": "starknet-deep",
+ "name": "L1 to L2 message",
+ "when": "later",
+ "say": "Have Ethereum tell Starknet to act",
+ "what": "A built-in way for contracts on Ethereum and Starknet to send each other data, which bridges rely on. It is not instant and no call waits for an answer. Messages to Starknet arrive by themselves; messages to Ethereum must be collected.",
+ "tell": "In the #[l1_handler], check from_address is your trusted Ethereum contract. Design for delay and failure: track each message’s state, let users retry, and build cancellation into the Ethereum contract (five-day wait). For messages to Ethereum, send the Ethereum transaction that consumes them.",
+ "words": "cross layer message l1 handler send between chains async crosschain",
+ "image": "pictures/l1-l2-messaging.svg",
+ "url": "https://docs.starknet.io/learn/protocol/messaging",
+ "links": [
+  "native-bridge",
+  "bridge-hack",
+  "message-replay-bridge"
+ ],
+ "aka": [
+  "L1-L2 messaging"
+ ],
+ "colour": "#a793f5"
+}

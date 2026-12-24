@@ -1,0 +1,26 @@
+{
+ "id": "predictive-back",
+ "topic": "android-deep",
+ "name": "Predictive back",
+ "aka": [
+  "Predictive back gesture"
+ ],
+ "when": "later",
+ "say": "Show where the back swipe will take me",
+ "what": "While someone swipes back, Android previews where they will end up, so they can change their mind. Old code that grabs the back button can stop working.",
+ "tell": "Handle back with BackHandler or OnBackPressedCallback, not onBackPressed or KEYCODE_BACK, and only intercept when you have something to do. Apps targeting Android 16 get the preview by default; test it with a half swipe on each screen.",
+ "words": "back gesture preview swipe back animation onbackpressed peek previous screen",
+ "image": "pictures/predictive-back.svg",
+ "try": {
+  "off": "pictures/predictive-back-off.svg",
+  "on": "pictures/predictive-back-on.svg",
+  "see": "A half swipe. Off, nothing shows. On, you see where it leads."
+ },
+ "url": "https://developer.android.com/guide/navigation/custom-back/predictive-back-gesture",
+ "links": [
+  "swipe-gesture",
+  "navigation-3",
+  "play-target-sdk"
+ ],
+ "colour": "#78cc8f"
+}

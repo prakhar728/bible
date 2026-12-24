@@ -1,0 +1,18 @@
+{
+ "id": "private-inference-latency",
+ "topic": "private-inference-deep",
+ "name": "Cost of privacy",
+ "when": "later",
+ "say": "Will locking it down make it slow?",
+ "what": "Sealed CPUs and GPUs usually cost a little speed, mostly in moving data in and out, though a poorly tuned stack can cost far more. Encrypted maths and split-secret methods are slower by many orders of magnitude.",
+ "tell": "Measure your own model with confidential mode on and off on the same hardware. Published tests found under 7% for typical requests on NVIDIA H100, and on B200 1 to 3% when tuned but 30 to 40% with stock settings. Add the time for attestation at connect and cache it for a short, stated period.",
+ "words": "performance overhead confidential computing slower throughput price privacy tax",
+ "image": "pictures/private-inference-latency.svg",
+ "url": "https://arxiv.org/abs/2608.26575",
+ "links": [
+  "confidential-gpu",
+  "fhe-inference",
+  "mpc-inference"
+ ],
+ "colour": "#a793f5"
+}

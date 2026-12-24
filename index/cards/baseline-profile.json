@@ -1,0 +1,23 @@
+{
+ "id": "baseline-profile",
+ "topic": "android-deep",
+ "name": "Baseline profile",
+ "when": "later",
+ "say": "My app is slow the first few times",
+ "what": "A list, shipped with the app, of the code it uses most, so the phone compiles it ahead of time. Start-up and first scrolls get smoother; Google says about 30% faster. It only covers paths you record.",
+ "tell": "Generate a Baseline Profile with the Macrobenchmark tools for start-up and your main journeys, include it in the release, and regenerate it as the app changes. Measure before and after on a real phone, on a release build.",
+ "words": "slow startup jank first launch aot compile macrobenchmark warm up speed",
+ "image": "pictures/baseline-profile.svg",
+ "try": {
+  "off": "pictures/baseline-profile-off.svg",
+  "on": "pictures/baseline-profile-on.svg",
+  "see": "First launch of each. On, the app is ready sooner."
+ },
+ "url": "https://developer.android.com/topic/performance/baselineprofiles/overview",
+ "links": [
+  "r8-shrinker",
+  "recomposition",
+  "app-size"
+ ],
+ "colour": "#78cc8f"
+}

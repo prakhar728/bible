@@ -1,0 +1,48 @@
+{
+ "id": "private-embedding",
+ "topic": "private-inference-deep",
+ "name": "Private embeddings",
+ "when": "either",
+ "say": "Make search work without sending my files out",
+ "what": "Search by meaning first turns your text into numbers, and a cloud API for that step receives every document. Make them on your own machine or in a sealed service. The numbers can give the text back, so guard them too.",
+ "tell": "Run an open embedding model locally or inside an attested server, for documents and queries alike. Use the same model and version for both. Store vectors with the same access rules and encryption as the source, and delete them when the source is deleted.",
+ "words": "local vectors on premise confidential documents offline meaning lookup",
+ "image": "pictures/private-embedding.svg",
+ "ready": [
+  {
+   "name": "Transformers.js",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/docs/transformers.js",
+   "code": "https://github.com/huggingface/transformers.js",
+   "licence": "Apache-2.0",
+   "note": "Embeds in the browser or Node."
+  },
+  {
+   "name": "Text Embeddings Inference",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/docs/text-embeddings-inference/index",
+   "code": "https://github.com/huggingface/text-embeddings-inference",
+   "licence": "Apache-2.0",
+   "note": "A server you host. Works air-gapped."
+  }
+ ],
+ "url": "https://huggingface.co/docs/text-embeddings-inference/index",
+ "links": [
+  "embedding-inversion",
+  "private-rag",
+  "embedding-model"
+ ],
+ "pick": "Your files must not reach an outside API to be searchable.",
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "Where do the vectors go?",
+   "of": [
+    "pgvector",
+    "lancedb",
+    "qdrant",
+    "encrypted-vector-search"
+   ]
+  }
+ ]
+}

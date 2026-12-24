@@ -1,0 +1,18 @@
+{
+ "id": "snapshot-sync-node",
+ "topic": "node-running",
+ "name": "Node snapshot",
+ "when": "later",
+ "say": "Download a ready-made copy instead",
+ "what": "A recent copy of a node's database that a new node downloads instead of building it from nothing. It saves a lot of time, but you are trusting whoever made it, and the file is large.",
+ "tell": "Take snapshots only from sources you trust. Solana: the validator fetches from the known validators you list; after a short outage keep your local ledger and skip the download (--no-snapshot-fetch). Reth: reth download.",
+ "words": "download restore database copy quick setup known validators prebuilt chain data",
+ "image": "pictures/snapshot-sync-node.svg",
+ "url": "https://docs.anza.xyz/operations/best-practices/general",
+ "links": [
+  "node-sync-mode",
+  "agave-validator",
+  "reth"
+ ],
+ "colour": "#74a9f7"
+}

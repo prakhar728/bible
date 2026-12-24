@@ -1,0 +1,58 @@
+{
+ "id": "execution-consensus-pair",
+ "topic": "node-running",
+ "name": "Two clients, one node",
+ "when": "later",
+ "say": "Why does Ethereum need two programs?",
+ "what": "An Ethereum node is two programs side by side. The execution client runs transactions and holds balances; the consensus client follows which blocks the network agreed on. Neither does the whole job alone. Some clients build both in.",
+ "tell": "Run one execution and one consensus client, joined by the Engine API with a shared secret file. For each, avoid the most used one and update before every network upgrade. Besu is a normal public Ethereum client too, not only for private chains.",
+ "words": "el cl engine api eth1 eth2 pair both halves software clients",
+ "image": "pictures/execution-consensus-pair.svg",
+ "url": "https://ethereum.org/developers/docs/nodes-and-clients/node-architecture/",
+ "links": [
+  "client-diversity",
+  "jwt-secret-node",
+  "full-node"
+ ],
+ "next": [
+  {
+   "ask": "Which execution client?",
+   "of": [
+    "nethermind",
+    "hyperledger-besu",
+    "reth",
+    "geth",
+    "erigon"
+   ]
+  },
+  {
+   "ask": "Which consensus client?",
+   "of": [
+    "nimbus",
+    "teku",
+    "lodestar",
+    "prysm",
+    "lighthouse-client"
+   ]
+  },
+  {
+   "ask": "How will you install it?",
+   "of": [
+    "eth-docker",
+    "dappnode"
+   ]
+  },
+  {
+   "ask": "What else must you set up?",
+   "of": [
+    "jwt-secret-node",
+    "checkpoint-sync",
+    "node-monitoring",
+    "rpc-exposure",
+    "validator-key-safety"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

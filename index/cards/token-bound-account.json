@@ -1,0 +1,33 @@
+{
+ "id": "token-bound-account",
+ "topic": "nft-apps",
+ "name": "Token-bound account",
+ "when": "later",
+ "say": "Let my game character carry its own bag",
+ "what": "A wallet that belongs to an NFT, so the NFT itself can hold coins and items, and whoever owns the NFT controls it. The standard, ERC-6551, is still in review, and a seller could empty the bag just before a sale.",
+ "tell": "Use the ERC-6551 registry with a reviewed account implementation. Before someone buys, show what the account holds and guard against a last-second withdrawal, for example with a lock or an account-state check. Never send an NFT into its own account.",
+ "words": "erc6551 tokenbound wallet backpack character owns items tba",
+ "image": "pictures/token-bound-account.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-6551",
+ "links": [
+  "erc-721",
+  "erc-4337",
+  "nft-marketplace-contract"
+ ],
+ "try": {
+  "off": "pictures/token-bound-account-off.svg",
+  "on": "pictures/token-bound-account-on.svg",
+  "see": "The character is sold. Off, the items stay behind. On, they go along."
+ },
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "approval-phishing",
+    "key-compromise"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

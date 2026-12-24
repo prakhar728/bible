@@ -1,0 +1,23 @@
+{
+ "id": "layout-effect",
+ "topic": "react-deep",
+ "name": "Layout effect",
+ "when": "later",
+ "say": "The tooltip jumps right after it appears",
+ "what": "useLayoutEffect runs after the page is updated but before the screen is painted, so you can measure something and move it with no visible jump. It blocks painting, so keep it rare and quick.",
+ "tell": "Use useLayoutEffect only to measure the DOM and correct position or size before the person sees it. Use useEffect for everything else. It does nothing during server rendering, so render a sensible fallback there.",
+ "words": "uselayouteffect measure flicker before paint position getboundingclientrect jump",
+ "image": "pictures/layout-effect.svg",
+ "try": {
+  "off": "pictures/layout-effect-off.svg",
+  "on": "pictures/layout-effect-on.svg",
+  "see": "A tooltip opens. Off, it flashes in the wrong spot then jumps. On, it lands right."
+ },
+ "url": "https://react.dev/reference/react/useLayoutEffect",
+ "links": [
+  "effect-hook",
+  "react-ref",
+  "layout-shift"
+ ],
+ "colour": "#74a9f7"
+}

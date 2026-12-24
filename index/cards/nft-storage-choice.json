@@ -1,0 +1,40 @@
+{
+ "id": "nft-storage-choice",
+ "topic": "nft-apps",
+ "name": "Where the picture lives",
+ "when": "now",
+ "say": "Where does the actual picture go?",
+ "what": "The token usually holds only an address. The image can sit on your own server, on IPFS, on a permanent storage network or on the chain itself. Each differs in cost, and in who can change or lose it.",
+ "tell": "Choose before minting. For art meant to last, do not point tokens at a server you can edit: use content addresses (ipfs://) with at least two places keeping the files, pay-once storage such as Arweave, or on-chain data for small art. Never store private data.",
+ "words": "image hosting link broken missing art server offchain tokenuri",
+ "image": "pictures/nft-storage-choice.svg",
+ "url": "https://docs.ipfs.tech/how-to/best-practices-for-nft-data/",
+ "links": [
+  "nft-metadata",
+  "decentralised-storage-pinning"
+ ],
+ "try": {
+  "off": "pictures/nft-storage-choice-off.svg",
+  "on": "pictures/nft-storage-choice-on.svg",
+  "see": "Watch one server go dark. Off, the art goes with it. On, copies remain."
+ },
+ "next": [
+  {
+   "ask": "Where should it live?",
+   "of": [
+    "ipfs",
+    "arweave",
+    "onchain-art",
+    "filecoin"
+   ]
+  },
+  {
+   "ask": "Can it change later?",
+   "of": [
+    "metadata-freeze",
+    "dynamic-nft"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

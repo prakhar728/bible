@@ -1,0 +1,32 @@
+{
+ "id": "project-memory-file",
+ "topic": "ai-coding",
+ "name": "Project rules file",
+ "when": "now",
+ "say": "Where do I write down how I like things?",
+ "what": "A text file in your project that the agent reads when it starts: how to run it, what style you want, what never to touch. It steers the agent but can't force it. A long file is followed less well.",
+ "tell": "Create a short rules file in the project root with the commands to run and test, the conventions, and things never to change. Leave out what the code already shows, commit it, and add a line when the agent repeats a mistake.",
+ "words": "instructions rules memory conventions remember preferences custom instructions gemini.md cursorrules",
+ "image": "pictures/project-memory-file.svg",
+ "try": {
+  "off": "pictures/project-memory-file-off.svg",
+  "on": "pictures/project-memory-file-on.svg",
+  "see": "Three days, three new chats. On, one pinned note keeps every button teal."
+ },
+ "url": "https://code.claude.com/docs/en/best-practices",
+ "links": [
+  "claude-md",
+  "agents-md",
+  "context-window-care"
+ ],
+ "next": [
+  {
+   "ask": "Which file?",
+   "of": [
+    "agents-md",
+    "claude-md"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

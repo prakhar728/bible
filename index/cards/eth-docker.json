@@ -1,0 +1,29 @@
+{
+ "id": "eth-docker",
+ "topic": "node-running",
+ "name": "Eth Docker",
+ "when": "either",
+ "say": "One script to set up my Ethereum node",
+ "what": "A community project that runs Ethereum clients in Docker containers, with a setup menu where you choose the pair. It handles the wiring and updates, but you still need to be at ease in a terminal.",
+ "tell": "On Linux, run ./ethd install then ./ethd config, choose a client pair that is not the most used, and read the release notes before updating. Keep its ports closed to the internet except the peer-to-peer ones.",
+ "words": "ethstaker setup tool containers solo staker script",
+ "image": "pictures/eth-docker.svg",
+ "url": "https://ethdocker.com/",
+ "ready": [
+  {
+   "name": "Eth Docker",
+   "by": "ethstaker community",
+   "url": "https://ethdocker.com/",
+   "code": "https://github.com/ethstaker/eth-docker",
+   "licence": "Apache-2.0",
+   "note": "Docker Compose. Linux or macOS."
+  }
+ ],
+ "pick": "Pick this if you like Docker and want to choose any client.",
+ "links": [
+  "docker-compose",
+  "execution-consensus-pair",
+  "dappnode"
+ ],
+ "colour": "#74a9f7"
+}

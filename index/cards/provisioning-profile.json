@@ -1,0 +1,28 @@
+{
+ "id": "provisioning-profile",
+ "topic": "ios-deep",
+ "name": "Provisioning profile",
+ "when": "either",
+ "say": "Why won’t it install on my own phone?",
+ "what": "A file signed by Apple that says who may sign an app, which app, which devices may run it, what it may use, and until when. If any of these don’t match, the app won’t install or open.",
+ "tell": "Let Xcode manage signing automatically to begin with. When install fails, check the team, bundle ID, registered device, capabilities and expiry date. Keep private signing keys out of Git; on build servers, use a managed or encrypted store.",
+ "words": "mobileprovision signing error certificate device udid expired ad hoc",
+ "image": "pictures/provisioning-profile.svg",
+ "url": "https://developer.apple.com/documentation/technotes/tn3125-inside-code-signing-provisioning-profiles",
+ "links": [
+  "code-signing",
+  "xcode",
+  "testflight"
+ ],
+ "next": [
+  {
+   "ask": "Who builds and signs it?",
+   "of": [
+    "xcode",
+    "fastlane",
+    "eas-build"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

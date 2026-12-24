@@ -1,0 +1,19 @@
+{
+ "id": "lifting-state-up",
+ "topic": "react-deep",
+ "name": "Lifting state up",
+ "when": "now",
+ "say": "Two parts must always show the same thing",
+ "what": "Move the memory out of both pieces into their nearest shared parent, which passes it down with a way to change it. One source means they can’t disagree, though the parent now redraws too.",
+ "tell": "Remove the duplicated state from the children, keep it in their closest common parent, and pass down the value plus an onChange function. Do not sync two copies with an effect.",
+ "words": "share state between siblings parent sync two places",
+ "image": "pictures/lifting-state-up.svg",
+ "url": "https://react.dev/learn/sharing-state-between-components",
+ "pick": "Pick this when two nearby parts need the same value.",
+ "links": [
+  "single-source-of-truth",
+  "props-and-state",
+  "state-colocation"
+ ],
+ "colour": "#74a9f7"
+}

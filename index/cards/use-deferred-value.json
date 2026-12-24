@@ -1,0 +1,24 @@
+{
+ "id": "use-deferred-value",
+ "topic": "react-deep",
+ "name": "Deferred value",
+ "when": "later",
+ "say": "The list lags behind my typing",
+ "what": "The useDeferredValue hook lets a slow part of the screen run a step behind, so typing stays instant. The slow part briefly shows older results, and it needs memoising to benefit.",
+ "tell": "Pass the fast-changing value through useDeferredValue and give the deferred copy to the slow list, wrapped in memo unless React Compiler is on. Dim the list while the two differ. To send fewer network requests, debounce instead: this does not reduce them.",
+ "words": "usedeferredvalue laggy input slow filter search typing stale results interruptible",
+ "image": "pictures/use-deferred-value.svg",
+ "try": {
+  "off": "pictures/use-deferred-value-off.svg",
+  "on": "pictures/use-deferred-value-on.svg",
+  "see": "Typing into a search box. Off, letters wait for the list. On, the list catches up."
+ },
+ "url": "https://react.dev/reference/react/useDeferredValue",
+ "links": [
+  "use-transition",
+  "debounce",
+  "memoisation-react"
+ ],
+ "pick": "Pick this when a value changes fast and a slow list follows it.",
+ "colour": "#74a9f7"
+}

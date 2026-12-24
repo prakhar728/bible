@@ -1,0 +1,43 @@
+{
+ "id": "gpu-attestation",
+ "topic": "private-inference-deep",
+ "name": "GPU attestation",
+ "when": "later",
+ "say": "Make the graphics card prove it's locked",
+ "what": "The GPU signs a report of its identity, firmware and mode, which a verifier checks against NVIDIA's reference values. It is checked alongside the processor's report, and physical attacks have let one machine's proof pass for another's.",
+ "tell": "Send a fresh nonce, collect GPU evidence, verify it (NVIDIA's nvattest CLI or SDK) and require confidential computing mode and accepted firmware. Verify the CPU's report too, and release keys only when both pass. The older Python attestation SDK is deprecated.",
+ "words": "nvidia nvattest nras graphics processor proof confidential mode firmware h100 verify",
+ "image": "pictures/gpu-attestation.svg",
+ "try": {
+  "off": "pictures/gpu-attestation-off.svg",
+  "on": "pictures/gpu-attestation-on.svg",
+  "see": "Off, a card in the wrong mode gets the data. On, it must show a signed report first."
+ },
+ "ready": [
+  {
+   "name": "nvTrust",
+   "by": "NVIDIA",
+   "url": "https://docs.nvidia.com/attestation/",
+   "code": "https://github.com/NVIDIA/nvtrust",
+   "licence": "Apache-2.0",
+   "note": "GPU tools. Use the newer C++ SDK and CLI."
+  }
+ ],
+ "url": "https://docs.nvidia.com/attestation/quick-start-guide/latest/getting_started.html",
+ "links": [
+  "nvidia-confidential-computing",
+  "attestation-verifier",
+  "machine-allowlist"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "What could still get past it?",
+   "of": [
+    "physical-attack-tee",
+    "microcode-update-tcb"
+   ],
+   "maybe": true
+  }
+ ]
+}

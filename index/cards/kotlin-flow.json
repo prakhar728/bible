@@ -1,0 +1,19 @@
+{
+ "id": "kotlin-flow",
+ "topic": "android-deep",
+ "name": "Kotlin Flow",
+ "when": "now",
+ "say": "Keep the screen updated as new data arrives",
+ "what": "A stream of values over time, built on coroutines, such as a database sending the list again after each change. A plain flow does nothing until something collects it.",
+ "tell": "Return Flow from the data layer. In the ViewModel turn it into a StateFlow with stateIn, and collect it in Compose with collectAsStateWithLifecycle so it stops while the screen is hidden. Use StateFlow for current state, not for one-off events.",
+ "words": "stream live updates stateflow sharedflow livedata reactive observe changes collect",
+ "image": "pictures/kotlin-flow.svg",
+ "url": "https://developer.android.com/kotlin/flow",
+ "pick": "For values that keep changing, not one answer.",
+ "links": [
+  "kotlin-coroutine",
+  "viewmodel-android",
+  "room-android"
+ ],
+ "colour": "#78cc8f"
+}

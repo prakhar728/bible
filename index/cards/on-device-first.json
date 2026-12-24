@@ -1,0 +1,42 @@
+{
+ "id": "on-device-first",
+ "topic": "private-inference-deep",
+ "name": "On-device first",
+ "aka": [
+  "Hybrid inference"
+ ],
+ "when": "either",
+ "say": "Try the phone first, the cloud only if stuck",
+ "what": "Easy requests run on a model on the user's own device and only hard ones go to a server. Most text can stay at home, but a silent fallback sends the sensitive ones out without the user knowing.",
+ "tell": "Route on the device. Decide which tasks may ever leave it, and ask or show clearly before sending to a server. For private text use an only-on-device mode with no cloud fallback (Firebase AI Logic: ONLY_ON_DEVICE). Test devices that can't run the model at all.",
+ "words": "hybrid local then cloud edge offload escalate prefer on device",
+ "image": "pictures/on-device-first.svg",
+ "url": "https://firebase.google.com/docs/ai-logic/hybrid/web/get-started",
+ "links": [
+  "on-device-model",
+  "private-fallback-routing",
+  "private-cloud-compute"
+ ],
+ "pick": "Phones and laptops can do most of the job themselves.",
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "What runs on the device?",
+   "of": [
+    "apple-foundation-models",
+    "browser-inference",
+    "litert-lm",
+    "llama-cpp"
+   ]
+  },
+  {
+   "ask": "Where do hard ones go?",
+   "of": [
+    "private-inference-provider",
+    "tee-llm-serving",
+    "private-cloud-compute",
+    "zero-data-retention"
+   ]
+  }
+ ]
+}

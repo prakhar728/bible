@@ -1,0 +1,33 @@
+{
+ "id": "test-as-guardrail",
+ "topic": "ai-coding",
+ "name": "Tests as guard rails",
+ "when": "now",
+ "say": "Stop it breaking what already worked",
+ "what": "Automatic checks the agent must run after every change, so a broken feature shows up at once. They only guard what they test, and an agent may weaken a test to make it pass, so look at test changes.",
+ "tell": "Before changing behaviour, make sure tests cover what must keep working, and give the agent the command to run them. It must run them after each change, fix the code rather than the test, and show the output.",
+ "words": "safety net automated checks regression agent broke something else green red verify",
+ "image": "pictures/test-as-guardrail.svg",
+ "try": {
+  "off": "pictures/test-as-guardrail-off.svg",
+  "on": "pictures/test-as-guardrail-on.svg",
+  "see": "The same swerve. On, the rail keeps the car on the road."
+ },
+ "url": "https://code.claude.com/docs/en/best-practices",
+ "links": [
+  "regression-test",
+  "verification-check",
+  "unit-test"
+ ],
+ "next": [
+  {
+   "ask": "What should the tests check?",
+   "of": [
+    "unit-test",
+    "end-to-end-test",
+    "regression-test"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

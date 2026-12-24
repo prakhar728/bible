@@ -1,0 +1,36 @@
+{
+ "id": "stateless-inference",
+ "topic": "private-inference-deep",
+ "name": "Stateless inference",
+ "aka": [
+  "Stateless computation"
+ ],
+ "when": "later",
+ "say": "Answer, then forget everything",
+ "what": "The server uses a prompt only to make the reply and keeps nothing after, not in logs, disks or debug dumps. Chat history then has to live with the user. Caches that speed up replies hold traces for a while.",
+ "tell": "Keep no prompts or replies on disk, in logs, traces or crash dumps. Give workers throwaway storage whose key is lost on restart, keep conversation history on the client, and say how long in-memory caches last. Test by searching every store for a marker string.",
+ "words": "no retention ephemeral processing forget after reply nothing stored memory only server",
+ "image": "pictures/stateless-inference.svg",
+ "seen": "Apple lists it as a core rule of Private Cloud Compute.",
+ "try": {
+  "off": "pictures/stateless-inference-off.svg",
+  "on": "pictures/stateless-inference-on.svg",
+  "see": "Watch the shelf: it fills with every chat, or stays empty."
+ },
+ "url": "https://security.apple.com/blog/private-cloud-compute/",
+ "links": [
+  "zero-data-retention",
+  "prompt-logging",
+  "private-chat-memory"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "How do you hold to it?",
+   "of": [
+    "no-operator-access",
+    "egress-filtering"
+   ]
+  }
+ ]
+}

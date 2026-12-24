@@ -1,0 +1,21 @@
+{
+ "id": "timing-token-leak",
+ "topic": "private-inference-deep",
+ "name": "Token timing leak",
+ "aka": [
+  "Remote timing attack"
+ ],
+ "when": "later",
+ "say": "Can the typing rhythm give my secret away?",
+ "what": "Speed tricks such as guessing several words ahead make some replies arrive faster than others, depending on what is written. Someone watching the encrypted traffic can learn the topic from that rhythm.",
+ "tell": "Treat reply timing as visible. For sensitive use, send the whole reply at once or release chunks on a fixed clock, and check whether speculative or parallel decoding is on. Padding sizes alone doesn't hide timing. Test with traffic captures before claiming protection.",
+ "words": "side channel response time rhythm encrypted traffic streaming reveals subject",
+ "image": "pictures/timing-token-leak.svg",
+ "url": "https://arxiv.org/abs/2410.17175",
+ "links": [
+  "response-padding",
+  "speculative-decoding",
+  "inference-side-channel"
+ ],
+ "colour": "#a793f5"
+}

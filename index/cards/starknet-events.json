@@ -1,0 +1,32 @@
+{
+ "id": "starknet-events",
+ "topic": "starknet-deep",
+ "name": "Starknet events",
+ "when": "now",
+ "say": "Let my app know something happened",
+ "what": "A small notice a contract writes into the transaction’s receipt, such as “book added”. Apps and indexers read them to build lists and history. Changing storage without one leaves outsiders to guess, and contracts themselves can’t read events.",
+ "tell": "Emit an event for every change people care about, especially admin actions and upgrades. Define an Event enum with #[event] and mark the fields you filter by with #[key]. For history and search, feed them to an indexer.",
+ "words": "logs notify receipt emit key filter history listen indexing frontend update",
+ "image": "pictures/starknet-events.svg",
+ "url": "https://www.starknet.io/cairo-book/ch101-03-contract-events.html",
+ "links": [
+  "events-logs",
+  "indexer",
+  "starknet-storage"
+ ],
+ "try": {
+  "off": "pictures/starknet-events-off.svg",
+  "on": "pictures/starknet-events-on.svg",
+  "see": "Off, the data changes and the app never hears. On, each change sends a note."
+ },
+ "next": [
+  {
+   "ask": "How will your app read them?",
+   "of": [
+    "indexer",
+    "starknet-js"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

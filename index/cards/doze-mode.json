@@ -1,0 +1,35 @@
+{
+ "id": "doze-mode",
+ "topic": "android-deep",
+ "name": "Doze",
+ "aka": [
+  "Doze mode"
+ ],
+ "when": "later",
+ "say": "My app goes quiet when the phone sits still",
+ "what": "To save battery, a phone left unplugged, still and with the screen off holds back apps’ network and jobs, then lets them through together in short windows that get further apart.",
+ "tell": "Don’t fight it: queue deferred work with WorkManager, send urgent messages as high-priority Firebase pushes that show a notification, and use setExactAndAllowWhileIdle only for real alarms. Test with: adb shell dumpsys deviceidle force-idle.",
+ "words": "battery saving app sleeping notifications delayed overnight stops syncing app standby",
+ "image": "pictures/doze-mode.svg",
+ "try": {
+  "off": "pictures/doze-mode-off.svg",
+  "on": "pictures/doze-mode-on.svg",
+  "see": "Each dot is an app waking the phone. On, they wait and go together."
+ },
+ "url": "https://developer.android.com/training/monitoring-device-state/doze-standby",
+ "links": [
+  "foreground-service",
+  "logcat"
+ ],
+ "next": [
+  {
+   "ask": "How does your app still get through?",
+   "of": [
+    "workmanager",
+    "push-fcm",
+    "scheduled-notification"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

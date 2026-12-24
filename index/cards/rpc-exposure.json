@@ -1,0 +1,23 @@
+{
+ "id": "rpc-exposure",
+ "topic": "node-running",
+ "name": "Exposed RPC",
+ "when": "now",
+ "say": "Strangers can send commands to my node",
+ "what": "A node's request port left open to the internet. Bots scan for these. They can crash or overload the node, and if it holds unlocked accounts, spend from them.",
+ "tell": "Leave RPC bound to localhost. Reach it over a VPN or SSH tunnel, or put a proxy with authentication, TLS and rate limits in front. Enable only the namespaces you need, never keep unlocked keys on the node, and block the port at the firewall.",
+ "words": "open 8545 8899 json-rpc public hacked admin namespace 0.0.0.0 hole",
+ "image": "pictures/rpc-exposure.svg",
+ "try": {
+  "off": "pictures/rpc-exposure-off.svg",
+  "on": "pictures/rpc-exposure-on.svg",
+  "see": "A bot comes looking. Off, the door to the node stands open. On, it is shut."
+ },
+ "url": "https://geth.ethereum.org/docs/fundamentals/security",
+ "links": [
+  "firewall",
+  "mesh-vpn",
+  "reverse-proxy"
+ ],
+ "colour": "#74a9f7"
+}

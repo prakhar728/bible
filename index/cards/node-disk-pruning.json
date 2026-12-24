@@ -1,0 +1,23 @@
+{
+ "id": "node-disk-pruning",
+ "topic": "node-running",
+ "name": "Pruning",
+ "when": "later",
+ "say": "My node keeps filling up the disk",
+ "what": "Throwing away old data the node no longer needs to follow the chain, such as past states or very old blocks. It keeps the disk in check, and what is gone can only be had by downloading it again.",
+ "tell": "Check which history your app reads before pruning. Use the client's own option: Ethereum clients can drop pre-merge history (Geth: geth prune-history, with the node stopped). Watch free space and alert well before it runs out.",
+ "words": "disk full storage grows delete old blocks history expiry eip-4444 free space",
+ "image": "pictures/node-disk-pruning.svg",
+ "try": {
+  "off": "pictures/node-disk-pruning-off.svg",
+  "on": "pictures/node-disk-pruning-on.svg",
+  "see": "Blocks keep arriving. Off, the disk fills up. On, old ones are dropped."
+ },
+ "url": "https://blog.ethereum.org/2025/07/08/partial-history-exp",
+ "links": [
+  "full-vs-archive",
+  "node-monitoring",
+  "erigon"
+ ],
+ "colour": "#74a9f7"
+}

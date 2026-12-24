@@ -1,0 +1,35 @@
+{
+ "id": "starknet-account",
+ "topic": "starknet-deep",
+ "name": "Starknet account",
+ "when": "now",
+ "say": "Can a wallet have its own rules?",
+ "what": "Every Starknet wallet is a contract, so its code decides what counts as a valid signature. That allows session keys, several signers or key rotation. An account must be deployed before use (you or a paymaster pays), and a bug in it can drain it.",
+ "tell": "Use an established wallet’s account or OpenZeppelin’s account component; don’t write your own. The default signature uses the Stark elliptic curve: keep the account upgradeable so the method can be swapped, and check current post-quantum guidance.",
+ "words": "native smart wallet signature signer deploy wallet contract keys rules",
+ "image": "pictures/starknet-account.svg",
+ "url": "https://docs.starknet.io/learn/protocol/accounts",
+ "links": [
+  "account-abstraction",
+  "post-quantum",
+  "starknet-paymaster"
+ ],
+ "next": [
+  {
+   "ask": "How will people get a wallet?",
+   "of": [
+    "get-starknet",
+    "embedded-wallet"
+   ]
+  },
+  {
+   "ask": "What should it be able to do?",
+   "of": [
+    "session-key-starknet",
+    "social-recovery"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

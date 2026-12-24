@@ -1,0 +1,18 @@
+{
+ "id": "cairo-ownership",
+ "topic": "starknet-deep",
+ "name": "Cairo ownership",
+ "when": "later",
+ "say": "Why can’t I use this value twice?",
+ "what": "Most values in Cairo move when you hand them to a function, and can’t be touched again: the compiler refuses to build. Simple numbers are copied instead. It looks like Rust, but exists so the program can always be proved.",
+ "tell": "When the compiler says a variable was moved: pass a snapshot (@value) if the function only reads, or a mutable reference (ref) if it changes it. Derive Copy and Drop on small structs. Clone large arrays only when you really need two.",
+ "words": "moved value error borrow linear types drop copy trait compiler refuses",
+ "image": "pictures/cairo-ownership.svg",
+ "url": "https://www.starknet.io/cairo-book/ch04-01-what-is-ownership.html",
+ "links": [
+  "cairo",
+  "cairo-felt",
+  "cairo-sierra"
+ ],
+ "colour": "#a793f5"
+}

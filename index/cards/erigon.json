@@ -1,0 +1,29 @@
+{
+ "id": "erigon",
+ "topic": "node-running",
+ "name": "Erigon",
+ "when": "either",
+ "say": "Fit an Ethereum node on less disk",
+ "what": "Ethereum execution client designed around using disk space well, with a consensus client built in as an option. You choose how much history to keep. Changing to keep more later means syncing again.",
+ "tell": "Choose the pruning mode before the first sync: full (the default) keeps recent state and history, minimal less, archive everything. Data already thrown away only comes back by resyncing. Keep JSON-RPC private.",
+ "words": "execution client efficient storage cheap disk caplin prune modes el",
+ "image": "pictures/erigon.svg",
+ "url": "https://docs.erigon.tech",
+ "ready": [
+  {
+   "name": "Erigon",
+   "by": "Erigon team",
+   "url": "https://docs.erigon.tech",
+   "code": "https://github.com/erigontech/erigon",
+   "licence": "LGPL-3.0",
+   "note": "Go. Built-in consensus client optional."
+  }
+ ],
+ "pick": "Pick this for archive data, or when disk is the limit.",
+ "links": [
+  "node-disk-pruning",
+  "full-vs-archive",
+  "execution-consensus-pair"
+ ],
+ "colour": "#74a9f7"
+}

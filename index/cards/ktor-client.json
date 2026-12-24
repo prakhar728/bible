@@ -1,0 +1,29 @@
+{
+ "id": "ktor-client",
+ "topic": "android-deep",
+ "name": "Ktor client",
+ "when": "either",
+ "say": "One web request code for Android and iPhone",
+ "what": "JetBrains’ Kotlin library for calling servers, with the same code on Android, iPhone, desktop and web. Each platform needs an engine underneath, and features are added as plugins.",
+ "tell": "Create one HttpClient and reuse it. Pick an engine per platform (such as OkHttp on Android, Darwin on iPhone), install only the plugins you need (content negotiation, timeouts, logging) and set expectSuccess so error replies raise. Never log tokens.",
+ "words": "http networking kmp shared code api call server jetbrains fetch",
+ "image": "pictures/ktor-client.svg",
+ "url": "https://ktor.io/docs/client-create-and-configure.html",
+ "pick": "Pick this when iPhone shares the code.",
+ "ready": [
+  {
+   "name": "Ktor",
+   "by": "JetBrains",
+   "url": "https://ktor.io",
+   "code": "https://github.com/ktorio/ktor",
+   "licence": "Apache-2.0",
+   "note": "Kotlin Multiplatform client and server."
+  }
+ ],
+ "links": [
+  "retrofit",
+  "kotlin-multiplatform",
+  "kotlin-coroutine"
+ ],
+ "colour": "#78cc8f"
+}

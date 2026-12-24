@@ -1,0 +1,60 @@
+{
+ "id": "starknet-app",
+ "topic": "starknet-deep",
+ "name": "Starknet app",
+ "when": "either",
+ "say": "I want to build something on Starknet",
+ "what": "A web or game front end plus contracts written in Cairo, running on a layer 2 of Ethereum. Every user wallet is itself a contract, so sign-in and fees can be made gentler. Ethereum contracts and tools don’t carry over.",
+ "tell": "Build on Starknet: write contracts in Cairo with Scarb, test them with Starknet Foundry and a local Devnet, then deploy to the Sepolia test network before mainnet. Pay fees in STRK. Plan how a new user gets a wallet and their first fee.",
+ "words": "build dapp l2 getting started beginner strk validity rollup project",
+ "image": "pictures/starknet-app.svg",
+ "url": "https://docs.starknet.io/build/quickstart/overview",
+ "links": [
+  "cairo",
+  "openzeppelin-cairo",
+  "starknet-account"
+ ],
+ "next": [
+  {
+   "ask": "How will your app talk to it?",
+   "of": [
+    "starknet-react",
+    "starknet-js",
+    "starkzap"
+   ]
+  },
+  {
+   "ask": "How will you test and ship it?",
+   "of": [
+    "cairo-testing",
+    "starknet-devnet",
+    "sncast",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "What else should it do?",
+   "of": [
+    "get-starknet",
+    "starknet-paymaster",
+    "session-key-starknet",
+    "l1-l2-messaging",
+    "starknet-privacy",
+    "replace-class",
+    "garaga",
+    "cairo-executable"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "cairo-security",
+    "access-control-bug",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

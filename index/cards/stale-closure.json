@@ -1,0 +1,27 @@
+{
+ "id": "stale-closure",
+ "topic": "react-deep",
+ "name": "Stale closure",
+ "when": "later",
+ "say": "My timer still sees the old number",
+ "what": "A function remembers the values from the moment it was made. If a timer or listener keeps an old function, it keeps reading old data, even though the screen has moved on.",
+ "tell": "When the next value depends on the last, pass a function to the setter: setCount(c => c + 1). List every value an effect reads in its dependencies and clean up timers and listeners. For values only read inside an effect’s event, use useEffectEvent.",
+ "words": "old value outdated state settimeout setinterval listener captured bug",
+ "image": "pictures/stale-closure.svg",
+ "url": "https://dmitripavlutin.com/react-hooks-stale-closures/",
+ "links": [
+  "effect-hook",
+  "effect-cleanup"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "effect-event",
+    "react-ref"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "process-death",
+ "topic": "android-deep",
+ "name": "Process death",
+ "when": "now",
+ "say": "My app forgets my typing after I switch away",
+ "what": "Android may quietly shut a background app to free memory, then bring it back where it was. Anything held only in memory, even in a ViewModel, is gone unless you saved it.",
+ "tell": "Save small screen state (typed text, chosen tab, ids) with rememberSaveable or SavedStateHandle, and real data on disk. Don’t put large lists in saved state. Test by having the system kill the app in the background, then return to it.",
+ "words": "app restarts loses form killed memory background restore saved state come back blank",
+ "image": "pictures/process-death.svg",
+ "try": {
+  "off": "pictures/process-death-off.svg",
+  "on": "pictures/process-death-on.svg",
+  "see": "Leave, then come back. On, the typed words are still there."
+ },
+ "url": "https://developer.android.com/topic/libraries/architecture/saving-states",
+ "links": [
+  "autosave",
+  "logcat"
+ ],
+ "next": [
+  {
+   "ask": "Where do you keep it?",
+   "of": [
+    "compose-state",
+    "viewmodel-android",
+    "datastore-android"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

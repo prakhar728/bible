@@ -1,0 +1,27 @@
+{
+ "id": "full-vs-archive",
+ "topic": "node-running",
+ "name": "Full or archive node",
+ "when": "later",
+ "say": "Do I need all the old data?",
+ "what": "A full node keeps what the chain looks like now and a little of the past. An archive node also keeps every past state, so old balances answer at once. Archive costs more disk and a slower sync.",
+ "tell": "Run a full node unless you read old state often. Sending transactions, deploying contracts and validating don't need an archive. Ethereum archive sizes differ a lot by client (roughly 2 to 3 TB up to 12 TB or more): check before choosing.",
+ "words": "historical state past balances which node type history disk explorer analytics",
+ "image": "pictures/full-vs-archive.svg",
+ "url": "https://ethereum.org/developers/docs/nodes-and-clients/archive-nodes/",
+ "links": [
+  "indexer",
+  "node-disk-pruning",
+  "chain-data-warehouse"
+ ],
+ "next": [
+  {
+   "ask": "Which one do you need?",
+   "of": [
+    "full-node",
+    "archive-node"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

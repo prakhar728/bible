@@ -1,0 +1,54 @@
+{
+ "id": "app-builder-ai",
+ "topic": "ai-coding",
+ "name": "AI app builder",
+ "when": "either",
+ "say": "Describe an app and get a working one",
+ "what": "A website where you chat about what you want and an agent writes the app, shows it running and can publish it. Quick for a first version. It can still leave data open or logins weak.",
+ "tell": "For a prototype or small tool, use an AI app builder. Before real users: confirm you can export the code (or sync it to GitHub), run its security check, test that one user cannot see another's data, and set a spending limit.",
+ "words": "no code prompt to app vibe builder build me an application without coding",
+ "image": "pictures/app-builder-ai.svg",
+ "ready": [
+  {
+   "name": "Dyad",
+   "by": "Dyad",
+   "url": "https://www.dyad.sh/",
+   "code": "https://github.com/dyad-sh/dyad",
+   "licence": "Apache-2.0",
+   "note": "On your computer. src/pro is fair-source."
+  },
+  {
+   "name": "bolt.diy",
+   "by": "StackBlitz Labs community",
+   "url": "https://github.com/stackblitz-labs/bolt.diy",
+   "code": "https://github.com/stackblitz-labs/bolt.diy",
+   "licence": "MIT",
+   "note": "WebContainers part has business terms."
+  }
+ ],
+ "links": [
+  "coding-agent",
+  "website-builder",
+  "build-vs-buy"
+ ],
+ "next": [
+  {
+   "ask": "Which one?",
+   "of": [
+    "lovable",
+    "replit-agent",
+    "bolt-new",
+    "v0-tool"
+   ]
+  },
+  {
+   "ask": "Before real people use it?",
+   "of": [
+    "ai-generated-code-review",
+    "security-check",
+    "vibe-coding-limits"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "node-monitoring",
+ "topic": "node-running",
+ "name": "Node monitoring",
+ "when": "now",
+ "say": "Tell me when my node stops working",
+ "what": "Watching that the node is synced, has peers, has disk left and, for validators, is doing its duties, and raising an alarm when not. A node can sit running and still be hours behind.",
+ "tell": "Collect the client's metrics (Prometheus and Grafana are common), alert on falling behind, few peers, low disk and missed duties, and send alerts from a different machine so they survive a power cut. Solana: agave-watchtower.",
+ "words": "alerts dashboard offline behind sync peers disk full stuck missed attestations",
+ "image": "pictures/node-monitoring.svg",
+ "try": {
+  "off": "pictures/node-monitoring-off.svg",
+  "on": "pictures/node-monitoring-on.svg",
+  "see": "The node stops. Off, nobody notices. On, a second machine rings the bell."
+ },
+ "url": "https://docs.anza.xyz/operations/best-practices/monitoring",
+ "links": [
+  "prometheus",
+  "grafana",
+  "health-check"
+ ],
+ "colour": "#74a9f7"
+}

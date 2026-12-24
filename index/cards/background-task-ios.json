@@ -1,0 +1,21 @@
+{
+ "id": "background-task-ios",
+ "topic": "ios-deep",
+ "name": "iPhone background task",
+ "when": "later",
+ "say": "Fetch new stuff while my app is closed",
+ "what": "A request for iOS to wake your app briefly to refresh or tidy up. The system chooses when, so it may be late or not happen. A quick refresh gets up to 30 seconds.",
+ "tell": "Use BGAppRefreshTask for small updates and BGProcessingTask for heavy jobs that can wait; on iOS 26 and later, BGContinuedProcessingTask finishes work the person started. Save progress, handle expiry, and never rely on exact timing.",
+ "words": "background fetch refresh bgtaskscheduler app closed periodic sync cron overnight",
+ "image": "pictures/background-task-ios.svg",
+ "url": "https://developer.apple.com/documentation/backgroundtasks/choosing-background-strategies-for-your-app",
+ "aka": [
+  "Background Tasks"
+ ],
+ "links": [
+  "background-sync",
+  "push-apns",
+  "scheduled-notification"
+ ],
+ "colour": "#74a9f7"
+}

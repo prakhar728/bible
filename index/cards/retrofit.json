@@ -1,0 +1,29 @@
+{
+ "id": "retrofit",
+ "topic": "android-deep",
+ "name": "Retrofit",
+ "when": "either",
+ "say": "Get data from my server in Android",
+ "what": "A much-used library first made at Square: you describe your server’s addresses as a Kotlin or Java interface and it makes the calls and turns replies into objects. It is for Android and Java, not iPhone.",
+ "tell": "Describe each endpoint as a suspend function in an interface, add a converter for your data format (such as kotlinx.serialization), share one OkHttp client with timeouts, and handle errors and no signal. Never put a secret server key in the app.",
+ "words": "http client api call server okhttp networking fetch download",
+ "image": "pictures/retrofit.svg",
+ "url": "https://github.com/lysine-dev/retrofit",
+ "pick": "The long-used default for an Android-only app.",
+ "ready": [
+  {
+   "name": "Retrofit",
+   "by": "Square and contributors",
+   "url": "https://github.com/lysine-dev/retrofit",
+   "code": "https://github.com/lysine-dev/retrofit",
+   "licence": "Apache-2.0",
+   "note": "Android and Java. Includes R8 rules."
+  }
+ ],
+ "links": [
+  "ktor-client",
+  "kotlin-coroutine",
+  "coil"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "react-hook",
+ "topic": "react-deep",
+ "name": "React hook",
+ "when": "now",
+ "say": "What are all these “use” functions?",
+ "what": "A function whose name starts with “use” that lets a component keep a value, react to changes or borrow shared data. React tracks them by call order, so never call one inside an if or a loop.",
+ "tell": "Call hooks only at the top level of a component or custom hook, before any early return. Reach for the smallest one that fits: state for what the screen shows, a ref for what it does not, an effect only to sync with something outside React.",
+ "words": "usestate useeffect use functions built-in reactjs api",
+ "image": "pictures/react-hook.svg",
+ "url": "https://react.dev/reference/react/hooks",
+ "links": [
+  "custom-hook",
+  "component-state"
+ ],
+ "next": [
+  {
+   "ask": "What does the piece need to do?",
+   "of": [
+    "component-state",
+    "effect-hook",
+    "react-context",
+    "react-ref",
+    "react-reducer",
+    "custom-hook"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What trips people up?",
+   "of": [
+    "rules-of-hooks",
+    "stale-closure",
+    "infinite-render-loop",
+    "state-mutation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

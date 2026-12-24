@@ -1,0 +1,29 @@
+{
+ "id": "form-actions",
+ "topic": "react-deep",
+ "name": "Form Action",
+ "when": "either",
+ "say": "Send the form and show “Saving…”",
+ "what": "Give a form a function as its action and React runs it with the fields, tracks that it is in progress and handles errors. When it succeeds, plain fields are cleared, even if you returned a validation message.",
+ "tell": "Pass a function to <form action>. Use useActionState for the result and pending flag, or useFormStatus in the submit button; disable double sends. To keep answers after a validation error, return them and use them as defaultValue. Check everything again on the server.",
+ "words": "useactionstate useformstatus react19 submit pending action prop saving button",
+ "image": "pictures/form-actions.svg",
+ "url": "https://react.dev/reference/react-dom/components/form",
+ "pick": "Pick this for simple forms with no extra library.",
+ "links": [
+  "form-library",
+  "optimistic-ui",
+  "server-actions"
+ ],
+ "next": [
+  {
+   "ask": "What does the saving?",
+   "of": [
+    "server-actions",
+    "tanstack-query"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

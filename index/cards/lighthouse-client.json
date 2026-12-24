@@ -1,0 +1,29 @@
+{
+ "id": "lighthouse-client",
+ "topic": "node-running",
+ "name": "Lighthouse client",
+ "when": "either",
+ "say": "Keep my node agreeing with everyone else",
+ "what": "Ethereum consensus client written in Rust by Sigma Prime, with a validator client included. Very widely used and well documented, which is also the catch: in December 2026 public counts put it first.",
+ "tell": "Pair it with an execution client and start from a checkpoint. Before validating, check clientdiversity.org: in December 2026 Lighthouse led with over a third, so prefer another client then. Never run its keys on a second machine.",
+ "words": "consensus client sigma prime cl consensus layer eth software",
+ "image": "pictures/lighthouse-client.svg",
+ "url": "https://lighthouse-book.sigmaprime.io/",
+ "ready": [
+  {
+   "name": "Lighthouse",
+   "by": "Sigma Prime",
+   "url": "https://lighthouse-book.sigmaprime.io/",
+   "code": "https://github.com/sigp/lighthouse",
+   "licence": "Apache-2.0",
+   "note": "Rust. Beacon node and validator client."
+  }
+ ],
+ "pick": "Pick this for a Rust client with a thorough guide.",
+ "links": [
+  "checkpoint-sync",
+  "client-diversity",
+  "doppelganger-protection"
+ ],
+ "colour": "#74a9f7"
+}

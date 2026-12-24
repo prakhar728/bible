@@ -1,0 +1,54 @@
+{
+ "id": "tee-llm-serving",
+ "topic": "private-inference-deep",
+ "name": "Serving a model in a TEE",
+ "when": "later",
+ "say": "Run my own model inside a sealed server",
+ "what": "The model server runs in a confidential VM with a confidential GPU, so the host can't read its memory. You still have to lock down the software inside, seal the connection to it and give users a way to check it.",
+ "tell": "Start from a minimal read-only image with no shell. Run the model server (such as vLLM, kept patched) inside the confidential VM, end TLS or body encryption inside it, and load weights with checked hashes. Block admin routes and outbound traffic. Publish the measurements and fail closed when attestation fails.",
+ "words": "confidential inference self host llm secure gpu server cvm deploy private model",
+ "image": "pictures/tee-llm-serving.svg",
+ "url": "https://docs.nvidia.com/reference-architectures/deploying-proprietary-models-confidential-compute-self-hosted-vms/introduction",
+ "links": [
+  "confidential-gpu-rental",
+  "reproducible-model-image",
+  "attested-gateway"
+ ],
+ "pick": "Your own model and code, on hardware the host can't read.",
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "Which model server?",
+   "of": [
+    "vllm",
+    "sglang"
+   ]
+  },
+  {
+   "ask": "Which kit around it?",
+   "of": [
+    "dstack",
+    "edgeless-contrast",
+    "confidential-containers"
+   ]
+  },
+  {
+   "ask": "How does your app check it?",
+   "of": [
+    "client-side-verifier",
+    "attested-tls",
+    "encrypted-prompt"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "enclave-engine-bug",
+    "unmeasured-input",
+    "kv-cache-leak",
+    "physical-attack-tee"
+   ],
+   "maybe": true
+  }
+ ]
+}

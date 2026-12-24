@@ -1,0 +1,19 @@
+{
+ "id": "client-component",
+ "topic": "react-deep",
+ "name": "Client Component",
+ "when": "either",
+ "say": "This bit needs to react to clicks",
+ "what": "In apps with server components, a file marked “use client” runs in the browser too, so it can hold state and handle clicks. It and everything it imports gets downloaded.",
+ "tell": "Add \"use client\" only to the files that need state, effects, clicks or browser APIs, and keep them low in the tree. Props passed from a server component must be serialisable, and everything sent is public. These components still render on the server first in most frameworks.",
+ "words": "use client directive interactive browser boundary onclick",
+ "image": "pictures/client-component.svg",
+ "url": "https://react.dev/reference/rsc/use-client",
+ "pick": "Pick this for the parts people click or type into.",
+ "links": [
+  "server-components",
+  "hydration",
+  "code-splitting"
+ ],
+ "colour": "#74a9f7"
+}

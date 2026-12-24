@@ -1,0 +1,23 @@
+{
+ "id": "effect-event",
+ "topic": "react-deep",
+ "name": "Effect Event",
+ "when": "later",
+ "say": "Don’t reconnect when only the theme changed",
+ "what": "The useEffectEvent hook splits off the part of an effect that only needs the latest values, so changing them doesn’t restart the whole effect. It may only be called from inside effects.",
+ "tell": "Move logic that reacts to something happening, such as “on connected, show a note”, into useEffectEvent (React 19.2 or newer), and call it from the effect. Keep the values that should restart the effect as dependencies. Do not use it to silence the linter, or pass it to other components.",
+ "words": "useeffectevent latest values dependencies reconnect too often",
+ "image": "pictures/effect-event.svg",
+ "try": {
+  "off": "pictures/effect-event-off.svg",
+  "on": "pictures/effect-event-on.svg",
+  "see": "The colour changes. Off, the line drops and redials. On, it stays connected."
+ },
+ "url": "https://react.dev/reference/react/useEffectEvent",
+ "pick": "Pick this when an effect needs a fresh value without restarting.",
+ "links": [
+  "effect-hook",
+  "stale-closure"
+ ],
+ "colour": "#74a9f7"
+}

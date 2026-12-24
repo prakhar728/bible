@@ -1,0 +1,64 @@
+{
+ "id": "cline",
+ "topic": "ai-coding",
+ "name": "Cline",
+ "when": "either",
+ "say": "An open agent inside the editor I have",
+ "what": "An open-source agent for VS Code, JetBrains, the terminal and desktop that asks before it acts. In December 2026 its team said it is joining Replit: the code stays open, but Cline's own paid model service ends in January 2027.",
+ "tell": "Add Cline to your editor and connect your own model provider or a local model (not a Cline account: new sign-ups are closed). Keep rules in AGENTS.md, approve commands one by one at first, and use checkpoints and git to get back.",
+ "words": "vscode jetbrains open source agent plan and act approve bring your own key replit",
+ "image": "pictures/cline.svg",
+ "url": "https://docs.cline.bot/joining-replit",
+ "ready": [
+  {
+   "name": "Cline",
+   "by": "Cline",
+   "url": "https://docs.cline.bot/",
+   "code": "https://github.com/cline/cline",
+   "licence": "Apache-2.0",
+   "note": "Bring your own model or key."
+  }
+ ],
+ "links": [
+  "coding-agent",
+  "opencode",
+  "replit-agent"
+ ],
+ "pick": "Pick this to keep your editor and approve each step.",
+ "next": [
+  {
+   "ask": "Which models will you connect?",
+   "of": [
+    "model-provider",
+    "local-models"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you get back if it breaks?",
+   "of": [
+    "commit",
+    "branch",
+    "git-worktree"
+   ]
+  },
+  {
+   "ask": "How do you check its work?",
+   "of": [
+    "test-as-guardrail",
+    "ai-generated-code-review",
+    "screenshot-feedback"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "hallucinated-package",
+    "prompt-injection",
+    "secret-in-prompt"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

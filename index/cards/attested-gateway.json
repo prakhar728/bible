@@ -1,0 +1,18 @@
+{
+ "id": "attested-gateway",
+ "topic": "private-inference-deep",
+ "name": "Attested gateway",
+ "when": "later",
+ "say": "Can the front door be trusted too?",
+ "what": "A router in front of the model servers sees every request unless it is sealed or can't open it. It must be attested as well, and must itself check each model server before passing anything on.",
+ "tell": "Run the router inside its own attested machine, or encrypt past it to the model server. It should forward only to servers whose attestation matches the published release for that model. Make the client verify the router, and check that a server with a wrong measurement is refused.",
+ "words": "front door proxy in front of gpus verified backend chain of trust sealed forwarder",
+ "image": "pictures/attested-gateway.svg",
+ "url": "https://docs.tinfoil.sh/verification/verification-in-tinfoil",
+ "links": [
+  "model-gateway",
+  "attested-tls",
+  "client-side-verifier"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "react-portal",
+ "topic": "react-deep",
+ "name": "Portal",
+ "when": "later",
+ "say": "My pop-up gets cut off by its box",
+ "what": "Draws part of a component somewhere else on the page, usually at the very end, so a clipping or stacked parent can’t trap it. React still treats it as a child, so clicks bubble up as before.",
+ "tell": "For menus, tooltips and dialogs that get clipped, render with createPortal into document.body. Manage keyboard focus and Escape yourself, or use a native <dialog>, the Popover API or an accessible component library, which avoid much of this.",
+ "words": "createportal outside parent overflow hidden trapped dropdown clipped behind",
+ "image": "pictures/react-portal.svg",
+ "try": {
+  "off": "pictures/react-portal-off.svg",
+  "on": "pictures/react-portal-on.svg",
+  "see": "A menu opens inside a small card. Off, it is cut off. On, it floats over it."
+ },
+ "url": "https://react.dev/reference/react-dom/createPortal",
+ "links": [
+  "popover-api",
+  "modal",
+  "focus-trap"
+ ],
+ "colour": "#74a9f7"
+}

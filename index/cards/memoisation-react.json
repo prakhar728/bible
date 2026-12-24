@@ -1,0 +1,24 @@
+{
+ "id": "memoisation-react",
+ "topic": "react-deep",
+ "name": "Memo",
+ "when": "later",
+ "say": "Don’t redraw this if nothing changed",
+ "what": "Wrapping a component in memo lets React skip it when it gets the same inputs as last time. One new object or function passed in each time defeats it, and React Compiler now does much of this for you.",
+ "tell": "First check whether React Compiler is on. If not, wrap only components that redraw often with the same props and are slow: use memo, keep object and function props stable with useMemo and useCallback, and confirm the gain in the profiler. Never rely on it for correct behaviour.",
+ "words": "usememo usecallback skip rerender same inputs unchanged optimise redraw",
+ "image": "pictures/memoisation-react.svg",
+ "try": {
+  "off": "pictures/memoisation-react-off.svg",
+  "on": "pictures/memoisation-react-on.svg",
+  "see": "The number above ticks. Off, the chart redraws each time. On, it stays still."
+ },
+ "url": "https://react.dev/reference/react/memo",
+ "pick": "Pick this to hand-tune one slow part when there is no compiler.",
+ "links": [
+  "react-compiler",
+  "memoization",
+  "rerender"
+ ],
+ "colour": "#74a9f7"
+}

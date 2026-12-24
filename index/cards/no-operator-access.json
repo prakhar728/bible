@@ -1,0 +1,21 @@
+{
+ "id": "no-operator-access",
+ "topic": "private-inference-deep",
+ "name": "No operator access",
+ "aka": [
+  "No privileged runtime access"
+ ],
+ "when": "later",
+ "say": "Not even our own staff can log in",
+ "what": "The server has no SSH, shell, debugger or emergency back door, so nobody can peek while fixing things. Outages get harder to debug, and you must ship a new measured build for every change.",
+ "tell": "Remove shells, SSH, package managers and debug modes from the image, and block runtime code loading. Send out only a fixed list of counts and codes. Treat every change as a new published release, and have no break-glass path that reaches plaintext.",
+ "words": "no shell no admin login insider staff cannot read hardened image break glass",
+ "image": "pictures/no-operator-access.svg",
+ "url": "https://security.apple.com/blog/private-cloud-compute/",
+ "links": [
+  "enclave-logging",
+  "debug-mode-enclave",
+  "stateless-inference"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "near-ai-cloud",
+ "topic": "private-inference-deep",
+ "name": "NEAR AI Cloud",
+ "when": "either",
+ "say": "A sealed AI service with signed replies",
+ "what": "A paid API with open models in sealed hardware and signed reply receipts. Some listed models run at outside firms. NEAR reported that in November 2026 an attacker got into one inference server and could have seen requests there, even confidential ones.",
+ "tell": "Pick models marked Confidential TEE: “3P” ones run at another company and “Incognito” ones outside sealed hardware. Use the NEAR AI SDK to check attestation before sending and the receipt after. Encrypt end to end if the gateway mustn't read. Read their incident report.",
+ "words": "nearai gateway verifiable api signature receipt brave leo hosted models",
+ "image": "pictures/near-ai-cloud.svg",
+ "seen": "Brave's Leo assistant offers a model hosted this way.",
+ "url": "https://docs.near.ai/cloud/private-inference",
+ "links": [
+  "response-signing",
+  "private-inference-provider",
+  "enclave-engine-bug"
+ ],
+ "pick": "You want a signed receipt for each reply.",
+ "colour": "#a793f5"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "aider",
+ "topic": "ai-coding",
+ "name": "Aider",
+ "when": "either",
+ "say": "Chat in the terminal and save every change",
+ "what": "An open-source pair programmer for the terminal. It works with many AI models and, by default, saves each of its changes as a git commit, so /undo takes one back. Its code has not changed since May 2026.",
+ "tell": "Run aider inside a git repository with your own model key. Add only the files the task needs, keep its automatic commits on, use /diff to review and /undo to revert. Check the project's recent activity before depending on it.",
+ "words": "pair programming command line git commits open source bring your own key",
+ "image": "pictures/aider.svg",
+ "url": "https://aider.chat/docs/git.html",
+ "ready": [
+  {
+   "name": "Aider",
+   "by": "Aider",
+   "url": "https://aider.chat/",
+   "code": "https://github.com/Aider-AI/aider",
+   "licence": "Apache-2.0",
+   "note": "Quiet: no code changes since May 2026."
+  }
+ ],
+ "links": [
+  "commit",
+  "coding-agent",
+  "opencode"
+ ],
+ "pick": "Pick this if you know git and want each change as a commit.",
+ "next": [
+  {
+   "ask": "How do you check its work?",
+   "of": [
+    "test-as-guardrail",
+    "ai-generated-code-review",
+    "screenshot-feedback"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "hallucinated-package",
+    "prompt-injection",
+    "secret-in-prompt"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

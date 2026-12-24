@@ -1,0 +1,19 @@
+{
+ "id": "infinite-render-loop",
+ "topic": "react-deep",
+ "name": "Infinite render loop",
+ "when": "later",
+ "say": "It froze and says “too many re-renders”",
+ "what": "Drawing changes state, which causes a redraw, which changes state again, for ever. Common causes are calling a handler instead of passing it, or an effect that sets something it also depends on.",
+ "tell": "Pass handlers (onClick={save}), do not call them during render. Never set state unconditionally while rendering. Check effects whose dependencies include an object or function made on every render, and work derived values out during render instead of storing them.",
+ "words": "too many re-renders maximum update depth exceeded useeffect runs forever frozen",
+ "image": "pictures/infinite-render-loop.svg",
+ "url": "https://react.dev/reference/react/useState",
+ "seen": "React: “Too many re-renders”.",
+ "links": [
+  "derived-state",
+  "effect-hook",
+  "rerender"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "doppelganger-protection",
+ "topic": "node-running",
+ "name": "Double-signing guard",
+ "when": "now",
+ "say": "Stop the same validator running twice",
+ "what": "On start, the validator stays quiet for a while and listens. If it hears its own keys already signing elsewhere, it shuts down. It costs a few missed duties and can miss a twin, so it is a last net, not a backup plan.",
+ "tell": "Turn it on (Lighthouse --enable-doppelganger-protection, Teku --doppelganger-detection-enabled; Nimbus has it on). Still stop the old machine first and move the slashing protection record with the keys.",
+ "words": "doppelganger detection double sign twin duplicate keys moving machines",
+ "image": "pictures/doppelganger-protection.svg",
+ "try": {
+  "off": "pictures/doppelganger-protection-off.svg",
+  "on": "pictures/doppelganger-protection-on.svg",
+  "see": "The same keys start on a second machine. Off, both sign. On, the newcomer stops."
+ },
+ "url": "https://lighthouse-book.sigmaprime.io/validator_doppelganger.html",
+ "pick": "Turn this on before moving or restoring validator keys.",
+ "links": [
+  "slashing",
+  "validator-key-safety",
+  "remote-signer"
+ ],
+ "colour": "#74a9f7"
+}

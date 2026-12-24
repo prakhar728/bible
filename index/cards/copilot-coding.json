@@ -1,0 +1,45 @@
+{
+ "id": "copilot-coding",
+ "topic": "ai-coding",
+ "name": "GitHub Copilot",
+ "when": "either",
+ "say": "AI help right where my code already lives",
+ "what": "GitHub's assistant. It suggests code as you type, answers questions, reviews changes and takes on whole tasks that come back as pull requests. There is a limited free plan; heavier use costs money.",
+ "tell": "Use Copilot with the repository on GitHub. Put project rules in .github/copilot-instructions.md or AGENTS.md. Give agent tasks clear success checks, and have a person review every pull request before merging.",
+ "words": "microsoft pair programmer vscode issues assign suggestions tab complete",
+ "image": "pictures/copilot-coding.svg",
+ "url": "https://docs.github.com/en/copilot/get-started/about-github-copilot",
+ "links": [
+  "coding-agent",
+  "pull-request",
+  "ai-code-review"
+ ],
+ "pick": "Pick this if your code and tasks already live on GitHub.",
+ "next": [
+  {
+   "ask": "Where do your project rules go?",
+   "of": [
+    "agents-md",
+    "claude-md"
+   ]
+  },
+  {
+   "ask": "How do you check its work?",
+   "of": [
+    "test-as-guardrail",
+    "ai-generated-code-review",
+    "screenshot-feedback"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "hallucinated-package",
+    "prompt-injection",
+    "secret-in-prompt"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

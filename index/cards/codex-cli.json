@@ -1,0 +1,63 @@
+{
+ "id": "codex-cli",
+ "topic": "ai-coding",
+ "name": "Codex",
+ "when": "either",
+ "say": "ChatGPT, but it changes my project for me",
+ "what": "OpenAI's coding agent. It reads your project, edits files and runs commands, from a terminal, an app, an editor or the web. It comes with ChatGPT plans, within usage limits, or runs on an API key.",
+ "tell": "Run Codex from the project folder. Put build, test and style rules in AGENTS.md, choose with /permissions what it may do without asking, keep the sandbox on, and review the diff before committing.",
+ "words": "openai chatgpt cli gpt code assistant cloud tasks",
+ "image": "pictures/codex-cli.svg",
+ "url": "https://learn.chatgpt.com/docs/codex/cli",
+ "ready": [
+  {
+   "name": "Codex CLI",
+   "by": "OpenAI",
+   "url": "https://learn.chatgpt.com/docs/codex/cli",
+   "code": "https://github.com/openai/codex",
+   "licence": "Apache-2.0",
+   "note": "Terminal tool. Needs a plan or API key."
+  }
+ ],
+ "links": [
+  "coding-agent",
+  "agents-md",
+  "agent-sandbox"
+ ],
+ "pick": "Pick this if you already pay for ChatGPT.",
+ "next": [
+  {
+   "ask": "Where do your project rules go?",
+   "of": [
+    "agents-md",
+    "project-memory-file"
+   ]
+  },
+  {
+   "ask": "How do you keep it safe?",
+   "of": [
+    "agent-sandbox",
+    "commit",
+    "git-worktree"
+   ]
+  },
+  {
+   "ask": "How do you check its work?",
+   "of": [
+    "test-as-guardrail",
+    "ai-generated-code-review",
+    "screenshot-feedback"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "hallucinated-package",
+    "prompt-injection",
+    "secret-in-prompt"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "recomposition",
+ "topic": "android-deep",
+ "name": "Recomposition",
+ "when": "later",
+ "say": "Why does my whole screen redraw?",
+ "what": "When a value changes, Compose runs again only the screen functions that read it, and skips the rest where it can. Slow work inside them runs again and again and makes scrolling stutter.",
+ "tell": "Keep composable functions cheap and free of side effects. Cache costly work with remember, give lazy list items a stable key, and read fast-changing values (scroll, animation) as late as possible. Measure with a release build and Layout Inspector’s recomposition counts before tuning.",
+ "words": "redraw rerender too often janky scrolling stutter compose performance skipping",
+ "image": "pictures/recomposition.svg",
+ "try": {
+  "off": "pictures/recomposition-off.svg",
+  "on": "pictures/recomposition-on.svg",
+  "see": "Change one number. Off, every tile redraws. On, only the one that changed."
+ },
+ "url": "https://developer.android.com/develop/ui/compose/lifecycle",
+ "links": [
+  "compose-state",
+  "baseline-profile"
+ ],
+ "colour": "#78cc8f"
+}

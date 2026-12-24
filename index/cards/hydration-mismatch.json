@@ -1,0 +1,19 @@
+{
+ "id": "hydration-mismatch",
+ "topic": "react-deep",
+ "name": "Hydration mismatch",
+ "when": "later",
+ "say": "It says the page doesn’t match the server",
+ "what": "The server drew one thing and the browser’s first draw came out different, often because of the time, random numbers, saved settings or screen size. React warns, and may throw away and redraw that part.",
+ "tell": "Make the first browser render identical to the server’s. Read the clock, random values, localStorage or window size after mounting, or send the same value from the server. For a part that can only be drawn in the browser, React 19.3 or newer has use(browser()) inside Suspense. Use suppressHydrationWarning only on a single unavoidable element such as a timestamp.",
+ "words": "failed error text content does not match server rendered html ssr",
+ "image": "pictures/hydration-mismatch.svg",
+ "url": "https://react.dev/reference/react-dom/client/hydrateRoot",
+ "seen": "The red “Hydration failed” error in Next.js apps.",
+ "links": [
+  "hydration",
+  "server-side-rendering",
+  "effect-hook"
+ ],
+ "colour": "#74a9f7"
+}

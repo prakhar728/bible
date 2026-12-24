@@ -1,0 +1,55 @@
+{
+ "id": "candy-machine",
+ "topic": "nft-apps",
+ "name": "Candy Machine",
+ "when": "either",
+ "say": "A vending machine for my drop on Solana",
+ "what": "Metaplex's on-chain program for drops: you load it with names and file links, and buyers mint from it one by one. Add-on rules called guards set price, dates, limits and who may mint.",
+ "tell": "Use Core Candy Machine for new drops (the older V3 is deprecated). Set guards for payment, start and end time, mint limit and allowlist, rehearse on devnet, withdraw it after the sale to get the rent back, and read the program's licence and fees.",
+ "words": "mint drop metaplex guards vending machine launch sugar collection",
+ "image": "pictures/candy-machine.svg",
+ "url": "https://www.metaplex.com/docs/smart-contracts/core-candy-machine",
+ "pick": "Pick this for a new drop on Solana.",
+ "links": [
+  "metaplex-core",
+  "allowlist",
+  "reveal-nft"
+ ],
+ "next": [
+  {
+   "ask": "Where do the files live?",
+   "of": [
+    "arweave",
+    "ipfs"
+   ]
+  },
+  {
+   "ask": "How do you keep the sale fair?",
+   "of": [
+    "allowlist",
+    "reveal-nft",
+    "provenance-hash"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What can holders do with it?",
+   "of": [
+    "token-gating",
+    "burn-to-redeem"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "nft-bot-protection",
+    "key-compromise",
+    "nft-wash-trading",
+    "nft-spam"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

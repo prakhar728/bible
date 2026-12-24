@@ -1,0 +1,31 @@
+{
+ "id": "play-target-sdk",
+ "topic": "android-deep",
+ "name": "Target API rule",
+ "aka": [
+  "targetSdkVersion requirement"
+ ],
+ "when": "now",
+ "say": "Play says my app is too old to update",
+ "what": "Google Play makes apps keep up with newer Android. Since 31 August 2026, new apps and updates must target Android 16 (API 36); watches, TV, cars and XR have lower bars. Old apps get hidden from newer phones.",
+ "tell": "Raise targetSdk to what Play’s page asks for today, read that Android version’s behaviour changes, and test on it: edge to edge, the back gesture and large screens are the usual surprises. Plan this once a year. minSdk is a separate choice.",
+ "words": "targetsdkversion api level outdated rejected update deadline console warning",
+ "image": "pictures/play-target-sdk.svg",
+ "url": "https://developer.android.com/google/play/requirements/target-sdk",
+ "links": [
+  "min-os-version",
+  "play-store-testing"
+ ],
+ "next": [
+  {
+   "ask": "What changes when you move up?",
+   "of": [
+    "edge-to-edge-android",
+    "predictive-back",
+    "foldable-layout"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

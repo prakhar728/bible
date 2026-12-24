@@ -1,0 +1,34 @@
+{
+ "id": "lazy-minting",
+ "topic": "nft-apps",
+ "name": "Lazy minting",
+ "when": "either",
+ "say": "Don't make me pay until someone buys one",
+ "what": "The creator signs a voucher off-chain, and the token is only created when a buyer redeems it, who usually pays the fee. Until then nothing exists on the chain, only a signed promise.",
+ "tell": "Have the creator sign typed data (EIP-712) holding the token ID, metadata URI and price, tied to one contract and chain. In redeem, check the signer may mint, check the payment, and make each voucher usable once. Give creators a way to cancel unsold vouchers.",
+ "words": "gasless mint free mint voucher signed mint on demand no upfront fee redeem",
+ "image": "pictures/lazy-minting.svg",
+ "url": "https://docs.rarible.org/docs/lazy-minting",
+ "pick": "Pick this if you can't pay up front to mint items that may not sell.",
+ "links": [
+  "typed-data-signing",
+  "nft-mint",
+  "gasless-transaction"
+ ],
+ "try": {
+  "off": "pictures/lazy-minting-off.svg",
+  "on": "pictures/lazy-minting-on.svg",
+  "see": "Off, all four are made and paid for. On, only the one that sells."
+ },
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "signature-replay",
+    "access-control-bug"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

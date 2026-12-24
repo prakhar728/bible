@@ -1,0 +1,28 @@
+{
+ "id": "cairo-testing",
+ "topic": "starknet-deep",
+ "name": "Cairo tests",
+ "when": "now",
+ "say": "Check my contract before real money",
+ "what": "Small programs that call your Cairo code and fail if the answer is wrong, from one function up to a deployed contract. Starknet Foundry runs them; Cairo’s old built-in runner is deprecated. Passing tests only cover what you thought of.",
+ "tell": "Write tests with #[test] and run them with snforge test. Deploy the contract inside tests, and prove refusals too: a stranger calling an owner function, a zero amount, a repeat call. Add fuzz and fork tests before mainnet.",
+ "words": "snforge should panic assert check contract quality test cases",
+ "image": "pictures/cairo-testing.svg",
+ "url": "https://www.starknet.io/cairo-book/ch104-02-testing-smart-contracts.html",
+ "links": [
+  "starknet-foundry",
+  "sncast",
+  "cairo-security"
+ ],
+ "next": [
+  {
+   "ask": "Which extra checks?",
+   "of": [
+    "fuzz-testing-contracts",
+    "fork-testing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

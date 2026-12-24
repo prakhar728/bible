@@ -1,0 +1,34 @@
+{
+ "id": "ohttp-inference",
+ "topic": "private-inference-deep",
+ "name": "Oblivious HTTP for AI",
+ "when": "later",
+ "say": "Ask the AI without showing my address",
+ "what": "The sealed request goes through a relay run by someone else. The relay sees your address but not the words; the AI service gets the words but not your address. It fails if the two share notes, and names inside the text still identify you.",
+ "tell": "Use RFC 9458 with a relay run by a separate company. Put no account IDs, cookies or unique headers inside the request. Check that the gateway key belongs to the attested server and that every user gets the same one. Plan streaming replies: plain OHTTP seals whole messages, and the chunked version is still a draft. Prefer a hybrid post-quantum key where your library has one.",
+ "words": "ohttp hide ip llm anonymity gateway rfc 9458 unlinkable chat",
+ "image": "pictures/ohttp-inference.svg",
+ "seen": "WhatsApp's Private Processing sends requests this way.",
+ "try": {
+  "off": "pictures/ohttp-inference-off.svg",
+  "on": "pictures/ohttp-inference-on.svg",
+  "see": "Off, the model service sees who sent it. On, a relay strips the address."
+ },
+ "url": "https://www.rfc-editor.org/rfc/rfc9458.html",
+ "links": [
+  "oblivious-http",
+  "anonymous-ai-access",
+  "non-targetability"
+ ],
+ "pick": "You must not learn who sent which prompt.",
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "How do you stop free riders?",
+   "of": [
+    "privacy-pass",
+    "private-token-ai"
+   ]
+  }
+ ]
+}

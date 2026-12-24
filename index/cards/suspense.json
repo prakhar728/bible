@@ -1,0 +1,35 @@
+{
+ "id": "suspense",
+ "topic": "react-deep",
+ "name": "Suspense",
+ "when": "later",
+ "say": "Show a placeholder until it’s ready",
+ "what": "A wrapper that shows a stand-in while the content inside is still loading code or data. Ordinary fetching inside an effect does not trigger it: the data must come from something built for it.",
+ "tell": "Wrap the slow part, not the whole page, in <Suspense> with a fallback shaped like the real content. Load data through your framework, use() with a cached promise, or a library that supports Suspense. Add an error boundary for failures, and use a Transition to avoid hiding content already on screen.",
+ "words": "loading boundary wait streaming while loading placeholder reactjs",
+ "image": "pictures/suspense.svg",
+ "try": {
+  "off": "pictures/suspense-off.svg",
+  "on": "pictures/suspense-on.svg",
+  "see": "Off, nothing shows until the slowest part arrives. On, the rest appears first."
+ },
+ "url": "https://react.dev/reference/react/Suspense",
+ "links": [
+  "error-boundary",
+  "skel",
+  "react-use"
+ ],
+ "next": [
+  {
+   "ask": "Where does the waiting data come from?",
+   "of": [
+    "server-components",
+    "react-use",
+    "tanstack-query",
+    "swr-library"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

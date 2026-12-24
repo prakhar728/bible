@@ -1,0 +1,23 @@
+{
+ "id": "private-fallback-routing",
+ "topic": "private-inference-deep",
+ "name": "Private routing",
+ "when": "now",
+ "say": "Never let the backup be a less private one",
+ "what": "When a model is busy or down, routers try another. If that one keeps prompts or isn't sealed, private text goes there quietly. A private route lists who is allowed and fails when none is left.",
+ "tell": "Keep an allow list per data type and never fall back outside it: return an error. In OpenRouter set data_collection to deny, zdr to true and allow_fallbacks to false where needed. Catalogues can mix sealed models with proxied ones, so check each model's label.",
+ "words": "allow list llm provider selection zdr no silent swap to another model",
+ "image": "pictures/private-fallback-routing.svg",
+ "try": {
+  "off": "pictures/private-fallback-routing-off.svg",
+  "on": "pictures/private-fallback-routing-on.svg",
+  "see": "Off, a busy model sends it to any backup. On, only approved ones, or an error."
+ },
+ "url": "https://openrouter.ai/docs/guides/routing/provider-selection",
+ "links": [
+  "model-fallback",
+  "model-router",
+  "zero-data-retention"
+ ],
+ "colour": "#a793f5"
+}

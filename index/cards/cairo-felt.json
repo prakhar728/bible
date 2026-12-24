@@ -1,0 +1,18 @@
+{
+ "id": "cairo-felt",
+ "topic": "starknet-deep",
+ "name": "felt252",
+ "when": "either",
+ "say": "Why did dividing give a huge number?",
+ "what": "Cairo’s basic number: a whole number from 0 up to a very large prime. Go past the top and it wraps to 0 without complaint, and division is not the school kind: 1 divided by 2 is a giant number. Integer types stop on overflow.",
+ "tell": "Use integer types (u8 to u256) for amounts, counts and any maths: they check overflow and divide normally. Keep felt252 for hashes, IDs and short strings of up to 31 characters. Check bounds before packing several values into one felt252.",
+ "words": "field element prime number overflow wrap around division u256 short text type",
+ "image": "pictures/cairo-felt.svg",
+ "url": "https://www.starknet.io/cairo-book/ch02-02-data-types.html",
+ "links": [
+  "cairo-ownership",
+  "cairo-security",
+  "rounding-error-contract"
+ ],
+ "colour": "#a793f5"
+}

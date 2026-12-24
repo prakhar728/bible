@@ -1,0 +1,42 @@
+{
+ "id": "local-redaction",
+ "topic": "private-inference-deep",
+ "name": "On-device redaction",
+ "when": "either",
+ "say": "Black out names before it leaves my phone",
+ "what": "A small detector on the user's device masks names, numbers and other details before the prompt is sent. It misses things, and the rest of the sentence can still point to one person.",
+ "tell": "Run detection in the app (a small model in the browser or on the phone, plus patterns for fixed formats). Show the user what will be sent, keep any swap-back list on the device, and measure misses on your own languages and data. Call it data reduction, never anonymisation.",
+ "words": "client side pii scrub browser remove personal details before upload privacy filter",
+ "image": "pictures/local-redaction.svg",
+ "try": {
+  "off": "pictures/local-redaction-off.svg",
+  "on": "pictures/local-redaction-on.svg",
+  "see": "Off, the name and number travel. On, they are blacked out before leaving."
+ },
+ "ready": [
+  {
+   "name": "Privacy Filter",
+   "by": "OpenAI",
+   "url": "https://huggingface.co/openai/privacy-filter",
+   "code": "https://github.com/openai/privacy-filter",
+   "licence": "Apache-2.0",
+   "note": "Runs in a browser. Mainly English."
+  },
+  {
+   "name": "GLiNER",
+   "by": "Urchade Zaratiana",
+   "url": "https://urchade.github.io/GLiNER/",
+   "code": "https://github.com/urchade/GLiNER",
+   "licence": "Apache-2.0",
+   "note": "Python. You name the types to find."
+  }
+ ],
+ "url": "https://github.com/openai/privacy-filter",
+ "links": [
+  "pii-redaction",
+  "reversible-tokenisation-ai",
+  "presidio"
+ ],
+ "pick": "The server must never receive the raw details.",
+ "colour": "#a793f5"
+}

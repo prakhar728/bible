@@ -1,0 +1,33 @@
+{
+ "id": "android-widget-glance",
+ "topic": "android-deep",
+ "name": "Glance widget",
+ "when": "later",
+ "say": "Put a small live box on my home screen",
+ "what": "Jetpack Glance lets you build Android home screen widgets in Compose style. It uses its own set of parts, so your app’s screens can’t be reused as they are.",
+ "tell": "Build a GlanceAppWidget that shows one useful thing and opens the matching screen when tapped. Refresh it with update() when your data changes, or from a WorkManager job; the system’s own timer goes no faster than every 30 minutes.",
+ "words": "jetpack glance app widget launcher home screen panel compose style",
+ "image": "pictures/android-widget-glance.svg",
+ "url": "https://developer.android.com/develop/ui/compose/glance",
+ "links": [
+  "home-screen-widget"
+ ],
+ "next": [
+  {
+   "ask": "Where does its data come from?",
+   "of": [
+    "datastore-android",
+    "room-android"
+   ]
+  },
+  {
+   "ask": "What refreshes it?",
+   "of": [
+    "workmanager",
+    "push-fcm"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

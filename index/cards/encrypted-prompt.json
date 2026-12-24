@@ -1,0 +1,34 @@
+{
+ "id": "encrypted-prompt",
+ "topic": "private-inference-deep",
+ "name": "Encrypted prompt",
+ "when": "later",
+ "say": "Seal my message so only the model opens it",
+ "what": "The app encrypts the message to a key held inside the attested server, so your proxies and gateways pass it on without reading it. The model still reads it in the clear inside, and size and timing still show.",
+ "tell": "Verify attestation first, then encrypt the request body to the attested key with HPKE and decrypt replies the same way. Prefer a hybrid post-quantum key exchange (X25519 with ML-KEM-768) where the library has it, keep the method swappable and check current guidance. Don't design your own scheme: use a maintained SDK.",
+ "words": "end to end encrypted llm sealed request body proxy cannot read ehbp message",
+ "image": "pictures/encrypted-prompt.svg",
+ "try": {
+  "off": "pictures/encrypted-prompt-off.svg",
+  "on": "pictures/encrypted-prompt-on.svg",
+  "see": "Off, the proxy in the middle reads the words. On, it sees only scramble."
+ },
+ "url": "https://docs.tinfoil.sh/resources/ehbp",
+ "links": [
+  "hpke",
+  "post-quantum",
+  "attested-tls"
+ ],
+ "pick": "Pick this if your own backend sits between app and model.",
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "Also hide the user's address?",
+   "of": [
+    "ohttp-inference",
+    "anonymous-ai-access"
+   ],
+   "maybe": true
+  }
+ ]
+}

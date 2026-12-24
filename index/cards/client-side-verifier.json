@@ -1,0 +1,39 @@
+{
+ "id": "client-side-verifier",
+ "topic": "private-inference-deep",
+ "name": "Verifier in the app",
+ "when": "later",
+ "say": "Make my app check the server before talking",
+ "what": "Code in the user's own app checks the server's attestation before sending any prompt. A check done only by the provider asks you to trust them again. In a web page, the site serving the code can also change the check.",
+ "tell": "Verify in the client: a fresh challenge, the hardware signature chain, expected measurements, debug off, patch level and the key you encrypt to. Stop if anything fails, with no plain fallback. Use the provider's SDK or a maintained library, and prefer a signed installed app to code served on each visit.",
+ "words": "attestation check in browser mobile app verify before send refuse unknown server",
+ "image": "pictures/client-side-verifier.svg",
+ "try": {
+  "off": "pictures/client-side-verifier-off.svg",
+  "on": "pictures/client-side-verifier-on.svg",
+  "see": "Off, the message goes to a look-alike server. On, the app spots it and holds back."
+ },
+ "url": "https://docs.tinfoil.sh/verification/verification-in-tinfoil",
+ "links": [
+  "remote-attestation",
+  "attestation-verifier",
+  "attested-gateway"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "How is the message sealed?",
+   "of": [
+    "encrypted-prompt",
+    "attested-tls"
+   ]
+  },
+  {
+   "ask": "What does it compare against?",
+   "of": [
+    "transparency-log-ai",
+    "reproducible-build"
+   ]
+  }
+ ]
+}

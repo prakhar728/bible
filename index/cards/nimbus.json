@@ -1,0 +1,29 @@
+{
+ "id": "nimbus",
+ "topic": "node-running",
+ "name": "Nimbus",
+ "when": "either",
+ "say": "An Ethereum client for a small computer",
+ "what": "Ethereum consensus client written in Nim to use few resources, down to a Raspberry Pi. It includes a validator client and also offers a combined client, whose execution half is newer and still being developed.",
+ "tell": "Use it on modest hardware, but size the disk for the execution client too. Start with trusted node sync. Leave doppelganger detection on, which is the default.",
+ "words": "lightweight low power consensus client nim status arm efficient small",
+ "image": "pictures/nimbus.svg",
+ "url": "https://nimbus.guide/",
+ "ready": [
+  {
+   "name": "Nimbus",
+   "by": "Status",
+   "url": "https://nimbus.guide/",
+   "code": "https://github.com/status-im/nimbus-eth2",
+   "licence": "MIT",
+   "note": "Nim. Apache-2.0 also allowed."
+  }
+ ],
+ "pick": "Pick this for low memory or a small home machine.",
+ "links": [
+  "node-hardware",
+  "checkpoint-sync",
+  "doppelganger-protection"
+ ],
+ "colour": "#74a9f7"
+}

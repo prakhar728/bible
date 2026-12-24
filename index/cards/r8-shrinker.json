@@ -1,0 +1,26 @@
+{
+ "id": "r8-shrinker",
+ "topic": "android-deep",
+ "name": "R8",
+ "aka": [
+  "ProGuard replacement"
+ ],
+ "when": "now",
+ "say": "Cut the unused code out of my app",
+ "what": "Android’s built-in optimiser. It removes code and resources you don’t use and shortens names, so the app is smaller and quicker. It can remove things only reached by reflection, which then crash.",
+ "tell": "Turn on optimisation for release builds, then test that release build well. Add narrow keep rules only for what breaks. Save the mapping file for each release so crash reports can be read. Shortened names are not real protection.",
+ "words": "proguard minify shrink obfuscate keep rules smaller apk release crash only",
+ "image": "pictures/r8-shrinker.svg",
+ "try": {
+  "off": "pictures/r8-shrinker-off.svg",
+  "on": "pictures/r8-shrinker-on.svg",
+  "see": "The same app packed for release. On, what nobody uses is left out."
+ },
+ "url": "https://developer.android.com/topic/performance/app-optimization/enable-app-optimization",
+ "links": [
+  "app-size",
+  "code-obfuscation",
+  "app-bundle"
+ ],
+ "colour": "#78cc8f"
+}

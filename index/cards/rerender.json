@@ -1,0 +1,46 @@
+{
+ "id": "rerender",
+ "topic": "react-deep",
+ "name": "Re-render",
+ "when": "later",
+ "say": "Why does it keep redrawing everything?",
+ "what": "React calls your component again to work out what the screen should show. By default a change redraws that piece and everything inside it. That is normal, and only a problem if it feels slow.",
+ "tell": "Do not chase every re-render. Record the slow action in the profiler, find the component that costs time, then move state lower, pass slow parts in as children, or turn on React Compiler. Keep rendering pure: no requests or changes to outside things inside it.",
+ "words": "rerendering renders again performance slow redraw update cycle why did this",
+ "image": "pictures/rerender.svg",
+ "url": "https://react.dev/learn/render-and-commit",
+ "links": [
+  "signals",
+  "strict-mode"
+ ],
+ "next": [
+  {
+   "ask": "How do you find the slow one?",
+   "of": [
+    "react-devtools",
+    "profiler"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How can you redraw less?",
+   "of": [
+    "state-colocation",
+    "children-prop",
+    "react-compiler",
+    "memoisation-react",
+    "virtualized-list"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Typing or clicks feel stuck?",
+   "of": [
+    "use-deferred-value",
+    "use-transition"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

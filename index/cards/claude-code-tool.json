@@ -1,0 +1,53 @@
+{
+ "id": "claude-code-tool",
+ "topic": "ai-coding",
+ "name": "Claude Code",
+ "when": "either",
+ "say": "Let Claude work on the files on my computer",
+ "what": "Anthropic's coding agent: it reads your project, edits files and runs commands, in the terminal, an editor, a desktop app or the browser. It needs a Claude plan, API account or cloud provider, and can be wrong.",
+ "tell": "Use Claude Code inside the project folder, under version control. Keep project rules in CLAUDE.md, ask for a plan before big changes, give it a test or build command to check itself, and read the diff before keeping it.",
+ "words": "anthropic agentic assistant cli vscode desktop claude for programming",
+ "image": "pictures/claude-code-tool.svg",
+ "url": "https://code.claude.com/docs/en/overview",
+ "links": [
+  "coding-agent",
+  "plan-mode",
+  "permission-mode"
+ ],
+ "pick": "Pick this if you already use Claude, or want Claude models.",
+ "next": [
+  {
+   "ask": "Where do your project rules go?",
+   "of": [
+    "claude-md",
+    "agents-md"
+   ]
+  },
+  {
+   "ask": "How much may it do without asking?",
+   "of": [
+    "permission-mode",
+    "permission-rules",
+    "agent-sandbox"
+   ]
+  },
+  {
+   "ask": "How do you check its work?",
+   "of": [
+    "test-as-guardrail",
+    "ai-generated-code-review",
+    "screenshot-feedback"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "hallucinated-package",
+    "prompt-injection",
+    "secret-in-prompt"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

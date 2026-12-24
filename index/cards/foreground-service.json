@@ -1,0 +1,20 @@
+{
+ "id": "foreground-service",
+ "topic": "android-deep",
+ "name": "Foreground service",
+ "when": "either",
+ "say": "Keep playing music when I leave the app",
+ "what": "Work the person can see is running, shown by an ongoing notification, such as music or a run tracker. Android limits which kinds may run and when they may start.",
+ "tell": "Use it only for work the user notices. Declare the matching service type and its permission, start it while the app is visible, and stop it when done. Apps targeting Android 15: dataSync and mediaProcessing get 6 hours a day in the background. On Android 17, sound from the background needs one too, such as Media3’s MediaSessionService.",
+ "words": "background music playing tracking run ongoing notification keep alive service killed",
+ "image": "pictures/foreground-service.svg",
+ "url": "https://developer.android.com/develop/background-work/services/fgs",
+ "pick": "Only for work people can see happening.",
+ "links": [
+  "android-notification-channel",
+  "workmanager",
+  "doze-mode"
+ ],
+ "seen": "A music player’s notification with play and pause.",
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "confidential-gpu-rental",
+ "topic": "private-inference-deep",
+ "name": "Renting a confidential GPU",
+ "when": "later",
+ "say": "Rent a graphics card the host can't peek at",
+ "what": "Some clouds rent virtual machines where both processor and GPU run in confidential mode. Choice, regions and quotas are much smaller than for ordinary GPUs, and you must still check the attestation yourself.",
+ "tell": "Check the machine type says confidential for both CPU and GPU: for example Azure NCCads H100 v5 (AMD SEV-SNP) or Google Cloud a3-highgpu-1g (Intel TDX). Request quota early. After boot, verify CPU and GPU attestation before sending weights or keys.",
+ "words": "cloud gpu hire h100 azure google provider secure compute availability quota",
+ "image": "pictures/confidential-gpu-rental.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/confidential-computing/gpu-options",
+ "links": [
+  "gpu-attestation",
+  "gpu-rental",
+  "confidential-gpu"
+ ],
+ "pick": "Pick this to run your own weights and code, not a ready API.",
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "Which cloud?",
+   "of": [
+    "azure-confidential",
+    "google-confidential-vm"
+   ]
+  },
+  {
+   "ask": "What runs on it?",
+   "of": [
+    "tee-llm-serving",
+    "dstack"
+   ]
+  }
+ ]
+}

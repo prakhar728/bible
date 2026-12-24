@@ -1,0 +1,29 @@
+{
+ "id": "validator-key-safety",
+ "topic": "node-running",
+ "name": "Validator key safety",
+ "when": "now",
+ "say": "Don't let anyone steal my validator keys",
+ "what": "A validator has a signing key that must stay online and a withdrawal key or recovery phrase that controls the money. Keeping them apart limits the damage if the server is broken into.",
+ "tell": "Create keys with the chain's official tool on a trusted machine. Keep the recovery phrase and withdrawal key offline, never on the validator. Set the withdrawal address carefully, lock down the server, and make the signing method easy to change.",
+ "words": "withdrawal key signing key mnemonic security withdrawer hack theft offline",
+ "image": "pictures/validator-key-safety.svg",
+ "url": "https://docs.anza.xyz/operations/best-practices/security",
+ "links": [
+  "slashing",
+  "seed-phrase",
+  "post-quantum"
+ ],
+ "next": [
+  {
+   "ask": "How will you guard the signing key?",
+   "of": [
+    "remote-signer",
+    "distributed-validator",
+    "doppelganger-protection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

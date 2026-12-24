@@ -1,0 +1,41 @@
+{
+ "id": "swiftui-state",
+ "topic": "ios-deep",
+ "name": "SwiftUI state",
+ "when": "now",
+ "say": "The screen should change when my data does",
+ "what": "A value SwiftUI watches: change it and the parts of the screen that use it redraw by themselves. It lasts only as long as the view, so it is not for saving things.",
+ "tell": "Keep each piece of data in one place. Use @State (private) in the lowest view that is common to everything needing it, pass it down as a plain value to read or a @Binding to change. Save anything that must survive a restart to real storage.",
+ "words": "@state @binding view redraw refresh not updating reactive property wrapper source of truth",
+ "image": "pictures/swiftui-state.svg",
+ "url": "https://developer.apple.com/documentation/swiftui/managing-user-interface-state",
+ "try": {
+  "off": "pictures/swiftui-state-off.svg",
+  "on": "pictures/swiftui-state-on.svg",
+  "see": "The data counts up. Watch whether the phone keeps up with it."
+ },
+ "links": [
+  "swift-ui-ios",
+  "state-management"
+ ],
+ "next": [
+  {
+   "ask": "Data shared by many screens?",
+   "of": [
+    "observable-macro",
+    "tca"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What must survive a restart?",
+   "of": [
+    "userdefaults",
+    "swiftdata",
+    "secure-storage-mobile"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,62 @@
+{
+ "id": "opencode",
+ "topic": "ai-coding",
+ "name": "OpenCode",
+ "when": "either",
+ "say": "An open agent where I pick the AI model",
+ "what": "An open-source coding agent for the terminal, desktop and web that works with many companies' models, or ones on your own machine. Out of the box it runs commands and edits files without asking. The model you connect usually costs money.",
+ "tell": "Install OpenCode, connect a model provider, and run it in the project folder. Before real work, set permissions to ask for shell commands, file edits and folders outside the project. Keep rules in AGENTS.md, use /undo for recent changes, and keep git as the safety net.",
+ "words": "open source any model tui local llm agent anomaly",
+ "image": "pictures/opencode.svg",
+ "url": "https://opencode.ai/docs/",
+ "ready": [
+  {
+   "name": "OpenCode",
+   "by": "Anomaly",
+   "url": "https://opencode.ai/docs/",
+   "code": "https://github.com/anomalyco/opencode",
+   "licence": "MIT",
+   "note": "Terminal, desktop or web. Many models."
+  }
+ ],
+ "links": [
+  "coding-agent",
+  "model-provider",
+  "local-models"
+ ],
+ "pick": "Pick this if you want to switch model makers freely.",
+ "next": [
+  {
+   "ask": "Which models will you connect?",
+   "of": [
+    "model-provider",
+    "local-models"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Where do your project rules go?",
+   "of": [
+    "agents-md",
+    "claude-md"
+   ]
+  },
+  {
+   "ask": "How do you keep it safe?",
+   "of": [
+    "agent-sandbox",
+    "commit",
+    "git-worktree"
+   ]
+  },
+  {
+   "ask": "How do you check its work?",
+   "of": [
+    "test-as-guardrail",
+    "ai-generated-code-review",
+    "screenshot-feedback"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}
