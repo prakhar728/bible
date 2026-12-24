@@ -1,0 +1,39 @@
+{
+ "id": "webxr",
+ "topic": "vr",
+ "name": "WebXR",
+ "when": "either",
+ "say": "Open VR from a link, no app store",
+ "what": "The web standard that lets a page run in VR or AR headsets. It needs HTTPS, and support is patchy: MDN lists Chrome, Edge, Samsung Internet and Meta’s browser, but not Firefox or Safari on iPhone.",
+ "tell": "Serve over HTTPS. Check navigator.xr.isSessionSupported('immersive-vr') before showing an Enter VR button, start the session only from a tap, and keep a normal 3D view for everyone else. Safari on Apple Vision Pro also runs immersive VR.",
+ "words": "web vr browser headset immersive javascript link no install webvr xr api",
+ "image": "pictures/webxr.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API",
+ "links": [
+  "a-frame",
+  "virtual-reality",
+  "threejs"
+ ],
+ "ready": [
+  {
+   "name": "three.js WebXR example",
+   "by": "three.js",
+   "url": "https://threejs.org/examples/#webxr_vr_sandbox",
+   "code": "https://github.com/mrdoob/three.js",
+   "licence": "MIT",
+   "note": "Plain three.js. Many VR and AR demos."
+  },
+  {
+   "name": "react-three/xr",
+   "by": "pmndrs",
+   "url": "https://pmndrs.github.io/xr/docs/",
+   "code": "https://github.com/pmndrs/xr",
+   "licence": "MIT",
+   "note": "React. VR and AR for React Three Fiber."
+  }
+ ],
+ "aka": [
+  "WebXR Device API"
+ ],
+ "colour": "#ee8db6"
+}
