@@ -1,0 +1,31 @@
+{
+ "id": "class-imbalance",
+ "topic": "machine-learning",
+ "name": "Class imbalance",
+ "aka": [
+  "Imbalanced data"
+ ],
+ "when": "now",
+ "say": "Almost all my examples are one kind",
+ "what": "One group vastly outnumbers another, like fraud among normal payments. A model can ignore the rare one completely and still look very accurate.",
+ "tell": "Judge it by precision and recall on the rare group, not accuracy. Try class weights or resample the training set only, keep the test set in its real proportions, and collect more rare examples if you can.",
+ "words": "imbalanced rare cases fraud skewed oversampling undersampling smote minority",
+ "image": "pictures/class-imbalance.svg",
+ "ready": [
+  {
+   "name": "imbalanced-learn",
+   "by": "scikit-learn-contrib",
+   "url": "https://imbalanced-learn.org/stable/",
+   "code": "https://github.com/scikit-learn-contrib/imbalanced-learn",
+   "licence": "MIT",
+   "note": "Python. Resampling for scikit-learn."
+  }
+ ],
+ "links": [
+  "precision-recall",
+  "anomaly-detection",
+  "data-augmentation"
+ ],
+ "url": "https://developers.google.com/machine-learning/crash-course/overfitting/imbalanced-datasets",
+ "colour": "#74a9f7"
+}

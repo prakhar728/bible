@@ -1,0 +1,37 @@
+{
+ "id": "gradient-boosting",
+ "topic": "machine-learning",
+ "name": "Gradient boosting",
+ "aka": [
+  "Gradient boosted trees",
+  "GBDT"
+ ],
+ "when": "either",
+ "say": "Each new try fixes the last one’s mistakes",
+ "what": "Small decision trees (chains of yes-or-no questions) are added one at a time, each aimed at what the ones before still get wrong. Very strong on data in rows and columns, but too many can learn flukes.",
+ "tell": "For tables of data, use a library such as XGBoost, or the histogram gradient boosting in scikit-learn. Start with a learning rate of about 0.1 and let early stopping on a validation set choose the number of trees.",
+ "words": "boosted trees xgboost lightgbm gbm tabular data winner residuals kaggle",
+ "image": "pictures/gradient-boosting.svg",
+ "try": {
+  "off": "pictures/gradient-boosting-off.svg",
+  "on": "pictures/gradient-boosting-on.svg",
+  "see": "Same points. Off, one tiny tree. On, sixty, each fixing what was left."
+ },
+ "ready": [
+  {
+   "name": "XGBoost",
+   "by": "DMLC",
+   "url": "https://xgboost.readthedocs.io/en/stable/",
+   "code": "https://github.com/dmlc/xgboost",
+   "licence": "Apache-2.0",
+   "note": "Widely used. Many languages."
+  }
+ ],
+ "links": [
+  "random-forest",
+  "decision-tree",
+  "overfitting"
+ ],
+ "url": "https://scikit-learn.org/stable/modules/ensemble.html#gradient-boosted-trees",
+ "colour": "#74a9f7"
+}

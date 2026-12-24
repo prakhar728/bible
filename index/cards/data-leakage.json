@@ -1,0 +1,36 @@
+{
+ "id": "data-leakage",
+ "topic": "machine-learning",
+ "name": "Data leakage",
+ "aka": [
+  "Target leakage"
+ ],
+ "when": "now",
+ "say": "It scored too well to be true",
+ "what": "While learning, the model gets a clue it won’t have in real use, such as a box filled in only after the answer is known. Test scores look superb, then collapse in real use.",
+ "tell": "For every input column, ask whether its value exists at the moment of prediction; drop it if not. Split first, then fit scaling and other preparation on the training part only. Treat a near-perfect score as a bug to hunt.",
+ "words": "cheating peeking future information suspicious accuracy target leak contamination",
+ "image": "pictures/data-leakage.svg",
+ "try": {
+  "off": "pictures/data-leakage-off.svg",
+  "on": "pictures/data-leakage-on.svg",
+  "see": "Same test, same model type. On, the answer hides in an input."
+ },
+ "ready": [
+  {
+   "name": "scikit-learn",
+   "by": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/compose.html",
+   "code": "https://github.com/scikit-learn/scikit-learn",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Pipelines keep test data out."
+  }
+ ],
+ "links": [
+  "train-test-split",
+  "overfitting",
+  "model-drift"
+ ],
+ "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+ "colour": "#74a9f7"
+}

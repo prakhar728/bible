@@ -1,0 +1,33 @@
+{
+ "id": "data-augmentation",
+ "topic": "machine-learning",
+ "name": "Data augmentation",
+ "when": "later",
+ "say": "Make more examples from the few I have",
+ "what": "Create extra training examples by flipping, rotating, cropping or otherwise varying the ones you have. It helps the model cope with variety, but can’t add things never captured.",
+ "tell": "Apply random changes during training only, never to the test set. Use only changes that keep the answer true: a mirrored cat is still a cat, mirrored writing is not the same word.",
+ "words": "more data flip rotate crop variations augment small dataset",
+ "image": "pictures/data-augmentation.svg",
+ "try": {
+  "off": "pictures/data-augmentation-off.svg",
+  "on": "pictures/data-augmentation-on.svg",
+  "see": "One photo. On, it also learns from flipped, tilted and zoomed copies."
+ },
+ "ready": [
+  {
+   "name": "TorchVision",
+   "by": "PyTorch",
+   "url": "https://docs.pytorch.org/vision/stable/transforms.html",
+   "code": "https://github.com/pytorch/vision",
+   "licence": "BSD-3-Clause",
+   "note": "PyTorch. Image and video transforms."
+  }
+ ],
+ "links": [
+  "training-data",
+  "overfitting",
+  "transfer-learning"
+ ],
+ "url": "https://www.tensorflow.org/tutorials/images/data_augmentation",
+ "colour": "#74a9f7"
+}

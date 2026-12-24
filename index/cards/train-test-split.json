@@ -1,0 +1,31 @@
+{
+ "id": "train-test-split",
+ "topic": "machine-learning",
+ "name": "Train and test split",
+ "aka": [
+  "Holdout set"
+ ],
+ "when": "now",
+ "say": "Check it on stuff it has never seen",
+ "what": "Hold some examples back while the model learns, then grade it on those. Grading it on what it studied only shows how well it remembers.",
+ "tell": "Split the data before any cleaning step that learns from it: start with about 80% to train and 20% to test. Tune on a separate validation set and use the test set once, at the end. Keep records from one person on one side only.",
+ "words": "holdout hold out validation set unseen data evaluate model accuracy 80 20 cross validation",
+ "image": "pictures/train-test-split.svg",
+ "ready": [
+  {
+   "name": "scikit-learn",
+   "by": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+   "code": "https://github.com/scikit-learn/scikit-learn",
+   "licence": "BSD-3-Clause",
+   "note": "Python. train_test_split and cross-checks."
+  }
+ ],
+ "links": [
+  "overfitting",
+  "data-leakage",
+  "evals"
+ ],
+ "url": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets",
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "convolutional-network",
+ "topic": "machine-learning",
+ "name": "Convolutional network",
+ "aka": [
+  "CNN",
+  "ConvNet"
+ ],
+ "when": "either",
+ "say": "Find a shape wherever it is in a photo",
+ "what": "A kind of neural network that slides small windows across a picture, finding edges, then shapes, then whole things. It needs lots of examples unless you start from one already trained.",
+ "tell": "For an image task, take a pretrained network and replace its last layer with your own classes instead of training from scratch. Resize and normalise pictures exactly as that model expects, in training and in real use.",
+ "words": "cnn convnet image recognition filters computer vision pixels kernel",
+ "seen": "In the 1990s, cash machines read cheques with one.",
+ "image": "pictures/convolutional-network.svg",
+ "ready": [
+  {
+   "name": "timm",
+   "by": "Ross Wightman",
+   "url": "https://huggingface.co/docs/timm",
+   "code": "https://github.com/huggingface/pytorch-image-models",
+   "licence": "Apache-2.0",
+   "note": "PyTorch. Check each model’s weight licence."
+  }
+ ],
+ "links": [
+  "neural-network",
+  "transfer-learning",
+  "image-classification"
+ ],
+ "url": "https://cs231n.github.io/convolutional-networks/",
+ "colour": "#74a9f7"
+}

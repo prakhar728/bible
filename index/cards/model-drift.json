@@ -1,0 +1,31 @@
+{
+ "id": "model-drift",
+ "topic": "machine-learning",
+ "name": "Model drift",
+ "aka": [
+  "Model decay"
+ ],
+ "when": "later",
+ "say": "It used to be right and now it isn’t",
+ "what": "The world changes but the model stays as it was trained, so its answers slowly get worse. Nothing crashes, which is why it goes unnoticed.",
+ "tell": "Log inputs and predictions, compare their spread each week with the training data, and score a fresh labelled sample when real answers arrive. Set an alert level, and retrain and retest when it is crossed.",
+ "words": "accuracy drops over time concept data drift decay stale model monitoring retrain",
+ "image": "pictures/model-drift.svg",
+ "ready": [
+  {
+   "name": "Evidently",
+   "by": "Evidently AI",
+   "url": "https://docs.evidentlyai.com",
+   "code": "https://github.com/evidentlyai/evidently",
+   "licence": "Apache-2.0",
+   "note": "Python. Its web UI sends usage data."
+  }
+ ],
+ "links": [
+  "train-test-split",
+  "anomaly-detection",
+  "evals"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Concept_drift",
+ "colour": "#74a9f7"
+}

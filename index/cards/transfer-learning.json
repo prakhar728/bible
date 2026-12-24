@@ -1,0 +1,33 @@
+{
+ "id": "transfer-learning",
+ "topic": "machine-learning",
+ "name": "Transfer learning",
+ "when": "either",
+ "say": "Start with a model that already knows stuff",
+ "what": "Reuse a model already trained on a big general job and teach it only the last part of yours. It needs far fewer examples, but helps less when your material is very different.",
+ "tell": "Load a pretrained model, freeze its layers and train a new final layer on your data. If that falls short, unfreeze some layers and continue with a much smaller learning rate. Check the model’s licence first.",
+ "words": "pretrained pre-trained reuse backbone few examples head freeze layers",
+ "image": "pictures/transfer-learning.svg",
+ "try": {
+  "off": "pictures/transfer-learning-off.svg",
+  "on": "pictures/transfer-learning-on.svg",
+  "see": "Same 20 examples, 100 new questions. On, about half as many wrong."
+ },
+ "ready": [
+  {
+   "name": "timm",
+   "by": "Ross Wightman",
+   "url": "https://huggingface.co/docs/timm",
+   "code": "https://github.com/huggingface/pytorch-image-models",
+   "licence": "Apache-2.0",
+   "note": "PyTorch image models. Weights vary."
+  }
+ ],
+ "links": [
+  "fine-tuning",
+  "convolutional-network",
+  "data-augmentation"
+ ],
+ "url": "https://cs231n.github.io/transfer-learning/",
+ "colour": "#74a9f7"
+}

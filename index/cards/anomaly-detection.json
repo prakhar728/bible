@@ -1,0 +1,36 @@
+{
+ "id": "anomaly-detection",
+ "topic": "machine-learning",
+ "name": "Anomaly detection",
+ "aka": [
+  "Outlier detection"
+ ],
+ "when": "later",
+ "say": "Flag the one that looks weird",
+ "what": "The model learns what normal looks like and flags what doesn’t fit, such as a strange payment or a sensor spike. Unusual isn’t always bad, so expect false alarms.",
+ "tell": "Start with a simple rule, such as distance from a rolling median, before a model. Make the sensitivity adjustable, show why each item was flagged, and have a person confirm before anything is blocked or deleted.",
+ "words": "outlier weird unusual spike fraud alert abnormal novelty",
+ "image": "pictures/anomaly-detection.svg",
+ "try": {
+  "off": "pictures/anomaly-detection-off.svg",
+  "on": "pictures/anomaly-detection-on.svg",
+  "see": "The same readings. On, a normal band appears and the spike is flagged."
+ },
+ "ready": [
+  {
+   "name": "PyOD",
+   "by": "Yue Zhao",
+   "url": "https://pyod.dev/",
+   "code": "https://github.com/yzhao062/pyod",
+   "licence": "BSD-2-Clause",
+   "note": "Python. Many detectors, one interface."
+  }
+ ],
+ "links": [
+  "class-imbalance",
+  "clustering",
+  "model-drift"
+ ],
+ "url": "https://scikit-learn.org/stable/modules/outlier_detection.html",
+ "colour": "#74a9f7"
+}
