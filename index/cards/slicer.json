@@ -1,0 +1,44 @@
+{
+ "id": "slicer",
+ "topic": "making-3d",
+ "name": "Slicer",
+ "when": "now",
+ "say": "Turn my model into printer instructions",
+ "what": "A program that cuts a 3D model into thin layers and writes the moves the printer follows (G-code). A file sliced for one printer or material can fail badly on another.",
+ "tell": "Slice with the profile for the exact printer, nozzle size and material. Look through the layer preview for floating parts and gaps before printing, and use the G-code only on the machine it was made for.",
+ "words": "g-code gcode prepare print toolpath layer preview cura prusaslicer orcaslicer",
+ "image": "pictures/slicer.svg",
+ "url": "https://en.wikipedia.org/wiki/Slicer_(3D_printing)",
+ "links": [
+  "3d-printing",
+  "infill",
+  "layer-height"
+ ],
+ "ready": [
+  {
+   "name": "PrusaSlicer",
+   "by": "Prusa Research",
+   "url": "https://help.prusa3d.com/article/prusaslicer-general-info_1910",
+   "code": "https://github.com/prusa3d/PrusaSlicer",
+   "licence": "AGPL-3.0",
+   "note": "Desktop app, many printers. AGPL."
+  },
+  {
+   "name": "OrcaSlicer",
+   "by": "OrcaSlicer team",
+   "url": "https://www.orcaslicer.com/",
+   "code": "https://github.com/OrcaSlicer/OrcaSlicer",
+   "licence": "AGPL-3.0",
+   "note": "AGPL. Beware look-alike download sites."
+  },
+  {
+   "name": "Cura",
+   "by": "UltiMaker",
+   "url": "https://github.com/Ultimaker/Cura",
+   "code": "https://github.com/Ultimaker/Cura",
+   "licence": "LGPL-3.0",
+   "note": "Desktop app, many printer profiles."
+  }
+ ],
+ "colour": "#f98b74"
+}
