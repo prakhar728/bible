@@ -1,0 +1,18 @@
+{
+ "id": "earthquake-feed",
+ "topic": "outdoors",
+ "name": "Earthquake feed",
+ "when": "later",
+ "say": "Show where the ground just shook",
+ "what": "A live list of recent quakes with place, time, depth and size, ready to put on a map. Figures are often revised afterwards, and it is not an early warning.",
+ "tell": "Poll an official feed (USGS GeoJSON summaries update every minute), update events by their id, size circles by magnitude and show when data was fetched. Don't present it as a warning system; link each quake to its official page.",
+ "words": "quake seismic magnitude tremor usgs live map disaster",
+ "image": "pictures/earthquake-feed.svg",
+ "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php",
+ "links": [
+  "map-marker",
+  "geojson",
+  "severe-weather-alert"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "contour-lines",
+ "topic": "outdoors",
+ "name": "Contour lines",
+ "when": "either",
+ "say": "Draw rings to show how steep the hill is",
+ "what": "Lines on a map that join points of the same height. Lines packed close mean steep ground and wide gaps mean gentle ground, though small cliffs can fall between lines.",
+ "tell": "Generate contours from elevation data with a stated interval, make every few lines bolder and label their height and units. Add them at closer zooms so the map doesn't turn to clutter, and credit the elevation source.",
+ "words": "topographic topo terrain height elevation hills isolines map relief",
+ "image": "pictures/contour-lines.svg",
+ "try": {
+  "off": "pictures/contour-lines-off.svg",
+  "on": "pictures/contour-lines-on.svg",
+  "see": "The same hills. On, tight lines mean steep and wide gaps mean gentle."
+ },
+ "url": "https://en.wikipedia.org/wiki/Contour_line",
+ "ready": [
+  {
+   "name": "maplibre-contour",
+   "by": "Michael Barry",
+   "url": "https://onthegomap.github.io/maplibre-contour/",
+   "code": "https://github.com/onthegomap/maplibre-contour",
+   "licence": "BSD-3-Clause",
+   "note": "Contours on MapLibre from elevation tiles."
+  },
+  {
+   "name": "d3-contour",
+   "by": "Mike Bostock / D3",
+   "url": "https://d3js.org/d3-contour",
+   "code": "https://github.com/d3/d3-contour",
+   "licence": "ISC",
+   "note": "Contours from any grid of numbers."
+  }
+ ],
+ "links": [
+  "hillshade",
+  "elevation-profile",
+  "trail-map"
+ ],
+ "colour": "#78cc8f"
+}

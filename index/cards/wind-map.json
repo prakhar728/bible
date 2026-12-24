@@ -1,0 +1,33 @@
+{
+ "id": "wind-map",
+ "topic": "outdoors",
+ "name": "Wind map",
+ "when": "either",
+ "say": "Show which way the wind is blowing",
+ "what": "A map where moving streaks or arrows show wind direction and strength across a whole area at once. It usually draws a forecast model, not measurements, so local gusts can differ.",
+ "seen": "earth.nullschool.net shows it for the whole globe.",
+ "tell": "Draw wind from gridded model data as particles or arrows, with a speed legend in stated units and the forecast time. Offer a still arrow view for people who turn motion off. Say which model it is, and don't present it as a live measurement.",
+ "words": "particles flow streamlines arrows gusts breeze direction sailing animated",
+ "image": "pictures/wind-map.svg",
+ "try": {
+  "off": "pictures/wind-map-off.svg",
+  "on": "pictures/wind-map-on.svg",
+  "see": "The same numbers. On, you see where the air is heading."
+ },
+ "url": "https://earth.nullschool.net/about.html",
+ "ready": [
+  {
+   "name": "wind-layer",
+   "by": "sakitam-fdd",
+   "url": "https://sakitam-fdd.github.io/wind-layer/",
+   "code": "https://github.com/sakitam-fdd/wind-layer",
+   "licence": "MIT",
+   "note": "For Mapbox, Leaflet and more. Chinese docs."
+  }
+ ],
+ "links": [
+  "flow-field",
+  "weather-forecast-api"
+ ],
+ "colour": "#78cc8f"
+}

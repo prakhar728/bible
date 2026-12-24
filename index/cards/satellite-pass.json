@@ -1,0 +1,39 @@
+{
+ "id": "satellite-pass",
+ "topic": "outdoors",
+ "name": "Satellite pass",
+ "aka": [
+  "Orbital pass"
+ ],
+ "when": "later",
+ "say": "When can I see the space station go over?",
+ "what": "The few minutes when a satellite is above your horizon. You can only see it when sunlight catches it and your own sky is dark enough, and clear.",
+ "seen": "NASA's Spot the Station app sends these.",
+ "tell": "Get current orbit data in OMM format (old TLE text can't hold catalog numbers above 99999), compute passes for the user's location, and show start, highest point, end and direction. Mark which passes are visible, and cache the data rather than refetching.",
+ "words": "iss space station overhead spot flyover orbit starlink tracker sighting",
+ "image": "pictures/satellite-pass.svg",
+ "url": "https://rhodesmill.org/skyfield/earth-satellites.html",
+ "ready": [
+  {
+   "name": "Skyfield",
+   "by": "Brandon Rhodes",
+   "url": "https://rhodesmill.org/skyfield/earth-satellites.html",
+   "code": "https://github.com/skyfielders/python-skyfield",
+   "licence": "MIT",
+   "note": "Python. Finds rise, peak and set times."
+  },
+  {
+   "name": "satellite.js",
+   "by": "shashwatak and others",
+   "url": "https://github.com/shashwatak/satellite-js",
+   "code": "https://github.com/shashwatak/satellite-js",
+   "licence": "MIT",
+   "note": "JavaScript. Where to look in your sky."
+  }
+ ],
+ "links": [
+  "3d-globe",
+  "star-map"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "compass-heading",
+ "topic": "outdoors",
+ "name": "Compass heading",
+ "when": "later",
+ "say": "Show which way I'm facing on the map",
+ "what": "The direction a phone or traveller is pointing, in degrees clockwise from north. The phone's sensor is easily thrown off by nearby metal, and GPS direction only works while moving.",
+ "tell": "Use device orientation for where the phone points and geolocation heading for direction of travel. Web: plain alpha may not start at north, so use absolute readings (iOS: webkitCompassHeading). Ask permission from a tap, use HTTPS, fall back to north-up, and don't let safety depend on it.",
+ "words": "bearing direction north rotate map orientation magnetometer facing sensor",
+ "image": "pictures/compass-heading.svg",
+ "try": {
+  "off": "pictures/compass-heading-off.svg",
+  "on": "pictures/compass-heading-on.svg",
+  "see": "The phone turns both times. On, the map shows which way it points."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/DeviceOrientationEvent",
+ "links": [
+  "geolocation",
+  "star-map"
+ ],
+ "colour": "#78cc8f"
+}
