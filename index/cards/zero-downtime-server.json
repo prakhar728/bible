@@ -1,0 +1,34 @@
+{
+ "id": "zero-downtime-server",
+ "topic": "own-server",
+ "name": "Restart with no gap",
+ "when": "later",
+ "say": "Update my app without anyone noticing",
+ "what": "Start the new version beside the old one, check it answers, move visitors across, then stop the old one. Without this every deploy is a short outage. Database changes need care of their own.",
+ "tell": "Run at least two copies, or start the new one before stopping the old, behind a proxy. Switch only after a health check passes, let the old copy finish its requests, and keep it for rollback. Database changes must work with both versions at once. One server still needs downtime for its own reboots.",
+ "words": "deploy graceful reload no outage rolling restart seamless release",
+ "image": "pictures/zero-downtime-server.svg",
+ "url": "https://pm2.keymetrics.io/docs/usage/cluster-mode/",
+ "links": [
+  "health-check",
+  "graceful-shutdown",
+  "zero-downtime-migration"
+ ],
+ "try": {
+  "off": "pictures/zero-downtime-server-off.svg",
+  "on": "pictures/zero-downtime-server-on.svg",
+  "see": "Watch the visitors. Off, they hit a shut door. On, they walk right in."
+ },
+ "next": [
+  {
+   "ask": "How will you swap versions?",
+   "of": [
+    "kamal",
+    "pm2",
+    "blue-green-deployment",
+    "rolling-update"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

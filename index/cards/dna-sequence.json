@@ -1,0 +1,65 @@
+{
+ "id": "dna-sequence",
+ "topic": "living-things",
+ "name": "DNA sequence",
+ "when": "now",
+ "say": "The long string of A, C, G and T",
+ "what": "The order of the four DNA bases, written as letters. Software reads, searches and compares it as text. The other strand pairs A with T and C with G, and runs the opposite way.",
+ "tell": "Store DNA as text with the letters A, C, G and T, and accept N for an unknown base. To get the other strand, swap A with T and C with G, then reverse the order. Treat sequences from real people as sensitive personal data.",
+ "words": "genetic code letters bases nucleotides genes acgt strand genome text",
+ "image": "pictures/dna-sequence.svg",
+ "url": "https://en.wikipedia.org/wiki/Nucleic_acid_sequence",
+ "links": [
+  "fasta-fastq",
+  "reference-genome",
+  "sequence-alignment"
+ ],
+ "next": [
+  {
+   "ask": "What will you do with it?",
+   "of": [
+    "blast-search",
+    "sequence-alignment",
+    "genome-browser"
+   ]
+  },
+  {
+   "ask": "Where is the data?",
+   "of": [
+    "sequence-database",
+    "reference-genome",
+    "uniprot"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you look at it?",
+   "of": [
+    "genome-browser",
+    "igv",
+    "jbrowse"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will big jobs run?",
+   "of": [
+    "galaxy-project",
+    "nextflow-bio",
+    "bioconductor",
+    "variant-calling",
+    "gene-expression"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What must you be careful of?",
+   "of": [
+    "biosecurity-screening",
+    "crispr-design-caution"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

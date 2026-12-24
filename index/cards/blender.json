@@ -1,0 +1,60 @@
+{
+ "id": "blender",
+ "topic": "game-art-sound",
+ "name": "Blender",
+ "when": "either",
+ "say": "A free program to make my own 3D models",
+ "what": "A free, open-source 3D suite for modelling, painting, rigging and animating. What you make with it is yours, even to sell. It is large and takes real time to learn.",
+ "tell": "Model in Blender, keep .blend files as the source, apply scale and rotation before export, and export glTF (.glb) for the game. Start with simple shapes and few polygons.",
+ "words": "3d modelling modeling sculpt animate free software donut",
+ "image": "pictures/blender.svg",
+ "url": "https://docs.blender.org/manual/en/latest/getting_started/about/license.html",
+ "pick": "The usual choice for 3D: it does everything, for free.",
+ "links": [
+  "gltf",
+  "low-poly",
+  "blockbench"
+ ],
+ "next": [
+  {
+   "ask": "What will you do with it?",
+   "of": [
+    "low-poly",
+    "rigging",
+    "texture-painting",
+    "retopology",
+    "baked-lighting"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How does it reach the game?",
+   "of": [
+    "gltf",
+    "fbx-file"
+   ]
+  },
+  {
+   "ask": "What will you make?",
+   "of": [
+    "modular-kit",
+    "rigging",
+    "texture-painting",
+    "retopology",
+    "baked-lighting",
+    "fbx-file"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Need it to move?",
+   "of": [
+    "mixamo",
+    "animation-retargeting",
+    "walk-cycle"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,86 @@
+{
+ "id": "start-own-server",
+ "topic": "start-here",
+ "name": "My own server",
+ "when": "either",
+ "say": "I want a server of my own",
+ "what": "A computer that stays on and runs your things, rented or at home. You get control, and also the chores: updates, backups and keeping strangers out.",
+ "tell": "Help me set up my own server. Ask what will run on it, who needs to reach it and where it will live. Secure the login first, open only the ports needed, set up backups and prove one restores before real data goes on it. Ask before destructive commands.",
+ "words": "vps self host hosting linux homelab rent a machine selfhosted box",
+ "image": "pictures/start-own-server.svg",
+ "links": [
+  "vps-setup",
+  "home-server",
+  "start-website"
+ ],
+ "pick": "Pick this if you want to run the machine yourself.",
+ "next": [
+  {
+   "ask": "Where will it live?",
+   "of": [
+    "virtual-private-server",
+    "home-server",
+    "hetzner",
+    "digitalocean",
+    "raspberry-pi"
+   ]
+  },
+  {
+   "ask": "What do you do first?",
+   "of": [
+    "vps-setup",
+    "ssh-key",
+    "sudo-user",
+    "firewall",
+    "unattended-upgrades"
+   ]
+  },
+  {
+   "ask": "How will you run your app?",
+   "of": [
+    "docker-compose-server",
+    "dokploy",
+    "coolify",
+    "kamal",
+    "process-manager"
+   ]
+  },
+  {
+   "ask": "How will people reach it?",
+   "of": [
+    "domain-buying",
+    "custom-domain",
+    "caddy",
+    "reverse-proxy",
+    "https-certificate",
+    "private-server-access",
+    "tailscale",
+    "cloudflare-tunnel"
+   ]
+  },
+  {
+   "ask": "How will you know it broke?",
+   "of": [
+    "server-monitoring-simple",
+    "uptime-kuma",
+    "uptime-monitoring",
+    "journalctl"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "server-backup",
+    "restore-test",
+    "disk-full",
+    "log-rotation",
+    "swap-space",
+    "fail2ban",
+    "ipv4-cost"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

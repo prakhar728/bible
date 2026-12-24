@@ -1,0 +1,29 @@
+{
+ "id": "netdata",
+ "topic": "own-server",
+ "name": "Netdata",
+ "when": "either",
+ "say": "Live graphs of everything, every second",
+ "what": "An agent you install on a server that charts hundreds of measurements second by second and raises alerts. The agent is open source; its web interface is free to use but closed source.",
+ "tell": "Install from the official docs; the dashboard is on port 19999, so firewall it or bind it to 127.0.0.1 and reach it privately. Keep it updated. Without Netdata Cloud, each server has its own dashboard unless it streams to a parent node. Anonymous telemetry can be turned off with --disable-telemetry at install.",
+ "words": "realtime charts per second server dashboard alerts agent graphs",
+ "image": "pictures/netdata.svg",
+ "url": "https://learn.netdata.cloud/docs/netdata-agent/",
+ "links": [
+  "server-monitoring-simple",
+  "prometheus",
+  "grafana"
+ ],
+ "pick": "Pick this for deep detail on a server with no setup.",
+ "ready": [
+  {
+   "name": "Netdata",
+   "by": "Netdata",
+   "url": "https://www.netdata.cloud",
+   "code": "https://github.com/netdata/netdata",
+   "licence": "GPL-3.0",
+   "note": "Agent is GPL; web UI is closed source."
+  }
+ ],
+ "colour": "#78cc8f"
+}

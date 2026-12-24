@@ -1,0 +1,29 @@
+{
+ "id": "restic",
+ "topic": "own-server",
+ "name": "restic",
+ "when": "either",
+ "say": "Send locked backups to cloud storage",
+ "what": "A backup program that encrypts everything, stores only what changed, and works with a folder, SFTP, S3-style storage and more. Lose the repository password and the data is gone for good.",
+ "tell": "restic init once, then restic backup on a timer. Keep the password in a root-only file and a second copy off the server. For databases use --stdin-from-command with the dump tool. Trim with restic forget --keep-daily 7 --keep-weekly 4 --prune, trying --dry-run first: forgotten snapshots are gone for good. Run restic check and test a restore.",
+ "words": "encrypted deduplicating cli offsite cloud bucket snapshots forget prune",
+ "image": "pictures/restic.svg",
+ "url": "https://restic.readthedocs.io/en/stable/",
+ "links": [
+  "server-backup",
+  "borgbackup",
+  "kopia"
+ ],
+ "pick": "Pick this as the safe default: one program, many places to store.",
+ "ready": [
+  {
+   "name": "restic",
+   "by": "restic authors",
+   "url": "https://restic.net",
+   "code": "https://github.com/restic/restic",
+   "licence": "BSD-2-Clause",
+   "note": "Command line. Linux, macOS, Windows, BSD."
+  }
+ ],
+ "colour": "#78cc8f"
+}

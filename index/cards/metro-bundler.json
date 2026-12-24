@@ -1,0 +1,28 @@
+{
+ "id": "metro-bundler",
+ "topic": "phone-apps-shared",
+ "name": "Metro",
+ "when": "later",
+ "say": "Pack my code into one file for the phone",
+ "what": "React Native’s bundler. It follows your imports, converts TypeScript and JSX, and hands the app one file. While you work it sends changes over. Missing files in monorepos are a common headache.",
+ "tell": "Keep the default Metro config (Expo: extend `expo/metro-config`). If a shared package in a monorepo isn’t found, add it to `watchFolders`. After changing Babel plugins or config, restart with a cleared cache. Use `.ios.` and `.android.` file names for platform code.",
+ "words": "packager js bundle dev server unable to resolve module fast refresh",
+ "image": "pictures/metro-bundler.svg",
+ "url": "https://metrobundler.dev/docs/concepts/",
+ "links": [
+  "bundler",
+  "react-native",
+  "hermes"
+ ],
+ "ready": [
+  {
+   "name": "Metro",
+   "by": "Meta",
+   "url": "https://metrobundler.dev",
+   "code": "https://github.com/react/metro",
+   "licence": "MIT",
+   "note": "React Native’s default bundler."
+  }
+ ],
+ "colour": "#74a9f7"
+}

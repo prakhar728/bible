@@ -1,0 +1,38 @@
+{
+ "id": "react-native-web",
+ "topic": "phone-apps-shared",
+ "name": "React Native Web",
+ "when": "later",
+ "say": "Run my phone app in a browser too",
+ "what": "Draws React Native parts such as View and Text as web elements, so much of one codebase also works as a website. Phone-only libraries need a web version or a stand-in.",
+ "tell": "Expo: `npx expo install react-dom react-native-web @expo/metro-runtime`, then `npx expo start --web`. Put web-only differences in `.web.tsx` files, support mouse and keyboard as well as touch, and check every library works on web.",
+ "words": "website desktop universal app same code browser view text rnw",
+ "image": "pictures/react-native-web.svg",
+ "url": "https://reactnativeweb.dev/docs/",
+ "links": [
+  "react-native",
+  "expo-router",
+  "progressive-web-app"
+ ],
+ "ready": [
+  {
+   "name": "React Native for Web",
+   "by": "Nicolas Gallagher and Meta",
+   "url": "https://reactnativeweb.dev",
+   "code": "https://github.com/react/react-native-web",
+   "licence": "MIT",
+   "note": "Used by Expo for web."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will it be styled?",
+   "of": [
+    "nativewind",
+    "tamagui"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "game-music-loop",
+ "topic": "game-art-sound",
+ "name": "Looping music",
+ "when": "now",
+ "say": "Game music that repeats without a bump",
+ "what": "A track written to repeat for as long as the player stays, often with an intro that plays once. A click, a gap or a too-short tune quickly becomes maddening.",
+ "tell": "Cut the music on a bar line, let tails wrap into the start, and set a loop point after the intro (Godot: loop and loop_offset). Prefer OGG or WAV; MP3 can add a gap. Listen through several repeats.",
+ "words": "seamless background music looping intro bgm repeat soundtrack",
+ "image": "pictures/game-music-loop.svg",
+ "url": "https://docs.godotengine.org/en/stable/classes/class_audiostreamoggvorbis.html",
+ "links": [
+  "audio-loop",
+  "adaptive-music"
+ ],
+ "try": {
+  "off": "pictures/game-music-loop-off.svg",
+  "on": "pictures/game-music-loop-on.svg",
+  "see": "Watch the join. Off, there is a gap and a jolt. On, the tune runs straight round."
+ },
+ "next": [
+  {
+   "ask": "Where will the music come from?",
+   "of": [
+    "royalty-free-music",
+    "opengameart",
+    "beepbox",
+    "text-to-music"
+   ]
+  },
+  {
+   "ask": "Should it react to play?",
+   "of": [
+    "adaptive-music",
+    "music-stinger"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you make it?",
+   "of": [
+    "beepbox",
+    "wwise",
+    "music-stinger"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

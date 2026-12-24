@@ -1,0 +1,29 @@
+{
+ "id": "kopia",
+ "topic": "own-server",
+ "name": "Kopia",
+ "when": "either",
+ "say": "Backups with a window I can click",
+ "what": "An open-source backup tool with both a command line and a desktop app. It encrypts and deduplicates, and can use cloud storage or your own disk. The repository password cannot be skipped or guessed back.",
+ "tell": "Use a current release (0.23 or newer). Create a repository on storage away from the server, keep its password off the machine too, then set a snapshot policy (schedule and how many old ones to keep) with kopia policy set. Use a database dump as input rather than live data files. Run kopia snapshot verify and do a test restore.",
+ "words": "kopiaui gui snapshots encrypted dedup retention policy desktop app",
+ "image": "pictures/kopia.svg",
+ "url": "https://kopia.io/docs/getting-started/",
+ "links": [
+  "server-backup",
+  "restic",
+  "borgbackup"
+ ],
+ "pick": "Pick this if you want a graphical app as well as commands.",
+ "ready": [
+  {
+   "name": "Kopia",
+   "by": "Kopia authors",
+   "url": "https://kopia.io",
+   "code": "https://github.com/kopia/kopia",
+   "licence": "Apache-2.0",
+   "note": "Command line and desktop app."
+  }
+ ],
+ "colour": "#78cc8f"
+}

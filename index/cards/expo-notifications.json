@@ -1,0 +1,37 @@
+{
+ "id": "expo-notifications",
+ "topic": "phone-apps-shared",
+ "name": "Expo notifications",
+ "when": "later",
+ "say": "Ping my Expo app’s users, or remind them",
+ "what": "Expo’s library for asking permission, scheduling reminders on the phone and receiving server messages. Server push needs your own build, not Expo Go, and Apple credentials need a paid developer account.",
+ "tell": "Install `expo-notifications` and make a development build. On Android create a notification channel before asking permission. Ask only after showing why. Save the push token on your server, send through Expo’s push service or FCM and APNs, and handle taps.",
+ "words": "push token local alerts lock screen permission ping fcm apns expo-notifications",
+ "image": "pictures/expo-notifications.svg",
+ "url": "https://docs.expo.dev/versions/latest/sdk/notifications/",
+ "links": [
+  "push-apns",
+  "push-fcm",
+  "expo-dev-client"
+ ],
+ "ready": [
+  {
+   "name": "expo-notifications",
+   "by": "Expo team",
+   "url": "https://docs.expo.dev/versions/latest/sdk/notifications/",
+   "code": "https://github.com/expo/expo",
+   "licence": "MIT",
+   "note": "Inside the Expo repo."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which kind of nudge?",
+   "of": [
+    "push-notification",
+    "scheduled-notification"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

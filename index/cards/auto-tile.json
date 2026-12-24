@@ -1,0 +1,42 @@
+{
+ "id": "auto-tile",
+ "topic": "game-art-sound",
+ "name": "Auto-tiling",
+ "when": "either",
+ "say": "Paint ground and the edges sort themselves",
+ "what": "You paint “grass here” and rules pick the right edge, corner or middle tile from the neighbours. Levels go up fast, but only if the tileset has every shape the rules ask for.",
+ "tell": "Use the editor’s auto-tiling (Godot: terrain sets; Tiled: Terrain Brush; LDtk: auto layers) instead of placing edge tiles by hand. Draw the full set of edge and corner tiles first and allow manual overrides.",
+ "words": "autotile terrain brush wang tiles rules automatic corners edges",
+ "image": "pictures/auto-tile.svg",
+ "url": "https://doc.mapeditor.org/en/stable/manual/terrain/",
+ "links": [
+  "tileset",
+  "tilemap"
+ ],
+ "ready": [
+  {
+   "name": "LDtk",
+   "by": "Deepnight",
+   "url": "https://ldtk.io/docs/general/auto-layers/",
+   "code": "https://github.com/deepnight/ldtk",
+   "licence": "MIT",
+   "note": "Rule-based auto layers in a level editor."
+  }
+ ],
+ "try": {
+  "off": "pictures/auto-tile-off.svg",
+  "on": "pictures/auto-tile-on.svg",
+  "see": "The same painted ground. Off, raw squares. On, edges pick themselves."
+ },
+ "next": [
+  {
+   "ask": "Which tool will do it?",
+   "of": [
+    "tiled-editor",
+    "ldtk",
+    "godot"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

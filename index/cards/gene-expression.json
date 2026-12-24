@@ -1,0 +1,29 @@
+{
+ "id": "gene-expression",
+ "topic": "living-things",
+ "name": "Gene expression",
+ "when": "later",
+ "say": "Which genes are switched on in my sample?",
+ "what": "RNA sequencing counts the RNA copies in a sample, showing which genes are busy. Comparing groups shows what changed. With too few repeats, chance differences look real.",
+ "tell": "Keep raw read counts, and compare groups with a method made for counts (R: DESeq2 or edgeR), correcting for testing many genes at once. Plan several biological repeats per group and note which batch each sample was in.",
+ "words": "rna-seq transcriptome differential expression counts deseq2 active genes",
+ "image": "pictures/gene-expression.svg",
+ "url": "https://en.wikipedia.org/wiki/RNA-Seq",
+ "links": [
+  "reference-genome",
+  "single-cell",
+  "heatmap"
+ ],
+ "pick": "Pick this to see which genes are busy.",
+ "next": [
+  {
+   "ask": "How will you run it?",
+   "of": [
+    "nextflow-bio",
+    "galaxy-project",
+    "bioconductor"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

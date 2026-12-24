@@ -1,0 +1,29 @@
+{
+ "id": "private-server-access",
+ "topic": "own-server",
+ "name": "Private server access",
+ "when": "now",
+ "say": "Only I should see my admin page",
+ "what": "Keeping dashboards and databases off the public internet and reaching them through a private route instead. Your public website stays open; the back rooms do not.",
+ "tell": "Make services listen on 127.0.0.1 or a private address, and allow only web and SSH ports in (allow SSH before switching a firewall on, or you lock yourself out). Remember Docker can bypass ufw, so bind published ports explicitly. Then connect by SSH tunnel, private network or an access-checking tunnel, and scan from outside to confirm the port is closed.",
+ "words": "hide database internal dashboard not public lockdown bind closed off",
+ "image": "pictures/private-server-access.svg",
+ "url": "https://docs.docker.com/engine/network/packet-filtering-firewalls/",
+ "links": [
+  "ssh-tunnel",
+  "mesh-vpn",
+  "ufw"
+ ],
+ "next": [
+  {
+   "ask": "How will you get in?",
+   "of": [
+    "ssh-tunnel",
+    "tailscale",
+    "wireguard",
+    "cloudflare-tunnel"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

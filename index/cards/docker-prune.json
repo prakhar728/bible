@@ -1,0 +1,23 @@
+{
+ "id": "docker-prune",
+ "topic": "own-server",
+ "name": "Docker prune",
+ "when": "either",
+ "say": "Docker is hogging all my disk",
+ "what": "Old images, stopped containers and build leftovers pile up with every deploy. Prune commands delete what nothing is using. With volumes included, it can delete a database for good.",
+ "tell": "Check with docker system df first. docker system prune removes stopped containers, unused networks, dangling images and build cache, and asks before doing it. Files saved inside a stopped container, not in a volume, go with it. Do not add --volumes, and do not run docker volume prune, unless each volume is backed up or known to be empty. docker image prune is the gentler choice.",
+ "words": "docker system prune cleanup dangling images reclaim space garbage leftovers",
+ "image": "pictures/docker-prune.svg",
+ "url": "https://docs.docker.com/engine/manage-resources/pruning/",
+ "links": [
+  "disk-full",
+  "log-rotation",
+  "ncdu"
+ ],
+ "try": {
+  "off": "pictures/docker-prune-off.svg",
+  "on": "pictures/docker-prune-on.svg",
+  "see": "The shelf of old images. On, the unused ones go; the locked data stays."
+ },
+ "colour": "#78cc8f"
+}

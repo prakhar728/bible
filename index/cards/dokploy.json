@@ -1,0 +1,40 @@
+{
+ "id": "dokploy",
+ "topic": "own-server",
+ "name": "Dokploy",
+ "when": "either",
+ "say": "Give my own server a deploy button",
+ "what": "A dashboard you install on your server to deploy apps, databases and Compose stacks from Git, with HTTPS. You still look after the server, and the dashboard itself is a new door that must be kept updated.",
+ "tell": "Use a fresh server with 2 GB RAM, 30 GB disk and ports 80, 443 and 3000 free; read the install script before running it. Create the admin account at once, give the dashboard an HTTPS domain, check it works, then disable port 3000 in its Web Server settings (Docker can bypass ufw). Give accounts only to people you trust, back up elsewhere, and update often: it has had many serious security fixes.",
+ "words": "self hosted paas deploy panel git push dashboard own cloud",
+ "image": "pictures/dokploy.svg",
+ "url": "https://docs.dokploy.com/docs/core/installation",
+ "links": [
+  "coolify",
+  "dokku",
+  "kamal"
+ ],
+ "pick": "Pick this for a Compose-friendly dashboard, with 2 GB RAM or more.",
+ "ready": [
+  {
+   "name": "Dokploy",
+   "by": "Dokploy Technology",
+   "url": "https://dokploy.com",
+   "code": "https://github.com/Dokploy/dokploy",
+   "licence": "Apache-2.0",
+   "note": "Keep updated. /proprietary is paid licence."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which server does it run on?",
+   "of": [
+    "hetzner",
+    "digitalocean",
+    "virtual-private-server",
+    "home-server"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

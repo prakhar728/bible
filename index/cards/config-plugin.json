@@ -1,0 +1,19 @@
+{
+ "id": "config-plugin",
+ "topic": "phone-apps-shared",
+ "name": "Config plugin",
+ "when": "later",
+ "say": "Change a native setting and keep it changed",
+ "what": "A small JavaScript function that edits the generated iPhone and Android projects each time they are made, such as adding a permission line. Without it, hand edits vanish on the next clean rebuild.",
+ "tell": "First check whether app config or the library’s own plugin already does it. Otherwise write a plugin with `expo/config-plugins`, list it under `plugins` in app config, make it safe to run twice, run `npx expo prebuild --clean` and rebuild the app.",
+ "words": "withplugin infoplist manifest permissions mod modify generated natively persist tweak",
+ "image": "pictures/config-plugin.svg",
+ "url": "https://docs.expo.dev/config-plugins/introduction/",
+ "links": [
+  "expo-prebuild",
+  "expo-module",
+  "native-module"
+ ],
+ "pick": "Pick this to change native settings, not to add features.",
+ "colour": "#74a9f7"
+}

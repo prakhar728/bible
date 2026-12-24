@@ -1,0 +1,35 @@
+{
+ "id": "disk-full",
+ "topic": "own-server",
+ "name": "Disk full",
+ "when": "now",
+ "say": "It says no space left on device",
+ "what": "When the disk fills, databases stop accepting writes, logins fail and updates break. Usual causes: logs, old Docker images, backups kept on the same disk. A disk can also run out of file slots (inodes).",
+ "tell": "Look before deleting: df -h for space, df -i for inodes, then du or ncdu -x / to find the folder. Copy anything you are unsure of off the server before deleting it, and never delete files inside a database’s folder by hand. Free safe space first (old logs, unused images), fix the cause, and add an alert well before full (start with about 80%).",
+ "words": "enospc out of space storage full inodes df du server stopped writing",
+ "image": "pictures/disk-full.svg",
+ "url": "https://man7.org/linux/man-pages/man1/df.1.html",
+ "links": [
+  "ncdu",
+  "log-rotation",
+  "docker-prune"
+ ],
+ "next": [
+  {
+   "ask": "How will you sort it out?",
+   "of": [
+    "ncdu",
+    "docker-prune",
+    "log-rotation"
+   ]
+  },
+  {
+   "ask": "How will you hear next time?",
+   "of": [
+    "server-monitoring-simple"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

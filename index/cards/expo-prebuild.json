@@ -1,0 +1,22 @@
+{
+ "id": "expo-prebuild",
+ "topic": "phone-apps-shared",
+ "name": "Prebuild",
+ "when": "later",
+ "say": "Make the iPhone and Android folders for me",
+ "what": "Expo writes the two native projects from your app settings whenever a build needs them, so you don’t keep them by hand. Edits made straight in those folders are lost when they are remade.",
+ "tell": "Keep `android/` and `ios/` out of git and let `npx expo prebuild --clean` or Expo Build (formerly EAS Build) generate them. Make native changes through app config or config plugins, never by editing the generated files.",
+ "words": "cng generate ios android directories eject upgrade remake natively",
+ "image": "pictures/expo-prebuild.svg",
+ "url": "https://docs.expo.dev/workflow/continuous-native-generation/",
+ "links": [
+  "config-plugin",
+  "expo-dev-client",
+  "expo"
+ ],
+ "aka": [
+  "Continuous Native Generation",
+  "CNG"
+ ],
+ "colour": "#74a9f7"
+}

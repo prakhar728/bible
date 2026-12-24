@@ -1,0 +1,33 @@
+{
+ "id": "process-manager",
+ "topic": "own-server",
+ "name": "Process manager",
+ "when": "now",
+ "say": "Keep my app running after it crashes",
+ "what": "A program whose job is to start yours, restart it when it dies, bring it back after a reboot and collect its logs. It cannot fix the bug that made it crash.",
+ "tell": "Do not leave an app running in a plain terminal. On Linux use a systemd service (or Docker’s restart policy for containers): run as a non-root user, restart on failure with a delay, start at boot. Test by stopping the process and by rebooting.",
+ "words": "daemon supervisor auto restart service babysit app background boot",
+ "image": "pictures/process-manager.svg",
+ "url": "https://en.wikipedia.org/wiki/Process_supervision",
+ "links": [
+  "restart-policy",
+  "health-check",
+  "journalctl"
+ ],
+ "try": {
+  "off": "pictures/process-manager-off.svg",
+  "on": "pictures/process-manager-on.svg",
+  "see": "The app falls over. On, something picks it straight back up."
+ },
+ "next": [
+  {
+   "ask": "Which one?",
+   "of": [
+    "systemd",
+    "pm2",
+    "docker-compose-server"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

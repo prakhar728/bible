@@ -1,0 +1,33 @@
+{
+ "id": "server-monitoring-simple",
+ "topic": "own-server",
+ "name": "Simple server monitoring",
+ "when": "now",
+ "say": "Warn me before my server falls over",
+ "what": "Watching a few things (disk, memory, CPU and whether the site answers) and sending a message when one looks bad. A screen of graphs nobody opens warns no one.",
+ "tell": "Alert on disk space (start with about 80%), low memory, high load for several minutes and failed backups. Check the site from outside the server too, since a dead server cannot report itself. Send alerts where you will see them, and trigger a test one.",
+ "words": "alerts cpu ram disk server health basic monitor vps dashboard notify",
+ "image": "pictures/server-monitoring-simple.svg",
+ "url": "https://beszel.dev/guide/getting-started",
+ "links": [
+  "uptime-monitoring",
+  "disk-full",
+  "alert-rule"
+ ],
+ "try": {
+  "off": "pictures/server-monitoring-simple-off.svg",
+  "on": "pictures/server-monitoring-simple-on.svg",
+  "see": "The disk creeps up. On, your phone rings while there is still time."
+ },
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "beszel",
+    "netdata",
+    "uptime-kuma"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

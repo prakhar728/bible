@@ -1,0 +1,26 @@
+{
+ "id": "unattended-upgrades",
+ "topic": "own-server",
+ "name": "Automatic updates",
+ "when": "now",
+ "say": "Patch my server while I’m not looking",
+ "what": "The server installs security fixes by itself each day. Ubuntu has this on by default for security updates. Some fixes only take effect after a reboot, which it will not do unless told to.",
+ "tell": "Debian or Ubuntu: check the unattended-upgrades package is installed and enabled, and keep it to security updates. Decide about reboots: set Unattended-Upgrade::Automatic-Reboot with a quiet Automatic-Reboot-Time, only if services start again by themselves. Containers and apps you installed by hand need their own updates.",
+ "words": "auto patching apt reboot required linux ubuntu debian updates itself",
+ "image": "pictures/unattended-upgrades.svg",
+ "url": "https://ubuntu.com/server/docs/how-to/software/automatic-updates/",
+ "links": [
+  "patch-management",
+  "vps-setup",
+  "server-hardening"
+ ],
+ "aka": [
+  "unattended-upgrades"
+ ],
+ "try": {
+  "off": "pictures/unattended-upgrades-off.svg",
+  "on": "pictures/unattended-upgrades-on.svg",
+  "see": "Holes appear in the wall. On, they get patched each night."
+ },
+ "colour": "#78cc8f"
+}

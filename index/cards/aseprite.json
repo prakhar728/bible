@@ -1,0 +1,40 @@
+{
+ "id": "aseprite",
+ "topic": "game-art-sound",
+ "name": "Aseprite",
+ "when": "either",
+ "say": "A tool made just for animating pixel art",
+ "what": "A paid editor for pixel art with frames, layers, tile maps and sprite sheet export. Its source is public but it is not open source, so you may not pass the program on. Art you make can be sold.",
+ "tell": "Draw the game’s pixel art in Aseprite, keep the .aseprite files in the repo, tag each animation (idle, walk, jump) and export a sprite sheet with its JSON data. Don’t ship or share copies of the program.",
+ "words": "pixel editor sprites animation frames onion skin retro 8 bit drawing program",
+ "image": "pictures/aseprite.svg",
+ "url": "https://www.aseprite.org/faq/",
+ "pick": "Pick this if you animate lots of pixel art and can pay once.",
+ "links": [
+  "pixel-art",
+  "sprite-editor",
+  "sprite-sheet"
+ ],
+ "next": [
+  {
+   "ask": "What will you draw?",
+   "of": [
+    "sprite-sheet",
+    "walk-cycle",
+    "tileset"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What makes it work?",
+   "of": [
+    "limited-palette",
+    "tileset",
+    "walk-cycle",
+    "silhouette-read"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

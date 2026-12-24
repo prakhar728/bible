@@ -1,0 +1,37 @@
+{
+ "id": "alphafold",
+ "topic": "living-things",
+ "name": "AlphaFold",
+ "when": "either",
+ "say": "Predict a protein’s shape from its letters",
+ "what": "Google DeepMind’s AI that predicts 3D structures. It scores its own confidence, part by part; a low score often means a floppy or unknown region. It is a prediction, not a measurement.",
+ "tell": "Look for a ready prediction in the AlphaFold Protein Structure Database before running anything. Colour by the confidence score (pLDDT): above 90 is very high, below 50 is very low, so do not rely on it. Read the model’s terms: AlphaFold 3 weights are non-commercial.",
+ "words": "deepmind plddt protein folding guess shape ai 3d alphafold3 colabfold",
+ "image": "pictures/alphafold.svg",
+ "url": "https://alphafold.ebi.ac.uk/",
+ "links": [
+  "protein-structure",
+  "protein-viewer",
+  "protein-data-bank"
+ ],
+ "pick": "Pick this when no measured structure exists.",
+ "ready": [
+  {
+   "name": "ColabFold",
+   "by": "Sergey Ovchinnikov and team",
+   "url": "https://github.com/sokrypton/ColabFold",
+   "code": "https://github.com/sokrypton/ColabFold",
+   "licence": "MIT",
+   "note": "AlphaFold2 notebook. Uses a public server."
+  },
+  {
+   "name": "AlphaFold 3",
+   "by": "Google DeepMind",
+   "url": "https://alphafoldserver.com",
+   "code": "https://github.com/google-deepmind/alphafold3",
+   "licence": "Apache-2.0",
+   "note": "Weights: non-commercial use only."
+  }
+ ],
+ "colour": "#78cc8f"
+}

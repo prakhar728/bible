@@ -1,0 +1,23 @@
+{
+ "id": "flutter-impeller",
+ "topic": "phone-apps-shared",
+ "name": "Impeller",
+ "when": "later",
+ "say": "Stop the stutter the first time it animates",
+ "what": "Flutter’s own drawing engine. It prepares its graphics programs when the app is built, not while it runs, so first animations don’t hitch. It is already the default on iPhone and newer Android.",
+ "tell": "Leave Impeller on. It is the only renderer on iOS; older or non-Vulkan Android falls back to OpenGL. If something draws wrongly, compare with `flutter run --no-enable-impeller` and file an issue with the device and a small example.",
+ "words": "rendering engine first run stutter skia vulkan metal drawing hitch",
+ "image": "pictures/flutter-impeller.svg",
+ "try": {
+  "off": "pictures/flutter-impeller-off.svg",
+  "on": "pictures/flutter-impeller-on.svg",
+  "see": "The first run of an effect. Off, it can hitch. On, it glides."
+ },
+ "url": "https://docs.flutter.dev/perf/impeller",
+ "links": [
+  "flutter",
+  "shader",
+  "frame-rate"
+ ],
+ "colour": "#74a9f7"
+}

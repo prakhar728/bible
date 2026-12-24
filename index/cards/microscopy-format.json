@@ -1,0 +1,51 @@
+{
+ "id": "microscopy-format",
+ "topic": "living-things",
+ "name": "OME-TIFF",
+ "when": "later",
+ "say": "Open the odd file from our microscope",
+ "what": "Microscope makers save images in their own formats. OME-TIFF is an open one that keeps the pixels with details such as pixel size and channels. Converting can still lose some maker-specific extras.",
+ "tell": "Keep the original file. Read it with Bio-Formats, check that pixel size, channels and time steps came through, and save working copies as OME-TIFF (OME-Zarr for very large images).",
+ "words": "microscope image czi nd2 lif bio-formats pixel size convert",
+ "image": "pictures/microscopy-format.svg",
+ "url": "https://bio-formats.readthedocs.io/en/stable/about/index.html",
+ "links": [
+  "image-j",
+  "zarr",
+  "image-formats"
+ ],
+ "ready": [
+  {
+   "name": "Bio-Formats",
+   "by": "Open Microscopy Environment",
+   "url": "https://www.openmicroscopy.org/bio-formats/",
+   "code": "https://github.com/ome/bioformats",
+   "licence": "GPL-2.0",
+   "note": "Java library for reading. GPL."
+  }
+ ],
+ "try": {
+  "off": "pictures/microscopy-format-off.svg",
+  "on": "pictures/microscopy-format-on.svg",
+  "see": "A photo of cells. On, it keeps its scale and colour channels with it."
+ },
+ "next": [
+  {
+   "ask": "What will you open it with?",
+   "of": [
+    "image-j",
+    "napari",
+    "qupath"
+   ]
+  },
+  {
+   "ask": "Counting cells?",
+   "of": [
+    "cell-segmentation",
+    "cellpose"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "reanimated",
+ "topic": "phone-apps-shared",
+ "name": "Reanimated",
+ "when": "later",
+ "say": "Animations that don’t stutter when busy",
+ "what": "A React Native animation library by Software Mansion that runs motion on the screen’s own thread, so it keeps going while your app logic is busy. Animating very many things at once still slows phones.",
+ "tell": "Expo: `npx expo install react-native-reanimated react-native-worklets`, then rebuild. Drive motion with shared values and `useAnimatedStyle`, prefer transform and opacity over width or top, and respect reduced motion. Version 4 needs the New Architecture.",
+ "words": "smooth animation ui worklets shared values stutter jank",
+ "image": "pictures/reanimated.svg",
+ "try": {
+  "off": "pictures/reanimated-off.svg",
+  "on": "pictures/reanimated-on.svg",
+  "see": "The app gets busy now and then. Off, the heart freezes. On, it keeps beating."
+ },
+ "url": "https://docs.swmansion.com/react-native-reanimated/docs/fundamentals/getting-started/",
+ "links": [
+  "gesture-handler",
+  "spring",
+  "reduced-motion"
+ ],
+ "ready": [
+  {
+   "name": "Reanimated",
+   "by": "Software Mansion",
+   "url": "https://docs.swmansion.com/react-native-reanimated/",
+   "code": "https://github.com/software-mansion/react-native-reanimated",
+   "licence": "MIT",
+   "note": "Runs motion on the UI thread."
+  }
+ ],
+ "colour": "#74a9f7"
+}

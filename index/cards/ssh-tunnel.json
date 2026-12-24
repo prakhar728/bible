@@ -1,0 +1,22 @@
+{
+ "id": "ssh-tunnel",
+ "topic": "own-server",
+ "name": "SSH tunnel",
+ "when": "either",
+ "say": "Open the server’s database on my laptop",
+ "what": "SSH carries a port from the server to your own computer, so you can use a private page or database as if it were local. It lasts only while the connection does.",
+ "tell": "ssh -N -L 5432:localhost:5432 user@server, then point your tool at localhost:5432. Change the first number if that port is busy on your computer. It works for web dashboards too (-L 3001:localhost:3001). Leave the server port closed to the internet.",
+ "words": "forwarding -L remote database secure from laptop 5432",
+ "image": "pictures/ssh-tunnel.svg",
+ "url": "https://man.openbsd.org/ssh.1",
+ "links": [
+  "ssh",
+  "private-server-access",
+  "ssh-key"
+ ],
+ "aka": [
+  "SSH port forwarding"
+ ],
+ "pick": "Pick this for now-and-then access: nothing to install.",
+ "colour": "#78cc8f"
+}

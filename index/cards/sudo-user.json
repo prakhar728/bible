@@ -1,0 +1,18 @@
+{
+ "id": "sudo-user",
+ "topic": "own-server",
+ "name": "sudo user",
+ "when": "now",
+ "say": "Should I just log in as root?",
+ "what": "Root can do anything, including wiping the machine by typo. Better to log in as a normal user and add sudo in front of the few commands that need power. A sudo user is still powerful, so protect its login.",
+ "tell": "Create a named user for each person (Ubuntu: adduser NAME, then adduser NAME sudo), give it an SSH key, and confirm that sudo works from a second terminal, with the first still open, before turning off root login over SSH. Run apps as their own user without sudo.",
+ "words": "root account admin rights superuser non-root login permission elevated adduser",
+ "image": "pictures/sudo-user.svg",
+ "url": "https://ubuntu.com/server/docs/how-to/security/user-management/",
+ "links": [
+  "ssh-key",
+  "vps-setup",
+  "least-privilege"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "log-rotation",
+ "topic": "own-server",
+ "name": "Log rotation",
+ "when": "now",
+ "say": "Stop the log files growing forever",
+ "what": "Old logs are cut into pieces, a few are kept and the rest deleted, so they cannot fill the disk. Docker’s default logging does not do this until you tell it to.",
+ "tell": "Docker: in /etc/docker/daemon.json set the local log driver, or json-file with \"max-size\": \"10m\" and \"max-file\": \"3\". Back the file up and check it with dockerd --validate. Restarting Docker stops running containers for a moment; recreate them to apply it. Plain log files: add a logrotate rule and try it with logrotate -d, which changes nothing. journald: set SystemMaxUse=.",
+ "words": "logrotate logs too big disk filling max-size old logs delete compress docker json-file",
+ "image": "pictures/log-rotation.svg",
+ "url": "https://docs.docker.com/engine/logging/configure/",
+ "links": [
+  "journalctl",
+  "disk-full",
+  "log-retention"
+ ],
+ "try": {
+  "off": "pictures/log-rotation-off.svg",
+  "on": "pictures/log-rotation-on.svg",
+  "see": "Watch the log pile. Off, it fills the disk. On, the oldest sheets drop away."
+ },
+ "colour": "#78cc8f"
+}

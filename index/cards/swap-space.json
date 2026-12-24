@@ -1,0 +1,26 @@
+{
+ "id": "swap-space",
+ "topic": "own-server",
+ "name": "Swap",
+ "when": "either",
+ "say": "My small server keeps running out of RAM",
+ "what": "Disk space the system uses as overflow when memory is full, so a short spike does not kill a program. Disk is far slower than RAM: if it swaps all the time, you need more memory.",
+ "tell": "Check swapon --show first. If there is none, make a new swap file (start with about 1 to 2 GB; never point mkswap at an existing file or disk). On ext4: fallocate, chmod 600, mkswap, swapon, then copy /etc/fstab as a backup and add its line. Btrfs and some other filesystems need other steps. Kubernetes and some databases have their own swap rules.",
+ "words": "swapfile swap partition low memory virtual memory swappiness small vps",
+ "image": "pictures/swap-space.svg",
+ "url": "https://wiki.archlinux.org/title/Swap",
+ "links": [
+  "out-of-memory-killer",
+  "load-average"
+ ],
+ "aka": [
+  "Swap space",
+  "Swap file"
+ ],
+ "try": {
+  "off": "pictures/swap-space-off.svg",
+  "on": "pictures/swap-space-on.svg",
+  "see": "Memory is full. Off, a program is killed. On, an idle one moves to disk."
+ },
+ "colour": "#78cc8f"
+}

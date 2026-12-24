@@ -1,0 +1,45 @@
+{
+ "id": "server-backup",
+ "topic": "own-server",
+ "name": "Server backup",
+ "when": "now",
+ "say": "What if my server just vanishes?",
+ "what": "A copy of what you cannot rebuild (database, uploads, config, secrets), kept somewhere else. A copy on the same machine dies with it, and an untested backup is only a hope.",
+ "tell": "List what cannot be rebuilt. Dump databases with their own tool instead of copying live files. Send it encrypted to storage under a different login, on a schedule, keeping several old versions. Keep the backup password somewhere off the server. Alert if a run is missed, and restore into a spare machine to test.",
+ "words": "off-site vps database dump restore disaster copy elsewhere nightly",
+ "image": "pictures/server-backup.svg",
+ "url": "https://restic.readthedocs.io/en/stable/040_backup.html",
+ "links": [
+  "backup",
+  "3-2-1-backup-rule",
+  "immutable-backup"
+ ],
+ "next": [
+  {
+   "ask": "What will do the copying?",
+   "of": [
+    "restic",
+    "borgbackup",
+    "kopia",
+    "rclone",
+    "server-snapshot"
+   ]
+  },
+  {
+   "ask": "Where will the copy live?",
+   "of": [
+    "object-storage",
+    "aws-s3",
+    "cloudflare-r2"
+   ]
+  },
+  {
+   "ask": "How do you know it works?",
+   "of": [
+    "restore-test",
+    "heartbeat-monitor"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

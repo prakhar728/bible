@@ -1,0 +1,21 @@
+{
+ "id": "platform-channel",
+ "topic": "phone-apps-shared",
+ "name": "Platform channel",
+ "when": "later",
+ "say": "Call Swift or Kotlin from my Flutter app",
+ "what": "A message line between Dart and the phone’s own code: Dart sends a method name, native code answers. Nothing checks that the two sides match, so a typo shows up only when it runs.",
+ "tell": "Flutter: first look for a plugin on pub.dev. For new code the docs recommend Pigeon (typed, generated), or FFIgen and JNIgen; use a raw `MethodChannel` for small or existing code. Handle missing methods and errors, and keep slow native work off the main thread.",
+ "words": "methodchannel pigeon jnigen android ios message call natively",
+ "image": "pictures/platform-channel.svg",
+ "url": "https://docs.flutter.dev/platform-integration/platform-channels",
+ "links": [
+  "flutter",
+  "native-module",
+  "pub-dev"
+ ],
+ "aka": [
+  "Method channel"
+ ],
+ "colour": "#74a9f7"
+}

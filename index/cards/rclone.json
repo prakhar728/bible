@@ -1,0 +1,28 @@
+{
+ "id": "rclone",
+ "topic": "own-server",
+ "name": "rclone",
+ "when": "either",
+ "say": "Copy my files to any cloud drive",
+ "what": "A command-line tool that copies and syncs files with a long list of cloud stores, from S3 to Google Drive. Its sync command deletes files at the far end that you no longer have.",
+ "tell": "Use a current release (1.76.1 or newer). Set up a destination with rclone config. rclone copy never deletes but does overwrite changed files; use sync only after checking with --dry-run or --interactive. To hide contents from the provider, wrap the destination in a crypt remote and keep its password safe. The config file holds access tokens: protect it.",
+ "words": "cloud sync google drive backblaze dropbox upload remote command line",
+ "image": "pictures/rclone.svg",
+ "url": "https://rclone.org/commands/rclone_sync/",
+ "links": [
+  "rsync",
+  "restic",
+  "object-storage"
+ ],
+ "ready": [
+  {
+   "name": "rclone",
+   "by": "rclone authors",
+   "url": "https://rclone.org",
+   "code": "https://github.com/rclone/rclone",
+   "licence": "MIT",
+   "note": "Command line. Has a crypt layer."
+  }
+ ],
+ "colour": "#78cc8f"
+}

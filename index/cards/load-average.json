@@ -1,0 +1,18 @@
+{
+ "id": "load-average",
+ "topic": "own-server",
+ "name": "Load average",
+ "when": "later",
+ "say": "What are the three numbers in uptime?",
+ "what": "How many tasks were running or waiting, averaged over 1, 5 and 15 minutes. Compare with the number of CPUs: 4 is busy-full on 4 CPUs and a queue on 1. Linux also counts tasks waiting on disk.",
+ "tell": "Run uptime, then nproc. Judge the load against the CPU count, and look at the trend: 1-minute far above 15-minute means a new spike. If load is high but CPU is idle, look for slow disk or heavy swapping, using btop or vmstat.",
+ "words": "uptime load cpu busy server slow 1 5 15 minutes run waiting tasks",
+ "image": "pictures/load-average.svg",
+ "url": "https://man7.org/linux/man-pages/man1/uptime.1.html",
+ "links": [
+  "btop",
+  "server-monitoring-simple",
+  "swap-space"
+ ],
+ "colour": "#78cc8f"
+}

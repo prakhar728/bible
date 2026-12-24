@@ -1,0 +1,32 @@
+{
+ "id": "genome-browser",
+ "topic": "living-things",
+ "name": "Genome browser",
+ "when": "either",
+ "say": "Scroll along DNA like a map",
+ "what": "Shows a genome as a zoomable strip, with genes, your reads and differences stacked in tracks underneath. Great for checking one spot by eye. It does not analyse the data for you.",
+ "tell": "Load the reference genome first, then add each data file as its own track, using indexed files so only the visible region is read. Check that all files use the same genome version and chromosome names.",
+ "words": "viewer tracks zoom chromosome ensembl reads visualise genes",
+ "image": "pictures/genome-browser.svg",
+ "url": "https://en.wikipedia.org/wiki/Genome_browser",
+ "links": [
+  "reference-genome",
+  "variant-calling"
+ ],
+ "try": {
+  "off": "pictures/genome-browser-off.svg",
+  "on": "pictures/genome-browser-on.svg",
+  "see": "A wall of letters. On, the same stretch shows genes and reads in zoomable tracks."
+ },
+ "pick": "Pick this to look along a stretch by eye.",
+ "next": [
+  {
+   "ask": "Which browser?",
+   "of": [
+    "igv",
+    "jbrowse"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

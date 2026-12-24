@@ -1,0 +1,18 @@
+{
+ "id": "journalctl",
+ "topic": "own-server",
+ "name": "journalctl",
+ "when": "either",
+ "say": "Why won’t my service start?",
+ "what": "The command that reads the system’s log book on most Linux servers: what each service printed and what the kernel said. Containers usually keep their own logs, read with docker logs.",
+ "tell": "Start with systemctl status NAME, then journalctl -u NAME -n 100 --no-pager. Follow live with -f, limit with --since \"1 hour ago\" or -b for this boot. Check its size with journalctl --disk-usage. Do not paste logs in public without removing secrets.",
+ "words": "journald service failed error read logs linux boot messages",
+ "image": "pictures/journalctl.svg",
+ "url": "https://man7.org/linux/man-pages/man1/journalctl.1.html",
+ "links": [
+  "systemd",
+  "log-rotation",
+  "dozzle"
+ ],
+ "colour": "#78cc8f"
+}

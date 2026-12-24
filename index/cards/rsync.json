@@ -1,0 +1,33 @@
+{
+ "id": "rsync",
+ "topic": "own-server",
+ "name": "rsync",
+ "when": "either",
+ "say": "Copy only the files that changed",
+ "what": "Copies folders between machines and sends only the differences, so a second run is quick. On its own it is a mirror, not a backup with history: a bad change gets copied too.",
+ "tell": "rsync -av source/ user@server:/path/ (the trailing slash means “the contents of”). Try with --dry-run first, above all with --delete, which removes files at the destination. Files with the same name at the destination are overwritten: keep old versions with --backup --backup-dir or use a real backup tool alongside.",
+ "words": "sync folders transfer files delta remote copy incremental changed only",
+ "image": "pictures/rsync.svg",
+ "url": "https://download.samba.org/pub/rsync/rsync.1",
+ "links": [
+  "sftp",
+  "restic",
+  "rclone"
+ ],
+ "ready": [
+  {
+   "name": "rsync",
+   "by": "The rsync project",
+   "url": "https://rsync.samba.org",
+   "code": "https://github.com/RsyncProject/rsync",
+   "licence": "GPL-3.0",
+   "note": "On most Linux. Keep it patched."
+  }
+ ],
+ "try": {
+  "off": "pictures/rsync-off.svg",
+  "on": "pictures/rsync-on.svg",
+  "see": "One file changed. Off, all six are sent again. On, only that one."
+ },
+ "colour": "#78cc8f"
+}

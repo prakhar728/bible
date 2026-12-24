@@ -1,0 +1,28 @@
+{
+ "id": "dozzle",
+ "topic": "own-server",
+ "name": "Dozzle",
+ "when": "either",
+ "say": "Read my container logs in the browser",
+ "what": "A small web page that shows Docker containers’ logs live, with search. It stores no log history. It needs the Docker socket, which is close to full control of the server.",
+ "tell": "Use 11.6.6 or newer, mount a volume on /data and turn a login on (it is optional). Do not expose its port to the internet: bind it to 127.0.0.1 and reach it over an SSH tunnel or private network. Leave shell and container actions off. Mounting the socket read-only does not limit what it can do.",
+ "words": "docker log viewer web ui live tail containers browser",
+ "image": "pictures/dozzle.svg",
+ "url": "https://dozzle.dev/guide/getting-started",
+ "links": [
+  "journalctl",
+  "private-server-access",
+  "log-aggregation"
+ ],
+ "ready": [
+  {
+   "name": "Dozzle",
+   "by": "Amir Raminfar",
+   "url": "https://dozzle.dev",
+   "code": "https://github.com/amir20/dozzle",
+   "licence": "MIT",
+   "note": "Docker logs. Turn its login on."
+  }
+ ],
+ "colour": "#78cc8f"
+}

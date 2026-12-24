@@ -1,0 +1,28 @@
+{
+ "id": "ssh-key",
+ "topic": "own-server",
+ "name": "SSH key",
+ "when": "now",
+ "say": "Log in to my server without a password",
+ "what": "A pair of files: a private key that stays on your computer and a public key you give the server. Bots guessing passwords get nowhere. Lose the private key with no other way in, and you are locked out.",
+ "tell": "Run ssh-keygen -t ed25519 (do not let it overwrite a key you use), set a passphrase, and send only the .pub file (ssh-copy-id user@server). Test key login in a new window before turning passwords off. Never copy the private key to a server or repository. Keep the key type easy to swap and check current guidance. OpenSSH 10.6 adds a post-quantum hybrid, mldsa44-ed25519, but many hosts do not take it yet: use it only if both ends do.",
+ "words": "public private keypair passwordless authorized_keys ssh-keygen identity file bots guessing",
+ "image": "pictures/ssh-key.svg",
+ "url": "https://ubuntu.com/server/docs/how-to/security/openssh-server/",
+ "links": [
+  "ssh",
+  "post-quantum",
+  "ssh-certificates"
+ ],
+ "next": [
+  {
+   "ask": "What else keeps guessers out?",
+   "of": [
+    "fail2ban",
+    "private-server-access"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

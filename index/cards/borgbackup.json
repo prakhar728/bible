@@ -1,0 +1,22 @@
+{
+ "id": "borgbackup",
+ "topic": "own-server",
+ "name": "BorgBackup",
+ "when": "either",
+ "say": "Nightly backups that don’t fill the disk",
+ "what": "A backup program that splits files into pieces and stores each piece once, with compression and encryption. It suits a local disk or another machine over SSH, not cloud buckets on its own.",
+ "tell": "Use the stable 1.x series: Borg 2 is in beta and its authors say not to trust real backups to it. Create an encrypted repository, export the key and keep it and the passphrase elsewhere. Schedule borg create, then borg prune (try --dry-run --list first: it deletes old backups) and borg compact. Keep free space on the backup disk, and test a restore.",
+ "words": "borg dedup incremental remote compression archive prune compact",
+ "image": "pictures/borgbackup.svg",
+ "url": "https://borgbackup.readthedocs.io/en/stable/",
+ "links": [
+  "server-backup",
+  "restic",
+  "kopia"
+ ],
+ "aka": [
+  "Borg"
+ ],
+ "pick": "Pick this if the copy goes to another Linux box over SSH.",
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "flutter-isolate",
+ "topic": "phone-apps-shared",
+ "name": "Isolate",
+ "when": "later",
+ "say": "My app freezes while it crunches data",
+ "what": "Dart’s separate worker with its own memory. Heavy jobs such as reading a huge file run there, so the screen keeps moving. It talks only by messages, which makes tiny jobs not worth it.",
+ "tell": "Flutter: when a job takes longer than a frame, run it with `Isolate.run` (or `compute`, which also compiles for web, but runs on the main thread there). Pass in plain data, return the result, and use a long-lived isolate only for repeated work.",
+ "words": "background compute jank freeze parsing heavy work parallel frozen loading",
+ "image": "pictures/flutter-isolate.svg",
+ "try": {
+  "off": "pictures/flutter-isolate-off.svg",
+  "on": "pictures/flutter-isolate-on.svg",
+  "see": "A big job starts. Off, the spinner stops dead. On, it keeps turning."
+ },
+ "url": "https://docs.flutter.dev/perf/isolates",
+ "links": [
+  "dart",
+  "web-worker",
+  "concurrency-model"
+ ],
+ "colour": "#74a9f7"
+}

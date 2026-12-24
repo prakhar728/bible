@@ -1,0 +1,24 @@
+{
+ "id": "flatlist",
+ "topic": "phone-apps-shared",
+ "name": "FlatList",
+ "when": "now",
+ "say": "Show a long list without freezing the app",
+ "what": "React Native’s built-in list. It draws the rows near the screen and adds more as you scroll, instead of all at once. Very fast flicks can show blank space, and rows forget local state once far away.",
+ "tell": "For any long or growing list use FlatList, not a ScrollView with `.map`. Give it a stable `keyExtractor`, keep row state in your data, pass `getItemLayout` when rows have a fixed height, load photos small and cached (Expo: `expo-image`), and test scrolling in a release build.",
+ "words": "long scrolling rows feed renderitem sectionlist laggy thousands items",
+ "image": "pictures/flatlist.svg",
+ "try": {
+  "off": "pictures/flatlist-off.svg",
+  "on": "pictures/flatlist-on.svg",
+  "see": "Off, every row is built before anything shows. On, only those near the screen."
+ },
+ "url": "https://reactnative.dev/docs/flatlist",
+ "links": [
+  "flash-list",
+  "virtualized-list",
+  "infinite-scroll"
+ ],
+ "pick": "The built-in default. Start here.",
+ "colour": "#74a9f7"
+}

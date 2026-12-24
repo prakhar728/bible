@@ -1,0 +1,35 @@
+{
+ "id": "cell-segmentation",
+ "topic": "living-things",
+ "name": "Cell segmentation",
+ "when": "now",
+ "say": "Count the cells in this photo for me",
+ "what": "Software outlines each cell or nucleus, so they can be counted and measured. Touching cells get merged and odd ones missed, so look at the outlines, not just the number.",
+ "tell": "Outline each cell, draw the outlines over the original, and let a person fix them before counting. Compare with a hand count on a few images, and use identical settings for every group.",
+ "words": "counting colony outline mask automatic microscope dots how many",
+ "image": "pictures/cell-segmentation.svg",
+ "url": "https://imagej.net/imaging/segmentation",
+ "aka": [
+  "Cell counting"
+ ],
+ "links": [
+  "instance-segmentation",
+  "segmentation-mask"
+ ],
+ "try": {
+  "off": "pictures/cell-segmentation-off.svg",
+  "on": "pictures/cell-segmentation-on.svg",
+  "see": "A crowd of cells. On, each gets its own outline and is counted."
+ },
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "image-j",
+    "cellpose",
+    "qupath"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

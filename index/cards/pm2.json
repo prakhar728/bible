@@ -1,0 +1,19 @@
+{
+ "id": "pm2",
+ "topic": "own-server",
+ "name": "PM2",
+ "when": "either",
+ "say": "Keep my Node app alive",
+ "what": "A process manager, popular with Node.js, that restarts apps, runs one copy per CPU and reloads them in turn. After a reboot it only returns if you set up startup and save the list. It is AGPL.",
+ "tell": "npm install -g pm2 (7.1.3 or newer), then pm2 start app.js --name api. Run pm2 startup, run the command it prints, then pm2 save. For updates with no gap use cluster mode (-i max) and pm2 reload api; keep sessions out of the app’s memory and close cleanly on SIGINT.",
+ "words": "node daemon cluster mode reload keep alive restart startup",
+ "image": "pictures/pm2.svg",
+ "url": "https://pm2.keymetrics.io/docs/usage/quick-start/",
+ "links": [
+  "process-manager",
+  "systemd",
+  "zero-downtime-server"
+ ],
+ "pick": "Pick this for Node apps with no containers.",
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "cloud-init",
+ "topic": "own-server",
+ "name": "cloud-init",
+ "when": "later",
+ "say": "Set the server up the moment it’s born",
+ "what": "A script or settings file you hand the provider, applied on a new server’s first boot: users, keys, packages, files. Saves doing the first hour by hand. A typo can leave you with a half-set machine.",
+ "tell": "Write a #cloud-config file with your user, SSH public key and packages, and paste it into the provider’s user data field when creating the server. Never put passwords or private keys in user data. After boot run cloud-init status --long and read /var/log/cloud-init-output.log. Test on a throwaway server.",
+ "words": "user data cloud-config first boot provisioning automate new server script",
+ "image": "pictures/cloud-init.svg",
+ "url": "https://docs.cloud-init.io/en/latest/explanation/introduction.html",
+ "links": [
+  "vps-setup",
+  "ansible"
+ ],
+ "ready": [
+  {
+   "name": "cloud-init",
+   "by": "Canonical and others",
+   "url": "https://docs.cloud-init.io",
+   "code": "https://github.com/canonical/cloud-init",
+   "licence": "Apache-2.0",
+   "note": "Dual Apache-2.0 or GPL-3.0."
+  }
+ ],
+ "colour": "#78cc8f"
+}

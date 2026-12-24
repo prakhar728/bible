@@ -1,0 +1,18 @@
+{
+ "id": "server-snapshot",
+ "topic": "own-server",
+ "name": "Server snapshot",
+ "when": "either",
+ "say": "Save the whole machine before I touch it",
+ "what": "Your host’s button that copies the server’s whole disk, so you can rebuild it as it was. Great before a risky change. Taken while running, a database inside may be inconsistent, and it sits with the same provider.",
+ "tell": "Before an upgrade, take a snapshot, ideally with the server powered off. Check what it leaves out (Hetzner: attached volumes). Restoring replaces the disk, so anything newer is lost: copy the database off first. Keep real backups elsewhere as well, and delete old snapshots you pay for.",
+ "words": "vps disk image restore point before upgrade provider copy whole machine",
+ "image": "pictures/server-snapshot.svg",
+ "url": "https://docs.digitalocean.com/products/snapshots/how-to/snapshot-droplets/",
+ "links": [
+  "server-backup",
+  "restore-test"
+ ],
+ "pick": "Pick this as a quick undo, alongside file backups.",
+ "colour": "#78cc8f"
+}

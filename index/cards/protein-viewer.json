@@ -1,0 +1,65 @@
+{
+ "id": "protein-viewer",
+ "topic": "living-things",
+ "name": "Protein viewer",
+ "when": "now",
+ "say": "Spin a 3D molecule around on screen",
+ "what": "Draws a structure you can turn and zoom, as ribbons that show the fold, sticks for atoms or a surface. A clear picture is only as good as the model behind it.",
+ "tell": "Load the structure from a PDB ID or mmCIF file into an existing viewer component rather than writing one. Show ribbons by default, atoms only around the part of interest, and let people click to see a residue’s name.",
+ "words": "molecule 3d ribbon cartoon structure rotate pymol chimerax visualise",
+ "image": "pictures/protein-viewer.svg",
+ "url": "https://en.wikipedia.org/wiki/Molecular_graphics",
+ "links": [
+  "molstar",
+  "docking"
+ ],
+ "ready": [
+  {
+   "name": "Mol*",
+   "by": "Mol* team",
+   "url": "https://molstar.org/viewer/",
+   "code": "https://github.com/molstar/molstar",
+   "licence": "MIT",
+   "note": "Web viewer; handles very large models."
+  },
+  {
+   "name": "3Dmol.js",
+   "by": "University of Pittsburgh",
+   "url": "https://3dmol.csb.pitt.edu/",
+   "code": "https://github.com/3dmol/3Dmol.js",
+   "licence": "BSD-3-Clause",
+   "note": "Light JavaScript viewer to embed."
+  }
+ ],
+ "try": {
+  "off": "pictures/protein-viewer-off.svg",
+  "on": "pictures/protein-viewer-on.svg",
+  "see": "A tangle of atoms. On, a ribbon shows how the chain folds."
+ },
+ "next": [
+  {
+   "ask": "Where do the shapes come from?",
+   "of": [
+    "protein-data-bank",
+    "alphafold"
+   ]
+  },
+  {
+   "ask": "Which viewer?",
+   "of": [
+    "molstar"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Where is the shape from?",
+   "of": [
+    "protein-data-bank",
+    "alphafold",
+    "uniprot"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

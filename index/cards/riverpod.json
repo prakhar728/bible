@@ -1,0 +1,29 @@
+{
+ "id": "riverpod",
+ "topic": "phone-apps-shared",
+ "name": "Riverpod",
+ "when": "either",
+ "say": "Share data between screens in Flutter",
+ "what": "A library where shared values live in “providers” that any widget can watch; those widgets redraw when the value changes. It also handles loading and errors. It has its own ideas to learn.",
+ "tell": "Add `flutter_riverpod`, wrap the app in `ProviderScope`, read with `ref.watch` in build and `ref.read` in callbacks. Keep fetching and logic in notifiers, not widgets. Version 3 retries failing providers by default: turn that off where a retry would hurt.",
+ "words": "providers watch global data shared values async rebuild",
+ "image": "pictures/riverpod.svg",
+ "url": "https://riverpod.dev/docs/introduction/getting_started",
+ "links": [
+  "flutter-bloc",
+  "flutter-widget",
+  "server-state"
+ ],
+ "pick": "A lighter start: watch a value, and it updates.",
+ "ready": [
+  {
+   "name": "Riverpod",
+   "by": "Remi Rousselet",
+   "url": "https://riverpod.dev",
+   "code": "https://github.com/rrousselGit/riverpod",
+   "licence": "MIT",
+   "note": "State and async data for Flutter."
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "rigging",
+ "topic": "game-art-sound",
+ "name": "Rigging",
+ "when": "later",
+ "say": "Put a skeleton inside my character to move it",
+ "what": "Adding bones and joints inside a model and saying which bits of skin follow which bone. Then you pose the bones instead of the mesh. Bad weights make elbows and shoulders fold oddly.",
+ "tell": "Rig characters with as few bones as the moves need, start from a standard humanoid skeleton where possible, then test extreme poses (arms up, deep crouch) and fix the skin weights before animating.",
+ "words": "bones skeleton skinning armature weights joints character setup",
+ "image": "pictures/rigging.svg",
+ "url": "https://en.wikipedia.org/wiki/Skeletal_animation",
+ "links": [
+  "inverse-kinematics",
+  "blender"
+ ],
+ "try": {
+  "off": "pictures/rigging-off.svg",
+  "on": "pictures/rigging-on.svg",
+  "see": "Same character waving. Off, the whole body tilts stiffly. On, the arm bends."
+ },
+ "next": [
+  {
+   "ask": "Where will the moves come from?",
+   "of": [
+    "mixamo",
+    "walk-cycle",
+    "animation-retargeting"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

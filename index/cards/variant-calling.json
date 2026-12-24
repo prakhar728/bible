@@ -1,0 +1,67 @@
+{
+ "id": "variant-calling",
+ "topic": "living-things",
+ "name": "Variant calling",
+ "when": "later",
+ "say": "Find where my DNA differs from the standard",
+ "what": "Compares many short reads with a reference and reports the positions that differ, usually in a VCF file. Some calls are sequencing or alignment mistakes, and a difference is not a diagnosis.",
+ "tell": "Align reads to one named reference, call variants with an established tool (bcftools, GATK or DeepVariant), then filter by quality and depth. Check surprising calls by eye. Never present a result as medical advice.",
+ "words": "snp mutation vcf snv indel genotype differences sequencing reads",
+ "image": "pictures/variant-calling.svg",
+ "url": "https://www.ebi.ac.uk/training/online/courses/human-genetic-variation-introduction/variant-identification-and-analysis/",
+ "links": [
+  "reference-genome",
+  "sequence-alignment",
+  "genome-browser"
+ ],
+ "ready": [
+  {
+   "name": "bcftools",
+   "by": "Genome Research Ltd",
+   "url": "https://samtools.github.io/bcftools/",
+   "code": "https://github.com/samtools/bcftools",
+   "licence": "MIT",
+   "note": "Command line. GPL if built with GSL."
+  },
+  {
+   "name": "DeepVariant",
+   "by": "Google",
+   "url": "https://github.com/google/deepvariant",
+   "code": "https://github.com/google/deepvariant",
+   "licence": "BSD-3-Clause",
+   "note": "Uses a neural network to call variants."
+  },
+  {
+   "name": "GATK",
+   "by": "Broad Institute",
+   "url": "https://github.com/broadinstitute/gatk",
+   "code": "https://github.com/broadinstitute/gatk",
+   "licence": "Apache-2.0",
+   "note": "Widely used Java toolkit."
+  }
+ ],
+ "try": {
+  "off": "pictures/variant-calling-off.svg",
+  "on": "pictures/variant-calling-on.svg",
+  "see": "Stacked reads over the standard. On, the real difference stands out; a lone slip does not."
+ },
+ "pick": "Pick this to find where DNA differs.",
+ "next": [
+  {
+   "ask": "How will you run it?",
+   "of": [
+    "nextflow-bio",
+    "galaxy-project"
+   ]
+  },
+  {
+   "ask": "How will you check a call?",
+   "of": [
+    "igv",
+    "jbrowse"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

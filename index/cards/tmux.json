@@ -1,0 +1,36 @@
+{
+ "id": "tmux",
+ "topic": "own-server",
+ "name": "tmux",
+ "when": "either",
+ "say": "Don’t stop my job when the wifi drops",
+ "what": "Keeps terminal sessions running on the server after you disconnect, so you can come back to them. It can also split one screen into panes. It does not survive a reboot.",
+ "tell": "On the server: tmux new -s work, run the job, press Ctrl-b then d to leave, and tmux attach -t work to return. Use it for upgrades and long copies. For things that must run all the time or restart after a reboot, use systemd instead.",
+ "words": "screen detach session multiplexer keep running disconnect nohup panes",
+ "image": "pictures/tmux.svg",
+ "url": "https://github.com/tmux/tmux/wiki/Getting-Started",
+ "links": [
+  "ssh",
+  "process-manager",
+  "systemd"
+ ],
+ "aka": [
+  "Terminal multiplexer"
+ ],
+ "ready": [
+  {
+   "name": "tmux",
+   "by": "Nicholas Marriott and others",
+   "url": "https://github.com/tmux/tmux/wiki",
+   "code": "https://github.com/tmux/tmux",
+   "licence": "ISC",
+   "note": "Linux, macOS, BSD."
+  }
+ ],
+ "try": {
+  "off": "pictures/tmux-off.svg",
+  "on": "pictures/tmux-on.svg",
+  "see": "The connection is cut. Off, the job stops. On, it carries on."
+ },
+ "colour": "#78cc8f"
+}

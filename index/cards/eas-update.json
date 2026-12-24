@@ -1,0 +1,32 @@
+{
+ "id": "eas-update",
+ "topic": "phone-apps-shared",
+ "name": "Expo Update",
+ "when": "later",
+ "say": "Send my app a fix without a new release",
+ "what": "Expo’s hosted service, long called EAS Update, that sends new JavaScript and images to installed apps. Native code can’t change this way, and store rules still apply. It is paid past a free allowance.",
+ "tell": "Install `expo-updates`, run `eas update:configure`, then make a new build. Publish with `eas update --channel production --environment production`. Set a runtime version policy so updates only reach matching builds (fingerprint is the strictest), roll out gradually and be ready to republish the last good one.",
+ "words": "eas ota over the air hotfix patch push fix codepush replacement instant",
+ "image": "pictures/eas-update.svg",
+ "url": "https://docs.expo.dev/eas-update/introduction/",
+ "links": [
+  "over-the-air-js",
+  "eas-build",
+  "app-store-review"
+ ],
+ "aka": [
+  "EAS Update"
+ ],
+ "pick": "Pick this for React Native with Expo.",
+ "ready": [
+  {
+   "name": "eas-cli",
+   "by": "Expo team",
+   "url": "https://docs.expo.dev/eas-update/introduction/",
+   "code": "https://github.com/expo/eas-cli",
+   "licence": "MIT",
+   "note": "Open CLI for a hosted paid service."
+  }
+ ],
+ "colour": "#74a9f7"
+}

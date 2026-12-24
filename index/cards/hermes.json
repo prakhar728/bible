@@ -1,0 +1,33 @@
+{
+ "id": "hermes",
+ "topic": "phone-apps-shared",
+ "name": "Hermes",
+ "when": "later",
+ "say": "Make my React Native app open faster",
+ "what": "The JavaScript engine React Native uses by default. It turns your code into compact bytecode while building, so the phone has less to do at launch. An over-the-air update must match the engine version in the app.",
+ "tell": "Leave Hermes on. Measure startup in a release build on a slower Android phone, never in dev mode. When you upgrade React Native, change the runtime version too, so an update can’t reach an app with an older Hermes.",
+ "words": "js engine startup time launch jsc memory slow to open",
+ "image": "pictures/hermes.svg",
+ "try": {
+  "off": "pictures/hermes-off.svg",
+  "on": "pictures/hermes-on.svg",
+  "see": "Same launch. On, the code was prepared earlier, so the app opens sooner."
+ },
+ "url": "https://reactnative.dev/docs/hermes",
+ "links": [
+  "metro-bundler",
+  "new-architecture-rn",
+  "app-size"
+ ],
+ "ready": [
+  {
+   "name": "Hermes",
+   "by": "Meta",
+   "url": "https://reactnative.dev/docs/hermes",
+   "code": "https://github.com/meta/hermes",
+   "licence": "MIT",
+   "note": "Ships inside React Native."
+  }
+ ],
+ "colour": "#74a9f7"
+}

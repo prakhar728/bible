@@ -1,0 +1,30 @@
+{
+ "id": "out-of-memory-killer",
+ "topic": "own-server",
+ "name": "Out of memory killer",
+ "when": "later",
+ "say": "Why did my app just say “Killed”?",
+ "what": "When Linux runs out of memory it ends a process to save itself, usually one using a lot. Your app or database can vanish with no error of its own.",
+ "tell": "Confirm it in the kernel log: journalctl -k | grep -i \"out of memory\". Then find what grew: a leak, too many workers, a build running on the live server. Set a memory limit on each service so one cannot take everything, add swap or RAM, and let the service restart itself.",
+ "words": "oom killed exit 137 app disappeared memory crash linux kernel oomkilled",
+ "image": "pictures/out-of-memory-killer.svg",
+ "url": "https://docs.docker.com/engine/containers/resource_constraints/",
+ "links": [
+  "swap-space",
+  "memory-leak",
+  "restart-policy"
+ ],
+ "aka": [
+  "OOM killer"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "swap-space",
+    "memory-profiler"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

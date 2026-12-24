@@ -1,0 +1,38 @@
+{
+ "id": "docker-compose-server",
+ "topic": "own-server",
+ "name": "Compose on a server",
+ "when": "either",
+ "say": "Run my app and database on that one box",
+ "what": "The same Compose file you use on your laptop, run on the server. One command starts everything. It is one machine: if it dies, all of it is down, and published ports can slip past the ufw firewall.",
+ "tell": "Keep a production override file: restart: unless-stopped, no source code mounted in, secrets outside git. Do not publish the database port; if you must, bind it to 127.0.0.1. Rotate container logs. Back up the database with its dump tool and copy it off the server. Update one service with docker compose build web, then docker compose up --no-deps -d web.",
+ "words": "production docker single server self host containers deploy compose.yaml vps",
+ "image": "pictures/docker-compose-server.svg",
+ "url": "https://docs.docker.com/compose/how-tos/production/",
+ "links": [
+  "docker-compose",
+  "restart-policy",
+  "log-rotation"
+ ],
+ "pick": "Pick this if you want to see every part and need no dashboard.",
+ "next": [
+  {
+   "ask": "What goes in front of it?",
+   "of": [
+    "caddy",
+    "traefik",
+    "nginx"
+   ]
+  },
+  {
+   "ask": "How will you back it up?",
+   "of": [
+    "restic",
+    "borgbackup",
+    "kopia",
+    "server-snapshot"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,59 @@
+{
+ "id": "vps-setup",
+ "topic": "own-server",
+ "name": "First hour on a new server",
+ "when": "now",
+ "say": "I rented a server, now what?",
+ "what": "The short list to do before putting anything on it: update it, make your own login, use a key instead of a password, close unused ports and switch on updates and backups.",
+ "tell": "Ubuntu or Debian: update; make a sudo user and give it your SSH public key. In a second terminal, log in as it and run sudo; keep the first open. Only then turn off password and root login, check sudo sshd -T, reload SSH and test again. Run ufw allow OpenSSH (and your own SSH port if you moved it) before ufw enable. Turn on security updates and backups. Snapshot first if there is data.",
+ "words": "new vps initial setup fresh linux box cheap secure first steps rented droplet",
+ "image": "pictures/vps-setup.svg",
+ "url": "https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu",
+ "links": [
+  "sudo-user",
+  "ssh-key",
+  "ufw"
+ ],
+ "next": [
+  {
+   "ask": "How will you run your app?",
+   "of": [
+    "docker-compose-server",
+    "dokploy",
+    "coolify",
+    "kamal",
+    "process-manager"
+   ]
+  },
+  {
+   "ask": "How will you back it up?",
+   "of": [
+    "server-backup",
+    "server-snapshot"
+   ]
+  },
+  {
+   "ask": "How will you know it broke?",
+   "of": [
+    "uptime-monitoring",
+    "server-monitoring-simple"
+   ]
+  },
+  {
+   "ask": "How will you reach private pages?",
+   "of": [
+    "private-server-access"
+   ]
+  },
+  {
+   "ask": "What puts your app on it?",
+   "of": [
+    "docker-compose-server",
+    "dokploy",
+    "pm2"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

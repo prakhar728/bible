@@ -1,0 +1,19 @@
+{
+ "id": "flutter-golden-test",
+ "topic": "phone-apps-shared",
+ "name": "Golden test",
+ "when": "later",
+ "say": "Tell me if a screen suddenly looks different",
+ "what": "A test that draws a widget and compares it, picture for picture, with a saved approved image. Different operating systems, fonts or Flutter versions can fail it without a real change.",
+ "tell": "Flutter: use `expectLater(finder, matchesGoldenFile('x.png'))`, load your fonts first, and make and check the images on one operating system and Flutter version (usually CI). Update with `flutter test --update-goldens`, then look at the diff before committing.",
+ "words": "screenshot test pixel compare widget image matchesgoldenfile visual change",
+ "image": "pictures/flutter-golden-test.svg",
+ "url": "https://api.flutter.dev/flutter/flutter_test/matchesGoldenFile.html",
+ "links": [
+  "visual-regression-test",
+  "flutter-test",
+  "snapshot-test"
+ ],
+ "pick": "Add it when a screen’s exact look must not drift.",
+ "colour": "#74a9f7"
+}
