@@ -1,0 +1,21 @@
+{
+ "id": "autoplay-blocking",
+ "topic": "audio-publishing",
+ "name": "Autoplay blocking",
+ "aka": [
+  "Autoplay policy"
+ ],
+ "when": "now",
+ "say": "My music won't play until they tap",
+ "what": "Browsers usually refuse to start sound before the visitor has clicked, tapped or pressed a key. Muted video may still play. It is on purpose, so no code trick is reliable.",
+ "tell": "Start sound only from a tap, click or key press, for example a “Tap to play” button. Handle the rejected promise from play() and show that button when it fails. Autoplay video only muted (add playsinline for iPhone), with a way to turn sound on. With the Web Audio API, resume the AudioContext inside the same tap.",
+ "words": "sound not playing silent background music video muted user gesture NotAllowedError iphone",
+ "image": "pictures/autoplay-blocking.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay",
+ "links": [
+  "audio-loop",
+  "video-player",
+  "sound-effects"
+ ],
+ "colour": "#f5a25d"
+}

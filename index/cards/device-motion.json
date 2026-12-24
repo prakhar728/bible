@@ -1,0 +1,26 @@
+{
+ "id": "device-motion",
+ "topic": "mobile",
+ "name": "Device motion",
+ "aka": [
+  "Motion sensors"
+ ],
+ "when": "either",
+ "say": "Shake the phone to make it happen",
+ "what": "The phone's motion sensors tell your app when it is tilted, turned or shaken. Some browsers ask permission first, and many people can't or won't shake a phone.",
+ "tell": "Read the DeviceMotionEvent and DeviceOrientationEvent APIs on an HTTPS page. Where requestPermission exists, call it from a button tap. Count a shake only above a threshold with a short cooldown, tune it on real phones, and always give a button that does the same.",
+ "words": "shake to undo tilt gyroscope accelerometer motion sensors orientation phone movement",
+ "image": "pictures/device-motion.svg",
+ "try": {
+  "off": "pictures/device-motion-off.svg",
+  "on": "pictures/device-motion-on.svg",
+  "see": "The same shake. On, the phone feels it and the die rolls."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Device_orientation_events",
+ "links": [
+  "haptic-feedback",
+  "compass-heading",
+  "permission-prompt"
+ ],
+ "colour": "#a793f5"
+}

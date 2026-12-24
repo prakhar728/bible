@@ -1,0 +1,26 @@
+{
+ "id": "local-storage",
+ "topic": "databases",
+ "name": "localStorage",
+ "aka": [
+  "Web Storage"
+ ],
+ "when": "now",
+ "say": "Remember things without a server",
+ "what": "A small store inside the visitor's own browser, so scores and settings survive a reload. It stays on that one browser, and can be wiped, so keep nothing precious or secret in it.",
+ "tell": "Save small settings and progress in localStorage as JSON text, under one key with your app's name. Read it on load, fall back to defaults if it is missing or broken, and wrap reads and writes in try/catch. Expect about 5 MiB per site; Safari may clear it after a week of browsing without a visit to you. Never store passwords, login tokens or anything that must reach other devices.",
+ "words": "remember settings browser save score no backend web storage persist refresh",
+ "image": "pictures/local-storage.svg",
+ "try": {
+  "off": "pictures/local-storage-off.svg",
+  "on": "pictures/local-storage-on.svg",
+  "see": "Both reload the page. On, the score is still there. Off, it starts from nothing."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage",
+ "links": [
+  "save-game",
+  "local-first",
+  "app-data-folder"
+ ],
+ "colour": "#56c7c0"
+}

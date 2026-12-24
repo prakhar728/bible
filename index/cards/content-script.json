@@ -1,0 +1,23 @@
+{
+ "id": "content-script",
+ "topic": "automation",
+ "name": "Content script",
+ "when": "either",
+ "say": "Change pages people are visiting",
+ "what": "The part of a browser extension that runs inside web pages, where it can read them and change them. You list which sites in the manifest, and people may be warned about that access.",
+ "tell": "Put page changes in a content script declared in manifest.json, with match patterns for only the sites needed. To act only when the user clicks the extension, inject it with the scripting API and the activeTab permission. Expect the page's structure to change, and treat its contents as untrusted.",
+ "words": "extension inject page modify website chrome manifest add button to site",
+ "image": "pictures/content-script.svg",
+ "try": {
+  "off": "pictures/content-script-off.svg",
+  "on": "pictures/content-script-on.svg",
+  "see": "The same page. On, the extension highlights a line and adds its own box."
+ },
+ "url": "https://developer.chrome.com/docs/extensions/develop/concepts/content-scripts",
+ "links": [
+  "browser-extension",
+  "userscript",
+  "css-selector"
+ ],
+ "colour": "#56c7c0"
+}
