@@ -1,0 +1,28 @@
+{
+ "id": "raspberry-pi-server",
+ "topic": "tracker-blocking",
+ "name": "Raspberry Pi as a server",
+ "when": "either",
+ "say": "A tiny computer to run it all day",
+ "what": "A Raspberry Pi with no screen, left plugged in and managed from another computer. Enough for a home name blocker. If it loses power or its card fails, the home may lose website lookups.",
+ "tell": "Install Raspberry Pi OS, turn on SSH, use your own strong password or keys, and give it a fixed address on the router. Keep it updated, don’t open it to the internet, and know how to point the router back if it dies.",
+ "words": "headless always on mini computer little box at home leave running",
+ "image": "pictures/raspberry-pi-server.svg",
+ "url": "https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/remote-access/ssh.adoc",
+ "links": [
+  "raspberry-pi",
+  "home-server",
+  "pi-hole"
+ ],
+ "pick": "Pick this if you have no spare computer to leave on.",
+ "next": [
+  {
+   "ask": "Which blocker will you run?",
+   "of": [
+    "pi-hole",
+    "adguard-home"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

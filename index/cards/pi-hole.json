@@ -1,0 +1,31 @@
+{
+ "id": "pi-hole",
+ "topic": "tracker-blocking",
+ "name": "Pi-hole",
+ "when": "either",
+ "say": "A little box that blocks trackers for all",
+ "what": "Free software that acts as your home’s name server and gives no real answer for listed ad and tracker names, so apps and TVs are covered too. It can’t block what comes from the same address as the content.",
+ "tell": "Install Pi-hole on a supported Linux machine with a fixed address, then set the router to hand it out as the DNS server. Never expose it to the internet. Raise the privacy level so the logs don’t show who looked up what.",
+ "words": "pihole whole home ad trackers sinkhole smart tv little box",
+ "image": "pictures/pi-hole.svg",
+ "url": "https://docs.pi-hole.net/",
+ "links": [
+  "ad-blocking-dns",
+  "adguard-home",
+  "query-log-privacy"
+ ],
+ "aka": [
+  "DNS sinkhole"
+ ],
+ "pick": "Pick this for the long-running, widely used one.",
+ "next": [
+  {
+   "ask": "What will it run on?",
+   "of": [
+    "raspberry-pi-server",
+    "home-server"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

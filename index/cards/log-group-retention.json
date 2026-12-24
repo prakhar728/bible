@@ -1,0 +1,23 @@
+{
+ "id": "log-group-retention",
+ "topic": "aws-deep",
+ "name": "CloudWatch log retention",
+ "when": "now",
+ "say": "Stop old logs piling up forever",
+ "what": "Lambda and other services write logs to CloudWatch log groups, which by default keep them indefinitely. You pay to take logs in and to keep them, so a chatty app’s bill creeps up.",
+ "tell": "Set a budget alarm first. Set a retention period on every log group, in code, matched to how long you really need logs (rules may require longer in some industries). Log less at normal level, and never log passwords, tokens or personal data.",
+ "words": "logs never expire retention days cost lambda log groups storage cleanup",
+ "image": "pictures/log-group-retention.svg",
+ "url": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/Working-with-log-groups-and-streams.html",
+ "links": [
+  "log-retention",
+  "aws-cloudwatch",
+  "log-level"
+ ],
+ "try": {
+  "off": "pictures/log-group-retention-off.svg",
+  "on": "pictures/log-group-retention-on.svg",
+  "see": "Off, the pile and its cost keep growing. On, old lines drop away."
+ },
+ "colour": "#f5a25d"
+}

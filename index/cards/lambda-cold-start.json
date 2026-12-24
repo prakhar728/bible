@@ -1,0 +1,23 @@
+{
+ "id": "lambda-cold-start",
+ "topic": "aws-deep",
+ "name": "Lambda cold start",
+ "when": "later",
+ "say": "Why is the first request so slow?",
+ "what": "When no ready copy of your function is free, Lambda must fetch the code and start a new one first. AWS says this hits under 1% of calls, taking from under 0.1 to over 1 second. Keeping copies warm costs money even when idle.",
+ "tell": "Set a budget alarm first. Measure first. Shrink the package, and create clients outside the handler so warm calls reuse them. Then consider SnapStart for Java, Python or .NET (extra charges for some runtimes), or provisioned concurrency for strict latency, which is billed while idle.",
+ "words": "slow first request lambda startup warm init snapstart provisioned latency serverless",
+ "image": "pictures/lambda-cold-start.svg",
+ "url": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtime-environment.html",
+ "links": [
+  "cold-start",
+  "lambda-concurrency",
+  "aws-lambda"
+ ],
+ "try": {
+  "off": "pictures/lambda-cold-start-off.svg",
+  "on": "pictures/lambda-cold-start-on.svg",
+  "see": "Off, a copy starts up first. On, a warm copy answers at once."
+ },
+ "colour": "#f5a25d"
+}

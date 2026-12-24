@@ -1,0 +1,30 @@
+{
+ "id": "cloudformation",
+ "topic": "aws-deep",
+ "name": "CloudFormation",
+ "when": "either",
+ "say": "Build my AWS setup from a written list",
+ "what": "You write a template listing the resources you want, and AWS creates them together as a “stack”. Deleting the stack deletes most of what it made. The service builds real resources, which are billed as usual.",
+ "tell": "Set a budget alarm first. Keep templates in version control and preview every update with a change set. Set DeletionPolicy: Retain or Snapshot on anything holding data. Never put passwords in a template. Change resources through the template, not by hand in the console.",
+ "words": "template cfn provision deploy recipe amazon resources change set",
+ "image": "pictures/cloudformation.svg",
+ "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html",
+ "links": [
+  "infrastructure-as-code",
+  "aws-cdk",
+  "terraform"
+ ],
+ "pick": "Pick this to describe AWS in plain YAML or JSON.",
+ "colour": "#f5a25d",
+ "next": [
+  {
+   "ask": "Rather write it a shorter way?",
+   "of": [
+    "aws-cdk",
+    "aws-sam",
+    "sst"
+   ],
+   "maybe": true
+  }
+ ]
+}

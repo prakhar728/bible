@@ -1,0 +1,23 @@
+{
+ "id": "vpc-endpoint",
+ "topic": "aws-deep",
+ "name": "Gateway VPC endpoint",
+ "when": "later",
+ "say": "Reach S3 privately without the toll",
+ "what": "A free private route from your network straight to S3 or DynamoDB, so that traffic no longer goes through a paid NAT gateway or the public internet. Other services use a different kind of endpoint that does cost money.",
+ "tell": "Add gateway endpoints for S3 and DynamoDB and attach them to the private subnets’ route tables. Use an endpoint policy that allows only the buckets and tables you need, and test that access still works. Same region only for S3 gateway traffic.",
+ "words": "private link gateway free route table cost saving bucket traffic",
+ "image": "pictures/vpc-endpoint.svg",
+ "url": "https://docs.aws.amazon.com/vpc/latest/privatelink/gateway-endpoints.html",
+ "links": [
+  "nat-gateway-cost",
+  "cloud-vpc",
+  "aws-s3"
+ ],
+ "try": {
+  "off": "pictures/vpc-endpoint-off.svg",
+  "on": "pictures/vpc-endpoint-on.svg",
+  "see": "Off, data passes the paid NAT gateway. On, it takes a free private path."
+ },
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "hosted-filtering-dns",
+ "topic": "tracker-blocking",
+ "name": "Filtering DNS service",
+ "when": "either",
+ "say": "Block trackers at home with no extra box",
+ "what": "A company looks up website names for you and refuses the ones on its block list. You only change a setting on the router or device. That company sees every name you look up, and ads sent by a site itself still get through.",
+ "tell": "Pick a filtering DNS service whose privacy policy you accept, and check it blocks trackers, not only malware or adult sites. Put its addresses on the router or in each device’s DNS setting. AdGuard DNS: the default server blocks ads and trackers. Don’t use Mullvad’s public DNS: it closed in November 2026.",
+ "words": "nextdns adguard family filter cloud resolver no install server addresses",
+ "image": "pictures/hosted-filtering-dns.svg",
+ "url": "https://adguard-dns.io/en/public-dns.html",
+ "links": [
+  "ad-blocking-dns",
+  "encrypted-dns",
+  "dns-bypass"
+ ],
+ "pick": "Pick this if you don’t want to run anything yourself.",
+ "next": [
+  {
+   "ask": "Where will you switch it on?",
+   "of": [
+    "router",
+    "phone-dns-setup"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

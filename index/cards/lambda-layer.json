@@ -1,0 +1,18 @@
+{
+ "id": "lambda-layer",
+ "topic": "aws-deep",
+ "name": "Lambda layer",
+ "when": "later",
+ "say": "Share the same libraries between functions",
+ "what": "A zip of libraries or data that several functions can attach, instead of each packing its own. A function takes up to five, only with zip packages. It adds version juggling, and AWS advises against layers for Go and Rust.",
+ "tell": "Use a layer only when several functions truly share big dependencies; otherwise bundle them with the function. Publish new layer versions on purpose and update functions to them. Only attach layers from publishers you trust, since their code runs with your permissions.",
+ "words": "shared dependencies libraries zip reuse node_modules lambda extensions",
+ "image": "pictures/lambda-layer.svg",
+ "url": "https://docs.aws.amazon.com/lambda/latest/dg/chapter-layers.html",
+ "links": [
+  "aws-lambda",
+  "aws-sam",
+  "lambda-cold-start"
+ ],
+ "colour": "#f5a25d"
+}

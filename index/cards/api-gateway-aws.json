@@ -1,0 +1,28 @@
+{
+ "id": "api-gateway-aws",
+ "topic": "aws-deep",
+ "name": "Amazon API Gateway",
+ "when": "either",
+ "say": "A front door for my functions and services",
+ "what": "Amazon’s managed front door for HTTP, REST and WebSocket APIs: it takes requests, can check who is asking, limits the rate and passes them on. It is billed per request, so a flood you do not stop lands on your bill.",
+ "tell": "Set a budget alarm first. Start with an HTTP API unless you need a REST-only feature. Require authorisation on every route that is not truly public, set throttling limits (best effort, not a hard spending cap), and allow only your own sites in CORS. An API key alone is not login.",
+ "words": "rest http endpoint throttling authorizer lambda front door amazon apigw",
+ "image": "pictures/api-gateway-aws.svg",
+ "url": "https://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html",
+ "links": [
+  "gate",
+  "lambda-function-url",
+  "rate"
+ ],
+ "pick": "Pick this for many routes with login and rate limits.",
+ "colour": "#f5a25d",
+ "next": [
+  {
+   "ask": "What runs behind it?",
+   "of": [
+    "aws-lambda",
+    "ecs-fargate"
+   ]
+  }
+ ]
+}

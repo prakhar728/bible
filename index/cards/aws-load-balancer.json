@@ -1,0 +1,19 @@
+{
+ "id": "aws-load-balancer",
+ "topic": "aws-deep",
+ "name": "Application Load Balancer",
+ "when": "either",
+ "say": "Spread visitors across my servers",
+ "what": "Amazon’s load balancer for web traffic: it shares requests between healthy servers or containers in several zones and can route by path or domain. It is charged for every hour it runs, even with no visitors, plus usage.",
+ "tell": "Set a budget alarm first. Listen on HTTPS with a certificate and redirect HTTP to it. Add a health check that tests the app itself, run targets in at least two zones, and let the servers accept traffic only from the load balancer’s security group. Delete it when the project ends.",
+ "words": "alb elb elastic load balancing traffic distribute target group listener",
+ "image": "pictures/aws-load-balancer.svg",
+ "url": "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html",
+ "links": [
+  "lb",
+  "health-check",
+  "https-certificate"
+ ],
+ "pick": "Pick this in front of containers or servers.",
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "lambda-concurrency",
+ "topic": "aws-deep",
+ "name": "Lambda concurrency",
+ "when": "later",
+ "say": "Limit how many copies run at once",
+ "what": "How many requests your functions handle at the same moment. All functions in a region share one pool, 1,000 by default, so one busy function can starve the rest. Reserving a share is free; keeping copies pre-warmed is not.",
+ "tell": "Set a budget alarm first. Set reserved concurrency on functions that call a small database or a paid service, and on anything that could run away: it both guarantees and caps. Watch throttles. Use provisioned concurrency only for latency targets, since it is billed while idle.",
+ "words": "throttling limit parallel executions reserved provisioned scale 429 quota",
+ "image": "pictures/lambda-concurrency.svg",
+ "url": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-concurrency.html",
+ "links": [
+  "lambda-cold-start",
+  "rate",
+  "aws-lambda"
+ ],
+ "colour": "#f5a25d"
+}

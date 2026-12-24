@@ -1,0 +1,23 @@
+{
+ "id": "s3-lifecycle-rule",
+ "topic": "aws-deep",
+ "name": "S3 lifecycle rule",
+ "when": "later",
+ "say": "Delete or archive old files automatically",
+ "what": "A rule on a bucket that moves objects to a cheaper storage class or deletes them after a set age. It also clears abandoned half-finished uploads, which are billed but easy to miss. Deleted by rule means gone, unless versions are kept.",
+ "tell": "Set a budget alarm first. Add rules to abort incomplete multipart uploads after a few days, expire temporary files and, on versioned buckets, expire old versions. Limit each rule with a prefix or tag, and check it cannot match files you must keep. Moving objects has its own request charge.",
+ "words": "expire delete old files archive cleanup multipart versions cost",
+ "image": "pictures/s3-lifecycle-rule.svg",
+ "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html",
+ "links": [
+  "s3-storage-class",
+  "aws-s3",
+  "data-retention"
+ ],
+ "try": {
+  "off": "pictures/s3-lifecycle-rule-off.svg",
+  "on": "pictures/s3-lifecycle-rule-on.svg",
+  "see": "Off, files and their cost pile up. On, old ones are cleared out."
+ },
+ "colour": "#f5a25d"
+}

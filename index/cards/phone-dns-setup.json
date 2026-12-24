@@ -1,0 +1,27 @@
+{
+ "id": "phone-dns-setup",
+ "topic": "tracker-blocking",
+ "name": "Private DNS on a phone",
+ "when": "either",
+ "say": "Block trackers on the phone, even outdoors",
+ "what": "A phone setting that sends name lookups, encrypted, to a server you choose. Pick a filtering one and it works on mobile data too. That provider sees the names you look up. A VPN app may use its own instead.",
+ "tell": "Android: Settings > Network & internet > Private DNS, and enter your filtering service’s hostname (AdGuard DNS: dns.adguard-dns.com). iPhone: at home, download the service’s DNS profile from its own site, then tap Profile Downloaded in Settings and check it only sets DNS. Remove it under General > VPN & Device Management. To use your home blocker through a mesh VPN instead, set its DNS in the VPN and leave this on Automatic.",
+ "words": "android iphone resolver profile mobile data trackers ads hostname dot setting",
+ "image": "pictures/phone-dns-setup.svg",
+ "url": "https://support.google.com/android/answer/9654714",
+ "links": [
+  "dns-over-tls",
+  "hosted-filtering-dns",
+  "dns-bypass"
+ ],
+ "next": [
+  {
+   "ask": "What answers when you’re out?",
+   "of": [
+    "hosted-filtering-dns",
+    "mesh-vpn"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "lambda-function-url",
+ "topic": "aws-deep",
+ "name": "Lambda function URL",
+ "when": "either",
+ "say": "Just give my function a web address",
+ "what": "A built-in HTTPS address for one Lambda function, with no gateway in front. You choose AWS sign-in or none; with none, anyone who has the address can run it, at your cost.",
+ "tell": "Set a budget alarm first. Keep the auth type on AWS_IAM unless it must be public. If it is public, check the caller inside the function (such as a webhook signature), set reserved concurrency to cap cost, and configure CORS narrowly. Use API Gateway for routes, keys or rate limits.",
+ "words": "https endpoint lambda url public web address without gateway",
+ "image": "pictures/lambda-function-url.svg",
+ "url": "https://docs.aws.amazon.com/lambda/latest/dg/urls-configuration.html",
+ "links": [
+  "api-gateway-aws",
+  "webhook-signature",
+  "aws-lambda"
+ ],
+ "pick": "Pick this for one function that needs a plain address.",
+ "colour": "#f5a25d"
+}

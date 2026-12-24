@@ -1,0 +1,18 @@
+{
+ "id": "elastic-ip",
+ "topic": "aws-deep",
+ "name": "Elastic IP address",
+ "when": "later",
+ "say": "A fixed internet address for my server",
+ "what": "A public IPv4 address you keep and can move between servers. AWS charges for every public IPv4 address by the hour, and for an Elastic IP whether it is attached to anything or not.",
+ "tell": "Set a budget alarm first. Use one only when something outside truly needs a fixed address; a load balancer or a domain name is often enough. Release addresses you no longer use, in every region. Remember that releasing one means you may never get the same address back.",
+ "words": "static ip public ipv4 fixed address eip charge idle unattached server",
+ "image": "pictures/elastic-ip.svg",
+ "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html",
+ "links": [
+  "ip-address",
+  "aws-ec2",
+  "aws-load-balancer"
+ ],
+ "colour": "#f5a25d"
+}

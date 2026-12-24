@@ -1,0 +1,18 @@
+{
+ "id": "nat-gateway-cost",
+ "topic": "aws-deep",
+ "name": "NAT gateway bill",
+ "when": "later",
+ "say": "Why am I paying when nothing is running?",
+ "what": "A NAT gateway lets private machines call out to the internet without being reachable from it. It is charged for every hour it exists, busy or not, plus every gigabyte through it. Tutorials and templates often create one per zone.",
+ "tell": "Set a budget alarm first. Check whether anything private really needs outbound internet, and delete unused gateways. Reach S3 and DynamoDB through free gateway endpoints. One gateway per zone is safer in an outage but multiplies the hourly charge: choose on purpose.",
+ "words": "idle cost outbound data processing hourly charge unexpected charges egress",
+ "image": "pictures/nat-gateway-cost.svg",
+ "url": "https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-pricing.html",
+ "links": [
+  "vpc-endpoint",
+  "cloud-vpc",
+  "aws-cost-explorer"
+ ],
+ "colour": "#f5a25d"
+}

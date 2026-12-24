@@ -1,0 +1,18 @@
+{
+ "id": "ebs-volume",
+ "topic": "aws-deep",
+ "name": "EBS volume",
+ "when": "later",
+ "say": "The disk that stays when the server is gone",
+ "what": "A virtual hard drive you attach to an EC2 server. It is billed for its provisioned size, even when the server is stopped or the disk is attached to nothing. Snapshots of it are billed too.",
+ "tell": "Set a budget alarm first. Turn on delete on termination for disks holding nothing precious. Look for unattached volumes and old snapshots in every region. Snapshot and check before deleting, since deletion cannot be undone. Turn on encryption by default.",
+ "words": "disk hard drive storage unattached leftover stopped instance bill amazon",
+ "image": "pictures/ebs-volume.svg",
+ "url": "https://docs.aws.amazon.com/ebs/latest/userguide/what-is-ebs.html",
+ "links": [
+  "aws-ec2",
+  "snap",
+  "persistent-volume"
+ ],
+ "colour": "#f5a25d"
+}

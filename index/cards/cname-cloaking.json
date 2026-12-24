@@ -1,0 +1,26 @@
+{
+ "id": "cname-cloaking",
+ "topic": "tracker-blocking",
+ "name": "CNAME cloaking",
+ "when": "later",
+ "say": "The tracker is pretending to be the site",
+ "what": "A site points one of its own sub-addresses at a tracking company, so the tracker looks like part of the site and can slip past blockers and cookie limits. A blocker has to follow the pointer to see where it leads.",
+ "tell": "Check that your blocker uncloaks CNAMEs, meaning it looks up where a sub-address really points. uBlock Origin does this in Firefox; uBlock Origin Lite can’t. Pi-hole: keep deep CNAME inspection on, which is the default.",
+ "words": "disguised tracker uncloaking sneaky tracking masquerade",
+ "image": "pictures/cname-cloaking.svg",
+ "url": "https://webkit.org/blog/11338/cname-cloaking-and-bounce-tracking-defense/",
+ "links": [
+  "tracker-blocklist",
+  "cross-site-tracking",
+  "dns-record"
+ ],
+ "try": {
+  "off": "pictures/cname-cloaking-off.svg",
+  "on": "pictures/cname-cloaking-on.svg",
+  "see": "The same visitor in costume. On, the blocker looks under it."
+ },
+ "aka": [
+  "CNAME-cloaked tracking"
+ ],
+ "colour": "#56c7c0"
+}

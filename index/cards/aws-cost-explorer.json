@@ -1,0 +1,31 @@
+{
+ "id": "aws-cost-explorer",
+ "topic": "aws-deep",
+ "name": "Cost Explorer",
+ "when": "now",
+ "say": "Show me where my AWS money is going",
+ "what": "AWS’s screen for charting spend by service, region or tag, with a forecast. The screen is free, but each call to its API is charged. Figures arrive late, so it explains a bill rather than stopping one.",
+ "tell": "Set a budget alarm first, then enable Cost Explorer. Look weekly, grouped by service and then by usage type, and check every region. Tag resources by project and activate those tags for billing. Delete what you do not recognise only after checking.",
+ "words": "bill spending chart costs breakdown forecast usage where money goes",
+ "image": "pictures/aws-cost-explorer.svg",
+ "url": "https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html",
+ "links": [
+  "billing-alert",
+  "cost-anomaly-detection",
+  "free-tier"
+ ],
+ "colour": "#f5a25d",
+ "next": [
+  {
+   "ask": "What bills you while idle?",
+   "of": [
+    "nat-gateway-cost",
+    "aws-load-balancer",
+    "elastic-ip",
+    "ebs-volume",
+    "elasticache"
+   ],
+   "maybe": true
+  }
+ ]
+}

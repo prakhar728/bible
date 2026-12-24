@@ -1,0 +1,36 @@
+{
+ "id": "link-cleaner",
+ "topic": "tracker-blocking",
+ "name": "Clean the link",
+ "when": "later",
+ "say": "Cut the tracking junk off this link",
+ "what": "Links often carry extra codes after the question mark that say which message or person sent you. Removing them keeps the page the same. Removing the wrong part can break a link.",
+ "tell": "Strip only parameters on a known tracking list, keep the rest of the address as it is, and show the cleaned link before sharing. Firefox: strict tracking protection removes known ones.",
+ "words": "remove utm tracking parameters clean url copy without tracking clearurls link decoration",
+ "image": "pictures/link-cleaner.svg",
+ "url": "https://source.firefox.dev/docs/toolkit/components/antitracking/anti-tracking/query-stripping/index.html",
+ "links": [
+  "utm-link",
+  "cross-site-tracking",
+  "private-browser"
+ ],
+ "try": {
+  "off": "pictures/link-cleaner-off.svg",
+  "on": "pictures/link-cleaner-on.svg",
+  "see": "The same link. On, the tail after the ? is snipped off."
+ },
+ "aka": [
+  "Query parameter stripping"
+ ],
+ "ready": [
+  {
+   "name": "ClearURLs",
+   "by": "ClearURLs",
+   "url": "https://github.com/ClearURLs/Addon",
+   "code": "https://github.com/ClearURLs/Addon",
+   "licence": "LGPL-3.0",
+   "note": "Firefox add-on. LGPL."
+  }
+ ],
+ "colour": "#56c7c0"
+}

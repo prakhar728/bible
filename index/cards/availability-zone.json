@@ -1,0 +1,23 @@
+{
+ "id": "availability-zone",
+ "topic": "aws-deep",
+ "name": "Availability zone",
+ "when": "later",
+ "say": "Keep working when one data centre fails",
+ "what": "A separate, isolated location inside a region, such as us-east-2a. Each region has at least three. Running copies in two or more keeps you up if one fails, but the extra copies and some traffic between zones cost money.",
+ "tell": "Set a budget alarm first. For anything that must stay up, run at least two copies in different zones behind a load balancer and turn on a database standby in another zone. For a toy or test, one zone is fine. Actually test a failover.",
+ "words": "az multi-az zone data center outage high availability resilience",
+ "image": "pictures/availability-zone.svg",
+ "url": "https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-availability-zones.html",
+ "links": [
+  "region-choice",
+  "multi-region",
+  "fail"
+ ],
+ "try": {
+  "off": "pictures/availability-zone-off.svg",
+  "on": "pictures/availability-zone-on.svg",
+  "see": "One zone goes down. Off, visitors have nowhere to go. On, others answer."
+ },
+ "colour": "#f5a25d"
+}

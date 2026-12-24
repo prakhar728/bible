@@ -1,0 +1,19 @@
+{
+ "id": "athena",
+ "topic": "aws-deep",
+ "name": "Athena",
+ "when": "either",
+ "say": "Ask questions of my files without a database",
+ "what": "Run SQL straight over files in S3, with no servers to run. You pay mainly for how much data each query reads, so one careless query over a big pile of text files can be expensive.",
+ "tell": "Set a budget alarm first. Store data as Parquet and partition it by date, and select only the columns you need. Set a per-query data limit on every workgroup people use: a query over it is cancelled, but you still pay for what it scanned. Keep query results in a private bucket with a lifecycle rule that deletes old ones.",
+ "words": "query files in bucket logs serverless analytics presto amazon csv report",
+ "image": "pictures/athena.svg",
+ "url": "https://docs.aws.amazon.com/athena/latest/ug/what-is.html",
+ "links": [
+  "data-lake",
+  "parquet",
+  "table-partitioning"
+ ],
+ "pick": "Pick this for now-and-then SQL over files already in S3.",
+ "colour": "#f5a25d"
+}

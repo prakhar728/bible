@@ -1,0 +1,18 @@
+{
+ "id": "s3-storage-class",
+ "topic": "aws-deep",
+ "name": "S3 storage classes",
+ "when": "later",
+ "say": "Pay less for files I rarely open",
+ "what": "Each S3 file has a class that trades storage price against cost and speed of getting it back. The cold “Glacier” ones are cheap to keep, but some take hours to restore, and several charge retrieval fees and a minimum stay.",
+ "tell": "Set a budget alarm first. Keep files that are used often in Standard. Use Intelligent-Tiering when you cannot predict access. Before choosing a colder class, check its minimum storage time, retrieval fee, restore delay and the cost of moving many tiny files. Test a restore.",
+ "words": "glacier deep archive infrequent access intelligent tiering cheaper",
+ "image": "pictures/s3-storage-class.svg",
+ "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html",
+ "links": [
+  "s3-lifecycle-rule",
+  "cold-warm-access",
+  "aws-s3"
+ ],
+ "colour": "#f5a25d"
+}

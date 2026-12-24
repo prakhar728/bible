@@ -1,0 +1,23 @@
+{
+ "id": "lambda-recursive-loop",
+ "topic": "aws-deep",
+ "name": "Lambda recursive loop",
+ "when": "later",
+ "say": "My function keeps setting itself off",
+ "what": "A function writes to the thing that triggers it, so it runs again and again, fast, and you pay for every round. Lambda detects and stops some loops through SQS, SNS and S3, but not every kind.",
+ "tell": "Set a budget alarm first. Never write output to the same bucket, queue or topic that triggers the function; use a separate one. Leave loop detection on and cap the function with reserved concurrency. In an emergency, set its reserved concurrency to 0.",
+ "words": "infinite runaway lambda calls itself huge bill cycle self invoking",
+ "image": "pictures/lambda-recursive-loop.svg",
+ "url": "https://docs.aws.amazon.com/lambda/latest/dg/invocation-recursion.html",
+ "links": [
+  "lambda-concurrency",
+  "aws-lambda",
+  "billing-alert"
+ ],
+ "try": {
+  "off": "pictures/lambda-recursive-loop-off.svg",
+  "on": "pictures/lambda-recursive-loop-on.svg",
+  "see": "Off, the file goes round and round. On, the loop is cut."
+ },
+ "colour": "#f5a25d"
+}

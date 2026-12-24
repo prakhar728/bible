@@ -1,0 +1,18 @@
+{
+ "id": "aws-root-user",
+ "topic": "aws-deep",
+ "name": "AWS root user",
+ "when": "now",
+ "say": "Lock away the all-powerful first login",
+ "what": "The login made with the account’s email address. By default it can do anything, including closing the account. Permission policies for users don’t bind it; organisation-wide rules can limit it in member accounts. If stolen, expect a huge bill.",
+ "tell": "If your account has a root user (some new sign-ups have none), on day one turn on multi-factor authentication for root, delete any root access keys and stop using it for daily work. Sign in as a separate person with only the access needed. Then set a budget alarm, before creating any resource.",
+ "words": "root account master owner login email mfa lock admin first day",
+ "image": "pictures/aws-root-user.svg",
+ "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/root-user-best-practices.html",
+ "links": [
+  "iam-identity-center",
+  "account-separation",
+  "billing-alert"
+ ],
+ "colour": "#f5a25d"
+}

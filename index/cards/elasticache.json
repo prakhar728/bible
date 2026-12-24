@@ -1,0 +1,24 @@
+{
+ "id": "elasticache",
+ "topic": "aws-deep",
+ "name": "ElastiCache",
+ "when": "later",
+ "say": "Keep popular answers in memory so it’s fast",
+ "what": "Amazon’s managed in-memory cache (Valkey, Redis OSS or Memcached) that answers repeat reads without asking the database. You pay while it exists, even unvisited: per node-hour, or serverless by data held (with a minimum) plus requests.",
+ "tell": "Set a budget alarm first. Add it only after measuring a slow or busy read. Treat the database as the truth, give every key an expiry time, and make the app still work if the cache is empty. Keep it in private subnets and allow only your app’s security group.",
+ "words": "in memory fast reads amazon managed store ttl speed up database",
+ "image": "pictures/elasticache.svg",
+ "url": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/WhatIs.html",
+ "links": [
+  "cache",
+  "cache-invalidation",
+  "aurora"
+ ],
+ "pick": "Pick this when measured, repeated reads are slowing the database.",
+ "try": {
+  "off": "pictures/elasticache-off.svg",
+  "on": "pictures/elasticache-on.svg",
+  "see": "A repeat question. Off, it travels to the database. On, memory answers."
+ },
+ "colour": "#f5a25d"
+}

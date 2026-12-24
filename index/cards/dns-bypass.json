@@ -1,0 +1,18 @@
+{
+ "id": "dns-bypass",
+ "topic": "tracker-blocking",
+ "name": "DNS bypass",
+ "when": "later",
+ "say": "The smart TV ignores my blocker",
+ "what": "Some gadgets and apps ask their own name server, often encrypted, so your home filter never sees the question. A router rule can catch the plain kind; encrypted lookups are much harder to stop.",
+ "tell": "Check the device shows up in your filter, and that the router hands out only the filter’s address, for IPv6 too. If it allows, block outgoing ports 53 and 853 for everything except the filter, and keep an undo. DNS over HTTPS and VPNs still get past. Pi-hole also turns off iCloud Private Relay by default.",
+ "words": "hardcoded lookups skips pihole doh not blocked smart tv chromecast ignores",
+ "image": "pictures/dns-bypass.svg",
+ "url": "https://docs.pi-hole.net/routers/fritzbox/#optional-allow-dns-queries-only-from-the-pi-hole",
+ "links": [
+  "encrypted-dns",
+  "ad-blocking-dns",
+  "blocker-limits"
+ ],
+ "colour": "#56c7c0"
+}

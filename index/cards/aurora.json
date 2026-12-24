@@ -1,0 +1,19 @@
+{
+ "id": "aurora",
+ "topic": "aws-deep",
+ "name": "Aurora",
+ "when": "either",
+ "say": "Amazon’s own beefed-up Postgres or MySQL",
+ "what": "A managed database compatible with PostgreSQL and MySQL, with its data copied across three zones. Its serverless form grows and shrinks with traffic. Storage is billed all the time, and computing too unless it is allowed to pause.",
+ "tell": "Set a budget alarm first. Keep it private, keep the password in Secrets Manager and turn on deletion protection. For a small or idle app, Aurora serverless can pause at 0 capacity on supported versions; expect a wait on the first connection, and note that open connections stop it pausing.",
+ "words": "postgres compatible serverless v2 managed amazon cluster db",
+ "image": "pictures/aurora.svg",
+ "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html",
+ "links": [
+  "aws-rds",
+  "serverless-database",
+  "connection-pool"
+ ],
+ "pick": "Pick this over plain RDS to grow or pause with traffic.",
+ "colour": "#f5a25d"
+}

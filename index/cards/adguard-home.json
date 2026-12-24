@@ -1,0 +1,38 @@
+{
+ "id": "adguard-home",
+ "topic": "tracker-blocking",
+ "name": "AdGuard Home",
+ "when": "either",
+ "say": "A home tracker blocker with a friendly page",
+ "what": "A free program that answers your home’s name lookups and refuses tracker ones, with a web page for settings. It can also use encrypted lookups without extra software. It needs a machine that stays on.",
+ "tell": "Run AdGuard Home on an always-on machine with a fixed address, and point the router’s DNS at it. Use version 1.0.3 or newer and keep it updated. Set a strong admin password, keep its admin page and DNS off the public internet, and shorten or switch off the query log.",
+ "words": "adguard network wide self hosted sinkhole whole house filter pihole alternative",
+ "image": "pictures/adguard-home.svg",
+ "url": "https://github.com/AdguardTeam/AdGuardHome",
+ "links": [
+  "ad-blocking-dns",
+  "pi-hole",
+  "query-log-privacy"
+ ],
+ "pick": "Pick this for encrypted lookups built in.",
+ "ready": [
+  {
+   "name": "AdGuard Home",
+   "by": "AdGuard",
+   "url": "https://github.com/AdguardTeam/AdGuardHome",
+   "code": "https://github.com/AdguardTeam/AdGuardHome",
+   "licence": "GPL-3.0",
+   "note": "Use v1.0.3 or newer: older has a hole. GPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What will it run on?",
+   "of": [
+    "raspberry-pi-server",
+    "home-server"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}
