@@ -1,0 +1,68 @@
+{
+ "id": "private-photo-product",
+ "topic": "privacy-product-kinds",
+ "name": "Private photo storage",
+ "when": "either",
+ "say": "Back up my photos so only I can see them",
+ "what": "Photos are locked on the phone before upload, so your server stores files it can't open. That means search, thumbnails and face grouping must happen on the device, and lost keys mean lost memories.",
+ "tell": "Encrypt each file and its metadata on the device with its own key, wrapped by the person's master key. Make thumbnails and search on the device, upload large files in resumable chunks, make people save a recovery key, and test restoring on a new phone.",
+ "words": "encrypted gallery photo cloud pictures videos album",
+ "image": "pictures/private-photo-product.svg",
+ "links": [
+  "photo-metadata",
+  "server-blind-features",
+  "self-hosted-photo-library"
+ ],
+ "pick": "Pick this if people store memories and you can pay for storage.",
+ "url": "https://ente.com/help/photos/faq/security-and-privacy",
+ "ready": [
+  {
+   "name": "Ente",
+   "by": "Ente",
+   "url": "https://ente.com",
+   "code": "https://github.com/ente-io/ente",
+   "licence": "AGPL-3.0",
+   "note": "Apps and server, end-to-end encrypted. AGPL."
+  }
+ ],
+ "try": {
+  "off": "pictures/private-photo-product-off.svg",
+  "on": "pictures/private-photo-product-on.svg",
+  "see": "Look at your server. On, it holds only scrambled blocks."
+ },
+ "next": [
+  {
+   "ask": "How are the files locked?",
+   "of": [
+    "client-side-encryption",
+    "key-hierarchy",
+    "encrypted-file-chunking"
+   ]
+  },
+  {
+   "ask": "What if they lose the password?",
+   "of": [
+    "recovery-kit",
+    "social-recovery-keys",
+    "key-recovery"
+   ]
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "freemium",
+    "subscription"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "metadata-cleaner-product",
+ "topic": "privacy-product-kinds",
+ "name": "Photo data cleaner",
+ "when": "either",
+ "say": "Remove where and when a photo was taken",
+ "what": "A tool that strips hidden notes, such as GPS spot, time and camera, before a photo is shared. It can't hide what is visible in the picture, and some file types keep data in places a tool misses.",
+ "tell": "Clean files on the device, never upload them. Remove GPS, time, device and embedded thumbnails, show before and after, keep colour profile and rotation so the picture looks right, write a new copy, and list which file types you fully support.",
+ "words": "exif remover strip gps location from pictures scrub photo tool",
+ "image": "pictures/metadata-cleaner-product.svg",
+ "links": [
+  "photo-metadata",
+  "face-blur",
+  "reverse-image-exposure"
+ ],
+ "pick": "Pick this for a small, offline, useful first tool.",
+ "url": "https://github.com/szTheory/exifcleaner",
+ "ready": [
+  {
+   "name": "ExifCleaner",
+   "by": "szTheory",
+   "url": "https://exifcleaner.com",
+   "code": "https://github.com/szTheory/exifcleaner",
+   "licence": "MIT",
+   "note": "Offline app. PDFs keep old data."
+  }
+ ],
+ "try": {
+  "off": "pictures/metadata-cleaner-product-off.svg",
+  "on": "pictures/metadata-cleaner-product-on.svg",
+  "see": "Off, the place and time travel with it. On, they stay behind."
+ },
+ "next": [
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "tauri",
+    "electron",
+    "expo",
+    "swiftui"
+   ]
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "donation-button",
+    "licence-key"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

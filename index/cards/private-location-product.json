@@ -1,0 +1,76 @@
+{
+ "id": "private-location-product",
+ "topic": "privacy-product-kinds",
+ "name": "Private location sharing",
+ "when": "either",
+ "say": "Show friends where I am, and nobody else",
+ "what": "Positions are locked on one phone and opened only on the friends' phones, so your server can't draw a map of everyone. It can still see who connects and when, and tracking drains batteries.",
+ "tell": "Encrypt each position on the device to the chosen people, keep only the latest on the server, and default to sharing that expires. Show when sharing is on, let anyone stop at once, and offer rough location instead of exact.",
+ "words": "live location friends map end to end encrypted find my sharing",
+ "image": "pictures/private-location-product.svg",
+ "links": [
+  "live-location-tracking",
+  "stalkerware",
+  "location-sharing-check"
+ ],
+ "pick": "Pick this if people choose to share, and can stop any time.",
+ "url": "https://owntracks.org/booklet/",
+ "ready": [
+  {
+   "name": "OwnTracks",
+   "by": "OwnTracks team",
+   "url": "https://owntracks.org",
+   "code": "https://github.com/owntracks/android",
+   "licence": "EPL-1.0",
+   "note": "Own server. Turn on payload encryption."
+  },
+  {
+   "name": "Hauk",
+   "by": "Marius Lindvall",
+   "url": "https://github.com/bilde2910/Hauk",
+   "code": "https://github.com/bilde2910/Hauk",
+   "licence": "Apache-2.0",
+   "note": "Timed links. Turn on its E2E password."
+  }
+ ],
+ "try": {
+  "off": "pictures/private-location-product-off.svg",
+  "on": "pictures/private-location-product-on.svg",
+  "see": "Look at the server. On, it can’t see where anyone is."
+ },
+ "next": [
+  {
+   "ask": "How exact should it be?",
+   "of": [
+    "geolocation",
+    "location-fuzzing",
+    "live-location-tracking"
+   ]
+  },
+  {
+   "ask": "How are positions locked?",
+   "of": [
+    "end-to-end-encrypted-app",
+    "mls",
+    "libsodium"
+   ]
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "subscription",
+    "donation-button"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

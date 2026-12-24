@@ -1,0 +1,49 @@
+{
+ "id": "algorand-app",
+ "topic": "cosmos-polkadot-apps",
+ "name": "Algorand app",
+ "when": "either",
+ "say": "Help me build my app on Algorand",
+ "what": "An app on a chain where a confirmed block is final. Tokens and all-or-nothing groups of actions are built in; contracts are written in Python or TypeScript. Accounts must keep a minimum balance.",
+ "tell": "Build an Algorand app. Use built-in assets and atomic groups before writing a contract, budget each account’s minimum balance, start a project with AlgoKit, test on a local network, then TestNet. Connect wallets with use-wallet. In TypeScript use AlgoKit Utils from the algokit-ts repository (algokit-utils-ts is archived). Fees are paid in ALGO.",
+ "words": "dapp algo asa localnet build project dapps",
+ "image": "pictures/algorand-app.svg",
+ "url": "https://dev.algorand.co/algokit/algokit-intro/",
+ "links": [
+  "use-wallet",
+  "asset-opt-in",
+  "algorand"
+ ],
+ "next": [
+  {
+   "ask": "Which contract language?",
+   "of": [
+    "algorand-python",
+    "algorand-typescript"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "algokit",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "Who pays the fees?",
+   "of": [
+    "native-token",
+    "atomic-group"
+   ]
+  },
+  {
+   "ask": "Which parts will you need?",
+   "of": [
+    "use-wallet",
+    "asset-opt-in"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

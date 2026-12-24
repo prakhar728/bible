@@ -1,0 +1,50 @@
+{
+ "id": "icp-canister",
+ "topic": "cosmos-polkadot-apps",
+ "name": "Canister",
+ "when": "either",
+ "say": "Host my whole app on a blockchain",
+ "what": "On the Internet Computer, a canister is a contract that also keeps data and can serve web pages. Users need no wallet to browse. The catch: you fund its running costs and must protect its data on upgrades.",
+ "tell": "Build the app as canisters with icp-cli. Check the caller on every method that changes data, keep lasting data in stable storage (or Motoko’s persistent actors), test upgrades, and keep the canister funded with cycles.",
+ "words": "icp dfinity onchain web hosting backend wasm",
+ "image": "pictures/icp-canister.svg",
+ "url": "https://docs.internetcomputer.org/concepts/canisters",
+ "links": [
+  "internet-computer",
+  "icp-cycles",
+  "internet-identity"
+ ],
+ "next": [
+  {
+   "ask": "Which contract language?",
+   "of": [
+    "motoko",
+    "icp-rust-cdk"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "pocket-ic",
+    "fuzz-testing-contracts"
+   ]
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which parts will you need?",
+   "of": [
+    "internet-identity",
+    "icp-cycles"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

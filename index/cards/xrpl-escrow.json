@@ -1,0 +1,24 @@
+{
+ "id": "xrpl-escrow",
+ "topic": "cosmos-polkadot-apps",
+ "name": "XRPL escrow",
+ "when": "either",
+ "say": "Hold the money until a date or secret",
+ "what": "The ledger itself locks XRP (or some tokens) until a set time passes or a secret is shown, with no middleman and no contract. It cannot judge anything else, such as whether goods arrived.",
+ "tell": "Use EscrowCreate with a release time, a PREIMAGE-SHA-256 condition, or both. Always set an expiry so money can return, then send EscrowFinish to deliver or EscrowCancel to refund. Token escrow also needs the issuer’s permission.",
+ "words": "lock funds time conditional release later vesting ripple escrowcreate",
+ "image": "pictures/xrpl-escrow.svg",
+ "url": "https://xrpl.org/docs/concepts/payment-types/escrow",
+ "links": [
+  "escrow",
+  "timelock-bitcoin",
+  "xrpl-app"
+ ],
+ "try": {
+  "off": "pictures/xrpl-escrow-off.svg",
+  "on": "pictures/xrpl-escrow-on.svg",
+  "see": "The receiver reaches early. A plain wallet pays at once; escrow holds until time."
+ },
+ "pick": "Pick this when time or a secret is the only release rule.",
+ "colour": "#a793f5"
+}

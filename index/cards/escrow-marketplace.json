@@ -1,0 +1,24 @@
+{
+ "id": "escrow-marketplace",
+ "topic": "marketplace-apps",
+ "name": "Delayed payout",
+ "when": "either",
+ "say": "Don’t pay them until the job is done",
+ "what": "The buyer pays at once, but the seller’s share is held by your payment provider and released later. It isn’t legal escrow, and providers limit how long money can wait.",
+ "tell": "Use your payment provider’s marketplace product, never your own bank account. Release on confirmation, with an automatic date if the buyer stays silent, and freeze it during a dispute. Stripe: manual payouts; the longest hold depends on the country.",
+ "words": "hold funds release later payment held pay after delivery manual payouts money until done",
+ "image": "pictures/escrow-marketplace.svg",
+ "url": "https://docs.stripe.com/connect/manual-payouts",
+ "pick": "Pick this when delivery comes days after payment.",
+ "links": [
+  "escrow",
+  "split-payments",
+  "dispute-resolution"
+ ],
+ "try": {
+  "off": "pictures/escrow-marketplace-off.svg",
+  "on": "pictures/escrow-marketplace-on.svg",
+  "see": "The wall is still unpainted. On, the money waits until it is done."
+ },
+ "colour": "#f5a25d"
+}

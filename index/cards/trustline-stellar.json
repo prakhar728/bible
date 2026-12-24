@@ -1,0 +1,23 @@
+{
+ "id": "trustline-stellar",
+ "topic": "cosmos-polkadot-apps",
+ "name": "Stellar trustline",
+ "when": "now",
+ "say": "Why can’t they receive my token?",
+ "what": "On Stellar, an account must first agree to hold a token before anyone can send it. That agreement is a trustline, and it locks up a bit more XLM. Without it, the payment fails. XLM itself needs none.",
+ "tell": "Before sending a Stellar asset, check the receiver has a trustline to that exact code and issuer. If not, ask them to add it (change trust) or offer a claimable balance, and account for the extra reserve, which you may sponsor.",
+ "words": "change trust opt in payment failed receive op_no_trust holding",
+ "image": "pictures/trustline-stellar.svg",
+ "url": "https://developers.stellar.org/docs/learn/fundamentals/stellar-data-structures/accounts",
+ "links": [
+  "trustline-asset",
+  "asset-opt-in",
+  "stellar-fee-sponsorship"
+ ],
+ "try": {
+  "off": "pictures/trustline-stellar-off.svg",
+  "on": "pictures/trustline-stellar-on.svg",
+  "see": "The coin bounces off a shut account. Once a trustline is open, it drops in."
+ },
+ "colour": "#a793f5"
+}

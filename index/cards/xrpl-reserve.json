@@ -1,0 +1,18 @@
+{
+ "id": "xrpl-reserve",
+ "topic": "cosmos-polkadot-apps",
+ "name": "XRPL reserve",
+ "when": "now",
+ "say": "Why can’t I spend my last bit of XRP?",
+ "what": "Each account must keep a minimum of XRP locked, plus more for many things it owns, such as offers or token lines (the first two lines can be free). It stops spam filling the ledger. A new address does not exist until it receives enough.",
+ "tell": "Show spendable balance as total minus reserve. Read the current base and per-item reserve from a server instead of hard-coding them (they are voted and can change), and check the first payment to a new address is large enough.",
+ "words": "minimum balance locked xrp owner account not found activate",
+ "image": "pictures/xrpl-reserve.svg",
+ "url": "https://xrpl.org/docs/concepts/accounts/reserves",
+ "links": [
+  "storage-rent",
+  "xrpl-app",
+  "trustline-stellar"
+ ],
+ "colour": "#a793f5"
+}

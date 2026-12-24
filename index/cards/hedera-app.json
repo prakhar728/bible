@@ -1,0 +1,51 @@
+{
+ "id": "hedera-app",
+ "topic": "cosmos-polkadot-apps",
+ "name": "Hedera app",
+ "when": "either",
+ "say": "Help me build my app on Hedera",
+ "what": "An app on a public ledger run by a council of large organisations. It offers ready-made token and message-logging services, plus Ethereum-style contracts. You depend on that council to run it.",
+ "tell": "Build a Hedera app. Use its built-in token and consensus services before writing contracts, remember accounts may need to associate a token first, connect wallets with Hedera WalletConnect, keep keys on the server or in wallets, read history from a mirror node, and develop on testnet with test HBAR.",
+ "words": "dapp hbar hashgraph hts hcs build project",
+ "image": "pictures/hedera-app.svg",
+ "url": "https://docs.hedera.com/learn/getting-started",
+ "links": [
+  "hedera-wallet-connect",
+  "hedera-consensus-service",
+  "hedera-mirror-node"
+ ],
+ "next": [
+  {
+   "ask": "Built-in tokens, or your own code?",
+   "of": [
+    "hedera-token-service",
+    "solidity"
+   ]
+  },
+  {
+   "ask": "How will you test contracts?",
+   "of": [
+    "hardhat",
+    "foundry",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "Who pays the fees?",
+   "of": [
+    "native-token",
+    "gasless-transaction"
+   ]
+  },
+  {
+   "ask": "Which parts will you need?",
+   "of": [
+    "hedera-wallet-connect",
+    "hedera-mirror-node",
+    "hedera-consensus-service"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

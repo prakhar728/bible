@@ -1,0 +1,70 @@
+{
+ "id": "whistleblowing-product",
+ "topic": "privacy-product-kinds",
+ "name": "Whistleblowing channel",
+ "when": "either",
+ "say": "Report wrongdoing safely and get a reply",
+ "what": "A place to report serious wrongdoing, send evidence and get a reply without giving a name. Jobs or safety may depend on it. Duties differ: the EU asks firms with 50 or more workers to run one; the US has separate laws by sector and state.",
+ "tell": "Build on a maintained, audited system, not your own. Offer Tor, log no IP addresses, give a receipt code for replies, encrypt files, strip metadata. Under the EU Directive, acknowledge within 7 days and give feedback within 3 months; national laws add more. Have a lawyer check.",
+ "words": "speak up hotline tip line anonymous report compliance leaks journalists",
+ "image": "pictures/whistleblowing-product.svg",
+ "links": [
+  "secure-file-drop",
+  "onion-service",
+  "anonymous-feedback-product"
+ ],
+ "pick": "Pick this when a report could cost someone their job or safety.",
+ "url": "https://commission.europa.eu/topics/human-rights/your-fundamental-rights-eu/protection-whistleblowers_en",
+ "ready": [
+  {
+   "name": "GlobaLeaks",
+   "by": "GlobaLeaks team",
+   "url": "https://www.globaleaks.org",
+   "code": "https://github.com/globaleaks/globaleaks-whistleblowing-software",
+   "licence": "AGPL-3.0",
+   "note": "Set up a reporting site. AGPL."
+  },
+  {
+   "name": "SecureDrop",
+   "by": "Freedom of the Press Foundation",
+   "url": "https://securedrop.org",
+   "code": "https://github.com/freedomofpress/securedrop",
+   "licence": "AGPL-3.0",
+   "note": "For newsrooms taking tips. AGPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How does the reporter stay hidden?",
+   "of": [
+    "onion-service",
+    "tor",
+    "no-logs"
+   ]
+  },
+  {
+   "ask": "What about the files they send?",
+   "of": [
+    "metadata-remover",
+    "file-upload-scanning"
+   ]
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "subscription",
+    "donation-button"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

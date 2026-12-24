@@ -1,0 +1,55 @@
+{
+ "id": "private-payments-product",
+ "topic": "privacy-product-kinds",
+ "name": "Private payments",
+ "when": "either",
+ "say": "Pay without a trail of everything I buy",
+ "what": "A way to pay that reveals less about the buyer. Money is regulated: in the US, moving it for others can need FinCEN registration and state licences; EU rules bar firms from privacy coins from July 2027. Plain Bitcoin is public.",
+ "tell": "Say exactly what is hidden (payer, payee, amount) and from whom. Use an existing reviewed system, get legal advice on licences and money-laundering rules before launch, and keep algorithms easy to swap. If it uses zero-knowledge proofs, don't default to the BN254 curve.",
+ "words": "anonymous money digital cash ecash confidential transactions untraceable checkout",
+ "image": "pictures/private-payments-product.svg",
+ "links": [
+  "private-payment",
+  "private-payments-options",
+  "bn254"
+ ],
+ "pick": "Pick this only with legal help: this is regulated money.",
+ "url": "https://www.taler.net/en/features.html",
+ "seen": "GNU Taler hides the buyer but not the shop’s income.",
+ "next": [
+  {
+   "ask": "What kind of private payment?",
+   "of": [
+    "blind-signature",
+    "private-payments-options",
+    "private-payment",
+    "shielded-pool"
+   ]
+  },
+  {
+   "ask": "Which rules apply?",
+   "of": [
+    "regulatory-licence",
+    "kyc",
+    "aml-monitoring",
+    "mica"
+   ]
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "subscription"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

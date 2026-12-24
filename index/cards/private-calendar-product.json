@@ -1,0 +1,70 @@
+{
+ "id": "private-calendar-product",
+ "topic": "privacy-product-kinds",
+ "name": "Private calendar",
+ "when": "either",
+ "say": "A calendar nobody else can peek into",
+ "what": "Events are locked on the device, so your server can't read where someone will be or with whom. Reminders, invites to outsiders and shared calendars get harder, because the server can't read times or titles.",
+ "tell": "Encrypt title, place, guests and notes on the device, and hide times too where you can. Fire reminders from the device, keep notification text empty, and tell people that an emailed invite to someone outside leaves the encryption.",
+ "words": "encrypted agenda events schedule appointments private planner sync",
+ "image": "pictures/private-calendar-product.svg",
+ "links": [
+  "calendar-sync",
+  "server-blind-features",
+  "push-notification-privacy"
+ ],
+ "pick": "Pick this if where people will be is sensitive.",
+ "url": "https://www.etesync.com/",
+ "ready": [
+  {
+   "name": "EteSync server",
+   "by": "Tom Hacohen",
+   "url": "https://www.etesync.com/",
+   "code": "https://github.com/etesync/server",
+   "licence": "AGPL-3.0",
+   "note": "Encrypted calendar sync backend. AGPL."
+  },
+  {
+   "name": "Proton web apps",
+   "by": "Proton",
+   "url": "https://proton.me/calendar/security",
+   "code": "https://github.com/ProtonMail/WebClients",
+   "licence": "GPL-3.0",
+   "note": "Web client; needs Proton's servers. GPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do devices stay in step?",
+   "of": [
+    "encrypted-sync",
+    "local-first",
+    "end-to-end-encrypted-app"
+   ]
+  },
+  {
+   "ask": "What if they forget the password?",
+   "of": [
+    "recovery-kit",
+    "key-recovery"
+   ]
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "subscription",
+    "freemium"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "eutxo",
+ "topic": "cosmos-polkadot-apps",
+ "name": "eUTXO",
+ "aka": [
+  "Extended UTXO"
+ ],
+ "when": "either",
+ "say": "Why can’t two people spend it at once?",
+ "what": "Cardano keeps money as separate unspent outputs, each of which can carry data and rules. One output can be spent only once, so two people aiming at the same one collide: one goes through, the other must build again.",
+ "tell": "Design for eUTXO: do not keep all shared state in one output that every user must spend. Split it across many outputs or batch requests, and handle the case where an input was already spent by rebuilding the transaction.",
+ "words": "extended contention concurrency coins state double spend locked outputs",
+ "image": "pictures/eutxo.svg",
+ "url": "https://developers.cardano.org/docs/developers/curriculum/fundamentals/core-concepts/eutxo/",
+ "links": [
+  "utxo",
+  "datum-redeemer",
+  "account-model"
+ ],
+ "try": {
+  "off": "pictures/eutxo-off.svg",
+  "on": "pictures/eutxo-on.svg",
+  "see": "Two people reach for money. One shared coin: one is refused. Split coins: both get one."
+ },
+ "colour": "#a793f5"
+}

@@ -1,0 +1,62 @@
+{
+ "id": "private-form-product",
+ "topic": "privacy-product-kinds",
+ "name": "Private forms",
+ "when": "either",
+ "say": "A form only I can read the answers to",
+ "what": "Answers are locked in the visitor's browser with the form owner's public key, so your server can't read them. You lose server-side spam filtering on content, email copies and search, and a lost key loses answers.",
+ "tell": "Encrypt each answer in the browser to the owner's public key using a reviewed library, keep algorithms easy to swap (post-quantum or hybrid if answers must stay secret for years), load no third-party scripts, rate-limit spam without reading it, and make owners back up their key.",
+ "words": "encrypted survey questionnaire intake google forms alternative secure submissions",
+ "image": "pictures/private-form-product.svg",
+ "links": [
+  "server-blind-features",
+  "e2ee-in-browser-trust",
+  "anonymous-feedback-product"
+ ],
+ "pick": "Pick this if the answers are sensitive, like health or HR.",
+ "url": "https://docs.cryptpad.org/en/user_guide/apps/form.html",
+ "ready": [
+  {
+   "name": "CryptPad Forms",
+   "by": "XWiki CryptPad team",
+   "url": "https://cryptpad.org",
+   "code": "https://github.com/cryptpad/cryptpad",
+   "licence": "AGPL-3.0",
+   "note": "Encrypted forms, self-hosted. AGPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How are answers locked?",
+   "of": [
+    "hpke",
+    "libsodium",
+    "web-crypto"
+   ]
+  },
+  {
+   "ask": "How will owners keep their key?",
+   "of": [
+    "recovery-kit",
+    "key-recovery"
+   ]
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "freemium",
+    "subscription"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

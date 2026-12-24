@@ -1,0 +1,21 @@
+{
+ "id": "hedera-consensus-service",
+ "topic": "cosmos-polkadot-apps",
+ "name": "Hedera Consensus Service",
+ "aka": [
+  "HCS"
+ ],
+ "when": "either",
+ "say": "Stamp events in an order no one can fake",
+ "what": "Send short messages to a topic and the network gives each a time and a number in line. Good for tamper-evident logs. Messages are public unless you encrypt them, and the network does not check they are true.",
+ "tell": "Log events to an HCS topic. Set a submit key so only you can write, send a fingerprint (hash) rather than personal data, keep the sequence number with your record, and read back from a mirror node. Messages are chunked at 1,024 bytes.",
+ "words": "hcs audit trail timestamp ordering sequence proof notary",
+ "image": "pictures/hedera-consensus-service.svg",
+ "url": "https://docs.hedera.com/native/consensus/submit-message",
+ "links": [
+  "tamper-evident-log",
+  "hash-function",
+  "hedera-mirror-node"
+ ],
+ "colour": "#a793f5"
+}

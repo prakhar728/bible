@@ -1,0 +1,18 @@
+{
+ "id": "datum-redeemer",
+ "topic": "cosmos-polkadot-apps",
+ "name": "Datum and redeemer",
+ "when": "now",
+ "say": "How does my Cardano contract remember?",
+ "what": "A Cardano contract keeps no memory of its own. The facts are pinned to the locked money (the datum), and whoever wants it sends a request (the redeemer). The script reads both and answers yes or no.",
+ "tell": "Store each contract record as a datum on a locked output, and pass the requested action as the redeemer. To update, spend the old output and create a new one; check in the validator that the new datum is a legal change and that value did not leak.",
+ "words": "scriptcontext redeemer state storage memory script inputs",
+ "image": "pictures/datum-redeemer.svg",
+ "url": "https://developers.cardano.org/docs/developers/curriculum/smart-contracts/datum-redeemer-context/",
+ "links": [
+  "eutxo",
+  "aiken",
+  "contract-storage"
+ ],
+ "colour": "#a793f5"
+}

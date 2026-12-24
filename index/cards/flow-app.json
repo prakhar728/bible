@@ -1,0 +1,48 @@
+{
+ "id": "flow-app",
+ "topic": "cosmos-polkadot-apps",
+ "name": "Flow app",
+ "when": "either",
+ "say": "Help me build my app on Flow",
+ "what": "An app on a chain aimed at everyday consumers. Contracts are written in Cadence, or Solidity on its Ethereum-style side, and your app can pay users’ fees. Pick one side early: their tools differ.",
+ "tell": "Build a Flow app. Choose Cadence for resource-style assets or Solidity to reuse Ethereum code, connect wallets with Flow’s React SDK or client library, try it on the local emulator and testnet, and decide who pays fees. Accounts need enough FLOW to cover what they store.",
+ "words": "dapp consumer build project dapps collectibles",
+ "image": "pictures/flow-app.svg",
+ "url": "https://developers.flow.com/build/tools/react-sdk",
+ "links": [
+  "flow-chain",
+  "flow-client-library",
+  "cadence"
+ ],
+ "next": [
+  {
+   "ask": "Which contract language?",
+   "of": [
+    "cadence",
+    "solidity"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "flow-cli-test",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "Who pays the fees?",
+   "of": [
+    "flow-sponsored-transaction",
+    "native-token"
+   ]
+  },
+  {
+   "ask": "Which parts will you need?",
+   "of": [
+    "flow-client-library"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

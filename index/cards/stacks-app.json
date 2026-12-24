@@ -1,0 +1,50 @@
+{
+ "id": "stacks-app",
+ "topic": "cosmos-polkadot-apps",
+ "name": "Stacks app",
+ "when": "either",
+ "say": "Help me build my app on Stacks",
+ "what": "An app on a chain tied to Bitcoin, with contracts written in Clarity that can read Bitcoin data. The catch: it is its own network with its own token for fees, not Bitcoin itself.",
+ "tell": "Build a Stacks app: write contracts in Clarity, test them with Clarinet, connect wallets and the site with Stacks.js, and attach post-conditions to every transaction. Fees are paid in STX: users hold some, or your app sponsors the transaction.",
+ "words": "dapp stx sbtc build project dapps",
+ "image": "pictures/stacks-app.svg",
+ "url": "https://docs.stacks.co/get-started/developer-quickstart",
+ "links": [
+  "stacks-js",
+  "clarity",
+  "post-condition"
+ ],
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "clarinet",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "Who pays the fees?",
+   "of": [
+    "native-token",
+    "gasless-transaction"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which parts will you need?",
+   "of": [
+    "stacks-js",
+    "post-condition"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

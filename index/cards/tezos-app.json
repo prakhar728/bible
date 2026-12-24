@@ -1,0 +1,42 @@
+{
+ "id": "tezos-app",
+ "topic": "cosmos-polkadot-apps",
+ "name": "Tezos app",
+ "when": "either",
+ "say": "Help me build my app on Tezos",
+ "what": "An app on a chain that upgrades itself by vote. Contracts are written in LIGO or SmartPy, and a JavaScript library links your site to wallets. The protocol changes now and then, so keep tools current.",
+ "tell": "Build a Tezos app. Write the contract in LIGO or SmartPy, test it locally, then on the Shadownet test network with faucet tez, and connect the site and wallets with Taquito. Users pay fees in tez (XTZ), plus a storage charge when a contract stores more data. Update libraries around protocol upgrades.",
+ "words": "dapp xtz tez michelson shadownet build project",
+ "image": "pictures/tezos-app.svg",
+ "url": "https://docs.tezos.com/developing",
+ "links": [
+  "tezos",
+  "taquito",
+  "testnet"
+ ],
+ "next": [
+  {
+   "ask": "Which contract language?",
+   "of": [
+    "ligo",
+    "smartpy"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "ligo-test",
+    "smartpy-test",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "Which parts will you need?",
+   "of": [
+    "taquito"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

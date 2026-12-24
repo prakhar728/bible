@@ -1,0 +1,49 @@
+{
+ "id": "stellar-app",
+ "topic": "cosmos-polkadot-apps",
+ "name": "Stellar app",
+ "when": "either",
+ "say": "Help me build my app on Stellar",
+ "what": "An app on a network built for payments. Sending money and issuing tokens are built in, with no contract needed; contracts in Rust add custom rules. The catch: accounts must keep some XLM set aside.",
+ "tell": "Build a Stellar app. Use built-in payments and assets when they are enough and write a contract only for custom rules. Connect wallets with Stellar Wallets Kit, read and submit through Stellar RPC, develop on testnet with free test coins, and plan who pays each user’s reserves and fees.",
+ "words": "dapp xlm lumens payments dapps build project",
+ "image": "pictures/stellar-app.svg",
+ "url": "https://developers.stellar.org/docs/build/apps/overview",
+ "links": [
+  "stellar-rpc",
+  "stellar-wallets-kit",
+  "stellar-anchor"
+ ],
+ "next": [
+  {
+   "ask": "Plain tokens, or your own code?",
+   "of": [
+    "trustline-asset",
+    "soroban"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "stellar-cli",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "Who pays the fees?",
+   "of": [
+    "native-token",
+    "stellar-fee-sponsorship"
+   ]
+  },
+  {
+   "ask": "What trips people up?",
+   "of": [
+    "trustline-stellar",
+    "payment-memo"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

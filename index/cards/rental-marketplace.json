@@ -1,0 +1,51 @@
+{
+ "id": "rental-marketplace",
+ "topic": "marketplace-apps",
+ "name": "Rental marketplace",
+ "when": "either",
+ "say": "Let people rent their stuff to each other",
+ "what": "A site where owners lend out things they have, such as cameras, rooms or bikes, for set dates, and you take a cut. Both sides must trust a stranger, so plan for damage and late returns.",
+ "tell": "Give every item its own availability calendar, price per day or hour, and pickup rules. Take payment at booking, pay the owner after the handover, and record the item’s condition with photos before and after.",
+ "words": "peer to peer renting p2p hire lend borrow share economy camera gear",
+ "image": "pictures/rental-marketplace.svg",
+ "url": "https://en.wikipedia.org/wiki/Peer-to-peer_renting",
+ "pick": "Pick this if things are lent out and come back.",
+ "links": [
+  "rental-damage",
+  "sharetribe",
+  "marketplace-two-sided"
+ ],
+ "next": [
+  {
+   "ask": "How does a booking happen?",
+   "of": [
+    "booking-request",
+    "instant-or-request"
+   ]
+  },
+  {
+   "ask": "How is the owner paid?",
+   "of": [
+    "escrow-marketplace",
+    "split-payments"
+   ]
+  },
+  {
+   "ask": "How does the site earn?",
+   "of": [
+    "commission-fee",
+    "subscription",
+    "listing-fee"
+   ]
+  },
+  {
+   "ask": "If it comes back broken?",
+   "of": [
+    "deposit",
+    "marketplace-insurance",
+    "authorization-hold"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

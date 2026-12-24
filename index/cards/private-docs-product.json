@@ -1,0 +1,63 @@
+{
+ "id": "private-docs-product",
+ "topic": "privacy-product-kinds",
+ "name": "Private documents",
+ "when": "either",
+ "say": "Write together without the server reading",
+ "what": "Shared documents where text is locked on each device and your server only passes scrambled edits along. Live typing still works, but server-side search, previews and undoing a lost password don't.",
+ "tell": "Keep the document as a CRDT, encrypt every update on the device, and let the server relay and store ciphertext. Give each document a key shared with members, change it when someone is removed, search on the device, and say that removed people keep what they already saw.",
+ "words": "encrypted notes team editing google docs alternative shared writing",
+ "image": "pictures/private-docs-product.svg",
+ "links": [
+  "server-blind-features",
+  "e2ee-in-browser-trust",
+  "crdt"
+ ],
+ "pick": "Pick this if several people must edit the same sensitive text.",
+ "url": "https://docs.cryptpad.org/en/",
+ "ready": [
+  {
+   "name": "CryptPad",
+   "by": "XWiki CryptPad team",
+   "url": "https://cryptpad.org",
+   "code": "https://github.com/cryptpad/cryptpad",
+   "licence": "AGPL-3.0",
+   "note": "Encrypted office suite to host. AGPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do edits merge?",
+   "of": [
+    "yjs",
+    "automerge",
+    "crdt"
+   ]
+  },
+  {
+   "ask": "Who holds the keys?",
+   "of": [
+    "group-key",
+    "key-hierarchy",
+    "sharing-encrypted-file"
+   ]
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "freemium",
+    "subscription"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

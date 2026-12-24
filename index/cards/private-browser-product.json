@@ -1,0 +1,65 @@
+{
+ "id": "private-browser-product",
+ "topic": "privacy-product-kinds",
+ "name": "Make a private browser",
+ "when": "either",
+ "say": "Make a web browser that doesn’t spy",
+ "what": "A browser that blocks trackers and makes its users look alike. Almost everyone starts from Chromium or Firefox. The real cost is shipping their security fixes within days, for ever.",
+ "tell": "Fork or wrap an existing engine, never write your own. Plan who merges each upstream security release and how updates reach people. Turn off your own telemetry unless asked for. On Apple devices check which web engine is allowed where. Don't reuse another browser's name or logo.",
+ "words": "forked chromium firefox web browser privacy by default anti fingerprinting",
+ "image": "pictures/private-browser-product.svg",
+ "links": [
+  "private-browser",
+  "browser-fingerprinting",
+  "auto-update"
+ ],
+ "pick": "Pick this only with a team that can ship security fixes fast.",
+ "url": "https://support.torproject.org/tor-browser/features/fingerprinting-protections/",
+ "seen": "Tor Browser tries to make all its users look alike.",
+ "ready": [
+  {
+   "name": "Brave",
+   "by": "Brave Software",
+   "url": "https://brave.com",
+   "code": "https://github.com/brave/brave-browser",
+   "licence": "MPL-2.0",
+   "note": "Chromium-based. Also has ads and crypto."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which protections go in?",
+   "of": [
+    "tracker-blocking",
+    "browser-fingerprinting",
+    "encrypted-dns",
+    "tor"
+   ]
+  },
+  {
+   "ask": "How will people stay up to date?",
+   "of": [
+    "auto-update",
+    "code-signing",
+    "reproducible-build"
+   ]
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "donation-button",
+    "subscription"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

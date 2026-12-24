@@ -1,0 +1,67 @@
+{
+ "id": "private-ai-assistant-product",
+ "topic": "privacy-product-kinds",
+ "name": "Private AI assistant",
+ "when": "either",
+ "say": "A chat helper that doesn’t leak my secrets",
+ "what": "An AI chat or helper where prompts stay on the person's device, or reach as few parties as possible. Small local models are weaker, and a model in the cloud must read the words to answer them.",
+ "tell": "Run a model on the device when it is good enough; otherwise say exactly who can read a prompt and for how long. Store chat history encrypted with the person's key, send no prompts to analytics or logs, and label any cloud fallback before using it.",
+ "words": "local chat bot offline llm confidential assistant no training on my chats",
+ "image": "pictures/private-ai-assistant-product.svg",
+ "links": [
+  "private-chat-memory",
+  "prompt-logging"
+ ],
+ "pick": "Pick this if what people type is too sensitive for a normal bot.",
+ "url": "https://docs.jan.ai/desktop",
+ "ready": [
+  {
+   "name": "Jan",
+   "by": "Menlo Research",
+   "url": "https://www.jan.ai",
+   "code": "https://github.com/janhq/jan",
+   "licence": "Apache-2.0",
+   "note": "Use 0.8.8+. Local models; cloud optional."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where does the model run?",
+   "of": [
+    "on-device-model",
+    "local-models",
+    "on-device-first",
+    "self-hosted-model",
+    "private-inference-provider",
+    "tee-inference",
+    "zero-data-retention"
+   ]
+  },
+  {
+   "ask": "What else will it need?",
+   "of": [
+    "private-chat-memory",
+    "private-rag",
+    "local-redaction"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "subscription",
+    "freemium"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

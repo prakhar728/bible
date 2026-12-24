@@ -1,0 +1,65 @@
+{
+ "id": "breach-alert-product",
+ "topic": "privacy-product-kinds",
+ "name": "Breach alert",
+ "when": "either",
+ "say": "Warn me when my email turns up in a leak",
+ "what": "A service that watches known data leaks and tells people when their address appears, so they can change passwords. It only knows leaks that became public, and a list of watched addresses is itself sensitive.",
+ "tell": "Verify the person owns an address before showing results. Use a licensed breach source such as Have I Been Pwned (email lookup needs a paid key and visible credit). Store as little as possible, never store leaked passwords, and say what to do next in plain words.",
+ "words": "leak monitoring have i been pwned notify compromised account dark web alert",
+ "image": "pictures/breach-alert-product.svg",
+ "links": [
+  "breach-check",
+  "data-breach",
+  "password-manager-use"
+ ],
+ "pick": "Pick this if you add clear next steps to someone else’s data.",
+ "url": "https://haveibeenpwned.com/API/v3",
+ "ready": [
+  {
+   "name": "Mozilla Monitor",
+   "by": "Mozilla",
+   "url": "https://github.com/mozilla/blurts-server",
+   "code": "https://github.com/mozilla/blurts-server",
+   "licence": "MPL-2.0",
+   "note": "Mozilla's live service; data from HIBP."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you avoid hoarding addresses?",
+   "of": [
+    "data-minimisation",
+    "k-anonymity",
+    "hmac",
+    "data-retention"
+   ]
+  },
+  {
+   "ask": "What should they do next?",
+   "of": [
+    "password-manager-use",
+    "passkey",
+    "two-factor",
+    "credit-freeze"
+   ]
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "freemium",
+    "subscription"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

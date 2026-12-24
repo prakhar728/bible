@@ -1,0 +1,70 @@
+{
+ "id": "private-search-product",
+ "topic": "privacy-product-kinds",
+ "name": "Private search",
+ "when": "either",
+ "say": "Search without anyone keeping a file on me",
+ "what": "A search site that keeps no profile of who asked what. Building your own web index is huge, so most start by passing queries to other engines, which still see the words and can limit or block you.",
+ "tell": "Start by forwarding queries to existing engines without the person's IP address, cookies or account, and check each provider's terms or paid API. Don't log queries tied to people, avoid query words in server logs, and say plainly which companies receive the search words.",
+ "words": "search engine no tracking metasearch queries history private google alternative",
+ "image": "pictures/private-search-product.svg",
+ "links": [
+  "private-search-engine",
+  "no-logs",
+  "oblivious-http"
+ ],
+ "pick": "Pick this if you can live on other engines’ results at first.",
+ "url": "https://docs.searxng.org/own-instance.html",
+ "ready": [
+  {
+   "name": "SearXNG",
+   "by": "SearXNG team",
+   "url": "https://docs.searxng.org/",
+   "code": "https://github.com/searxng/searxng",
+   "licence": "AGPL-3.0",
+   "note": "Metasearch you host yourself. AGPL."
+  }
+ ],
+ "try": {
+  "off": "pictures/private-search-product-off.svg",
+  "on": "pictures/private-search-product-on.svg",
+  "see": "The same searches. On, nothing piles up in a file about you."
+ },
+ "next": [
+  {
+   "ask": "How do you avoid knowing who asked?",
+   "of": [
+    "no-logs",
+    "oblivious-http",
+    "ip-truncation",
+    "onion-service"
+   ]
+  },
+  {
+   "ask": "How do you stop bots without tracking?",
+   "of": [
+    "privacy-pass",
+    "blind-signature",
+    "captcha"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "subscription",
+    "donation-button"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

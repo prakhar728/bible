@@ -1,0 +1,43 @@
+{
+ "id": "tron-app",
+ "topic": "cosmos-polkadot-apps",
+ "name": "TRON app",
+ "when": "either",
+ "say": "Help me build my app on TRON",
+ "what": "An app on the chain many people use to send stablecoins. It runs Solidity contracts that look like Ethereum’s, with different fees, addresses and tools. A few elected operators run the network.",
+ "tell": "Build a TRON app with Solidity and TronWeb. Do not assume Ethereum behaviour: check the TVM differences, set a fee limit on contract calls, connect wallets with TronWallet Adapter, test on the Nile or Shasta test networks with faucet TRX, and show the network clearly before anyone sends.",
+ "words": "trx trc20 usdt dapp nile shasta tronbox",
+ "image": "pictures/tron-app.svg",
+ "url": "https://developers.tron.network/docs/smart-contracts-introduction",
+ "links": [
+  "tronweb",
+  "tronwallet-adapter",
+  "solidity"
+ ],
+ "next": [
+  {
+   "ask": "Who pays for each transaction?",
+   "of": [
+    "tron-energy",
+    "native-token"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "wrong-network",
+    "address-poisoning"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which parts will you need?",
+   "of": [
+    "tronweb",
+    "tronwallet-adapter"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

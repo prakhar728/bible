@@ -1,0 +1,64 @@
+{
+ "id": "vpn-service-product",
+ "topic": "privacy-product-kinds",
+ "name": "VPN service",
+ "when": "either",
+ "say": "Hide my browsing from the Wi-Fi owner",
+ "what": "You run servers that carry people's traffic through an encrypted tunnel. Their provider sees less, but now you could see where they go, so the whole product is trust. It does not make anyone anonymous.",
+ "tell": "Use WireGuard, don't invent a protocol. Keep no activity logs, ask for as little account data as possible, stop DNS and IP leaks, add a switch that blocks traffic if the tunnel drops, keep key exchange easy to upgrade, publish outside audits, and check local law and store rules.",
+ "words": "virtual private network hide ip tunnel public wifi servers provider",
+ "image": "pictures/vpn-service-product.svg",
+ "links": [
+  "vpn",
+  "wireguard",
+  "dns-leak"
+ ],
+ "pick": "Pick this only if you can run servers and earn real trust.",
+ "url": "https://developer.apple.com/app-store/review/guidelines/",
+ "seen": "Apple lets only organisation accounts publish VPN apps.",
+ "ready": [
+  {
+   "name": "Mullvad VPN app",
+   "by": "Mullvad",
+   "url": "https://mullvad.net",
+   "code": "https://github.com/mullvad/mullvadvpn-app",
+   "licence": "GPL-3.0",
+   "note": "Client apps only, not the servers. GPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What do you know about them?",
+   "of": [
+    "no-logs",
+    "account-number-login",
+    "anonymous-signup"
+   ]
+  },
+  {
+   "ask": "What must you get right?",
+   "of": [
+    "wireguard",
+    "dns-leak",
+    "kill-switch-vpn",
+    "webrtc-leak"
+   ]
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "subscription"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

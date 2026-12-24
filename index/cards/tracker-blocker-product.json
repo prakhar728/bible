@@ -1,0 +1,70 @@
+{
+ "id": "tracker-blocker-product",
+ "topic": "privacy-product-kinds",
+ "name": "Tracker blocker",
+ "when": "either",
+ "say": "Stop sites from following people around",
+ "what": "A browser extension, app or network filter that stops requests to known trackers. The hard part is the block list: it needs constant care, blocking can break pages, and browsers limit what extensions may do.",
+ "tell": "Block requests from a maintained public list (check its licence: EasyList is GPL or CC BY-SA), show what was blocked, and give a one-tap pause for broken pages. In Chrome use declarativeNetRequest rules, which have limits. Don't collect browsing history yourself.",
+ "words": "ads content blocker filter lists anti tracking addon shield",
+ "image": "pictures/tracker-blocker-product.svg",
+ "links": [
+  "tracker-blocking",
+  "declarative-net-request",
+  "browser-extension"
+ ],
+ "pick": "Pick this to protect people on sites you don’t control.",
+ "url": "https://developer.chrome.com/docs/extensions/reference/api/declarativeNetRequest",
+ "ready": [
+  {
+   "name": "uBlock Origin",
+   "by": "Raymond Hill",
+   "url": "https://github.com/gorhill/uBlock",
+   "code": "https://github.com/gorhill/uBlock",
+   "licence": "GPL-3.0",
+   "note": "Full version: Firefox, not Chrome. GPL."
+  }
+ ],
+ "try": {
+  "off": "pictures/tracker-blocker-product-off.svg",
+  "on": "pictures/tracker-blocker-product-on.svg",
+  "see": "The same page. On, the trackers’ lines stop at the shield."
+ },
+ "next": [
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "browser-extension",
+    "safari-extension",
+    "ad-blocking-dns",
+    "private-browser-product"
+   ]
+  },
+  {
+   "ask": "What must it cope with?",
+   "of": [
+    "browser-fingerprinting",
+    "third-party-scripts",
+    "cookieless"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "donation-button",
+    "freemium"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

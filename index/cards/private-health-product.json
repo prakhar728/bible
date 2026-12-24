@@ -1,0 +1,64 @@
+{
+ "id": "private-health-product",
+ "topic": "privacy-product-kinds",
+ "name": "Private health tracker",
+ "when": "either",
+ "say": "Track my body without anyone else knowing",
+ "what": "A tracker for cycles, symptoms or moods that keeps records on the phone, or locked before any backup. No account means no easy recovery, and health claims may bring medical and privacy laws.",
+ "tell": "Store records on the device and make accounts optional. Encrypt any backup with the person's own key, ship no advertising or tracking code, offer export and full delete, and lock the app. Don't give medical advice; have a professional check claims and legal duties.",
+ "words": "period tracker symptom diary mood log offline health data app",
+ "image": "pictures/private-health-product.svg",
+ "links": [
+  "cycle-tracking",
+  "health-app",
+  "local-first"
+ ],
+ "pick": "Pick this if the records could hurt someone if seen.",
+ "url": "https://dripapp.org/",
+ "seen": "drip keeps cycle records on the phone.",
+ "ready": [
+  {
+   "name": "drip",
+   "by": "Bloody Health",
+   "url": "https://dripapp.org/",
+   "code": "https://gitlab.com/bloodyhealth/drip",
+   "licence": "GPL-3.0",
+   "note": "Cycle tracker; data stays on phone. GPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where do the records live?",
+   "of": [
+    "local-first",
+    "encrypted-database-client",
+    "encrypted-backup"
+   ]
+  },
+  {
+   "ask": "How do you stop others peeking?",
+   "of": [
+    "biometric-unlock",
+    "private-mode"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "donation-button",
+    "in-app-purchase"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "flow-sponsored-transaction",
+ "topic": "cosmos-polkadot-apps",
+ "name": "Flow sponsored tx",
+ "aka": [
+  "Sponsored transaction"
+ ],
+ "when": "either",
+ "say": "I’ll pay the fee so users don’t have to",
+ "what": "A Flow transaction names who pays, apart from who acts. Your service can sign as payer while the user only approves the action. The money is yours, so bots will try to use it.",
+ "tell": "Set your service account as payer and sign last, on a server, after checking the script and arguments against a list you allow. Rate limit per user and cap daily spend. Never let the client choose what you pay for.",
+ "words": "gasless free payer sponsor onboarding no tokens pays",
+ "image": "pictures/flow-sponsored-transaction.svg",
+ "url": "https://developers.flow.com/build/cadence/basics/transactions",
+ "links": [
+  "gasless-transaction",
+  "stellar-fee-sponsorship",
+  "paymaster"
+ ],
+ "try": {
+  "off": "pictures/flow-sponsored-transaction-off.svg",
+  "on": "pictures/flow-sponsored-transaction-on.svg",
+  "see": "The user’s pocket is empty. With you as payer, their action still goes through."
+ },
+ "pick": "Pick this when new users hold no FLOW.",
+ "colour": "#a793f5"
+}

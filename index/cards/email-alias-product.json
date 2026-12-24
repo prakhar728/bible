@@ -1,0 +1,77 @@
+{
+ "id": "email-alias-product",
+ "topic": "privacy-product-kinds",
+ "name": "Email alias service",
+ "when": "either",
+ "say": "Give every website a different address",
+ "what": "You hand out stand-in addresses that forward to the person's real inbox, and they switch off any that gets spam. Your server sees mail as it passes, and keeping mail out of spam folders is constant work.",
+ "tell": "Run inbound mail for your alias domain, forward to the verified address, and let people disable an alias in one tap. Offer PGP encryption of forwarded mail. Set up SPF, DKIM and DMARC, rewrite senders so forwarding still passes checks, don't keep message bodies, and plan for abuse.",
+ "words": "masked email forwarding hide my address disposable spam",
+ "image": "pictures/email-alias-product.svg",
+ "links": [
+  "email-alias",
+  "dmarc",
+  "email-deliverability"
+ ],
+ "pick": "Pick this if you can look after a mail server day after day.",
+ "url": "https://simplelogin.io/docs/",
+ "ready": [
+  {
+   "name": "SimpleLogin",
+   "by": "SimpleLogin team",
+   "url": "https://simplelogin.io",
+   "code": "https://github.com/simple-login/app",
+   "licence": "AGPL-3.0",
+   "note": "Whole service, self-hostable. AGPL."
+  },
+  {
+   "name": "addy.io",
+   "by": "Will Browning",
+   "url": "https://addy.io",
+   "code": "https://github.com/anonaddy/anonaddy",
+   "licence": "AGPL-3.0",
+   "note": "Aliases with PGP forwarding. AGPL."
+  }
+ ],
+ "try": {
+  "off": "pictures/email-alias-product-off.svg",
+  "on": "pictures/email-alias-product-on.svg",
+  "see": "One shop leaks your address. With aliases, you cut off just that one."
+ },
+ "next": [
+  {
+   "ask": "What must your server not keep?",
+   "of": [
+    "data-minimisation",
+    "log-scrubbing",
+    "no-logs"
+   ]
+  },
+  {
+   "ask": "How can people join with little data?",
+   "of": [
+    "anonymous-signup",
+    "account-number-login",
+    "passkey"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "freemium",
+    "subscription"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "consent-tool-product",
+ "topic": "privacy-product-kinds",
+ "name": "Consent tool",
+ "when": "either",
+ "say": "Ask visitors before any tracking starts",
+ "what": "A banner and settings panel that other sites install to ask which tracking people accept, and hold it back until they say yes. Showing a banner isn't enough, and the legal rules differ from place to place.",
+ "tell": "Load no optional script or cookie before a yes, where the law needs one. Make refusing as easy as accepting, record who agreed to which wording and when, let people change their mind, and honour Global Privacy Control where required. Let a lawyer check the defaults.",
+ "words": "cookie popup cmp consent management popup opt in choices privacy popup",
+ "image": "pictures/consent-tool-product.svg",
+ "links": [
+  "cookie-consent",
+  "consent-banner-kit",
+  "consent-record"
+ ],
+ "pick": "Pick this if site owners must ask first and want it done right.",
+ "ready": [
+  {
+   "name": "CookieConsent",
+   "by": "Orest Bida",
+   "url": "https://cookieconsent.orestbida.com",
+   "code": "https://github.com/orestbida/cookieconsent",
+   "licence": "MIT",
+   "note": "Small plain-JavaScript banner."
+  },
+  {
+   "name": "Klaro",
+   "by": "KIProtect",
+   "url": "https://klaro.org",
+   "code": "https://github.com/kiprotect/klaro",
+   "licence": "BSD-3-Clause",
+   "note": "Blocks scripts until yes. Updated rarely."
+  }
+ ],
+ "try": {
+  "off": "pictures/consent-tool-product-off.svg",
+  "on": "pictures/consent-tool-product-on.svg",
+  "see": "Off, trackers run before anyone answers. On, they wait at the gate."
+ },
+ "next": [
+  {
+   "ask": "What must it remember?",
+   "of": [
+    "consent-record",
+    "consent-mode",
+    "data-retention"
+   ]
+  },
+  {
+   "ask": "Which rules does it follow?",
+   "of": [
+    "consent-gdpr",
+    "eprivacy",
+    "ccpa",
+    "global-privacy-control"
+   ]
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "freemium",
+    "subscription"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

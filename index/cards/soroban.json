@@ -1,0 +1,48 @@
+{
+ "id": "soroban",
+ "topic": "cosmos-polkadot-apps",
+ "name": "Soroban",
+ "aka": [
+  "Stellar smart contracts"
+ ],
+ "when": "either",
+ "say": "Run my own code on Stellar",
+ "what": "Stellar’s smart contract platform. You write small programs in Rust that compile to WebAssembly. Stored data has a time limit: unless someone pays to extend it, it is archived or deleted.",
+ "tell": "Write a Soroban contract only for rules plain Stellar operations cannot express. Require authorisation on every function that moves value, choose temporary or persistent storage deliberately, extend what must live, and test before deploying.",
+ "words": "wasm xlm onchain code contracts lumens",
+ "image": "pictures/soroban.svg",
+ "url": "https://developers.stellar.org/docs/build/smart-contracts/overview",
+ "links": [
+  "soroban-sdk",
+  "stellar-cli",
+  "storage-rent"
+ ],
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "stellar-cli",
+    "fuzz-testing-contracts",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

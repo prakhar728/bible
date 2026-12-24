@@ -1,0 +1,22 @@
+{
+ "id": "asset-opt-in",
+ "topic": "cosmos-polkadot-apps",
+ "name": "Asset opt-in",
+ "when": "now",
+ "say": "Why does sending my Algorand token fail?",
+ "what": "On Algorand you cannot push a token at someone. Their account must first opt in to that asset, which raises its minimum balance a little. It keeps junk out of wallets, and surprises first-time senders.",
+ "tell": "Before transferring an Algorand asset, check the receiver has opted in to that asset ID. If not, prompt them to sign the opt-in (a zero transfer to themselves), show the extra minimum balance, and offer opt-out once their holding is zero.",
+ "words": "optin asa standard receive token error minimum balance",
+ "image": "pictures/asset-opt-in.svg",
+ "url": "https://dev.algorand.co/concepts/assets/asset-operations/",
+ "links": [
+  "trustline-stellar",
+  "algorand-app"
+ ],
+ "try": {
+  "off": "pictures/asset-opt-in-off.svg",
+  "on": "pictures/asset-opt-in-on.svg",
+  "see": "The token is turned away. After the account says yes, it lands in a new slot."
+ },
+ "colour": "#a793f5"
+}

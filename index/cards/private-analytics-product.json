@@ -1,0 +1,75 @@
+{
+ "id": "private-analytics-product",
+ "topic": "privacy-product-kinds",
+ "name": "Private analytics",
+ "when": "either",
+ "say": "Visitor counts for sites without spying",
+ "what": "A service that tells site owners how many people came and what they read, without following anyone around. You give up detailed journeys, and counting without cookies is an estimate.",
+ "tell": "Count page views and sources without cookies or lasting IDs. To count unique visits, hash IP and browser name with a salt you delete daily; never store the raw IP. Publish exactly what you collect, and check what consent law says where your customers are.",
+ "words": "web stats google analytics alternative cookieless visitor counter dashboard",
+ "image": "pictures/private-analytics-product.svg",
+ "links": [
+  "privacy-friendly-analytics",
+  "cookieless",
+  "web-analytics"
+ ],
+ "pick": "Pick this if site owners want numbers, not people.",
+ "url": "https://plausible.io/data-policy",
+ "ready": [
+  {
+   "name": "Plausible",
+   "by": "Plausible team",
+   "url": "https://plausible.io",
+   "code": "https://github.com/plausible/analytics",
+   "licence": "AGPL-3.0",
+   "note": "Use 3.2.2+. Self-host or paid. AGPL."
+  },
+  {
+   "name": "Umami",
+   "by": "Umami Software",
+   "url": "https://umami.is",
+   "code": "https://github.com/umami-software/umami",
+   "licence": "MIT",
+   "note": "Use 3.5.1+. Leave session replay off."
+  }
+ ],
+ "try": {
+  "off": "pictures/private-analytics-product-off.svg",
+  "on": "pictures/private-analytics-product-on.svg",
+  "see": "Off, each visitor is followed. On, only the totals grow."
+ },
+ "next": [
+  {
+   "ask": "How do you count without following?",
+   "of": [
+    "cookieless",
+    "ip-truncation",
+    "differential-privacy"
+   ]
+  },
+  {
+   "ask": "Where will events be kept?",
+   "of": [
+    "analytics-database",
+    "data-retention"
+   ]
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "subscription",
+    "freemium"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

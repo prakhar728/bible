@@ -1,0 +1,49 @@
+{
+ "id": "cardano-app",
+ "topic": "cosmos-polkadot-apps",
+ "name": "Cardano app",
+ "when": "either",
+ "say": "Help me build my app on Cardano",
+ "what": "An app that uses Cardano: a website or server builds transactions, the user’s wallet signs them, and small scripts decide whether locked money may move. The catch: it works very unlike Ethereum, so old habits mislead.",
+ "tell": "Build a Cardano app. Learn the eUTXO model before writing code. Keep on-chain validators small, build and check transactions in ordinary code, let the user’s own wallet sign through CIP-30, and develop on the Preprod test network with faucet coins. Fees are paid in ADA; your server can cover them by co-signing.",
+ "words": "ada dapp preprod dapps lovelace build project",
+ "image": "pictures/cardano-app.svg",
+ "url": "https://developers.cardano.org/docs/developers/curriculum/dapps/overview/",
+ "links": [
+  "eutxo",
+  "cardano-wallet-connect",
+  "blockfrost"
+ ],
+ "next": [
+  {
+   "ask": "Which contract language?",
+   "of": [
+    "aiken",
+    "plutus"
+   ]
+  },
+  {
+   "ask": "Which TypeScript toolkit?",
+   "of": [
+    "mesh-js",
+    "evolution-sdk"
+   ]
+  },
+  {
+   "ask": "Who pays the fees?",
+   "of": [
+    "native-token",
+    "gasless-transaction"
+   ]
+  },
+  {
+   "ask": "What trips people up?",
+   "of": [
+    "eutxo",
+    "datum-redeemer"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

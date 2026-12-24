@@ -1,0 +1,27 @@
+{
+ "id": "atomic-group",
+ "topic": "cosmos-polkadot-apps",
+ "name": "Atomic group",
+ "aka": [
+  "Atomic transfer"
+ ],
+ "when": "either",
+ "say": "Swap both or neither, no middleman",
+ "what": "Several transactions tied together so they all happen or none do. Good for trading one token for another, or paying many people at once. Each person signs their own part. Algorand allows up to 16.",
+ "tell": "Group the transactions, have each sender sign only their own after checking the whole group, and submit them together. One member can pay a larger fee to cover the others. Keep within 16 transactions.",
+ "words": "atomic transfer swap group all or nothing trade fee pooling",
+ "image": "pictures/atomic-group.svg",
+ "url": "https://dev.algorand.co/concepts/transactions/atomic-txn-groups/",
+ "links": [
+  "atomic-swap",
+  "atomic-operation",
+  "transaction-batching"
+ ],
+ "try": {
+  "off": "pictures/atomic-group-off.svg",
+  "on": "pictures/atomic-group-on.svg",
+  "see": "Two trade. Sent one by one, one side can lose out. Grouped, both move or neither."
+ },
+ "pick": "Use it for trades and fee pooling; no contract to write.",
+ "colour": "#a793f5"
+}

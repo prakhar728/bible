@@ -1,0 +1,72 @@
+{
+ "id": "secure-file-send-product",
+ "topic": "privacy-product-kinds",
+ "name": "Secure file sending",
+ "when": "either",
+ "say": "Send a big private file with a link",
+ "what": "The file is locked on the sender's device, passed along, then deleted after a time or one download. Anyone holding the full link and password can open it, and free file hosting attracts abuse.",
+ "tell": "Encrypt in the browser with a fresh key kept after the # in the link, upload in chunks, expire by time and download count, allow a password sent another way, load no third-party scripts on the page, and plan size limits and abuse reports from day one.",
+ "words": "file transfer encrypted upload wetransfer alternative expiring",
+ "image": "pictures/secure-file-send-product.svg",
+ "links": [
+  "encrypted-sharing",
+  "share-link-expiry",
+  "secure-file-drop"
+ ],
+ "pick": "A good first product: small, clear and easy to explain.",
+ "url": "https://onionshare.org/",
+ "ready": [
+  {
+   "name": "Send",
+   "by": "Tim Visée",
+   "url": "https://github.com/timvisee/send",
+   "code": "https://github.com/timvisee/send",
+   "licence": "MPL-2.0",
+   "note": "Community fork of Firefox Send."
+  },
+  {
+   "name": "OnionShare",
+   "by": "Micah Lee and others",
+   "url": "https://onionshare.org",
+   "code": "https://github.com/onionshare/onionshare",
+   "licence": "GPL-3.0",
+   "note": "Over Tor. Use 2.7.3+. GPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How is a big file locked?",
+   "of": [
+    "encrypted-file-chunking",
+    "libsodium",
+    "web-crypto",
+    "age-encryption"
+   ]
+  },
+  {
+   "ask": "What can still give things away?",
+   "of": [
+    "padding-size-leak",
+    "e2ee-in-browser-trust"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "donation-button",
+    "freemium"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

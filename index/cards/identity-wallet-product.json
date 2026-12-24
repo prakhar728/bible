@@ -1,0 +1,54 @@
+{
+ "id": "identity-wallet-product",
+ "topic": "privacy-product-kinds",
+ "name": "Identity wallet app",
+ "when": "either",
+ "say": "Prove I’m over 18 without showing my ID",
+ "what": "A phone app that holds signed documents and shows a checker only what is needed. It is useless without issuers and places that accept it, and governments set rules on who may offer one.",
+ "tell": "Use open standards (OpenID4VP and OpenID4VCI) and existing libraries, show what will be shared before sharing, keep credentials on the device and don't report where they are used. Keep signing algorithms easy to swap and check current guidance. Check local certification rules.",
+ "words": "digital id credentials proof mdl verifiable holder app",
+ "image": "pictures/identity-wallet-product.svg",
+ "links": [
+  "wallet-login",
+  "openid4vp",
+  "credential-revocation"
+ ],
+ "pick": "Pick this if you already have someone issuing and checking.",
+ "url": "https://github.com/eu-digital-identity-wallet/eudi-app-android-wallet-ui",
+ "seen": "The EU publishes a reference wallet, not ready for production.",
+ "next": [
+  {
+   "ask": "Where do the documents come from?",
+   "of": [
+    "credential-issuer",
+    "digilocker",
+    "mobile-driving-licence"
+   ]
+  },
+  {
+   "ask": "How do they show only a little?",
+   "of": [
+    "selective-disclosure",
+    "age-verification-private",
+    "anonymous-credential"
+   ]
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "subscription",
+    "licence-key"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

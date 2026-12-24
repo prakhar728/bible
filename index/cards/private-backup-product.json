@@ -1,0 +1,70 @@
+{
+ "id": "private-backup-product",
+ "topic": "privacy-product-kinds",
+ "name": "Private backup",
+ "when": "either",
+ "say": "Save a copy that only I can open",
+ "what": "Files are locked on the person's computer before they are copied elsewhere, so the storage company learns little. Lose the key and the backup is useless, and an untested restore may fail when it matters.",
+ "tell": "Encrypt and check integrity on the device, send only changed pieces, keep old versions on storage the app cannot delete from (so ransomware can't wipe them), make people save the recovery key, and test a full restore regularly. Build on an established backup engine.",
+ "words": "encrypted cloud copies files restore offsite copy recover lost files",
+ "image": "pictures/private-backup-product.svg",
+ "links": [
+  "backup",
+  "3-2-1-backup-rule",
+  "immutable-backup"
+ ],
+ "pick": "Pick this if you can prove restores work, every time.",
+ "url": "https://restic.readthedocs.io/en/stable/100_references.html",
+ "ready": [
+  {
+   "name": "restic",
+   "by": "restic team",
+   "url": "https://restic.net",
+   "code": "https://github.com/restic/restic",
+   "licence": "BSD-2-Clause",
+   "note": "Command-line, encrypted, many backends."
+  },
+  {
+   "name": "Kopia",
+   "by": "Kopia team",
+   "url": "https://kopia.io",
+   "code": "https://github.com/kopia/kopia",
+   "licence": "Apache-2.0",
+   "note": "Desktop app. Use 0.23+."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where are copies kept?",
+   "of": [
+    "object-storage",
+    "home-server",
+    "immutable-backup"
+   ]
+  },
+  {
+   "ask": "What if they lose the key?",
+   "of": [
+    "recovery-kit",
+    "social-recovery-keys"
+   ]
+  },
+  {
+   "ask": "How will it earn money?",
+   "of": [
+    "privacy-business-model",
+    "subscription",
+    "licence-key"
+   ]
+  },
+  {
+   "ask": "How will you prove it and launch?",
+   "of": [
+    "privacy-promise-proof",
+    "privacy-launch-checklist",
+    "privacy-product-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

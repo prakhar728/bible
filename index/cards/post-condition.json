@@ -1,0 +1,22 @@
+{
+ "id": "post-condition",
+ "topic": "cosmos-polkadot-apps",
+ "name": "Post-condition",
+ "when": "now",
+ "say": "Never let it take more than I agreed",
+ "what": "A limit attached to a Stacks transaction: what may leave, and how much. The chain enforces it: if the contract tries to move more, everything is cancelled. It guards money and tokens, not what else the contract does.",
+ "tell": "Attach post-conditions naming each token and amount the user expects to move, keep the default deny mode, and show the limits in plain words before signing. Use allow mode only with a written reason.",
+ "words": "safety limit drain protect abort deny mode cap",
+ "image": "pictures/post-condition.svg",
+ "url": "https://docs.stacks.co/post-conditions/overview",
+ "links": [
+  "token-approval",
+  "clarity"
+ ],
+ "try": {
+  "off": "pictures/post-condition-off.svg",
+  "on": "pictures/post-condition-on.svg",
+  "see": "The contract grabs for five coins. Unlimited, all go. With a limit of one, nothing moves."
+ },
+ "colour": "#a793f5"
+}

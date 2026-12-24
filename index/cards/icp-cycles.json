@@ -1,0 +1,26 @@
+{
+ "id": "icp-cycles",
+ "topic": "cosmos-polkadot-apps",
+ "name": "Cycles",
+ "aka": [
+  "Reverse gas model"
+ ],
+ "when": "now",
+ "say": "My on-chain app stops if funds run out",
+ "what": "The fuel an Internet Computer canister burns to run and store data. The developer usually tops it up, so users pay nothing. Run out and it freezes; leave it too long and it is deleted, data and all.",
+ "tell": "Monitor every canister’s cycle balance, alert well before it is low, automate top-ups, and raise the freezing threshold above its default of 30 days for anything real. Rate limit costly calls so strangers cannot drain it.",
+ "words": "icp fuel top up reverse gas frozen deleted running costs",
+ "image": "pictures/icp-cycles.svg",
+ "url": "https://docs.internetcomputer.org/concepts/cycles",
+ "links": [
+  "gas-fee",
+  "denial-of-wallet",
+  "storage-rent"
+ ],
+ "try": {
+  "off": "pictures/icp-cycles-off.svg",
+  "on": "pictures/icp-cycles-on.svg",
+  "see": "The fuel drops. Left alone the app freezes; with top-ups it keeps running."
+ },
+ "colour": "#a793f5"
+}

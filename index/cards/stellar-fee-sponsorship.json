@@ -1,0 +1,27 @@
+{
+ "id": "stellar-fee-sponsorship",
+ "topic": "cosmos-polkadot-apps",
+ "name": "Stellar fee sponsorship",
+ "aka": [
+  "Fee-bump transaction"
+ ],
+ "when": "either",
+ "say": "My new users have no XLM for fees",
+ "what": "Your account pays instead of theirs. A fee-bump wraps a signed transaction and covers its fee; sponsored reserves cover the XLM that must sit locked. You are spending your own money, so limit who gets it.",
+ "tell": "Cover new users’ costs: sponsored reserves for account creation and trustlines, fee-bump transactions for fees. Set per-user and daily caps, check what you are signing, and use a relayer instead for smart wallets (contract accounts).",
+ "words": "fee bump sponsored reserves gasless free pay for user xlm",
+ "image": "pictures/stellar-fee-sponsorship.svg",
+ "url": "https://developers.stellar.org/docs/build/guides/transactions/fee-sponsorship",
+ "links": [
+  "gasless-transaction",
+  "stellar-app",
+  "trustline-stellar"
+ ],
+ "try": {
+  "off": "pictures/stellar-fee-sponsorship-off.svg",
+  "on": "pictures/stellar-fee-sponsorship-on.svg",
+  "see": "A user with an empty pocket is stuck. A sponsor’s coin lets the payment leave."
+ },
+ "pick": "Pick this when users should not have to buy XLM first.",
+ "colour": "#a793f5"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "double-booking",
+ "topic": "marketplace-apps",
+ "name": "Double booking",
+ "when": "now",
+ "say": "Two people got the same slot",
+ "what": "The same room, seat or hour is sold twice. It happens when two people book at once, or a booking made elsewhere isn’t known. Checking first and saving second is not enough.",
+ "tell": "Make the database or one locked transaction refuse a second booking, not only the screen. Test with two requests at the same moment. Sync outside calendars, and write down what you offer the person who loses out.",
+ "words": "booked twice clash same time same seat sold twice overlap two guests",
+ "image": "pictures/double-booking.svg",
+ "links": [
+  "overbooking",
+  "race",
+  "availability-calendar"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "exclusion-constraint",
+    "unique-constraint",
+    "inventory-reservation",
+    "calendar-sync"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}
