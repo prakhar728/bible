@@ -1,0 +1,24 @@
+{
+ "id": "few-step-model",
+ "topic": "image-ai-tools",
+ "name": "Turbo model",
+ "when": "either",
+ "say": "Make pictures in a second, not a minute",
+ "what": "A model that has been distilled, meaning trained to copy a slower one in only a few steps. Drafts come almost at once, but there can be less variety, and some settings stop working.",
+ "tell": "Use the distilled (Turbo, Lightning, LCM, schnell) checkpoint for live previews and drafts, with its recommended step count and scheduler; don't raise steps expecting better results. Negative prompts and guidance may do little, so check the model page.",
+ "words": "distilled lcm lightning schnell fast real time few steps",
+ "image": "pictures/few-step-model.svg",
+ "try": {
+  "off": "pictures/few-step-model-off.svg",
+  "on": "pictures/few-step-model-on.svg",
+  "see": "Same time on the clock. On, many more drafts are finished."
+ },
+ "pick": "Pick this for drafts and live previews.",
+ "links": [
+  "distillation",
+  "inference-steps",
+  "z-image"
+ ],
+ "url": "https://huggingface.co/docs/diffusers/main/en/using-diffusers/inference_with_lcm",
+ "colour": "#ee8db6"
+}

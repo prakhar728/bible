@@ -1,0 +1,28 @@
+{
+ "id": "excel-export",
+ "topic": "file-tools",
+ "name": "Excel export",
+ "when": "later",
+ "say": "Give me a real Excel file, not just CSV",
+ "what": "Makes an .xlsx file with several sheets, column widths, number and date formats and formulas. It takes more work than CSV, and very large sheets can eat memory.",
+ "tell": "Write numbers and dates as real numbers and dates, not text. Freeze the header row and set widths. Put user text in string cells, never formulas. A sheet stops at 1,048,576 rows: split or offer CSV beyond that, and build big files in a background job.",
+ "words": "xlsx spreadsheet download report workbook sheets formatting formulas",
+ "image": "pictures/excel-export.svg",
+ "url": "https://learn.microsoft.com/en-us/office/open-xml/spreadsheet/structure-of-a-spreadsheetml-document",
+ "links": [
+  "csv-export",
+  "excel-import",
+  "job-queue"
+ ],
+ "colour": "#f5a25d",
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "xlsxwriter",
+    "write-excel-file",
+    "sheetjs"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "stacking-context",
+ "topic": "css-deep",
+ "name": "Stacking context",
+ "when": "later",
+ "say": "z-index 9999 and it’s still underneath",
+ "what": "A sealed group of layers. Numbers inside it only compare with each other; the whole group then sits at its parent’s level. Opacity, transform, filter and others create one without saying so.",
+ "tell": "When a bigger z-index does nothing, find the ancestor that starts a stacking context (z-index on a positioned item, opacity below 1, transform, filter, position fixed or sticky). Move the popup out, use the top layer (popover or dialog), or use isolation: isolate on purpose.",
+ "words": "higher number not working trapped layer isolation parent opacity transform behind",
+ "image": "pictures/stacking-context.svg",
+ "try": {
+  "off": "pictures/stacking-context-off.svg",
+  "on": "pictures/stacking-context-on.svg",
+  "see": "The pink menu asks to be on top. On, its group traps it under the white card."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Positioned_layout/Stacking_context",
+ "links": [
+  "z-index",
+  "popover-api",
+  "dialog-element"
+ ],
+ "colour": "#ee8db6"
+}

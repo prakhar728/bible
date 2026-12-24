@@ -1,0 +1,64 @@
+{
+ "id": "invokeai",
+ "topic": "image-ai-tools",
+ "name": "InvokeAI",
+ "when": "either",
+ "say": "A paint-like app for making AI pictures",
+ "what": "A free app you run yourself, with a layered canvas for repainting parts of a picture, plus a node editor. The company's hosted service has shut down; long-time maintainers carry the open-source app on.",
+ "tell": "Use InvokeAI (the open-source app, not the closed hosted service) when people will paint masks and layers by hand. Install with the Invoke Launcher, keep it at 6.7.0 or newer (older ones had critical security holes) and don't open it to the internet. Before downloading a model, read its licence in the model list; several are non-commercial.",
+ "words": "invoke canvas studio layers paint mask local art app inpaint",
+ "image": "pictures/invokeai.svg",
+ "ready": [
+  {
+   "name": "InvokeAI",
+   "by": "InvokeAI community",
+   "url": "https://invoke.ai/",
+   "code": "https://github.com/invoke-ai/InvokeAI",
+   "licence": "Apache-2.0",
+   "note": "Canvas and nodes. Runs locally."
+  }
+ ],
+ "pick": "Pick this to paint and fix parts by hand on a canvas.",
+ "links": [
+  "comfyui",
+  "swarmui",
+  "inpainting"
+ ],
+ "url": "https://invoke.ai/",
+ "next": [
+  {
+   "ask": "Which model in it?",
+   "of": [
+    "z-image",
+    "flux-model",
+    "stable-diffusion",
+    "qwen-image"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "local-models",
+    "gpu-rental"
+   ]
+  },
+  {
+   "ask": "How will you steer it?",
+   "of": [
+    "controlnet",
+    "image-to-image",
+    "regional-prompting"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you fix one part?",
+   "of": [
+    "inpainting",
+    "instruction-image-editing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

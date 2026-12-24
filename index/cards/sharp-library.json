@@ -1,0 +1,29 @@
+{
+ "id": "sharp-library",
+ "topic": "file-tools",
+ "name": "sharp",
+ "when": "either",
+ "say": "Resize images fast in my Node server",
+ "what": "A Node.js library for resizing, rotating and converting pictures, built on the fast libvips engine. It drops hidden metadata unless you ask to keep it. It does not do heavy editing or drawing, and it ships native code your host must support.",
+ "tell": "Install sharp 0.35.5 or newer (older builds bundled vulnerable image codecs). Call autoOrient, resize with withoutEnlargement, then output WebP or AVIF. Keep the default limitInputPixels, and process large batches in a queue, not inside the web request.",
+ "words": "node resize thumbnail libvips convert webp avif photo library",
+ "image": "pictures/sharp-library.svg",
+ "url": "https://sharp.pixelplumbing.com/",
+ "links": [
+  "image-formats",
+  "exif-orientation",
+  "image-processing-server"
+ ],
+ "colour": "#f5a25d",
+ "pick": "Pick this in Node.js. The safe default there.",
+ "ready": [
+  {
+   "name": "sharp",
+   "by": "Lovell Fuller",
+   "url": "https://sharp.pixelplumbing.com/",
+   "code": "https://github.com/lovell/sharp",
+   "licence": "Apache-2.0",
+   "note": "Node.js. Uses libvips underneath."
+  }
+ ]
+}

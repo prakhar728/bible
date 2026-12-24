@@ -1,0 +1,32 @@
+{
+ "id": "regional-prompting",
+ "topic": "image-ai-tools",
+ "name": "Regional prompting",
+ "when": "later",
+ "say": "Cat on the left, dog on the right",
+ "what": "Gives different words to different areas of the picture, so two subjects don't blend into each other. The borders are soft, and not every model or tool supports it.",
+ "tell": "Draw or set a box per subject, give each its own short description, and keep a main prompt for the whole scene and light. Check for bleed between areas. ComfyUI has area nodes; InvokeAI has Regional Guidance layers.",
+ "words": "area composition boxes layout left right zones separate subjects",
+ "image": "pictures/regional-prompting.svg",
+ "try": {
+  "off": "pictures/regional-prompting-off.svg",
+  "on": "pictures/regional-prompting-on.svg",
+  "see": "Same request. On, each half gets its own words: no cat-dog mix."
+ },
+ "links": [
+  "controlnet",
+  "inpainting"
+ ],
+ "url": "https://comfyanonymous.github.io/ComfyUI_examples/area_composition/",
+ "next": [
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "comfyui",
+    "invokeai",
+    "swarmui"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

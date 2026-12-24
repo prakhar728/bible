@@ -1,0 +1,48 @@
+{
+ "id": "file-type-check",
+ "topic": "file-tools",
+ "name": "File type check",
+ "when": "now",
+ "say": "Is that “.jpg” really a picture?",
+ "what": "Looks at the first bytes inside a file, which most formats use as a signature, instead of trusting its name. A match is only a hint: a harmful file can start with the right bytes, and plain text types have no signature.",
+ "tell": "On the server, read the start of each upload and compare it with a short allow list of types, then reject mismatches. Node: file-type. Text formats such as CSV and SVG need their own parser. Still cap the size, rename the file, and re-encode images before showing them.",
+ "words": "magic bytes number file signature sniffing renamed verify content disguised validate",
+ "image": "pictures/file-type-check.svg",
+ "url": "https://en.wikipedia.org/wiki/List_of_file_signatures",
+ "links": [
+  "safe-file-handling",
+  "mime-type",
+  "file-upload-scanning"
+ ],
+ "colour": "#f5a25d",
+ "try": {
+  "off": "pictures/file-type-check-off.svg",
+  "on": "pictures/file-type-check-on.svg",
+  "see": "Off, the name is believed. On, the inside is read and the fake is turned away."
+ },
+ "aka": [
+  "Magic bytes",
+  "File signature check"
+ ],
+ "ready": [
+  {
+   "name": "file-type",
+   "by": "Sindre Sorhus",
+   "url": "https://github.com/sindresorhus/file-type",
+   "code": "https://github.com/sindresorhus/file-type",
+   "licence": "MIT",
+   "note": "Node. Binary formats only."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could still get through?",
+   "of": [
+    "svg-upload",
+    "image-bomb",
+    "file-upload-attack"
+   ],
+   "maybe": true
+  }
+ ]
+}

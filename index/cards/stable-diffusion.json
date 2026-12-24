@@ -1,0 +1,46 @@
+{
+ "id": "stable-diffusion",
+ "topic": "image-ai-tools",
+ "name": "Stable Diffusion",
+ "when": "either",
+ "say": "The well-known picture AI I can run myself",
+ "what": "A family of downloadable picture models from Stability AI and partners, with a huge stock of community add-ons. Older versions struggle with hands and lettering. Each version has its own licence.",
+ "tell": "Pick the version first (SD 1.5, SDXL or SD 3.5): add-ons made for one don't fit another. Read that version's licence: SD 1.5 and SDXL use OpenRAIL licences with banned uses; SD 3.5 uses Stability's community licence, free commercially only under US$1M yearly revenue when read.",
+ "words": "sd sdxl sd3 stability ai local open weights text to image",
+ "image": "pictures/stable-diffusion.svg",
+ "pick": "Pick this for the biggest stock of add-ons and guides.",
+ "links": [
+  "diffusion-model",
+  "model-licence",
+  "controlnet"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Stable_Diffusion",
+ "next": [
+  {
+   "ask": "What will you run it in?",
+   "of": [
+    "comfyui",
+    "swarmui",
+    "invokeai",
+    "diffusers"
+   ]
+  },
+  {
+   "ask": "What limits selling what it makes?",
+   "of": [
+    "model-licence",
+    "ai-output-copyright"
+   ]
+  },
+  {
+   "ask": "How will you steer it?",
+   "of": [
+    "ip-adapter",
+    "controlnet",
+    "image-to-image"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

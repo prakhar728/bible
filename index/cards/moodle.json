@@ -1,0 +1,47 @@
+{
+ "id": "moodle",
+ "topic": "learning-apps",
+ "name": "Moodle",
+ "when": "either",
+ "say": "A free course site our school can host",
+ "what": "A long-running open-source learning system in PHP, with courses, quizzes, assignments and marks. Very configurable, which also means plenty of settings to learn and a server to keep updated.",
+ "tell": "Try the public sandbox with a real lesson before committing. Install from the official releases, keep it and its plugins updated, and add as few plugins as you can. Check the licence (GPL) if you change and share the code.",
+ "words": "lms vle school course platform open source self hosted moodel",
+ "image": "pictures/moodle.svg",
+ "links": [
+  "lms",
+  "gradebook",
+  "scorm"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Moodle",
+ "ready": [
+  {
+   "name": "Moodle",
+   "by": "Moodle",
+   "url": "https://sandbox.moodledemo.net",
+   "code": "https://github.com/moodle/moodle",
+   "licence": "GPL-3.0",
+   "note": "PHP. Try the public sandbox. GPL."
+  }
+ ],
+ "pick": "Pick this for a school or college that hosts its own courses.",
+ "next": [
+  {
+   "ask": "What content will you bring in?",
+   "of": [
+    "h5p",
+    "scorm",
+    "lti"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Will you teach live in it?",
+   "of": [
+    "bigbluebutton"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

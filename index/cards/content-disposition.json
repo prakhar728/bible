@@ -1,0 +1,23 @@
+{
+ "id": "content-disposition",
+ "topic": "file-tools",
+ "name": "Content-Disposition",
+ "when": "either",
+ "say": "Download it, don’t open it in the page",
+ "what": "A header your server sends with a file to say whether the browser should show it or save it, and under what name. It helps stop uploaded pages running, but it does not make a harmful file safe.",
+ "tell": "Serve user files with Content-Disposition: attachment unless they are a type you deliberately preview, plus X-Content-Type-Options: nosniff. Put non-English names in filename*=UTF-8''… with a plain filename fallback. Build the header with a library, never by joining strings.",
+ "words": "header attachment inline force download save as file name response http",
+ "image": "pictures/content-disposition.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Disposition",
+ "links": [
+  "mime-type",
+  "svg-upload",
+  "presigned-url"
+ ],
+ "colour": "#f5a25d",
+ "try": {
+  "off": "pictures/content-disposition-off.svg",
+  "on": "pictures/content-disposition-on.svg",
+  "see": "Off, their file opens as a page on your site. On, it is simply saved."
+ }
+}

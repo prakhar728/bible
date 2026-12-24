@@ -1,0 +1,57 @@
+{
+ "id": "image-generation-workflow",
+ "topic": "image-ai-tools",
+ "name": "Picture workflow",
+ "when": "now",
+ "say": "Make good pictures the same way every time",
+ "what": "The saved chain of steps that makes a picture: which model, what words, what settings, then any fixes and enlarging. Save it and you can repeat or change one step. Add-on steps written by strangers can break or be unsafe.",
+ "tell": "Treat picture making as a saved workflow, not one-off prompting. Record the model file, words, seed, size, steps and every add-on, keep it in version control beside the output, and change one thing at a time. Check the licence of every model and add-on in it.",
+ "words": "pipeline recipe steps nodes graph repeatable settings process image ai",
+ "image": "pictures/image-generation-workflow.svg",
+ "links": [
+  "video-model",
+  "workflow-metadata",
+  "image-generation"
+ ],
+ "url": "https://docs.comfy.org/basic-concepts/workflow",
+ "next": [
+  {
+   "ask": "Whose computer does the work?",
+   "of": [
+    "hosted-image-api",
+    "local-models",
+    "gpu-rental",
+    "modal-gpu"
+   ]
+  },
+  {
+   "ask": "Which app will run it?",
+   "of": [
+    "comfyui",
+    "swarmui",
+    "invokeai",
+    "diffusers"
+   ]
+  },
+  {
+   "ask": "Which open model?",
+   "of": [
+    "z-image",
+    "flux-model",
+    "stable-diffusion",
+    "qwen-image"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "ai-image-artefacts",
+    "native-resolution",
+    "text-in-image",
+    "real-person-image"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

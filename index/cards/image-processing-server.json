@@ -1,0 +1,59 @@
+{
+ "id": "image-processing-server",
+ "topic": "file-tools",
+ "name": "Server image processing",
+ "when": "now",
+ "say": "Shrink the huge photos people upload",
+ "what": "Your server takes each uploaded picture, turns it upright, strips hidden notes and saves smaller copies in the sizes your pages use. It costs memory and time, and pictures are untrusted input to the library that opens them.",
+ "tell": "After upload, check the real type and pixel count, rotate by EXIF, re-encode to WebP or AVIF in a few fixed widths and drop metadata. Do it in a background job, keep the original private, and keep the image library updated: security fixes are frequent.",
+ "words": "resize compress photos backend variants sizes convert webp avif optimise uploads pipeline",
+ "image": "pictures/image-processing-server.svg",
+ "url": "https://sharp.pixelplumbing.com/",
+ "links": [
+  "image-resizing",
+  "exif-orientation",
+  "job-queue"
+ ],
+ "colour": "#f5a25d",
+ "try": {
+  "off": "pictures/image-processing-server-off.svg",
+  "on": "pictures/image-processing-server-on.svg",
+  "see": "Off, the phone downloads the giant original. On, a copy made to fit."
+ },
+ "ready": [
+  {
+   "name": "libvips",
+   "by": "libvips team",
+   "url": "https://www.libvips.org/",
+   "code": "https://github.com/libvips/libvips",
+   "licence": "LGPL-2.1",
+   "note": "Fast, low memory. Bindings in many languages."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which library?",
+   "of": [
+    "sharp-library",
+    "pillow",
+    "imagemagick"
+   ]
+  },
+  {
+   "ask": "Or resize when it is asked for?",
+   "of": [
+    "image-cdn",
+    "image-transform"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "image-bomb",
+    "svg-upload"
+   ],
+   "maybe": true
+  }
+ ]
+}

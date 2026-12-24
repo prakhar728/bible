@@ -1,0 +1,23 @@
+{
+ "id": "css-position-sticky",
+ "topic": "css-deep",
+ "name": "position: sticky",
+ "when": "now",
+ "say": "Keep the heading at the top as I scroll",
+ "what": "The element scrolls normally until it reaches an edge you set, then stays there while its parent is still in view. A parent with overflow set can silently stop it working.",
+ "tell": "Set position: sticky and top: 0 (or another inset; without one it does nothing). If it fails, look for an ancestor with overflow hidden, auto or scroll, and check the parent is taller than the sticky item.",
+ "words": "stick pin table header section headings floating while scrolling fixed",
+ "image": "pictures/css-position-sticky.svg",
+ "try": {
+  "off": "pictures/css-position-sticky-off.svg",
+  "on": "pictures/css-position-sticky-on.svg",
+  "see": "Scroll the list. On, A stays put until B arrives and pushes it away."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position",
+ "links": [
+  "sticky-header",
+  "stacking-context",
+  "scroll-margin"
+ ],
+ "colour": "#ee8db6"
+}

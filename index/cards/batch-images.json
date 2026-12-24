@@ -1,0 +1,41 @@
+{
+ "id": "batch-images",
+ "topic": "image-ai-tools",
+ "name": "Many pictures at once",
+ "when": "later",
+ "say": "I need hundreds of these, not one",
+ "what": "Sending a whole list of picture jobs to run in the background. Each one can fail or be refused on its own, and a mistake in the shared prompt is repeated hundreds of times.",
+ "tell": "Test the prompt on a small sample first. Give every job an id, save the model, words and seed with each result, retry only failed ones, cap the total spend, and have a person check a sample before using them. Providers with a batch mode may charge less for slow jobs.",
+ "words": "bulk hundreds catalogue mass list overnight run all",
+ "image": "pictures/batch-images.svg",
+ "links": [
+  "batch-inference",
+  "generation-queue",
+  "comparison-grid"
+ ],
+ "url": "https://developers.openai.com/api/docs/guides/batch",
+ "next": [
+  {
+   "ask": "How will jobs wait and retry?",
+   "of": [
+    "job-queue",
+    "batch-inference"
+   ]
+  },
+  {
+   "ask": "What stops a huge bill?",
+   "of": [
+    "ai-spend-limit",
+    "image-gpu-cost"
+   ]
+  },
+  {
+   "ask": "How will you name them all?",
+   "of": [
+    "workflow-metadata"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

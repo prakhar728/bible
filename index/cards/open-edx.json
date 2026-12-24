@@ -1,0 +1,46 @@
+{
+ "id": "open-edx",
+ "topic": "learning-apps",
+ "name": "Open edX",
+ "when": "either",
+ "say": "Run a big online course for anyone",
+ "what": "Open-source platform for online courses, with one site for authors and one for learners. Built for large numbers, so running it yourself takes real operations work; hosting firms can do it for you.",
+ "tell": "Price a hosted provider against running it yourself before you choose. Build one full course section, with a graded problem and a certificate, as a trial. Stay on a supported release, and check the AGPL licence if you change the code.",
+ "words": "mooc edx course platform massive online open course mit harvard openedx studio",
+ "image": "pictures/open-edx.svg",
+ "links": [
+  "lms",
+  "lti",
+  "certificate-completion"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Open_edX",
+ "ready": [
+  {
+   "name": "Open edX",
+   "by": "Open edX community",
+   "url": "https://docs.openedx.org/",
+   "code": "https://github.com/openedx/openedx-platform",
+   "licence": "AGPL-3.0",
+   "note": "For large online courses. AGPL."
+  }
+ ],
+ "pick": "Pick this for large public courses and certificates.",
+ "next": [
+  {
+   "ask": "How will learners get in?",
+   "of": [
+    "course-enrolment",
+    "single-sign-on"
+   ]
+  },
+  {
+   "ask": "How will longer work be marked?",
+   "of": [
+    "auto-grading",
+    "peer-assessment"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

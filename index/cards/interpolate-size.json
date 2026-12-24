@@ -1,0 +1,22 @@
+{
+ "id": "interpolate-size",
+ "topic": "css-deep",
+ "name": "interpolate-size",
+ "when": "later",
+ "say": "Slide the accordion open to its full height",
+ "what": "Lets CSS animate between a number and auto, so a panel can slide to whatever height its content needs. Chromium browsers only for now; others just snap open.",
+ "tell": "Set :root { interpolate-size: allow-keywords; } and transition height from 0 to auto. Treat it as an extra: it must work without the movement. For every browser, animate grid-template-rows from 0fr to 1fr, with overflow: hidden on the inner box.",
+ "words": "animate height auto expand collapse smooth open calc-size content height",
+ "image": "pictures/interpolate-size.svg",
+ "try": {
+  "off": "pictures/interpolate-size-off.svg",
+  "on": "pictures/interpolate-size-on.svg",
+  "see": "A panel opens and closes. On, it slides; off, it jumps."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/interpolate-size",
+ "links": [
+  "acc",
+  "css-transition"
+ ],
+ "colour": "#ee8db6"
+}

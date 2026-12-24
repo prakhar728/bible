@@ -1,0 +1,23 @@
+{
+ "id": "file-naming-safe",
+ "topic": "file-tools",
+ "name": "Safe file names",
+ "when": "now",
+ "say": "Two people both uploaded photo.jpg",
+ "what": "Store each upload under a name your app makes up, such as a random ID, and keep the person’s own name only as text to show. This avoids overwrites, strange characters and names that try to climb folders.",
+ "tell": "Generate a UUID or other random id for storage and add an extension you chose from the checked type. Save the original name in the database, limit its length, and escape it when shown. Never use it to build a path or a shell command.",
+ "words": "filename rename random id overwrite duplicate special characters spaces collision",
+ "image": "pictures/file-naming-safe.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html",
+ "links": [
+  "safe-file-handling",
+  "path-traversal",
+  "uuid"
+ ],
+ "colour": "#f5a25d",
+ "try": {
+  "off": "pictures/file-naming-safe-off.svg",
+  "on": "pictures/file-naming-safe-on.svg",
+  "see": "Off, the second file replaces the first. On, each gets its own name."
+ }
+}

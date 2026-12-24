@@ -1,0 +1,17 @@
+{
+ "id": "image-vae",
+ "topic": "image-ai-tools",
+ "name": "VAE",
+ "when": "later",
+ "say": "Why are the colours washed out or smudgy?",
+ "what": "Many picture models work on a small compressed version of the image. The variational autoencoder packs pictures into it and unpacks them again. A wrong or weak one gives dull colours or lost fine detail.",
+ "tell": "Use the VAE that ships with the model unless its page says to swap it; a VAE from another model family gives noise or odd colours. If decoding runs out of memory on big pictures, turn on tiled decoding (Diffusers: enable_tiling()).",
+ "words": "variational autoencoder latent decode encode washed out colours",
+ "image": "pictures/image-vae.svg",
+ "links": [
+  "diffusion-model",
+  "model-offloading"
+ ],
+ "url": "https://huggingface.co/docs/diffusers/main/en/api/models/autoencoderkl",
+ "colour": "#ee8db6"
+}

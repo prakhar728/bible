@@ -1,0 +1,32 @@
+{
+ "id": "temporal-flicker",
+ "topic": "image-ai-tools",
+ "name": "Temporal flickering",
+ "when": "now",
+ "say": "The shirt keeps changing colour in my clip",
+ "what": "Details shimmer, change or vanish from one video frame to the next, because staying the same over time is hard for the model. Longer and busier shots usually show it more.",
+ "tell": "Keep shots short and the scene simple, start from a fixed first picture, and describe the things that must not change. Watch at full size and frame by frame. Regenerate or cut away from bad parts rather than hoping nobody notices.",
+ "words": "flicker consistency video frames changing jitter wobble unstable",
+ "image": "pictures/temporal-flicker.svg",
+ "try": {
+  "off": "pictures/temporal-flicker-off.svg",
+  "on": "pictures/temporal-flicker-on.svg",
+  "see": "The same walk. On, the shirt stays one colour from frame to frame."
+ },
+ "links": [
+  "video-model",
+  "character-consistency",
+  "video-keyframes-ai"
+ ],
+ "url": "https://arxiv.org/abs/2303.08120",
+ "next": [
+  {
+   "ask": "What helps keep it steady?",
+   "of": [
+    "image-to-video",
+    "video-keyframes-ai"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

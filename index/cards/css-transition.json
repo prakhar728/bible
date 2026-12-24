@@ -1,0 +1,24 @@
+{
+ "id": "css-transition",
+ "topic": "css-deep",
+ "name": "CSS transition",
+ "when": "now",
+ "say": "Ease it instead of snapping on hover",
+ "what": "When a value changes, such as on hover, the browser draws the steps between old and new. It needs a change to react to, so it can’t run a sequence or loop by itself.",
+ "tell": "Add transition on the resting state, naming the properties (not all), with about 150–300ms as a start. Prefer transform and opacity, which are cheap to animate, and turn movement down under prefers-reduced-motion.",
+ "words": "hover smooth change fade ease animate state gradual",
+ "image": "pictures/css-transition.svg",
+ "try": {
+  "off": "pictures/css-transition-off.svg",
+  "on": "pictures/css-transition-on.svg",
+  "see": "The pointer reaches the button. On, it grows and changes colour gradually."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Transitions/Using",
+ "links": [
+  "keyframe-animation",
+  "reduced-motion",
+  "composited-animation"
+ ],
+ "pick": "Pick this for a change between two states, like hover or open.",
+ "colour": "#ee8db6"
+}

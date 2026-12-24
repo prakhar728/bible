@@ -1,0 +1,29 @@
+{
+ "id": "sheetjs",
+ "topic": "file-tools",
+ "name": "SheetJS",
+ "when": "either",
+ "say": "Open whatever spreadsheet they throw at me",
+ "what": "A JavaScript library that reads and writes many spreadsheet formats, old and new, in the browser or on a server. The free edition keeps the data, while styling cells belongs to the paid edition. The copy on the npm registry is out of date and vulnerable.",
+ "tell": "Install from the official tarball at cdn.sheetjs.com, not the old xlsx package on npm (stuck at 0.18.5 with known flaws). Read with sheet_to_json, limit size and rows, and run big files in a worker. If you need colours and fonts on export, use another library or the Pro edition.",
+ "words": "xlsx xls ods convert parse browser spreadsheet formats",
+ "image": "pictures/sheetjs.svg",
+ "url": "https://docs.sheetjs.com/",
+ "links": [
+  "excel-import",
+  "excel-export",
+  "csv-import"
+ ],
+ "colour": "#f5a25d",
+ "pick": "Pick this to read many formats in JavaScript.",
+ "ready": [
+  {
+   "name": "SheetJS CE",
+   "by": "SheetJS",
+   "url": "https://docs.sheetjs.com/",
+   "code": "https://git.sheetjs.com/sheetjs/sheetjs",
+   "licence": "Apache-2.0",
+   "note": "Code is off GitHub. Install from their CDN."
+  }
+ ]
+}

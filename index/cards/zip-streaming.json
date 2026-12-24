@@ -1,0 +1,41 @@
+{
+ "id": "zip-streaming",
+ "topic": "file-tools",
+ "name": "Zip streaming",
+ "when": "later",
+ "say": "Download all of them as one zip, right away",
+ "what": "Builds the zip while sending it, so nothing is gathered on disk or in memory first and the download starts at once. The catch: if a file fails halfway, the success reply has already gone out.",
+ "tell": "Stream each file from storage into the zip and on to the response, one at a time. Do not recompress photos or video. Check permissions for every file before starting, clean the names inside the zip, abort visibly on errors and test archives over 4 GB (ZIP64).",
+ "words": "download all archive on the fly bulk export many files stream memory",
+ "image": "pictures/zip-streaming.svg",
+ "url": "https://github.com/Touffy/client-zip",
+ "links": [
+  "zip-archive",
+  "safe-unzip",
+  "object-storage"
+ ],
+ "colour": "#f5a25d",
+ "try": {
+  "off": "pictures/zip-streaming-off.svg",
+  "on": "pictures/zip-streaming-on.svg",
+  "see": "Off, nothing arrives until the whole zip is built. On, it flows at once."
+ },
+ "ready": [
+  {
+   "name": "client-zip",
+   "by": "Touffy",
+   "url": "https://github.com/Touffy/client-zip",
+   "code": "https://github.com/Touffy/client-zip",
+   "licence": "MIT",
+   "note": "In the browser. Stores, no compression."
+  },
+  {
+   "name": "Archiver",
+   "by": "Archiver team",
+   "url": "https://www.archiverjs.com/",
+   "code": "https://github.com/archiverjs/node-archiver",
+   "licence": "MIT",
+   "note": "Node streams, zip and tar."
+  }
+ ]
+}

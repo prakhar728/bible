@@ -1,0 +1,32 @@
+{
+ "id": "frame-interpolation",
+ "topic": "image-ai-tools",
+ "name": "Frame interpolation",
+ "when": "later",
+ "say": "Make the choppy video move smoothly",
+ "what": "Software invents new frames between the real ones, so motion looks smoother or can be slowed down. Fast movement and things passing in front of each other can smear or double.",
+ "tell": "Interpolate only after you are happy with the clip. Start with doubling the frame rate, keep the audio timing unchanged, and check hands, edges and scene cuts: don't interpolate across a cut.",
+ "words": "smoother fps in between frames rife choppy stutter tween",
+ "image": "pictures/frame-interpolation.svg",
+ "try": {
+  "off": "pictures/frame-interpolation-off.svg",
+  "on": "pictures/frame-interpolation-on.svg",
+  "see": "Same ball and timing. On, extra frames fill the jumps."
+ },
+ "ready": [
+  {
+   "name": "Practical-RIFE",
+   "by": "hzwer",
+   "url": "https://github.com/hzwer/Practical-RIFE",
+   "code": "https://github.com/hzwer/Practical-RIFE",
+   "licence": "MIT",
+   "note": "Python. Adds frames to video files."
+  }
+ ],
+ "links": [
+  "video-model",
+  "temporal-flicker"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Motion_interpolation",
+ "colour": "#ee8db6"
+}

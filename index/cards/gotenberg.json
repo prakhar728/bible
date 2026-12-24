@@ -1,0 +1,29 @@
+{
+ "id": "gotenberg",
+ "topic": "file-tools",
+ "name": "Gotenberg",
+ "when": "either",
+ "say": "A little server that just makes PDFs",
+ "what": "A Docker service you send files or web addresses to and get PDFs back. It runs Chromium and LibreOffice inside, so it handles HTML and Office files, but you have another service to run, secure and update.",
+ "tell": "Run it on a private network, never open to the internet, and keep the image current: it has had serious vulnerabilities. Send files to its HTTP routes from a background job with a timeout. For untrusted input, switch on its deny-private-IPs settings.",
+ "words": "docker pdf api chromium libreoffice convert html office self hosted service",
+ "image": "pictures/gotenberg.svg",
+ "url": "https://gotenberg.dev/",
+ "links": [
+  "office-to-pdf",
+  "headless-browser",
+  "job-queue"
+ ],
+ "colour": "#f5a25d",
+ "pick": "Pick this to share one converter between several apps.",
+ "ready": [
+  {
+   "name": "Gotenberg",
+   "by": "Julien Neuhart",
+   "url": "https://gotenberg.dev/",
+   "code": "https://github.com/gotenberg/gotenberg",
+   "licence": "MIT",
+   "note": "Docker HTTP API. Keep it private."
+  }
+ ]
+}

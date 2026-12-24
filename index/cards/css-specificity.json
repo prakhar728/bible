@@ -1,0 +1,30 @@
+{
+ "id": "css-specificity",
+ "topic": "css-deep",
+ "name": "Specificity",
+ "when": "now",
+ "say": "Why is my style being ignored?",
+ "what": "The browser’s score for which rule wins: ids outrank classes, and classes outrank tag names. One id beats any number of classes. Layers and !important are checked before this.",
+ "tell": "Keep selectors to single classes where you can. Do not style by id or add !important to win. Check the winning rule in the browser’s element inspector, then lower it with :where() or order it with @layer.",
+ "words": "override not working not applying important wins weight selector conflict",
+ "image": "pictures/css-specificity.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity",
+ "links": [
+  "css-selector",
+  "cascade-layers",
+  "css-where"
+ ],
+ "next": [
+  {
+   "ask": "How will you stop the style fights?",
+   "of": [
+    "cascade-layers",
+    "css-where",
+    "css-scope",
+    "css-modules"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

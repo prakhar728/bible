@@ -1,0 +1,19 @@
+{
+ "id": "css-where",
+ "topic": "css-deep",
+ "name": ":where()",
+ "when": "later",
+ "say": "Give defaults that are easy to override",
+ "what": "Wraps a selector so it counts for nothing when rules compete. Perfect for resets and library defaults, since any later single class beats them. Its twin :is() does keep its weight.",
+ "tell": "Wrap library and reset selectors in :where(), for example :where(.btn) { … }, so users can override them with one class. Use :is() when you want to group selectors and keep their weight.",
+ "words": "is selector list low weight override library defaults",
+ "image": "pictures/css-where.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:where",
+ "links": [
+  "css-specificity",
+  "css-reset",
+  "cascade-layers"
+ ],
+ "pick": "Pick this to keep single rules weak, inside one file or library.",
+ "colour": "#ee8db6"
+}

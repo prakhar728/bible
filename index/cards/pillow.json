@@ -1,0 +1,19 @@
+{
+ "id": "pillow",
+ "topic": "file-tools",
+ "name": "Pillow",
+ "when": "either",
+ "say": "Crop and resize pictures in Python",
+ "what": "The usual Python library for opening, cropping, resizing and saving images. It is simple to use from code. Opening files from strangers means parsing untrusted data, and it has had many security fixes.",
+ "tell": "Use a current release (13.0 or newer as of December 2026). For uploads, call ImageOps.exif_transpose, then thumbnail() to shrink, and save to a new file. Keep MAX_IMAGE_PIXELS set, turn its DecompressionBombWarning into an error, and pass an allow list of formats to Image.open.",
+ "words": "imaging library pil resize crop rotate save photo processing",
+ "image": "pictures/pillow.svg",
+ "url": "https://pillow.readthedocs.io/en/stable/",
+ "links": [
+  "image-processing-server",
+  "exif-orientation",
+  "image-bomb"
+ ],
+ "colour": "#f5a25d",
+ "pick": "Pick this in Python."
+}

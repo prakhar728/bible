@@ -1,0 +1,33 @@
+{
+ "id": "native-resolution",
+ "topic": "image-ai-tools",
+ "name": "Native resolution",
+ "when": "now",
+ "say": "Why did it give me two heads?",
+ "what": "Each model learned at certain picture sizes. Ask for something far bigger, smaller or oddly shaped and you can get repeated people, stretched limbs or mush.",
+ "tell": "Generate at the size the model card names (SDXL: about 1024×1024), keeping a similar pixel count for wide or tall shapes. Go bigger afterwards with a second pass or an upscaler, not by asking for a huge first image.",
+ "words": "size two heads duplicate stretched wrong dimensions bucket",
+ "image": "pictures/native-resolution.svg",
+ "try": {
+  "off": "pictures/native-resolution-off.svg",
+  "on": "pictures/native-resolution-on.svg",
+  "see": "Same request. On, the size suits the model: one head, not two."
+ },
+ "links": [
+  "hires-fix",
+  "image-upscaling",
+  "aspect-ratio"
+ ],
+ "url": "https://huggingface.co/docs/diffusers/main/en/using-diffusers/sdxl",
+ "next": [
+  {
+   "ask": "How will you go bigger?",
+   "of": [
+    "hires-fix",
+    "image-upscaling",
+    "outpainting"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "orphaned-files",
+ "topic": "file-tools",
+ "name": "Orphaned files",
+ "when": "later",
+ "say": "Deleted it, but the file is still there",
+ "what": "Files left in storage after their record is gone, or uploads that never finished. They cost money, and may hold personal data you promised to delete.",
+ "tell": "Save each file’s key with its record and delete both, using a retrying background job. Upload to a temporary prefix and move files once confirmed. Add a storage lifecycle rule that expires temporary files and aborts unfinished multipart uploads. Review what a cleanup would delete before running it.",
+ "words": "leftover unused storage cleanup garbage abandoned uploads bucket lifecycle rule delete",
+ "image": "pictures/orphaned-files.svg",
+ "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/mpu-abort-incomplete-mpu-lifecycle-config.html",
+ "links": [
+  "object-storage",
+  "data-retention",
+  "job-queue"
+ ],
+ "colour": "#f5a25d",
+ "try": {
+  "off": "pictures/orphaned-files-off.svg",
+  "on": "pictures/orphaned-files-on.svg",
+  "see": "Off, the row goes and its file stays behind. On, they leave together."
+ }
+}

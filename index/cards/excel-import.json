@@ -1,0 +1,27 @@
+{
+ "id": "excel-import",
+ "topic": "file-tools",
+ "name": "Excel import",
+ "when": "later",
+ "say": "Read the spreadsheet they send me",
+ "what": "Opens an uploaded .xlsx or old .xls file and turns its rows into records. Real sheets have merged cells, extra title rows and formulas, and dates are stored as numbers that need converting.",
+ "tell": "Cap file size, rows and time, and parse in a worker. Let people pick the sheet and match columns, preview before saving and report errors by row. Convert date cells with the library, keep IDs and phone numbers as text, and do not trust stored formula results.",
+ "words": "read xlsx xls upload spreadsheet parse rows workbook bulk",
+ "image": "pictures/excel-import.svg",
+ "url": "https://docs.sheetjs.com/docs/csf/features/dates/",
+ "links": [
+  "csv-import",
+  "excel-export",
+  "file-type-check"
+ ],
+ "colour": "#f5a25d",
+ "next": [
+  {
+   "ask": "What will read it?",
+   "of": [
+    "sheetjs",
+    "pandas"
+   ]
+  }
+ ]
+}

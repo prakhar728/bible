@@ -1,0 +1,29 @@
+{
+ "id": "weasyprint",
+ "topic": "file-tools",
+ "name": "WeasyPrint",
+ "when": "either",
+ "say": "Turn my HTML page into a proper PDF",
+ "what": "A Python tool that lays out HTML and CSS as printed pages, with page numbers, headers and table breaks. It does not run JavaScript, so anything drawn by scripts will be missing.",
+ "tell": "Write the document as an HTML template with print CSS (@page, break-inside). Use version 70 or newer: older ones had serious holes. Never feed it HTML or CSS from strangers without a restricted URL fetcher, time and memory limits and an unprivileged account.",
+ "words": "html css to pdf print report paged media converter",
+ "image": "pictures/weasyprint.svg",
+ "url": "https://doc.courtbouillon.org/weasyprint/stable/",
+ "links": [
+  "pdf-generation",
+  "print-stylesheet",
+  "page-break"
+ ],
+ "colour": "#f5a25d",
+ "pick": "Pick this for HTML and CSS templates without a browser.",
+ "ready": [
+  {
+   "name": "WeasyPrint",
+   "by": "Kozea and CourtBouillon",
+   "url": "https://weasyprint.org/",
+   "code": "https://github.com/Kozea/WeasyPrint",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Needs the Pango system library."
+  }
+ ]
+}

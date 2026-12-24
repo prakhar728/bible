@@ -1,0 +1,38 @@
+{
+ "id": "image-gpu-cost",
+ "topic": "image-ai-tools",
+ "name": "Cost per picture",
+ "when": "later",
+ "say": "How much does each picture cost me?",
+ "what": "The money spent to make one image you actually keep. Paying per picture, per megapixel or per second of graphics card all add up differently, and throwaway tries are part of the cost.",
+ "tell": "Measure it: total spend divided by pictures you kept, not pictures made. Include retries, upscaling, idle and start-up time on rented cards. Make drafts small with few steps and only enlarge the winners. Look up prices on the day, since they change.",
+ "words": "price gpu bill credits megapixel expensive generation budget",
+ "image": "pictures/image-gpu-cost.svg",
+ "links": [
+  "ai-spend-limit",
+  "few-step-model",
+  "gpu-rental"
+ ],
+ "url": "https://fal.ai/docs/documentation/model-apis/pricing",
+ "next": [
+  {
+   "ask": "Which way will you pay?",
+   "of": [
+    "hosted-image-api",
+    "modal-gpu",
+    "gpu-rental",
+    "local-models"
+   ]
+  },
+  {
+   "ask": "How do you make it cheaper?",
+   "of": [
+    "few-step-model",
+    "model-offloading",
+    "batch-images"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

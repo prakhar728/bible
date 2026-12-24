@@ -1,0 +1,64 @@
+{
+ "id": "swarmui",
+ "topic": "image-ai-tools",
+ "name": "SwarmUI",
+ "when": "either",
+ "say": "A simple screen for AI pictures, with depth",
+ "what": "A free web app with an easy Generate page on top of the ComfyUI engine, which you can open when you want the node graph. Its makers call it almost ready for release, so expect some rough edges.",
+ "tell": "Use SwarmUI when you want form-style controls first and ComfyUI graphs when needed. SwarmUI itself is MIT, but it can install GPL parts and every model has its own licence, so check both before shipping anything.",
+ "words": "stableswarm web ui beginner generate tab comfy frontend easy",
+ "image": "pictures/swarmui.svg",
+ "ready": [
+  {
+   "name": "SwarmUI",
+   "by": "mcmonkeyprojects",
+   "url": "https://github.com/mcmonkeyprojects/SwarmUI",
+   "code": "https://github.com/mcmonkeyprojects/SwarmUI",
+   "licence": "MIT",
+   "note": "ComfyUI engine. Easy tab plus graph."
+  }
+ ],
+ "pick": "Pick this for an easy form with ComfyUI underneath.",
+ "links": [
+  "comfyui",
+  "invokeai",
+  "comparison-grid"
+ ],
+ "url": "https://github.com/mcmonkeyprojects/SwarmUI",
+ "next": [
+  {
+   "ask": "Which model in it?",
+   "of": [
+    "z-image",
+    "flux-model",
+    "stable-diffusion",
+    "qwen-image"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "local-models",
+    "gpu-rental"
+   ]
+  },
+  {
+   "ask": "How will you steer it?",
+   "of": [
+    "controlnet",
+    "image-to-image",
+    "regional-prompting"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you go bigger?",
+   "of": [
+    "hires-fix",
+    "image-upscaling"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

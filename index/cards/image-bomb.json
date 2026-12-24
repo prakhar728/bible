@@ -1,0 +1,28 @@
+{
+ "id": "image-bomb",
+ "topic": "file-tools",
+ "name": "Image bomb",
+ "when": "later",
+ "say": "A tiny picture crashed my server",
+ "what": "A small file that claims or unpacks to an enormous number of pixels. Opening it can use up all the memory and stop the service. A file size limit does not catch it.",
+ "tell": "Read the width and height before decoding and reject anything above the pixel count you really need. Keep the library’s own guard on (sharp: limitInputPixels; Pillow: MAX_IMAGE_PIXELS). Process uploads in a separate worker with memory and time limits.",
+ "words": "decompression bomb pixel flood huge dimensions out of memory denial of service upload attack",
+ "image": "pictures/image-bomb.svg",
+ "url": "https://pillow.readthedocs.io/en/stable/reference/Image.html",
+ "links": [
+  "safe-unzip",
+  "image-processing-server",
+  "file-upload-attack"
+ ],
+ "colour": "#f5a25d",
+ "try": {
+  "off": "pictures/image-bomb-off.svg",
+  "on": "pictures/image-bomb-on.svg",
+  "see": "Off, the tiny file unpacks until memory is full. On, its size is read first."
+ },
+ "aka": [
+  "Decompression bomb",
+  "Pixel flood"
+ ],
+ "pick": "Check this if your server opens pictures people send."
+}

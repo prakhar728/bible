@@ -1,0 +1,41 @@
+{
+ "id": "css-reset",
+ "topic": "css-deep",
+ "name": "CSS reset",
+ "when": "now",
+ "say": "Why does it look different in each browser?",
+ "what": "A small first stylesheet that removes or evens out the browser’s built-in styles, so you start from a known base. A harsh reset also strips focus rings and list styles you may need.",
+ "tell": "Load one short reset before everything, ideally in its own layer: box-sizing: border-box, margin: 0, images max-width: 100%, inherit fonts in form fields. Keep a visible :focus-visible style.",
+ "words": "normalize default styles browser differences preflight starting stylesheet",
+ "image": "pictures/css-reset.svg",
+ "try": {
+  "off": "pictures/css-reset-off.svg",
+  "on": "pictures/css-reset-on.svg",
+  "see": "Two browsers, same page. On, the spacing and buttons match."
+ },
+ "url": "https://en.wikipedia.org/wiki/Reset_style_sheet",
+ "links": [
+  "cascade-layers",
+  "box-sizing",
+  "focus-ring"
+ ],
+ "ready": [
+  {
+   "name": "modern-normalize",
+   "by": "Sindre Sorhus",
+   "url": "https://github.com/sindresorhus/modern-normalize",
+   "code": "https://github.com/sindresorhus/modern-normalize",
+   "licence": "MIT",
+   "note": "Gentle: evens out, sets border-box."
+  },
+  {
+   "name": "The New CSS Reset",
+   "by": "Elad Shechtman",
+   "url": "https://elad2412.github.io/the-new-css-reset/",
+   "code": "https://github.com/elad2412/the-new-css-reset",
+   "licence": "MIT",
+   "note": "Harsh. Add focus styles. Last change 2024."
+  }
+ ],
+ "colour": "#ee8db6"
+}

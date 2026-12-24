@@ -1,0 +1,29 @@
+{
+ "id": "clamav",
+ "topic": "file-tools",
+ "name": "ClamAV",
+ "when": "either",
+ "say": "A free virus scanner I can run myself",
+ "what": "An open-source antivirus engine you run on your own server to scan uploads. It only knows what its signature database knows, needs a few gigabytes of memory, and by default passes files over its size limits without flagging them.",
+ "tell": "Run clamd with freshclam keeping signatures current, and give it at least 3 GB of RAM. Never expose its TCP port: it has no login. Hold uploads in quarantine until the scan says clean. Turn on AlertExceedsMax, and set your upload limit no higher than what it can scan.",
+ "words": "antivirus malware scanner clamd freshclam open source upload server virus check",
+ "image": "pictures/clamav.svg",
+ "url": "https://docs.clamav.net/",
+ "links": [
+  "file-upload-scanning",
+  "file-type-check",
+  "yara"
+ ],
+ "colour": "#f5a25d",
+ "pick": "Pick this to keep files on your own servers. GPL, self-run.",
+ "ready": [
+  {
+   "name": "ClamAV",
+   "by": "Cisco Talos",
+   "url": "https://docs.clamav.net/",
+   "code": "https://github.com/Cisco-Talos/clamav",
+   "licence": "GPL-2.0",
+   "note": "Daemon and command line. GPL."
+  }
+ ]
+}

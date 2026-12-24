@@ -1,0 +1,24 @@
+{
+ "id": "css-clamp",
+ "topic": "css-deep",
+ "name": "clamp()",
+ "when": "later",
+ "say": "Grow with the screen, but not too far",
+ "what": "A value with a floor, a preferred size and a ceiling: it follows the middle one until it hits either end. Sizing text with screen width alone can stop zoom from working.",
+ "tell": "Use clamp(min, preferred, max), for example font-size: clamp(1.5rem, 1rem + 2vw, 3rem). Keep a rem part in the middle value and check that text still grows to 200% when zoomed.",
+ "words": "minimum maximum responsive size calc vw grows spacing limit",
+ "image": "pictures/css-clamp.svg",
+ "try": {
+  "off": "pictures/css-clamp-off.svg",
+  "on": "pictures/css-clamp-on.svg",
+  "see": "The window gets very wide. On, the word stops growing at its maximum."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/clamp",
+ "links": [
+  "fluid-type",
+  "viewport-units",
+  "media-query"
+ ],
+ "pick": "Pick this when one size should grow smoothly, with limits.",
+ "colour": "#ee8db6"
+}

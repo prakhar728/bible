@@ -1,0 +1,34 @@
+{
+ "id": "svg-upload",
+ "topic": "file-tools",
+ "name": "Scripts inside SVG files",
+ "when": "later",
+ "say": "The logo they uploaded ran a script",
+ "what": "An SVG picture is a text file that can carry JavaScript. Inside an img tag the script does not run, but opened on its own from your domain it can act as the signed-in visitor.",
+ "tell": "If you do not need SVG uploads, refuse them or convert them to PNG. If you do, clean them with a sanitiser made for SVG, serve them from a separate domain with a restrictive Content-Security-Policy, and send Content-Disposition: attachment for direct downloads.",
+ "words": "vector image xss malicious logo sanitise upload stored",
+ "image": "pictures/svg-upload.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Guides/SVG_as_an_image",
+ "links": [
+  "xss",
+  "content-disposition",
+  "html-sanitiser"
+ ],
+ "colour": "#f5a25d",
+ "try": {
+  "off": "pictures/svg-upload-off.svg",
+  "on": "pictures/svg-upload-on.svg",
+  "see": "Off, opening the logo runs its hidden code. On, the code is cut out first."
+ },
+ "pick": "Check this if people can upload logos or drawings.",
+ "ready": [
+  {
+   "name": "DOMPurify",
+   "by": "Cure53",
+   "url": "https://cure53.de/purify",
+   "code": "https://github.com/cure53/DOMPurify",
+   "licence": "Apache-2.0",
+   "note": "Cleans SVG too. Also MPL-2.0."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "ip-adapter",
+ "topic": "image-ai-tools",
+ "name": "IP-Adapter",
+ "when": "either",
+ "say": "Use this picture as the prompt",
+ "what": "A small add-on that lets a picture guide the result alongside your words, borrowing its subject or style without any training. It gives a likeness, not a copy, and must match the base model.",
+ "tell": "Load an IP-Adapter made for your base model, pass a reference picture plus a prompt, and set its strength (start with about 0.5 to balance words and picture). Only use reference images you have the right to use, and no real person's face without their permission. The IP-Adapter FaceID versions are for research only, not commercial use.",
+ "words": "image prompt reference picture style subject adapter guide by example",
+ "image": "pictures/ip-adapter.svg",
+ "try": {
+  "off": "pictures/ip-adapter-off.svg",
+  "on": "pictures/ip-adapter-on.svg",
+  "see": "Same words both times. On, it follows the little red kite you showed."
+ },
+ "ready": [
+  {
+   "name": "IP-Adapter",
+   "by": "Tencent AI Lab",
+   "url": "https://github.com/tencent-ailab/IP-Adapter",
+   "code": "https://github.com/tencent-ailab/IP-Adapter",
+   "licence": "Apache-2.0",
+   "note": "Original code; quiet since 2024."
+  }
+ ],
+ "pick": "Pick this to borrow a look without training anything.",
+ "links": [
+  "controlnet",
+  "image-lora",
+  "character-consistency"
+ ],
+ "url": "https://huggingface.co/docs/diffusers/main/en/using-diffusers/ip_adapter",
+ "next": [
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "comfyui",
+    "invokeai",
+    "diffusers"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

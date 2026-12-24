@@ -1,0 +1,23 @@
+{
+ "id": "overscroll-behavior",
+ "topic": "css-deep",
+ "name": "overscroll-behavior",
+ "when": "later",
+ "say": "Stop the page scrolling behind my popup",
+ "what": "Controls what happens when a scrolling box hits its end: by default the scroll carries on into the page behind, or triggers pull-to-refresh. This stops that.",
+ "tell": "Put overscroll-behavior: contain on the inner scroller (chat, drawer, dialog body); use none on the root to stop pull-to-refresh where supported. Safari still ignores it on a box with nothing to scroll, so test there.",
+ "words": "scroll chaining background scrolls rubber band bounce lock",
+ "image": "pictures/overscroll-behavior.svg",
+ "try": {
+  "off": "pictures/overscroll-behavior-off.svg",
+  "on": "pictures/overscroll-behavior-on.svg",
+  "see": "A finger scrolls past the end of the chat. On, the page behind stays put."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overscroll-behavior",
+ "links": [
+  "modal",
+  "drawer",
+  "pull-to-refresh"
+ ],
+ "colour": "#ee8db6"
+}

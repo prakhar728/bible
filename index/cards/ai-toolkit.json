@@ -1,0 +1,44 @@
+{
+ "id": "ai-toolkit",
+ "topic": "image-ai-tools",
+ "name": "AI Toolkit",
+ "when": "either",
+ "say": "Train the picture AI on my own photos",
+ "what": "A free trainer by Ostris that makes small style or subject add-ons (LoRAs) for many picture and video models, from a web screen or config files. Training needs a strong graphics card and a tidy picture set.",
+ "tell": "Use AI Toolkit to train an image LoRA on pictures you have the right to use, with no real person who hasn't agreed. Caption each picture, hold a few prompts aside to judge results, and check the base model's licence before selling anything made with it.",
+ "words": "ostris trainer training my style subject own dataset fine tune",
+ "image": "pictures/ai-toolkit.svg",
+ "ready": [
+  {
+   "name": "AI Toolkit",
+   "by": "Ostris",
+   "url": "https://github.com/ostris/ai-toolkit",
+   "code": "https://github.com/ostris/ai-toolkit",
+   "licence": "MIT",
+   "note": "Web UI or config files."
+  }
+ ],
+ "pick": "Pick this for an image LoRA with a web screen.",
+ "links": [
+  "image-lora",
+  "dreambooth",
+  "training-captions"
+ ],
+ "url": "https://github.com/ostris/ai-toolkit",
+ "next": [
+  {
+   "ask": "What do you write per picture?",
+   "of": [
+    "training-captions"
+   ]
+  },
+  {
+   "ask": "Where will it train?",
+   "of": [
+    "local-models",
+    "gpu-rental"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

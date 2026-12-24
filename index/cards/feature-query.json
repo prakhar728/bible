@@ -1,0 +1,17 @@
+{
+ "id": "feature-query",
+ "topic": "css-deep",
+ "name": "@supports",
+ "when": "later",
+ "say": "Use the new trick only where it works",
+ "what": "Asks the browser whether it understands a piece of CSS, then applies rules only if it does. It can’t tell whether the feature works without bugs.",
+ "tell": "Write the plain fallback first, then enhance inside @supports (grid-template-rows: subgrid) { … }. Use selector(:has(a)) to test a selector. Unknown properties are already ignored, so only wrap when rules depend on each other.",
+ "words": "feature detection old browsers check support enhancement conditional",
+ "image": "pictures/feature-query.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@supports",
+ "links": [
+  "baseline-support",
+  "media-query"
+ ],
+ "colour": "#ee8db6"
+}

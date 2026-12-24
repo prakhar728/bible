@@ -1,0 +1,33 @@
+{
+ "id": "thumbnail-generation",
+ "topic": "file-tools",
+ "name": "Thumbnail generation",
+ "when": "now",
+ "say": "Show a tiny preview of each file",
+ "what": "Makes a small picture of a photo, a PDF’s first page or a frame of a video, so lists load fast and people spot the right file. Each kind of file needs its own tool, and some will fail.",
+ "tell": "Create previews in a background job after upload, in one or two fixed sizes, and store them beside the original. Images: an image library. PDFs: render page one. Video: grab a frame with FFmpeg, not the very first. Show a type icon when it fails, and delete previews with the file.",
+ "words": "preview small picture first page video frame grid gallery poster icon",
+ "image": "pictures/thumbnail-generation.svg",
+ "url": "https://en.wikipedia.org/wiki/Thumbnail",
+ "links": [
+  "image-processing-server",
+  "job-queue",
+  "poster-frame"
+ ],
+ "colour": "#f5a25d",
+ "try": {
+  "off": "pictures/thumbnail-generation-off.svg",
+  "on": "pictures/thumbnail-generation-on.svg",
+  "see": "Off, every file looks the same. On, you can see which is which."
+ },
+ "next": [
+  {
+   "ask": "When do you make them?",
+   "of": [
+    "image-processing-server",
+    "image-transform"
+   ],
+   "maybe": true
+  }
+ ]
+}

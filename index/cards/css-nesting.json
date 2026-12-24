@@ -1,0 +1,19 @@
+{
+ "id": "css-nesting",
+ "topic": "css-deep",
+ "name": "CSS nesting",
+ "when": "later",
+ "say": "Stop repeating .card in front of every rule",
+ "what": "Write rules for the parts of something inside its own block, as Sass does, but the browser reads it directly. Deep nesting quickly gets hard to read and hard to override.",
+ "tell": "Use native nesting with & for states and children (& h2, &:hover), no more than about two levels. No build step is needed for current browsers. Note that & takes the highest specificity in the parent selector list.",
+ "words": "nested rules ampersand selector inside selector like scss indent styles",
+ "image": "pictures/css-nesting.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Nesting/Using",
+ "links": [
+  "css-specificity",
+  "sass",
+  "css-scope"
+ ],
+ "pick": "Pick this to group one part’s rules with no build step.",
+ "colour": "#ee8db6"
+}

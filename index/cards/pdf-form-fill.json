@@ -1,0 +1,27 @@
+{
+ "id": "pdf-form-fill",
+ "topic": "file-tools",
+ "name": "PDF form filling",
+ "when": "later",
+ "say": "Fill in their official form for them",
+ "what": "Your app writes its data into the boxes of an existing PDF form, such as a tax or application form. It only works if the file has real form fields; a flat scan has none, and some old XML-based forms defeat many tools.",
+ "tell": "List the form’s field names first and map your data to them. Embed a font that covers the names you expect, then check the result in several viewers. Flatten the copy if it must not change. For XFA forms test your library early; for flat pages draw text at set positions.",
+ "words": "prefill acroform fields government application data into pdf xfa",
+ "image": "pictures/pdf-form-fill.svg",
+ "url": "https://pdf-lib.js.org/",
+ "links": [
+  "fillable-pdf-form",
+  "pdf-lib",
+  "mail-merge"
+ ],
+ "colour": "#f5a25d",
+ "next": [
+  {
+   "ask": "What will write into it?",
+   "of": [
+    "pdf-lib",
+    "embedpdf"
+   ]
+  }
+ ]
+}

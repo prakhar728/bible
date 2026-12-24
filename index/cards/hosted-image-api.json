@@ -1,0 +1,49 @@
+{
+ "id": "hosted-image-api",
+ "topic": "image-ai-tools",
+ "name": "Image generation API",
+ "when": "either",
+ "say": "Make pictures from my app, no GPU",
+ "what": "You send words to a company's server and get a picture back, paying per use. Nothing to install, but your prompts and uploads leave your machine, and models, prices and rules can change.",
+ "tell": "Call the API from your server, never with a key in the browser. Use the provider's queue or webhook for slow models, copy results to your own storage, set a spend cap, and read its terms on who may use outputs and whether uploads are kept.",
+ "words": "hosted endpoint replicate fal cloud service pay per image",
+ "image": "pictures/hosted-image-api.svg",
+ "pick": "Pick this to ship quickly without running any hardware.",
+ "links": [
+  "image-generation",
+  "image-gpu-cost",
+  "ai-spend-limit"
+ ],
+ "url": "https://replicate.com/docs/topics/predictions",
+ "next": [
+  {
+   "ask": "How will slow jobs wait?",
+   "of": [
+    "generation-queue",
+    "job-queue"
+   ]
+  },
+  {
+   "ask": "What limits selling what it makes?",
+   "of": [
+    "model-licence",
+    "ai-output-copyright"
+   ]
+  },
+  {
+   "ask": "What stops a huge bill?",
+   "of": [
+    "ai-spend-limit"
+   ]
+  },
+  {
+   "ask": "What must you guard?",
+   "of": [
+    "nsfw-filter",
+    "rate"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

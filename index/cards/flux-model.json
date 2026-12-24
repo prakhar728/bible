@@ -1,0 +1,63 @@
+{
+ "id": "flux-model",
+ "topic": "image-ai-tools",
+ "name": "FLUX image model",
+ "when": "either",
+ "say": "The sharp, photo-like picture model",
+ "what": "A family of picture models from Black Forest Labs. Some versions can be downloaded, others only rented through their service. Licences differ version by version: some are free to sell with, others are not.",
+ "tell": "Name the exact FLUX version and read its licence before using it. FLUX.2 [klein] 4B is Apache-2.0; FLUX.2 [klein] 9B and [dev] are non-commercial; FLUX.3 Image Klein's licence limits commercial use by company revenue. Check the model page on the day you ship.",
+ "words": "black forest labs bfl klein schnell dev kontext text to image",
+ "image": "pictures/flux-model.svg",
+ "ready": [
+  {
+   "name": "FLUX.2 inference code",
+   "by": "Black Forest Labs",
+   "url": "https://github.com/black-forest-labs/flux2",
+   "code": "https://github.com/black-forest-labs/flux2",
+   "licence": "Apache-2.0",
+   "note": "Code only. Weights have own licences."
+  }
+ ],
+ "pick": "Pick this for strong detail, if the version’s licence fits.",
+ "links": [
+  "model-licence",
+  "z-image",
+  "qwen-image"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Flux_(text-to-image_model)",
+ "next": [
+  {
+   "ask": "What will you run it in?",
+   "of": [
+    "comfyui",
+    "swarmui",
+    "invokeai",
+    "diffusers"
+   ]
+  },
+  {
+   "ask": "What limits selling what it makes?",
+   "of": [
+    "model-licence",
+    "ai-output-copyright"
+   ]
+  },
+  {
+   "ask": "How will you steer it?",
+   "of": [
+    "image-to-image",
+    "instruction-image-editing"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Teach it your look?",
+   "of": [
+    "ai-toolkit",
+    "image-lora"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

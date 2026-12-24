@@ -1,0 +1,24 @@
+{
+ "id": "viewport-units",
+ "topic": "css-deep",
+ "name": "Dynamic viewport units",
+ "when": "later",
+ "say": "The phone’s address bar hides my button",
+ "what": "New height units for phones, where toolbars come and go: svh fits with them showing, lvh with them hidden, and dvh follows along. Plain vh acts like the large one.",
+ "tell": "For a full-height screen use min-height: 100svh, or 100dvh if it should follow the toolbar; dvh can make content resize while scrolling. Keep a vh line first as a fallback. The on-screen keyboard is a separate matter.",
+ "words": "dvh svh lvh 100vh mobile toolbar full screen height safari",
+ "image": "pictures/viewport-units.svg",
+ "try": {
+  "off": "pictures/viewport-units-off.svg",
+  "on": "pictures/viewport-units-on.svg",
+  "see": "A toolbar slides over the screen. On, the button moves up to stay visible."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/length",
+ "links": [
+  "safe-area",
+  "media-query",
+  "css-clamp"
+ ],
+ "pick": "Pick this when something must fill the height of the screen.",
+ "colour": "#ee8db6"
+}

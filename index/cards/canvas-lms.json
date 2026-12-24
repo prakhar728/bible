@@ -1,0 +1,45 @@
+{
+ "id": "canvas-lms",
+ "topic": "learning-apps",
+ "name": "Canvas LMS",
+ "when": "either",
+ "say": "The course system many colleges use",
+ "what": "Instructure's learning system, open source under the AGPL and also sold as a hosted service. Common in colleges and schools. Running your own copy is heavy, and hosted features can differ from the open code.",
+ "tell": "If your customer already uses Canvas, plug your tool into it with LTI instead of building a second system. Check what their plan allows, and read the vendor's security notices: Instructure reported break-ins to its hosted service in April and May 2026 (instructure.com/incident_update).",
+ "words": "instructure canvas lms college university course site hosted",
+ "image": "pictures/canvas-lms.svg",
+ "links": [
+  "lms",
+  "lti",
+  "gradebook"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Canvas_LMS",
+ "ready": [
+  {
+   "name": "Canvas LMS",
+   "by": "Instructure",
+   "url": "https://github.com/instructure/canvas-lms/wiki",
+   "code": "https://github.com/instructure/canvas-lms",
+   "licence": "AGPL-3.0",
+   "note": "Ruby. Self-host or buy hosting. AGPL."
+  }
+ ],
+ "pick": "Pick this if the school already runs Canvas.",
+ "next": [
+  {
+   "ask": "How will your stuff get in?",
+   "of": [
+    "lti",
+    "qti"
+   ]
+  },
+  {
+   "ask": "Should parents see in?",
+   "of": [
+    "parent-view"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

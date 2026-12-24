@@ -1,0 +1,33 @@
+{
+ "id": "hires-fix",
+ "topic": "image-ai-tools",
+ "name": "Two-pass upscale",
+ "when": "later",
+ "say": "Make it big and sharp, not just stretched",
+ "what": "Make a small picture first, enlarge it, then let the model redraw over it to add detail. It takes longer, and if the second pass is strong it can change faces or add things.",
+ "tell": "Generate at the model's native size, upscale, then run an image-to-image pass at a low strength (start with about 0.3 to 0.5) with the same words. Compare faces and lettering with the first pass.",
+ "words": "hires fix hi res second pass upscale detail sharpen",
+ "image": "pictures/hires-fix.svg",
+ "try": {
+  "off": "pictures/hires-fix-off.svg",
+  "on": "pictures/hires-fix-on.svg",
+  "see": "Same small picture. On, it is redrawn at size, not just blown up."
+ },
+ "links": [
+  "image-upscaling",
+  "native-resolution",
+  "image-to-image"
+ ],
+ "url": "https://comfyanonymous.github.io/ComfyUI_examples/2_pass_txt2img/",
+ "next": [
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "comfyui",
+    "swarmui",
+    "diffusers"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

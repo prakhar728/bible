@@ -1,0 +1,63 @@
+{
+ "id": "z-image",
+ "topic": "image-ai-tools",
+ "name": "Z-Image",
+ "when": "either",
+ "say": "A small fast picture model for my own PC",
+ "what": "A picture model from Alibaba's Tongyi team, under Apache-2.0. Its Turbo version needs only a few steps, fits mid-range graphics cards and writes English and Chinese. Fewer steps can mean less variety.",
+ "tell": "For local generation on a consumer card, start with Z-Image-Turbo (the makers say it fits in 16 GB of video memory; it runs at about 8 steps). Use the base Z-Image when you need more variety or to train on it.",
+ "words": "tongyi zimage turbo lightweight local apache low vram",
+ "image": "pictures/z-image.svg",
+ "ready": [
+  {
+   "name": "Z-Image",
+   "by": "Tongyi-MAI",
+   "url": "https://github.com/Tongyi-MAI/Z-Image",
+   "code": "https://github.com/Tongyi-MAI/Z-Image",
+   "licence": "Apache-2.0",
+   "note": "Turbo for speed, base for training."
+  }
+ ],
+ "pick": "Pick this as a safe first local model: light and Apache-2.0.",
+ "links": [
+  "few-step-model",
+  "flux-model",
+  "qwen-image"
+ ],
+ "url": "https://github.com/Tongyi-MAI/Z-Image",
+ "next": [
+  {
+   "ask": "What will you run it in?",
+   "of": [
+    "comfyui",
+    "swarmui",
+    "invokeai",
+    "diffusers"
+   ]
+  },
+  {
+   "ask": "What limits selling what it makes?",
+   "of": [
+    "model-licence",
+    "ai-output-copyright"
+   ]
+  },
+  {
+   "ask": "How will you steer it?",
+   "of": [
+    "controlnet",
+    "image-to-image"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Teach it your look?",
+   "of": [
+    "ai-toolkit",
+    "image-lora"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

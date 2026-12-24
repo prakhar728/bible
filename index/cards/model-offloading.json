@@ -1,0 +1,23 @@
+{
+ "id": "model-offloading",
+ "topic": "image-ai-tools",
+ "name": "Model offloading",
+ "when": "later",
+ "say": "It says out of memory on my graphics card",
+ "what": "Keeps parts of the model in normal memory and moves them to the graphics card only when needed. A bigger model then fits, but each picture takes longer.",
+ "tell": "When a model doesn't fit, try in order: a smaller or quantised checkpoint, moving whole parts to the CPU (Diffusers: enable_model_cpu_offload()), then layer by layer (enable_sequential_cpu_offload(), much slower). Tiled VAE decoding helps large pictures.",
+ "words": "out of memory vram low cpu offload oom fit weak gpu",
+ "image": "pictures/model-offloading.svg",
+ "try": {
+  "off": "pictures/model-offloading-off.svg",
+  "on": "pictures/model-offloading-on.svg",
+  "see": "The model is bigger than the card. On, it takes turns and fits."
+ },
+ "links": [
+  "gpu-memory-need",
+  "quantisation",
+  "gpu-rental"
+ ],
+ "url": "https://huggingface.co/docs/diffusers/main/en/optimization/memory",
+ "colour": "#ee8db6"
+}

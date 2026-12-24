@@ -1,0 +1,29 @@
+{
+ "id": "uploadthing",
+ "topic": "file-tools",
+ "name": "UploadThing",
+ "when": "either",
+ "say": "Add uploads without setting up a bucket",
+ "what": "A hosted upload service with a TypeScript library. Your server says who may upload, and the file goes straight to their storage. Quick to set up, but your files live with that company, and the library had no release from August 2025 to December 2026.",
+ "tell": "Define file routes with allowed types and sizes, check the signed-in user in the route middleware, and save the returned file key. Files open for anyone with the link; private files need a paid plan. Check recent releases and pricing first, and keep your own record so you can move.",
+ "words": "uploadthing hosted upload service nextjs file bucket easy storage",
+ "image": "pictures/uploadthing.svg",
+ "url": "https://docs.uploadthing.com/",
+ "links": [
+  "presigned-url",
+  "object-storage",
+  "file-upload"
+ ],
+ "colour": "#f5a25d",
+ "pick": "Pick this for a TypeScript app that should not run its own storage.",
+ "ready": [
+  {
+   "name": "UploadThing",
+   "by": "Ping Labs",
+   "url": "https://docs.uploadthing.com/",
+   "code": "https://github.com/pingdotgg/uploadthing",
+   "licence": "MIT",
+   "note": "SDK; slow releases. Storage is a paid host."
+  }
+ ]
+}

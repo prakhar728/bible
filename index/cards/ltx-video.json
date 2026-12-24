@@ -1,0 +1,47 @@
+{
+ "id": "ltx-video",
+ "topic": "image-ai-tools",
+ "name": "LTX",
+ "when": "either",
+ "say": "Video and matching sound in one go",
+ "what": "Lightricks' open-weight models that make video and audio together. The code is Apache-2.0, but the model weights have their own community licence, with limits for larger companies.",
+ "tell": "Use LTX when the clip needs sound made with the picture. Read the licence for the exact version: under the LTX community licences, organisations with at least US$10M yearly revenue need a paid licence for commercial use. Draft with the distilled model, then render the keepers at higher quality.",
+ "words": "ltx lightricks audio video sound open weights soundtrack",
+ "image": "pictures/ltx-video.svg",
+ "ready": [
+  {
+   "name": "LTX-2",
+   "by": "Lightricks",
+   "url": "https://github.com/Lightricks/LTX-2",
+   "code": "https://github.com/Lightricks/LTX-2",
+   "licence": "Apache-2.0",
+   "note": "Code only. Models: community licence."
+  }
+ ],
+ "pick": "Pick this when sound and picture must be made together.",
+ "links": [
+  "video-model",
+  "wan-video",
+  "text-to-music"
+ ],
+ "url": "https://github.com/Lightricks/LTX-2",
+ "next": [
+  {
+   "ask": "What will you run it in?",
+   "of": [
+    "comfyui",
+    "swarmui",
+    "invokeai",
+    "diffusers"
+   ]
+  },
+  {
+   "ask": "What limits selling what it makes?",
+   "of": [
+    "model-licence",
+    "ai-output-copyright"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "pdf-js",
+ "topic": "file-tools",
+ "name": "PDF.js",
+ "when": "either",
+ "say": "Draw PDF pages in the browser myself",
+ "what": "Mozilla’s open-source PDF renderer, the one built into Firefox. It draws pages with web technology and gives you the text. The core is low level: a full toolbar means building your own or adapting its sample viewer.",
+ "tell": "Use pdfjs-dist 6.2.108 or newer: a malicious PDF could run script in older versions. Set the worker file from the same version, render only visible pages and add the text layer for selection. In React, the react-pdf package wraps it.",
+ "words": "pdfjs mozilla canvas viewer text layer library firefox",
+ "image": "pictures/pdf-js.svg",
+ "url": "https://mozilla.github.io/pdf.js/getting_started/",
+ "links": [
+  "pdf-viewer",
+  "pdf-text-extraction",
+  "pdf-generation"
+ ],
+ "colour": "#f5a25d",
+ "pick": "Pick this to build your own look. The safe default.",
+ "ready": [
+  {
+   "name": "PDF.js",
+   "by": "Mozilla",
+   "url": "https://mozilla.github.io/pdf.js/web/viewer.html",
+   "code": "https://github.com/mozilla/pdf.js",
+   "licence": "Apache-2.0",
+   "note": "Library plus a sample viewer."
+  },
+  {
+   "name": "react-pdf",
+   "by": "Wojciech Maj",
+   "url": "https://projects.wojtekmaj.pl/react-pdf/",
+   "code": "https://github.com/wojtekmaj/react-pdf",
+   "licence": "MIT",
+   "note": "React components on top of PDF.js."
+  }
+ ]
+}

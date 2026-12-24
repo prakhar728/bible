@@ -1,0 +1,29 @@
+{
+ "id": "xlsxwriter",
+ "topic": "file-tools",
+ "name": "XlsxWriter",
+ "when": "either",
+ "say": "Build a fancy Excel report in Python",
+ "what": "A Python library that writes new Excel files with formats, charts and formulas, and can keep memory low on huge sheets. It cannot open or change an existing file.",
+ "tell": "Write a new workbook with XlsxWriter. For very large sheets use constant_memory and write row by row (some features, such as tables, are then unavailable). Use write_string for user text so it is never read as a formula. To edit existing files use openpyxl instead.",
+ "words": "xlsx create charts formatting large reports workbook",
+ "image": "pictures/xlsxwriter.svg",
+ "url": "https://xlsxwriter.readthedocs.io/",
+ "links": [
+  "excel-export",
+  "pandas",
+  "job-queue"
+ ],
+ "colour": "#f5a25d",
+ "pick": "Pick this to create Excel files in Python.",
+ "ready": [
+  {
+   "name": "XlsxWriter",
+   "by": "John McNamara",
+   "url": "https://xlsxwriter.readthedocs.io/",
+   "code": "https://github.com/jmcnamara/XlsxWriter",
+   "licence": "BSD-2-Clause",
+   "note": "Python. Writes only."
+  }
+ ]
+}

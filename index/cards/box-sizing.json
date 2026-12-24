@@ -1,0 +1,23 @@
+{
+ "id": "box-sizing",
+ "topic": "css-deep",
+ "name": "box-sizing",
+ "when": "now",
+ "say": "Two 50% boxes don’t fit side by side",
+ "what": "Decides whether width includes the padding and border. By default it doesn’t, so a box ends up bigger than the number you gave; border-box keeps it to that number.",
+ "tell": "Set *, *::before, *::after { box-sizing: border-box; } at the start of the project. Margins and flex or grid gaps still add to the total.",
+ "words": "border-box padding adds width overflow box model wider than expected",
+ "image": "pictures/box-sizing.svg",
+ "try": {
+  "off": "pictures/box-sizing-off.svg",
+  "on": "pictures/box-sizing-on.svg",
+  "see": "Two boxes set to half width. On, they sit side by side; off, they wrap."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-sizing",
+ "links": [
+  "css-reset",
+  "flexbox",
+  "css-grid"
+ ],
+ "colour": "#ee8db6"
+}

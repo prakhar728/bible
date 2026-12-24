@@ -1,0 +1,45 @@
+{
+ "id": "code-runner-learning",
+ "topic": "learning-apps",
+ "name": "Code runner",
+ "when": "later",
+ "say": "Run their code and check it works",
+ "what": "A service that runs a learner's program against tests and reports what passed. Running strangers' code is the dangerous part: it needs a locked-down box with limits on time, memory and network.",
+ "tell": "Never run submitted code on your app server. Use an isolated runner with no network, a time and memory limit and a fresh box each run; keep hidden tests out of reach. Keep it patched: Judge0 had critical escapes fixed in 2024.",
+ "words": "code execution online judge autograder run code tests sandbox coding exercise checker",
+ "image": "pictures/code-runner-learning.svg",
+ "links": [
+  "code-execution-sandbox",
+  "code-playground",
+  "auto-grading"
+ ],
+ "url": "https://ce.judge0.com/",
+ "ready": [
+  {
+   "name": "Judge0",
+   "by": "Judge0",
+   "url": "https://judge0.com",
+   "code": "https://github.com/judge0/judge0",
+   "licence": "GPL-3.0",
+   "note": "Self-host or hosted. GPL. Keep updated."
+  },
+  {
+   "name": "Piston",
+   "by": "EngineerMan",
+   "url": "https://github.com/engineer-man/piston",
+   "code": "https://github.com/engineer-man/piston",
+   "licence": "MIT",
+   "note": "Self-host: the public API is restricted."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where does their code run?",
+   "of": [
+    "code-execution-sandbox",
+    "code-playground"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

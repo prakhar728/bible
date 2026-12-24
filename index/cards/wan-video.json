@@ -1,0 +1,56 @@
+{
+ "id": "wan-video",
+ "topic": "image-ai-tools",
+ "name": "Wan",
+ "when": "either",
+ "say": "A free video model I can run myself",
+ "what": "An open video model family from Alibaba's Wan team. Wan 2.2 is Apache-2.0 and covers text to video, picture to video and character animation. The bigger versions need a very strong graphics card.",
+ "tell": "Use Wan 2.2 when you need open weights with a permissive licence. Start with the small 5B text-and-image model (its makers show it on a 24 GB card); the 14B models ask for far more unless you offload. Check the current model page before building on it.",
+ "words": "wan 2.2 alibaba open weights local animate footage",
+ "image": "pictures/wan-video.svg",
+ "ready": [
+  {
+   "name": "Wan2.2",
+   "by": "Wan team, Alibaba",
+   "url": "https://github.com/Wan-Video/Wan2.2",
+   "code": "https://github.com/Wan-Video/Wan2.2",
+   "licence": "Apache-2.0",
+   "note": "Text, image and speech to video."
+  }
+ ],
+ "pick": "Pick this for open video with a permissive licence.",
+ "links": [
+  "video-model",
+  "ltx-video",
+  "motion-transfer"
+ ],
+ "url": "https://github.com/Wan-Video/Wan2.2",
+ "next": [
+  {
+   "ask": "What will you run it in?",
+   "of": [
+    "comfyui",
+    "swarmui",
+    "invokeai",
+    "diffusers"
+   ]
+  },
+  {
+   "ask": "What limits selling what it makes?",
+   "of": [
+    "model-licence",
+    "ai-output-copyright"
+   ]
+  },
+  {
+   "ask": "Short of video memory?",
+   "of": [
+    "model-offloading",
+    "gpu-rental",
+    "modal-gpu"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

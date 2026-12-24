@@ -1,0 +1,63 @@
+{
+ "id": "qwen-image",
+ "topic": "image-ai-tools",
+ "name": "Qwen-Image",
+ "when": "either",
+ "say": "A model that can write on the picture",
+ "what": "Alibaba's picture model family, known for lettering and for editing by instruction. The first Qwen-Image is Apache-2.0, but the newer 2.1 weights are under a research licence that doesn't allow commercial use.",
+ "tell": "Choose the exact Qwen-Image checkpoint by licence: the original Qwen-Image repository is Apache-2.0; Qwen-Image-2.1 is under the Qwen Research License (non-commercial without a separate licence). It is memory hungry, so test it on your graphics card first.",
+ "words": "alibaba qwen image edit lettering chinese english text rendering",
+ "image": "pictures/qwen-image.svg",
+ "ready": [
+  {
+   "name": "Qwen-Image",
+   "by": "Qwen team",
+   "url": "https://github.com/QwenLM/Qwen-Image",
+   "code": "https://github.com/QwenLM/Qwen-Image",
+   "licence": "Apache-2.0",
+   "note": "Check each checkpoint’s own licence."
+  }
+ ],
+ "pick": "Pick this when the picture needs readable words or edits.",
+ "links": [
+  "text-in-image",
+  "instruction-image-editing",
+  "model-licence"
+ ],
+ "url": "https://github.com/QwenLM/Qwen-Image",
+ "next": [
+  {
+   "ask": "What will you run it in?",
+   "of": [
+    "comfyui",
+    "swarmui",
+    "invokeai",
+    "diffusers"
+   ]
+  },
+  {
+   "ask": "What limits selling what it makes?",
+   "of": [
+    "model-licence",
+    "ai-output-copyright"
+   ]
+  },
+  {
+   "ask": "How will you steer it?",
+   "of": [
+    "controlnet",
+    "instruction-image-editing"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What if it won't fit?",
+   "of": [
+    "model-offloading",
+    "gpu-rental"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

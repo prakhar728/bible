@@ -1,0 +1,29 @@
+{
+ "id": "uppy",
+ "topic": "file-tools",
+ "name": "Uppy",
+ "when": "either",
+ "say": "A nicer upload box than the plain button",
+ "what": "A ready-made file uploader for web apps: drag and drop, previews, progress bars, and uploads that can carry on after a dropped signal. It is the front half only, so your server or storage still has to receive and check the files.",
+ "tell": "Use Uppy for the upload screen. Set restrictions (file types, size, count) in the browser and repeat every check on the server. Send big files with its tus plugin or S3 multipart, never through a plain form post. Its Companion server is only needed for imports such as Google Drive.",
+ "words": "uploader widget drag drop transloadit dashboard webcam dropzone",
+ "image": "pictures/uppy.svg",
+ "url": "https://uppy.io/",
+ "links": [
+  "drag-and-drop-upload",
+  "resumable-upload",
+  "presigned-url"
+ ],
+ "colour": "#f5a25d",
+ "pick": "Pick this for big files, resuming or importing from cloud drives.",
+ "ready": [
+  {
+   "name": "Uppy",
+   "by": "Transloadit",
+   "url": "https://uppy.io/",
+   "code": "https://github.com/transloadit/uppy",
+   "licence": "MIT",
+   "note": "Browser uploader. Hosted service is extra."
+  }
+ ]
+}

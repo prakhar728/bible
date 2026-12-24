@@ -1,0 +1,19 @@
+{
+ "id": "imagemagick",
+ "topic": "file-tools",
+ "name": "ImageMagick",
+ "when": "either",
+ "say": "Change hundreds of pictures with one command",
+ "what": "A long-standing command-line toolbox that converts, crops, draws on and combines images in a very large number of formats. It allows everything until a policy file says no, which is risky for files from strangers.",
+ "tell": "Use the magick command for conversions and batch jobs. Before it touches uploads, write a policy.xml that allows only the formats you need and limits memory, size and time, keep it updated, and run it in a sandbox. Never build the command by gluing in a user’s file name.",
+ "words": "magick convert mogrify batch command line crop formats cli",
+ "image": "pictures/imagemagick.svg",
+ "url": "https://imagemagick.org/",
+ "links": [
+  "image-processing-server",
+  "safe-command",
+  "sandboxing"
+ ],
+ "colour": "#f5a25d",
+ "pick": "Pick this for odd formats, drawing or one-off batch work."
+}

@@ -1,0 +1,41 @@
+{
+ "id": "product-photo-ai",
+ "topic": "image-ai-tools",
+ "name": "Product photos",
+ "when": "later",
+ "say": "Nice shop photos without a photo studio",
+ "what": "Using AI to place a real product in new scenes or tidy the shot. It can quietly change the colour, size, label or parts, so the buyer gets something that doesn't match.",
+ "tell": "Start from a real photo of the real item and keep its pixels: change only the background and light. Compare every result with the product. For Google Shopping, keep the metadata that marks AI-made images (IPTC TrainedAlgorithmicMedia). Don't invent features.",
+ "words": "ecommerce shop listing catalogue studio shot item backdrop",
+ "image": "pictures/product-photo-ai.svg",
+ "links": [
+  "background-generation",
+  "background-removal",
+  "ai-image-disclosure"
+ ],
+ "url": "https://support.google.com/merchants/answer/14743464",
+ "next": [
+  {
+   "ask": "How do you cut the item out?",
+   "of": [
+    "background-removal",
+    "segment-anything"
+   ]
+  },
+  {
+   "ask": "How do you add the scene?",
+   "of": [
+    "background-generation",
+    "inpainting"
+   ]
+  },
+  {
+   "ask": "Many products?",
+   "of": [
+    "batch-images"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "instruction-image-editing",
+ "topic": "image-ai-tools",
+ "name": "Instruction editing",
+ "when": "either",
+ "say": "Just tell it what to change in my photo",
+ "what": "You give a picture and a sentence such as “make the door green”, and the model edits it, with no mask to paint. It can also change things you didn't mention, especially faces and lettering.",
+ "tell": "Ask for one change at a time and say what must stay the same. Compare before and after, and keep the original. Paint a mask instead when nothing outside one area may change. Never use it to alter photos of real people without permission or photos used as evidence.",
+ "words": "edit by prompt chat to edit kontext change colour no mask",
+ "image": "pictures/instruction-image-editing.svg",
+ "pick": "Pick this for quick edits you can describe in words.",
+ "links": [
+  "inpainting",
+  "image-to-image",
+  "before-after-slider"
+ ],
+ "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B",
+ "next": [
+  {
+   "ask": "Which model edits?",
+   "of": [
+    "flux-model",
+    "qwen-image"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}
