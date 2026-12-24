@@ -1,0 +1,37 @@
+{
+ "id": "incoming-call-screen",
+ "topic": "mobile",
+ "name": "Incoming call screen",
+ "aka": [
+  "CallKit",
+  "Full-screen intent"
+ ],
+ "when": "either",
+ "say": "Make it ring even when the app is closed",
+ "what": "The full phone-style screen with answer and decline, shown for calls made inside your app. It needs special system hooks, and phones reserve it for real calls.",
+ "tell": "iOS: send a VoIP push with PushKit and report the call to CallKit straight away; never use VoIP pushes for anything else. Android: send a high-priority message, then show a call-style notification with a full-screen intent (Android 14+ limits it to calls and alarms). Stop ringing if the caller hangs up.",
+ "words": "voip push callkit pushkit ring ringing lock screen answer decline doorbell",
+ "image": "pictures/incoming-call-screen.svg",
+ "try": {
+  "off": "pictures/incoming-call-screen-off.svg",
+  "on": "pictures/incoming-call-screen-on.svg",
+  "see": "Off, a small notice slips by. On, the whole phone rings."
+ },
+ "url": "https://developer.apple.com/documentation/pushkit/responding-to-voip-notifications-from-pushkit",
+ "ready": [
+  {
+   "name": "CallKeep",
+   "by": "react-native-webrtc",
+   "url": "https://github.com/react-native-webrtc/react-native-callkeep",
+   "code": "https://github.com/react-native-webrtc/react-native-callkeep",
+   "licence": "ISC",
+   "note": "React Native. Also offers MIT."
+  }
+ ],
+ "links": [
+  "push-notification",
+  "webrtc",
+  "live-activity"
+ ],
+ "colour": "#a793f5"
+}

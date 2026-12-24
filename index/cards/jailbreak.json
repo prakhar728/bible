@@ -1,0 +1,36 @@
+{
+ "id": "jailbreak",
+ "topic": "ai-features",
+ "name": "Jailbreaking",
+ "when": "later",
+ "say": "People trick the bot into anything",
+ "what": "Wording a message so an AI drops its safety rules, often by role play. No prompt blocks every attempt, so limit what a fooled AI is able to do.",
+ "tell": "Assume someone will get through. Keep secrets out of prompts, give the model only the access it needs, screen input and output with a separate check, rate-limit or block repeat offenders, and test with known attacks before launch and after model changes.",
+ "words": "jailbreaking dan bypass trick rules ignore role play unsafe attack red team",
+ "image": "pictures/jailbreak.svg",
+ "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+ "ready": [
+  {
+   "name": "garak",
+   "by": "NVIDIA",
+   "url": "https://github.com/NVIDIA/garak",
+   "code": "https://github.com/NVIDIA/garak",
+   "licence": "Apache-2.0",
+   "note": "Tests your bot with known attacks."
+  },
+  {
+   "name": "promptfoo",
+   "by": "Promptfoo",
+   "url": "https://www.promptfoo.dev",
+   "code": "https://github.com/promptfoo/promptfoo",
+   "licence": "MIT",
+   "note": "Now OpenAI's. Uses remote servers by default."
+  }
+ ],
+ "links": [
+  "prompt-injection",
+  "guardrails",
+  "ai-persona"
+ ],
+ "colour": "#78cc8f"
+}

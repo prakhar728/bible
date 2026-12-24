@@ -1,0 +1,28 @@
+{
+ "id": "three-d-secure",
+ "topic": "payments",
+ "name": "3-D Secure",
+ "aka": [
+  "3DS",
+  "Visa Secure",
+  "Mastercard Identity Check"
+ ],
+ "when": "either",
+ "say": "The bank asks them to approve payment",
+ "what": "An extra check where the card holder's bank confirms it's really them, often in the banking app or with a code. It cuts some fraud, but some buyers drop out at that step.",
+ "tell": "Use your payment provider's checkout or SDK so it handles 3-D Secure, and treat a payment as unfinished until the provider confirms it, by webhook. Test a card that needs the check and one that fails it. Some regions require it for many card payments; ask your provider which.",
+ "words": "3ds verification code otp sca bank confirm authentication visa secure",
+ "image": "pictures/three-d-secure.svg",
+ "try": {
+  "off": "pictures/three-d-secure-off.svg",
+  "on": "pictures/three-d-secure-on.svg",
+  "see": "Off, the card goes straight through. On, the bank asks first."
+ },
+ "url": "https://docs.stripe.com/payments/3d-secure",
+ "links": [
+  "hosted-checkout",
+  "two-factor",
+  "chargeback"
+ ],
+ "colour": "#78cc8f"
+}

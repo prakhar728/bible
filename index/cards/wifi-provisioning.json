@@ -1,0 +1,28 @@
+{
+ "id": "wifi-provisioning",
+ "topic": "hardware",
+ "name": "Wi-Fi provisioning",
+ "when": "either",
+ "say": "Get my gadget onto the home Wi-Fi",
+ "what": "The first-time setup that hands a screenless gadget the Wi-Fi name and password, from a phone over Bluetooth or a temporary hotspot. Done badly, others can read them.",
+ "tell": "Don't hard-code the password. Use your chip maker's provisioning (ESP32: Espressif's Unified Provisioning over Bluetooth LE or SoftAP) with security on and a per-device secret, say clearly if it failed, and give a button to start over.",
+ "words": "setup password headless smart device first time hotspot softap onboarding iot",
+ "image": "pictures/wifi-provisioning.svg",
+ "url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/provisioning/provisioning.html",
+ "ready": [
+  {
+   "name": "WiFiManager",
+   "by": "tzapu",
+   "url": "https://github.com/tzapu/WiFiManager",
+   "code": "https://github.com/tzapu/WiFiManager",
+   "licence": "MIT",
+   "note": "Arduino ESP. Set a setup-network password."
+  }
+ ],
+ "links": [
+  "captive-portal",
+  "esp32",
+  "ota-update"
+ ],
+ "colour": "#78cc8f"
+}

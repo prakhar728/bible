@@ -1,0 +1,41 @@
+{
+ "id": "pdf-text-extraction",
+ "topic": "documents",
+ "name": "PDF text extraction",
+ "when": "either",
+ "say": "The words come out jumbled from my PDF",
+ "what": "Pulling the words out of a PDF. A PDF stores where letters sit on the page, not paragraphs, so columns and tables can come out mixed up, and scans give nothing without OCR.",
+ "tell": "Use a PDF library that knows letter positions, not a plain string search. Check the output on your real files: columns, tables, headers and hyphens. If a page has no text, run OCR. Keep page numbers so answers can point back.",
+ "words": "parse read copy text from pdf scrambled columns reading order import pdfminer",
+ "image": "pictures/pdf-text-extraction.svg",
+ "try": {
+  "off": "pictures/pdf-text-extraction-off.svg",
+  "on": "pictures/pdf-text-extraction-on.svg",
+  "see": "Off, the two columns get shuffled together. On, each reads whole."
+ },
+ "url": "https://pypdf.readthedocs.io/en/stable/user/extract-text.html",
+ "ready": [
+  {
+   "name": "pdfplumber",
+   "by": "jsvine",
+   "url": "https://github.com/jsvine/pdfplumber",
+   "code": "https://github.com/jsvine/pdfplumber",
+   "licence": "MIT",
+   "note": "Python. Good with tables and positions."
+  },
+  {
+   "name": "PDF.js",
+   "by": "Mozilla",
+   "url": "https://mozilla.github.io/pdf.js/",
+   "code": "https://github.com/mozilla/pdf.js",
+   "licence": "Apache-2.0",
+   "note": "JavaScript. Gives text with positions."
+  }
+ ],
+ "links": [
+  "ocr",
+  "searchable-pdf",
+  "chunking"
+ ],
+ "colour": "#f98b74"
+}

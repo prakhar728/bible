@@ -1,0 +1,23 @@
+{
+ "id": "scheduled-notification",
+ "topic": "mobile",
+ "name": "Scheduled notification",
+ "when": "either",
+ "say": "Buzz me at 7, even with no internet",
+ "what": "The app tells the phone ahead of time to show an alert at a set moment, so no server or signal is needed. Phones may delay it to save battery, and people must allow it.",
+ "tell": "Schedule it on the device (iOS: UNUserNotificationCenter; Android: AlarmManager; Expo: scheduleNotificationAsync) and ask permission first. Cancel or replace it when the plan changes. Android: exact times need an extra permission, and alarms must be set again after a restart.",
+ "words": "alarm offline local timed alert habit todo buzz remind clock",
+ "image": "pictures/scheduled-notification.svg",
+ "try": {
+  "off": "pictures/scheduled-notification-off.svg",
+  "on": "pictures/scheduled-notification-on.svg",
+  "see": "No signal in both. On, the phone still rings at 7 by itself."
+ },
+ "url": "https://developer.apple.com/documentation/usernotifications/scheduling-a-notification-locally-from-your-app",
+ "links": [
+  "system-notification",
+  "push-notification",
+  "reminder"
+ ],
+ "colour": "#a793f5"
+}

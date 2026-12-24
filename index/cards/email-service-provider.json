@@ -1,0 +1,32 @@
+{
+ "id": "email-service-provider",
+ "topic": "notifications",
+ "name": "Email sending service",
+ "aka": [
+  "ESP",
+  "Email service provider"
+ ],
+ "when": "now",
+ "say": "What actually sends thousands of emails?",
+ "what": "A company or server that delivers your app's email and reports bounces and complaints. Sending from your own laptop or web server tends to land in spam.",
+ "tell": "Send through an email service's API, not your own server. Verify your domain, set SPF, DKIM and DMARC, keep the API key on the server, queue bulk sends within its rate limit and handle its bounce and complaint webhooks.",
+ "words": "esp smtp bulk mail api newsletter delivery ses mass send",
+ "image": "pictures/email-service-provider.svg",
+ "url": "https://docs.aws.amazon.com/ses/latest/dg/Welcome.html",
+ "ready": [
+  {
+   "name": "Postal",
+   "by": "Postal",
+   "url": "https://github.com/postalserver/postal",
+   "code": "https://github.com/postalserver/postal",
+   "licence": "MIT",
+   "note": "Run your own. Needs mail server know-how."
+  }
+ ],
+ "links": [
+  "transactional-email",
+  "email-authentication",
+  "bounce-handling"
+ ],
+ "colour": "#f98b74"
+}
