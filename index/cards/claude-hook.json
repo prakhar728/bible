@@ -1,0 +1,23 @@
+{
+ "id": "claude-hook",
+ "topic": "claude-code",
+ "name": "Hook",
+ "when": "later",
+ "say": "Always run this after every edit, no excuses",
+ "what": "Your own command that runs by itself at set moments, such as after a file edit or before a command. Unlike a written instruction, the model can't forget it. It runs on your machine, so read hooks you copy.",
+ "tell": "For things that must happen every time, add a hook to .claude/settings.json (in Claude Code you can ask Claude to write it): PostToolUse on Edit|Write to run the formatter, PreToolUse exiting with code 2 to block an action. Check it with /hooks.",
+ "words": "hooks automatic trigger after edit before command format lint notify enforce settings.json",
+ "image": "pictures/claude-hook.svg",
+ "url": "https://code.claude.com/docs/en/hooks-guide",
+ "links": [
+  "permission-rules",
+  "claude-md",
+  "claude-plugin"
+ ],
+ "try": {
+  "off": "pictures/claude-hook-off.svg",
+  "on": "pictures/claude-hook-on.svg",
+  "see": "The same messy edit. On, a formatter runs by itself and tidies it."
+ },
+ "colour": "#a793f5"
+}

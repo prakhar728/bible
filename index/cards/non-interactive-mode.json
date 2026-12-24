@@ -1,0 +1,22 @@
+{
+ "id": "non-interactive-mode",
+ "topic": "claude-code",
+ "name": "Non-interactive mode",
+ "when": "later",
+ "say": "Run it from my script, no chatting",
+ "what": "One prompt goes in, the answer comes out, and it exits. Used in scripts and build pipelines. Nobody is there to approve things, so say up front which tools it may use.",
+ "tell": "Call claude -p \"your prompt\". Allow only the tools needed with --allowedTools, and add --output-format json when a program reads the result. In CI, --bare skips loading hooks, skills, MCP and CLAUDE.md, but needs an API key.",
+ "words": "claude -p print mode script CI pipeline automation command line unattended",
+ "image": "pictures/non-interactive-mode.svg",
+ "url": "https://code.claude.com/docs/en/headless",
+ "links": [
+  "scheduled-task",
+  "permission-rules",
+  "command-line-tool"
+ ],
+ "aka": [
+  "Headless mode",
+  "Print mode"
+ ],
+ "colour": "#a793f5"
+}

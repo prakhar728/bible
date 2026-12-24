@@ -1,0 +1,21 @@
+{
+ "id": "agent-skill",
+ "topic": "claude-code",
+ "name": "Skill",
+ "when": "later",
+ "say": "Teach it our way of doing this, just once",
+ "what": "A saved how-to that Claude opens only when a task calls for it, or when you type its name after a slash. Write down the steps it couldn't work out alone.",
+ "tell": "Save the steps in .claude/skills/<name>/SKILL.md, with a description at the top saying when to use it (~/.claude/skills/ for all your projects). For anything with side effects, such as a release, add disable-model-invocation: true so only you can start it.",
+ "words": "skills SKILL.md recipe playbook procedure custom command teach how-to workflow",
+ "image": "pictures/agent-skill.svg",
+ "url": "https://code.claude.com/docs/en/skills",
+ "links": [
+  "claude-md",
+  "claude-plugin",
+  "subagent"
+ ],
+ "aka": [
+  "Agent Skill"
+ ],
+ "colour": "#a793f5"
+}

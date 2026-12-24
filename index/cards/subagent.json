@@ -1,0 +1,23 @@
+{
+ "id": "subagent",
+ "topic": "claude-code",
+ "name": "Subagent",
+ "when": "later",
+ "say": "Send a helper so my chat stays clean",
+ "what": "A helper with its own fresh memory does a side job, such as searching many files, and returns only a summary. It costs extra tokens and doesn't know what you discussed.",
+ "tell": "For wide searches, long logs or an unbiased review, ask Claude to use a subagent and return a short summary. For a helper you reuse, add .claude/agents/<name>.md with a name, a description and only the tools it needs.",
+ "words": "helper delegate side task research parallel context sub agent assistant worker",
+ "image": "pictures/subagent.svg",
+ "url": "https://code.claude.com/docs/en/sub-agents",
+ "links": [
+  "git-worktree",
+  "compaction",
+  "ai-agent"
+ ],
+ "try": {
+  "off": "pictures/subagent-off.svg",
+  "on": "pictures/subagent-on.svg",
+  "see": "Watch your chat's memory bar. On, the helper does the heavy reading."
+ },
+ "colour": "#a793f5"
+}

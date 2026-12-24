@@ -1,0 +1,25 @@
+{
+ "id": "git-worktree",
+ "topic": "claude-code",
+ "name": "Git worktree",
+ "when": "later",
+ "say": "Two of them working without clashing",
+ "what": "A second copy of your project folder on its own branch, sharing the same history. Each session edits its own files. A new copy lacks ignored files such as .env, and you still merge the results.",
+ "tell": "Run each parallel task in its own worktree (Claude Code: claude --worktree <name>). Add .claude/worktrees/ to .gitignore, install dependencies in the new copy, and list needed ignored files in .worktreeinclude.",
+ "words": "parallel sessions multiple agents at once branches isolate conflicts overwrite side by side",
+ "image": "pictures/git-worktree.svg",
+ "url": "https://code.claude.com/docs/en/worktrees",
+ "links": [
+  "subagent",
+  "diff-view"
+ ],
+ "aka": [
+  "Worktree"
+ ],
+ "try": {
+  "off": "pictures/git-worktree-off.svg",
+  "on": "pictures/git-worktree-on.svg",
+  "see": "Off, two sessions overwrite one file. On, each has its own copy."
+ },
+ "colour": "#a793f5"
+}

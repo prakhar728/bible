@@ -1,0 +1,27 @@
+{
+ "id": "checkpointing",
+ "topic": "claude-code",
+ "name": "Checkpointing",
+ "when": "now",
+ "say": "Undo everything it just did",
+ "what": "Claude Code saves a restore point at each prompt, so you can roll back its file edits, the chat, or both. A file changed only by shell commands isn't tracked, and it doesn't replace git.",
+ "tell": "Run /rewind (or press Esc twice on an empty input), pick the prompt before things went wrong, and restore code, conversation or both. Commit to git before large changes, since database changes and deleted files may not come back.",
+ "words": "rewind undo restore go back revert esc esc mistake",
+ "image": "pictures/checkpointing.svg",
+ "url": "https://code.claude.com/docs/en/checkpointing",
+ "links": [
+  "git-worktree",
+  "undo-redo",
+  "resume-session"
+ ],
+ "aka": [
+  "Checkpoint",
+  "Rewind"
+ ],
+ "try": {
+  "off": "pictures/checkpointing-off.svg",
+  "on": "pictures/checkpointing-on.svg",
+  "see": "A change breaks the app. On, one rewind brings the working one back."
+ },
+ "colour": "#a793f5"
+}

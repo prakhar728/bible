@@ -1,0 +1,23 @@
+{
+ "id": "verification-check",
+ "topic": "claude-code",
+ "name": "Verification loop",
+ "when": "now",
+ "say": "It says it works but it doesn't",
+ "what": "Give Claude something it can run that says pass or fail, such as tests, a build or a screenshot to compare. It then fixes and reruns until it passes. A weak check still lets bugs through.",
+ "tell": "Include the check in the request: run the tests after and keep going until they pass. Ask to see the command and its output, or the screenshot, rather than a claim of success. A Stop hook can enforce it.",
+ "words": "verify test itself check its work self correct claims done broken proof evidence",
+ "image": "pictures/verification-check.svg",
+ "url": "https://code.claude.com/docs/en/best-practices#give-claude-a-check-to-run",
+ "links": [
+  "acceptance-criteria",
+  "claude-hook",
+  "unit-test"
+ ],
+ "try": {
+  "off": "pictures/verification-check-off.svg",
+  "on": "pictures/verification-check-on.svg",
+  "see": "Off, “done” hides a bug. On, it runs the test, sees it fail and fixes it."
+ },
+ "colour": "#a793f5"
+}

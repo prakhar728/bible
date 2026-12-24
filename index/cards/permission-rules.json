@@ -1,0 +1,22 @@
+{
+ "id": "permission-rules",
+ "topic": "claude-code",
+ "name": "Permission rules",
+ "when": "later",
+ "say": "Let it run tests but never delete stuff",
+ "what": "A list in settings of what may run without asking, what must ask, and what is blocked. Deny beats ask, and ask beats allow. Rules match the command, not the intent, so a script can slip past.",
+ "tell": "In .claude/settings.json, add safe commands to permissions.allow, such as \"Bash(npm test)\", and add secrets and risky actions to permissions.deny, such as \"Read(./.env)\". Review them with /permissions. Use the sandbox for a limit the operating system enforces.",
+ "words": "allowlist whitelist denylist allow deny ask settings block commands safety",
+ "image": "pictures/permission-rules.svg",
+ "url": "https://code.claude.com/docs/en/permissions",
+ "links": [
+  "permission-mode",
+  "claude-hook",
+  "sandboxing"
+ ],
+ "aka": [
+  "Allowlist",
+  "Allow and deny rules"
+ ],
+ "colour": "#a793f5"
+}

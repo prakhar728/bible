@@ -48,15 +48,15 @@ if '--online' in sys.argv:
             if c == '200': return
         return f'{urls[u]}: {c} {u}'
     def repo(r):
-        x = subprocess.run(['gh', 'api', f'repos/{r}', '-q', '[.license.spdx_id, .archived, .pushed_at[:4], .stargazers_count] | @csv'], capture_output=True, text=True)
+        x = subprocess.run(['gh', 'api', '--cache', '12h', f'repos/{r}', '-q', '[.license.spdx_id, .archived, .pushed_at[:4], .stargazers_count] | @csv'], capture_output=True, text=True)
         if x.returncode: return [f'{repos[r][0][0]}: no such repository {r}']
         l, arch, year, stars = x.stdout.strip().replace('"', '').split(','); out = []
         if arch == 'true': out.append(f'{repos[r][0][0]}: {r} is archived')
         if int(stars) < 300: W.append(f'{repos[r][0][0]}: {r} has only {stars} stars')
         if int(year) < 2024: out.append(f'{repos[r][0][0]}: {r} has not changed since {year}')
         if l in ('', 'NOASSERTION'):  # GitHub can't name it: does the licence file itself match what the card says?
-            raw = lambda f: subprocess.run(['gh', 'api', '-H', 'Accept: application/vnd.github.raw', f'repos/{r}/{f}'], capture_output=True, text=True).stdout
-            t = ' '.join((raw('license') + ''.join(raw('contents/' + f) for f in [f for f in subprocess.run(['gh', 'api', f'repos/{r}/contents', '--jq', '.[].name'], capture_output=True, text=True).stdout.split('\n') if f.upper().startswith(('LICENSE', 'LICENCE', 'COPYING'))][:6])).split()).lower()
+            raw = lambda f: subprocess.run(['gh', 'api', '--cache', '12h', '-H', 'Accept: application/vnd.github.raw', f'repos/{r}/{f}'], capture_output=True, text=True).stdout
+            t = ' '.join((raw('license') + ''.join(raw('contents/' + f) for f in [f for f in subprocess.run(['gh', 'api', '--cache', '12h', f'repos/{r}/contents', '--jq', '.[].name'], capture_output=True, text=True).stdout.split('\n') if f.upper().startswith(('LICENSE', 'LICENCE', 'COPYING'))][:6])).split()).lower()
             say = {'GPL-2.0': 'gnu general public license', 'LGPL-2.1': 'lesser general public license', 'LGPL-3.0': 'lesser general public license', 'MIT-0': 'permission is hereby granted, free of charge', 'MIT': 'permission is hereby granted, free of charge', 'Apache-2.0': 'apache license', 'BSD-3-Clause': 'neither the name of', 'BSD-2-Clause': 'redistribution and use in source and binary forms', 'ISC': 'permission to use, copy, modify, and/or distribute', 'MPL-2.0': 'mozilla public license', 'GPL-3.0': 'gnu general public license', 'AGPL-3.0': 'gnu affero general public license'}
             return out + [f'{i}: {r} licence file does not read as {c}' for i, c in repos[r] if c not in say or say[c] not in t]
         return out + [f'{i}: {r} licence is {l or "missing"}, card says {c}' for i, c in repos[r] if c != l]
