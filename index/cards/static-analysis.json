@@ -1,0 +1,40 @@
+{
+ "id": "static-analysis",
+ "topic": "security",
+ "name": "Static code analysis",
+ "aka": [
+  "SAST",
+  "Static analysis"
+ ],
+ "when": "later",
+ "say": "Spot security holes by reading my code",
+ "what": "A tool reads your code without running it and flags risky patterns, such as input glued into a database query. It raises false alarms and misses many flaws, like broken permissions.",
+ "tell": "Run a static security scanner on every pull request, fail only on new high-severity findings, triage and record false alarms, and keep it alongside code review and testing: a clean report does not prove the code is safe.",
+ "words": "sast security scanner semgrep code scanning vulnerabilities analyse source without running",
+ "image": "pictures/static-analysis.svg",
+ "url": "https://community.owasp.org/Source_Code_Analysis_Tools",
+ "ready": [
+  {
+   "name": "Semgrep",
+   "by": "Semgrep",
+   "url": "https://semgrep.dev",
+   "code": "https://github.com/semgrep/semgrep",
+   "licence": "LGPL-2.1",
+   "note": "Rules licensed apart. --metrics=off: no stats"
+  },
+  {
+   "name": "Bandit",
+   "by": "PyCQA",
+   "url": "https://bandit.readthedocs.io",
+   "code": "https://github.com/PyCQA/bandit",
+   "licence": "Apache-2.0",
+   "note": "Security checks for Python code."
+  }
+ ],
+ "links": [
+  "linter",
+  "dependency-scanning",
+  "ai-code-review"
+ ],
+ "colour": "#f98b74"
+}

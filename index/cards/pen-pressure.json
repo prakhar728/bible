@@ -1,0 +1,36 @@
+{
+ "id": "pen-pressure",
+ "topic": "mobile",
+ "name": "Pen pressure",
+ "aka": [
+  "Pressure sensitivity"
+ ],
+ "when": "later",
+ "say": "Press harder, get a thicker line",
+ "what": "A stylus reports how hard you press, and the app turns that into thicker or darker lines. A mouse, and many fingers, give no real pressure, so drawing must work without it.",
+ "tell": "Read PointerEvent.pressure (0 to 1) along with pointerType, and map it to width or opacity with a gentle curve. Devices without pressure report 0.5 while pressed, so use a normal width for them.",
+ "words": "pressure sensitivity stylus apple pencil thicker line force tablet drawing brush",
+ "image": "pictures/pen-pressure.svg",
+ "try": {
+  "off": "pictures/pen-pressure-off.svg",
+  "on": "pictures/pen-pressure-on.svg",
+  "see": "Same stylus, same pressing. On, the line swells where pressed."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/PointerEvent/pressure",
+ "ready": [
+  {
+   "name": "perfect-freehand",
+   "by": "Steve Ruiz",
+   "url": "https://perfectfreehand.com",
+   "code": "https://github.com/steveruizok/perfect-freehand",
+   "licence": "MIT",
+   "note": "Uses real pressure or fakes it by speed."
+  }
+ ],
+ "links": [
+  "palm-rejection",
+  "stroke-smoothing",
+  "signature-pad"
+ ],
+ "colour": "#a793f5"
+}

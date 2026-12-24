@@ -1,0 +1,52 @@
+{
+ "id": "mesh-compression",
+ "topic": "graphics-3d",
+ "name": "Mesh compression",
+ "aka": [
+  "Geometry compression"
+ ],
+ "when": "later",
+ "say": "My 3D shoe takes ages to load",
+ "what": "Packs a 3D model’s points and triangles much smaller, so it downloads faster. The page needs a matching decoder and unpacking takes a moment. It does not shrink textures, often the bigger part.",
+ "tell": "Check what makes the model big first. Compress geometry with meshopt or Draco, and compress or resize textures separately. Ship the matching decoder (three.js: setDRACOLoader or setMeshoptDecoder), then compare size and load time.",
+ "words": "draco meshopt glb smaller 3d file slow loading geometry shrink optimise",
+ "image": "pictures/mesh-compression.svg",
+ "try": {
+  "off": "pictures/mesh-compression-off.svg",
+  "on": "pictures/mesh-compression-on.svg",
+  "see": "The same model and network. On, a shape-heavy model arrives sooner."
+ },
+ "url": "https://meshoptimizer.org/gltf/",
+ "ready": [
+  {
+   "name": "meshoptimizer",
+   "by": "Arseny Kapoulkine",
+   "url": "https://meshoptimizer.org/",
+   "code": "https://github.com/zeux/meshoptimizer",
+   "licence": "MIT",
+   "note": "Has gltfpack, a command-line squeezer."
+  },
+  {
+   "name": "Draco",
+   "by": "Google",
+   "url": "https://google.github.io/draco/",
+   "code": "https://github.com/google/draco",
+   "licence": "Apache-2.0",
+   "note": "Shrinks meshes and point clouds."
+  },
+  {
+   "name": "glTF Transform",
+   "by": "Don McCurdy",
+   "url": "https://gltf-transform.dev",
+   "code": "https://github.com/donmccurdy/glTF-Transform",
+   "licence": "MIT",
+   "note": "Scripts Draco, meshopt and textures."
+  }
+ ],
+ "links": [
+  "gltf",
+  "level-of-detail",
+  "mesh"
+ ],
+ "colour": "#74a9f7"
+}

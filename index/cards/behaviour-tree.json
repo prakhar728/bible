@@ -1,0 +1,39 @@
+{
+ "id": "behaviour-tree",
+ "topic": "games",
+ "name": "Behaviour tree",
+ "aka": [
+  "Behavior tree"
+ ],
+ "when": "either",
+ "say": "The baddie should decide what to do next",
+ "what": "A game character’s choices drawn as a tree: it is checked from the top over and over, and the first branch that works wins. Easier to grow than a tangle of if-statements.",
+ "seen": "Used for the characters in Halo.",
+ "tell": "Model the character's decisions as a behaviour tree: selector nodes try children until one succeeds, sequence nodes run them in order, leaves check or act and return success, failure or running. Tick it regularly and draw the active branch for debugging.",
+ "words": "behavior bt enemy ai npc decisions game brain selector sequence robot logic",
+ "image": "pictures/behaviour-tree.svg",
+ "url": "https://en.wikipedia.org/wiki/Behavior_tree_(artificial_intelligence,_robotics_and_control)",
+ "ready": [
+  {
+   "name": "LimboAI",
+   "by": "Serhii Snitsaruk",
+   "url": "https://limboai.readthedocs.io/",
+   "code": "https://github.com/limbonaut/limboai",
+   "licence": "MIT",
+   "note": "For Godot 4. Visual editor, debugger."
+  },
+  {
+   "name": "BehaviorTree.CPP",
+   "by": "Davide Faconti",
+   "url": "https://behaviortree.dev",
+   "code": "https://github.com/BehaviorTree/BehaviorTree.CPP",
+   "licence": "MIT",
+   "note": "C++. Aimed at robots, fits games too."
+  }
+ ],
+ "links": [
+  "finite-state-machine",
+  "dialogue-tree"
+ ],
+ "colour": "#f98b74"
+}

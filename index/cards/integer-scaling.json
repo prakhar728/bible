@@ -1,0 +1,26 @@
+{
+ "id": "integer-scaling",
+ "topic": "games",
+ "name": "Integer scaling",
+ "aka": [
+  "Pixel-perfect scaling"
+ ],
+ "when": "now",
+ "say": "My pixel art looks wonky and uneven",
+ "what": "Enlarges pixel art only by whole numbers (2×, 3×), so every pixel stays the same size. At 2.5× some come out wider than others. The cost: black borders on some screens.",
+ "tell": "Render at a fixed low resolution (640×360 fits 720p, 1080p, 1440p and 4K exactly), scale by the largest whole number that fits, centre it with bars, and use nearest-neighbour filtering (CSS: image-rendering: pixelated). Allow for the device pixel ratio.",
+ "words": "pixel perfect blurry pixels nearest neighbour crisp sharp upscale retro uneven",
+ "image": "pictures/integer-scaling.svg",
+ "try": {
+  "off": "pictures/integer-scaling-off.svg",
+  "on": "pictures/integer-scaling-on.svg",
+  "see": "The same tiles. Off, columns differ in width. On, all match."
+ },
+ "url": "https://docs.godotengine.org/en/stable/tutorials/rendering/multiple_resolutions.html",
+ "links": [
+  "pixel-art",
+  "pixel-font",
+  "sprite-sheet"
+ ],
+ "colour": "#f98b74"
+}

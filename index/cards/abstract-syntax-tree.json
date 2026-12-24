@@ -1,0 +1,40 @@
+{
+ "id": "abstract-syntax-tree",
+ "topic": "code-basics",
+ "name": "Abstract syntax tree",
+ "aka": [
+  "AST",
+  "Syntax tree"
+ ],
+ "when": "later",
+ "say": "Let it understand code, not just text",
+ "what": "Code turned into a tree of its parts: this is a function, this a sum, these its two sides. Linters and formatters work on it. It drops details such as extra brackets.",
+ "tell": "To analyse or rewrite code, parse it into an abstract syntax tree with a real parser for that language and walk the nodes; do not use find-and-replace or regular expressions. Edit through a tool that keeps comments and formatting.",
+ "words": "ast parse parser code structure nodes codemod refactor sitter",
+ "image": "pictures/abstract-syntax-tree.svg",
+ "url": "https://en.wikipedia.org/wiki/Abstract_syntax_tree",
+ "ready": [
+  {
+   "name": "AST Explorer",
+   "by": "Felix Kling",
+   "url": "https://astexplorer.net/",
+   "code": "https://github.com/fkling/astexplorer",
+   "licence": "MIT",
+   "note": "Paste code, see its tree. Updates rare."
+  },
+  {
+   "name": "Tree-sitter",
+   "by": "Max Brunsfeld and others",
+   "url": "https://tree-sitter.github.io",
+   "code": "https://github.com/tree-sitter/tree-sitter",
+   "licence": "MIT",
+   "note": "Parsers that keep every bracket and comma."
+  }
+ ],
+ "links": [
+  "linter",
+  "code-formatter",
+  "regular-expression"
+ ],
+ "colour": "#78cc8f"
+}

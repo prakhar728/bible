@@ -1,0 +1,31 @@
+{
+ "id": "dmx-lighting",
+ "topic": "hardware",
+ "name": "DMX lighting",
+ "aka": [
+  "DMX512"
+ ],
+ "when": "either",
+ "say": "Make the party lights follow the music",
+ "what": "The common wired language of stage lights (DMX512). A controller sends up to 512 values per “universe”, and each lamp listens on its own channels. It is not meant for dangerous gear.",
+ "tell": "Control lights over DMX512 with a USB or network interface: set each lamp's start address, map its channels from the manual and end the cable with a 120 Ω terminator. DMX carries control signals only; leave mains wiring to an electrician. Limit flashing.",
+ "words": "dmx512 stage lights disco party light show fixtures universe channels theatre band",
+ "image": "pictures/dmx-lighting.svg",
+ "url": "https://en.wikipedia.org/wiki/DMX512",
+ "ready": [
+  {
+   "name": "QLC+",
+   "by": "Massimo Callegari and others",
+   "url": "https://github.com/mcallegari/qlcplus",
+   "code": "https://github.com/mcallegari/qlcplus",
+   "licence": "Apache-2.0",
+   "note": "Free light control desk for computers."
+  }
+ ],
+ "links": [
+  "midi",
+  "addressable-led-strip",
+  "audio-visualizer"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "crt-effect",
+ "topic": "visual-effects",
+ "name": "CRT effect",
+ "aka": [
+  "CRT filter",
+  "CRT shader"
+ ],
+ "when": "either",
+ "say": "Make it look like an old arcade screen",
+ "what": "Imitates a tube television: scanlines, a curved face, a soft glow and darkened corners. Lovely for retro games, but it dims and blurs small text.",
+ "tell": "Apply CRT as one final shader over the whole frame: scanlines, slight barrel curve, vignette and a little glow. Keep it subtle, keep text readable, offer an off switch, and map pointer positions through the same curve.",
+ "words": "retro tv tube curved screen arcade filter old school monitor vhs",
+ "image": "pictures/crt-effect.svg",
+ "try": {
+  "off": "pictures/crt-effect-off.svg",
+  "on": "pictures/crt-effect-on.svg",
+  "see": "The same scene. On, it curves, glows and gets scanlines."
+ },
+ "url": "https://docs.libretro.com/shader/crt/",
+ "ready": [
+  {
+   "name": "PixiJS Filters",
+   "by": "PixiJS team",
+   "url": "https://pixijs.io/filters/docs/CRTFilter.html",
+   "code": "https://github.com/pixijs/filters",
+   "licence": "MIT",
+   "note": "CRTFilter for PixiJS 2D apps."
+  }
+ ],
+ "links": [
+  "scanlines",
+  "post-processing",
+  "chromatic-aberration"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "palm-rejection",
+ "topic": "mobile",
+ "name": "Palm rejection",
+ "when": "later",
+ "say": "My resting hand keeps drawing blobs",
+ "what": "Ignoring the side of your hand on the screen while you write with a pen. Devices do much of it, not always perfectly, so a drawing app should handle it too.",
+ "tell": "For pen drawing, set touch-action: none on the drawing area, check pointerType, and once a pen is in use draw only with it (keep fingers for pan and zoom, with a finger-drawing switch). Undo a stroke that ends in pointercancel.",
+ "words": "hand resting on screen stray marks stylus writing tablet accidental touch ignore",
+ "image": "pictures/palm-rejection.svg",
+ "try": {
+  "off": "pictures/palm-rejection-off.svg",
+  "on": "pictures/palm-rejection-on.svg",
+  "see": "Same hand, same word. On, only the pen leaves marks."
+ },
+ "url": "https://www.w3.org/TR/pointerevents3/",
+ "links": [
+  "pen-pressure",
+  "touch-target",
+  "signature-pad"
+ ],
+ "colour": "#a793f5"
+}

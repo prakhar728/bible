@@ -1,0 +1,28 @@
+{
+ "id": "point-in-polygon",
+ "topic": "maps",
+ "name": "Point in polygon",
+ "when": "either",
+ "say": "Is this spot inside the area I drew?",
+ "what": "Checks whether a point falls inside an outline, such as a delivery zone. One method counts how often a line from the point crosses the edge: odd means inside. Points on the edge need a rule.",
+ "tell": "Test points against polygons with a geometry library (Turf: booleanPointInPolygon). Mind coordinate order (GeoJSON is longitude, latitude), handle holes and multi-part areas, decide what on the edge means, and pre-filter by bounding box when there are many.",
+ "words": "inside area zone check location boundary crossing contains shape border",
+ "image": "pictures/point-in-polygon.svg",
+ "url": "https://en.wikipedia.org/wiki/Point_in_polygon",
+ "ready": [
+  {
+   "name": "Turf",
+   "by": "Turf team",
+   "url": "https://turfjs.org/docs/api/booleanPointInPolygon",
+   "code": "https://github.com/Turfjs/turf",
+   "licence": "MIT",
+   "note": "JavaScript. Works on GeoJSON."
+  }
+ ],
+ "links": [
+  "geofence",
+  "geojson",
+  "spatial-index"
+ ],
+ "colour": "#78cc8f"
+}
