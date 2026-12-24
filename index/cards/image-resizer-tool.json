@@ -1,0 +1,62 @@
+{
+ "id": "image-resizer-tool",
+ "topic": "small-tools",
+ "name": "Image resizer",
+ "when": "now",
+ "say": "Make this photo smaller so I can send it",
+ "what": "A page where you drop a picture, pick a size and download a lighter copy. It can all happen in the browser, so photos never leave the device. Making a small picture bigger will not add detail.",
+ "tell": "First version: drop one image, set width (keep the shape locked), show the new file size, download as JPEG or WebP. Draw it on a canvas and export with toBlob, in a Web Worker for big files. Never upload the photo.",
+ "words": "compress shrink photo size crop reduce kb mb bulk",
+ "image": "pictures/image-resizer-tool.svg",
+ "links": [
+  "image-resizing",
+  "file-converter-tool"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/toBlob",
+ "ready": [
+  {
+   "name": "Squoosh",
+   "by": "Google Chrome Labs",
+   "url": "https://squoosh.app",
+   "code": "https://github.com/GoogleChromeLabs/squoosh",
+   "licence": "Apache-2.0",
+   "note": "Stays local; has analytics; quiet since 2024."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "drag-and-drop-upload",
+    "before-after-slider"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What builds it?",
+   "of": [
+    "app-builder-ai",
+    "coding-agent",
+    "vite"
+   ]
+  },
+  {
+   "ask": "Where does it live?",
+   "of": [
+    "github-pages",
+    "netlify",
+    "cloudflare-workers",
+    "vercel"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "offline-mode",
+    "photo-metadata"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "pdf-tools-site",
+ "topic": "small-tools",
+ "name": "PDF tools site",
+ "when": "now",
+ "say": "Merge, split and shrink my PDFs",
+ "what": "A site with one page per PDF job: merge, split, rotate, compress. Much of it can run in the browser, so private papers stay on the device. Editing the words inside a PDF is far harder.",
+ "tell": "First version: merge only. Drop files, drag to reorder, download one PDF, done in the browser (pdf-lib can do it). Say plainly that files never leave the device, and only if true. Test encrypted and huge files.",
+ "words": "split compress combine pages rotate sign online",
+ "image": "pictures/pdf-tools-site.svg",
+ "links": [
+  "pdf-merge",
+  "file-converter-tool",
+  "pdf-lib"
+ ],
+ "url": "https://pdf-lib.js.org/",
+ "ready": [
+  {
+   "name": "Stirling PDF",
+   "by": "Stirling-Tools",
+   "url": "https://stirling.com",
+   "code": "https://github.com/Stirling-Tools/Stirling-PDF",
+   "licence": "MIT",
+   "note": "Self-hosted. Open-core: some parts paid."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What builds it?",
+   "of": [
+    "app-builder-ai",
+    "coding-agent",
+    "vite"
+   ]
+  },
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "drag-and-drop-upload",
+    "drag-to-reorder",
+    "progress-bar"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Where does it live?",
+   "of": [
+    "github-pages",
+    "netlify",
+    "cloudflare-workers",
+    "vercel"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

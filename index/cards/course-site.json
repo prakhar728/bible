@@ -1,0 +1,72 @@
+{
+ "id": "course-site",
+ "topic": "website-kinds",
+ "name": "Course site",
+ "when": "either",
+ "say": "A website where people take my lessons",
+ "what": "A site with lessons in order, progress and often payment. Logins and video make it much more than a page, so a hosted platform can save months.",
+ "tell": "Smallest first version: sell or share one short course: a few lessons, a way to mark them done and a way to ask questions. Add captions to video. Test demand before building your own player.",
+ "words": "online course lessons teach e-learning academy school membership training",
+ "image": "pictures/course-site.svg",
+ "pick": "Pick this if people learn in steps.",
+ "links": [
+  "lms",
+  "course-structure"
+ ],
+ "ready": [
+  {
+   "name": "Frappe Learning",
+   "by": "Frappe",
+   "url": "https://docs.frappe.io/learning/setup-guide/your-first-steps-with-frappe-learning",
+   "code": "https://github.com/frappe/lms",
+   "licence": "AGPL-3.0",
+   "note": "Full course platform to self-host. AGPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "lms",
+    "course-structure",
+    "self-paced-course",
+    "course-enrolment",
+    "video-player",
+    "paywall"
+   ]
+  },
+  {
+   "ask": "What should build it?",
+   "of": [
+    "website-builder",
+    "wordpress",
+    "nextjs",
+    "sveltekit"
+   ]
+  },
+  {
+   "ask": "Not included? Where to host it?",
+   "of": [
+    "hosting-provider",
+    "vercel",
+    "netlify"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "custom-domain",
+    "open-graph-image",
+    "meta-tags",
+    "favicon",
+    "404-page",
+    "web-analytics",
+    "accessibility-audit",
+    "core-web-vitals"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "certificate-maker",
+ "topic": "small-tools",
+ "name": "Certificate maker",
+ "when": "now",
+ "say": "Put each name on a certificate for me",
+ "what": "A page that takes one design and a list of names and makes a certificate for each. A pretty PDF proves nothing by itself: anyone can edit one, so add a way to check it if it matters.",
+ "tell": "First version: choose a background, place the name field, paste a list of names, download one PDF each. Embed a font that covers the names, shrink long names to fit, and make it all in the browser so the names are never uploaded. If it must be trusted, add a verification link.",
+ "words": "award diploma course completion bulk names",
+ "image": "pictures/certificate-maker.svg",
+ "links": [
+  "pdf-generation",
+  "invoice-maker",
+  "csv-import"
+ ],
+ "url": "https://pdf-lib.js.org/",
+ "next": [
+  {
+   "ask": "What builds it?",
+   "of": [
+    "app-builder-ai",
+    "coding-agent",
+    "vite"
+   ]
+  },
+  {
+   "ask": "What makes the PDF?",
+   "of": [
+    "pdf-lib",
+    "react-pdf-library"
+   ]
+  },
+  {
+   "ask": "Where does it live?",
+   "of": [
+    "github-pages",
+    "netlify",
+    "cloudflare-workers",
+    "vercel"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "verifiable-credential",
+    "qr-maker"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

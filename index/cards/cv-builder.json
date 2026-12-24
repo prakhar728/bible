@@ -1,0 +1,61 @@
+{
+ "id": "cv-builder",
+ "topic": "small-tools",
+ "name": "CV builder",
+ "when": "now",
+ "say": "Help me make a resume that looks good",
+ "what": "A page where you type your history once and get a neat CV to download. Fancy layouts with columns and graphics can confuse the software some employers use to read them.",
+ "tell": "First version: one simple one-column template, a form beside a live preview, PDF export with real selectable text, and an export of the data so people can come back. Keep it on the device. Customs such as adding a photo differ by country.",
+ "words": "resume curriculum vitae job application maker template",
+ "image": "pictures/cv-builder.svg",
+ "links": [
+  "certificate-maker",
+  "invoice-maker"
+ ],
+ "url": "https://en.wikipedia.org/wiki/R%C3%A9sum%C3%A9",
+ "ready": [
+  {
+   "name": "Reactive Resume",
+   "by": "Amruth Pillai",
+   "url": "https://rxresu.me",
+   "code": "https://github.com/reactive-resume/reactive-resume",
+   "licence": "MIT",
+   "note": "Full app with accounts; server keeps data."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What builds it?",
+   "of": [
+    "app-builder-ai",
+    "coding-agent",
+    "vite"
+   ]
+  },
+  {
+   "ask": "What makes the PDF?",
+   "of": [
+    "print-stylesheet",
+    "react-pdf-library"
+   ]
+  },
+  {
+   "ask": "Where is it saved?",
+   "of": [
+    "local-storage",
+    "indexeddb",
+    "supabase"
+   ]
+  },
+  {
+   "ask": "Where does it live?",
+   "of": [
+    "github-pages",
+    "netlify",
+    "cloudflare-workers",
+    "vercel"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

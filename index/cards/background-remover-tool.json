@@ -1,0 +1,67 @@
+{
+ "id": "background-remover-tool",
+ "topic": "small-tools",
+ "name": "Background remover tool",
+ "when": "now",
+ "say": "A site that rubs out what is behind me",
+ "what": "A page where you drop a photo and get the person or object with a see-through background. A model can run in the browser, but it is a big download, and hair and glass come out rough.",
+ "tell": "First version: drop one photo, show before and after, download a PNG with transparency. Prefer running the model in the browser so photos never leave the device. Read the licence of the model itself: several are not free for business use. rembg: use 2.0.82 or newer.",
+ "words": "cutout transparent png erase remove bg product photo sticker",
+ "image": "pictures/background-remover-tool.svg",
+ "links": [
+  "background-removal",
+  "image-resizer-tool"
+ ],
+ "url": "https://github.com/imgly/background-removal-js",
+ "ready": [
+  {
+   "name": "rembg",
+   "by": "Daniel Gatis",
+   "url": "https://github.com/danielgatis/rembg",
+   "code": "https://github.com/danielgatis/rembg",
+   "licence": "MIT",
+   "note": "Python server. Default model: paid at work."
+  }
+ ],
+ "try": {
+  "off": "pictures/background-remover-tool-off.svg",
+  "on": "pictures/background-remover-tool-on.svg",
+  "see": "The same photo. On, only the person is left, on a see-through grid."
+ },
+ "next": [
+  {
+   "ask": "What builds it?",
+   "of": [
+    "app-builder-ai",
+    "coding-agent",
+    "vite"
+   ]
+  },
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "drag-and-drop-upload",
+    "before-after-slider",
+    "progress-bar"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What runs the model?",
+   "of": [
+    "transformers-js",
+    "onnx-runtime"
+   ]
+  },
+  {
+   "ask": "Where does it live?",
+   "of": [
+    "github-pages",
+    "netlify",
+    "cloudflare-workers",
+    "vercel"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

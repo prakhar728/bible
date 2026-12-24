@@ -1,0 +1,63 @@
+{
+ "id": "invoice-maker",
+ "topic": "small-tools",
+ "name": "Invoice maker",
+ "when": "now",
+ "say": "Let me bill a client without fancy software",
+ "what": "A page where you fill in who, what and how much, then download a tidy bill as a PDF. It does not keep your books or chase payment, and tax and e-invoice rules differ by country.",
+ "tell": "First version: sender, client, line items, tax as a field, totals, a unique number and dates, download as PDF, made in the browser if you can. Keep money in whole minor units and save the draft on the device. Say that a professional should check the tax rules.",
+ "words": "bill receipt freelancer pdf billing",
+ "image": "pictures/invoice-maker.svg",
+ "links": [
+  "invoicing-software",
+  "einvoicing",
+  "minor-units"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Invoice",
+ "ready": [
+  {
+   "name": "Invoify",
+   "by": "Ali Abbasov",
+   "url": "https://invoify.vercel.app/en",
+   "code": "https://github.com/al1abb/invoify",
+   "licence": "MIT",
+   "note": "Next.js. Makes the PDF on its server."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What builds it?",
+   "of": [
+    "app-builder-ai",
+    "coding-agent",
+    "vite"
+   ]
+  },
+  {
+   "ask": "What makes the PDF?",
+   "of": [
+    "print-stylesheet",
+    "pdf-lib",
+    "react-pdf-library"
+   ]
+  },
+  {
+   "ask": "Where is the draft saved?",
+   "of": [
+    "local-storage",
+    "indexeddb",
+    "supabase"
+   ]
+  },
+  {
+   "ask": "Where does it live?",
+   "of": [
+    "github-pages",
+    "netlify",
+    "cloudflare-workers",
+    "vercel"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

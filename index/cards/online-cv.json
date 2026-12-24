@@ -1,0 +1,78 @@
+{
+ "id": "online-cv",
+ "topic": "website-kinds",
+ "name": "Online CV",
+ "when": "either",
+ "say": "My CV as a web page I can send",
+ "what": "Your work history at a link that is always current. Employers may still ask for a file, so make it print cleanly to PDF. Anything on it can be copied by strangers.",
+ "tell": "Smallest first version: one page with name, what you do, roles with dates and results, skills and an email. Add a print stylesheet. Leave out home address and birthday.",
+ "words": "resume résumé curriculum vitae job hunting hire me career page",
+ "image": "pictures/online-cv.svg",
+ "url": "https://jsonresume.org",
+ "pick": "Pick this when you are applying for jobs.",
+ "links": [
+  "portfolio-site",
+  "print-stylesheet"
+ ],
+ "ready": [
+  {
+   "name": "Reactive Resume",
+   "by": "Amruth Pillai",
+   "url": "https://rxresu.me",
+   "code": "https://github.com/reactive-resume/reactive-resume",
+   "licence": "MIT",
+   "note": "CV builder with shareable links."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "print-stylesheet",
+    "contact-form",
+    "portfolio-site",
+    "about-page"
+   ]
+  },
+  {
+   "ask": "What should build it?",
+   "of": [
+    "website-builder",
+    "astro",
+    "hugo",
+    "eleventy",
+    "wordpress",
+    "webflow",
+    "framer-sites",
+    "nextjs"
+   ]
+  },
+  {
+   "ask": "Not included? Where to host it?",
+   "of": [
+    "hosting-provider",
+    "static-hosting",
+    "cloudflare-pages",
+    "netlify",
+    "vercel",
+    "github-pages"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "custom-domain",
+    "open-graph-image",
+    "meta-tags",
+    "favicon",
+    "404-page",
+    "web-analytics",
+    "accessibility-audit",
+    "core-web-vitals"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

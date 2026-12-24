@@ -1,0 +1,51 @@
+{
+ "id": "short-poll-tool",
+ "topic": "small-tools",
+ "name": "Poll maker",
+ "when": "now",
+ "say": "Send friends a quick vote link",
+ "what": "A page where you type a question and options, share the link and watch the votes. Votes must be stored on a server, and without sign-in anyone determined can vote twice.",
+ "tell": "First version: question, several options (start with about 6 at most), a share link, results after voting, a closing time. One vote per browser is only a soft limit: say so, and rate limit. Collect no names unless needed.",
+ "words": "vote voting survey quick question group decide ballot",
+ "image": "pictures/short-poll-tool.svg",
+ "links": [
+  "poll",
+  "availability-poll"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Opinion_poll",
+ "next": [
+  {
+   "ask": "What builds it?",
+   "of": [
+    "app-builder-ai",
+    "coding-agent",
+    "vite"
+   ]
+  },
+  {
+   "ask": "Where are votes kept?",
+   "of": [
+    "supabase",
+    "firebase",
+    "cloudflare-d1"
+   ]
+  },
+  {
+   "ask": "How do results update?",
+   "of": [
+    "polling",
+    "socket-io",
+    "server-sent-events"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "bot-rate-limit",
+    "captcha"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

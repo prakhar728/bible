@@ -45,7 +45,7 @@ Some cards open up another choice. Pick Solana, and the next question is which l
 - `ask`: a short, plain question, 40 characters at most. Ask in the order someone would really decide.
 - `of`: 2 to 12 ids, the usual choice first. Every option must truly work with this card: check it in the docs. Only one real option? Use `links` instead.
 - Add `"maybe": true` to a question nobody has to answer, such as “What could go wrong?”. Those are shown too, but the cart doesn't list them as still to choose.
-- At most 4 questions, and none is better than a forced one. A card needs `next` only if choosing it really leaves something to decide.
+- Aim for 4 questions or fewer (6 is the hard limit, for first cards such as "A website"), and none is better than a forced one. A card needs `next` only if choosing it really leaves something to decide.
 - `pick` goes on cards that are options: when to choose this one over the others, 70 characters at most. Be honest, and say so when one is the safe default.
 
 ## Already built (`ready`)

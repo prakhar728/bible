@@ -1,0 +1,59 @@
+{
+ "id": "audio-trimmer",
+ "topic": "small-tools",
+ "name": "Audio trimmer",
+ "when": "now",
+ "say": "Cut the start off this recording",
+ "what": "A page that shows the sound as a wave, lets you drag the ends and saves only that part. Re-saving as MP3 loses a little quality each time.",
+ "tell": "First version: load one file, draw the waveform, two drag handles with keyboard nudging, play the selection, download it. Do it in the browser with the Web Audio API so the recording is never uploaded. Add a short fade to avoid clicks.",
+ "words": "cut mp3 ringtone clip sound crop waveform editor",
+ "image": "pictures/audio-trimmer.svg",
+ "links": [
+  "video-trimming",
+  "file-converter-tool"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API",
+ "ready": [
+  {
+   "name": "AudioMass",
+   "by": "Pantelis Kalogiros",
+   "url": "https://audiomass.co",
+   "code": "https://github.com/pkalogiros/AudioMass",
+   "licence": "MIT",
+   "note": "Runs in the browser. MP3 part is LGPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What builds it?",
+   "of": [
+    "app-builder-ai",
+    "coding-agent",
+    "vite"
+   ]
+  },
+  {
+   "ask": "What draws the wave?",
+   "of": [
+    "wavesurfer",
+    "web-audio-api"
+   ]
+  },
+  {
+   "ask": "What saves the cut?",
+   "of": [
+    "web-audio-api",
+    "ffmpeg"
+   ]
+  },
+  {
+   "ask": "Where does it live?",
+   "of": [
+    "github-pages",
+    "netlify",
+    "vercel"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

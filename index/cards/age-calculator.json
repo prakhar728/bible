@@ -1,0 +1,52 @@
+{
+ "id": "age-calculator",
+ "topic": "small-tools",
+ "name": "Date calculator",
+ "when": "now",
+ "say": "How many days until then?",
+ "what": "A page that counts the days between two dates, or adds days to one. Month lengths, leap years and time zones make the hand-rolled version wrong by a day.",
+ "tell": "First version: two date fields, the gap in days and in years-months-days. Treat them as plain calendar dates, not timestamps (Temporal.PlainDate where supported, or a tested library). Say whether the end day counts.",
+ "words": "days between dates birthday calculator",
+ "image": "pictures/age-calculator.svg",
+ "links": [
+  "time-zone",
+  "unit-converter"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/PlainDate",
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "date-picker",
+    "url-state"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What builds it?",
+   "of": [
+    "app-builder-ai",
+    "coding-agent",
+    "vite"
+   ]
+  },
+  {
+   "ask": "Where does it live?",
+   "of": [
+    "github-pages",
+    "netlify",
+    "cloudflare-workers",
+    "vercel"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "time-zone",
+    "offline-mode"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

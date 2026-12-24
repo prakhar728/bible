@@ -1,0 +1,71 @@
+{
+ "id": "qr-maker",
+ "topic": "small-tools",
+ "name": "QR code maker",
+ "when": "now",
+ "say": "Turn my link into a square they can scan",
+ "what": "A page where you paste a link and download the square. A code holding your own link keeps working; one routed through somebody else's short link can stop if that service does.",
+ "tell": "First version: one box, a live preview, PNG and SVG download, all made in the browser with a maintained open-source QR library. Put the typed link straight into the code, with no redirect service. Dark on light with a clear margin 4 squares wide, and test with a real phone.",
+ "words": "qrcode create download menu poster wifi barcode",
+ "image": "pictures/qr-maker.svg",
+ "links": [
+  "qr-code",
+  "link-shortener-tool"
+ ],
+ "url": "https://en.wikipedia.org/wiki/QR_code",
+ "ready": [
+  {
+   "name": "MiniQR",
+   "by": "Estee Tey",
+   "url": "https://mini-qr-code-generator.vercel.app",
+   "code": "https://github.com/lyqht/mini-qr",
+   "licence": "GPL-3.0",
+   "note": "Styled codes, also scans. GPL, Vue."
+  },
+  {
+   "name": "IT Tools",
+   "by": "Corentin Thomasset",
+   "url": "https://it-tools.tech",
+   "code": "https://github.com/CorentinTh/it-tools",
+   "licence": "GPL-3.0",
+   "note": "Many tools in one. GPL; few changes now."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "colour-picker",
+    "copy-button",
+    "share-sheet"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What builds it?",
+   "of": [
+    "app-builder-ai",
+    "coding-agent",
+    "vite"
+   ]
+  },
+  {
+   "ask": "Where does it live?",
+   "of": [
+    "github-pages",
+    "netlify",
+    "cloudflare-workers",
+    "vercel"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "qr-scam",
+    "offline-mode"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

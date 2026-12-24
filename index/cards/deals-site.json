@@ -1,0 +1,69 @@
+{
+ "id": "deals-site",
+ "topic": "website-kinds",
+ "name": "Deals site",
+ "when": "either",
+ "say": "A site that lists today’s discounts",
+ "what": "A feed of offers that expire. Its worth is being fresh and honest: dead codes and fake “was” prices drive people away, and price claims are regulated in many places.",
+ "tell": "Smallest first version: deals with price, where, end date and a link, newest first, with expired ones marked. Say if you earn from clicks and check your country’s rules on sale prices.",
+ "words": "offers coupons bargains discounts vouchers promo codes daily deal",
+ "image": "pictures/deals-site.svg",
+ "pick": "Pick this if the news is what is cheap right now.",
+ "links": [
+  "coupon-code",
+  "affiliate-link"
+ ],
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "coupon-code",
+    "affiliate-link",
+    "sorting",
+    "tagging",
+    "digest-email",
+    "sale-price-rules"
+   ]
+  },
+  {
+   "ask": "What should build it?",
+   "of": [
+    "website-builder",
+    "astro",
+    "hugo",
+    "eleventy",
+    "wordpress",
+    "webflow",
+    "framer-sites",
+    "nextjs"
+   ]
+  },
+  {
+   "ask": "Not included? Where to host it?",
+   "of": [
+    "hosting-provider",
+    "static-hosting",
+    "cloudflare-pages",
+    "netlify",
+    "vercel",
+    "github-pages"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "custom-domain",
+    "open-graph-image",
+    "meta-tags",
+    "favicon",
+    "404-page",
+    "web-analytics",
+    "accessibility-audit",
+    "core-web-vitals"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

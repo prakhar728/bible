@@ -1,0 +1,64 @@
+{
+ "id": "video-to-gif",
+ "topic": "small-tools",
+ "name": "Video to GIF",
+ "when": "now",
+ "say": "Turn that clip into a little looping pic",
+ "what": "A page where you pick a few seconds of video and get a GIF. GIFs get huge fast and have at most 256 colours per frame, so a short muted video is often the better file.",
+ "tell": "First version: choose start and end, width and frames per second, preview, show the size before download. Start with about 480 pixels wide, 10 to 15 frames a second, under 10 seconds. Convert in the browser (ffmpeg.wasm: GPL core, about 31 MB) so the video is never uploaded.",
+ "words": "gif maker clip convert mp4 animation reaction",
+ "image": "pictures/video-to-gif.svg",
+ "links": [
+  "ffmpeg",
+  "gif-vs-video",
+  "video-trimming"
+ ],
+ "url": "https://en.wikipedia.org/wiki/GIF",
+ "ready": [
+  {
+   "name": "Gifski",
+   "by": "ImageOptim",
+   "url": "https://gif.ski",
+   "code": "https://github.com/ImageOptim/gifski",
+   "licence": "AGPL-3.0",
+   "note": "Desktop app and command line. AGPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What builds it?",
+   "of": [
+    "app-builder-ai",
+    "coding-agent",
+    "vite"
+   ]
+  },
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "video-trimming",
+    "drag-and-drop-upload",
+    "progress-bar"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Where does it live?",
+   "of": [
+    "github-pages",
+    "netlify",
+    "vercel"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "gif-vs-video",
+    "alt-text",
+    "flashing-content"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

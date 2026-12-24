@@ -1,0 +1,52 @@
+{
+ "id": "tip-calculator",
+ "topic": "small-tools",
+ "name": "Tip calculator",
+ "when": "now",
+ "say": "Split the bill and the tip between us",
+ "what": "A page that adds a tip to a bill and divides it by the number of people. Tipping customs differ a lot between countries, and rounding can leave a coin short.",
+ "tell": "First version: bill, tip chips plus a custom value (which may be 0), number of people, each share, big touch targets. Work in minor units and hand out leftover pennies so the shares add up to the total.",
+ "words": "split bill restaurant gratuity share dinner per person",
+ "image": "pictures/tip-calculator.svg",
+ "links": [
+  "loan-calculator",
+  "unit-converter"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Gratuity",
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "number-stepper",
+    "chip"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What builds it?",
+   "of": [
+    "app-builder-ai",
+    "coding-agent",
+    "vite"
+   ]
+  },
+  {
+   "ask": "Where does it live?",
+   "of": [
+    "github-pages",
+    "netlify",
+    "cloudflare-workers",
+    "vercel"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "minor-units",
+    "offline-mode"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

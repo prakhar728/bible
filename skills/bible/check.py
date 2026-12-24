@@ -53,7 +53,7 @@ def card_problems(o, folder='.', any_colour=False):
     if len(o.get('seen', '')) > 70: w.append('seen is over 70 characters')
     if len(o.get('pick', '')) > 70: w.append('pick is over 70 characters')
     n = o.get('next', [])
-    if not isinstance(n, list) or len(n) > 4: e.append('next must be a list of up to 4 questions')
+    if not isinstance(n, list) or len(n) > 6: e.append('next must be a list of up to 6 questions')
     else:
         for q in n:
             of = q.get('of') if isinstance(q, dict) else None

@@ -1,0 +1,60 @@
+{
+ "id": "file-converter-tool",
+ "topic": "small-tools",
+ "name": "File converter",
+ "when": "now",
+ "say": "I need this file as a different type",
+ "what": "A page that turns one file type into another, say PNG to JPG. Small jobs run in the browser; heavy video or office files often need a server, and then you are holding people's files.",
+ "tell": "First version: one pair of formats only. Convert in the browser when you can, so files never leave the device. If a server is needed, say so, limit size and time, and delete files promptly. Pictures: a canvas is enough. Audio and video: ffmpeg.wasm (its core is GPL and about 31 MB).",
+ "words": "convert format jpg png mp4 mp3 docx change",
+ "image": "pictures/file-converter-tool.svg",
+ "links": [
+  "image-resizer-tool",
+  "video-to-gif"
+ ],
+ "url": "https://ffmpegwasm.netlify.app/",
+ "ready": [
+  {
+   "name": "VERT",
+   "by": "VERT-sh",
+   "url": "https://vert.sh",
+   "code": "https://github.com/VERT-sh/VERT",
+   "licence": "AGPL-3.0",
+   "note": "AGPL. vert.sh uploads videos to convert."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What builds it?",
+   "of": [
+    "app-builder-ai",
+    "coding-agent",
+    "vite"
+   ]
+  },
+  {
+   "ask": "What does the converting?",
+   "of": [
+    "html-canvas",
+    "ffmpeg"
+   ]
+  },
+  {
+   "ask": "Where does it live?",
+   "of": [
+    "github-pages",
+    "netlify",
+    "vercel"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "file-upload-scanning",
+    "data-retention"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

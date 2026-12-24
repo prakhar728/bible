@@ -1,0 +1,69 @@
+{
+ "id": "job-board",
+ "topic": "website-kinds",
+ "name": "Job board",
+ "when": "either",
+ "say": "A site where companies post jobs",
+ "what": "A two-sided list: employers post openings, people apply. With no jobs nobody visits, and fake adverts find it. Hiring ads have legal rules that differ by country.",
+ "tell": "Smallest first version: one niche, a form to submit a job, review before it goes live, a closing date on every advert and an apply link. Remove filled jobs.",
+ "words": "vacancies careers listings hiring recruitment work board openings",
+ "image": "pictures/job-board.svg",
+ "url": "https://en.wikipedia.org/wiki/Employment_website",
+ "pick": "Pick this if you bring employers and seekers together.",
+ "links": [
+  "faceted-filters",
+  "cold-start-problem"
+ ],
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "form-backend",
+    "faceted-filters",
+    "payment-link",
+    "digest-email",
+    "automated-moderation",
+    "cold-start-problem"
+   ]
+  },
+  {
+   "ask": "What should build it?",
+   "of": [
+    "wordpress",
+    "nextjs",
+    "sveltekit",
+    "astro",
+    "website-builder"
+   ]
+  },
+  {
+   "ask": "Not included? Where to host it?",
+   "of": [
+    "hosting-provider",
+    "static-hosting",
+    "cloudflare-pages",
+    "netlify",
+    "vercel",
+    "github-pages"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "structured-data",
+    "privacy-policy",
+    "custom-domain",
+    "open-graph-image",
+    "meta-tags",
+    "favicon",
+    "404-page",
+    "web-analytics",
+    "accessibility-audit",
+    "core-web-vitals"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

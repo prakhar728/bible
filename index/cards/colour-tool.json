@@ -1,0 +1,63 @@
+{
+ "id": "colour-tool",
+ "topic": "small-tools",
+ "name": "Colour tool",
+ "when": "now",
+ "say": "What colour code is that?",
+ "what": "A page to pick a colour, copy its code, build a few matching shades and check text can be read on it. The same numbers can look different from one screen to another.",
+ "tell": "First version: a picker, HEX, RGB and OKLCH values with copy buttons, and a contrast check against black and white (at least 4.5 to 1 for normal text). Keep the colour in the web address so it can be shared.",
+ "words": "color picker hex rgb converter eyedropper palette shade",
+ "image": "pictures/colour-tool.svg",
+ "links": [
+  "colour-picker",
+  "gradient-tool"
+ ],
+ "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+ "ready": [
+  {
+   "name": "IT Tools",
+   "by": "Corentin Thomasset",
+   "url": "https://it-tools.tech",
+   "code": "https://github.com/CorentinTh/it-tools",
+   "licence": "GPL-3.0",
+   "note": "Many tools in one. GPL; few changes now."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "colour-picker",
+    "palette-generator",
+    "colour-contrast",
+    "copy-button"
+   ]
+  },
+  {
+   "ask": "What builds it?",
+   "of": [
+    "app-builder-ai",
+    "coding-agent",
+    "vite"
+   ]
+  },
+  {
+   "ask": "Where does it live?",
+   "of": [
+    "github-pages",
+    "netlify",
+    "cloudflare-workers",
+    "vercel"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "url-state",
+    "colour-blind-safe"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

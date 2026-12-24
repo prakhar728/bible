@@ -1,0 +1,51 @@
+{
+ "id": "link-shortener-tool",
+ "topic": "small-tools",
+ "name": "Link shortener",
+ "when": "now",
+ "say": "Make this long web address short",
+ "what": "A service that swaps a long address for a tiny one that forwards to it. It needs a server and storage, every link dies if yours does, and public ones attract scammers.",
+ "tell": "First version: for your own use only, behind a sign-in. Store code to address, answer with a redirect, refuse anything but http and https. Before opening it to others add rate limits, abuse reports and a way to disable a link.",
+ "words": "short url tiny link redirect shorten links",
+ "image": "pictures/link-shortener-tool.svg",
+ "links": [
+  "qr-maker",
+  "utm-link",
+  "custom-domain"
+ ],
+ "url": "https://en.wikipedia.org/wiki/URL_shortening",
+ "next": [
+  {
+   "ask": "What builds it?",
+   "of": [
+    "app-builder-ai",
+    "coding-agent",
+    "vite"
+   ]
+  },
+  {
+   "ask": "What runs it?",
+   "of": [
+    "cloudflare-workers",
+    "serverless-function"
+   ]
+  },
+  {
+   "ask": "Where are links kept?",
+   "of": [
+    "cloudflare-d1",
+    "key-value-store",
+    "supabase"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "bot-rate-limit",
+    "phishing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

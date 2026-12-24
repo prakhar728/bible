@@ -1,0 +1,67 @@
+{
+ "id": "json-viewer-tool",
+ "topic": "small-tools",
+ "name": "JSON viewer",
+ "when": "now",
+ "say": "Make this wall of brackets readable",
+ "what": "A page where you paste JSON and see it indented, as a tree you can fold, with the broken spot pointed out. People paste secrets and customer data into these, so it should send nothing anywhere.",
+ "tell": "First version: paste box, format button, collapsible tree, clear error with line number. Parse in the browser, in a Web Worker for big files, and warn that very large whole numbers lose precision with JSON.parse. Never upload or log the input.",
+ "words": "formatter beautifier pretty print api response debug",
+ "image": "pictures/json-viewer-tool.svg",
+ "links": [
+  "json",
+  "text-diff-tool"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON",
+ "ready": [
+  {
+   "name": "JSON Crack",
+   "by": "Aykut Saraç",
+   "url": "https://jsoncrack.com",
+   "code": "https://github.com/AykutSarac/jsoncrack.com",
+   "licence": "Apache-2.0",
+   "note": "Local graph view; 1,200-node cap, analytics."
+  },
+  {
+   "name": "IT Tools",
+   "by": "Corentin Thomasset",
+   "url": "https://it-tools.tech",
+   "code": "https://github.com/CorentinTh/it-tools",
+   "licence": "GPL-3.0",
+   "note": "Many tools in one. GPL; few changes now."
+  }
+ ],
+ "try": {
+  "off": "pictures/json-viewer-tool-off.svg",
+  "on": "pictures/json-viewer-tool-on.svg",
+  "see": "The same data. On, it unfolds into a tree you can follow."
+ },
+ "next": [
+  {
+   "ask": "What builds it?",
+   "of": [
+    "app-builder-ai",
+    "coding-agent",
+    "vite"
+   ]
+  },
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "copy-button",
+    "dark-mode"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Where does it live?",
+   "of": [
+    "github-pages",
+    "netlify",
+    "cloudflare-workers",
+    "vercel"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

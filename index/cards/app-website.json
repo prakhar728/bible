@@ -1,0 +1,70 @@
+{
+ "id": "app-website",
+ "topic": "website-kinds",
+ "name": "App website",
+ "when": "either",
+ "say": "A web page for my phone app",
+ "what": "The public page for an app: what it does, screenshots, store buttons, help and the privacy policy. App stores ask for some of these links, so it is not just marketing.",
+ "tell": "Smallest first version: one line on what it does, real screenshots, official store badges used as their guidelines say, a support contact and a privacy policy page.",
+ "words": "app promo page download page app store marketing site support url",
+ "image": "pictures/app-website.svg",
+ "url": "https://developer.apple.com/app-store/marketing/guidelines/",
+ "pick": "Pick this when the product is an app.",
+ "links": [
+  "device-frame",
+  "privacy-policy"
+ ],
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "device-frame",
+    "demo-video",
+    "privacy-policy",
+    "faq-section",
+    "deep-link",
+    "changelog-page"
+   ]
+  },
+  {
+   "ask": "What should build it?",
+   "of": [
+    "website-builder",
+    "astro",
+    "hugo",
+    "eleventy",
+    "wordpress",
+    "webflow",
+    "framer-sites",
+    "nextjs"
+   ]
+  },
+  {
+   "ask": "Not included? Where to host it?",
+   "of": [
+    "hosting-provider",
+    "static-hosting",
+    "cloudflare-pages",
+    "netlify",
+    "vercel",
+    "github-pages"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "custom-domain",
+    "open-graph-image",
+    "meta-tags",
+    "favicon",
+    "404-page",
+    "web-analytics",
+    "accessibility-audit",
+    "core-web-vitals"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}
