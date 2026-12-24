@@ -1,0 +1,23 @@
+{
+ "id": "critical-path",
+ "topic": "simulation",
+ "name": "Critical path",
+ "aka": [
+  "Critical path method",
+  "CPM"
+ ],
+ "when": "either",
+ "say": "Which late task would delay everything?",
+ "what": "The longest chain of tasks that depend on each other. It sets the soonest possible finish, so a slip anywhere on it moves the end date. Other tasks have some spare time, called float.",
+ "tell": "Store each task's duration and what it waits for, reject loops, work forwards for earliest times and backwards for latest, then highlight tasks with zero float. Recalculate when anything changes.",
+ "words": "project plan deadline tasks dependencies longest chain slack float CPM",
+ "image": "pictures/critical-path.svg",
+ "url": "https://en.wikipedia.org/wiki/Critical_path_method",
+ "ready": [],
+ "links": [
+  "gantt-chart",
+  "topological-sort",
+  "pert-estimate"
+ ],
+ "colour": "#f5a25d"
+}

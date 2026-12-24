@@ -1,0 +1,26 @@
+{
+ "id": "time-step",
+ "topic": "simulation",
+ "name": "Time step",
+ "aka": [
+  "Step size"
+ ],
+ "when": "now",
+ "say": "How often the pretend world updates",
+ "what": "Simulations move in small jumps of time. Big jumps are fast but drift away from the truth, and can blow up. Small jumps are more accurate but cost more work.",
+ "tell": "Use a fixed time step, separate from the screen's frame rate. Halve it and compare: if the answer changes noticeably, it was too big. For orbits and springs use a method such as Verlet or semi-implicit Euler.",
+ "words": "dt tick sim speed accuracy drift blows up unstable physics integration euler",
+ "image": "pictures/time-step.svg",
+ "try": {
+  "off": "pictures/time-step-off.svg",
+  "on": "pictures/time-step-on.svg",
+  "see": "One orbit. Off, big jumps fly away. On, small ones stay close."
+ },
+ "url": "https://en.wikipedia.org/wiki/Euler_method",
+ "ready": [],
+ "links": [
+  "game-loop",
+  "physics-engine"
+ ],
+ "colour": "#f5a25d"
+}

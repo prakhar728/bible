@@ -1,0 +1,32 @@
+{
+ "id": "assignment-problem",
+ "topic": "simulation",
+ "name": "Assignment problem",
+ "when": "either",
+ "say": "Who should do which job?",
+ "what": "Gives each person one job so the total cost or time is as low as possible. Letting each take their favourite in turn can leave the last one stuck with a bad fit. It assumes you can score every pairing.",
+ "tell": "Build a cost table of people by jobs and solve it with the Hungarian algorithm or a solver, not first come, first served. Add forbidden pairs as constraints, handle unequal numbers, and show the total next to the chosen pairs.",
+ "words": "matching pairing allocate tasks workers lowest total cost hungarian",
+ "image": "pictures/assignment-problem.svg",
+ "try": {
+  "off": "pictures/assignment-problem-off.svg",
+  "on": "pictures/assignment-problem-on.svg",
+  "see": "Numbers are costs. Off, first come first served. On, lowest total."
+ },
+ "url": "https://en.wikipedia.org/wiki/Assignment_problem",
+ "ready": [
+  {
+   "name": "OR-Tools",
+   "by": "Google",
+   "url": "https://developers.google.com/optimization/assignment/assignment_example",
+   "code": "https://github.com/google/or-tools",
+   "licence": "Apache-2.0",
+   "note": "Python, C++, Java, C#. Worked example."
+  }
+ ],
+ "links": [
+  "linear-programming",
+  "greedy-algorithm"
+ ],
+ "colour": "#f5a25d"
+}

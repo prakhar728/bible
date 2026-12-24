@@ -1,0 +1,36 @@
+{
+ "id": "job-shop-scheduling",
+ "topic": "simulation",
+ "name": "Job-shop scheduling",
+ "aka": [
+  "Job-shop problem"
+ ],
+ "when": "either",
+ "say": "Fit all the jobs onto my machines",
+ "what": "Orders jobs that each need several machines in a set sequence, so everything finishes as early as possible. A better order can cut the total time a lot. Large cases are very hard to solve perfectly.",
+ "tell": "Model each task with a machine, a duration and the task it must follow, forbid overlap on a machine and minimise the finish time. Use a constraint solver with a time limit and show the schedule as a timeline, saying whether it is proven best.",
+ "words": "schedule timetable shifts machines tasks order finish soonest makespan planning",
+ "image": "pictures/job-shop-scheduling.svg",
+ "try": {
+  "off": "pictures/job-shop-scheduling-off.svg",
+  "on": "pictures/job-shop-scheduling-on.svg",
+  "see": "The same nine tasks. Off, one job at a time. On, jobs share the machines."
+ },
+ "url": "https://developers.google.com/optimization/scheduling/job_shop",
+ "ready": [
+  {
+   "name": "OR-Tools",
+   "by": "Google",
+   "url": "https://developers.google.com/optimization/scheduling/job_shop",
+   "code": "https://github.com/google/or-tools",
+   "licence": "Apache-2.0",
+   "note": "Python, C++, Java, C#. Worked example."
+  }
+ ],
+ "links": [
+  "gantt-chart",
+  "constraint-solver",
+  "critical-path"
+ ],
+ "colour": "#f5a25d"
+}

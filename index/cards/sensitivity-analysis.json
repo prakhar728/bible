@@ -1,0 +1,27 @@
+{
+ "id": "sensitivity-analysis",
+ "topic": "simulation",
+ "name": "Sensitivity analysis",
+ "when": "either",
+ "say": "Which guess matters most?",
+ "what": "Nudge each input of a model and see how far the answer moves. It shows which numbers to check carefully and which barely matter. Changing one at a time misses effects that only appear together.",
+ "tell": "Vary each input over a believable range while holding the others fixed, and draw a tornado chart sorted by effect. If inputs interact, vary them together (Sobol or Morris methods). Say where each range came from.",
+ "words": "what matters most tornado chart inputs assumptions impact drivers",
+ "image": "pictures/sensitivity-analysis.svg",
+ "url": "https://en.wikipedia.org/wiki/Sensitivity_analysis",
+ "ready": [
+  {
+   "name": "SALib",
+   "by": "SALib team",
+   "url": "https://salib.readthedocs.io",
+   "code": "https://github.com/SALib/SALib",
+   "licence": "MIT",
+   "note": "Python. Sobol, Morris and more."
+  }
+ ],
+ "links": [
+  "monte-carlo-simulation",
+  "scenario-planning"
+ ],
+ "colour": "#f5a25d"
+}

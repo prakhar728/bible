@@ -1,0 +1,27 @@
+{
+ "id": "traffic-flow-model",
+ "topic": "simulation",
+ "name": "Traffic flow model",
+ "when": "either",
+ "say": "Why do jams appear from nowhere?",
+ "what": "Simulates cars that speed up, keep their distance and sometimes brake for no reason. On a crowded road, one tap of the brakes can ripple backwards into a jam. Real drivers are more varied.",
+ "tell": "Start with the Nagel–Schreckenberg rules on a ring: speed up by one up to a limit, slow to fit the gap, sometimes slow at random, then move. Apply to all cars at once. Draw it live and plot flow against density.",
+ "words": "traffic jam cars road congestion phantom jam braking highway simulation",
+ "image": "pictures/traffic-flow-model.svg",
+ "url": "https://en.wikipedia.org/wiki/Nagel%E2%80%93Schreckenberg_model",
+ "ready": [
+  {
+   "name": "Eclipse SUMO",
+   "by": "German Aerospace Center",
+   "url": "https://eclipse.dev/sumo/",
+   "code": "https://github.com/eclipse-sumo/sumo",
+   "licence": "EPL-2.0",
+   "note": "Full road networks, many vehicle types."
+  }
+ ],
+ "links": [
+  "cellular-automata",
+  "agent-based-model"
+ ],
+ "colour": "#f5a25d"
+}

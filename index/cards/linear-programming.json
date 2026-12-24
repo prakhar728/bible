@@ -1,0 +1,30 @@
+{
+ "id": "linear-programming",
+ "topic": "simulation",
+ "name": "Linear programming",
+ "aka": [
+  "Linear optimisation"
+ ],
+ "when": "either",
+ "say": "Get the most out of limited stuff",
+ "what": "Finds the best mix, such as the most profit, when the goal and every limit grow in straight lines. The answer sits at the edge of what is allowed. It can't handle curves, and whole items need a harder method (integer programming).",
+ "tell": "Write down the decision variables, one linear goal and each limit as a linear inequality, then use a solver (do not hand-roll one). Use integer variables for things that cannot be split. Report which limits are tight, and handle “no solution” and “unbounded”.",
+ "words": "optimise maximise minimise best mix resources constraints LP solver profit cost",
+ "image": "pictures/linear-programming.svg",
+ "url": "https://en.wikipedia.org/wiki/Linear_programming",
+ "ready": [
+  {
+   "name": "HiGHS",
+   "by": "HiGHS team",
+   "url": "https://highs.dev",
+   "code": "https://github.com/ERGO-Code/HiGHS",
+   "licence": "MIT",
+   "note": "Fast solver with Python and C interfaces."
+  }
+ ],
+ "links": [
+  "constraint-solver",
+  "knapsack-problem"
+ ],
+ "colour": "#f5a25d"
+}

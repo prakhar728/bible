@@ -1,0 +1,33 @@
+{
+ "id": "knapsack-problem",
+ "topic": "simulation",
+ "name": "Knapsack problem",
+ "when": "either",
+ "say": "Which things are worth packing?",
+ "what": "Pick items, each with a size and a value, to get the most value into a limited space or budget. Grabbing the priciest thing first often loses. The same shape turns up when choosing projects under a budget.",
+ "tell": "Treat it as a knapsack: items with weight and value, one capacity. With small whole-number weights use dynamic programming; otherwise use a solver. Do not just take the biggest values first. Show what was left out and why the total fits.",
+ "words": "packing budget choose items capacity value weight fit best selection",
+ "image": "pictures/knapsack-problem.svg",
+ "try": {
+  "off": "pictures/knapsack-problem-off.svg",
+  "on": "pictures/knapsack-problem-on.svg",
+  "see": "Width is size, numbers are worth. Off grabs the priciest first."
+ },
+ "url": "https://en.wikipedia.org/wiki/Knapsack_problem",
+ "ready": [
+  {
+   "name": "OR-Tools",
+   "by": "Google",
+   "url": "https://developers.google.com/optimization/pack/knapsack",
+   "code": "https://github.com/google/or-tools",
+   "licence": "Apache-2.0",
+   "note": "Python, C++, Java, C#. Worked example."
+  }
+ ],
+ "links": [
+  "dynamic-programming",
+  "greedy-algorithm",
+  "bin-packing"
+ ],
+ "colour": "#f5a25d"
+}

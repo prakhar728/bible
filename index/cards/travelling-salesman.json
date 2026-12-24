@@ -1,0 +1,37 @@
+{
+ "id": "travelling-salesman",
+ "topic": "simulation",
+ "name": "Travelling salesman",
+ "aka": [
+  "Travelling salesperson problem",
+  "TSP"
+ ],
+ "when": "either",
+ "say": "Shortest round trip through every stop",
+ "what": "Find the shortest loop that visits each place once and returns home. The number of possible orders explodes as stops are added, so big cases usually settle for a very good route rather than a proven best one.",
+ "tell": "For a few stops, check every order. For more, start with nearest-neighbour and improve it by reversing sections (2-opt), or use a routing solver with a time limit. Use real travel times for roads, not straight lines.",
+ "words": "shortest route tour delivery stops visit order TSP salesperson round trip",
+ "image": "pictures/travelling-salesman.svg",
+ "try": {
+  "off": "pictures/travelling-salesman-off.svg",
+  "on": "pictures/travelling-salesman-on.svg",
+  "see": "The same stops. Off, in the order typed. On, in a short loop."
+ },
+ "url": "https://en.wikipedia.org/wiki/Travelling_salesman_problem",
+ "ready": [
+  {
+   "name": "OR-Tools",
+   "by": "Google",
+   "url": "https://developers.google.com/optimization/routing/tsp",
+   "code": "https://github.com/google/or-tools",
+   "licence": "Apache-2.0",
+   "note": "Python, C++, Java, C#. Worked example."
+  }
+ ],
+ "links": [
+  "route-optimisation",
+  "dijkstra",
+  "simulated-annealing"
+ ],
+ "colour": "#f5a25d"
+}
