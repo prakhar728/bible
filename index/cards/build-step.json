@@ -1,0 +1,33 @@
+{
+ "id": "build-step",
+ "topic": "code-basics",
+ "name": "Build step",
+ "when": "either",
+ "say": "Turn my code into what actually ships",
+ "what": "Turns the files you write into the files you release: translating them, packing them together and shrinking them. It's one more thing that can fail, and tiny projects may not need it.",
+ "tell": "Add one command that produces the release files in a separate folder. Never edit that output by hand, keep it out of version control, and test the built version before releasing.",
+ "words": "compile bundle bundler npm run build production dist output transpile ship",
+ "image": "pictures/build-step.svg",
+ "try": {
+  "off": "pictures/build-step-off.svg",
+  "on": "pictures/build-step-on.svg",
+  "see": "Off, every file is sent as written. On, one small package goes."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_tools/Overview",
+ "ready": [
+  {
+   "name": "Vite",
+   "by": "Vite team",
+   "url": "https://vite.dev",
+   "code": "https://github.com/vitejs/vite",
+   "licence": "MIT",
+   "note": "For web apps. Quick to set up."
+  }
+ ],
+ "links": [
+  "minification",
+  "continuous-integration",
+  "continuous-deployment"
+ ],
+ "colour": "#78cc8f"
+}
