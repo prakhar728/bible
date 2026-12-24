@@ -1,0 +1,36 @@
+{
+ "id": "merkle-airdrop",
+ "topic": "tokens-dao",
+ "name": "Merkle airdrop",
+ "when": "either",
+ "say": "Airdrop to thousands without huge fees",
+ "what": "The contract stores one short fingerprint of the whole list. Each person shows a small proof and claims their own share, paying the fee. A wrong list means a new fingerprint.",
+ "tell": "Build a Merkle tree of address and amount, store only the root in the claim contract, and publish the full list so anyone can check it. Record each claim so it can't repeat, and add a deadline with a way to recover leftovers. Solidity: @openzeppelin/merkle-tree with MerkleProof. Token rules differ by country: ask a lawyer before launch.",
+ "words": "claim drop merkle root proof list cheap gas efficient distributor users pay to claim",
+ "image": "pictures/merkle-airdrop.svg",
+ "url": "https://github.com/OpenZeppelin/merkle-tree",
+ "ready": [
+  {
+   "name": "OpenZeppelin merkle-tree",
+   "by": "OpenZeppelin",
+   "url": "https://github.com/OpenZeppelin/merkle-tree",
+   "code": "https://github.com/OpenZeppelin/merkle-tree",
+   "licence": "MIT",
+   "note": "JavaScript. Builds the tree and proofs."
+  },
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/utilities",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. MerkleProof checks each claim."
+  }
+ ],
+ "links": [
+  "merkle-tree",
+  "airdrop",
+  "allowlist"
+ ],
+ "colour": "#ee8db6"
+}

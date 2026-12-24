@@ -1,0 +1,51 @@
+{
+ "id": "clarity",
+ "topic": "chain-languages",
+ "name": "Clarity",
+ "when": "either",
+ "say": "A contract language that avoids surprises",
+ "what": "The language of Stacks, a chain tied to Bitcoin. The code is stored on chain as you wrote it, not compiled, and calls can't re-enter the same contract. It deliberately has limits, such as no open-ended loops.",
+ "tell": "Write the Stacks contracts in Clarity and develop with Clarinet. Check tx-sender or contract-caller deliberately on every privileged function, use post-conditions so a wallet refuses unexpected transfers, and design around bounded loops.",
+ "words": "stacks bitcoin decidable readable safe interpreted",
+ "image": "pictures/clarity.svg",
+ "try": {
+  "off": "pictures/clarity-off.svg",
+  "on": "pictures/clarity-on.svg",
+  "see": "A thief calls back in to take coins twice. Clarity refuses the second entry."
+ },
+ "url": "https://docs.stacks.co/learn/clarity",
+ "links": [
+  "reentrancy-guard",
+  "bytecode"
+ ],
+ "pick": "The language for Stacks.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "clarinet",
+    "testnet-faucet",
+    "fuzz-testing-contracts"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "tx-origin",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

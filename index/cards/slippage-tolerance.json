@@ -1,0 +1,33 @@
+{
+ "id": "slippage-tolerance",
+ "topic": "defi",
+ "name": "Slippage tolerance",
+ "when": "now",
+ "say": "How much worse a price will I accept?",
+ "what": "A setting: if the price moves beyond this before your swap goes through, it fails instead. Too tight and swaps keep failing, though you still pay gas. Too loose and bots can take the difference.",
+ "tell": "Turn it into a minimum amount received, enforced on chain, with a short deadline. Never send zero as the minimum. Default low for stable pairs, let people change it, and warn when it is high. Trading rules differ by country.",
+ "words": "max setting minimum received amountoutmin deadline swap failed",
+ "image": "pictures/slippage-tolerance.svg",
+ "try": {
+  "off": "pictures/slippage-tolerance-off.svg",
+  "on": "pictures/slippage-tolerance-on.svg",
+  "see": "The price drops while you wait. Off, you swap at the bottom. On, it stops."
+ },
+ "url": "https://developers.uniswap.org/docs/get-started/concepts/traders/swaps",
+ "links": [
+  "slippage",
+  "price-impact",
+  "decentralised-exchange"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "sandwich-attack",
+    "front-running"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

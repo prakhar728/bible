@@ -1,0 +1,36 @@
+{
+ "id": "validium",
+ "topic": "chain-scaling",
+ "name": "Validium",
+ "when": "either",
+ "say": "Prove it on Ethereum, keep the data elsewhere",
+ "what": "Like a ZK rollup, it proves each batch to Ethereum, but the transaction data is kept somewhere else, which is much cheaper. If whoever holds the data hides it, users can be unable to withdraw.",
+ "tell": "Use a validium only when low cost or privacy matters more than having data on Ethereum. Say who stores the data and what users can do if it disappears. Check that its proofs don't rest on the BN254 curve, now to be treated as insecure.",
+ "words": "offchain data cheap zk private chain optimium data kept elsewhere",
+ "image": "pictures/validium.svg",
+ "url": "https://ethereum.org/developers/docs/scaling/validium/",
+ "links": [
+  "data-availability",
+  "data-availability-committee",
+  "bn254"
+ ],
+ "pick": "Pick for games or private business data, where cost matters most.",
+ "next": [
+  {
+   "ask": "Where does the data go?",
+   "of": [
+    "data-availability-committee",
+    "celestia",
+    "eigenda"
+   ]
+  },
+  {
+   "ask": "Which kit?",
+   "of": [
+    "zk-stack",
+    "polygon-cdk"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

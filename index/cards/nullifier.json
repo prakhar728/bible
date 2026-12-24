@@ -1,0 +1,23 @@
+{
+ "id": "nullifier",
+ "topic": "zero-knowledge",
+ "name": "Nullifier",
+ "when": "now",
+ "say": "A used-ticket stamp that names nobody",
+ "what": "A number made from your secret and the thing you are doing. It is published so the same right can't be used twice, but it can't be traced back to you. Get the recipe wrong and people can reuse or be tracked.",
+ "tell": "Derive the nullifier inside the circuit from the user's secret and a scope (which vote, which drop), never from anything the user can choose freely. Store used ones on-chain and reject repeats.",
+ "words": "double spend double vote one time tag spent note stamp",
+ "image": "pictures/nullifier.svg",
+ "try": {
+  "off": "pictures/nullifier-off.svg",
+  "on": "pictures/nullifier-on.svg",
+  "see": "The same person tries twice. Only the stamp list turns them away."
+ },
+ "url": "https://docs.semaphore.pse.dev/guides/proofs",
+ "links": [
+  "zk-membership",
+  "proof-replay",
+  "shielded-pool"
+ ],
+ "colour": "#a793f5"
+}

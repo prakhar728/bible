@@ -1,0 +1,22 @@
+{
+ "id": "state-trie",
+ "topic": "chain-basics",
+ "name": "State tree",
+ "aka": [
+  "State trie",
+  "Merkle Patricia Trie"
+ ],
+ "when": "later",
+ "say": "One fingerprint for every balance",
+ "what": "All accounts and contract data arranged in a tree of hashes, so a single short value at the top stands for everything. Change one balance and it changes. It lets a small client check one fact without the whole lot.",
+ "tell": "Do not build your own: use the node's proof method (Ethereum: eth_getProof) and verify the result against a state root from a block header you trust. Check which tree the chain uses before writing a verifier, because Ethereum plans to replace its current one.",
+ "words": "state root patricia merkle proof global hash account proof verkle",
+ "image": "pictures/state-trie.svg",
+ "url": "https://ethereum.org/developers/docs/data-structures-and-encoding/patricia-merkle-trie/",
+ "links": [
+  "merkle-tree",
+  "light-client",
+  "full-node"
+ ],
+ "colour": "#74a9f7"
+}

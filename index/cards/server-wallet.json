@@ -1,0 +1,35 @@
+{
+ "id": "server-wallet",
+ "topic": "crypto-wallets",
+ "name": "Server wallet",
+ "when": "either",
+ "say": "My bot needs to pay things on its own",
+ "what": "A wallet your server signs with, no person pressing a button: payouts, bots, AI agents. Anyone who breaks into the server, or fools the bot, can spend whatever it may spend.",
+ "pick": "Pick this when software must pay with nobody there.",
+ "tell": "Keep the key in a KMS, secure enclave or wallet provider, not in an environment file. Allow only listed recipients, contracts and amounts, enforced outside your app, with daily caps, alerts and a kill switch. Keep little in it and manage transaction order.",
+ "words": "backend wallet bot wallet agent wallet automated payouts programmatic signing relayer",
+ "image": "pictures/server-wallet.svg",
+ "url": "https://docs.privy.io/wallets/overview",
+ "links": [
+  "kms-signing",
+  "hot-wallet",
+  "agent-wallet"
+ ],
+ "next": [
+  {
+   "ask": "Where does the key live?",
+   "of": [
+    "kms-signing",
+    "mpc-wallet"
+   ]
+  },
+  {
+   "ask": "What stops it overspending?",
+   "of": [
+    "spending-limit-wallet",
+    "multisig"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

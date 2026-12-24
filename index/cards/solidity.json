@@ -1,0 +1,59 @@
+{
+ "id": "solidity",
+ "topic": "chain-languages",
+ "name": "Solidity",
+ "when": "either",
+ "say": "The usual language for Ethereum apps",
+ "what": "The most used language for smart contracts (programs that live on a blockchain). It runs on Ethereum and other chains built the same way. Deployed code is hard to change and often holds money, so small bugs cost a lot.",
+ "tell": "Write the contracts in Solidity 0.8 or newer and pin one exact compiler version. Start from audited library code instead of writing tokens or access rules yourself, test every function including the failures, and get an independent review before real money is involved.",
+ "words": "contract code ethereum evm language write contract dapp sol web3",
+ "image": "pictures/solidity.svg",
+ "url": "https://docs.soliditylang.org/en/latest/",
+ "links": [
+  "bytecode",
+  "abi",
+  "compiler-version"
+ ],
+ "pick": "The safe default on any EVM chain: most examples and tools.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "ape-framework",
+    "remix"
+   ]
+  },
+  {
+   "ask": "Which ready-made building blocks?",
+   "of": [
+    "openzeppelin-contracts",
+    "solady",
+    "erc-20",
+    "erc-721",
+    "erc-1155",
+    "erc-4626"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "reentrancy",
+    "oracle-manipulation"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

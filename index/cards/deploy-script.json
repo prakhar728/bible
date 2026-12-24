@@ -1,0 +1,41 @@
+{
+ "id": "deploy-script",
+ "topic": "contract-testing",
+ "name": "Deploy script",
+ "when": "now",
+ "say": "Put it on the chain the same way each time",
+ "what": "Code that deploys your contracts and sets them up, instead of clicking by hand, so testnet and mainnet match and others can check it. A run can fail halfway, leaving some steps done.",
+ "tell": "Write deployment as a script in the repo: deploy, set owners and settings, then read them back and assert. Run it on a fork, then testnet, then mainnet. Load keys from a hardware wallet or encrypted keystore, never a committed file.",
+ "words": "deployment migrate publish release ignition forge script broadcast",
+ "image": "pictures/deploy-script.svg",
+ "url": "https://www.getfoundry.sh/forge/scripting",
+ "links": [
+  "source-verification",
+  "deterministic-deployment",
+  "multisig"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Which tool runs it?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "ape-framework",
+    "acton",
+    "stellar-cli",
+    "algokit",
+    "clarinet",
+    "surfpool"
+   ]
+  },
+  {
+   "ask": "After deploying?",
+   "of": [
+    "source-verification",
+    "mainnet-launch-checklist",
+    "contract-monitoring"
+   ]
+  }
+ ]
+}

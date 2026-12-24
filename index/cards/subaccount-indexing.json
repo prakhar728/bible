@@ -1,0 +1,18 @@
+{
+ "id": "subaccount-indexing",
+ "topic": "crypto-apps",
+ "name": "Token balance API",
+ "when": "now",
+ "say": "List every token in someone's wallet",
+ "what": "A wallet doesn't keep one list of its tokens: each token is tracked separately on the chain. A balance API has already indexed them. Expect spam tokens, and prices that are missing or wrong.",
+ "tell": "Get holdings from an indexing API (EVM: a token API such as Alchemy's; Solana: the DAS API or wallet API). Read decimals, hide suspected spam and unpriced tokens by default, and confirm the balance on-chain before a transaction that uses it.",
+ "words": "portfolio holdings all tokens wallet balances nfts owned api list assets",
+ "image": "pictures/subaccount-indexing.svg",
+ "url": "https://www.alchemy.com/docs/reference/token-api-quickstart",
+ "links": [
+  "helius",
+  "multicall",
+  "bigint-units"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "sharding-chain",
+ "topic": "chain-basics",
+ "name": "Chain sharding",
+ "aka": [
+  "Sharding"
+ ],
+ "when": "later",
+ "say": "Split the work between groups",
+ "what": "The chain is divided into parts that each process their own transactions, so capacity grows without every node doing everything. Talking across parts takes extra steps and arrives later.",
+ "tell": "On a sharded chain, treat calls to another account or contract as messages that finish later: save pending state, handle failure callbacks and never assume both sides change at once. Keep things that must change together in the same contract.",
+ "words": "shards split the chain scale horizontal cross shard nightshade danksharding",
+ "image": "pictures/sharding-chain.svg",
+ "try": {
+  "off": "pictures/sharding-chain-off.svg",
+  "on": "pictures/sharding-chain-on.svg",
+  "see": "Off, one worker checks the whole pile. On, three share it."
+ },
+ "url": "https://docs.near.org/protocol/network/architecture",
+ "links": [
+  "parallel-execution",
+  "data-availability",
+  "blockchain-trilemma"
+ ],
+ "pick": "Pick this if you expect to outgrow one machine.",
+ "next": [
+  {
+   "ask": "Which chain is split like this?",
+   "of": [
+    "near",
+    "ton"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

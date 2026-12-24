@@ -1,0 +1,28 @@
+{
+ "id": "permit2",
+ "topic": "crypto-wallets",
+ "name": "Permit2",
+ "when": "later",
+ "say": "Approve with a signature that expires",
+ "what": "A shared Uniswap contract: approve it once per token, often without limit, then let apps spend by signature, with amounts and expiry. Signing costs no gas, and one scam signature can empty that token.",
+ "tell": "Ask for the exact amount and a short expiry, never unlimited, and show token, amount, spender and deadline in plain words before signing. Use the deployed Permit2 contract rather than a copy, and offer revoke.",
+ "words": "signature approval gasless approve uniswap expiring allowance off-chain permit",
+ "image": "pictures/permit2.svg",
+ "url": "https://developers.uniswap.org/docs/protocols/permit2/overview",
+ "links": [
+  "token-approval",
+  "erc-2612",
+  "wallet-drainer"
+ ],
+ "ready": [
+  {
+   "name": "Permit2",
+   "by": "Uniswap",
+   "url": "https://developers.uniswap.org/docs/protocols/permit2/overview",
+   "code": "https://github.com/Uniswap/permit2",
+   "licence": "MIT",
+   "note": "The contract and its tests."
+  }
+ ],
+ "colour": "#f5a25d"
+}

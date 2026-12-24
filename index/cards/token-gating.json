@@ -1,0 +1,34 @@
+{
+ "id": "token-gating",
+ "topic": "tokens-dao",
+ "name": "Token gating",
+ "when": "either",
+ "say": "Only holders can get into the chat",
+ "what": "Access to a page, chat or event is given only to wallets holding a certain token. Anyone who can borrow or buy the token gets in, and your site still needs its own login check.",
+ "tell": "Have the user sign a message to prove they control the wallet (Sign-In with Ethereum), then check holdings on the server, never only in the browser. Re-check later, since tokens move, and offer help to people who lose a wallet. Don't require personal data you don't need.",
+ "words": "holders only members only collectible access private community discord role gated content membership",
+ "image": "pictures/token-gating.svg",
+ "try": {
+  "off": "pictures/token-gating-off.svg",
+  "on": "pictures/token-gating-on.svg",
+  "see": "Two visitors reach the door. On, only the one holding a token gets in."
+ },
+ "url": "https://www.collab.land/",
+ "links": [
+  "wallet-connection",
+  "soulbound-token",
+  "protected-route"
+ ],
+ "next": [
+  {
+   "ask": "What opens the door?",
+   "of": [
+    "nft",
+    "crypto-token",
+    "soulbound-token",
+    "poap"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

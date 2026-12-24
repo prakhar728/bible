@@ -1,0 +1,44 @@
+{
+ "id": "algorand-python",
+ "topic": "chain-languages",
+ "name": "Algorand Python",
+ "when": "either",
+ "say": "Write an Algorand contract in Python",
+ "what": "Typed Python that compiles to Algorand's own instructions (TEAL). It looks like Python, but it is only part of the language: the chain can't run ordinary Python libraries.",
+ "tell": "Write the Algorand contract in Algorand Python and manage it with AlgoKit, which compiles, tests and generates typed clients. Check the sender on every privileged method, including update and delete, and test on a local network first.",
+ "words": "algorand puya teal avm python contract algokit",
+ "image": "pictures/algorand-python.svg",
+ "url": "https://dev.algorand.co/concepts/smart-contracts/languages/python/",
+ "links": [
+  "algorand-typescript",
+  "bytecode"
+ ],
+ "pick": "Pick this on Algorand if your team knows Python.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "algokit",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

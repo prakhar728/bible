@@ -1,0 +1,45 @@
+{
+ "id": "gnark",
+ "topic": "zero-knowledge",
+ "name": "gnark",
+ "when": "either",
+ "say": "Write circuits in Go",
+ "what": "A Go library where the circuit is ordinary Go code, with Groth16 and PLONK on several curves including BLS12-381, and Solidity verifier export. Audited, but it does not promise protection against timing attacks.",
+ "tell": "Choose the curve yourself: compile with BLS12-381, not the BN254 used in the README examples. Write the circuit as a Go struct with public and secret fields, test that wrong witnesses fail, and pin a current release.",
+ "words": "golang go library consensys zksnark backend",
+ "image": "pictures/gnark.svg",
+ "pick": "Pick this if your backend is already in Go.",
+ "ready": [
+  {
+   "name": "gnark",
+   "by": "Consensys",
+   "url": "https://docs.gnark.consensys.com/",
+   "code": "https://github.com/Consensys-Incorporated/gnark",
+   "licence": "Apache-2.0",
+   "note": "Go. Fast, audited."
+  }
+ ],
+ "url": "https://docs.gnark.consensys.com/",
+ "links": [
+  "circom",
+  "arkworks",
+  "bn254"
+ ],
+ "next": [
+  {
+   "ask": "Which proof system?",
+   "of": [
+    "groth16",
+    "plonk"
+   ]
+  },
+  {
+   "ask": "How do you check the circuit?",
+   "of": [
+    "picus",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

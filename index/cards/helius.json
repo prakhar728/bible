@@ -1,0 +1,28 @@
+{
+ "id": "helius",
+ "topic": "crypto-apps",
+ "name": "Solana indexing API",
+ "when": "either",
+ "say": "Show a Solana wallet's history and NFTs",
+ "what": "A hosted service, such as Helius, that has already indexed Solana and answers ready-made questions: who owns which tokens and NFTs, what a transaction did, and webhooks when something changes. You depend on their service and pricing.",
+ "tell": "For tokens and NFTs use the DAS API; for readable history use the provider's parsed-transaction methods, not your own decoding. With Helius that is Parsed Events, not the older Enhanced Transactions API. Keep the API key on your server.",
+ "words": "helius das api parsed transactions ownership webhooks sol history",
+ "image": "pictures/helius.svg",
+ "url": "https://www.helius.dev/docs",
+ "links": [
+  "indexer",
+  "subaccount-indexing"
+ ],
+ "pick": "Pick this for Solana without running an indexer.",
+ "ready": [
+  {
+   "name": "Helius SDK",
+   "by": "Helius",
+   "url": "https://www.helius.dev/docs",
+   "code": "https://github.com/helius-labs/helius-sdk",
+   "licence": "MIT",
+   "note": "TypeScript client for the paid service."
+  }
+ ],
+ "colour": "#74a9f7"
+}

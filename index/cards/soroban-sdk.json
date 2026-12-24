@@ -1,0 +1,52 @@
+{
+ "id": "soroban-sdk",
+ "topic": "chain-languages",
+ "name": "Soroban SDK",
+ "when": "either",
+ "say": "Write a smart contract on Stellar",
+ "what": "The Rust library for contracts on Stellar. Tests run the contract environment on your own machine. Stored data has a lifetime: persistent entries get archived and temporary ones deleted unless it is extended.",
+ "tell": "Write the Stellar contract in Rust with soroban-sdk and test with cargo test. Choose persistent, instance or temporary storage for each piece of data, extend lifetimes on purpose, and require authorisation from the right address before moving anything.",
+ "words": "stellar rust contract wasm soroban lumens ttl",
+ "image": "pictures/soroban-sdk.svg",
+ "url": "https://developers.stellar.org/docs/build/smart-contracts/overview",
+ "links": [
+  "contract-storage",
+  "storage-rent"
+ ],
+ "pick": "The way to write contracts on Stellar.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "stellar-cli",
+    "fuzz-testing-contracts",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "Which ready-made building blocks?",
+   "of": [
+    "openzeppelin-contracts",
+    "trustline-asset"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "first-depositor-attack",
+ "topic": "contract-security",
+ "name": "Inflation attack",
+ "when": "later",
+ "say": "The first person robs everyone after",
+ "what": "In a new share vault, an attacker deposits a tiny amount and then sends money straight in, making one share very expensive. The next deposit rounds down to almost no shares and the attacker takes it.",
+ "tell": "Use a vault base with virtual shares and assets and a decimals offset (OpenZeppelin ERC-4626), or seed the vault yourself at launch. Let depositors set a minimum number of shares, and fuzz the empty and nearly empty vault.",
+ "words": "vault share inflation donation attack erc4626 first empty vault zero shares",
+ "image": "pictures/first-depositor-attack.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/erc4626",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. Reusable, reviewed guards."
+  }
+ ],
+ "links": [
+  "erc-4626",
+  "rounding-error-contract",
+  "openzeppelin-contracts"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "openzeppelin-contracts",
+    "deploy-script"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "fuzz-testing-contracts",
+    "invariant-testing",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

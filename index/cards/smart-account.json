@@ -1,0 +1,62 @@
+{
+ "id": "smart-account",
+ "topic": "crypto-wallets",
+ "name": "Smart account",
+ "when": "either",
+ "say": "A wallet that follows rules I set",
+ "what": "Your money sits in a contract that checks your rules, not behind one key. It is the wallet itself; account abstraction is the idea behind it. It costs gas to set up, and a bug in its code can lose everything.",
+ "pick": "Pick this if you need limits, recovery or sponsored fees.",
+ "tell": "Build on an audited, widely used smart account, never your own. Decide who may sign, how it is recovered and who can upgrade it. Test on a testnet, and check the account and its modules exist on every chain you ship to.",
+ "words": "contract wallet programmable wallet modular account safe kernel rules in the wallet",
+ "image": "pictures/smart-account.svg",
+ "try": {
+  "off": "pictures/smart-account-off.svg",
+  "on": "pictures/smart-account-on.svg",
+  "see": "A thief with the key tries to take it all. On, the account's rule stops it."
+ },
+ "url": "https://docs.erc4337.io/smart-accounts/index.html",
+ "links": [
+  "account-abstraction",
+  "erc-1271",
+  "multisig"
+ ],
+ "ready": [
+  {
+   "name": "Safe",
+   "by": "Safe",
+   "url": "https://safe.global",
+   "code": "https://github.com/safe-fndn/safe-smart-account",
+   "licence": "LGPL-3.0",
+   "note": "EVM multi-signer account. LGPL."
+  },
+  {
+   "name": "Coinbase Smart Wallet",
+   "by": "Coinbase",
+   "url": "https://github.com/coinbase/smart-wallet",
+   "code": "https://github.com/coinbase/smart-wallet",
+   "licence": "MIT",
+   "note": "EVM, ERC-4337. Read the passkey warning."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which standard will it use?",
+   "of": [
+    "erc-4337",
+    "eip-7702"
+   ]
+  },
+  {
+   "ask": "What should it do?",
+   "of": [
+    "gasless-transaction",
+    "passkey-wallet",
+    "social-recovery",
+    "session-key",
+    "spending-limit-wallet",
+    "transaction-batching"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

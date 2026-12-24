@@ -1,0 +1,29 @@
+{
+ "id": "air-gapped-signing",
+ "topic": "crypto-wallets",
+ "name": "Air-gapped signing",
+ "when": "later",
+ "say": "Sign on a machine that never goes online",
+ "what": "The unsigned transaction crosses to an offline device by QR code or memory card, gets signed, and crosses back. Safer against remote hackers, slow, and you must still read what you sign.",
+ "tell": "Build the transaction on the online side, move it by QR code or SD card, sign offline and bring back only the signature. Show and check recipient, amount and fee on the offline screen. Bitcoin: use PSBT (BIP-174), which Sparrow and SeedSigner understand.",
+ "words": "airgap offline signing camera signer psbt no usb no network",
+ "image": "pictures/air-gapped-signing.svg",
+ "url": "https://bips.dev/174/",
+ "links": [
+  "cold-storage",
+  "hardware-wallet",
+  "watch-only-wallet"
+ ],
+ "ready": [
+  {
+   "name": "SeedSigner",
+   "by": "SeedSigner",
+   "url": "https://seedsigner.com",
+   "code": "https://github.com/SeedSigner/seedsigner",
+   "licence": "MIT",
+   "note": "Build-it-yourself Bitcoin QR signer."
+  }
+ ],
+ "pick": "Pick this for large sums or keys that sign rarely.",
+ "colour": "#f5a25d"
+}

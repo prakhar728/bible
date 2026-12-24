@@ -1,0 +1,53 @@
+{
+ "id": "near-sdk-rs",
+ "topic": "chain-languages",
+ "name": "near-sdk-rs",
+ "when": "either",
+ "say": "Write a NEAR contract in Rust",
+ "what": "The Rust library for NEAR contracts, built with the cargo-near tool. It is NEAR's way now that the JavaScript library is deprecated. Calls to other contracts finish later, so a failure needs its own handling.",
+ "tell": "Write the NEAR contract in Rust with near-sdk and build it with cargo near. Treat every cross-contract call as asynchronous: handle the failed result in a private callback and undo state there. Budget for storage, which locks part of the contract's balance.",
+ "words": "near protocol rust contract wasm cargo near javascript alternative",
+ "image": "pictures/near-sdk-rs.svg",
+ "url": "https://docs.near.org/smart-contracts/quickstart",
+ "links": [
+  "bytecode",
+  "contract-storage"
+ ],
+ "pick": "The choice on NEAR: the JavaScript SDK is deprecated.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "near-sandbox",
+    "fuzz-testing-contracts",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "Which ready-made building blocks?",
+   "of": [
+    "nep-141",
+    "nep-171"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "unchecked-call",
+    "reentrancy"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

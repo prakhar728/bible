@@ -1,0 +1,21 @@
+{
+ "id": "recursion-proof",
+ "topic": "zero-knowledge",
+ "name": "Recursive proof",
+ "when": "later",
+ "say": "A proof that checks another proof",
+ "what": "A circuit that verifies earlier proofs inside itself, so one small proof can stand for a long chain of steps. Powerful for huge jobs, but the checking step is itself expensive to prove.",
+ "tell": "Use your tool's built-in recursion instead of writing a verifier circuit. Fix which inner program or key is allowed, pass the state as public inputs, and check which curve the final proof uses (avoid BN254).",
+ "words": "proof of proof incrementally verifiable computation chain wrap",
+ "image": "pictures/recursion-proof.svg",
+ "aka": [
+  "Proof recursion"
+ ],
+ "url": "https://ethereum.org/developers/docs/scaling/zk-rollups/",
+ "links": [
+  "proof-aggregation",
+  "folding-scheme",
+  "bn254"
+ ],
+ "colour": "#a793f5"
+}

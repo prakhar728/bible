@@ -1,0 +1,44 @@
+{
+ "id": "motoko",
+ "topic": "chain-languages",
+ "name": "Motoko",
+ "when": "either",
+ "say": "A language made for the Internet Computer",
+ "what": "A language for Internet Computer canisters (contracts that can hold data and serve web requests). Variables can simply persist instead of going to a database. The catch: a small ecosystem outside this one chain.",
+ "tell": "Write the canister in Motoko. Check the caller on every shared function and plan how state survives upgrades. While you await another canister other calls can run, and a failure after it doesn't undo earlier changes. Test with mops test and PocketIC.",
+ "words": "internet computer icp canister actor dfinity language persistence",
+ "image": "pictures/motoko.svg",
+ "url": "https://docs.internetcomputer.org/languages/motoko/",
+ "links": [
+  "icp-rust-cdk",
+  "idl"
+ ],
+ "pick": "Simplest way onto ICP if you are happy to learn it.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "pocket-ic",
+    "fuzz-testing-contracts"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "reentrancy"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

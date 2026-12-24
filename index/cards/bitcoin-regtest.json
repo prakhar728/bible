@@ -1,0 +1,43 @@
+{
+ "id": "bitcoin-regtest",
+ "topic": "contract-testing",
+ "name": "Regtest",
+ "when": "now",
+ "say": "My own private Bitcoin for testing",
+ "what": "A mode of Bitcoin Core that starts an empty private chain where you decide when a block is mined. Coins are worthless and nothing reaches other people, so fees and waiting times feel unrealistically easy.",
+ "tell": "Run bitcoind -regtest, make a wallet, mine 101 blocks to your own address so the first reward becomes spendable, then script your tests, mining a block whenever a transaction must confirm.",
+ "words": "bitcoin core local chain mine blocks private network",
+ "image": "pictures/bitcoin-regtest.svg",
+ "url": "https://developer.bitcoin.org/examples/testing.html",
+ "ready": [
+  {
+   "name": "Bitcoin Core",
+   "by": "Bitcoin Core team",
+   "url": "https://developer.bitcoin.org/examples/testing.html",
+   "code": "https://github.com/bitcoin/bitcoin",
+   "licence": "MIT",
+   "note": "Regtest mode is built in."
+  }
+ ],
+ "links": [
+  "bitcoin",
+  "testnet",
+  "bitcoin-script"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What are you writing?",
+   "of": [
+    "bitcoin-script",
+    "miniscript"
+   ]
+  },
+  {
+   "ask": "Before real coins?",
+   "of": [
+    "testnet-faucet"
+   ]
+  }
+ ]
+}

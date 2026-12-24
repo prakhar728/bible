@@ -1,0 +1,47 @@
+{
+ "id": "oasis",
+ "topic": "chains",
+ "name": "Oasis",
+ "when": "either",
+ "say": "Ethereum-style code that keeps secrets",
+ "what": "A network that separates agreement from the chains that run code. Its Sapphire chain runs Ethereum contracts with encrypted data and calls, inside sealed hardware, with fees in ROSE. The catch: you are trusting that hardware.",
+ "tell": "Use Oasis Sapphire for confidential contracts: write Solidity, encrypt calls with a Sapphire client library (for viem, ethers, wagmi or Python), remember that bytecode and some metadata stay visible, and read the differences from Ethereum.",
+ "words": "rose sapphire paratime confidential privacy",
+ "url": "https://docs.oasis.io/build/sapphire/ethereum",
+ "pick": "Pick this for private data with Solidity you already know.",
+ "image": "pictures/oasis.svg",
+ "links": [
+  "private-smart-contract"
+ ],
+ "try": {
+  "off": "pictures/oasis-off.svg",
+  "on": "pictures/oasis-on.svg",
+  "see": "Off, anyone can read the stored bids. On, they stay sealed."
+ },
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity"
+   ]
+  },
+  {
+   "ask": "How will you connect to it?",
+   "of": [
+    "viem",
+    "ethers",
+    "wagmi",
+    "web3-py"
+   ]
+  },
+  {
+   "ask": "Which token type?",
+   "of": [
+    "erc-20",
+    "erc-721",
+    "erc-1155"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

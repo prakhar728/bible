@@ -1,0 +1,34 @@
+{
+ "id": "zk-voting",
+ "topic": "zero-knowledge",
+ "name": "Private voting",
+ "when": "either",
+ "say": "Vote in secret, but count it in public",
+ "what": "Members prove they may vote once, without showing who they are. Hiding the voter is the easy half: hiding the choice until the end and stopping vote buying need extra design.",
+ "tell": "Decide what you need: hidden voter, hidden choice, hidden running total, no proof of how you voted. Semaphore gives only the first, and runs on BN254, now treated as insecure. MACI's repository was archived in 2026. Not for public elections.",
+ "words": "anonymous vote governance hidden ballot on chain maci coercion",
+ "image": "pictures/zk-voting.svg",
+ "aka": [
+  "Anonymous on-chain voting"
+ ],
+ "pick": "Pick this for DAO or group votes that must stay private.",
+ "url": "https://vitalik.eth.limo/general/2021/05/25/voting2.html",
+ "links": [
+  "secret-ballot",
+  "nullifier",
+  "bn254"
+ ],
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "gnark",
+    "o1js",
+    "circom",
+    "noir",
+    "semaphore-protocol"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "nonce-transaction",
+ "topic": "chain-basics",
+ "name": "Transaction nonce",
+ "when": "now",
+ "say": "Why must my payments go in order?",
+ "what": "A counter on your account: every transaction carries the next number. It stops anyone replaying a payment and keeps them in order. One missing number holds back all the later ones.",
+ "tell": "On Ethereum-style chains, let the wallet or library assign nonces; if a server sends many, keep one queue per account so two jobs never take the same number. Resend with the same nonce to replace. Solana works differently: it uses a recent blockhash that expires.",
+ "words": "account counter sequence number replay protection order nonce too low",
+ "image": "pictures/nonce-transaction.svg",
+ "url": "https://ethereum.org/developers/docs/accounts/",
+ "links": [
+  "stuck-transaction",
+  "mempool",
+  "signature-replay"
+ ],
+ "colour": "#74a9f7"
+}

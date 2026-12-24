@@ -1,0 +1,46 @@
+{
+ "id": "near-api-js",
+ "topic": "crypto-apps",
+ "name": "near-api-js",
+ "when": "either",
+ "say": "Talk to NEAR from JavaScript",
+ "what": "NEAR's JavaScript library for accounts, contract calls, transactions and keys. Its docs aim it at servers, scripts and command-line tools; a website's wallet login uses a separate library, NEAR Connect.",
+ "tell": "Use the near-api-js package (v7) for backends and scripts. In a web app use @hot-labs/near-connect for wallet login; NEAR's docs say not to use the deprecated Wallet Selector. Convert amounts with nearToYocto and set gas explicitly. For history, use a data API such as FastNEAR.",
+ "words": "near protocol javascript account contract call yocto rpc",
+ "image": "pictures/near-api-js.svg",
+ "url": "https://near.github.io/near-api-js/",
+ "links": [
+  "near-access-keys",
+  "named-account"
+ ],
+ "pick": "The pick for NEAR in JavaScript.",
+ "ready": [
+  {
+   "name": "near-api-js",
+   "by": "NEAR",
+   "url": "https://near.github.io/near-api-js/",
+   "code": "https://github.com/near/near-api-js",
+   "licence": "MIT",
+   "note": "Also under Apache-2.0."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Who signs?",
+   "of": [
+    "browser-extension-wallet",
+    "server-wallet",
+    "near-access-keys"
+   ]
+  },
+  {
+   "ask": "How will you read past data?",
+   "of": [
+    "indexer",
+    "the-graph",
+    "chain-data-warehouse"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

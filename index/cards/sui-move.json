@@ -1,0 +1,51 @@
+{
+ "id": "sui-move",
+ "topic": "chain-languages",
+ "name": "Move on Sui",
+ "when": "either",
+ "say": "Write a contract for Sui",
+ "what": "Move is a language built so digital things can't be copied or lost by accident. On Sui, data lives in separate objects with their own IDs and owners. It differs from Aptos Move, so code doesn't simply move across.",
+ "tell": "Write the Sui package in Move. Model each asset as its own object, give types only the abilities they need (key, store, copy, drop), guard admin actions with a capability object, and decide who keeps the upgrade capability. Test with sui move test.",
+ "words": "sui contract object resource safe assets mysten package",
+ "image": "pictures/sui-move.svg",
+ "url": "https://docs.sui.io/develop/write-move/sui-move-concepts",
+ "links": [
+  "object-model",
+  "aptos-move"
+ ],
+ "pick": "The language for Sui.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "sui-move-test",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "Which ready-made building blocks?",
+   "of": [
+    "sui-coin",
+    "openzeppelin-contracts"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

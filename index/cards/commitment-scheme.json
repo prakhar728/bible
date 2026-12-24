@@ -1,0 +1,21 @@
+{
+ "id": "commitment-scheme",
+ "topic": "zero-knowledge",
+ "name": "Commitment",
+ "when": "now",
+ "say": "A sealed envelope I can open later",
+ "what": "You publish a scrambled stamp of a value now and reveal the value later; you can't change it in between, and nobody can read it early. Hashing a guessable value without extra randomness leaks it.",
+ "tell": "Commit as hash(value, random salt), with a fresh long random salt each time, and keep both secret until reveal. Set a deadline and say what happens if someone never reveals.",
+ "words": "sealed bid hash lock later reveal pedersen hiding binding",
+ "image": "pictures/commitment-scheme.svg",
+ "aka": [
+  "Commit-reveal"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Commitment_scheme",
+ "links": [
+  "nullifier",
+  "poseidon-hash",
+  "range-proof"
+ ],
+ "colour": "#a793f5"
+}

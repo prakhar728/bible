@@ -1,0 +1,35 @@
+{
+ "id": "rounding-error-contract",
+ "topic": "contract-security",
+ "name": "Rounding error",
+ "when": "later",
+ "say": "Crumbs leak out every time someone trades",
+ "what": "Contracts usually work in whole numbers, so division throws away the remainder. If it rounds in the user's favour, someone can repeat tiny actions, or one big one, until real money leaks.",
+ "tell": "Multiply before dividing, and make every rounding favour the protocol, not the caller. Reject amounts that round to zero. Write an invariant test that a deposit followed by a withdrawal never returns more than went in.",
+ "words": "precision loss truncation integer division dust decimals round down shares math leak",
+ "image": "pictures/rounding-error-contract.svg",
+ "url": "https://scs.owasp.org/sctop10/SC07-ArithmeticErrors/",
+ "links": [
+  "first-depositor-attack",
+  "integer-overflow-contract"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "openzeppelin-contracts",
+    "solady"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "invariant-testing",
+    "fuzz-testing-contracts",
+    "halmos",
+    "formal-verification-contract"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

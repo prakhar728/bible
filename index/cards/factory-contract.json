@@ -1,0 +1,35 @@
+{
+ "id": "factory-contract",
+ "topic": "contract-types",
+ "name": "Factory contract",
+ "when": "later",
+ "say": "Make a new contract for every user",
+ "what": "A contract whose job is deploying other contracts from the same template, one per shop, pool or auction. The factory records them. A bug in the template is copied into every one it has made.",
+ "tell": "Deploy from one audited template, emit an event with each new address, and set up each copy in the same transaction that creates it. Use a salted deploy if you need to know the address in advance.",
+ "words": "deploy many clones spawn template create2 child contracts per user pool",
+ "image": "pictures/factory-contract.svg",
+ "url": "https://docs.soliditylang.org/en/latest/control-structures.html",
+ "links": [
+  "deterministic-deployment",
+  "minimal-proxy"
+ ],
+ "next": [
+  {
+   "ask": "How should copies be made?",
+   "of": [
+    "minimal-proxy",
+    "beacon-proxy"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "uninitialised-proxy",
+    "access-control-bug",
+    "front-running"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

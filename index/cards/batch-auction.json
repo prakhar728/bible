@@ -1,0 +1,45 @@
+{
+ "id": "batch-auction",
+ "topic": "defi",
+ "name": "Batch auction",
+ "when": "later",
+ "say": "Everyone's trade cleared at one go",
+ "what": "Orders are collected for a short while, then settled together. Traders who want opposite things can be matched directly, and jumping the queue gains less. You wait a bit, and an order may miss a round.",
+ "seen": "CoW Protocol settles swaps this way.",
+ "tell": "Collect signed orders for a fixed window, let solvers propose settlements, pick by a published score, and give orders for the same pair and direction one price. Carry unfilled, unexpired orders forward. Trading rules differ by country.",
+ "words": "batched orders uniform clearing price coincidence of wants cow protocol fair ordering",
+ "image": "pictures/batch-auction.svg",
+ "try": {
+  "off": "pictures/batch-auction-off.svg",
+  "on": "pictures/batch-auction-on.svg",
+  "see": "The same five orders. Off, each gets its own price. On, all get one price."
+ },
+ "url": "https://docs.cow.fi/cow-protocol/concepts/introduction/fair-combinatorial-auction",
+ "ready": [
+  {
+   "name": "CoW Protocol Services",
+   "by": "CoW Protocol",
+   "url": "https://docs.cow.fi/",
+   "code": "https://github.com/cowprotocol/services",
+   "licence": "Apache-2.0",
+   "note": "Rust back end of a live batch auction"
+  }
+ ],
+ "links": [
+  "intent-based-trading",
+  "solver",
+  "call-auction"
+ ],
+ "pick": "To blunt queue-jumping, when a short wait is fine.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "front-running",
+    "denial-of-service-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

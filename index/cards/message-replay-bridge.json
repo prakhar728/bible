@@ -1,0 +1,32 @@
+{
+ "id": "message-replay-bridge",
+ "topic": "chain-scaling",
+ "name": "Cross-chain message",
+ "when": "either",
+ "say": "Make a contract on one chain call another",
+ "what": "A note from a contract on one chain that triggers something on another, after some service verifies it happened. It arrives later, may fail halfway, and a receiver that trusts it blindly can be tricked or fed the same note twice.",
+ "tell": "Send through a messaging protocol. In the receiver: accept only its contract, check source chain and sender, mark each message ID used before acting, and make failures retryable. Never assume both sides succeed together.",
+ "words": "messaging call contract other chain gmp remote replay nonce",
+ "image": "pictures/message-replay-bridge.svg",
+ "url": "https://wormhole.com/docs/products/messaging/overview/",
+ "links": [
+  "bridge-hack",
+  "optimistic-relay",
+  "cross-chain-replay"
+ ],
+ "seen": "2022: Nomad's flaw let people copy an attack and drain it.",
+ "next": [
+  {
+   "ask": "Which messaging service?",
+   "of": [
+    "chainlink-ccip",
+    "layerzero",
+    "wormhole",
+    "hyperlane",
+    "axelar",
+    "ibc"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

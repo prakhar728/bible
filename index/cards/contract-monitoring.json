@@ -1,0 +1,32 @@
+{
+ "id": "contract-monitoring",
+ "topic": "contract-testing",
+ "name": "Contract monitoring",
+ "when": "later",
+ "say": "Tell me if something odd happens on-chain",
+ "what": "A service watches your deployed contracts and alerts you to big withdrawals, admin changes or failing calls. An alert only buys time: someone must be awake and able to act.",
+ "tell": "Emit events for every important change, then alert on admin actions, upgrades, pauses and unusually large movements. Send alerts where a person will see them and write what to do for each. OpenZeppelin Monitor (EVM, Solana, Stellar) is one self-hosted option (AGPL).",
+ "words": "alerts watch onchain events suspicious transactions notifications defender replacement",
+ "image": "pictures/contract-monitoring.svg",
+ "try": {
+  "off": "pictures/contract-monitoring-off.svg",
+  "on": "pictures/contract-monitoring-on.svg",
+  "see": "Funds start leaving at night. On, the alert rings and the drain is paused."
+ },
+ "url": "https://docs.openzeppelin.com/monitor",
+ "links": [
+  "events-logs",
+  "incident-response-onchain",
+  "circuit-breaker-contract"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "When the alert rings, what then?",
+   "of": [
+    "incident-response-onchain",
+    "circuit-breaker-contract"
+   ]
+  }
+ ]
+}

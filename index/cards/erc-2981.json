@@ -1,0 +1,36 @@
+{
+ "id": "erc-2981",
+ "topic": "contract-types",
+ "name": "ERC-2981 royalties",
+ "when": "later",
+ "say": "Pay the artist when it's sold again",
+ "what": "A way for an NFT contract to say who should get a cut of a resale, and how much. It only answers the question: a marketplace can read it and pay, or ignore it completely.",
+ "tell": "Implement royaltyInfo from an audited base and keep the percentage modest and changeable only by a clear owner. Tell creators plainly that payment depends on each marketplace and is not enforced by the standard. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "erc2981 creator fee resale cut secondary sales royaltyinfo artist earnings",
+ "image": "pictures/erc-2981.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-2981",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/api/token/common",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. ERC2981 base contract."
+  }
+ ],
+ "links": [
+  "royalties-nft",
+  "nft-marketplace-contract"
+ ],
+ "next": [
+  {
+   "ask": "Which token standard?",
+   "of": [
+    "erc-721",
+    "erc-1155"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

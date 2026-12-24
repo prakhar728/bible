@@ -1,0 +1,22 @@
+{
+ "id": "bigint-units",
+ "topic": "crypto-apps",
+ "name": "Smallest unit",
+ "when": "now",
+ "say": "Why is my amount off by a tiny bit?",
+ "what": "Chains count money in whole numbers of a tiny unit, such as wei, satoshi or lamport. Ordinary decimal maths loses digits, and each token sets its own number of decimals.",
+ "tell": "Keep amounts as integers (JavaScript bigint) from chain to database. Read the token's decimals, don't assume 18. Convert only at the edges with parseUnits and formatUnits, and store large values as strings or numeric columns, never floats.",
+ "words": "wei gwei satoshi lamports decimals bigint parseunits rounding float amounts",
+ "image": "pictures/bigint-units.svg",
+ "try": {
+  "off": "pictures/bigint-units-off.svg",
+  "on": "pictures/bigint-units-on.svg",
+  "see": "Off, 0.1 + 0.2 comes out wrong. On, counted in whole tiny units, it's exact."
+ },
+ "url": "https://docs.ethers.org/v6/migrating/",
+ "links": [
+  "rounding-error-contract",
+  "erc-20"
+ ],
+ "colour": "#74a9f7"
+}

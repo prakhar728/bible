@@ -1,0 +1,33 @@
+{
+ "id": "light-client",
+ "topic": "chain-basics",
+ "name": "Light client",
+ "aka": [
+  "Light node",
+  "SPV client"
+ ],
+ "when": "later",
+ "say": "Check the chain from my phone",
+ "what": "A node that keeps only block headers and asks others for the rest, with a proof it can check. It needs far less disk and power than a full node, but relies on others to supply data and on the validators being honest.",
+ "tell": "Use one when a wallet or app should not simply trust an RPC server. Give it a recent trusted checkpoint (Helios: keep it under two weeks old), use at least one separate source for proofs, and check the library covers your chain.",
+ "words": "light node headers only trustless rpc verify on mobile browser spv helios",
+ "image": "pictures/light-client.svg",
+ "url": "https://ethereum.org/developers/docs/nodes-and-clients/light-clients/",
+ "ready": [
+  {
+   "name": "Helios",
+   "by": "a16z crypto",
+   "url": "https://github.com/a16z/helios",
+   "code": "https://github.com/a16z/helios",
+   "licence": "MIT",
+   "note": "Ethereum and some L2s, in Rust."
+  }
+ ],
+ "links": [
+  "full-node",
+  "state-trie",
+  "light-client-bridge"
+ ],
+ "pick": "Pick this to verify answers without storing the chain.",
+ "colour": "#74a9f7"
+}

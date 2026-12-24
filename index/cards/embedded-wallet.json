@@ -1,0 +1,27 @@
+{
+ "id": "embedded-wallet",
+ "topic": "crypto-wallets",
+ "name": "Embedded wallet",
+ "when": "either",
+ "say": "Sign up with email and get a wallet inside",
+ "what": "A wallet built into your app, made when people sign in with email or a social account. No extension or phrase to start. You rely on a wallet provider to guard and recover the keys.",
+ "pick": "Pick this for newcomers who have never had a wallet.",
+ "tell": "Use an established embedded wallet provider; don't build key storage yourself. Check in its docs how keys are protected, whether users can export them, what your server is allowed to sign, and what happens if the provider shuts down. Ask for a fresh login before large transfers.",
+ "words": "email wallet google sign in wallet in app wallet invisible wallet no extension onboarding privy web3auth waas",
+ "image": "pictures/embedded-wallet.svg",
+ "url": "https://docs.privy.io/wallets/overview",
+ "links": [
+  "self-custody",
+  "passkey-wallet",
+  "social-login"
+ ],
+ "next": [
+  {
+   "ask": "How should the key be protected?",
+   "of": [
+    "mpc-wallet"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

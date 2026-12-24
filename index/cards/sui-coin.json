@@ -1,0 +1,29 @@
+{
+ "id": "sui-coin",
+ "topic": "contract-types",
+ "name": "Sui Coin",
+ "when": "either",
+ "say": "Make a coin on Sui",
+ "what": "Sui's way to create a token: coins are objects people own, and whoever holds the TreasuryCap can make and destroy them. Sui's docs now recommend the newer Currency Standard for new tokens; the older Coin Standard is the legacy route.",
+ "tell": "For a new token use Sui's Currency Standard (sui::coin_registry), not the legacy coin::create_currency. Keep the TreasuryCap (and any DenyCap) in a multisig, or fix the supply for good. Say publicly if addresses can be blocked or transfers paused. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "sui move fungible currency treasurycap mint object coinmetadata regulated deny list",
+ "image": "pictures/sui-coin.svg",
+ "url": "https://docs.sui.io/onchain-finance/fungible-tokens",
+ "pick": "The fungible token on Sui.",
+ "links": [
+  "sui",
+  "sui-move"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "key-compromise",
+    "honeypot-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

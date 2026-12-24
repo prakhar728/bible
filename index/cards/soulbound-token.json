@@ -1,0 +1,45 @@
+{
+ "id": "soulbound-token",
+ "topic": "contract-types",
+ "name": "Soulbound token",
+ "when": "either",
+ "say": "A badge you can't sell or give away",
+ "what": "A token stuck to the account it was given to, used for certificates, memberships or proof you attended. Lose that wallet and the badge is lost with it, and it may link your identity publicly.",
+ "tell": "Block every transfer path, say who may revoke or reissue a badge, and plan for lost wallets. Put no personal data on-chain: anyone can read it, for good. Privacy laws differ by country.",
+ "words": "sbt non transferable badge certificate credential membership diploma locked",
+ "image": "pictures/soulbound-token.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-5192",
+ "aka": [
+  "SBT",
+  "Non-transferable token"
+ ],
+ "try": {
+  "off": "pictures/soulbound-token-off.svg",
+  "on": "pictures/soulbound-token-on.svg",
+  "see": "The same badge being dragged to another person. Off, it moves. On, it stays."
+ },
+ "links": [
+  "poap",
+  "attestation-onchain"
+ ],
+ "next": [
+  {
+   "ask": "Which standard?",
+   "of": [
+    "erc-721",
+    "token-2022",
+    "metaplex-core",
+    "compressed-nft"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "key-compromise",
+    "access-control-bug"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

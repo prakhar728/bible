@@ -1,0 +1,24 @@
+{
+ "id": "checks-effects-interactions",
+ "topic": "contract-security",
+ "name": "Checks-effects-interaction",
+ "when": "now",
+ "say": "Write it down before handing over money",
+ "what": "A rule for ordering a function: first check the request, then update your records, and only then call anyone outside. A caller who jumps back in finds the books already updated.",
+ "tell": "In every function that calls out or sends value, do all checks, then all state changes, then the external call, and never write state after it. Apply it even where a lock is also used.",
+ "words": "cei pattern order of operations update balance before send safe withdraw effects first",
+ "image": "pictures/checks-effects-interactions.svg",
+ "url": "https://docs.soliditylang.org/en/latest/security-considerations.html#use-the-checks-effects-interactions-pattern",
+ "links": [
+  "reentrancy",
+  "reentrancy-guard",
+  "read-only-reentrancy"
+ ],
+ "pick": "The free first habit for any contract that calls out.",
+ "try": {
+  "off": "pictures/checks-effects-interactions-off.svg",
+  "on": "pictures/checks-effects-interactions-on.svg",
+  "see": "Pay first and they ask again. Write it down first and there is nothing left."
+ },
+ "colour": "#f98b74"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "ownable",
+ "topic": "contract-types",
+ "name": "Contract owner",
+ "when": "now",
+ "say": "Only I can change the settings",
+ "what": "One address is the owner and only it can call the protected functions. It is the simplest lock there is. Lose that key, or hand ownership to the wrong address, and it can't be recovered.",
+ "tell": "Use an audited Ownable2Step so a new owner must accept. Make the owner a multisig for anything holding value, list what the owner can do, and give it up only if nothing will ever need it.",
+ "words": "owner admin onlyowner transfer ownership renounce single key",
+ "image": "pictures/ownable.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/access-control",
+ "aka": [
+  "Ownable"
+ ],
+ "pick": "The simple choice: one admin job, one owner.",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/access-control",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Ownable and Ownable2Step."
+  }
+ ],
+ "links": [
+  "access-control-contract",
+  "key-compromise"
+ ],
+ "next": [
+  {
+   "ask": "Who should be the owner?",
+   "of": [
+    "multisig",
+    "timelock",
+    "dao"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "key-compromise",
+    "access-control-bug",
+    "tx-origin"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

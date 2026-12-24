@@ -1,0 +1,52 @@
+{
+ "id": "stylus",
+ "topic": "chain-languages",
+ "name": "Stylus",
+ "when": "later",
+ "say": "Write Arbitrum contracts in Rust",
+ "what": "Arbitrum's way to run Rust contracts, compiled to WebAssembly, beside Solidity ones. Big catch: in October 2026 Arbitrum paused activating new ones on Arbitrum One and Nova. Check it has been lifted. Active ones run until they expire.",
+ "tell": "Before building, read Arbitrum's notice on the pause in new Stylus activations: if it is still on, write the contract in Solidity or build only for a local devnode. Otherwise use stylus-sdk in Rust with cargo stylus, and renew each contract before its activation expires.",
+ "words": "rust arbitrum wasm webassembly l2 contract cargo evm compatible paused",
+ "image": "pictures/stylus.svg",
+ "url": "https://docs.arbitrum.io/notices/stylus-activation-pause-notice",
+ "links": [
+  "solidity",
+  "bytecode"
+ ],
+ "pick": "Rust on Arbitrum. Check the activation pause first.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "stylus-testing",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "Which ready-made building blocks?",
+   "of": [
+    "openzeppelin-contracts",
+    "erc-20",
+    "erc-721"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

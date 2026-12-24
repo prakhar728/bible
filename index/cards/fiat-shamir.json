@@ -1,0 +1,22 @@
+{
+ "id": "fiat-shamir",
+ "topic": "zero-knowledge",
+ "name": "Fiat-Shamir",
+ "when": "later",
+ "say": "The proof asks itself the questions",
+ "what": "The trick that removes the back-and-forth: the checker's random questions are replaced by a hash of what has been said so far. Leave something out of the hash and proofs can be forged.",
+ "tell": "Do not implement it by hand if a library does it. If you must, hash everything public, including the statement, the setup and every earlier message, with a domain label. Leaving values out is the “Frozen Heart” class of bug.",
+ "words": "transcript challenge non interactive heuristic frozen heart random challenge",
+ "image": "pictures/fiat-shamir.svg",
+ "aka": [
+  "Fiat-Shamir heuristic",
+  "Fiat-Shamir transform"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Fiat%E2%80%93Shamir_heuristic",
+ "links": [
+  "hash-function",
+  "snark",
+  "stark"
+ ],
+ "colour": "#a793f5"
+}

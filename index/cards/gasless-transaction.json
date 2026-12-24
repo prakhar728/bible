@@ -1,0 +1,37 @@
+{
+ "id": "gasless-transaction",
+ "topic": "crypto-wallets",
+ "name": "Gasless transaction",
+ "aka": [
+  "Sponsored transaction",
+  "Meta transaction"
+ ],
+ "when": "later",
+ "say": "Let people use it with zero coins for fees",
+ "what": "The user only signs, and someone else submits and pays the fee. The fee still exists: you pay it, or take it in another token. Free transactions attract bots.",
+ "tell": "Set limits per account and in total before launch, and require something bots find costly. Ethereum: a paymaster, or a trusted forwarder (ERC-2771) your contract accepts. Solana: your server signs as fee payer, after checking every instruction. NEAR: meta transactions through a relayer.",
+ "words": "no gas sponsored metatx relayer free fees gas station no eth needed",
+ "image": "pictures/gasless-transaction.svg",
+ "try": {
+  "off": "pictures/gasless-transaction-off.svg",
+  "on": "pictures/gasless-transaction-on.svg",
+  "see": "A new user with an empty wallet presses Claim. On, someone else pays."
+ },
+ "url": "https://eips.ethereum.org/EIPS/eip-2771",
+ "links": [
+  "paymaster",
+  "gas-fee",
+  "account-abstraction"
+ ],
+ "pick": "Pick this if new users have no coins for fees.",
+ "next": [
+  {
+   "ask": "How will you sponsor it on Ethereum?",
+   "of": [
+    "paymaster",
+    "eip-7702"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

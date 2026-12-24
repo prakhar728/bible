@@ -1,0 +1,47 @@
+{
+ "id": "minimal-proxy",
+ "topic": "contract-types",
+ "name": "Minimal proxy",
+ "when": "later",
+ "say": "Copy a contract for almost nothing",
+ "what": "A tiny stand-in that forwards every call to one fixed template while keeping its own data. Making copies gets very cheap. They can't be upgraded, and each call costs a little extra gas.",
+ "tell": "Use an audited Clones library. Replace the constructor with an initialiser, call it in the same transaction as the clone, and lock the template itself so nobody else can initialise it.",
+ "words": "erc1167 cheap deploy clones delegatecall copy template",
+ "image": "pictures/minimal-proxy.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-1167",
+ "aka": [
+  "Clone",
+  "ERC-1167"
+ ],
+ "try": {
+  "off": "pictures/minimal-proxy-off.svg",
+  "on": "pictures/minimal-proxy-on.svg",
+  "see": "Three copies. Off, each carries all the code. On, they borrow it."
+ },
+ "pick": "For many cheap copies that never need upgrading.",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/api/proxy",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "The Clones library."
+  }
+ ],
+ "links": [
+  "factory-contract",
+  "upgradeable-contract"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "uninitialised-proxy",
+    "delegatecall-risk"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

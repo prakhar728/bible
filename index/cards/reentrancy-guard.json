@@ -1,0 +1,41 @@
+{
+ "id": "reentrancy-guard",
+ "topic": "contract-security",
+ "name": "Reentrancy guard",
+ "when": "now",
+ "say": "Lock it while I’m still paying out",
+ "what": "A lock that stops a function being entered again before it has finished. A plain lock doesn't cover view functions or other contracts that don't share it.",
+ "tell": "Add a non-reentrant lock to functions that move value or call out, on every function that shares the same balances, and still update state before calling out. Solidity: OpenZeppelin ReentrancyGuard, or ReentrancyGuardTransient where the chain supports transient storage (the older storage-based one is deprecated). Guard views with nonReentrantView.",
+ "words": "nonreentrant mutex lock modifier one at a time guard recursive call block",
+ "image": "pictures/reentrancy-guard.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/api/utils",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. Reusable, reviewed guards."
+  },
+  {
+   "name": "Solady",
+   "by": "Vectorized",
+   "url": "https://vectorized.github.io/solady/",
+   "code": "https://github.com/Vectorized/solady",
+   "licence": "MIT",
+   "note": "Solidity. Gas-saving, check audit notes."
+  }
+ ],
+ "links": [
+  "reentrancy",
+  "checks-effects-interactions"
+ ],
+ "pick": "Add it to anything that pays out or calls unknown code.",
+ "try": {
+  "off": "pictures/reentrancy-guard-off.svg",
+  "on": "pictures/reentrancy-guard-on.svg",
+  "see": "A second knock while busy. With the lock it has to wait outside."
+ },
+ "colour": "#f98b74"
+}

@@ -1,0 +1,55 @@
+{
+ "id": "auction-contract",
+ "topic": "contract-types",
+ "name": "On-chain auction",
+ "when": "either",
+ "say": "Highest bid wins, no auctioneer needed",
+ "what": "A contract takes bids, keeps the money and settles when time runs out. Everyone can see open bids, so people wait to snipe at the last moment; hiding bids takes a second reveal step.",
+ "tell": "Refund outbid bidders by letting them withdraw, never by sending inside the bid call. Extend the end time for late bids, set a reserve price, and use commit-and-reveal if bids must stay secret. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "bidding english auction highest bidder reserve snipe sealed bids",
+ "image": "pictures/auction-contract.svg",
+ "url": "https://docs.soliditylang.org/en/latest/solidity-by-example.html",
+ "links": [
+  "dutch-auction",
+  "batch-auction"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "anchor",
+    "sui-move",
+    "aptos-move",
+    "near-sdk-rs",
+    "tolk",
+    "soroban-sdk",
+    "cosmwasm"
+   ]
+  },
+  {
+   "ask": "Which token does it hold?",
+   "of": [
+    "erc-20",
+    "spl-token",
+    "sui-coin",
+    "nep-141",
+    "jetton",
+    "aptos-fungible-asset",
+    "trustline-asset",
+    "cw20"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "denial-of-service-contract",
+    "front-running",
+    "reentrancy",
+    "timestamp-dependence"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "bridge-rate-limit",
+ "topic": "chain-scaling",
+ "name": "Bridge rate limit",
+ "when": "now",
+ "say": "Cap how much can leave per hour if hacked",
+ "what": "A ceiling on how much value can cross in a set time. It does not stop a break-in, but it limits the loss and buys time to pause. Set it too low and honest users queue; too high and it protects nothing.",
+ "tell": "Limit each token and route per time window, sized to normal volume plus a margin. Queue or reject what exceeds it, alert when it is near, and give a separate key the power to pause at once. Test that the limit trips.",
+ "words": "circuit cap ceiling hourly limit drain protection pause hack safety",
+ "image": "pictures/bridge-rate-limit.svg",
+ "url": "https://wormhole.com/docs/products/token-transfers/native-token-transfers/overview/",
+ "links": [
+  "bridge-hack",
+  "chainlink-ccip",
+  "circuit-breaker-contract"
+ ],
+ "aka": [
+  "Rate limiting"
+ ],
+ "try": {
+  "off": "pictures/bridge-rate-limit-off.svg",
+  "on": "pictures/bridge-rate-limit-on.svg",
+  "see": "A thief opens the tap. Off, the tank empties. On, it stops at the line."
+ },
+ "colour": "#78cc8f"
+}

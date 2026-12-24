@@ -1,0 +1,38 @@
+{
+ "id": "nargo-test",
+ "topic": "contract-testing",
+ "name": "Noir tests",
+ "when": "now",
+ "say": "Test my zero-knowledge circuit",
+ "what": "For zero-knowledge circuits written in Noir: run nargo test on #[test] functions, expect some to fail, and give a test inputs to fuzz it. It checks the circuit, not the on-chain verifier or your app around it.",
+ "tell": "Write Noir tests for valid inputs and, more important, for inputs that must be refused (#[test(should_fail_with = \"…\")]). Add fuzz tests by giving test functions arguments. Test proof checking on a test network as well.",
+ "words": "noir nargo zk circuit constraints aztec proof unit testing should fail",
+ "image": "pictures/nargo-test.svg",
+ "url": "https://noir-lang.org/docs/tooling/tests",
+ "ready": [
+  {
+   "name": "Noir",
+   "by": "Noir team",
+   "url": "https://noir-lang.org/docs/tooling/tests",
+   "code": "https://github.com/noir-lang/noir",
+   "licence": "Apache-2.0",
+   "note": "Nargo, its tool, runs the tests."
+  }
+ ],
+ "links": [
+  "noir",
+  "zero-knowledge-proof",
+  "aztec"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "smart-contract-audit",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "risc-zero",
+ "topic": "zero-knowledge",
+ "name": "RISC Zero",
+ "when": "either",
+ "say": "A proof receipt for code I ran",
+ "what": "A zkVM where running your Rust program gives a “receipt” that others can check against the program's ID. Its hash-based receipts are large; the small one for chains is wrapped in Groth16 on BN254. Its Boundless proof market has been retired.",
+ "tell": "Check the receipt against the expected image ID and update to the latest release and verifier. The Groth16 wrapper for chains uses BN254, which should be treated as insecure: don't rely on it for value; check the project's notices. Its docs don't yet prove that inputs stay hidden.",
+ "words": "risc0 virtual machine receipt guest rust image id",
+ "image": "pictures/risc-zero.svg",
+ "aka": [
+  "RISC0"
+ ],
+ "pick": "Pick this to check Rust proofs off-chain on your own machines.",
+ "ready": [
+  {
+   "name": "RISC Zero",
+   "by": "RISC Zero",
+   "url": "https://dev.risczero.com/api/zkvm/",
+   "code": "https://github.com/risc0/risc0",
+   "licence": "Apache-2.0",
+   "note": "Rust zkVM."
+  }
+ ],
+ "url": "https://dev.risczero.com/api/zkvm/",
+ "links": [
+  "sp1",
+  "jolt",
+  "bn254"
+ ],
+ "colour": "#a793f5"
+}

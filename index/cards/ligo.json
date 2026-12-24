@@ -1,0 +1,48 @@
+{
+ "id": "ligo",
+ "topic": "chain-languages",
+ "name": "LIGO",
+ "aka": [
+  "JsLIGO",
+  "CameLIGO"
+ ],
+ "when": "either",
+ "say": "Write a Tezos contract like TypeScript",
+ "what": "A Tezos contract language with two writing styles: JsLIGO, close to JavaScript and TypeScript, and CameLIGO, close to OCaml. Both compile to Michelson, the chain's low-level language.",
+ "tell": "Write the Tezos contract in LIGO, picking JsLIGO or CameLIGO once for the whole project. Keep stored data small, check the sender on privileged entrypoints, test refusals with LIGO's test tools, and try it on a test network before mainnet.",
+ "words": "tezos jsligo cameligo ocaml javascript michelson contract",
+ "image": "pictures/ligo.svg",
+ "url": "https://ligolang.org/docs/intro/introduction/",
+ "links": [
+  "smartpy",
+  "bytecode"
+ ],
+ "pick": "Pick this on Tezos if you prefer JavaScript or OCaml style.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "ligo-test",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

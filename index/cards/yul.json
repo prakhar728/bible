@@ -1,0 +1,36 @@
+{
+ "id": "yul",
+ "topic": "chain-languages",
+ "name": "Yul",
+ "when": "later",
+ "say": "Hand-tune the low-level part of my contract",
+ "what": "A small in-between language under Solidity: you write it inside an assembly block to control memory and storage yourself. It can save gas (the running fee), but you lose safety checks and it is easy to get wrong.",
+ "tell": "Keep the contract in Solidity and drop to Yul inside `assembly` blocks only for a spot that a gas report shows is expensive. Comment every block, test it against a plain Solidity version with random inputs, and ask reviewers to look at it.",
+ "words": "assembly inline asm gas saving low level opcodes memory optimise evm",
+ "image": "pictures/yul.svg",
+ "url": "https://docs.soliditylang.org/en/latest/yul.html",
+ "links": [
+  "solidity",
+  "gas-report",
+  "gas-optimisation"
+ ],
+ "pick": "Only for hot spots inside Solidity, after measuring.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "fuzz-testing-contracts"
+   ]
+  },
+  {
+   "ask": "Which ready-made building blocks?",
+   "of": [
+    "solady",
+    "openzeppelin-contracts"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

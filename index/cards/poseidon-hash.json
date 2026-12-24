@@ -1,0 +1,21 @@
+{
+ "id": "poseidon-hash",
+ "topic": "zero-knowledge",
+ "name": "Poseidon hash",
+ "when": "later",
+ "say": "A hash that is cheap inside proofs",
+ "what": "A hash designed for circuits, far cheaper to prove than SHA-256. It is much younger and still being attacked by researchers, and each field needs its own exact settings.",
+ "tell": "Use a library's published Poseidon parameters for your exact field and width; never invent constants, and do not copy BN254 ones to another curve. Separate different uses with a domain tag. Follow the current cryptanalysis news.",
+ "words": "zk friendly hash poseidon2 arithmetization cheap hashing",
+ "image": "pictures/poseidon-hash.svg",
+ "aka": [
+  "Poseidon"
+ ],
+ "url": "https://eprint.iacr.org/2019/458",
+ "links": [
+  "hash-function",
+  "merkle-tree",
+  "bn254"
+ ],
+ "colour": "#a793f5"
+}

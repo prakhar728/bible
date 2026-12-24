@@ -1,0 +1,48 @@
+{
+ "id": "solana-pda",
+ "topic": "contract-types",
+ "name": "Program derived address",
+ "when": "now",
+ "say": "An account my program controls, with no key",
+ "what": "A Solana address worked out from your program's ID and some labels, called seeds. No private key exists for it, so only that program can sign for it. Reading it wrong lets attackers swap accounts.",
+ "tell": "Derive or verify every PDA inside the program, store and reuse the canonical bump, and put the user or mint in the seeds of any PDA that moves funds. Keep seeds unambiguous.",
+ "words": "pda solana seeds bump deterministic address signer invoke signed",
+ "image": "pictures/solana-pda.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/core/pda/index.mdx",
+ "aka": [
+  "PDA"
+ ],
+ "ready": [
+  {
+   "name": "Program examples",
+   "by": "Solana Foundation",
+   "url": "https://github.com/solana-foundation/program-examples/tree/main/basics/program-derived-addresses",
+   "code": "https://github.com/solana-foundation/program-examples",
+   "licence": "MIT",
+   "note": "PDA demo in Anchor, native and Pinocchio."
+  }
+ ],
+ "links": [
+  "account-model",
+  "cross-program-invocation"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "anchor",
+    "pinocchio",
+    "solana-native-rust"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-substitution",
+    "missing-signer-check"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

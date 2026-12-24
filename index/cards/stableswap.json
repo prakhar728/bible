@@ -1,0 +1,36 @@
+{
+ "id": "stableswap",
+ "topic": "defi",
+ "name": "StableSwap",
+ "when": "later",
+ "say": "Swap one dollar coin for another cheaply",
+ "what": "A pricing curve for tokens meant to be worth the same, such as two dollar coins. Near that price, large swaps barely move it. If one token loses its value, depositors are left holding the broken one.",
+ "seen": "Curve built its exchange on it.",
+ "tell": "Use it only for assets expected to trade near a fixed ratio, with an audited implementation such as Curve's. Warn depositors that a depeg leaves them holding mostly the weaker token. Don't use it for unrelated or volatile pairs. Rules differ by country.",
+ "words": "curve stable pool like assets pegged pair usdc usdt swap invariant cheap swap",
+ "image": "pictures/stableswap.svg",
+ "try": {
+  "off": "pictures/stableswap-off.svg",
+  "on": "pictures/stableswap-on.svg",
+  "see": "The same swaps. Off, the price slides away. On, it stays near one for one."
+ },
+ "url": "https://docs.curve.finance/user/dex/stableswap-vs-cryptoswap",
+ "links": [
+  "liquidity-pool",
+  "depeg",
+  "constant-product"
+ ],
+ "pick": "Pick this for pairs that should stay the same price.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "depeg",
+    "impermanent-loss",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "mollusk",
+ "topic": "contract-testing",
+ "name": "Mollusk",
+ "when": "either",
+ "say": "Test one Solana instruction on its own",
+ "what": "For Solana programs written in Rust: runs a single instruction against accounts you hand it, and measures compute units (Solana’s gas). You must supply every account yourself, which is work.",
+ "tell": "Use Mollusk for Rust tests of single instructions: pass the exact accounts, check the result and resulting account data, and use its benchmarking to catch compute unit increases.",
+ "words": "solana harness instruction test compute units benchmark rust anza svm",
+ "image": "pictures/mollusk.svg",
+ "url": "https://github.com/anza-xyz/mollusk",
+ "ready": [
+  {
+   "name": "Mollusk",
+   "by": "Anza",
+   "url": "https://docs.rs/mollusk-svm",
+   "code": "https://github.com/anza-xyz/mollusk",
+   "licence": "Apache-2.0",
+   "note": "Solana, Rust. Good for compute counts."
+  }
+ ],
+ "links": [
+  "litesvm",
+  "anchor",
+  "pinocchio"
+ ],
+ "pick": "Pick this to measure or tune one instruction closely.",
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "missing-signer-check",
+    "account-substitution",
+    "crucible",
+    "smart-contract-audit"
+   ],
+   "maybe": true
+  }
+ ]
+}

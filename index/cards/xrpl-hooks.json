@@ -1,0 +1,38 @@
+{
+ "id": "xrpl-hooks",
+ "topic": "chain-languages",
+ "name": "Hooks",
+ "when": "later",
+ "say": "Add automatic rules to a ledger account",
+ "what": "Small WebAssembly programs attached to an account that run before or after its transactions, for example to block one or set savings aside. They run on Xahau, a separate network, not on the XRP Ledger's mainnet.",
+ "tell": "Use Hooks only if you are building on Xahau, and tell users this is not XRP Ledger mainnet. Keep each hook tiny, define when it accepts and when it rolls back, and test every path in the Xahau Hooks Builder on testnet before using a funded account.",
+ "words": "xahau xrp wasm account trigger rules xrpl",
+ "image": "pictures/xrpl-hooks.svg",
+ "url": "https://xahau.org/docs/hooks/",
+ "links": [
+  "testnet-faucet",
+  "bytecode",
+  "webhook"
+ ],
+ "pick": "Only on Xahau. The XRP Ledger mainnet does not run them.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "denial-of-service-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

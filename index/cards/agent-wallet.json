@@ -1,0 +1,37 @@
+{
+ "id": "agent-wallet",
+ "topic": "crypto-payments",
+ "name": "Agent wallet",
+ "when": "either",
+ "say": "Give my AI its own money to spend",
+ "what": "A wallet a program can sign with, kept apart from your main one so it can pay for APIs or goods. Whoever controls the agent can spend it, and an agent can be talked into things, so keep little in it.",
+ "tell": "Give the agent a separate wallet with a small balance. Keep the private key out of the model's prompt, context and logs: sign through a service or tool that checks rules first. Add limits, an allowlist, a kill switch and a log of every payment.",
+ "words": "ai money bot wallet autonomous spending agentic payments give claude a budget",
+ "image": "pictures/agent-wallet.svg",
+ "links": [
+  "crypto-wallet",
+  "x402",
+  "agent-spending-policy"
+ ],
+ "url": "https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/wallet-mcp",
+ "next": [
+  {
+   "ask": "Who holds the key?",
+   "of": [
+    "server-wallet",
+    "mpc-wallet",
+    "smart-account",
+    "embedded-wallet"
+   ]
+  },
+  {
+   "ask": "What limits it?",
+   "of": [
+    "agent-spending-policy",
+    "session-key",
+    "spending-limit-wallet"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

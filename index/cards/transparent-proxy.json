@@ -1,0 +1,40 @@
+{
+ "id": "transparent-proxy",
+ "topic": "contract-types",
+ "name": "Transparent proxy",
+ "when": "later",
+ "say": "Upgrades with a separate admin door",
+ "what": "An upgradeable setup where the proxy itself holds the upgrade switch. The admin can only upgrade, and everyone else only reaches the app, which avoids name clashes. It costs more to deploy than UUPS.",
+ "tell": "Use the audited proxy and its ProxyAdmin, make the admin's owner a multisig with a delay, initialise in the deploy transaction, and run a storage-layout check before every upgrade.",
+ "words": "upgradeable admin proxyadmin erc1967 upgrade pattern",
+ "image": "pictures/transparent-proxy.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/api/proxy",
+ "pick": "Pick it to keep upgrade code out of your contract.",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/api/proxy",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "TransparentUpgradeableProxy and ProxyAdmin."
+  }
+ ],
+ "links": [
+  "upgradeable-contract",
+  "uups-proxy"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "storage-collision",
+    "uninitialised-proxy",
+    "key-compromise",
+    "delegatecall-risk"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

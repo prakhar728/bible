@@ -1,0 +1,55 @@
+{
+ "id": "staking-contract",
+ "topic": "contract-types",
+ "name": "Staking contract",
+ "when": "later",
+ "say": "Lock your coins and earn rewards",
+ "what": "People deposit tokens and earn rewards shared out by how much they put in and for how long. It isn't the same as helping to secure a chain, and rewards only last while someone keeps funding them.",
+ "tell": "Track rewards with a running reward-per-share number, never a loop over all stakers. Fund rewards before promising them, decide the lock and exit rules, and test rounding with tiny and huge deposits. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "rewards pool lock stake earn yield stakers emissions unstake",
+ "image": "pictures/staking-contract.svg",
+ "url": "https://solidity-by-example.org/defi/staking-rewards/",
+ "links": [
+  "staking",
+  "yield-farming"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "anchor",
+    "sui-move",
+    "aptos-move",
+    "near-sdk-rs",
+    "tolk",
+    "soroban-sdk",
+    "cosmwasm"
+   ]
+  },
+  {
+   "ask": "Which token does it hold?",
+   "of": [
+    "erc-20",
+    "spl-token",
+    "sui-coin",
+    "nep-141",
+    "jetton",
+    "aptos-fungible-asset",
+    "trustline-asset",
+    "cw20"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "reentrancy",
+    "rounding-error-contract",
+    "flash-loan-attack",
+    "access-control-bug"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

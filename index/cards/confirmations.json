@@ -1,0 +1,23 @@
+{
+ "id": "confirmations",
+ "topic": "chain-basics",
+ "name": "Confirmations",
+ "when": "now",
+ "say": "Wait a few blocks before I trust it",
+ "what": "The count of blocks holding and built on top of your transaction. Each one makes reversal harder on proof of work chains. Six is a habit on Bitcoin, not a law: small payments often take fewer, large ones more.",
+ "tell": "If the chain offers a finalized status, use that instead of counting (Solana: finalized; confirmed now means the same and is only kept for old code). If not, set the number by how much could be lost, per chain (Bitcoin: start with 6 for large amounts).",
+ "words": "how many blocks wait 6 blocks double spend safe payment received depth",
+ "image": "pictures/confirmations.svg",
+ "try": {
+  "off": "pictures/confirmations-off.svg",
+  "on": "pictures/confirmations-on.svg",
+  "see": "Off, the parcel leaves at once and the payment vanishes. On, it waits for more blocks."
+ },
+ "url": "https://en.bitcoin.it/wiki/Confirmation",
+ "links": [
+  "finality",
+  "chain-reorg",
+  "51-attack"
+ ],
+ "colour": "#74a9f7"
+}

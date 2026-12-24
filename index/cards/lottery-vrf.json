@@ -1,0 +1,45 @@
+{
+ "id": "lottery-vrf",
+ "topic": "contract-types",
+ "name": "Verifiable randomness",
+ "when": "either",
+ "say": "Pick a winner nobody can rig",
+ "what": "A chain is predictable, so block data makes bad dice. Instead the contract asks a random service, or a chain's built-in randomness, and gets a number with proof it wasn't cooked. The answer may arrive later.",
+ "tell": "Never use block time or block hash as the random source. Use the chain's native randomness or a VRF service (Chainlink v2.5 on EVM chains; on Solana, an oracle such as ORAO). Close entries before requesting and don't allow re-rolls. Lotteries and prize draws are restricted by law in many countries.",
+ "words": "vrf random number fair draw lottery raffle dice loot winner",
+ "image": "pictures/lottery-vrf.svg",
+ "url": "https://docs.chain.link/vrf",
+ "aka": [
+  "VRF",
+  "On-chain randomness"
+ ],
+ "seen": "Sui and Aptos have randomness built in.",
+ "links": [
+  "oracle-chain",
+  "weak-randomness"
+ ],
+ "next": [
+  {
+   "ask": "Which chain?",
+   "of": [
+    "base",
+    "arbitrum",
+    "ethereum",
+    "polygon",
+    "solana",
+    "sui",
+    "aptos"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "weak-randomness",
+    "front-running",
+    "denial-of-service-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

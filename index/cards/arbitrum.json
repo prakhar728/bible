@@ -1,0 +1,46 @@
+{
+ "id": "arbitrum",
+ "topic": "chains",
+ "name": "Arbitrum",
+ "when": "either",
+ "say": "Ethereum, but cheaper, for money apps",
+ "what": "A layer 2 that posts its transactions to Ethereum and assumes they are right unless someone proves otherwise. The catch: the official bridge takes about 7 days to withdraw, and new Rust (Stylus) contracts have been paused since October 2026.",
+ "tell": "Deploy on Arbitrum One: Solidity works as on Ethereum and fees are paid in ETH. Do not plan on new Stylus (Rust) contracts: new activations are paused since 2 October 2026, so check the notice. Tell users a bridge withdrawal waits about 7 days.",
+ "words": "arb arbitrum one l2 rollup defi nitro cheap gas",
+ "url": "https://docs.arbitrum.io/get-started/arbitrum-introduction",
+ "pick": "The usual L2 pick for DeFi, such as trading and lending apps.",
+ "image": "pictures/arbitrum.svg",
+ "links": [
+  "optimistic-rollup",
+  "arbitrum-orbit",
+  "challenge-period"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you connect to it?",
+   "of": [
+    "viem",
+    "ethers",
+    "wagmi",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "Which token type?",
+   "of": [
+    "erc-20",
+    "erc-721",
+    "erc-1155"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

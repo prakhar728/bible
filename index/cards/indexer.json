@@ -1,0 +1,35 @@
+{
+ "id": "indexer",
+ "topic": "crypto-apps",
+ "name": "Blockchain indexer",
+ "when": "later",
+ "say": "Show me every past trade, fast",
+ "what": "A program that reads blocks as they arrive, picks out what you care about and saves it in a normal database you can search. It takes time to catch up, lags a little behind, and must undo data when the chain reorganises.",
+ "tell": "Don't page through history from the browser with RPC calls. Index your contract's events from its deployment block into a database and query that. Handle reorgs, make writes safe to repeat, and show how far behind the index is.",
+ "words": "history past events database query search transactions subgraph api",
+ "image": "pictures/indexer.svg",
+ "try": {
+  "off": "pictures/indexer-off.svg",
+  "on": "pictures/indexer-on.svg",
+  "see": "Off, it digs through block after block. On, the answer is already filed."
+ },
+ "url": "https://ethereum.org/developers/docs/data-and-analytics/",
+ "links": [
+  "events-logs",
+  "chain-reorg",
+  "rpc-node"
+ ],
+ "next": [
+  {
+   "ask": "Which indexer?",
+   "of": [
+    "the-graph",
+    "ponder",
+    "envio",
+    "subsquid",
+    "helius"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

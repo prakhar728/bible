@@ -1,0 +1,38 @@
+{
+ "id": "dex-aggregator",
+ "topic": "defi",
+ "name": "DEX aggregator",
+ "aka": [
+  "Swap aggregator"
+ ],
+ "when": "later",
+ "say": "Find me the best price across exchanges",
+ "what": "A service that checks many exchanges and pools, then splits or chains your swap to get more out. You trust its router contract and quote service too, and the quote can change before it lands.",
+ "tell": "Call an established aggregator's quote API, then show the minimum received, all fees and price impact before signing. Check the transaction goes to the router you expect and approve only the amount needed. Trading rules differ by country.",
+ "words": "best price split route 1inch jupiter swap finder across pools",
+ "image": "pictures/dex-aggregator.svg",
+ "try": {
+  "off": "pictures/dex-aggregator-off.svg",
+  "on": "pictures/dex-aggregator-on.svg",
+  "see": "The same swap. Off, one pool takes it all. On, split three ways, more comes out."
+ },
+ "url": "https://developers.jup.ag/docs/swap",
+ "links": [
+  "decentralised-exchange",
+  "price-impact",
+  "intent-based-trading"
+ ],
+ "pick": "For swaps: add it instead of building your own pools.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "sandwich-attack",
+    "approval-phishing",
+    "honeypot-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

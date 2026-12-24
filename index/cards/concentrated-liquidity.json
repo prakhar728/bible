@@ -1,0 +1,36 @@
+{
+ "id": "concentrated-liquidity",
+ "topic": "defi",
+ "name": "Concentrated liquidity",
+ "when": "later",
+ "say": "Put my money only where trading happens",
+ "what": "Depositors choose a price range for their funds, so the same money gives deeper trading there and can earn more fees. If the price leaves the range, they earn nothing and hold only one of the two tokens.",
+ "seen": "Uniswap v3 introduced it as a built-in feature.",
+ "tell": "Let depositors pick a lower and upper price, show whether the position is in range, and say plainly that out of range earns no fees. Offer a full-range choice for people who won't manage it. Uniswap: ranges snap to ticks. Rules differ by country.",
+ "words": "price range lp position ticks uniswap v3 capital efficiency out of range",
+ "image": "pictures/concentrated-liquidity.svg",
+ "try": {
+  "off": "pictures/concentrated-liquidity-off.svg",
+  "on": "pictures/concentrated-liquidity-on.svg",
+  "see": "Same money. Off, spread thinly over every price. On, stacked where trading is."
+ },
+ "url": "https://developers.uniswap.org/docs/get-started/concepts/liquidity-providers/concentrated-liquidity",
+ "links": [
+  "liquidity-pool",
+  "uniswap-hooks",
+  "lp-token"
+ ],
+ "pick": "For active depositors who will watch and move their price range.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "impermanent-loss",
+    "sandwich-attack",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "light-client-bridge",
+ "topic": "chain-scaling",
+ "name": "Light client bridge",
+ "when": "later",
+ "say": "Have each chain check the other by itself",
+ "what": "Each chain keeps a tiny on-chain copy of the other's block headers and verifies messages against them, so no outside group has to be believed. It is strong but more work to build, costlier to run, and not available between every pair.",
+ "tell": "Prefer a light client where both chains support it. Keep it updated before it expires and freeze it if the other chain breaks its rules. If it checks ZK proofs, avoid the BN254 curve, now to be treated as insecure, and keep value limits as a backstop.",
+ "words": "trustless headers verify consensus zk onchain no middlemen",
+ "image": "pictures/light-client-bridge.svg",
+ "url": "https://ibcprotocol.dev/how-ibc-works",
+ "links": [
+  "ibc",
+  "light-client",
+  "bn254"
+ ],
+ "pick": "Pick when trusting an outside signer group is unacceptable.",
+ "colour": "#78cc8f"
+}

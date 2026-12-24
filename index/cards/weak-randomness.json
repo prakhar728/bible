@@ -1,0 +1,33 @@
+{
+ "id": "weak-randomness",
+ "topic": "contract-security",
+ "name": "Weak randomness",
+ "when": "now",
+ "say": "People can guess my lottery winner",
+ "what": "Everything on a chain is visible, and block time, block hash or “private” variables can be predicted or influenced. A game or draw built on them can be rigged.",
+ "tell": "Don't make randomness from block data or stored secrets. Use a verifiable randomness service (Chainlink VRF v2.5, older versions have shut down) or commit then reveal with a penalty for not revealing. Close entries before the number is requested.",
+ "words": "predictable random number lottery rigged blockhash prevrandao prng dice draw mint rarity",
+ "image": "pictures/weak-randomness.svg",
+ "url": "https://docs.chain.link/vrf",
+ "links": [
+  "lottery-vrf",
+  "timestamp-dependence"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "lottery-vrf",
+    "commitment-scheme"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "slither",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

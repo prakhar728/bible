@@ -1,0 +1,23 @@
+{
+ "id": "eip-3009",
+ "topic": "crypto-payments",
+ "name": "EIP-3009",
+ "aka": [
+  "ERC-3009",
+  "Transfer With Authorization"
+ ],
+ "when": "either",
+ "say": "Sign a payment, someone else sends it",
+ "what": "A token function: you sign “move 5 USDC to them, valid until noon” and anyone can submit it, so you need no gas coin. Only tokens built with it have it, and the proposal is still a draft.",
+ "tell": "Check the token really has transferWithAuthorization before relying on it (USDC does). Use a random 32-byte nonce, a short valid-before time and EIP-712 signing with the right chain id. If a contract receives the money, use receiveWithAuthorization to stop front-running.",
+ "words": "transfer with authorization gasless usdc signature meta tx erc-3009",
+ "image": "pictures/eip-3009.svg",
+ "links": [
+  "permit2",
+  "erc-2612",
+  "gasless-transaction"
+ ],
+ "url": "https://eips.ethereum.org/EIPS/eip-3009",
+ "pick": "Pick this if your token has it: one signature, no approval step.",
+ "colour": "#78cc8f"
+}

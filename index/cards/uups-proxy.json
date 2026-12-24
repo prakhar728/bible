@@ -1,0 +1,43 @@
+{
+ "id": "uups-proxy",
+ "topic": "contract-types",
+ "name": "UUPS proxy",
+ "when": "later",
+ "say": "Keep the upgrade switch inside the code",
+ "what": "The proxy stays very small and the upgrade function lives in the logic contract. It is cheaper than a transparent proxy, but forgetting to protect or include that function can be fatal.",
+ "tell": "Inherit an audited UUPS base and restrict _authorizeUpgrade to a multisig with a delay. Initialise through the proxy, lock the logic contract's initialiser, and run upgrade safety checks on each new version.",
+ "words": "upgradeable erc1822 authorizeupgrade erc1967 upgrade pattern universal",
+ "image": "pictures/uups-proxy.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-1822",
+ "aka": [
+  "ERC-1822"
+ ],
+ "pick": "The usual choice for one upgradeable contract today.",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/api/proxy",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "UUPSUpgradeable and ERC1967Proxy."
+  }
+ ],
+ "links": [
+  "upgradeable-contract",
+  "transparent-proxy"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "uninitialised-proxy",
+    "access-control-bug",
+    "storage-collision",
+    "key-compromise"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

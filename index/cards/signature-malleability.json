@@ -1,0 +1,43 @@
+{
+ "id": "signature-malleability",
+ "topic": "contract-security",
+ "name": "Signature malleability",
+ "when": "later",
+ "say": "A twin of my signature also passes",
+ "what": "For the usual Ethereum and Bitcoin kind of signature, a second valid version can be made from the first without the key. A contract that remembers used signatures, not used messages, can be tricked.",
+ "tell": "Never use a signature or its hash as the one-time ID: track a nonce or the message hash. Solidity: recover with OpenZeppelin ECDSA, which rejects the upper-half s value, not raw ecrecover.",
+ "words": "ecdsa s value ecrecover second valid signature mirror twin duplicate signature id",
+ "image": "pictures/signature-malleability.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/api/utils/cryptography",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. Reusable, reviewed guards."
+  }
+ ],
+ "links": [
+  "signature-replay"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "openzeppelin-contracts",
+    "typed-data-signing"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "foundry",
+    "semgrep-contracts",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

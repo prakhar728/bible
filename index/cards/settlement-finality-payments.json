@@ -1,0 +1,35 @@
+{
+ "id": "settlement-finality-payments",
+ "topic": "crypto-payments",
+ "name": "When a payment counts",
+ "when": "now",
+ "say": "When is it safe to ship the order?",
+ "what": "A payment you can see may not be final yet: a new block can still be dropped. Each chain has its own point of no return, from under a second to many minutes. Bigger sums deserve a longer wait.",
+ "tell": "Choose the wait per chain and per order value, and check it on your server. Solana: ship at confirmed or finalized, now the same thing, never at processed. Base: about 2 minutes to reach Ethereum, about 20 to final. Bitcoin: merchants usually wait 1 to 6 confirmations.",
+ "words": "confirmations pending reorg how long to wait is it paid",
+ "image": "pictures/settlement-finality-payments.svg",
+ "try": {
+  "off": "pictures/settlement-finality-payments-off.svg",
+  "on": "pictures/settlement-finality-payments-on.svg",
+  "see": "Off, the box leaves and the payment vanishes. On, it waits."
+ },
+ "links": [
+  "finality",
+  "payment-webhook",
+  "exchange-rate-lock"
+ ],
+ "url": "https://docs.base.org/specifications/transactions/transaction-finality",
+ "next": [
+  {
+   "ask": "Which chain are you on?",
+   "of": [
+    "base",
+    "solana",
+    "ethereum",
+    "bitcoin",
+    "lightning-network"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "constant-product",
+ "topic": "defi",
+ "name": "Constant product formula",
+ "when": "now",
+ "say": "How does a pool decide the price?",
+ "what": "The pool keeps the amount of one token times the amount of the other from shrinking. Buying one makes it scarcer, so its price rises. Big trades in small pools get much worse prices.",
+ "tell": "Price swaps with x times y equals k, taking the fee first, and never let k fall. Use integer math and round in the pool's favour. Show price impact before the user signs, and require a minimum output. Trading rules differ by country.",
+ "words": "x*y=k xyk invariant bonding math amm formula how price is set uniswap v2",
+ "image": "pictures/constant-product.svg",
+ "url": "https://developers.uniswap.org/docs/get-started/concepts/how-uniswap-works",
+ "links": [
+  "automated-market-maker",
+  "price-impact",
+  "stableswap"
+ ],
+ "pick": "The simple default for two tokens whose price moves freely.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "impermanent-loss",
+    "sandwich-attack",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

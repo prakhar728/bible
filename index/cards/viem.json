@@ -1,0 +1,49 @@
+{
+ "id": "viem",
+ "topic": "crypto-apps",
+ "name": "viem",
+ "when": "either",
+ "say": "A TypeScript library to talk to Ethereum",
+ "what": "A lean, strongly typed library for Ethereum and compatible chains: read contracts, send transactions, sign, decode. It gives you small building blocks, so you wire up clients and transports yourself.",
+ "tell": "Make a public client for reads and a wallet client for signing. Define ABIs with “as const” for types, amounts as bigint, and simulate before writing (simulateContract, then writeContract). Set your own RPC URL; the default public one is rate limited.",
+ "words": "ethereum javascript client library evm read write contract web3",
+ "image": "pictures/viem.svg",
+ "url": "https://viem.sh/docs/getting-started",
+ "links": [
+  "wagmi",
+  "ethers"
+ ],
+ "pick": "A good default for new TypeScript apps on EVM.",
+ "ready": [
+  {
+   "name": "viem",
+   "by": "wevm",
+   "url": "https://viem.sh",
+   "code": "https://github.com/wevm/viem",
+   "licence": "MIT",
+   "note": "TypeScript. EVM chains."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will people connect a wallet?",
+   "of": [
+    "browser-extension-wallet",
+    "walletconnect",
+    "embedded-wallet",
+    "eip-6963"
+   ]
+  },
+  {
+   "ask": "How will you read past data?",
+   "of": [
+    "ponder",
+    "the-graph",
+    "envio",
+    "subsquid",
+    "chain-data-warehouse"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

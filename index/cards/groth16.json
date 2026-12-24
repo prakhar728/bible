@@ -1,0 +1,29 @@
+{
+ "id": "groth16",
+ "topic": "zero-knowledge",
+ "name": "Groth16",
+ "when": "either",
+ "say": "The smallest proof, cheapest to verify",
+ "what": "A widely used SNARK whose proof is just three curve points. The catch: every circuit needs its own trusted setup, and changing one line of the circuit means doing that step again.",
+ "tell": "Use Groth16 only for a circuit that will rarely change, and run a phase 2 ceremony for that exact circuit with independent contributors. The Ethereum Foundation warned in December 2026 to treat the BN254 curve as insecure: choose BLS12-381 for new work (Ethereum can verify it through the EIP-2537 precompiles).",
+ "words": "groth 16 zksnark tiny proof pairing own setup each time 2016",
+ "image": "pictures/groth16.svg",
+ "pick": "Pick this when on-chain cost matters most and the circuit is final.",
+ "ready": [
+  {
+   "name": "snarkjs",
+   "by": "iden3",
+   "url": "https://github.com/iden3/snarkjs#guide",
+   "code": "https://github.com/iden3/snarkjs",
+   "licence": "GPL-3.0",
+   "note": "Groth16 in JavaScript. GPL."
+  }
+ ],
+ "url": "https://eprint.iacr.org/2016/260",
+ "links": [
+  "plonk",
+  "trusted-setup",
+  "bn254"
+ ],
+ "colour": "#a793f5"
+}

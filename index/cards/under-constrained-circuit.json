@@ -1,0 +1,37 @@
+{
+ "id": "under-constrained-circuit",
+ "topic": "zero-knowledge",
+ "name": "Under-constrained circuit",
+ "when": "now",
+ "say": "A missing rule lets a fake proof pass",
+ "what": "The top bug in circuits: the code computes the right answer, but nothing forces the prover to. A cheat writes their own values and the proof still checks. Zcash fixed one in 2026.",
+ "tell": "Test that wrong witnesses are rejected, not only that right ones pass. Review every unconstrained assignment (<-- in Circom), add bit-length checks, run a circuit checker, and get an outside audit before real value depends on it.",
+ "words": "soundness bug unchecked value forged proof zk vulnerability exploit",
+ "image": "pictures/under-constrained-circuit.svg",
+ "aka": [
+  "Soundness bug",
+  "Missing constraint"
+ ],
+ "try": {
+  "off": "pictures/under-constrained-circuit-off.svg",
+  "on": "pictures/under-constrained-circuit-on.svg",
+  "see": "Same fake ticket. Off, one rule is missing and it walks in."
+ },
+ "url": "https://github.com/0xPARC/zk-bug-tracker",
+ "links": [
+  "constraint-system",
+  "picus",
+  "smart-contract-audit"
+ ],
+ "next": [
+  {
+   "ask": "How do you catch it?",
+   "of": [
+    "picus",
+    "smart-contract-audit"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

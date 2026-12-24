@@ -1,0 +1,23 @@
+{
+ "id": "abi",
+ "topic": "chain-languages",
+ "name": "ABI",
+ "when": "now",
+ "say": "How my app talks to the contract",
+ "what": "Application Binary Interface: the list of a contract's functions, inputs and events, used to pack a call into bytes and read the answer. The bytes don't explain themselves, and a wrong or stale ABI calls the wrong thing.",
+ "tell": "Generate the app's contract calls from the ABI produced by the same build you deployed, never a hand-typed copy. Update it with every upgrade, and show users decoded function names and amounts before they sign.",
+ "words": "application binary interface selector calldata decode encode",
+ "image": "pictures/abi.svg",
+ "try": {
+  "off": "pictures/abi-off.svg",
+  "on": "pictures/abi-on.svg",
+  "see": "The same call: a row of raw bytes, or named fields your app can read."
+ },
+ "url": "https://docs.soliditylang.org/en/latest/abi-spec.html",
+ "links": [
+  "idl",
+  "events-logs",
+  "bytecode"
+ ],
+ "colour": "#74a9f7"
+}

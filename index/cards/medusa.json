@@ -1,0 +1,40 @@
+{
+ "id": "medusa",
+ "topic": "contract-testing",
+ "name": "Medusa",
+ "when": "later",
+ "say": "Fuzz my contract on all my CPU cores",
+ "what": "For Solidity on EVM chains: a newer fuzzer from Trail of Bits. Many workers run at once and it learns which inputs reach new code. You still write the rules yourself. AGPL.",
+ "tell": "Run Medusa with property or assertion tests in Solidity, set workers to the number of CPU cores, keep the corpus folder between runs so it builds on what it found, and give it long runs before releases.",
+ "words": "parallel fuzzer coverage guided crytic go trail of bits ethereum",
+ "image": "pictures/medusa.svg",
+ "url": "https://github.com/crytic/medusa",
+ "ready": [
+  {
+   "name": "Medusa",
+   "by": "Trail of Bits",
+   "url": "https://github.com/crytic/medusa",
+   "code": "https://github.com/crytic/medusa",
+   "licence": "AGPL-3.0",
+   "note": "Parallel EVM fuzzer. AGPL."
+  }
+ ],
+ "links": [
+  "echidna",
+  "invariant-testing",
+  "foundry"
+ ],
+ "pick": "Pick this for speed: parallel and coverage-guided.",
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "halmos",
+    "slither",
+    "smart-contract-audit"
+   ],
+   "maybe": true
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "byzantine-fault-tolerance",
+ "topic": "chain-basics",
+ "name": "Byzantine fault tolerance",
+ "aka": [
+  "BFT"
+ ],
+ "when": "later",
+ "say": "Keep working even if some computers lie",
+ "what": "A system that still reaches the right shared answer when some members crash or send different stories to different people. It only holds while the liars stay a small enough share, usually under a third.",
+ "tell": "For your own permissioned network, use a maintained engine such as CometBFT rather than writing the voting. Plan for n = 3f + 1 voting nodes to survive f dishonest ones, run them with different operators, and expect it to halt if a third or more are offline.",
+ "words": "byzantine generals problem bft faulty nodes traitors tolerate dishonest two thirds tendermint",
+ "image": "pictures/byzantine-fault-tolerance.svg",
+ "try": {
+  "off": "pictures/byzantine-fault-tolerance-off.svg",
+  "on": "pictures/byzantine-fault-tolerance-on.svg",
+  "see": "One general lies. Off, the honest ones split. On, comparing notes outvotes the liar."
+ },
+ "url": "https://en.wikipedia.org/wiki/Byzantine_fault",
+ "ready": [
+  {
+   "name": "CometBFT",
+   "by": "Cosmos Labs and contributors",
+   "url": "https://docs.cosmos.network/cometbft/latest/docs/README",
+   "code": "https://github.com/cometbft/cometbft",
+   "licence": "Apache-2.0",
+   "note": "BFT engine for your own chain. Any language."
+  }
+ ],
+ "links": [
+  "consensus-chain",
+  "proof-of-authority",
+  "finality"
+ ],
+ "colour": "#74a9f7"
+}

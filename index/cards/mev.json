@@ -1,0 +1,32 @@
+{
+ "id": "mev",
+ "topic": "chain-basics",
+ "name": "MEV",
+ "aka": [
+  "Maximal extractable value",
+  "Miner extractable value"
+ ],
+ "when": "later",
+ "say": "Bots cut in front of my trade",
+ "what": "Extra profit whoever orders a block can take, or sell, by adding, removing or reordering transactions. A sandwich buys just before your trade and sells just after, so you get a worse price.",
+ "tell": "For any swap, auction or liquidation, assume watchers will act on it first. Set a tight minimum amount received and a deadline in the call, avoid letting a single transaction move a thin pool a lot, and consider sending it privately.",
+ "words": "sandwich attack front running bots frontrun arbitrage searchers miner extractable value worse price",
+ "image": "pictures/mev.svg",
+ "url": "https://ethereum.org/developers/docs/mev/",
+ "links": [
+  "front-running",
+  "sandwich-attack",
+  "proposer-builder-separation"
+ ],
+ "next": [
+  {
+   "ask": "How do you protect users?",
+   "of": [
+    "slippage-tolerance",
+    "private-mempool",
+    "batch-auction"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "smart-contract-audit",
+ "topic": "contract-security",
+ "name": "Smart contract audit",
+ "when": "later",
+ "say": "Get experts to check it before launch",
+ "what": "Independent specialists read your code and design, then report problems. It lowers risk but proves nothing is safe: they see one version, in limited time.",
+ "tell": "Freeze the code first, with tests, a written list of what must always be true, and tool warnings cleared. Ask for review of the exact version you'll deploy, fix findings, have the fixes checked, and publish the report. Re-audit meaningful changes.",
+ "words": "security review auditor firm before mainnet report findings code check certified",
+ "image": "pictures/smart-contract-audit.svg",
+ "url": "https://ethereum.org/developers/docs/smart-contracts/security/",
+ "links": [
+  "code-review",
+  "mainnet-launch-checklist"
+ ],
+ "pick": "The usual step before real money, with a named team responsible.",
+ "next": [
+  {
+   "ask": "What do you run first?",
+   "of": [
+    "slither",
+    "semgrep-contracts",
+    "invariant-testing",
+    "fuzz-testing-contracts"
+   ]
+  },
+  {
+   "ask": "What comes on top?",
+   "of": [
+    "bug-bounty-contract",
+    "audit-contest",
+    "formal-verification-contract"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "vyper",
+ "topic": "chain-languages",
+ "name": "Vyper",
+ "when": "either",
+ "say": "Contracts that read like simple Python",
+ "what": "A Python-like language for Ethereum-style chains that leaves out class inheritance and inline assembly on purpose, so a reader can follow it. The catch: fewer libraries, examples and auditors than Solidity.",
+ "tell": "Write the contracts in Vyper with an exact version pragma. Keep each contract short, share code through modules, and test with Titanoboa or Foundry. Check the compiler's release notes and security advisories before choosing a version.",
+ "words": "python contract readable evm simple auditable pythonic ethereum",
+ "image": "pictures/vyper.svg",
+ "url": "https://docs.vyperlang.org/en/stable/",
+ "links": [
+  "solidity",
+  "compiler-version"
+ ],
+ "pick": "Pick this if you know Python and want code that is easy to review.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "titanoboa",
+    "ape-framework",
+    "foundry",
+    "remix"
+   ]
+  },
+  {
+   "ask": "Which token or vault standard?",
+   "of": [
+    "erc-20",
+    "erc-721",
+    "erc-4626"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

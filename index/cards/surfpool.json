@@ -1,0 +1,39 @@
+{
+ "id": "surfpool",
+ "topic": "contract-testing",
+ "name": "Surfpool",
+ "when": "either",
+ "say": "A local Solana with real mainnet data",
+ "what": "For Solana: a local network that copies accounts and programs from mainnet as you touch them, with time travel and a free faucet. Anchor’s test command now uses it. Copied data needs an RPC connection.",
+ "tell": "Run surfpool start for local Solana development and end-to-end tests. Test against the real programs you depend on, and use its cheatcodes to set balances or move time. Keep fast unit tests in LiteSVM.",
+ "words": "solana local validator mainnet copy localnet simnet devnet txtx",
+ "image": "pictures/surfpool.svg",
+ "url": "https://www.surfpool.run/",
+ "ready": [
+  {
+   "name": "Surfpool",
+   "by": "Solana Foundation",
+   "url": "https://www.surfpool.run/",
+   "code": "https://github.com/solana-foundation/surfpool",
+   "licence": "Apache-2.0",
+   "note": "Solana local network with mainnet state."
+  }
+ ],
+ "links": [
+  "solana-test-validator",
+  "fork-testing",
+  "litesvm"
+ ],
+ "pick": "Pick this when your program talks to others already live.",
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What next?",
+   "of": [
+    "deploy-script",
+    "testnet-faucet",
+    "crucible"
+   ]
+  }
+ ]
+}

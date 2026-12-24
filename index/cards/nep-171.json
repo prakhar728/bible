@@ -1,0 +1,39 @@
+{
+ "id": "nep-171",
+ "topic": "contract-types",
+ "name": "NEP-171 NFT",
+ "when": "either",
+ "say": "Make collectibles on NEAR",
+ "what": "NEAR's standard for one-of-a-kind tokens. A transfer can call the receiving contract and be undone if it says no. Approvals for marketplaces and royalty payouts are separate add-on standards.",
+ "tell": "Use near-contract-standards: NEP-171 core, NEP-177 metadata, NEP-178 approvals, and NEP-199 if you want royalty payouts. Check the owner and approval ID on transfers and handle the callback rolling back. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "near collectible unique item approval royalty payout metadata",
+ "image": "pictures/nep-171.svg",
+ "url": "https://docs.near.org/primitives/nft/standard",
+ "pick": "The NFT standard on NEAR.",
+ "ready": [
+  {
+   "name": "near-sdk-rs",
+   "by": "NEAR",
+   "url": "https://docs.near.org/primitives/nft/standard",
+   "code": "https://github.com/near/near-sdk-rs",
+   "licence": "Apache-2.0",
+   "note": "Rust. Has the NFT standards built in."
+  }
+ ],
+ "links": [
+  "nft",
+  "near-sdk-rs"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "reentrancy",
+    "unchecked-call",
+    "approval-phishing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

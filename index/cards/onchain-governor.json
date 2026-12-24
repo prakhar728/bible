@@ -1,0 +1,38 @@
+{
+ "id": "onchain-governor",
+ "topic": "tokens-dao",
+ "name": "Governor contract",
+ "when": "either",
+ "say": "Make the winning vote run by itself",
+ "what": "A contract that takes proposals, counts votes and performs the winning action with no one in the middle. Voters usually pay fees, and a bug or a bought majority runs just as automatically.",
+ "tell": "Start from an audited Governor (OpenZeppelin), set voting delay, voting period, proposal threshold and quorum, and send execution through a timelock that holds the funds and admin rights. Test a whole proposal on a testnet. DAO rules differ by country.",
+ "words": "on chain governance governor bravo proposals execute automatically timelock voting",
+ "image": "pictures/onchain-governor.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/governance",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/governance",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. Modular Governor and timelock."
+  }
+ ],
+ "pick": "Pick this when no person should be able to ignore a vote.",
+ "links": [
+  "timelock",
+  "governance-attack",
+  "dao"
+ ],
+ "next": [
+  {
+   "ask": "What gives people votes?",
+   "of": [
+    "governance-token",
+    "erc-721"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

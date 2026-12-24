@@ -1,0 +1,48 @@
+{
+ "id": "attestation-onchain",
+ "topic": "contract-types",
+ "name": "On-chain attestation",
+ "when": "later",
+ "say": "Vouch for someone where anyone can check",
+ "what": "A signed statement such as “this account passed the course”, recorded under a shared format. It proves who said it, not that it is true, so the issuer's reputation is everything.",
+ "tell": "Define a small schema, record who may issue and revoke, and prefer off-chain signed attestations with only a hash or nothing on-chain for anything personal. Never put personal data on a public chain.",
+ "words": "credential proof claim vouch endorsement eas verify kyc badge",
+ "image": "pictures/attestation-onchain.svg",
+ "url": "https://github.com/ethereum-attestation-service/eas-contracts",
+ "ready": [
+  {
+   "name": "Ethereum Attestation Service",
+   "by": "EAS",
+   "url": "https://attest.org",
+   "code": "https://github.com/ethereum-attestation-service/eas-contracts",
+   "licence": "MIT",
+   "note": "Shared schemas and attestations on EVM."
+  }
+ ],
+ "links": [
+  "soulbound-token",
+  "zero-knowledge-proof"
+ ],
+ "next": [
+  {
+   "ask": "Which chain?",
+   "of": [
+    "base",
+    "optimism",
+    "arbitrum",
+    "ethereum",
+    "polygon"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "signature-replay",
+    "key-compromise",
+    "cross-chain-replay"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

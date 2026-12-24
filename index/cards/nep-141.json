@@ -1,0 +1,42 @@
+{
+ "id": "nep-141",
+ "topic": "contract-types",
+ "name": "NEP-141 token",
+ "when": "either",
+ "say": "Make a coin on NEAR",
+ "what": "NEAR's standard for interchangeable tokens. A transfer can call the receiving contract and refund if it is turned down. Each new holder's account needs a small storage deposit before receiving.",
+ "tell": "Use near-contract-standards with NEP-141, NEP-145 storage and NEP-148 metadata. Register recipients first. In the resolve callback, assume the call may have failed and that state changed in between. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "near coin fungible ft transfer call storage yocto",
+ "image": "pictures/nep-141.svg",
+ "url": "https://docs.near.org/primitives/ft/standard",
+ "aka": [
+  "NEAR FT"
+ ],
+ "pick": "The fungible token standard on NEAR.",
+ "ready": [
+  {
+   "name": "near-sdk-rs",
+   "by": "NEAR",
+   "url": "https://docs.near.org/primitives/ft/standard",
+   "code": "https://github.com/near/near-sdk-rs",
+   "licence": "Apache-2.0",
+   "note": "Rust. Has the token standards built in."
+  }
+ ],
+ "links": [
+  "near",
+  "near-sdk-rs"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "reentrancy",
+    "unchecked-call",
+    "access-control-bug"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

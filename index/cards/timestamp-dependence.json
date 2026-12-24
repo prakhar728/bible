@@ -1,0 +1,35 @@
+{
+ "id": "timestamp-dependence",
+ "topic": "contract-security",
+ "name": "Timestamp dependence",
+ "when": "later",
+ "say": "The block’s clock can be nudged a little",
+ "what": "A contract's clock is the time written on the block by whoever builds it, not an exact real clock. Fine for days and hours, risky when a few seconds decide who wins, and useless as a source of luck.",
+ "tell": "Use block time only for coarse deadlines where a few seconds don't matter. Never derive randomness or a winner from it. Test by moving the clock just before and after each deadline.",
+ "words": "block.timestamp now time manipulation miner validator clock deadline seconds",
+ "image": "pictures/timestamp-dependence.svg",
+ "url": "https://docs.soliditylang.org/en/latest/units-and-global-variables.html#block-and-transaction-properties",
+ "links": [
+  "weak-randomness",
+  "block-time"
+ ],
+ "next": [
+  {
+   "ask": "Picking a winner? Use one of these",
+   "of": [
+    "lottery-vrf",
+    "commitment-scheme"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "foundry",
+    "slither",
+    "semgrep-contracts"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

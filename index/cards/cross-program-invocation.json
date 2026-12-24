@@ -1,0 +1,49 @@
+{
+ "id": "cross-program-invocation",
+ "topic": "contract-types",
+ "name": "Cross-program call",
+ "when": "now",
+ "say": "Have my program use another program",
+ "what": "On Solana, one program calls another during the same transaction, for example to move tokens. The signer powers you pass along go with the call, so calling the wrong program hands them to an attacker.",
+ "tell": "Check the program ID before every call, pass only the accounts that instruction needs, and never forward a user's signature to code you don't trust. Reload account data after the call if you read it again.",
+ "words": "cpi solana invoke invoke signed call program composability",
+ "image": "pictures/cross-program-invocation.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/core/cpi/index.mdx",
+ "aka": [
+  "CPI"
+ ],
+ "ready": [
+  {
+   "name": "Program examples",
+   "by": "Solana Foundation",
+   "url": "https://github.com/solana-foundation/program-examples/tree/main/basics/cross-program-invocation",
+   "code": "https://github.com/solana-foundation/program-examples",
+   "licence": "MIT",
+   "note": "Call demo in Anchor, native and Pinocchio."
+  }
+ ],
+ "links": [
+  "solana-pda",
+  "account-model"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "anchor",
+    "pinocchio",
+    "solana-native-rust"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-substitution",
+    "missing-signer-check",
+    "unchecked-call"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

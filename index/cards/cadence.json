@@ -1,0 +1,44 @@
+{
+ "id": "cadence",
+ "topic": "chain-languages",
+ "name": "Cadence",
+ "when": "either",
+ "say": "Write contracts where items cannot be copied",
+ "what": "Flow's contract language. Valuable things are resources that exist in exactly one place and must be moved or destroyed on purpose. Its ideas are its own; Flow also runs Solidity on its Ethereum-style side.",
+ "tell": "Write the Flow contracts in Cadence: model assets as resources, expose as little as possible through capabilities and entitlements, keep user actions in transactions, and test with Cadence's testing framework using the Flow CLI.",
+ "words": "flow resource oriented collectible capability move semantics",
+ "image": "pictures/cadence.svg",
+ "url": "https://cadence-lang.org/docs",
+ "links": [
+  "sui-move",
+  "object-model"
+ ],
+ "pick": "Flow’s own language. Use Solidity there to reuse EVM code.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "flow-cli-test",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "alloy",
+ "topic": "crypto-apps",
+ "name": "Alloy",
+ "when": "either",
+ "say": "Talk to Ethereum from Rust",
+ "what": "A fast Rust toolkit for Ethereum and compatible chains, with types for contracts generated from Solidity. It is the successor to ethers-rs, so older Rust tutorials use different names. Compile times can be long.",
+ "tell": "Add the alloy crate with only the features you need, build a Provider, declare contracts with the sol! macro, and pick a signer (local key, keystore, Ledger, AWS or GCP). Test against a local Anvil node.",
+ "words": "rust ethereum crate sol evm ethers-rs successor bot backend",
+ "image": "pictures/alloy.svg",
+ "url": "https://alloy.rs/introduction/getting-started/",
+ "links": [
+  "viem",
+  "anvil"
+ ],
+ "pick": "Pick this for Rust bots and backends on EVM.",
+ "ready": [
+  {
+   "name": "Alloy",
+   "by": "Alloy contributors",
+   "url": "https://alloy.rs",
+   "code": "https://github.com/alloy-rs/alloy",
+   "licence": "Apache-2.0",
+   "note": "Rust. Also offered under MIT."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where does the signing key live?",
+   "of": [
+    "kms-signing",
+    "keystore-file",
+    "hardware-wallet"
+   ]
+  },
+  {
+   "ask": "How will you read past data?",
+   "of": [
+    "the-graph",
+    "chain-data-warehouse"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

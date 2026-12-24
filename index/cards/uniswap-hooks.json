@@ -1,0 +1,48 @@
+{
+ "id": "uniswap-hooks",
+ "topic": "defi",
+ "name": "Uniswap v4 hooks",
+ "when": "later",
+ "say": "Add my own rules to a swap pool",
+ "what": "Your own contract attached to a Uniswap v4 pool that runs before or after swaps and deposits, for things like changing fees. A buggy or hostile hook can trap or take funds, so read it before using a pool.",
+ "tell": "Write a Uniswap v4 hook only for behaviour a plain pool can't give. Implement only the callbacks you need, accept calls only from the PoolManager, start from an audited base and get an audit. Its permissions are encoded in its address. Rules differ by country.",
+ "words": "v4 custom amm logic dynamic fee before swap after swap extension",
+ "image": "pictures/uniswap-hooks.svg",
+ "url": "https://developers.uniswap.org/docs/protocols/v4/concepts/hooks",
+ "ready": [
+  {
+   "name": "v4 Hook Template",
+   "by": "Uniswap",
+   "url": "https://github.com/Uniswap/v4-template",
+   "code": "https://github.com/Uniswap/v4-template",
+   "licence": "MIT",
+   "note": "Foundry starter with an example and tests"
+  }
+ ],
+ "links": [
+  "concentrated-liquidity",
+  "liquidity-pool",
+  "smart-contract-audit"
+ ],
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "foundry",
+    "fuzz-testing-contracts",
+    "invariant-testing",
+    "fork-testing"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "reentrancy",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

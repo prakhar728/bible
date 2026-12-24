@@ -1,0 +1,43 @@
+{
+ "id": "timelock",
+ "topic": "contract-security",
+ "name": "Timelock",
+ "when": "later",
+ "say": "Warn people before any big change",
+ "what": "A rule that admin changes are announced on-chain and only run after a waiting period, so users can check them or leave. It also slows your own emergency fixes.",
+ "tell": "Put upgrade and settings powers behind a timelock controlled by a multisig or governor (start with about 2 days), publish and watch queued changes, and keep a separate narrow pause that can act at once. OpenZeppelin: TimelockController.",
+ "words": "waiting period admin change announce exit window timelockcontroller",
+ "image": "pictures/timelock.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/api/governance",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. Reusable, reviewed guards."
+  }
+ ],
+ "links": [
+  "key-compromise",
+  "governance-attack",
+  "multisig"
+ ],
+ "pick": "Pick this once other people’s money depends on your admin keys.",
+ "try": {
+  "off": "pictures/timelock-off.svg",
+  "on": "pictures/timelock-on.svg",
+  "see": "A change arrives. With the delay, people have time to leave first."
+ },
+ "next": [
+  {
+   "ask": "Who can queue changes?",
+   "of": [
+    "multisig",
+    "onchain-governor"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

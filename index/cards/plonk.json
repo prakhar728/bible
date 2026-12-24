@@ -1,0 +1,32 @@
+{
+ "id": "plonk",
+ "topic": "zero-knowledge",
+ "name": "PLONK",
+ "when": "either",
+ "say": "One setup that works for every circuit",
+ "what": "A SNARK with a universal setup: one ceremony can be reused for any circuit up to a size limit, so you can change your circuit without a new one. Proofs cost a bit more to check than Groth16's.",
+ "tell": "Reuse a public, well-attended universal setup large enough for your circuit. Choose BLS12-381 in your tool (snarkjs and gnark both offer it): The Ethereum Foundation warned in December 2026 to treat the BN254 curve as insecure. Variants such as UltraHonk are not interchangeable; check which curve yours uses.",
+ "words": "plonkish universal setup updatable ultraplonk ultrahonk reuse",
+ "image": "pictures/plonk.svg",
+ "aka": [
+  "PlonK"
+ ],
+ "pick": "Pick this while your circuit is still changing.",
+ "ready": [
+  {
+   "name": "snarkjs",
+   "by": "iden3",
+   "url": "https://github.com/iden3/snarkjs#guide",
+   "code": "https://github.com/iden3/snarkjs",
+   "licence": "GPL-3.0",
+   "note": "PLONK for Circom circuits. GPL."
+  }
+ ],
+ "url": "https://eprint.iacr.org/2019/953",
+ "links": [
+  "groth16",
+  "trusted-setup",
+  "bn254"
+ ],
+ "colour": "#a793f5"
+}

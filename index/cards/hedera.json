@@ -1,0 +1,46 @@
+{
+ "id": "hedera",
+ "topic": "chains",
+ "name": "Hedera",
+ "when": "either",
+ "say": "A ledger run by a council of big firms",
+ "what": "A public ledger that agrees through a method called hashgraph. A governing council of large organisations runs the network. Fees are paid in HBAR, and it has built-in token tools as well as Ethereum-style contracts. You rely on that council.",
+ "tell": "Build on Hedera: try the built-in Token Service before writing a token contract, use Solidity through the EVM when you need logic, pay in HBAR and test on testnet.",
+ "words": "hbar hashgraph governing council hiero token service",
+ "url": "https://docs.hedera.com/learn/core-concepts/hashgraph",
+ "pick": "Pick this if well-known organisations reassure your users.",
+ "image": "pictures/hedera.svg",
+ "links": [
+  "consensus-chain",
+  "evm-compatible",
+  "private-blockchain"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you connect to it?",
+   "of": [
+    "viem",
+    "ethers",
+    "wagmi",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "Which token type?",
+   "of": [
+    "erc-20",
+    "erc-721",
+    "erc-1155"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

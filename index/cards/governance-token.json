@@ -1,0 +1,47 @@
+{
+ "id": "governance-token",
+ "topic": "tokens-dao",
+ "name": "Governance token",
+ "when": "either",
+ "say": "Holding the coin gets you a vote",
+ "what": "A token that carries voting power over a project's settings, money or upgrades. Votes follow holdings, so a few large holders can decide everything, and many holders never vote.",
+ "tell": "Say what the votes control and what they can't. On Ethereum use ERC20Votes so power is read from a past snapshot and can be delegated. Check how much supply could be borrowed or bought to force a vote through. Token rules differ by country: ask a lawyer before launch.",
+ "words": "voting token vote with coins erc20votes holders decide protocol control",
+ "image": "pictures/governance-token.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/governance",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/governance",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. ERC20Votes with delegation."
+  }
+ ],
+ "pick": "Pick this if holders should steer the project.",
+ "links": [
+  "dao",
+  "delegation-votes",
+  "governance-attack"
+ ],
+ "next": [
+  {
+   "ask": "Where do people vote?",
+   "of": [
+    "snapshot-voting",
+    "onchain-governor",
+    "optimistic-governance"
+   ]
+  },
+  {
+   "ask": "How is voting power counted?",
+   "of": [
+    "governance-vote",
+    "quadratic-voting",
+    "vote-escrow"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "solana",
+ "topic": "chains",
+ "name": "Solana",
+ "when": "either",
+ "say": "A fast, cheap chain that isn’t Ethereum",
+ "what": "A chain where programs and data are kept in separate accounts, so transactions touching different accounts can run side by side. Fees in SOL are small. The catch: it works unlike Ethereum, and every account needs a SOL deposit.",
+ "tell": "Build on Solana: write the program in Rust (Anchor is the usual start), pass every account it reads or writes into each instruction, budget the refundable storage deposit, and test on devnet. Fees are paid in SOL.",
+ "words": "sol svm programs accounts pda devnet fast cheap",
+ "url": "https://docs.anza.xyz/",
+ "pick": "Pick this for high-volume apps where each action must be cheap.",
+ "image": "pictures/solana.svg",
+ "links": [
+  "account-model",
+  "solana-kit",
+  "parallel-execution"
+ ],
+ "try": {
+  "off": "pictures/solana-off.svg",
+  "on": "pictures/solana-on.svg",
+  "see": "Off, everyone waits in one line. On, unrelated payments run side by side."
+ },
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "anchor",
+    "solana-native-rust",
+    "pinocchio"
+   ]
+  },
+  {
+   "ask": "Which token type?",
+   "of": [
+    "spl-token",
+    "token-2022",
+    "metaplex-core",
+    "compressed-nft"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

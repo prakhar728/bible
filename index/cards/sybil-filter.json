@@ -1,0 +1,23 @@
+{
+ "id": "sybil-filter",
+ "topic": "tokens-dao",
+ "name": "Sybil filtering",
+ "when": "either",
+ "say": "Stop one person claiming with 100 wallets",
+ "what": "Checks that try to spot many wallets run by one person, using on-chain patterns, identity scores or proof of personhood. None is perfect: some cheats pass and some real people get cut.",
+ "tell": "Decide the rules before the snapshot and don't publish the exact thresholds until after it. Combine signals: funding links, copied behaviour, wallet age and an identity score (Arbitrum, for one, marked down wallets active only within 48 hours). Offer an appeal, collect as little personal data as you can, and have someone check privacy law where your users live.",
+ "words": "anti sybil fake accounts multiple wallets farming bots one person one claim proof of personhood humanity check",
+ "image": "pictures/sybil-filter.svg",
+ "try": {
+  "off": "pictures/sybil-filter-off.svg",
+  "on": "pictures/sybil-filter-on.svg",
+  "see": "One person hides behind many wallets. On, they are tied together and count once."
+ },
+ "url": "https://docs.passport.human.tech/overview/why-human-passport",
+ "links": [
+  "sybil-attack",
+  "airdrop",
+  "identity-verification"
+ ],
+ "colour": "#ee8db6"
+}

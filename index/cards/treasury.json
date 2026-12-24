@@ -1,0 +1,36 @@
+{
+ "id": "treasury",
+ "topic": "tokens-dao",
+ "name": "DAO treasury",
+ "when": "either",
+ "say": "Keep the group's money where all can see",
+ "what": "The funds a group controls together, held in on-chain accounts or contracts. Anyone can watch them, which helps trust and also tells attackers where to aim.",
+ "tell": "List every treasury address publicly, hold funds in a multisig or a timelocked contract, set spending limits and who approves what, and report money in and out regularly. Don't keep it all in your own token. Accounting and legal duties differ by country.",
+ "words": "shared funds group money war chest community fund reserves spending budget",
+ "image": "pictures/treasury.svg",
+ "url": "https://ethereum.org/dao/",
+ "links": [
+  "safe-treasury",
+  "dao",
+  "timelock"
+ ],
+ "next": [
+  {
+   "ask": "What holds the money?",
+   "of": [
+    "safe-treasury",
+    "onchain-governor"
+   ]
+  },
+  {
+   "ask": "How does it get spent?",
+   "of": [
+    "grants-program",
+    "contributor-rewards",
+    "retroactive-funding",
+    "quadratic-funding"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

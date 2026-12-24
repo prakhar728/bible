@@ -1,0 +1,46 @@
+{
+ "id": "monad",
+ "topic": "chains",
+ "name": "Monad",
+ "when": "either",
+ "say": "Ethereum code, but many things at once",
+ "what": "A separate chain that runs Ethereum contracts in parallel while keeping results in order, secured by staked MON. The catch: you pay for the gas limit you set, not the gas you use, and some opcodes cost more than on Ethereum.",
+ "tell": "Deploy on Monad: keep Solidity and Ethereum tools, pay fees in MON. Set gas limits tightly because the whole limit is charged, and check hard-coded gas amounts in your contracts.",
+ "words": "mon parallel fast layer 1 high throughput",
+ "url": "https://docs.monad.xyz/developer-essentials/differences",
+ "pick": "Pick this to run Ethereum code with transactions side by side.",
+ "image": "pictures/monad.svg",
+ "links": [
+  "parallel-execution",
+  "evm-compatible",
+  "gas-estimation"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you connect to it?",
+   "of": [
+    "viem",
+    "ethers",
+    "wagmi",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "Which token type?",
+   "of": [
+    "erc-20",
+    "erc-721",
+    "erc-1155"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

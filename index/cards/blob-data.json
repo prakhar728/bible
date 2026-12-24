@@ -1,0 +1,27 @@
+{
+ "id": "blob-data",
+ "topic": "chain-scaling",
+ "name": "Blobs",
+ "when": "now",
+ "say": "Cheap temporary space for rollup data",
+ "what": "Extra space in Ethereum blocks where rollups put their data more cheaply than in ordinary transaction data. Each blob is 128 KB, contracts can't read it, and nodes may delete it after about 18 days.",
+ "tell": "Post rollup data as EIP-4844 blobs on Ethereum. Never use blobs as storage: archive anything you need later, since nodes only have to keep them about 18 days. Blob fees are priced separately from gas, so watch both.",
+ "words": "eip-4844 proto-danksharding rollup fees cheaper posting temporary space 4844",
+ "image": "pictures/blob-data.svg",
+ "url": "https://ethereum.org/roadmap/danksharding/",
+ "links": [
+  "data-availability",
+  "celestia",
+  "eigenda"
+ ],
+ "pick": "The safe default for where rollup data goes.",
+ "aka": [
+  "EIP-4844 blobs"
+ ],
+ "try": {
+  "off": "pictures/blob-data-off.svg",
+  "on": "pictures/blob-data-on.svg",
+  "see": "Off, every box stays for ever and piles up. On, old boxes expire."
+ },
+ "colour": "#78cc8f"
+}

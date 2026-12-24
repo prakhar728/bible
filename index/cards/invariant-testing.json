@@ -1,0 +1,36 @@
+{
+ "id": "invariant-testing",
+ "topic": "contract-testing",
+ "name": "Invariant test",
+ "when": "later",
+ "say": "Check the money always adds up",
+ "what": "You state what must always be true, such as “the vault holds at least what people put in”. The tool makes random calls in random order and checks after each. It only tests the rules you thought of.",
+ "tell": "List the invariants first. Write handler functions so random calls are valid ones, track totals on the side, and check every invariant after each call. Foundry defaults: 256 runs, each a chain of calls; raise them before launch.",
+ "words": "stateful fuzzing property always true solvency handler sequences rules",
+ "image": "pictures/invariant-testing.svg",
+ "try": {
+  "off": "pictures/invariant-testing-off.svg",
+  "on": "pictures/invariant-testing-on.svg",
+  "see": "Random deposits and withdrawals. On, the alarm rings once the books stop matching."
+ },
+ "url": "https://www.getfoundry.sh/guides/invariant-testing",
+ "links": [
+  "fuzz-testing-contracts",
+  "halmos",
+  "formal-verification-contract"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Which tool will hammer it?",
+   "of": [
+    "foundry",
+    "echidna",
+    "medusa",
+    "hardhat",
+    "crucible",
+    "trident"
+   ]
+  }
+ ]
+}

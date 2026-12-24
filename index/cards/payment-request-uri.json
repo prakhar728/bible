@@ -1,0 +1,36 @@
+{
+ "id": "payment-request-uri",
+ "topic": "crypto-payments",
+ "name": "Payment request link",
+ "when": "either",
+ "say": "A QR code that fills in the amount",
+ "what": "A link or QR code that opens the payer's wallet with the address, amount and token already filled in. Each chain family has its own format, and not every wallet reads every field.",
+ "tell": "Build the link from the network's standard: ERC-681 (ethereum:) with chain id and token contract on EVM chains, BIP 321 (bitcoin:), which replaces BIP 21. Amounts follow each format's units, so test with real wallets. Also show the address and amount as text.",
+ "words": "pay link eip-681 bip21 wallet prefilled amount scan to pay",
+ "image": "pictures/payment-request-uri.svg",
+ "try": {
+  "off": "pictures/payment-request-uri-off.svg",
+  "on": "pictures/payment-request-uri-on.svg",
+  "see": "The payer's phone. On, the address and amount arrive already filled in."
+ },
+ "links": [
+  "qr-code",
+  "solana-pay",
+  "payment-link"
+ ],
+ "url": "https://eips.ethereum.org/EIPS/eip-681",
+ "pick": "Pick this if the payer has a wallet and you know the chain.",
+ "next": [
+  {
+   "ask": "Which chain is it for?",
+   "of": [
+    "base",
+    "ethereum",
+    "bitcoin",
+    "polygon",
+    "arbitrum"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

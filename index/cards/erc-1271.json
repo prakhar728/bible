@@ -1,0 +1,21 @@
+{
+ "id": "erc-1271",
+ "topic": "crypto-wallets",
+ "name": "Contract signature check",
+ "aka": [
+  "ERC-1271"
+ ],
+ "when": "later",
+ "say": "My smart wallet can't log in to the site",
+ "what": "A smart account has no key of its own to check a signature against, so sites ask the contract “is this signature valid?” (ERC-1271). Code that only checks keys rejects these users.",
+ "tell": "Verify signed messages with a helper that handles contract accounts, not one that only recovers a key. It asks the contract isValidSignature and expects 0x1626ba7e. viem: use publicClient.verifyMessage, not the verifyMessage util. Solidity: OpenZeppelin SignatureChecker. Include chain and domain against replay.",
+ "words": "erc1271 isvalidsignature smart wallet login verify signature safe siwe fails",
+ "image": "pictures/erc-1271.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-1271",
+ "links": [
+  "smart-account",
+  "sign-in-with-ethereum",
+  "signature-replay"
+ ],
+ "colour": "#f5a25d"
+}

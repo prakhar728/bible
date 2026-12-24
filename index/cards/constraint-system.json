@@ -1,0 +1,27 @@
+{
+ "id": "constraint-system",
+ "topic": "zero-knowledge",
+ "name": "Constraint",
+ "when": "now",
+ "say": "A rule the numbers must obey",
+ "what": "One equation inside a circuit, such as “this wire is 0 or 1”. A proof only shows that all the constraints hold. Anything you computed but never constrained can be faked.",
+ "tell": "For every value the circuit computes, add the equation that pins it to the only correct answer. In Circom use <== where possible; after <-- add an === that fully describes the value. Count constraints to see what makes proving slow.",
+ "words": "equation r1cs constraint system rank 1 quadratic rules gates",
+ "image": "pictures/constraint-system.svg",
+ "aka": [
+  "Constraint system",
+  "R1CS"
+ ],
+ "try": {
+  "off": "pictures/constraint-system-off.svg",
+  "on": "pictures/constraint-system-on.svg",
+  "see": "A cheat types 5 where only 0 or 1 makes sense. Only the rule stops it."
+ },
+ "url": "https://github.com/iden3/circom/blob/master/mkdocs/docs/circom-language/constraint-generation.md",
+ "links": [
+  "under-constrained-circuit",
+  "zk-circuit",
+  "witness"
+ ],
+ "colour": "#a793f5"
+}

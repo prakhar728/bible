@@ -1,0 +1,17 @@
+{
+ "id": "atomic-swap",
+ "topic": "chain-scaling",
+ "name": "Atomic swap",
+ "when": "later",
+ "say": "Trade across chains with no middleman",
+ "what": "Two people swap coins on different chains using the same secret and a time limit, so either both sides happen or both get refunded. No bridge holds the funds. It needs both people to act in time and is awkward for everyday apps.",
+ "tell": "Use hash and time locks: the first lock gets the longer timeout, the second a shorter one, and both have a refund path. Make the app claim automatically once the secret appears, well before expiry.",
+ "words": "htlc hash time lock swap peer to peer trustless trade",
+ "image": "pictures/atomic-swap.svg",
+ "url": "https://en.bitcoin.it/wiki/Atomic_swap",
+ "links": [
+  "liquidity-bridge",
+  "payment-channel"
+ ],
+ "colour": "#78cc8f"
+}

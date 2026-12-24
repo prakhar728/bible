@@ -1,0 +1,46 @@
+{
+ "id": "private-blockchain",
+ "topic": "chains",
+ "name": "Permissioned blockchain",
+ "aka": [
+  "Private blockchain",
+  "Consortium chain"
+ ],
+ "when": "either",
+ "say": "A blockchain only our partners can join",
+ "what": "A shared ledger where only approved, known parties run nodes, often with no coin. Useful when several firms must share records and none should own them. With one firm in charge, an ordinary database is simpler.",
+ "tell": "Before building a permissioned chain, name who runs nodes and why a shared database will not do. Set rules for admitting and removing members, keep personal data off the ledger, and use Hyperledger Fabric or Besu.",
+ "words": "consortium enterprise hyperledger private members only",
+ "url": "https://hyperledger-fabric.readthedocs.io/en/latest/whatis.html",
+ "pick": "Pick this when known firms share records as equals.",
+ "image": "pictures/private-blockchain.svg",
+ "links": [
+  "proof-of-authority",
+  "consensus-chain",
+  "solidity"
+ ],
+ "try": {
+  "off": "pictures/private-blockchain-off.svg",
+  "on": "pictures/private-blockchain-on.svg",
+  "see": "Off, any stranger can add a node. On, only invited members get in."
+ },
+ "ready": [
+  {
+   "name": "Hyperledger Fabric",
+   "by": "LF Decentralized Trust",
+   "url": "https://hyperledger-fabric.readthedocs.io/",
+   "code": "https://github.com/hyperledger/fabric",
+   "licence": "Apache-2.0",
+   "note": "Members-only ledger, contracts in Go etc."
+  },
+  {
+   "name": "Besu",
+   "by": "LF Decentralized Trust",
+   "url": "https://docs.besu-eth.org/private-networks",
+   "code": "https://github.com/besu-eth/besu",
+   "licence": "Apache-2.0",
+   "note": "Ethereum client for private networks."
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,55 @@
+{
+ "id": "crypto-invoice",
+ "topic": "crypto-payments",
+ "name": "Crypto invoice",
+ "when": "either",
+ "say": "Send a bill they can pay in crypto",
+ "what": "A request for one amount for one job, with a page showing how to pay. Because it may sit for days, fix the price in normal money and work out the coin amount when they pay.",
+ "tell": "Show invoice number, amount in fiat, accepted token and network, due date and a fresh address or reference per invoice. Allow part payments and show what is left. Mark paid only after finality. Stripe invoices take stablecoins only for US businesses billing in USD. Invoice and tax rules differ by country.",
+ "words": "bill client freelancer payment request page get paid usdc invoicing",
+ "image": "pictures/crypto-invoice.svg",
+ "links": [
+  "invoice",
+  "payment-link",
+  "payment-memo"
+ ],
+ "url": "https://docs.btcpayserver.org/PaymentRequests/",
+ "pick": "Pick this to bill a client who pays later, not at once.",
+ "ready": [
+  {
+   "name": "Bitcart",
+   "by": "Bitcart",
+   "url": "https://bitcart.ai",
+   "code": "https://github.com/bitcart/bitcart",
+   "licence": "MIT",
+   "note": "Self-hosted invoices and checkout."
+  },
+  {
+   "name": "Request Network",
+   "by": "Request Network",
+   "url": "https://docs.request.network",
+   "code": "https://github.com/RequestNetwork/requestNetwork",
+   "licence": "MIT",
+   "note": "Libraries for payment requests."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What sends the invoice?",
+   "of": [
+    "btcpay-server"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "wrong-network",
+    "chain-reorg",
+    "depeg",
+    "address-poisoning"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

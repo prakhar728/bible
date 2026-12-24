@@ -1,0 +1,52 @@
+{
+ "id": "access-control-contract",
+ "topic": "contract-types",
+ "name": "Contract roles",
+ "when": "now",
+ "say": "Only some people may press this button",
+ "what": "Named roles such as minter or pauser, each given to chosen accounts, so no single key does everything. The admin who hands out roles is still all-powerful, and a forgotten check leaves a door open.",
+ "tell": "Put a role check on every privileged function, give each job its own role, and hold the admin role in a multisig with a two-step, delayed handover. Test that strangers are refused.",
+ "words": "roles permissions accesscontrol minter admin rbac onlyrole privileged",
+ "image": "pictures/access-control-contract.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/access-control",
+ "try": {
+  "off": "pictures/access-control-contract-off.svg",
+  "on": "pictures/access-control-contract-on.svg",
+  "see": "A stranger presses mint. Off, coins pour out. On, they are refused."
+ },
+ "pick": "Pick it when different people do different jobs.",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/access-control",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "AccessControl and AccessManager."
+  }
+ ],
+ "links": [
+  "roles-and-permissions",
+  "ownable"
+ ],
+ "next": [
+  {
+   "ask": "Who holds the admin role?",
+   "of": [
+    "multisig",
+    "timelock",
+    "dao"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "key-compromise",
+    "tx-origin"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

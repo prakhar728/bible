@@ -1,0 +1,42 @@
+{
+ "id": "registry-contract",
+ "topic": "contract-types",
+ "name": "Registry contract",
+ "when": "either",
+ "say": "Keep a public list anyone can check",
+ "what": "A contract that maps a key to a record: a name to its owner, a product to its status. Anyone can read it and only allowed accounts can change it. Everything written stays visible in history.",
+ "tell": "Decide who can add, change and remove entries and emit an event for each change. Never loop over the whole list on-chain; index events instead. Store hashes, not personal data, because removal doesn't erase history.",
+ "words": "directory mapping list lookup names allowlist catalogue records ownership",
+ "image": "pictures/registry-contract.svg",
+ "url": "https://docs.ens.domains/registry/ens",
+ "seen": "ENS keeps its names in a registry.",
+ "links": [
+  "ens-name",
+  "the-graph"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "anchor",
+    "sui-move",
+    "aptos-move",
+    "near-sdk-rs",
+    "tolk",
+    "soroban-sdk",
+    "cosmwasm"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "key-compromise",
+    "front-running"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

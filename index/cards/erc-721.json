@@ -1,0 +1,64 @@
+{
+ "id": "erc-721",
+ "topic": "contract-types",
+ "name": "ERC-721 NFT",
+ "when": "either",
+ "say": "Give each item its own number and owner",
+ "what": "The Ethereum standard for one-of-a-kind tokens. Each has its own ID and one owner. The picture and details usually live elsewhere, so they can change or vanish if you host them carelessly.",
+ "tell": "Use an audited ERC-721 base. Treat safe mint and safe transfer as calls into unknown code: update your own records first or add a reentrancy guard. Put images and metadata somewhere lasting, and state what owning one gives. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "erc721 collectible unique item ticket mint metadata collection ethereum evm",
+ "image": "pictures/erc-721.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-721",
+ "pick": "Pick this when every item is different, on EVM chains.",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/erc721",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. Base plus optional extensions."
+  }
+ ],
+ "links": [
+  "nft",
+  "nft-metadata"
+ ],
+ "next": [
+  {
+   "ask": "Which chain?",
+   "of": [
+    "base",
+    "arbitrum",
+    "ethereum",
+    "polygon",
+    "optimism"
+   ]
+  },
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "Add anything to it?",
+   "of": [
+    "erc-2981",
+    "soulbound-token"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "reentrancy",
+    "access-control-bug",
+    "approval-phishing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "wormhole",
+ "topic": "chain-scaling",
+ "name": "Wormhole",
+ "when": "either",
+ "say": "Guardians sign that it happened over there",
+ "what": "A messaging protocol where a set of 19 Guardians watches chains and signs what it saw. 13 signatures make a message valid anywhere it is supported, including non-EVM chains. You are trusting that group.",
+ "tell": "Emit the message through the Wormhole core contract, and on the other side verify the signed VAA, check the emitter chain and address, and refuse a VAA already used. Add your own limits for large transfers.",
+ "words": "guardians vaa solana portal ntt cross chain messaging",
+ "image": "pictures/wormhole.svg",
+ "url": "https://wormhole.com/docs/protocol/architecture/",
+ "links": [
+  "message-replay-bridge",
+  "optimistic-relay",
+  "bridge-hack"
+ ],
+ "pick": "Pick to reach Solana and other non-EVM chains.",
+ "ready": [
+  {
+   "name": "Wormhole",
+   "by": "Wormhole contributors",
+   "url": "https://wormhole.com/docs/",
+   "code": "https://github.com/wormhole-foundation/wormhole",
+   "licence": "Apache-2.0",
+   "note": "Reference code: contracts and Guardian node."
+  }
+ ],
+ "colour": "#78cc8f"
+}

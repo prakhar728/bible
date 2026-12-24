@@ -1,0 +1,40 @@
+{
+ "id": "evm-compatible",
+ "topic": "chains",
+ "name": "EVM compatible",
+ "when": "either",
+ "say": "Will my Ethereum code work over there?",
+ "what": "A chain that can run contracts written for Ethereum, with the same wallets and libraries. It is not always identical: fees, block timing, some instructions and addresses of other contracts can differ.",
+ "tell": "Before moving a contract to another EVM chain, read that chain’s differences page, compile for its supported version, rerun all tests against it, and look up token and oracle addresses again.",
+ "words": "deploy multichain same code solidity anywhere equivalent",
+ "pick": "Pick this to launch the same code on cheaper chains.",
+ "image": "pictures/evm-compatible.svg",
+ "links": [
+  "evm",
+  "fork-testing",
+  "network-switching"
+ ],
+ "try": {
+  "off": "pictures/evm-compatible-off.svg",
+  "on": "pictures/evm-compatible-on.svg",
+  "see": "Off, a chain with another engine needs a rewrite. On, the same code fits."
+ },
+ "next": [
+  {
+   "ask": "Which chain?",
+   "of": [
+    "base",
+    "arbitrum",
+    "optimism",
+    "polygon",
+    "bnb-chain",
+    "avalanche",
+    "zksync",
+    "linea",
+    "monad",
+    "ethereum"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

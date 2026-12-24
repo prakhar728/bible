@@ -1,0 +1,35 @@
+{
+ "id": "bitcoin",
+ "topic": "chains",
+ "name": "Bitcoin",
+ "when": "either",
+ "say": "The original coin’s own chain",
+ "what": "The first blockchain. Miners compete with computing work to add blocks, and it mainly moves bitcoin with simple spending rules. The catch: it cannot run general apps, and blocks take about ten minutes.",
+ "tell": "Build on Bitcoin for holding and sending bitcoin: use a maintained wallet library, never write your own signing, test on testnet or regtest, and wait for several confirmations before treating a payment as final.",
+ "words": "btc satoshi proof of work mining utxo script digital gold",
+ "url": "https://developer.bitcoin.org/devguide/block_chain.html",
+ "pick": "Pick this when the thing you move is bitcoin itself.",
+ "image": "pictures/bitcoin.svg",
+ "links": [
+  "utxo",
+  "proof-of-work",
+  "lightning-network"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "bitcoin-script",
+    "miniscript"
+   ]
+  },
+  {
+   "ask": "How will you connect to it?",
+   "of": [
+    "bitcoin-dev-kit",
+    "bitcoinjs"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

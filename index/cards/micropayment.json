@@ -1,0 +1,33 @@
+{
+ "id": "micropayment",
+ "topic": "crypto-payments",
+ "name": "Micropayment",
+ "when": "later",
+ "say": "Charge a tiny bit instead of monthly",
+ "what": "A payment so small that a normal card's fixed fee would swallow it, like a cent for one article. It works only if each payment costs far less than itself, so fees are often shared by batching.",
+ "tell": "Compare the fee with the price before choosing: on a cheap chain the fee can still beat a sub-cent price. Batch many charges into one settlement, use payment channels or Lightning, or sell prepaid credit. Let buyers see and cap their total.",
+ "words": "tiny payment pay per use per article per call cents fraction nanopayment",
+ "image": "pictures/micropayment.svg",
+ "try": {
+  "off": "pictures/micropayment-off.svg",
+  "on": "pictures/micropayment-on.svg",
+  "see": "A fee bites each coin. On, many tiny coins share one fee."
+ },
+ "links": [
+  "usage-based-billing",
+  "payment-channel",
+  "x402"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Micropayment",
+ "next": [
+  {
+   "ask": "How will you keep fees tiny?",
+   "of": [
+    "x402",
+    "lightning-invoice",
+    "payment-channel"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

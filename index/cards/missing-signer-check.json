@@ -1,0 +1,41 @@
+{
+ "id": "missing-signer-check",
+ "topic": "contract-security",
+ "name": "Missing signer check",
+ "when": "now",
+ "say": "It never checked that I signed",
+ "what": "A Solana program is handed accounts by the caller and must check which of them signed. Skip it and anyone can name your address and act as you. Other chains have their own version of this check.",
+ "tell": "For every instruction that moves value or changes settings, require the authority to sign and match the stored authority. Anchor: Signer plus has_one. Test that the same call without the signature fails. Soroban: require_auth(). NEAR: check the predecessor account.",
+ "words": "solana is_signer anchor signer account authority forged owner program bug unsigned",
+ "image": "pictures/missing-signer-check.svg",
+ "url": "https://github.com/solana-foundation/solana-dev-skill/blob/main/skills/solana-dev/references/security.md#missing-signer-checks",
+ "links": [
+  "anchor",
+  "account-substitution",
+  "access-control-bug"
+ ],
+ "try": {
+  "off": "pictures/missing-signer-check-off.svg",
+  "on": "pictures/missing-signer-check-on.svg",
+  "see": "An unsigned slip asks for money. With the check, it is turned away."
+ },
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "anchor",
+    "soroban-sdk"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "litesvm",
+    "mollusk",
+    "trident",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

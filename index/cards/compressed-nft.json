@@ -1,0 +1,38 @@
+{
+ "id": "compressed-nft",
+ "topic": "contract-types",
+ "name": "Compressed NFT",
+ "when": "either",
+ "say": "Mint a million NFTs without going broke",
+ "what": "On Solana, the items are squeezed into a Merkle tree: the chain keeps a small fingerprint and the full data is read from an indexer. Far cheaper to mint, but transfers need a proof and a provider that supports it.",
+ "tell": "Use Metaplex Bubblegum V2. Size the tree before creating it, because its depth sets the maximum number of items. Pick an RPC provider that supports the DAS API, and fetch a fresh proof before each transfer.",
+ "words": "cnft solana bubblegum cheap mass mint airdrop state compression",
+ "image": "pictures/compressed-nft.svg",
+ "url": "https://www.metaplex.com/docs/smart-contracts/bubblegum-v2",
+ "aka": [
+  "cNFT"
+ ],
+ "pick": "For huge drops: tickets, badges, game items.",
+ "links": [
+  "merkle-tree",
+  "metaplex-core"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "anchor",
+    "solana-native-rust"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-substitution",
+    "key-compromise"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

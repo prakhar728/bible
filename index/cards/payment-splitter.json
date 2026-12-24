@@ -1,0 +1,59 @@
+{
+ "id": "payment-splitter",
+ "topic": "contract-types",
+ "name": "Payment splitter",
+ "when": "later",
+ "say": "Split every payment between the team",
+ "what": "A contract that receives money and divides it by fixed percentages. It saves trusting one person to pass it on. One recipient who can't receive must not be able to block everyone else.",
+ "tell": "Give each recipient a balance to withdraw rather than sending to all at once. Check shares add to 100 per cent and decide who, if anyone, can change them. OpenZeppelin 5 removed its splitter, so use an audited current one. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "revenue share royalty split percentages payout partners collaborators",
+ "image": "pictures/payment-splitter.svg",
+ "url": "https://github.com/0xSplits/protocol",
+ "try": {
+  "off": "pictures/payment-splitter-off.svg",
+  "on": "pictures/payment-splitter-on.svg",
+  "see": "Off, one person holds it all. On, it divides the moment it lands."
+ },
+ "links": [
+  "split-payments",
+  "payment-stream"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "anchor",
+    "sui-move",
+    "aptos-move",
+    "near-sdk-rs",
+    "tolk",
+    "soroban-sdk",
+    "cosmwasm"
+   ]
+  },
+  {
+   "ask": "Which token does it hold?",
+   "of": [
+    "erc-20",
+    "spl-token",
+    "sui-coin",
+    "nep-141",
+    "jetton",
+    "aptos-fungible-asset",
+    "trustline-asset",
+    "cw20"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "denial-of-service-contract",
+    "rounding-error-contract",
+    "reentrancy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

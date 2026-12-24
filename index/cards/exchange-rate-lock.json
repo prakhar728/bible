@@ -1,0 +1,26 @@
+{
+ "id": "exchange-rate-lock",
+ "topic": "crypto-payments",
+ "name": "Rate lock",
+ "aka": [
+  "Invoice expiry"
+ ],
+ "when": "now",
+ "say": "Hold the coin price while they pay",
+ "what": "The coin amount for your price is fixed for a few minutes, so a market swing doesn't change the bill. When the timer ends you quote again. You carry the risk until you convert.",
+ "tell": "Store the rate, its source, the coin amount and the expiry with the order, and show a countdown (BTCPay Server: 15 minutes by default). Decide what happens to late and short payments before launch. Never take the rate from the browser.",
+ "words": "price volatility expiry timer fiat to crypto conversion",
+ "image": "pictures/exchange-rate-lock.svg",
+ "try": {
+  "off": "pictures/exchange-rate-lock-off.svg",
+  "on": "pictures/exchange-rate-lock-on.svg",
+  "see": "The market swings. On, the price on the bill stays put until time runs out."
+ },
+ "links": [
+  "price-feed",
+  "crypto-checkout",
+  "slippage"
+ ],
+ "url": "https://docs.btcpayserver.org/FAQ/Stores/",
+ "colour": "#78cc8f"
+}

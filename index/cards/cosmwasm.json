@@ -1,0 +1,46 @@
+{
+ "id": "cosmwasm",
+ "topic": "chain-languages",
+ "name": "CosmWasm",
+ "when": "either",
+ "say": "Contracts for chains in the Cosmos family",
+ "what": "Rust contracts for Cosmos SDK chains that switch on its contract module, built to talk across chains. Contracts send messages instead of calling straight into each other, which shuts out a classic reentry bug. Not every Cosmos chain allows it.",
+ "tell": "Write the contract in Rust with CosmWasm, split into instantiate, execute and query entry points. Check the sender on every privileged message, handle replies from sub-messages, and confirm the target chain runs x/wasm and lets you upload code.",
+ "words": "cosmos rust wasm contract ibc appchain interchain",
+ "image": "pictures/cosmwasm.svg",
+ "url": "https://cosmwasm.github.io/",
+ "links": [
+  "cw20",
+  "app-chain",
+  "bytecode"
+ ],
+ "pick": "The usual way to add contracts on a Cosmos chain.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "cw-multi-test",
+    "fuzz-testing-contracts",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "denial-of-service-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

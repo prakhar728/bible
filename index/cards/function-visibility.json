@@ -1,0 +1,32 @@
+{
+ "id": "function-visibility",
+ "topic": "chain-languages",
+ "name": "Function visibility",
+ "when": "now",
+ "say": "Who is allowed to press this button?",
+ "what": "Each contract function is marked public, external, internal or private, which decides whether outsiders can call it. Public still means anyone at all, so sensitive actions also need a permission check.",
+ "tell": "Mark every function with the narrowest visibility that works. For each one outsiders can call, say who may call it and enforce that in code, including setup and upgrade functions. Add tests where a stranger is refused.",
+ "words": "public private internal external access modifier anyone can call permission",
+ "image": "pictures/function-visibility.svg",
+ "try": {
+  "off": "pictures/function-visibility-off.svg",
+  "on": "pictures/function-visibility-on.svg",
+  "see": "Left public, a stranger empties the till. Locked down, they bounce off."
+ },
+ "url": "https://docs.soliditylang.org/en/latest/contracts.html#visibility-and-getters",
+ "links": [
+  "access-control-bug",
+  "pausable",
+  "uninitialised-proxy"
+ ],
+ "next": [
+  {
+   "ask": "How will you limit who calls it?",
+   "of": [
+    "ownable",
+    "access-control-contract"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

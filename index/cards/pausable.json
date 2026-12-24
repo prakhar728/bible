@@ -1,0 +1,53 @@
+{
+ "id": "pausable",
+ "topic": "contract-types",
+ "name": "Pause switch",
+ "when": "now",
+ "say": "Give me an emergency stop button",
+ "what": "A switch that makes chosen actions refuse to run while something is wrong. It only guards the functions you mark, and whoever holds it can also freeze honest users.",
+ "tell": "Add pause and unpause restricted to a named role, and mark exactly which functions stop. Think hard before pausing withdrawals. Publish who can press it, and rehearse it.",
+ "words": "emergency stop freeze halt kill switch whennotpaused incident",
+ "image": "pictures/pausable.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/api/utils",
+ "aka": [
+  "Emergency stop"
+ ],
+ "try": {
+  "off": "pictures/pausable-off.svg",
+  "on": "pictures/pausable-on.svg",
+  "see": "A thief keeps pulling coins. Off, the vault drains. On, the switch stops it."
+ },
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/api/utils",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "The Pausable contract."
+  }
+ ],
+ "links": [
+  "circuit-breaker-contract",
+  "incident-response-onchain"
+ ],
+ "next": [
+  {
+   "ask": "Who can press it?",
+   "of": [
+    "access-control-contract",
+    "ownable",
+    "multisig"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "key-compromise",
+    "access-control-bug"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

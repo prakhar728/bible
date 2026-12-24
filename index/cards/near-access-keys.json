@@ -1,0 +1,19 @@
+{
+ "id": "near-access-keys",
+ "topic": "crypto-wallets",
+ "name": "NEAR access keys",
+ "when": "either",
+ "say": "Give an app a key that can only do one thing",
+ "what": "A NEAR account can have many keys. A full access key can do anything; a function call key can only call one contract and cannot send NEAR. Its gas allowance can run out.",
+ "pick": "Pick this on NEAR; limited keys are built into accounts.",
+ "tell": "For app logins, add a function call key limited to your contract and named methods, with a gas allowance. Never request a full access key. Let users see and delete keys, and handle an empty allowance by asking for a new key.",
+ "words": "limited key full access key near permissions allowance no popup login",
+ "image": "pictures/near-access-keys.svg",
+ "url": "https://docs.near.org/protocol/accounts-contracts/access-keys",
+ "links": [
+  "session-key",
+  "named-account",
+  "key-rotation"
+ ],
+ "colour": "#f5a25d"
+}

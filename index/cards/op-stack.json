@@ -1,0 +1,39 @@
+{
+ "id": "op-stack",
+ "topic": "chain-scaling",
+ "name": "OP Stack",
+ "when": "either",
+ "say": "Launch my own chain like Optimism's",
+ "what": "Open-source parts for running your own Ethereum rollup, the base of OP Mainnet. Base started on it and is moving to its own version. Blocks and contracts work as on Ethereum, but it means keeping several services alive day and night.",
+ "tell": "Launch the chain with the OP Stack, on a testnet first. Keep EVM tools unchanged. Decide who holds the upgrade keys, run your own fault-proof monitoring, and publish how users withdraw. Use a managed provider if you have no one to be on call.",
+ "words": "optimism superchain rollup framework own l2 appchain base",
+ "image": "pictures/op-stack.svg",
+ "url": "https://docs.optimism.io/op-stack/introduction/op-stack",
+ "links": [
+  "optimistic-rollup",
+  "rollup-as-a-service",
+  "arbitrum-orbit"
+ ],
+ "pick": "The usual default: MIT licensed and widely used.",
+ "ready": [
+  {
+   "name": "OP Stack",
+   "by": "Optimism",
+   "url": "https://docs.optimism.io/",
+   "code": "https://github.com/ethereum-optimism/optimism",
+   "licence": "MIT",
+   "note": "The stack itself. Heavy to run alone."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where does the data go?",
+   "of": [
+    "blob-data",
+    "celestia",
+    "eigenda"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

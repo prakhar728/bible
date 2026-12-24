@@ -1,0 +1,40 @@
+{
+ "id": "sandwich-attack",
+ "topic": "contract-security",
+ "name": "Sandwich attack",
+ "when": "later",
+ "say": "I got a much worse price than shown",
+ "what": "A bot buys just before your trade and sells just after, so you pay the higher price it created. The looser your price limit, the more it can take.",
+ "tell": "For every swap set a minimum amount out from a fresh quote or price feed, never zero, and a short deadline. Show the user that limit before they sign. Offer private order flow where the chain has it.",
+ "words": "mev bot swap worse price attack buys before sells after squeezed trade",
+ "image": "pictures/sandwich-attack.svg",
+ "url": "https://ethereum.org/developers/docs/mev/",
+ "links": [
+  "mev",
+  "front-running",
+  "slippage-tolerance"
+ ],
+ "try": {
+  "off": "pictures/sandwich-attack-off.svg",
+  "on": "pictures/sandwich-attack-on.svg",
+  "see": "Your trade is the filling. With a price limit, the squeeze fails."
+ },
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "slippage-tolerance",
+    "private-mempool",
+    "batch-auction"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "fork-testing",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

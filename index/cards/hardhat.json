@@ -1,0 +1,41 @@
+{
+ "id": "hardhat",
+ "topic": "contract-testing",
+ "name": "Hardhat",
+ "when": "either",
+ "say": "Test my contracts with TypeScript",
+ "what": "For Solidity on EVM chains, inside a Node project: tests in TypeScript or in Solidity, a local simulated chain and deploys. Check a guide is for Hardhat 3, as many online are for the older 2.",
+ "tell": "Set up Hardhat 3 (npx hardhat --init). Write fast unit and fuzz tests in Solidity and end-to-end tests in TypeScript. Deploy with Hardhat Ignition and verify the source after each deploy.",
+ "words": "javascript node npm ethereum dev environment solidity testing ignition",
+ "image": "pictures/hardhat.svg",
+ "url": "https://hardhat.org/docs/getting-started",
+ "links": [
+  "foundry",
+  "remix",
+  "solidity"
+ ],
+ "pick": "Pick this if your team already lives in TypeScript and npm.",
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "fuzz-testing-contracts",
+    "invariant-testing",
+    "fork-testing",
+    "gas-report",
+    "smart-contract-audit"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you ship it?",
+   "of": [
+    "deploy-script",
+    "testnet-faucet",
+    "source-verification",
+    "mainnet-launch-checklist"
+   ]
+  }
+ ]
+}

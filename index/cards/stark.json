@@ -1,0 +1,33 @@
+{
+ "id": "stark",
+ "topic": "zero-knowledge",
+ "name": "STARK",
+ "when": "either",
+ "say": "A proof with no secret setup to trust",
+ "what": "A proof built on hash functions, so there is no secret setup and it is designed to resist quantum computers. The catch: proofs are much bigger, so they are often wrapped in a small SNARK before going on a chain.",
+ "tell": "Use a STARK when you want no trusted setup or have very large computations. Check whether your tool's STARK is zero-knowledge (some only prove correctness), and what its on-chain wrapper relies on: a BN254 wrapper brings BN254's weakness back.",
+ "words": "zk-stark zkstark transparent post quantum hash based big proof",
+ "image": "pictures/stark.svg",
+ "aka": [
+  "zk-STARK"
+ ],
+ "pick": "Pick this when nobody should have to trust a setup.",
+ "url": "https://eprint.iacr.org/2018/046",
+ "links": [
+  "snark",
+  "zkvm",
+  "bn254"
+ ],
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "sp1",
+    "risc-zero",
+    "cairo",
+    "plonky3"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

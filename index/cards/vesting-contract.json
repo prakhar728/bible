@@ -1,0 +1,65 @@
+{
+ "id": "vesting-contract",
+ "topic": "contract-types",
+ "name": "Vesting contract",
+ "when": "later",
+ "say": "Hand out the team's tokens bit by bit",
+ "what": "Locks tokens and frees them on a schedule, often with nothing at all until a first date, called the cliff. Once deployed it does exactly what it says, so a wrong date or address can be permanent.",
+ "tell": "Set start, cliff and end, and decide whether it can be revoked and by whom. Test each date boundary, send one small amount first, and publish the schedule. Tax and securities rules differ by country.",
+ "words": "unlock schedule cliff linear release team investor lockup founders",
+ "image": "pictures/vesting-contract.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/api/finance",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/api/finance",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "VestingWallet, plus a cliff version."
+  }
+ ],
+ "links": [
+  "token-vesting",
+  "cliff"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "anchor",
+    "sui-move",
+    "aptos-move",
+    "near-sdk-rs",
+    "tolk",
+    "soroban-sdk",
+    "cosmwasm"
+   ]
+  },
+  {
+   "ask": "Which token does it hold?",
+   "of": [
+    "erc-20",
+    "spl-token",
+    "sui-coin",
+    "nep-141",
+    "jetton",
+    "aptos-fungible-asset",
+    "trustline-asset",
+    "cw20"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "timestamp-dependence",
+    "rounding-error-contract",
+    "access-control-bug",
+    "key-compromise"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

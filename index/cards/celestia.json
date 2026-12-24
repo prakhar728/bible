@@ -1,0 +1,29 @@
+{
+ "id": "celestia",
+ "topic": "chain-scaling",
+ "name": "Celestia",
+ "when": "either",
+ "say": "A separate chain just for holding the data",
+ "what": "A blockchain built to publish and hold other chains' data, not to run their apps. Small nodes check the data is there by sampling random pieces. It is usually cheaper than Ethereum, but your safety now depends on a second network.",
+ "tell": "Post rollup data to Celestia and keep the commitment where your chain settles. Keep your own copy of the data, pay fees in TIA, and tell users their data does not live on Ethereum. OP Stack: this runs through Alt-DA mode, marked experimental.",
+ "words": "tia modular data layer sampling light nodes cheap rollup storage",
+ "image": "pictures/celestia.svg",
+ "url": "https://celestia.org/what-is-celestia/",
+ "links": [
+  "data-availability",
+  "eigenda",
+  "blob-data"
+ ],
+ "pick": "Pick for cheaper data from a network built only for that.",
+ "ready": [
+  {
+   "name": "celestia-node",
+   "by": "Celestia",
+   "url": "https://docs.celestia.org/",
+   "code": "https://github.com/celestiaorg/celestia-node",
+   "licence": "Apache-2.0",
+   "note": "Go. Run a light node that samples the data."
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "circom",
+ "topic": "zero-knowledge",
+ "name": "Circom",
+ "when": "either",
+ "say": "A little language just for circuits",
+ "what": "A language for writing circuits wire by wire. Huge amount of examples and a standard library (circomlib). The catch: you manage the constraints yourself, which is where most bugs come from.",
+ "tell": "Circom still compiles for BN254 (bn128) unless told otherwise, and that curve should be treated as insecure: pass --prime bls12381. Use circomlib parts, but its Poseidon constants and some bit checks were made for BN254, so check each one on the new curve.",
+ "words": "dsl iden3 circomlib templates signals wires",
+ "image": "pictures/circom.svg",
+ "pick": "Pick this to reuse the most existing circuits and tutorials.",
+ "ready": [
+  {
+   "name": "Circom",
+   "by": "iden3",
+   "url": "https://iden3.io/circom",
+   "code": "https://github.com/iden3/circom",
+   "licence": "GPL-3.0",
+   "note": "The compiler. GPL."
+  }
+ ],
+ "url": "https://iden3.io/circom",
+ "links": [
+  "snarkjs",
+  "constraint-system",
+  "bn254"
+ ],
+ "next": [
+  {
+   "ask": "Which proof system?",
+   "of": [
+    "groth16",
+    "plonk"
+   ]
+  },
+  {
+   "ask": "How do you check the circuit?",
+   "of": [
+    "picus",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

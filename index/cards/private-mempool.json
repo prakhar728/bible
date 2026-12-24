@@ -1,0 +1,27 @@
+{
+ "id": "private-mempool",
+ "topic": "chain-basics",
+ "name": "Private transaction relay",
+ "aka": [
+  "Private mempool"
+ ],
+ "when": "either",
+ "say": "Hide my trade until it is in a block",
+ "what": "You send the transaction to a relay instead of the public waiting room, so bots cannot see it and jump in. You are trusting the relay and the block builders, and it may take longer to land.",
+ "tell": "Let users send swaps through a private relay endpoint where the chain has one (Ethereum: an RPC such as Flashbots Protect). Keep slippage limits anyway, read the relay's privacy and inclusion promises, and handle the case where it does not land.",
+ "words": "private rpc protect from bots anti frontrunning hidden trade flashbots protect",
+ "image": "pictures/private-mempool.svg",
+ "try": {
+  "off": "pictures/private-mempool-off.svg",
+  "on": "pictures/private-mempool-on.svg",
+  "see": "Off, a bot sees the trade and cuts in. On, it travels in a closed tube."
+ },
+ "url": "https://docs.flashbots.net/flashbots-protect/overview",
+ "links": [
+  "mempool",
+  "mev",
+  "proposer-builder-separation"
+ ],
+ "pick": "Pick this for swaps that bots could jump in front of.",
+ "colour": "#74a9f7"
+}

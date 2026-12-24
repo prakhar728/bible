@@ -1,0 +1,23 @@
+{
+ "id": "bn254",
+ "topic": "zero-knowledge",
+ "name": "BN254 curve",
+ "when": "now",
+ "say": "Is the maths under my proofs still safe?",
+ "what": "A curve many zero-knowledge proofs are built on, also called bn128. In December 2026 the Ethereum Foundation said to treat it as insecure: treat its proofs as forgeable. Rollups, bridges and private pools using it are affected; ordinary wallets are not.",
+ "tell": "Don't build anything new on BN254. Use BLS12-381, or a hash-based (STARK) proof with no BN254 wrapper, and check your tool supports it. Changing curve means recompiling and a new setup. If you already rely on it, read each project's notice and be ready to pause.",
+ "words": "alt_bn128 bn-254 bn256 elliptic curve pairing insecure warning december 2026",
+ "aka": [
+  "bn128",
+  "alt_bn128"
+ ],
+ "image": "pictures/bn254.svg",
+ "pick": "Check this if anything you use verifies zero-knowledge proofs.",
+ "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+ "links": [
+  "snark",
+  "trusted-setup",
+  "verifier-contract"
+ ],
+ "colour": "#a793f5"
+}

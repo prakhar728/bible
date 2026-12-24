@@ -1,0 +1,47 @@
+{
+ "id": "accept-crypto",
+ "topic": "crypto-payments",
+ "name": "Accepting crypto",
+ "when": "either",
+ "say": "Let people pay me in crypto",
+ "what": "Taking coins as payment. First settle who pays and when, then which coin and chain, then what takes the money in. A send can't be undone, and tax and money rules still apply.",
+ "tell": "Start with one coin on one network and one way of paying. Show the network beside every address, check on your server that the money arrived before delivering, and keep a record of each payment. Rules and tax differ by country: check yours first.",
+ "words": "accept crypto payments get paid in bitcoin usdc take coins start merchant",
+ "image": "pictures/accept-crypto.svg",
+ "links": [
+  "stablecoin-payment",
+  "crypto-checkout",
+  "btcpay-server"
+ ],
+ "url": "https://ethereum.org/payments/",
+ "next": [
+  {
+   "ask": "Who is paying you, and how?",
+   "of": [
+    "crypto-checkout",
+    "crypto-invoice",
+    "crypto-subscription",
+    "tipping-onchain",
+    "x402"
+   ]
+  },
+  {
+   "ask": "Which coin?",
+   "of": [
+    "stablecoin-payment",
+    "bitcoin"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "wrong-network",
+    "chain-reorg",
+    "depeg",
+    "address-poisoning"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

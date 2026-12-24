@@ -1,0 +1,31 @@
+{
+ "id": "zk-coprocessor",
+ "topic": "zero-knowledge",
+ "name": "ZK coprocessor",
+ "when": "either",
+ "say": "Let a contract use old chain data cheaply",
+ "what": "Heavy work, such as adding up a user's past trades, is done off-chain and returned with a proof the contract can check. Results arrive later, not in the same moment.",
+ "tell": "Write the query, verify the proof in a callback, and check which block the data came from and which program produced it. Check the curve: Brevis's circuit SDK uses BN254, now treated as insecure. Axiom's public repository is archived, so keep the provider swappable.",
+ "words": "offchain compute historical data proof brevis axiom heavy computation",
+ "image": "pictures/zk-coprocessor.svg",
+ "aka": [
+  "Coprocessor"
+ ],
+ "pick": "Pick this when a contract needs history or heavy sums.",
+ "url": "https://github.com/brevis-network/brevis-sdk",
+ "links": [
+  "zkvm",
+  "verifier-contract",
+  "bn254"
+ ],
+ "next": [
+  {
+   "ask": "How to write the logic?",
+   "of": [
+    "zkvm",
+    "gnark"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "aiken-check",
+ "topic": "contract-testing",
+ "name": "Aiken tests",
+ "when": "now",
+ "say": "Test my Cardano contract",
+ "what": "Testing built into Aiken, a language for Cardano contracts: write test blocks and run aiken check. It does random-input tests too, shrinks a failure to a small example and shows what each test costs to run.",
+ "tell": "Write Aiken test blocks for every way a validator should pass and refuse, add property tests for rules about amounts and dates, run aiken check, and watch the memory and CPU units it prints. Then try the whole flow on a Cardano testnet.",
+ "words": "aiken check cardano validator unit property testing execution units shrinking",
+ "image": "pictures/aiken-check.svg",
+ "url": "https://aiken-lang.org/language-tour/tests",
+ "ready": [
+  {
+   "name": "Aiken",
+   "by": "Aiken team",
+   "url": "https://aiken-lang.org/language-tour/tests",
+   "code": "https://github.com/aiken-lang/aiken",
+   "licence": "Apache-2.0",
+   "note": "Cardano. Tests are built in."
+  }
+ ],
+ "links": [
+  "aiken",
+  "cardano",
+  "fuzz-testing-contracts"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "smart-contract-audit",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you ship it?",
+   "of": [
+    "testnet-faucet",
+    "mainnet-launch-checklist"
+   ]
+  }
+ ]
+}

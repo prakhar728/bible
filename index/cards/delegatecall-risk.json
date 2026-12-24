@@ -1,0 +1,35 @@
+{
+ "id": "delegatecall-risk",
+ "topic": "contract-security",
+ "name": "Delegatecall risk",
+ "when": "later",
+ "say": "Borrowed code can rewrite my whole contract",
+ "what": "On Ethereum-style chains, delegatecall runs another contract's code on your own storage and money. It powers upgradeable contracts, but if the wrong code gets chosen it can change the owner or empty everything.",
+ "tell": "Delegatecall only to fixed, reviewed code. Never take the target from a caller, and guard any function that changes it. For upgrades use an established proxy library rather than writing your own.",
+ "words": "delegate call library proxy logic runs in my storage evm low level takeover",
+ "image": "pictures/delegatecall-risk.svg",
+ "url": "https://docs.soliditylang.org/en/latest/introduction-to-smart-contracts.html#delegatecall-and-libraries",
+ "links": [
+  "storage-collision",
+  "uninitialised-proxy",
+  "upgradeable-contract"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "uups-proxy",
+    "transparent-proxy",
+    "openzeppelin-contracts"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "slither",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

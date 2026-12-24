@@ -1,0 +1,34 @@
+{
+ "id": "lightning-network",
+ "topic": "chains",
+ "name": "Lightning Network",
+ "when": "either",
+ "say": "Pay tiny bits of bitcoin instantly",
+ "what": "A network on top of Bitcoin: two people lock money in a shared channel, pay each other many times, and only the opening and closing go on the chain. The catch: you need a route with enough money, and a node or a service to run it.",
+ "tell": "Accept bitcoin over Lightning: show an invoice (QR code) with an amount and expiry, mark the order paid only when the node reports it settled, and decide early whether you run a node or use a custodial service.",
+ "words": "lightning ln instant payments channel sats micropayments",
+ "url": "https://docs.lightning.engineering/the-lightning-network/overview",
+ "pick": "Pick this for small, fast bitcoin payments.",
+ "image": "pictures/lightning-network.svg",
+ "links": [
+  "payment-channel",
+  "lightning-invoice",
+  "bitcoin"
+ ],
+ "try": {
+  "off": "pictures/lightning-network-off.svg",
+  "on": "pictures/lightning-network-on.svg",
+  "see": "Off, every coffee is written on the chain. On, only opening and closing are."
+ },
+ "ready": [
+  {
+   "name": "LND",
+   "by": "Lightning Labs",
+   "url": "https://docs.lightning.engineering/",
+   "code": "https://github.com/lightningnetwork/lnd",
+   "licence": "MIT",
+   "note": "Go node with APIs for apps."
+  }
+ ],
+ "colour": "#a793f5"
+}

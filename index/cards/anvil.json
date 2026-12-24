@@ -1,0 +1,38 @@
+{
+ "id": "anvil",
+ "topic": "contract-testing",
+ "name": "Anvil",
+ "when": "now",
+ "say": "A pretend Ethereum on my own computer",
+ "what": "A local test chain for Solidity or Vyper contracts (any EVM code), part of Foundry: funded test accounts, instant blocks, and it can copy a live chain. It lives in memory, so stopping it wipes everything unless you save the state.",
+ "tell": "Run anvil for local development and point the app and scripts at its RPC address. Use its printed test keys only locally, never with real money. Add --fork-url to start from a live chain.",
+ "words": "local node devnet localchain ganache sandbox testing rpc",
+ "image": "pictures/anvil.svg",
+ "url": "https://www.getfoundry.sh/anvil",
+ "ready": [
+  {
+   "name": "Anvil",
+   "by": "Foundry team",
+   "url": "https://www.getfoundry.sh/anvil",
+   "code": "https://github.com/foundry-rs/foundry",
+   "licence": "Apache-2.0",
+   "note": "EVM chains. Ships inside Foundry."
+  }
+ ],
+ "links": [
+  "foundry",
+  "fork-testing",
+  "testnet"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What next?",
+   "of": [
+    "fork-testing",
+    "deploy-script",
+    "testnet-faucet"
+   ]
+  }
+ ]
+}

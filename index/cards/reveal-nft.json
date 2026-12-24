@@ -1,0 +1,23 @@
+{
+ "id": "reveal-nft",
+ "topic": "tokens-dao",
+ "name": "NFT reveal",
+ "when": "either",
+ "say": "Keep the art hidden until everyone buys",
+ "what": "Every token first shows the same placeholder, then the real art and traits are switched in. Done badly, the team or a bot can know or steer who gets the rare ones.",
+ "tell": "Point all tokens at one placeholder first. Before minting, publish a hash of the final list so it can't be changed, then assign the order with verifiable randomness and update the links. Tell marketplaces to refresh (ERC-4906 events on Ethereum).",
+ "words": "hidden mystery box blind mint unrevealed placeholder rare traits surprise",
+ "image": "pictures/reveal-nft.svg",
+ "try": {
+  "off": "pictures/reveal-nft-off.svg",
+  "on": "pictures/reveal-nft-on.svg",
+  "see": "Three boxes just bought. Off, the art shows at once. On, covered, then all lift."
+ },
+ "url": "https://www.metaplex.com/docs/smart-contracts/candy-machine/settings",
+ "links": [
+  "nft-mint",
+  "nft-metadata",
+  "weak-randomness"
+ ],
+ "colour": "#ee8db6"
+}

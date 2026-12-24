@@ -1,0 +1,46 @@
+{
+ "id": "cairo",
+ "topic": "chain-languages",
+ "name": "Cairo",
+ "when": "either",
+ "say": "The language for Starknet",
+ "what": "Starknet's Rust-like language. Its programs can be proved: a short maths proof shows they ran correctly, so the chain below need not redo the work. It is not Solidity, so Ethereum code and habits don't carry straight over.",
+ "tell": "Write Starknet contracts in Cairo, create the project with Scarb and test with Starknet Foundry. Reuse OpenZeppelin Contracts for Cairo for accounts, tokens and upgrades, and check how felt and integer types behave before doing any maths.",
+ "words": "starknet provable zk rollup stark contract rust like proof l2",
+ "image": "pictures/cairo.svg",
+ "url": "https://www.starknet.io/cairo-book/",
+ "links": [
+  "openzeppelin-contracts",
+  "scarb",
+  "stark"
+ ],
+ "pick": "The language for Starknet.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "starknet-foundry",
+    "fuzz-testing-contracts",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

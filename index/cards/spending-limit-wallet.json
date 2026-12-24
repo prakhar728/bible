@@ -1,0 +1,24 @@
+{
+ "id": "spending-limit-wallet",
+ "topic": "crypto-wallets",
+ "name": "Spending limit",
+ "when": "later",
+ "say": "Let it spend up to 50 a day and no more",
+ "what": "A rule that lets one key or person pay out up to a cap, with no other signatures, often resetting each period. It caps the damage, not where the money goes unless you also restrict that.",
+ "tell": "Enforce the cap in the account or the wallet provider's policy engine, not only in your app. Set it per token and period, restrict recipients too where possible, and alert on each use. Safe: the allowance module, which caps amounts but not recipients.",
+ "words": "allowance daily limit cap budget agent bot spending policy",
+ "image": "pictures/spending-limit-wallet.svg",
+ "try": {
+  "off": "pictures/spending-limit-wallet-off.svg",
+  "on": "pictures/spending-limit-wallet-on.svg",
+  "see": "A stolen key keeps paying out. On, it stops at the cap."
+ },
+ "url": "https://help.safe.global/articles/3961440620-set-up-and-use-spending-limits",
+ "links": [
+  "session-key",
+  "multisig",
+  "server-wallet"
+ ],
+ "pick": "Pick this if a bot or teammate spends without co-signers.",
+ "colour": "#f5a25d"
+}

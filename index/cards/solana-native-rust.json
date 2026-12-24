@@ -1,0 +1,59 @@
+{
+ "id": "solana-native-rust",
+ "topic": "chain-languages",
+ "name": "Native Rust program",
+ "when": "later",
+ "say": "Write a Solana program in plain Rust",
+ "what": "Writing a Solana program with Solana's own Rust crates and no framework. You see exactly what happens, but you must unpack the input and check every account yourself, and one missed check can be drained.",
+ "tell": "Write the Solana program in Rust with the official Solana crates. For every account passed in, check the owner, whether it must have signed, and that it is the address you expect, before reading or writing it. Test those rejections, not only the happy path.",
+ "words": "solana rust program no framework raw sbf bpf from scratch",
+ "image": "pictures/solana-native-rust.svg",
+ "url": "https://docs.rs/solana-program/latest/solana_program/",
+ "links": [
+  "account-model",
+  "anchor",
+  "pinocchio"
+ ],
+ "pick": "Pick this to learn how Solana works underneath.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "litesvm",
+    "mollusk",
+    "solana-test-validator",
+    "surfpool",
+    "crucible",
+    "trident"
+   ]
+  },
+  {
+   "ask": "Which ready-made building blocks?",
+   "of": [
+    "spl-token",
+    "token-2022",
+    "solana-pda",
+    "cross-program-invocation"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "missing-signer-check",
+    "account-substitution",
+    "integer-overflow-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

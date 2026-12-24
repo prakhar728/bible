@@ -1,0 +1,32 @@
+{
+ "id": "verifier-contract",
+ "topic": "zero-knowledge",
+ "name": "On-chain verifier",
+ "when": "later",
+ "say": "Let a smart contract check the proof",
+ "what": "A contract that accepts or rejects a proof, then acts on it. Tools can generate it from your circuit. It only checks the maths: your own code must check the public inputs, and replaying a proof must fail.",
+ "tell": "Generate the verifier from the exact proving key you ship, on BLS12-381 (snarkjs and gnark can; Ethereum checks it with EIP-2537), not BN254, now treated as insecure. Check every public input, block reuse, and plan how to pause or swap an old verifier.",
+ "words": "solidity verifier verify proof on chain verifyproof",
+ "image": "pictures/verifier-contract.svg",
+ "aka": [
+  "Verifier contract"
+ ],
+ "url": "https://github.com/iden3/snarkjs#guide",
+ "links": [
+  "public-inputs",
+  "proof-replay",
+  "bn254"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "proof-replay",
+    "under-constrained-circuit",
+    "bn254"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

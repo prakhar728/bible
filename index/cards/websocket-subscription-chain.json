@@ -1,0 +1,23 @@
+{
+ "id": "websocket-subscription-chain",
+ "topic": "crypto-apps",
+ "name": "Chain event subscription",
+ "when": "either",
+ "say": "Tell my app the moment it happens",
+ "what": "Keep a connection open and the node pushes new blocks, contract events or account changes to you. Connections drop, and anything that happened while you were away is missed unless you fetch it again.",
+ "tell": "Subscribe over WebSocket (viem: watchContractEvent; Solana Kit: rpcSubscriptions). Remember the last block or slot handled, backfill from it after every reconnect, ignore duplicates, and handle removed logs after a reorg. Unsubscribe when the view closes.",
+ "words": "live updates listen watch events push realtime notify new blocks logs",
+ "image": "pictures/websocket-subscription-chain.svg",
+ "try": {
+  "off": "pictures/websocket-subscription-chain-off.svg",
+  "on": "pictures/websocket-subscription-chain-on.svg",
+  "see": "Off, it keeps asking and hears “no”. On, the answer arrives by itself."
+ },
+ "url": "https://www.solanakit.com/docs/guides/rpc-subscriptions",
+ "links": [
+  "ws",
+  "events-logs",
+  "chain-reorg"
+ ],
+ "colour": "#74a9f7"
+}

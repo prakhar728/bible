@@ -1,0 +1,49 @@
+{
+ "id": "wagmi",
+ "topic": "crypto-apps",
+ "name": "wagmi",
+ "when": "either",
+ "say": "Wallet and contract hooks for my React app",
+ "what": "Ready-made hooks for React and Vue apps on Ethereum-style chains: connect a wallet, read, write and wait, with caching. It sits on top of viem and doesn't draw the wallet picker for you.",
+ "tell": "Set up a config with chains, transports and connectors, wrap the app in WagmiProvider and a TanStack Query provider, then use hooks such as useConnection (useAccount before version 3), useReadContract and useWriteContract. Check that any wallet-button kit supports your wagmi version.",
+ "words": "hooks dapp connect wallet evm frontend web3 provider",
+ "image": "pictures/wagmi.svg",
+ "url": "https://wagmi.sh/react/getting-started",
+ "links": [
+  "viem",
+  "wallet-connection"
+ ],
+ "pick": "Pick this for a React or Vue front end on EVM.",
+ "ready": [
+  {
+   "name": "wagmi",
+   "by": "wevm",
+   "url": "https://wagmi.sh",
+   "code": "https://github.com/wevm/wagmi",
+   "licence": "MIT",
+   "note": "React and Vue hooks over viem."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will people connect a wallet?",
+   "of": [
+    "eip-6963",
+    "walletconnect",
+    "embedded-wallet",
+    "browser-extension-wallet"
+   ]
+  },
+  {
+   "ask": "How will you read past data?",
+   "of": [
+    "ponder",
+    "the-graph",
+    "envio",
+    "subsquid",
+    "chain-data-warehouse"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "nft-metadata",
+ "topic": "tokens-dao",
+ "name": "NFT metadata",
+ "when": "either",
+ "say": "Where the NFT's name and picture come from",
+ "what": "A small file, usually JSON, with a token's name, image link and traits. The token often stores only its address, so if that server goes away the NFT can show nothing.",
+ "tell": "Give each token a tokenURI pointing to JSON with name, description and image. Store both on content-addressed or permanent storage (IPFS with pinning, or Arweave), or on-chain, and say who can change them. Check how it looks in a wallet on a testnet.",
+ "words": "tokenuri traits attributes image link broken picture missing off chain data",
+ "image": "pictures/nft-metadata.svg",
+ "try": {
+  "off": "pictures/nft-metadata-off.svg",
+  "on": "pictures/nft-metadata-on.svg",
+  "see": "The server is switched off. Off, the picture is lost. On, a pinned copy still shows."
+ },
+ "url": "https://eips.ethereum.org/EIPS/eip-721",
+ "links": [
+  "ipfs",
+  "nft",
+  "nft-mint"
+ ],
+ "next": [
+  {
+   "ask": "Where do the files live?",
+   "of": [
+    "ipfs",
+    "arweave"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "events-logs",
+ "topic": "chain-languages",
+ "name": "Event",
+ "when": "now",
+ "say": "Tell my app when something happens on chain",
+ "what": "A note a contract writes into the transaction's log, such as “paid”, that apps and indexers outside can search and follow. Contracts can't read logs back, so never keep anything there that the contract needs.",
+ "tell": "Emit an event for every change a person or app must see, with up to three indexed fields to search by (Solidity). Have the app listen, fill gaps after it reconnects, and wait for enough confirmations because a reorg can remove an event.",
+ "words": "logs emit indexer listen notify subscribe history topics",
+ "image": "pictures/events-logs.svg",
+ "try": {
+  "off": "pictures/events-logs-off.svg",
+  "on": "pictures/events-logs-on.svg",
+  "see": "A payment lands. Only with an event does the app hear about it."
+ },
+ "url": "https://docs.soliditylang.org/en/latest/contracts.html#events",
+ "links": [
+  "chain-reorg",
+  "webhook",
+  "contract-storage"
+ ],
+ "colour": "#74a9f7"
+}

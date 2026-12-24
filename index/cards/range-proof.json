@@ -1,0 +1,35 @@
+{
+ "id": "range-proof",
+ "topic": "zero-knowledge",
+ "name": "Range proof",
+ "when": "either",
+ "say": "Prove it’s enough without saying how much",
+ "what": "Proves a hidden number lies in a range, such as “at least 18” or “not negative”. Numbers in circuits wrap around, so without this check someone can sneak in a huge value that acts like a negative one.",
+ "tell": "Constrain the number's bit length before comparing, for every amount you add or subtract, and bind the number to a signed or committed source. Check your tool's curve isn't BN254. Bulletproofs are a setup-free option for committed amounts.",
+ "words": "age over 18 balance enough confidential amount bulletproofs between",
+ "image": "pictures/range-proof.svg",
+ "pick": "Pick this to hide a number but prove a limit.",
+ "try": {
+  "off": "pictures/range-proof-off.svg",
+  "on": "pictures/range-proof-on.svg",
+  "see": "Off, the salary is shown. On, only that it clears the line."
+ },
+ "url": "https://eprint.iacr.org/2017/1066",
+ "links": [
+  "commitment-scheme",
+  "zk-identity",
+  "bn254"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "gnark",
+    "o1js",
+    "circom",
+    "noir"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "trident",
+ "topic": "contract-testing",
+ "name": "Trident",
+ "when": "either",
+ "say": "Throw random calls at my Solana program",
+ "what": "A fuzzer for Solana programs in Rust, Anchor style: you describe flows, it runs thousands of random transaction sequences and checks your rules. No full release since November 2025, and Anchor’s docs now point to Crucible.",
+ "tell": "For a new Solana project look at Crucible (anchor fuzz) first. If you use Trident (cargo install trident-cli), check it builds with your Anchor and Solana versions, write flows with random inputs and assert rules such as “vault balance equals recorded deposits”.",
+ "words": "solana fuzzer anchor fuzzing random transactions ackee property testing",
+ "image": "pictures/trident.svg",
+ "url": "https://github.com/Ackee-Blockchain/trident",
+ "ready": [
+  {
+   "name": "Trident",
+   "by": "Ackee Blockchain",
+   "url": "https://github.com/Ackee-Blockchain/trident",
+   "code": "https://github.com/Ackee-Blockchain/trident",
+   "licence": "MIT",
+   "note": "Solana, Rust tests. Quiet since late 2025."
+  }
+ ],
+ "links": [
+  "crucible",
+  "fuzz-testing-contracts",
+  "anchor"
+ ],
+ "colour": "#78cc8f",
+ "pick": "Older choice. Quiet since November 2025.",
+ "next": [
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "missing-signer-check",
+    "account-substitution",
+    "smart-contract-audit",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ]
+}

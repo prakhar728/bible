@@ -1,0 +1,36 @@
+{
+ "id": "bundler",
+ "topic": "crypto-wallets",
+ "name": "Bundler",
+ "when": "later",
+ "say": "Who actually sends the smart wallet request?",
+ "what": "A server that collects user operations, simulates them, and submits them to the chain in one transaction, paying the gas and getting it back. If it is down or refuses, nothing is sent.",
+ "tell": "Start with a hosted bundler or run an open one, and keep a second one configured as a fallback. Check it supports your EntryPoint version and chain. Watch for rejected operations and report the reason to the user in plain words.",
+ "words": "userop relayer erc4337 send user operation alto rundler skandha infrastructure",
+ "image": "pictures/bundler.svg",
+ "url": "https://docs.erc4337.io/bundlers/index.html",
+ "links": [
+  "erc-4337",
+  "paymaster",
+  "mempool"
+ ],
+ "ready": [
+  {
+   "name": "Rundler",
+   "by": "Alchemy",
+   "url": "https://github.com/alchemyplatform/rundler",
+   "code": "https://github.com/alchemyplatform/rundler",
+   "licence": "LGPL-3.0",
+   "note": "Rust. Library is LGPL, the program GPL."
+  },
+  {
+   "name": "Skandha",
+   "by": "Etherspot",
+   "url": "https://github.com/etherspot/skandha",
+   "code": "https://github.com/etherspot/skandha",
+   "licence": "MIT",
+   "note": "TypeScript. EntryPoint up to v0.8."
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "crucible",
+ "topic": "contract-testing",
+ "name": "Crucible",
+ "when": "either",
+ "say": "Fuzz my Solana program",
+ "what": "For Solana programs: you list actions and rules in Rust, and it tries long random sequences, learning which reach new code. Built into Anchor as anchor fuzz. It is young (2026), so expect changes.",
+ "tell": "Fuzz Solana programs with Crucible (Anchor: anchor fuzz init, then anchor fuzz run with --release). Write an action for each instruction and invariants for the money, such as balances matching deposits. Keep each crash as a normal test.",
+ "words": "solana fuzzer anchor fuzz invariant coverage guided asymmetric research",
+ "image": "pictures/crucible.svg",
+ "links": [
+  "trident",
+  "litesvm",
+  "invariant-testing"
+ ],
+ "url": "https://www.anchor-lang.com/docs/testing/fuzzing",
+ "pick": "Start here for Solana fuzzing: Anchor’s docs use it.",
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "missing-signer-check",
+    "account-substitution",
+    "smart-contract-audit",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "ethereum",
+ "topic": "chains",
+ "name": "Ethereum",
+ "when": "either",
+ "say": "The main chain for smart contracts",
+ "what": "A public chain that runs programs, secured by people who lock up its coin, ETH. It has the biggest set of tools and audited code. The catch: fees on the main chain can be high, so many apps run on layer 2 chains built on it.",
+ "tell": "Build on Ethereum: write contracts in Solidity and test on a public testnet (Sepolia) first. Fees are paid in ETH. For cheap everyday actions, consider deploying to a layer 2 instead of the main chain.",
+ "words": "eth mainnet layer 1 platform ether dapp",
+ "url": "https://ethereum.org/developers/docs/intro-to-ethereum/",
+ "pick": "Pick this for high-value contracts where trust matters most.",
+ "image": "pictures/ethereum.svg",
+ "links": [
+  "evm",
+  "optimistic-rollup",
+  "gas-estimation"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper",
+    "yul"
+   ]
+  },
+  {
+   "ask": "How will you connect to it?",
+   "of": [
+    "viem",
+    "ethers",
+    "wagmi",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "Which token type?",
+   "of": [
+    "erc-20",
+    "erc-721",
+    "erc-1155"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "governance-attack",
+ "topic": "contract-security",
+ "name": "Governance attack",
+ "when": "later",
+ "say": "Someone bought the vote and emptied it",
+ "what": "In token voting, whoever holds enough tokens, even briefly or by borrowing them, can pass a proposal that hands them the treasury or the code. Low turnout makes it cheaper.",
+ "tell": "Count voting power from a past snapshot, not the current balance, add a voting delay and a timelock before anything runs, and require a meaningful quorum. Consider a trusted role that can only cancel.",
+ "words": "takeover vote buying borrowed tokens malicious proposal treasury drain",
+ "image": "pictures/governance-attack.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/governance",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. Reusable, reviewed guards."
+  }
+ ],
+ "links": [
+  "dao",
+  "flash-loan-attack",
+  "timelock"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "timelock",
+    "openzeppelin-contracts",
+    "multisig"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "fork-testing",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

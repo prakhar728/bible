@@ -1,0 +1,43 @@
+{
+ "id": "weird-erc20",
+ "topic": "contract-security",
+ "name": "Weird ERC-20 tokens",
+ "when": "later",
+ "say": "Some coins don’t behave like coins should",
+ "what": "Real tokens break expectations: some take a fee on transfer, change balances by themselves, return nothing, or can block an address. A contract that assumes the simple case loses track of money.",
+ "tell": "Decide which tokens you accept and list them. For the rest, measure your balance before and after a transfer instead of trusting the amount, use SafeERC20, and test with fee-taking, rebasing, odd-decimals and no-return mock tokens.",
+ "words": "fee on transfer rebasing missing return value usdt blacklist decimals non standard token",
+ "image": "pictures/weird-erc20.svg",
+ "url": "https://github.com/d-xo/weird-erc20",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. Reusable, reviewed guards."
+  }
+ ],
+ "links": [
+  "erc-20",
+  "unchecked-call"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "openzeppelin-contracts"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "fork-testing",
+    "fuzz-testing-contracts",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

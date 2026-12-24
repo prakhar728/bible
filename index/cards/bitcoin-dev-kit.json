@@ -1,0 +1,39 @@
+{
+ "id": "bitcoin-dev-kit",
+ "topic": "crypto-apps",
+ "name": "Bitcoin Dev Kit",
+ "when": "either",
+ "say": "Put a Bitcoin wallet inside my app",
+ "what": "Rust libraries, with bindings for other languages, that do the wallet work: addresses, syncing, picking coins, fees and signing. A library is not a finished wallet: backups and key storage are still yours to design.",
+ "tell": "Use bdk_wallet with output descriptors, sync through Esplora, Electrum or your own Bitcoin Core, persist wallet state, and back up the descriptors as well as the keys. Develop on regtest or signet.",
+ "words": "bdk rust bitcoin wallet library descriptors sync utxo mobile btc",
+ "image": "pictures/bitcoin-dev-kit.svg",
+ "url": "https://bitcoindevkit.org/",
+ "links": [
+  "utxo",
+  "miniscript",
+  "bitcoin-regtest"
+ ],
+ "pick": "Pick this when you are building a whole wallet.",
+ "ready": [
+  {
+   "name": "BDK",
+   "by": "Bitcoin Dev Kit",
+   "url": "https://bitcoindevkit.org",
+   "code": "https://github.com/bitcoindevkit/bdk",
+   "licence": "MIT",
+   "note": "Rust. Also under Apache-2.0."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where do the keys live?",
+   "of": [
+    "hardware-wallet",
+    "air-gapped-signing",
+    "watch-only-wallet"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

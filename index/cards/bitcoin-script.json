@@ -1,0 +1,28 @@
+{
+ "id": "bitcoin-script",
+ "topic": "chain-languages",
+ "name": "Bitcoin Script",
+ "when": "later",
+ "say": "Set rules for who can spend my bitcoin",
+ "what": "Bitcoin's small built-in language of spending conditions: signatures, secrets and time locks. It runs step by step on a stack and has no loops, so it locks coins rather than running apps. A mistake can lock money forever.",
+ "tell": "Prefer standard wallet script types and generate custom conditions from Miniscript rather than writing opcodes by hand. Try every spending path, including the recovery one, on regtest before any real coins go in. Have an expert review it.",
+ "words": "bitcoin opcodes locking script timelock taproot tapscript spend conditions",
+ "image": "pictures/bitcoin-script.svg",
+ "url": "https://en.bitcoin.it/wiki/Script",
+ "links": [
+  "miniscript",
+  "utxo",
+  "multisig"
+ ],
+ "pick": "Only for spending rules on Bitcoin itself, not apps.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "bitcoin-regtest",
+    "testnet-faucet"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

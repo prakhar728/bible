@@ -1,0 +1,32 @@
+{
+ "id": "stellar",
+ "topic": "chains",
+ "name": "Stellar",
+ "when": "either",
+ "say": "Send real money across borders",
+ "what": "A chain made for payments and issued assets such as currencies, with fees in XLM. Nodes choose whom to trust to reach agreement. The catch: an account must first add a trustline before it can receive an issued asset.",
+ "tell": "Build on Stellar: issue money as a Stellar asset, make receivers add a trustline first, keep a little XLM in each account, and use Soroban (Rust) only when you need custom logic.",
+ "words": "xlm lumens soroban anchors remittance payments assets",
+ "url": "https://developers.stellar.org/docs/tokens/anatomy-of-an-asset",
+ "pick": "Pick this for remittances and issued currencies.",
+ "image": "pictures/stellar.svg",
+ "links": [
+  "remittance",
+  "stellar-cli",
+  "trustline-asset"
+ ],
+ "try": {
+  "off": "pictures/stellar-off.svg",
+  "on": "pictures/stellar-on.svg",
+  "see": "Off, the new money bounces. On, a trustline is added first and it lands."
+ },
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "soroban-sdk"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

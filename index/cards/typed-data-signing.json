@@ -1,0 +1,26 @@
+{
+ "id": "typed-data-signing",
+ "topic": "crypto-apps",
+ "name": "Typed data signing",
+ "when": "now",
+ "say": "Sign a message people can actually read",
+ "what": "A way to sign structured data, so the wallet can show named fields instead of a string of code. A signature can authorise spending without any transaction, so people still need to read it.",
+ "tell": "Use EIP-712 (viem: signTypedData). Include name, version, chainId and verifyingContract in the domain, and add a nonce and deadline yourself: the standard gives no replay protection. Verify on the server or contract.",
+ "words": "eip-712 eth_signtypeddata structured message offchain permit order signature domain",
+ "image": "pictures/typed-data-signing.svg",
+ "aka": [
+  "EIP-712"
+ ],
+ "try": {
+  "off": "pictures/typed-data-signing-off.svg",
+  "on": "pictures/typed-data-signing-on.svg",
+  "see": "Off, a wall of code to approve. On, who, how much and until when."
+ },
+ "url": "https://eips.ethereum.org/EIPS/eip-712",
+ "links": [
+  "clear-signing",
+  "signature-replay",
+  "erc-2612"
+ ],
+ "colour": "#74a9f7"
+}

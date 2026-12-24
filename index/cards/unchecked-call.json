@@ -1,0 +1,45 @@
+{
+ "id": "unchecked-call",
+ "topic": "contract-security",
+ "name": "Unchecked call",
+ "when": "now",
+ "say": "It failed but my contract carried on",
+ "what": "On Ethereum-style chains, some calls don't stop your code when they fail: they just answer false. If nobody reads the answer, the books say money was sent when it wasn't. Some tokens also answer in unusual ways.",
+ "tell": "Check the result of every low-level call and token transfer, and revert or record the failure. Solidity: require the success flag, use SafeERC20 for tokens, and remember a low-level call to an address with no code still reports success.",
+ "words": "return value ignored send failed silent failure low level call success flag safeerc20",
+ "image": "pictures/unchecked-call.svg",
+ "url": "https://docs.soliditylang.org/en/latest/control-structures.html",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. Reusable, reviewed guards."
+  }
+ ],
+ "links": [
+  "weird-erc20",
+  "arbitrary-external-call"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "openzeppelin-contracts",
+    "solady"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "slither",
+    "semgrep-contracts",
+    "mythril",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

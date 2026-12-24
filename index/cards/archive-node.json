@@ -1,0 +1,19 @@
+{
+ "id": "archive-node",
+ "topic": "chain-basics",
+ "name": "Archive node",
+ "when": "later",
+ "say": "What was this balance two years ago?",
+ "what": "A full node that also keeps every past state, so old balances and contract values can be read at once. It is for explorers and analytics. Ethereum ones need terabytes of disk, and syncing can take weeks.",
+ "tell": "Only run one if you query past state often; an indexer or a hosted archive endpoint is usually cheaper. Ethereum: plan about 2 to 3 TB with Erigon, Reth or path-based Geth and 12 TB or more with others, and check the current figures first.",
+ "words": "historical state old balance history terabytes explorer analytics past data",
+ "image": "pictures/archive-node.svg",
+ "url": "https://ethereum.org/developers/docs/nodes-and-clients/archive-nodes/",
+ "links": [
+  "full-node",
+  "indexer",
+  "chain-data-warehouse"
+ ],
+ "pick": "Pick this only if you must read old state often.",
+ "colour": "#74a9f7"
+}

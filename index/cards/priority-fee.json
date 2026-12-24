@@ -1,0 +1,26 @@
+{
+ "id": "priority-fee",
+ "topic": "chain-basics",
+ "name": "Priority fee",
+ "aka": [
+  "Tip"
+ ],
+ "when": "now",
+ "say": "Pay a tip to get in sooner",
+ "what": "An extra amount on top of the basic fee that goes to whoever makes the block, so they pick yours first. It matters when the chain is busy. A tip does not guarantee a place.",
+ "tell": "Fill the tip from recent blocks, not a fixed number, let the user choose slower or faster, and cap the total. Solana: in legacy and v0 transactions you pay a price times the compute limit you ask for, so keep that limit tight; v1 takes a total amount.",
+ "words": "tip miner tip speed up faster inclusion gas price bid jito congestion",
+ "image": "pictures/priority-fee.svg",
+ "try": {
+  "off": "pictures/priority-fee-off.svg",
+  "on": "pictures/priority-fee-on.svg",
+  "see": "Off, you wait behind everyone. On, a tip moves you to the next block."
+ },
+ "url": "https://ethereum.org/developers/docs/gas/",
+ "links": [
+  "base-fee",
+  "compute-units",
+  "stuck-transaction"
+ ],
+ "colour": "#74a9f7"
+}

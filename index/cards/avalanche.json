@@ -1,0 +1,46 @@
+{
+ "id": "avalanche",
+ "topic": "chains",
+ "name": "Avalanche",
+ "when": "either",
+ "say": "Run my own chain inside a bigger network",
+ "what": "A network of chains. Validators agree by repeatedly asking small random groups what they prefer. Its C-Chain runs Ethereum contracts, paid in AVAX, and you can launch your own chain. The catch: each new chain needs its own validators.",
+ "tell": "Start on the Avalanche C-Chain: Solidity and Ethereum tools work, fees are in AVAX, test on Fuji. Launch a separate Avalanche L1 only when you need your own rules, fees or validators.",
+ "words": "avax c-chain fuji subnet l1 custom chain snowman",
+ "url": "https://build.avax.network/docs/primary-network",
+ "pick": "Pick this if you may later want your own chain.",
+ "image": "pictures/avalanche.svg",
+ "links": [
+  "app-chain",
+  "consensus-chain",
+  "finality"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you connect to it?",
+   "of": [
+    "viem",
+    "ethers",
+    "wagmi",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "Which token type?",
+   "of": [
+    "erc-20",
+    "erc-721",
+    "erc-1155"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

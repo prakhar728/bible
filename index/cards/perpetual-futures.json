@@ -1,0 +1,41 @@
+{
+ "id": "perpetual-futures",
+ "topic": "defi",
+ "name": "Perpetual future",
+ "aka": [
+  "Perpetual swap",
+  "Perps"
+ ],
+ "when": "later",
+ "say": "Bet on a price with no end date",
+ "what": "A contract that follows a price, up or down, with no expiry. Traders put down a small deposit and use borrowed size. A small move against you can wipe out the whole deposit, fast.",
+ "tell": "Show the liquidation price, leverage, fees and funding before an order. Keep leverage limits low, use a robust price feed and say who takes the other side: an order book or a pool. Many places restrict these; the UK bans selling crypto ones to the public.",
+ "words": "perps perpetual swap leverage trading long short futures no expiry",
+ "image": "pictures/perpetual-futures.svg",
+ "url": "https://en.wikipedia.org/wiki/Perpetual_futures",
+ "links": [
+  "funding-rate",
+  "on-chain-order-book",
+  "liquidity-pool"
+ ],
+ "pick": "To go long or short with borrowed size. Very risky.",
+ "next": [
+  {
+   "ask": "Where do prices come from?",
+   "of": [
+    "price-feed",
+    "twap-oracle"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "liquidation",
+    "oracle-manipulation",
+    "bad-debt"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

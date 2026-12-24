@@ -1,0 +1,35 @@
+{
+ "id": "sui-ts-sdk",
+ "topic": "crypto-apps",
+ "name": "Sui TypeScript SDK",
+ "when": "either",
+ "say": "Talk to Sui from my web app",
+ "what": "Sui's official TypeScript library, published as @mysten/sui: build transactions, sign, and read objects. Sui has retired its old JSON-RPC, so much older code and many tutorials no longer work.",
+ "tell": "Use @mysten/sui with SuiGrpcClient (or SuiGraphQLClient for GraphQL queries); the JSON-RPC client was removed in version 3.0. Compose calls with Transaction, and check your RPC provider offers gRPC or GraphQL.",
+ "words": "sui mysten move objects block",
+ "image": "pictures/sui-ts-sdk.svg",
+ "url": "https://sdk.mystenlabs.com/sui",
+ "links": [
+  "sui-move",
+  "object-model"
+ ],
+ "pick": "The pick for Sui in TypeScript.",
+ "next": [
+  {
+   "ask": "How will people connect a wallet?",
+   "of": [
+    "browser-extension-wallet",
+    "passkey-wallet",
+    "embedded-wallet"
+   ]
+  },
+  {
+   "ask": "How will you read past data?",
+   "of": [
+    "indexer",
+    "chain-data-warehouse"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

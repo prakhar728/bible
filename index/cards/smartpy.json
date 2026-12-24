@@ -1,0 +1,44 @@
+{
+ "id": "smartpy",
+ "topic": "chain-languages",
+ "name": "SmartPy",
+ "when": "either",
+ "say": "Write a Tezos contract in Python",
+ "what": "A Python-syntax way to write Tezos contracts. You can play through test scenarios with several contracts before anything goes on chain. It compiles to Michelson, the chain's low-level language.",
+ "tell": "Write the Tezos contract in SmartPy and write test scenarios for each entrypoint, including calls that must be refused. Check the sender on privileged entrypoints, compile to Michelson and try it on a test network before mainnet.",
+ "words": "tezos python contract michelson scenario simulation",
+ "image": "pictures/smartpy.svg",
+ "url": "https://smartpy.tezos.com/manual/introduction/overview.html",
+ "links": [
+  "ligo",
+  "bytecode"
+ ],
+ "pick": "Pick this on Tezos if you know Python.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "smartpy-test",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

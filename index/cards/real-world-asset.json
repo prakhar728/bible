@@ -1,0 +1,48 @@
+{
+ "id": "real-world-asset",
+ "topic": "contract-types",
+ "name": "Tokenised asset",
+ "when": "later",
+ "say": "Put gold or a building on-chain",
+ "what": "A token that stands for something outside the chain, such as a bond or a bar of gold. The code only tracks who holds the token: your claim on the real thing depends on a company, a custodian and the law.",
+ "tell": "Start with the legal structure: who holds the asset, what the token holder may claim, and who checks reserves. Then add allowlists, freeze and recovery as the law requires. These rules differ sharply by country and need a lawyer.",
+ "words": "rwa tokenisation treasury bonds real estate gold backed security custodian",
+ "image": "pictures/real-world-asset.svg",
+ "url": "https://ethereum.org/real-world-assets/",
+ "aka": [
+  "RWA",
+  "Real-world asset"
+ ],
+ "links": [
+  "proof-of-reserves",
+  "security-token"
+ ],
+ "next": [
+  {
+   "ask": "Which token standard?",
+   "of": [
+    "erc-20",
+    "erc-721",
+    "token-2022",
+    "trustline-asset"
+   ]
+  },
+  {
+   "ask": "Which controls?",
+   "of": [
+    "access-control-contract",
+    "pausable"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "key-compromise",
+    "oracle-manipulation",
+    "access-control-bug"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

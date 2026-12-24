@@ -1,0 +1,33 @@
+{
+ "id": "honeypot-contract",
+ "topic": "contract-security",
+ "name": "Honeypot token",
+ "when": "later",
+ "say": "I bought a coin I can’t sell",
+ "what": "A scam token whose code lets you buy but blocks or taxes away selling, through hidden lists, limits or switches. A rising chart means nothing if nobody can get out.",
+ "tell": "If your app lists or trades unknown tokens, simulate a buy and then a sell before showing them, read the owner's powers (blacklist, fee change, mint, pause) and warn clearly. A passing simulation is not proof: the owner may change it later.",
+ "words": "cannot sell scam coin trap token blacklist sell tax fake memecoin buy only",
+ "image": "pictures/honeypot-contract.svg",
+ "url": "https://arxiv.org/abs/2309.13501",
+ "links": [
+  "rug-pull",
+  "weird-erc20"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "simulation-transaction",
+    "burner-wallet"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "simulation-transaction",
+    "fork-testing"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,65 @@
+{
+ "id": "anchor",
+ "topic": "chain-languages",
+ "name": "Anchor",
+ "when": "either",
+ "say": "The easy way to write a Solana program",
+ "what": "The most popular framework for Solana programs, in Rust. You declare which accounts an instruction needs and it writes many of the checks and a client description. It only checks what you declare.",
+ "tell": "Build the Solana program with Anchor. Give every account the strictest type and constraint that fits (Signer, Account<T>, has_one, seeds) and justify any unchecked account in a comment. Test that wrong accounts and wrong signers are refused.",
+ "words": "solana framework rust program account checks constraints",
+ "image": "pictures/anchor.svg",
+ "try": {
+  "off": "pictures/anchor-off.svg",
+  "on": "pictures/anchor-on.svg",
+  "see": "A stranger tries to take money. With declared checks, they are turned away."
+ },
+ "url": "https://www.anchor-lang.com/docs",
+ "links": [
+  "idl",
+  "account-model",
+  "solana-native-rust"
+ ],
+ "pick": "The usual choice for a first Solana program.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "litesvm",
+    "mollusk",
+    "surfpool",
+    "solana-test-validator",
+    "crucible",
+    "trident"
+   ]
+  },
+  {
+   "ask": "Which ready-made building blocks?",
+   "of": [
+    "spl-token",
+    "token-2022",
+    "solana-pda",
+    "cross-program-invocation",
+    "metaplex-core"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "missing-signer-check",
+    "account-substitution",
+    "integer-overflow-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

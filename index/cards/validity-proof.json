@@ -1,0 +1,23 @@
+{
+ "id": "validity-proof",
+ "topic": "chain-scaling",
+ "name": "Validity proof",
+ "when": "either",
+ "say": "Make it prove the maths before we accept it",
+ "what": "A short cryptographic proof that a batch of transactions was run correctly. The main chain checks the proof instead of redoing the work. It proves the steps followed the rules, not that the rules or the code are free of bugs.",
+ "tell": "Accept a new state only with a validity proof that the on-chain verifier has checked. Don't build on the BN254 curve, now to be treated as insecure: pick another curve or proof system. Audit the circuit and verifier, and protect the key that can swap the verifier.",
+ "words": "zk proof snark stark check once verify batch correct maths",
+ "image": "pictures/validity-proof.svg",
+ "url": "https://ethereum.org/developers/docs/scaling/zk-rollups/",
+ "links": [
+  "zk-rollup",
+  "fraud-proof",
+  "bn254"
+ ],
+ "try": {
+  "off": "pictures/validity-proof-off.svg",
+  "on": "pictures/validity-proof-on.svg",
+  "see": "Watch the odd parcel. Off, the gate lets anything in. On, no proof, no entry."
+ },
+ "colour": "#78cc8f"
+}

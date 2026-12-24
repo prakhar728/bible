@@ -1,0 +1,27 @@
+{
+ "id": "payment-memo",
+ "topic": "crypto-payments",
+ "name": "Payment memo",
+ "aka": [
+  "Destination tag"
+ ],
+ "when": "either",
+ "say": "Write the order number on the payment",
+ "what": "A short note or number sent along with a transfer to say what it is for. Not every chain or token has one, people forget it, and on a public chain everyone can read it.",
+ "tell": "Use the chain's own field (Solana Memo program, or a memo or tag where the network has one). Put only a random order code in it, never names or emails. Keep a queue for payments arriving with a missing or wrong memo, and warn payers clearly.",
+ "words": "memo tag destination tag reference note order id on transfer message",
+ "image": "pictures/payment-memo.svg",
+ "try": {
+  "off": "pictures/payment-memo-off.svg",
+  "on": "pictures/payment-memo-on.svg",
+  "see": "Three payments arrive. On, each note says which order it pays."
+ },
+ "links": [
+  "payment-reconciliation-crypto",
+  "xrp-ledger",
+  "stellar"
+ ],
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/payments/send-payments/payment-with-memo.mdx",
+ "pick": "Pick this if many payers share one receiving address.",
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "nft-marketplace-contract",
+ "topic": "contract-types",
+ "name": "NFT marketplace",
+ "when": "later",
+ "say": "Let people buy and sell each other's NFTs",
+ "what": "The contract that swaps an item for money in one step, so neither side has to go first. Listings are often signed messages, and an old or misleading signature can sell something far too cheaply.",
+ "tell": "Use an established exchange protocol before writing one. Check ownership and approval at the moment of sale, give every listing an expiry and a cancel, and show exactly what is being signed. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "buy sell listing offers trade collectibles seaport secondary market",
+ "image": "pictures/nft-marketplace-contract.svg",
+ "url": "https://github.com/ProjectOpenSea/seaport",
+ "ready": [
+  {
+   "name": "Seaport",
+   "by": "OpenSea",
+   "url": "https://github.com/ProjectOpenSea/seaport",
+   "code": "https://github.com/ProjectOpenSea/seaport",
+   "licence": "MIT",
+   "note": "EVM. The OpenSea trading protocol."
+  }
+ ],
+ "links": [
+  "erc-2981",
+  "approval-phishing"
+ ],
+ "next": [
+  {
+   "ask": "Which token standard?",
+   "of": [
+    "erc-721",
+    "erc-1155",
+    "metaplex-core",
+    "nep-171"
+   ]
+  },
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "anchor",
+    "sui-move",
+    "aptos-move",
+    "near-sdk-rs",
+    "tolk",
+    "soroban-sdk",
+    "cosmwasm"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "approval-phishing",
+    "reentrancy",
+    "signature-replay",
+    "front-running"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

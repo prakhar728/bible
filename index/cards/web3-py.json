@@ -1,0 +1,44 @@
+{
+ "id": "web3-py",
+ "topic": "crypto-apps",
+ "name": "web3.py",
+ "when": "either",
+ "say": "Talk to Ethereum from Python",
+ "what": "The main Python library for Ethereum-style chains: read data, call contracts, sign and send, listen for events. Good for scripts, bots and backends, not for code that runs in a web page.",
+ "tell": "Use web3 (pip install web3) with an HTTPProvider URL from the environment, or AsyncWeb3 for concurrent work. Load keys from an encrypted keystore or a secrets manager, never from source code, and wait for the receipt after sending.",
+ "words": "python ethereum script bot backend web3 pip contract calls",
+ "image": "pictures/web3-py.svg",
+ "url": "https://web3py.readthedocs.io/en/stable/",
+ "links": [
+  "viem",
+  "ape-framework"
+ ],
+ "pick": "Pick this if your backend or data work is Python.",
+ "ready": [
+  {
+   "name": "web3.py",
+   "by": "ApeWorX",
+   "url": "https://web3py.readthedocs.io",
+   "code": "https://github.com/ApeWorX/web3.py",
+   "licence": "MIT",
+   "note": "Python. EVM chains."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where does the signing key live?",
+   "of": [
+    "server-wallet",
+    "keystore-file"
+   ]
+  },
+  {
+   "ask": "How will you read past data?",
+   "of": [
+    "the-graph",
+    "chain-data-warehouse"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

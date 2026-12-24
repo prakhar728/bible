@@ -1,0 +1,33 @@
+{
+ "id": "token-vesting",
+ "topic": "tokens-dao",
+ "name": "Vesting schedule",
+ "when": "either",
+ "say": "Release the team's coins bit by bit",
+ "what": "Locked tokens that unlock over time, so people can't get everything on day one and leave. A contract can enforce it, but the owner of a vesting wallet may still be able to sell the wallet itself.",
+ "tell": "Write down start date, length, any cliff and how often tokens unlock, and enforce it with an audited contract. Say who can cancel or change it. Check that the schedule also covers transfer of the beneficiary role. Vesting and tax rules differ by country: ask a lawyer before launch.",
+ "words": "vesting unlock schedule lockup gradual release team tokens investors drip over time token unlocks",
+ "image": "pictures/token-vesting.svg",
+ "try": {
+  "off": "pictures/token-vesting-off.svg",
+  "on": "pictures/token-vesting-on.svg",
+  "see": "The coins in the safe. Off, they all leave at once. On, one at a time."
+ },
+ "url": "https://docs.openzeppelin.com/contracts/5.x/api/finance",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/api/finance",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. VestingWallet, linear by default."
+  }
+ ],
+ "links": [
+  "cliff",
+  "vesting-contract",
+  "token-distribution"
+ ],
+ "colour": "#ee8db6"
+}

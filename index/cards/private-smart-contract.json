@@ -1,0 +1,30 @@
+{
+ "id": "private-smart-contract",
+ "topic": "zero-knowledge",
+ "name": "Private smart contract",
+ "when": "either",
+ "say": "A contract whose data isn’t public",
+ "what": "Ordinary contracts show everything. Private ones keep chosen data hidden: you run the secret part yourself and send a proof. Shared secrets, like a sealed auction's bids, are harder, and tools are young.",
+ "tell": "List what must be hidden and from whom before picking a tool. Check the curve: Aztec's proofs use BN254, which should be treated as insecure. Keep public only what others need, watch leaks such as timing and sender, test on a test network and get an audit.",
+ "words": "confidential contract hidden state private defi programmable privacy",
+ "image": "pictures/private-smart-contract.svg",
+ "aka": [
+  "Confidential smart contract"
+ ],
+ "pick": "Pick this when the app itself must keep secrets.",
+ "url": "https://docs.aztec.network/developers/overview",
+ "links": [
+  "private-blockchain",
+  "bn254"
+ ],
+ "next": [
+  {
+   "ask": "Which platform or tool?",
+   "of": [
+    "o1js",
+    "aztec"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

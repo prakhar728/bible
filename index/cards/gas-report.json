@@ -1,0 +1,36 @@
+{
+ "id": "gas-report",
+ "topic": "contract-testing",
+ "name": "Gas report",
+ "when": "later",
+ "say": "Show what each function costs to run",
+ "what": "A table from your tests of the gas each contract function used, plus the cost of deploying. It only measures the calls your tests make, so an untested worst case stays hidden.",
+ "tell": "Turn on gas reporting (Foundry: forge test --gas-report; Hardhat: --gas-stats), include large inputs in tests, and save a baseline (forge snapshot) so CI can flag increases (forge snapshot --check).",
+ "words": "gas usage cost table profiling fees benchmark compute",
+ "image": "pictures/gas-report.svg",
+ "url": "https://www.getfoundry.sh/forge/gas-tracking",
+ "links": [
+  "gas-optimisation",
+  "gas-fee",
+  "foundry"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Which tool makes the report?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "titanoboa",
+    "acton",
+    "mollusk"
+   ]
+  },
+  {
+   "ask": "Numbers too high?",
+   "of": [
+    "gas-optimisation"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "proposer-builder-separation",
+ "topic": "chain-basics",
+ "name": "PBS",
+ "aka": [
+  "Proposer-builder separation"
+ ],
+ "when": "later",
+ "say": "One packs the block, another signs it",
+ "what": "Specialists assemble the most profitable block and bid for it, and the validator whose turn it is picks a bid. It spares small validators the arms race, but a few builders can end up choosing most of what gets in.",
+ "tell": "If you run an Ethereum validator, decide how you accept outside builders (such as MEV-Boost) and keep local block building as a fallback. Ethereum is moving this into the protocol, so check whether that upgrade is live before you set it up.",
+ "words": "pbs auction mev-boost outside building bids enshrined who orders",
+ "image": "pictures/proposer-builder-separation.svg",
+ "url": "https://ethereum.org/roadmap/pbs/",
+ "ready": [
+  {
+   "name": "MEV-Boost",
+   "by": "PBS Foundation",
+   "url": "https://github.com/PBS-Foundation/mev-boost",
+   "code": "https://github.com/PBS-Foundation/mev-boost",
+   "licence": "MIT",
+   "note": "Lets Ethereum validators take builder bids."
+  }
+ ],
+ "links": [
+  "mev",
+  "block-producer",
+  "private-mempool"
+ ],
+ "colour": "#74a9f7"
+}

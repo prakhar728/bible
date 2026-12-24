@@ -1,0 +1,23 @@
+{
+ "id": "client-side-proving",
+ "topic": "zero-knowledge",
+ "name": "Client-side proving",
+ "when": "now",
+ "say": "Make the proof on my own phone",
+ "what": "The user's browser or phone builds the proof, so the secrets never leave the device. The price: big circuits are slow or run out of memory on cheap phones, and large proving keys must be downloaded.",
+ "tell": "Keep the circuit small, run proving off the main thread with progress shown, cache the proving key and check its hash, and test on a low-end phone. Check which curve your prover uses (avoid BN254). Never upload secret inputs without telling the user.",
+ "words": "browser proving mobile local on device wasm mopro phone",
+ "image": "pictures/client-side-proving.svg",
+ "try": {
+  "off": "pictures/client-side-proving-off.svg",
+  "on": "pictures/client-side-proving-on.svg",
+  "see": "Off, your secret travels to a server. On, only the proof leaves your phone."
+ },
+ "url": "https://zkmopro.org/docs/intro/",
+ "links": [
+  "witness",
+  "proving-network",
+  "bn254"
+ ],
+ "colour": "#a793f5"
+}

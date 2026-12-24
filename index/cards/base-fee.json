@@ -1,0 +1,23 @@
+{
+ "id": "base-fee",
+ "topic": "chain-basics",
+ "name": "Base fee",
+ "when": "later",
+ "say": "Why does the price jump when it is busy?",
+ "what": "The minimum price per unit of work that a block asks, set by the rules from how full recent blocks were. On Ethereum it is destroyed, not paid to anyone, and can move up to 12.5% per block.",
+ "tell": "Set a maximum fee with room above the current base fee so a few busy blocks do not strand the transaction (start with about double); unused room is not charged on Ethereum. Read the current base fee from the node, never hardcode it. Other chains price differently.",
+ "words": "eip-1559 burn max fee per gas busy network congestion minimum price burned",
+ "image": "pictures/base-fee.svg",
+ "try": {
+  "off": "pictures/base-fee-off.svg",
+  "on": "pictures/base-fee-on.svg",
+  "see": "Blocks fill up. Off, the price stays put and a queue piles up. On, the price climbs."
+ },
+ "url": "https://ethereum.org/developers/docs/gas/",
+ "links": [
+  "priority-fee",
+  "gas-fee",
+  "block"
+ ],
+ "colour": "#74a9f7"
+}

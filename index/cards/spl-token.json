@@ -1,0 +1,37 @@
+{
+ "id": "spl-token",
+ "topic": "contract-types",
+ "name": "SPL Token",
+ "when": "either",
+ "say": "Make a coin on Solana",
+ "what": "Solana's original token program. You don't deploy a contract: you ask the shared program to create a mint, and each holder gets a token account for it. It is considered complete, so it won't gain new features.",
+ "tell": "Use the existing Token program through its official client, not your own token code. Decide who holds the mint and freeze authorities, and remove them if nobody should. In programs, check the mint, owner and program ID. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "solana coin mint token account fungible associated token account authority",
+ "image": "pictures/spl-token.svg",
+ "url": "https://www.solana-program.com/docs/token",
+ "pick": "The safe default: widely supported by Solana wallets and apps.",
+ "links": [
+  "token-2022",
+  "solana"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "anchor",
+    "pinocchio",
+    "solana-native-rust"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-substitution",
+    "missing-signer-check",
+    "honeypot-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

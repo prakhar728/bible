@@ -1,0 +1,30 @@
+{
+ "id": "utxo",
+ "topic": "chain-basics",
+ "name": "UTXO",
+ "aka": [
+  "Unspent transaction output"
+ ],
+ "when": "later",
+ "say": "My coins are separate notes, not a total",
+ "what": "Bitcoin keeps no balance: it keeps unspent outputs, like banknotes. Spending uses whole ones and sends the change back to you. Your balance is their sum, and many tiny ones make fees higher.",
+ "tell": "On UTXO chains use a maintained wallet library to choose coins and always set a change address; anything not sent or returned becomes the fee. Test the fee with real input counts, and avoid creating outputs too small to be worth spending.",
+ "words": "unspent output change address bitcoin balance coin selection eutxo",
+ "image": "pictures/utxo.svg",
+ "url": "https://developer.bitcoin.org/devguide/transactions.html",
+ "links": [
+  "account-model",
+  "dust",
+  "confirmations"
+ ],
+ "next": [
+  {
+   "ask": "Which chain works this way?",
+   "of": [
+    "bitcoin",
+    "cardano"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

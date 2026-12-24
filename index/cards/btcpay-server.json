@@ -1,0 +1,39 @@
+{
+ "id": "btcpay-server",
+ "topic": "crypto-payments",
+ "name": "BTCPay Server",
+ "when": "either",
+ "say": "Take bitcoin with no middleman",
+ "what": "Free software you host that creates invoices and checkouts and pays straight into your own wallet, with shop plugins and Lightning. You look after the server, backups and updates yourself.",
+ "tell": "Deploy it with the official guide, connect a wallet by public key only so the server can't spend, and use webhooks to mark orders paid. Back it up, keep it updated, and be careful with hot wallets and Lightning funds on the server.",
+ "words": "self hosted bitcoin payment processor woocommerce shopify no fees open source",
+ "image": "pictures/btcpay-server.svg",
+ "links": [
+  "lightning-invoice",
+  "crypto-checkout",
+  "self-custody"
+ ],
+ "url": "https://docs.btcpayserver.org/",
+ "pick": "Pick this to take bitcoin and run it yourself.",
+ "ready": [
+  {
+   "name": "BTCPay Server",
+   "by": "BTCPay Server team",
+   "url": "https://btcpayserver.org",
+   "code": "https://github.com/btcpayserver/btcpayserver",
+   "licence": "MIT",
+   "note": "Self-hosted. Bitcoin and Lightning."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will buyers pay?",
+   "of": [
+    "lightning-invoice",
+    "payment-request-uri",
+    "deposit-address"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

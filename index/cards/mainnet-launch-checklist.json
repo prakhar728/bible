@@ -1,0 +1,47 @@
+{
+ "id": "mainnet-launch-checklist",
+ "topic": "contract-testing",
+ "name": "Guarded launch",
+ "when": "later",
+ "say": "Launch with limits in case something breaks",
+ "what": "Launching with training wheels: deposit caps, a pause switch, admin keys shared between people, and limits raised slowly. It shrinks the damage from a bug but cannot prevent one, and users must trust whoever holds the switch.",
+ "tell": "Before mainnet: get the code reviewed, cap deposits, add a pause, move admin rights to a multisig with a timelock, verify source, set up alerts and write who does what in an incident. Raise caps in steps. Legal duties differ by country: ask a professional.",
+ "words": "mainnet launch caps pause training wheels rollout safety limits",
+ "image": "pictures/mainnet-launch-checklist.svg",
+ "try": {
+  "off": "pictures/mainnet-launch-checklist-off.svg",
+  "on": "pictures/mainnet-launch-checklist-on.svg",
+  "see": "The same bug is hit. Uncapped, everything drains. Guarded, little is at risk."
+ },
+ "url": "https://secureum.gitbook.io/secureum-book/learn/learn/3_security_pitfalls_and_best_practices/3.38_guarded_launch_pitfalls",
+ "links": [
+  "circuit-breaker-contract",
+  "timelock",
+  "multisig"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Who controls the switches?",
+   "of": [
+    "multisig",
+    "timelock"
+   ]
+  },
+  {
+   "ask": "What watches it?",
+   "of": [
+    "contract-monitoring",
+    "incident-response-onchain"
+   ]
+  },
+  {
+   "ask": "Who else looks for bugs?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ]
+  }
+ ]
+}

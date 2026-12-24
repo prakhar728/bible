@@ -1,0 +1,22 @@
+{
+ "id": "chainlink-ccip",
+ "topic": "chain-scaling",
+ "name": "CCIP",
+ "when": "either",
+ "say": "Move tokens across chains with safety limits",
+ "what": "Chainlink's cross-chain service for sending tokens, messages or both. Chainlink node operators verify by default, and token pools have rate limits. It costs a fee and only reaches the chains and tokens it lists.",
+ "tell": "Send with the CCIP router. In the receiver, check the source chain and sender, keep processing cheap and retryable, and set token pool rate limits. Confirm both chains and the token are supported before designing around it.",
+ "words": "chainlink cross chain interoperability protocol token pool cct lanes",
+ "image": "pictures/chainlink-ccip.svg",
+ "url": "https://docs.chain.link/ccip",
+ "links": [
+  "bridge-rate-limit",
+  "message-replay-bridge",
+  "price-feed"
+ ],
+ "pick": "A cautious default for moving tokens with rate limits.",
+ "aka": [
+  "Cross-Chain Interoperability Protocol"
+ ],
+ "colour": "#78cc8f"
+}

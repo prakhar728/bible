@@ -1,0 +1,28 @@
+{
+ "id": "cliff",
+ "topic": "tokens-dao",
+ "name": "Vesting cliff",
+ "when": "either",
+ "say": "Nothing unlocks until they've stayed a year",
+ "what": "A waiting period at the start of a vesting schedule. Nothing can be released before it ends; then the share built up so far unlocks at once, and the rest follows. That jump can worry holders.",
+ "tell": "Set the cliff length and the full vesting length separately (start with about one year inside four, as Arbitrum did for team and investors). Show the date and amount of the first unlock publicly. Solidity: VestingWalletCliff. Employment, tax and token rules differ by country: ask a lawyer before launch.",
+ "words": "cliff lockup waiting period first unlock one year minimum stay before anything vests",
+ "image": "pictures/cliff.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/api/finance",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/api/finance",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. Has VestingWalletCliff."
+  }
+ ],
+ "links": [
+  "token-vesting",
+  "vesting-contract",
+  "token-distribution"
+ ],
+ "colour": "#ee8db6"
+}

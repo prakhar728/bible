@@ -1,0 +1,60 @@
+{
+ "id": "dutch-auction",
+ "topic": "contract-types",
+ "name": "Dutch auction",
+ "when": "either",
+ "say": "Start high and drop until someone buys",
+ "what": "The price begins high and falls on a timer until a buyer takes it. One click settles the sale, which avoids bidding wars, but a start price set too low or a fall too steep gives things away.",
+ "tell": "Compute the price from elapsed time inside the contract, with a floor price and an end. Let the buyer pass the most they will pay, refund any excess, and decide whether everyone pays the final price or their own. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "descending price falling reserve clock sale fair launch mint",
+ "image": "pictures/dutch-auction.svg",
+ "url": "https://en.wikipedia.org/wiki/Dutch_auction",
+ "aka": [
+  "Clock auction",
+  "Descending-price auction"
+ ],
+ "seen": "Flower markets have long sold this way.",
+ "pick": "For selling a batch fast without a bidding war.",
+ "links": [
+  "auction-contract",
+  "bonding-curve"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "anchor",
+    "sui-move",
+    "aptos-move",
+    "near-sdk-rs",
+    "tolk",
+    "soroban-sdk",
+    "cosmwasm"
+   ]
+  },
+  {
+   "ask": "Which token does it hold?",
+   "of": [
+    "erc-20",
+    "spl-token",
+    "sui-coin",
+    "nep-141",
+    "jetton",
+    "aptos-fungible-asset",
+    "trustline-asset",
+    "cw20"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "front-running",
+    "timestamp-dependence",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

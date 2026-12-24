@@ -1,0 +1,23 @@
+{
+ "id": "error-decoding",
+ "topic": "crypto-apps",
+ "name": "Revert reason",
+ "when": "now",
+ "say": "Say why it failed, not “0x08c379a0”",
+ "what": "When a contract refuses, it sends back coded data. With the contract's ABI you can turn that into its error name and message. Without it, or for a failure such as running out of gas, you may get nothing readable.",
+ "tell": "Simulate before sending and decode failures with the ABI, including custom errors (viem: decodeErrorResult; ethers: error.revert). Map each error name to a plain sentence with a next step, and log the raw data for unknown ones.",
+ "words": "decode custom error execution reverted failed message abi friendly errors",
+ "image": "pictures/error-decoding.svg",
+ "try": {
+  "off": "pictures/error-decoding-off.svg",
+  "on": "pictures/error-decoding-on.svg",
+  "see": "Off, a cryptic code. On, the reason in plain words and what to do."
+ },
+ "url": "https://viem.sh/docs/contract/decodeErrorResult",
+ "links": [
+  "abi",
+  "simulation-transaction",
+  "accessible-error"
+ ],
+ "colour": "#74a9f7"
+}

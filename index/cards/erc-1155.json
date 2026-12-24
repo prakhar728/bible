@@ -1,0 +1,61 @@
+{
+ "id": "erc-1155",
+ "topic": "contract-types",
+ "name": "ERC-1155 multi-token",
+ "when": "either",
+ "say": "One contract for gold, swords and tickets",
+ "what": "One Ethereum contract holds many token types at once, some with millions of copies and some with just one, and can move several in one go. Sending to a contract runs code on the receiver.",
+ "tell": "Use an audited ERC-1155 base with one ID per item type. Use batch transfer to move several at once. Receiving contracts must accept the transfer hook, so guard against reentrancy around every mint and transfer. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "erc1155 game items backpack batch transfer semi fungible editions copies",
+ "image": "pictures/erc-1155.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-1155",
+ "try": {
+  "off": "pictures/erc-1155-off.svg",
+  "on": "pictures/erc-1155-on.svg",
+  "see": "Sending three things. Off, one trip each. On, one batch."
+ },
+ "pick": "Pick this for game items: many types, many copies.",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/erc1155",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. Includes supply tracking add-on."
+  }
+ ],
+ "links": [
+  "erc-721",
+  "erc-6909"
+ ],
+ "next": [
+  {
+   "ask": "Which chain?",
+   "of": [
+    "base",
+    "arbitrum",
+    "ethereum",
+    "polygon",
+    "optimism"
+   ]
+  },
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "reentrancy",
+    "access-control-bug",
+    "approval-phishing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

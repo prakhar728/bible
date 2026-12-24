@@ -1,0 +1,21 @@
+{
+ "id": "gossip-protocol",
+ "topic": "chain-basics",
+ "name": "Gossip protocol",
+ "aka": [
+  "Epidemic protocol"
+ ],
+ "when": "later",
+ "say": "Spread news like a rumour",
+ "what": "Each computer passes a message to a few others, who do the same, until nearly everyone has it. It copes well with machines joining and leaving. The catch: duplicate traffic and no exact arrival time.",
+ "tell": "Use a maintained library (libp2p GossipSub) instead of writing one. Sign every message, remember message IDs to drop repeats, limit message size and rate, and score or drop peers that send junk. Do not rely on order.",
+ "words": "epidemic broadcast rumour spreading gossipsub pubsub propagate fan out",
+ "image": "pictures/gossip-protocol.svg",
+ "url": "https://en.wikipedia.org/wiki/Gossip_protocol",
+ "links": [
+  "p2p-chain",
+  "mempool",
+  "sybil-attack"
+ ],
+ "colour": "#74a9f7"
+}

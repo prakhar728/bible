@@ -1,0 +1,32 @@
+{
+ "id": "miniscript",
+ "topic": "chain-languages",
+ "name": "Miniscript",
+ "when": "later",
+ "say": "Write Bitcoin spending rules I can check",
+ "what": "A tidy way to write a subset of Bitcoin Script, so software can analyse it: which keys or delays unlock the money, and what it costs. Wallet and signing-device support still varies.",
+ "tell": "Describe the spending policy first (who can spend, after how long), compile it to Miniscript inside an output descriptor, and confirm your wallet and signers support it. Back up the descriptor along with the keys, and rehearse each recovery path on regtest.",
+ "words": "bitcoin policy descriptor spending conditions inheritance recovery vault",
+ "image": "pictures/miniscript.svg",
+ "try": {
+  "off": "pictures/miniscript-off.svg",
+  "on": "pictures/miniscript-on.svg",
+  "see": "The same rule: a tangle of opcodes, or a tree you can read branch by branch."
+ },
+ "url": "https://bitcoin.sipa.be/miniscript/",
+ "links": [
+  "bitcoin-script",
+  "social-recovery"
+ ],
+ "pick": "The safer way to write custom Bitcoin conditions.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "bitcoin-regtest",
+    "testnet-faucet"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

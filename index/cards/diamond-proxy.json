@@ -1,0 +1,34 @@
+{
+ "id": "diamond-proxy",
+ "topic": "contract-types",
+ "name": "Diamond",
+ "when": "later",
+ "say": "One address, many plug-in pieces",
+ "what": "A proxy that sends each function to a different piece, called a facet, so a huge app fits behind one address and can be changed part by part. It is complex to build, test and audit.",
+ "tell": "Reach for it only when one contract can't fit the size limit and separate contracts won't do. Use a reviewed implementation, keep state in namespaced storage slots that facets can't overwrite by accident, and put the cut function behind a multisig with a delay.",
+ "words": "erc2535 facets modular upgradeable size limit diamondcut loupe",
+ "image": "pictures/diamond-proxy.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-2535",
+ "aka": [
+  "ERC-2535",
+  "Multi-facet proxy"
+ ],
+ "pick": "Only for very large apps that outgrow one contract.",
+ "links": [
+  "upgradeable-contract",
+  "uups-proxy"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "storage-collision",
+    "delegatecall-risk",
+    "access-control-bug",
+    "uninitialised-proxy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

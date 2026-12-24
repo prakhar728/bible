@@ -1,0 +1,45 @@
+{
+ "id": "deterministic-deployment",
+ "topic": "contract-testing",
+ "name": "CREATE2 address",
+ "aka": [
+  "Deterministic deployment"
+ ],
+ "when": "later",
+ "say": "Same contract address on every chain",
+ "what": "On EVM chains, the CREATE2 instruction works out the address from who deploys, a chosen “salt” and the code, so you know it beforehand. Change any one of those, constructor values included, and the address changes.",
+ "tell": "Deploy through the same factory contract on every chain (such as CreateX or the deterministic deployment proxy), with the same salt and identical compiled code and constructor arguments. Check the factory exists on each chain first.",
+ "words": "create2 deterministic deployment salt vanity counterfactual same address multichain createx",
+ "image": "pictures/deterministic-deployment.svg",
+ "try": {
+  "off": "pictures/deterministic-deployment-off.svg",
+  "on": "pictures/deterministic-deployment-on.svg",
+  "see": "Plain deploys land at a different address per chain. With CREATE2 they match."
+ },
+ "url": "https://eips.ethereum.org/EIPS/eip-1014",
+ "ready": [
+  {
+   "name": "CreateX",
+   "by": "pcaversaccio",
+   "url": "https://github.com/pcaversaccio/createx",
+   "code": "https://github.com/pcaversaccio/createx",
+   "licence": "AGPL-3.0",
+   "note": "Factory on many EVM chains. AGPL."
+  }
+ ],
+ "links": [
+  "deploy-script",
+  "factory-contract",
+  "minimal-proxy"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Which tool deploys it?",
+   "of": [
+    "foundry",
+    "hardhat"
+   ]
+  }
+ ]
+}

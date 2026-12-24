@@ -1,0 +1,29 @@
+{
+ "id": "sp1",
+ "topic": "zero-knowledge",
+ "name": "SP1",
+ "when": "either",
+ "say": "Prove my Rust program ran correctly",
+ "what": "A zkVM from Succinct for Rust and other code compiled to RISC-V. Its docs call it audited and production ready. Important: its raw STARK proofs are not zero-knowledge; the Groth16 and PLONK wrappers are.",
+ "tell": "Verify the program's verification key on every check, and keep secrets out of core and compressed proofs. Its chain wrappers used BN254, now treated as insecure; Succinct says a BLS12-381 version is coming. Read the release notes before relying on a wrapper.",
+ "words": "succinct risc-v virtual machine rust hypercube",
+ "image": "pictures/sp1.svg",
+ "pick": "Pick this for proving Rust with a hosted prover option.",
+ "ready": [
+  {
+   "name": "SP1",
+   "by": "Succinct",
+   "url": "https://docs.succinct.xyz/docs/sp1/introduction",
+   "code": "https://github.com/succinctlabs/sp1",
+   "licence": "Apache-2.0",
+   "note": "Rust zkVM. Also MIT."
+  }
+ ],
+ "url": "https://docs.succinct.xyz/docs/sp1/introduction",
+ "links": [
+  "risc-zero",
+  "proving-network",
+  "bn254"
+ ],
+ "colour": "#a793f5"
+}

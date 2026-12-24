@@ -1,0 +1,34 @@
+{
+ "id": "arbitrary-external-call",
+ "topic": "contract-security",
+ "name": "Arbitrary external call",
+ "when": "now",
+ "say": "My contract calls whatever a stranger says",
+ "what": "The caller chooses which contract yours calls, or what it sends. Your contract then acts with its own powers, for example spending tokens people approved to it. On Solana the twin is calling a program nobody checked.",
+ "tell": "Don't let users pick the target or raw call data. Allow only a fixed list of targets and functions, and always take tokens from the caller, not from an address passed in. Solana: check the program ID before every cross-program call.",
+ "words": "user controlled target calldata drain approvals arbitrary cpi transferfrom from parameter",
+ "image": "pictures/arbitrary-external-call.svg",
+ "url": "https://scs.owasp.org/sctop10/SC05-LackOfInputValidation/",
+ "links": [
+  "token-approval",
+  "cross-program-invocation"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "anchor"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "slither",
+    "semgrep-contracts",
+    "invariant-testing",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

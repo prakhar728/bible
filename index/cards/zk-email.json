@@ -1,0 +1,38 @@
+{
+ "id": "zk-email",
+ "topic": "zero-knowledge",
+ "name": "ZK Email",
+ "when": "either",
+ "say": "Prove an email I got, without showing it",
+ "what": "Uses the DKIM signature mail servers already add, to prove facts such as “I received this from that domain” while hiding the rest. It depends on the sender's mail keys, which change over time.",
+ "tell": "Its ready-made circuits use BN254, which the Ethereum Foundation says to treat as insecure: check the project's notice before trusting them with anything valuable. Check the DKIM key against a registry you trust, prove only the fields you need, and add a nullifier.",
+ "words": "dkim email proof domain ownership receipt inbox",
+ "image": "pictures/zk-email.svg",
+ "pick": "Pick this if the fact arrives by email.",
+ "ready": [
+  {
+   "name": "zk-email-verify",
+   "by": "ZK Email",
+   "url": "https://docs.zk.email/",
+   "code": "https://github.com/zkemail/zk-email-verify",
+   "licence": "MIT",
+   "note": "Circom circuits for DKIM. Audited."
+  }
+ ],
+ "url": "https://docs.zk.email/architecture/dkim-verification",
+ "links": [
+  "zktls",
+  "zk-identity",
+  "bn254"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "circom",
+    "noir"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

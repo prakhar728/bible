@@ -1,0 +1,30 @@
+{
+ "id": "options-onchain",
+ "topic": "defi",
+ "name": "On-chain options",
+ "when": "later",
+ "say": "Pay a bit now for the right to buy later",
+ "what": "A call lets you buy, and a put lets you sell, at a set price by a set date, if you want to. Buyers can lose the whole fee paid; sellers can lose far more. Thin markets make fair prices hard.",
+ "tell": "Show strike price, expiry, premium, maximum loss and whether it settles in cash or tokens, in plain words. Require sellers to lock enough collateral, and settle from a manipulation-resistant price. Often regulated: rules differ by country.",
+ "words": "call put strike expiry premium derivative option trading onchain",
+ "image": "pictures/options-onchain.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-7390",
+ "links": [
+  "perpetual-futures",
+  "price-feed",
+  "collateral"
+ ],
+ "pick": "To cap a buyer's loss at the fee, unlike a leveraged trade.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "oracle-manipulation",
+    "timestamp-dependence",
+    "bad-debt"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

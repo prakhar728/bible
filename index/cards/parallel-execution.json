@@ -1,0 +1,35 @@
+{
+ "id": "parallel-execution",
+ "topic": "chain-basics",
+ "name": "Parallel execution",
+ "when": "later",
+ "say": "Run transactions side by side",
+ "what": "The chain runs transactions that do not touch the same data at the same time, using many processor cores. Ones fighting over the same thing still queue, so one popular account or pool stays a bottleneck.",
+ "tell": "Design data so users rarely write to the same place: per-user accounts or objects instead of one global counter. Solana: list the accounts each transaction reads and writes. Sui: prefer owned objects over shared ones where you can.",
+ "words": "parallel transactions multithreaded sealevel block-stm concurrency hot account throughput",
+ "image": "pictures/parallel-execution.svg",
+ "try": {
+  "off": "pictures/parallel-execution-off.svg",
+  "on": "pictures/parallel-execution-on.svg",
+  "see": "Same six cars. Off, one gate. On, three gates, and they clear sooner."
+ },
+ "url": "https://docs.monad.xyz/introduction/monad-for-developers",
+ "links": [
+  "object-model",
+  "account-model",
+  "sharding-chain"
+ ],
+ "pick": "Pick this if you need speed with one shared state.",
+ "next": [
+  {
+   "ask": "Which chain runs side by side?",
+   "of": [
+    "solana",
+    "sui",
+    "aptos",
+    "monad"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

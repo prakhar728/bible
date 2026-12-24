@@ -1,0 +1,50 @@
+{
+ "id": "polygon",
+ "topic": "chains",
+ "name": "Polygon",
+ "aka": [
+  "Polygon Chain",
+  "Polygon PoS"
+ ],
+ "when": "either",
+ "say": "Tiny payments without Ethereum fees",
+ "what": "A separate chain that runs Ethereum contracts and saves checkpoints to Ethereum now and then. Fees are paid in POL, which replaced MATIC. The catch: its own validators secure it, so it is not as protected as a rollup.",
+ "tell": "Deploy on Polygon PoS (Polygon Chain): use Solidity and normal Ethereum tools, keep some POL for fees, test on the Amoy testnet. Do not describe it to users as having Ethereum-level security.",
+ "words": "matic pol sidechain cheap payments proof of stake",
+ "url": "https://docs.polygon.technology/pos/overview/",
+ "pick": "Pick this for cheap, frequent payments with Ethereum tools.",
+ "image": "pictures/polygon.svg",
+ "links": [
+  "sidechain",
+  "stablecoin-payment",
+  "evm-compatible"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you connect to it?",
+   "of": [
+    "viem",
+    "ethers",
+    "wagmi",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "Which token type?",
+   "of": [
+    "erc-20",
+    "erc-721",
+    "erc-1155"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

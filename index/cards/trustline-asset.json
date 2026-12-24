@@ -1,0 +1,33 @@
+{
+ "id": "trustline-asset",
+ "topic": "contract-types",
+ "name": "Stellar asset",
+ "when": "either",
+ "say": "Issue a coin on Stellar without code",
+ "what": "On Stellar an account can issue an asset with ordinary transactions, no contract needed. Holders first open a trustline to accept it, which raises their minimum balance. Contracts reach it through a built-in wrapper.",
+ "tell": "Issue from a dedicated account and send from a separate distribution account. Set the authorisation, freeze and clawback flags on purpose, before anyone holds it, and publish them. Use the Stellar Asset Contract from Soroban. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "stellar classic issued asset trustline issuer anchor soroban sac clawback",
+ "image": "pictures/trustline-asset.svg",
+ "url": "https://developers.stellar.org/docs/learn/fundamentals/stellar-data-structures/assets",
+ "try": {
+  "off": "pictures/trustline-asset-off.svg",
+  "on": "pictures/trustline-asset-on.svg",
+  "see": "Off, the coin bounces: no line to accept it. On, the holder opened one."
+ },
+ "pick": "Pick it for a plain asset on Stellar. No contract to audit.",
+ "links": [
+  "stellar",
+  "soroban-sdk"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "key-compromise",
+    "approval-phishing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

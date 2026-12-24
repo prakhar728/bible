@@ -1,0 +1,34 @@
+{
+ "id": "stale-price-feed",
+ "topic": "contract-security",
+ "name": "Stale price feed",
+ "when": "now",
+ "say": "My app is still using yesterday’s price",
+ "what": "A price feed can stop updating during an outage or a jam, and the contract keeps using the last number. Loans and trades then happen at a price that's no longer true.",
+ "tell": "Every time you read a price, check its update time and refuse it if it's older than that feed normally allows, and reject zero or negative values. Decide what pauses when the feed fails. Chainlink: use latestRoundData's updatedAt, and on supported layer 2s check the sequencer uptime feed.",
+ "words": "old price outdated updatedat frozen feed freshness check down staleness",
+ "image": "pictures/stale-price-feed.svg",
+ "url": "https://docs.chain.link/data-feeds/selecting-data-feeds",
+ "links": [
+  "oracle-manipulation",
+  "price-feed"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "price-feed",
+    "pausable",
+    "circuit-breaker-contract"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "fork-testing",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

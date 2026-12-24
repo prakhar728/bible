@@ -1,0 +1,35 @@
+{
+ "id": "pocket-ic",
+ "topic": "contract-testing",
+ "name": "PocketIC",
+ "when": "either",
+ "say": "Test my Internet Computer app",
+ "what": "For Internet Computer canisters (contracts) in Motoko or Rust: a small network inside your tests. Tests are written in Rust, JavaScript/TypeScript or Python, even for Motoko. Motoko’s own unit tests run separately, with mops test.",
+ "tell": "Unit test the logic first (Motoko: write tests in Motoko and run mops test; Rust: cargo test). Then use PocketIC, from Rust, TypeScript or Python, to install the built canisters and test calls between them and upgrades that keep stored data.",
+ "words": "icp dfinity canister motoko replica integration testing internet computer",
+ "image": "pictures/pocket-ic.svg",
+ "url": "https://docs.internetcomputer.org/guides/testing/pocket-ic/",
+ "links": [
+  "motoko",
+  "icp-rust-cdk",
+  "internet-computer"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Which contract language?",
+   "of": [
+    "motoko",
+    "icp-rust-cdk"
+   ]
+  },
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "smart-contract-audit",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ]
+}

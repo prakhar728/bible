@@ -1,0 +1,49 @@
+{
+ "id": "erc-6909",
+ "topic": "contract-types",
+ "name": "ERC-6909",
+ "when": "later",
+ "say": "A leaner way to track many tokens at once",
+ "what": "A slimmed-down take on multi-tokens: one contract, many IDs, no required callbacks or batch calls, and permissions per ID and amount. Fewer wallets and apps support it than ERC-1155.",
+ "tell": "Choose ERC-6909 mainly for internal accounting inside your own protocol. Use an audited base, and check that the wallets and marketplaces you need can read it before issuing anything users hold.",
+ "words": "erc6909 minimal multi token gas cheap claims internal balances ids",
+ "image": "pictures/erc-6909.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-6909",
+ "seen": "Uniswap v4 uses it for token claims.",
+ "pick": "For gas-lean internal balances. Else use ERC-1155.",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/erc6909",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. Base and extensions."
+  }
+ ],
+ "links": [
+  "erc-1155",
+  "erc-20"
+ ],
+ "next": [
+  {
+   "ask": "Which chain?",
+   "of": [
+    "base",
+    "arbitrum",
+    "ethereum",
+    "polygon",
+    "optimism"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "approval-phishing",
+    "access-control-bug"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

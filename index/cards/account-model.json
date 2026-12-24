@@ -1,0 +1,36 @@
+{
+ "id": "account-model",
+ "topic": "chain-languages",
+ "name": "Account model (Solana)",
+ "when": "now",
+ "say": "Why Solana programs ask for so many accounts",
+ "what": "On Solana, a program keeps no data inside itself. State lives in separate accounts, and each request lists the ones to read or change. Anyone can pass any account, so the program must check every one.",
+ "tell": "Design the accounts first: what each holds, who owns it and how its address is derived. In every instruction, verify owner, signer and address of each account before use, and fund new accounts with the minimum balance their size requires.",
+ "words": "solana accounts program data rent lamports owner stateless pda",
+ "image": "pictures/account-model.svg",
+ "links": [
+  "solana-pda",
+  "object-model",
+  "missing-signer-check"
+ ],
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/core/accounts/index.mdx",
+ "next": [
+  {
+   "ask": "How will you write the program?",
+   "of": [
+    "anchor",
+    "pinocchio",
+    "solana-native-rust"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-substitution",
+    "missing-signer-check"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

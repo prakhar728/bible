@@ -1,0 +1,23 @@
+{
+ "id": "gas-estimation",
+ "topic": "crypto-apps",
+ "name": "Gas estimate",
+ "when": "now",
+ "say": "Tell them the fee before they send",
+ "what": "Ask the node to dry-run a transaction and report how much work it needs, then multiply by the current price. The real cost can differ, because prices and the chain's state move while you wait.",
+ "tell": "Simulate first, then estimate gas and fee (viem: estimateContractGas, estimateFeesPerGas) and show the total in the coin and local currency. Add a safety margin to the limit. On rollups include the data fee; on Solana simulate to set the compute unit limit.",
+ "words": "estimate fee cost preview gas limit price gwei before sending",
+ "image": "pictures/gas-estimation.svg",
+ "try": {
+  "off": "pictures/gas-estimation-off.svg",
+  "on": "pictures/gas-estimation-on.svg",
+  "see": "Off, it runs out half way and the fee is gone. On, it's checked and filled first."
+ },
+ "url": "https://viem.sh/docs/contract/estimateContractGas",
+ "links": [
+  "gas-fee",
+  "simulation-transaction",
+  "base-fee"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "trusted-setup",
+ "topic": "zero-knowledge",
+ "name": "Trusted setup",
+ "when": "later",
+ "say": "The secret numbers everyone must destroy",
+ "what": "Some proof systems start with random secrets that must be thrown away. Whoever keeps them can forge proofs. A ceremony mixes many people's secrets, so it is safe if even one of them deletes theirs.",
+ "tell": "Never run a one-person setup in production: tutorial commands are not safe. A setup belongs to one curve, so make sure it isn't BN254. Reuse a public ceremony for the universal part, run a multi-party phase 2 for Groth16, and publish the transcript.",
+ "words": "ceremony toxic waste powers of tau ptau common reference crs setup",
+ "image": "pictures/trusted-setup.svg",
+ "aka": [
+  "Trusted setup ceremony"
+ ],
+ "try": {
+  "off": "pictures/trusted-setup-off.svg",
+  "on": "pictures/trusted-setup-on.svg",
+  "see": "One person alone keeps the secret. In a crowd, one honest delete is enough."
+ },
+ "url": "https://vitalik.eth.limo/general/2022/03/14/trustedsetup.html",
+ "links": [
+  "groth16",
+  "plonk",
+  "bn254"
+ ],
+ "colour": "#a793f5"
+}

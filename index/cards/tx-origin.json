@@ -1,0 +1,33 @@
+{
+ "id": "tx-origin",
+ "topic": "contract-security",
+ "name": "tx.origin check",
+ "when": "now",
+ "say": "A scam contract borrowed my permission",
+ "what": "In Solidity, tx.origin is whoever started the whole transaction, not who is calling right now. Check it for permission and a malicious contract you interact with can act as you.",
+ "tell": "Use msg.sender to decide who is allowed. Don't use tx.origin for permission anywhere, and fail the build if a linter finds it used that way.",
+ "words": "tx origin vs msg sender authorization contract solidity caller",
+ "image": "pictures/tx-origin.svg",
+ "url": "https://docs.soliditylang.org/en/latest/security-considerations.html#tx-origin",
+ "links": [
+  "access-control-bug"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "ownable",
+    "access-control-contract"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "slither",
+    "semgrep-contracts",
+    "mythril"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

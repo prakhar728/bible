@@ -1,0 +1,38 @@
+{
+ "id": "defi-lending",
+ "topic": "defi",
+ "name": "Lending pool",
+ "when": "either",
+ "say": "Let people lend and borrow with no bank",
+ "what": "People put tokens into a shared contract and borrowers take from it, leaving collateral. Borrowers pay interest to lenders. A bug, a bad price or a crash can lose deposits, with no insurance to assume.",
+ "tell": "Build on an established, audited lending protocol rather than writing your own. Show the rate, how much can be withdrawn now, and the liquidation risk before signing. Never call a deposit safe or a rate guaranteed. Lending rules differ by country: get legal advice.",
+ "words": "money market borrow lend earn interest crypto loan aave compound supply apy",
+ "image": "pictures/defi-lending.svg",
+ "url": "https://aave.com/help/borrowing/borrow-tokens",
+ "links": [
+  "decentralised-exchange",
+  "collateral",
+  "isolated-market"
+ ],
+ "pick": "Pick this to earn interest or borrow without selling your coins.",
+ "next": [
+  {
+   "ask": "What kind of loan?",
+   "of": [
+    "overcollateralised",
+    "flash-loan"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "liquidation",
+    "bad-debt",
+    "oracle-manipulation",
+    "reentrancy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "dao-quorum",
+ "topic": "tokens-dao",
+ "name": "Voting quorum",
+ "when": "either",
+ "say": "Don't pass it if hardly anyone voted",
+ "what": "The minimum voting power that must take part before a result counts. Too low and a handful can decide; too high and nothing ever passes.",
+ "tell": "Set quorum from real past turnout, not a hopeful guess (OpenZeppelin's guide starts at 4% of total supply). Say whether abstain votes count towards it, and check how cheaply someone could reach it alone. Review it as holdings change.",
+ "words": "minimum turnout threshold participation required enough voters valid vote",
+ "image": "pictures/dao-quorum.svg",
+ "try": {
+  "off": "pictures/dao-quorum-off.svg",
+  "on": "pictures/dao-quorum-on.svg",
+  "see": "Two voters say yes. Off, it passes. On, it waits until enough show up."
+ },
+ "url": "https://docs.openzeppelin.com/contracts/5.x/governance",
+ "links": [
+  "quorum",
+  "governance-vote",
+  "onchain-governor"
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "the-graph",
+ "topic": "crypto-apps",
+ "name": "The Graph",
+ "when": "either",
+ "say": "A query API for my contract's history",
+ "what": "A network of independent indexers. You describe which events to save in a “subgraph”, publish it, and query it with GraphQL. Queries use an API key through a gateway, and only some chains are supported.",
+ "tell": "Check your chain is listed, then scaffold with graph init, map events to entities in AssemblyScript, deploy to Subgraph Studio to test, and publish to The Graph Network. Set startBlock to the contract's deployment block and keep the query key off public pages or restrict it.",
+ "words": "subgraph grt decentralised indexing subgraph studio query protocol",
+ "image": "pictures/the-graph.svg",
+ "url": "https://thegraph.com/docs/en/subgraphs/quick-start/",
+ "links": [
+  "indexer",
+  "ponder"
+ ],
+ "pick": "Pick this to query a published, decentralised API.",
+ "ready": [
+  {
+   "name": "Graph Node",
+   "by": "Graph Protocol",
+   "url": "https://thegraph.com/docs/en/subgraphs/quick-start/",
+   "code": "https://github.com/graphprotocol/graph-node",
+   "licence": "Apache-2.0",
+   "note": "Runs subgraphs. EVM chains."
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "transaction-batching",
+ "topic": "crypto-wallets",
+ "name": "Batch transaction",
+ "aka": [
+  "Batched calls"
+ ],
+ "when": "later",
+ "say": "One click instead of approve, then swap",
+ "what": "Several calls sent together and confirmed once. Where the wallet supports atomic batches they all happen or none do; otherwise some can go through and others fail.",
+ "tell": "Ethereum: ask with wallet_sendCalls (EIP-5792), read the wallet's capabilities first, set atomicRequired when a half-done batch would be harmful, and fall back to separate transactions. Show every action in the batch before signing. Solana transactions already hold many instructions.",
+ "words": "batched calls one click approve and swap bundle actions atomic eip5792 sendcalls",
+ "image": "pictures/transaction-batching.svg",
+ "try": {
+  "off": "pictures/transaction-batching-off.svg",
+  "on": "pictures/transaction-batching-on.svg",
+  "see": "Approve then swap: two pop-ups become one."
+ },
+ "url": "https://eips.ethereum.org/EIPS/eip-5792",
+ "links": [
+  "eip-7702",
+  "multicall",
+  "smart-account"
+ ],
+ "pick": "Pick this to cut repeated confirm pop-ups.",
+ "next": [
+  {
+   "ask": "What lets the account batch?",
+   "of": [
+    "eip-7702",
+    "erc-4337"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

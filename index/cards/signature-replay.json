@@ -1,0 +1,50 @@
+{
+ "id": "signature-replay",
+ "topic": "contract-security",
+ "name": "Signature replay",
+ "when": "now",
+ "say": "My signed OK got used a second time",
+ "what": "A signature that doesn't say “once only” can be submitted again and repeat the payment or action. It affects anything that accepts signed messages off-chain and checks them on-chain.",
+ "tell": "Put a one-time number (nonce), an expiry, the chain ID and the verifying contract inside every signed message, and mark the nonce used before acting. Solidity: sign typed data with EIP-712 and use OpenZeppelin Nonces. Test that the second use fails.",
+ "words": "reuse signed message twice nonce eip-712 permit used again double spend approval off chain",
+ "image": "pictures/signature-replay.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-712",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. Reusable, reviewed guards."
+  }
+ ],
+ "links": [
+  "cross-chain-replay",
+  "signature-malleability",
+  "erc-2612"
+ ],
+ "try": {
+  "off": "pictures/signature-replay-off.svg",
+  "on": "pictures/signature-replay-on.svg",
+  "see": "The same signed slip is handed in again. With a number on it, it bounces."
+ },
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "openzeppelin-contracts",
+    "typed-data-signing"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "foundry",
+    "fuzz-testing-contracts",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

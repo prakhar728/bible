@@ -1,0 +1,18 @@
+{
+ "id": "stuck-transaction",
+ "topic": "chain-basics",
+ "name": "Stuck transaction",
+ "when": "now",
+ "say": "It has said pending for an hour",
+ "what": "A sent transaction that is not getting into a block, often because its fee is too low or an earlier one is still waiting. You can often replace it with a higher fee, but cancelling only works while it is still pending.",
+ "tell": "Show pending transactions with their age and offer speed up and cancel: resend with the same nonce and a clearly higher fee (start with at least 10% more on both fees). On Solana, rebuild with a fresh blockhash once the old one expires. Never just send a second payment.",
+ "words": "pending forever speed up cancel replace by fee low gas not confirming rbf",
+ "image": "pictures/stuck-transaction.svg",
+ "url": "https://support.metamask.com/manage-crypto/transactions/how-to-speed-up-or-cancel-a-pending-transaction/",
+ "links": [
+  "nonce-transaction",
+  "priority-fee",
+  "mempool"
+ ],
+ "colour": "#74a9f7"
+}

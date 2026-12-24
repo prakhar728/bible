@@ -1,0 +1,32 @@
+{
+ "id": "aptos",
+ "topic": "chains",
+ "name": "Aptos",
+ "when": "either",
+ "say": "Run lots of payments at the same time",
+ "what": "A chain using the Move language that runs transactions in parallel by guessing they won’t clash, then redoing any that did. Fees are paid in APT. The catch: its Move differs from Sui’s, so code does not carry across.",
+ "tell": "Build on Aptos: write Move modules, pay gas in APT, test with Move unit tests and on testnet. Avoid one shared counter or balance that every transaction writes to, since that forces them to run one by one.",
+ "words": "apt move block-stm parallel resources layer 1",
+ "url": "https://aptos.dev/network/blockchain/execution",
+ "pick": "Pick this for Move with account-style storage.",
+ "image": "pictures/aptos.svg",
+ "links": [
+  "aptos-ts-sdk",
+  "parallel-execution",
+  "aptos-fungible-asset"
+ ],
+ "try": {
+  "off": "pictures/aptos-off.svg",
+  "on": "pictures/aptos-on.svg",
+  "see": "Off, one at a time. On, all run at once and only the clashing one is redone."
+ },
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "aptos-move"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

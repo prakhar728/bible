@@ -1,0 +1,23 @@
+{
+ "id": "compiler-version",
+ "topic": "chain-languages",
+ "name": "Compiler version",
+ "when": "now",
+ "say": "Lock which compiler builds my contract",
+ "what": "Different compiler releases can produce different code, and some have known security bugs. A loose version line lets a later build differ from the one you tested and reviewed.",
+ "tell": "Pin one exact compiler version in the source and the build config, with optimiser and target settings committed. Check that version against the compiler's known-bugs list, and upgrade on purpose: rerun all tests and review the change.",
+ "words": "pragma solc pin lock reproducible build toolchain known bugs optimiser",
+ "image": "pictures/compiler-version.svg",
+ "try": {
+  "off": "pictures/compiler-version-off.svg",
+  "on": "pictures/compiler-version-on.svg",
+  "see": "A loose version builds two different results. Pinned, both builds match."
+ },
+ "url": "https://docs.soliditylang.org/en/latest/layout-of-source-files.html",
+ "links": [
+  "bytecode",
+  "source-verification",
+  "solidity"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "litesvm",
+ "topic": "contract-testing",
+ "name": "LiteSVM",
+ "when": "either",
+ "say": "Test my Solana program in milliseconds",
+ "what": "For Solana programs: a small Solana runtime inside your test, in Rust, TypeScript or Python, so there is no validator to start. It is not a whole network, so RPC behaviour needs another tool.",
+ "tell": "Write Solana program tests with LiteSVM: load the built program file, fund test accounts, send transactions and assert on account data. Test the refused cases too: wrong signer, wrong account, too little money.",
+ "words": "solana fast in process vm rust anchor tests svm",
+ "image": "pictures/litesvm.svg",
+ "url": "https://www.litesvm.com/docs/getting-started",
+ "ready": [
+  {
+   "name": "LiteSVM",
+   "by": "LiteSVM team",
+   "url": "https://www.litesvm.com/",
+   "code": "https://github.com/LiteSVM/litesvm",
+   "licence": "Apache-2.0",
+   "note": "Solana. Rust, TS and Python tests."
+  }
+ ],
+ "links": [
+  "mollusk",
+  "anchor",
+  "surfpool"
+ ],
+ "pick": "The usual start. Anchor’s new-project template uses it.",
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "missing-signer-check",
+    "account-substitution",
+    "crucible",
+    "smart-contract-audit"
+   ],
+   "maybe": true
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "storage-collision",
+ "topic": "contract-security",
+ "name": "Storage collision",
+ "when": "later",
+ "say": "My upgrade scrambled everyone’s balances",
+ "what": "In a proxy setup the saved data stays while the code changes, and variables are found by position. A new version that reorders or inserts one reads another's data. Mostly an Ethereum-style problem.",
+ "tell": "Only add new variables after the old ones, never reorder, remove or change their types, or use namespaced storage (ERC-7201). Run a storage layout check against the live version before every upgrade, then rehearse the upgrade on a fork.",
+ "words": "storage layout slot clash upgrade corrupted data order proxy erc-7201 overwrite",
+ "image": "pictures/storage-collision.svg",
+ "url": "https://docs.openzeppelin.com/upgrades-plugins/proxies",
+ "ready": [
+  {
+   "name": "OpenZeppelin Upgrades",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/upgrades-plugins/",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-upgrades",
+   "licence": "MIT",
+   "note": "Foundry and Hardhat. Checks layouts."
+  }
+ ],
+ "links": [
+  "upgradeable-contract",
+  "delegatecall-risk",
+  "openzeppelin-contracts"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "openzeppelin-contracts",
+    "upgrade-safety-check"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "upgrade-safety-check",
+    "slither",
+    "fork-testing",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

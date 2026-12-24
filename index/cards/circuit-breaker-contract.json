@@ -1,0 +1,33 @@
+{
+ "id": "circuit-breaker-contract",
+ "topic": "contract-security",
+ "name": "Withdrawal limit",
+ "when": "later",
+ "say": "Don’t let it all drain in one go",
+ "what": "A cap on how much can leave in a stretch of time, or a trip switch when outflows look wrong. It doesn't fix the bug, but it can turn a total loss into a partial one.",
+ "tell": "Cap outflow per time window with a bucket that refills, sized well above normal use, and pause or queue what goes over. Decide who can reset it and make sure honest users can still get out. Test that splitting into many small withdrawals doesn't dodge it.",
+ "words": "rate limit outflow cap emergency stop drain limit bucket",
+ "image": "pictures/circuit-breaker-contract.svg",
+ "url": "https://docs.chain.link/ccip/evm/concepts/cross-chain-token/rate-limits/overview",
+ "links": [
+  "pausable",
+  "spending-limit-wallet",
+  "contract-monitoring"
+ ],
+ "pick": "Pick this when you hold a large pot and can’t patch quickly.",
+ "try": {
+  "off": "pictures/circuit-breaker-contract-off.svg",
+  "on": "pictures/circuit-breaker-contract-on.svg",
+  "see": "A thief opens the tap. With a limit only a little gets out."
+ },
+ "next": [
+  {
+   "ask": "What raises the alarm or pauses it?",
+   "of": [
+    "contract-monitoring",
+    "pausable"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

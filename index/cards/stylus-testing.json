@@ -1,0 +1,28 @@
+{
+ "id": "stylus-testing",
+ "topic": "contract-testing",
+ "name": "Stylus tests",
+ "when": "either",
+ "say": "Test my Rust contract for Arbitrum",
+ "what": "For Stylus, Arbitrum’s Rust contracts: plain cargo test with a pretend chain from the Stylus SDK. Note: new Stylus contracts can’t be activated (switched on) on Arbitrum One or Nova; the pause began in October 2026.",
+ "tell": "Before choosing Stylus, read Arbitrum’s pause notice and confirm you can activate where you plan to launch. Test logic with cargo test and the SDK’s TestVM, then test calls on a real node, since TestVM only imitates the chain.",
+ "words": "arbitrum stylus rust wasm testvm cargo testing",
+ "image": "pictures/stylus-testing.svg",
+ "url": "https://docs.arbitrum.io/stylus/fundamentals/testing-contracts",
+ "links": [
+  "stylus",
+  "arbitrum",
+  "foundry"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "smart-contract-audit",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "allowlist",
+ "topic": "tokens-dao",
+ "name": "Allowlist",
+ "when": "either",
+ "say": "Let these people buy before everyone else",
+ "what": "A list of wallets allowed to mint or claim, often early. Stored on-chain in full it gets costly, so projects keep one fingerprint of the list and each wallet proves it's on it.",
+ "tell": "Gather addresses with a clear closing date, remove duplicates, set a limit per wallet, and check membership in the contract with a Merkle proof, not only on the website. Publish how places were given out. Solana: Candy Machine's Allow List guard.",
+ "words": "whitelist presale early access list wallets priority mint guest list",
+ "image": "pictures/allowlist.svg",
+ "try": {
+  "off": "pictures/allowlist-off.svg",
+  "on": "pictures/allowlist-on.svg",
+  "see": "A queue at the early sale. On, only names on the list get through."
+ },
+ "url": "https://www.metaplex.com/docs/smart-contracts/candy-machine/guards/allow-list",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/utilities",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. MerkleProof checks the list."
+  }
+ ],
+ "links": [
+  "merkle-tree",
+  "nft-mint",
+  "merkle-airdrop"
+ ],
+ "colour": "#ee8db6"
+}

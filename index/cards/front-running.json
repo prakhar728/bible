@@ -1,0 +1,36 @@
+{
+ "id": "front-running",
+ "topic": "contract-security",
+ "name": "Front-running",
+ "when": "later",
+ "say": "Bots see my move and jump ahead of me",
+ "what": "While a transaction waits to be included, others can read it, copy the idea and pay to go first. It hits trades, auctions, name claims and reward claims, mostly where waiting transactions are public.",
+ "tell": "Assume every transaction is read before it lands. Don't let the first sender of a secret answer win: use commit then reveal, limits the user sets (minimum received, deadline), or batch the orders. For users trading on Ethereum, offer a private transaction route.",
+ "words": "frontrunning bot copies my mempool sniping jumps the gas auction mev",
+ "image": "pictures/front-running.svg",
+ "url": "https://docs.flashbots.net/flashbots-protect/overview",
+ "links": [
+  "mev",
+  "sandwich-attack",
+  "mempool"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "private-mempool",
+    "batch-auction",
+    "commitment-scheme",
+    "slippage-tolerance"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "fork-testing",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

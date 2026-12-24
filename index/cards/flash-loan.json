@@ -1,0 +1,31 @@
+{
+ "id": "flash-loan",
+ "topic": "defi",
+ "name": "Flash loan",
+ "when": "later",
+ "say": "Borrow millions and repay it instantly",
+ "what": "A loan with no collateral that must be repaid, with any fee, inside the same transaction, or the whole thing is undone. Useful for swaps and refinancing. Attackers use it to get huge sums for one moment.",
+ "seen": "Aave made flash loans popular.",
+ "tell": "Use it only from your own contract: borrow, act, then approve repayment plus the fee before the call ends. Check that the callback's caller and initiator are who you expect. Assume any attacker can have huge funds for one transaction. Rules differ by country.",
+ "words": "uncollateralised instant loan atomic borrow without money arbitrage",
+ "image": "pictures/flash-loan.svg",
+ "url": "https://aave.com/docs/aave-v3/guides/flash-loans",
+ "links": [
+  "defi-lending",
+  "twap-oracle",
+  "reentrancy"
+ ],
+ "pick": "Only for code that borrows and repays in one go.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "flash-loan-attack",
+    "reentrancy",
+    "access-control-bug"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

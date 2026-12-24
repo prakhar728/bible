@@ -1,0 +1,55 @@
+{
+ "id": "zk-circuit",
+ "topic": "zero-knowledge",
+ "name": "Circuit",
+ "when": "now",
+ "say": "Turn my rule into maths a proof can check",
+ "what": "The program you want to prove, rewritten as fixed steps of adding and multiplying numbers. No open-ended loops: its size is set when you build it, and every branch is paid for.",
+ "tell": "Write down what the proof claims, what stays private and what is public. Check which curve your tool uses before you start: several default to BN254, now treated as insecure. Write the smallest circuit that enforces the claim and test that wrong inputs fail.",
+ "words": "arithmetic circuit zk program gates wires dsl write a proof",
+ "image": "pictures/zk-circuit.svg",
+ "aka": [
+  "Arithmetic circuit"
+ ],
+ "url": "https://github.com/iden3/circom/blob/master/mkdocs/docs/background/background.md",
+ "links": [
+  "constraint-system",
+  "witness",
+  "bn254"
+ ],
+ "next": [
+  {
+   "ask": "What do you want to prove?",
+   "of": [
+    "zk-membership",
+    "range-proof",
+    "zk-identity",
+    "zk-voting",
+    "shielded-pool",
+    "zk-coprocessor",
+    "zkml",
+    "private-smart-contract"
+   ]
+  },
+  {
+   "ask": "Which language?",
+   "of": [
+    "o1js",
+    "gnark",
+    "zkvm",
+    "halo2",
+    "circom",
+    "noir"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "bn254",
+    "under-constrained-circuit"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

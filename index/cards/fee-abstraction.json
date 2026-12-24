@@ -1,0 +1,37 @@
+{
+ "id": "fee-abstraction",
+ "topic": "crypto-payments",
+ "name": "Pay fees in any token",
+ "aka": [
+  "Gas abstraction"
+ ],
+ "when": "either",
+ "say": "Pay the gas fee in dollars",
+ "what": "Normally you need the chain's own coin to send anything. Here a sponsor pays that fee, and either absorbs it or takes some of your token instead. Someone still pays, and abuse must be limited.",
+ "tell": "EVM chains: use an ERC-4337 paymaster or EIP-7702 account. Solana: set your server as fee payer (Kora runs one). Allow only the calls you intend, cap spend per user and in total, rate limit, and show the user any fee taken in their token.",
+ "words": "gas fees in usdc gasless sponsored fees no native coin fee payer paymaster",
+ "image": "pictures/fee-abstraction.svg",
+ "try": {
+  "off": "pictures/fee-abstraction-off.svg",
+  "on": "pictures/fee-abstraction-on.svg",
+  "see": "The wallet has dollars but no gas coin. Off, it's stuck. On, it goes."
+ },
+ "links": [
+  "paymaster",
+  "gas-fee",
+  "gasless-transaction"
+ ],
+ "url": "https://docs.erc4337.io/paymasters/index.html",
+ "next": [
+  {
+   "ask": "How will you do it?",
+   "of": [
+    "paymaster",
+    "erc-4337",
+    "eip-7702",
+    "gasless-transaction"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

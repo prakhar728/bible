@@ -1,0 +1,30 @@
+{
+ "id": "restaking",
+ "topic": "defi",
+ "name": "Restaking",
+ "when": "later",
+ "say": "Use my staked coins to secure more things",
+ "what": "Already staked coins are pledged again to secure other services, for extra rewards. The same money now carries more ways to be slashed, meaning taken as a penalty, and withdrawals take longer.",
+ "tell": "Show every service the stake secures, its operator, slashing conditions, extra rewards and the withdrawal wait. Make opting in an explicit choice per service, and never present rewards without the added risk. Rules differ by country.",
+ "words": "eigenlayer avs restake lrt shared security extra yield on staked eth",
+ "image": "pictures/restaking.svg",
+ "url": "https://ethereum.org/restaking/",
+ "links": [
+  "staking",
+  "liquid-staking",
+  "apr-vs-apy"
+ ],
+ "pick": "Only if you accept extra penalty risk for extra reward.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "slashing",
+    "depeg",
+    "key-compromise"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

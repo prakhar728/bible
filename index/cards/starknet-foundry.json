@@ -1,0 +1,46 @@
+{
+ "id": "starknet-foundry",
+ "topic": "contract-testing",
+ "name": "Starknet Foundry",
+ "when": "either",
+ "say": "Test my Cairo contract",
+ "what": "The usual testing toolkit for Cairo contracts on Starknet: snforge runs tests, including fuzz tests and forks of the live network; sncast sends transactions. It is separate from Ethereum’s Foundry.",
+ "tell": "Set up Starknet Foundry next to Scarb: create the project with snforge new and run snforge test. Mark tests with #[fuzzer] to try random inputs, and #[fork] to test against live contracts.",
+ "words": "snforge sncast cairo starknet testing zk rollup contract tests",
+ "image": "pictures/starknet-foundry.svg",
+ "url": "https://foundry-rs.github.io/starknet-foundry/",
+ "ready": [
+  {
+   "name": "Starknet Foundry",
+   "by": "foundry-rs",
+   "url": "https://foundry-rs.github.io/starknet-foundry/",
+   "code": "https://github.com/foundry-rs/starknet-foundry",
+   "licence": "MIT",
+   "note": "Cairo on Starknet. Tests and deploys."
+  }
+ ],
+ "links": [
+  "scarb",
+  "cairo",
+  "starknet"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "fuzz-testing-contracts",
+    "fork-testing",
+    "smart-contract-audit"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you ship it?",
+   "of": [
+    "testnet-faucet",
+    "mainnet-launch-checklist"
+   ]
+  }
+ ]
+}

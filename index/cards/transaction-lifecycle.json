@@ -1,0 +1,18 @@
+{
+ "id": "transaction-lifecycle",
+ "topic": "crypto-apps",
+ "name": "Transaction status",
+ "when": "now",
+ "say": "Did my transaction actually go through?",
+ "what": "Sent isn't done. A transaction waits, lands in a block, then becomes hard or impossible to reverse. It can also fail inside a block and still cost a fee, get replaced, or expire.",
+ "tell": "Track each transaction by hash or signature: submitted, included, succeeded or reverted, final. Read the receipt status, don't assume. Handle replacement and timeouts, resume tracking after a page reload, and on Solana rebuild only once the blockhash has expired (150 blocks).",
+ "words": "tx status pending confirmed failed receipt tracking hash stuck waiting",
+ "image": "pictures/transaction-lifecycle.svg",
+ "url": "https://viem.sh/docs/actions/public/waitForTransactionReceipt",
+ "links": [
+  "finality",
+  "stuck-transaction",
+  "optimistic-ui-chain"
+ ],
+ "colour": "#74a9f7"
+}

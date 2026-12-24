@@ -1,0 +1,48 @@
+{
+ "id": "plutus",
+ "topic": "chain-languages",
+ "name": "Plutus",
+ "aka": [
+  "Plinth",
+  "Plutus Tx"
+ ],
+ "when": "later",
+ "say": "Write Cardano contracts in Haskell",
+ "what": "Cardano's own platform: you write validators in Plinth (formerly Plutus Tx), a subset of Haskell, compiled to the low-level Plutus Core the chain runs. Powerful, with a steep climb if Haskell is new to you.",
+ "tell": "Write the Cardano validators in Plinth and compile to Plutus Core. Keep them small, property-test the refusals, measure script size and execution cost against the chain's limits, and write the off-chain transaction code separately.",
+ "words": "cardano haskell plinth plutus tx core validator functional contract",
+ "image": "pictures/plutus.svg",
+ "url": "https://plutus.cardano.intersectmbo.org/docs/",
+ "links": [
+  "aiken",
+  "utxo"
+ ],
+ "pick": "Pick this if your team already writes Haskell.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "fuzz-testing-contracts",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "denial-of-service-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

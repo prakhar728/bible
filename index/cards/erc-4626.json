@@ -1,0 +1,61 @@
+{
+ "id": "erc-4626",
+ "topic": "contract-types",
+ "name": "ERC-4626 vault",
+ "when": "either",
+ "say": "Put money in, get shares of the pot",
+ "what": "A standard vault: deposit one token, receive share tokens, and redeem them later for your part of whatever the pot holds. In a nearly empty vault, a trick with rounding can steal the next deposit.",
+ "tell": "Use an audited ERC-4626 base. Protect the first deposit against the inflation attack (virtual shares, or a seed deposit), round in the vault's favour, and let users set the minimum shares they accept. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "erc4626 pooled shares yield pool withdraw redeem earn strategy",
+ "image": "pictures/erc-4626.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-4626",
+ "try": {
+  "off": "pictures/erc-4626-off.svg",
+  "on": "pictures/erc-4626-on.svg",
+  "see": "A tiny first deposit. Off, the next person's money is skimmed. On, shares stay fair."
+ },
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/erc4626",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. Has virtual-share protection."
+  }
+ ],
+ "links": [
+  "yield-vault",
+  "erc-20"
+ ],
+ "next": [
+  {
+   "ask": "Which chain?",
+   "of": [
+    "base",
+    "arbitrum",
+    "ethereum",
+    "polygon",
+    "optimism"
+   ]
+  },
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "first-depositor-attack",
+    "rounding-error-contract",
+    "reentrancy",
+    "oracle-manipulation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

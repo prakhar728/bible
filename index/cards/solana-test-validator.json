@@ -1,0 +1,38 @@
+{
+ "id": "solana-test-validator",
+ "topic": "contract-testing",
+ "name": "solana-test-validator",
+ "when": "either",
+ "say": "Run a whole Solana node on my laptop",
+ "what": "Solana’s own one-node test network, shipped with its command line tools: real RPC, free airdrops, accounts cloned from live clusters. Slower to start and use than in-process test libraries.",
+ "tell": "Use solana-test-validator when a test needs real RPC behaviour: start it, clone the outside programs and accounts you need with --clone, then run client tests against localhost. Use LiteSVM or Mollusk for the rest.",
+ "words": "local validator localnet agave solana cli node rpc",
+ "image": "pictures/solana-test-validator.svg",
+ "url": "https://docs.anza.xyz/cli/examples/test-validator",
+ "ready": [
+  {
+   "name": "Agave",
+   "by": "Anza",
+   "url": "https://docs.anza.xyz/cli/examples/test-validator",
+   "code": "https://github.com/anza-xyz/agave",
+   "licence": "Apache-2.0",
+   "note": "The official validator code."
+  }
+ ],
+ "links": [
+  "surfpool",
+  "litesvm",
+  "testnet"
+ ],
+ "pick": "Pick this to match the official node, not for speed.",
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What next?",
+   "of": [
+    "testnet-faucet",
+    "deploy-script"
+   ]
+  }
+ ]
+}

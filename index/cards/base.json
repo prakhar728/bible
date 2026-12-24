@@ -1,0 +1,46 @@
+{
+ "id": "base",
+ "topic": "chains",
+ "name": "Base",
+ "when": "either",
+ "say": "A cheap chain from the Coinbase people",
+ "what": "A layer 2 chain started by Coinbase: it runs Ethereum-style contracts, charges fees in ETH and settles to Ethereum. The catch: one company-run sequencer orders the transactions, so you trust it to stay up and include you.",
+ "tell": "Deploy on Base: use normal Ethereum tools and Solidity, test on Base Sepolia, pay fees in ETH. Show users that a fast confirmation is not yet final on Ethereum, and that withdrawing back to Ethereum can take days.",
+ "words": "coinbase l2 rollup cheap consumer apps onchain apps",
+ "url": "https://docs.base.org/get-started/base",
+ "pick": "Pick this L2 to reach people who already use Coinbase.",
+ "image": "pictures/base.svg",
+ "links": [
+  "ethereum",
+  "rollup-sequencer",
+  "optimism"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you connect to it?",
+   "of": [
+    "viem",
+    "ethers",
+    "wagmi",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "Which token type?",
+   "of": [
+    "erc-20",
+    "erc-721",
+    "erc-1155"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

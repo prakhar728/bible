@@ -1,0 +1,29 @@
+{
+ "id": "jolt",
+ "topic": "zero-knowledge",
+ "name": "Jolt",
+ "when": "either",
+ "say": "A newer zkVM built on lookup tables",
+ "what": "A RISC-V zkVM from a16z that replaces most hand-built rules with lookups in giant tables, aiming to be simple and fast. Its own README says it is alpha, unaudited and not for production.",
+ "tell": "Use Jolt for experiments only until it says otherwise. Its default commitment (Dory) runs on BN254, which should be treated as insecure: enable the bls12-381 feature of jolt-sdk. Its lattice option (Akita) does not yet hide your inputs.",
+ "words": "a16z lookup sumcheck virtual machine risc-v experimental",
+ "image": "pictures/jolt.svg",
+ "pick": "Pick this to experiment, not to protect money yet.",
+ "ready": [
+  {
+   "name": "Jolt",
+   "by": "a16z",
+   "url": "https://jolt.a16zcrypto.com/",
+   "code": "https://github.com/a16z/jolt",
+   "licence": "Apache-2.0",
+   "note": "Alpha, unaudited. Also MIT."
+  }
+ ],
+ "url": "https://jolt.a16zcrypto.com/",
+ "links": [
+  "sp1",
+  "risc-zero",
+  "bn254"
+ ],
+ "colour": "#a793f5"
+}

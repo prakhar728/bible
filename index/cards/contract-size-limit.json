@@ -1,0 +1,18 @@
+{
+ "id": "contract-size-limit",
+ "topic": "chain-languages",
+ "name": "Contract size limit",
+ "when": "later",
+ "say": "Why is my contract too big to deploy?",
+ "what": "Ethereum refuses a contract over 24,576 bytes of compiled code, often discovered only at deploy time. The Glamsterdam upgrade, expected in 2027, is set to raise this to 65,536 bytes: check it is live. Other chains set their own limits.",
+ "tell": "Print compiled contract sizes in the build and fail it near the target chain's limit. Shrink by removing unused code, using custom errors and libraries, or split features across contracts; use a proxy pattern only if you accept its risks.",
+ "words": "too large deploy error eip-170 24kb max code size split proxy library",
+ "image": "pictures/contract-size-limit.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-170",
+ "links": [
+  "bytecode",
+  "diamond-proxy",
+  "minimal-proxy"
+ ],
+ "colour": "#74a9f7"
+}

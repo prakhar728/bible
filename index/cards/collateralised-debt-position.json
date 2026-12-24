@@ -1,0 +1,35 @@
+{
+ "id": "collateralised-debt-position",
+ "topic": "defi",
+ "name": "Debt position (CDP)",
+ "aka": [
+  "Collateralised debt position",
+  "Vault",
+  "Trove"
+ ],
+ "when": "later",
+ "say": "Lock my coins and create dollars from them",
+ "what": "You lock crypto and the protocol mints new stablecoins to you as a loan. Repay them to get your coins back. If the collateral falls too far you can lose much of it. Some call it a vault or trove.",
+ "tell": "Track collateral and debt per position, add interest to the debt, enforce a minimum ratio and minimum debt, and burn repaid coins. Show the liquidation price before opening. Lending and stablecoin rules differ by country.",
+ "words": "cdp mint dollars vault trove maker borrow against crypto self loan",
+ "image": "pictures/collateralised-debt-position.svg",
+ "url": "https://docs.liquity.org/v2-faq/borrowing-and-liquidations",
+ "links": [
+  "crypto-backed-stablecoin",
+  "overcollateralised",
+  "liquidation"
+ ],
+ "pick": "To borrow newly made stablecoins instead of from other people.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "liquidation",
+    "oracle-manipulation",
+    "depeg"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

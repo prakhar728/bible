@@ -1,0 +1,33 @@
+{
+ "id": "private-payment",
+ "topic": "crypto-payments",
+ "name": "Private payment",
+ "when": "later",
+ "say": "Pay without everyone seeing it",
+ "what": "On most chains anyone can see who paid whom and how much. Private methods hide the receiver, the amounts or the whole link. Each hides different things, and none hides everything.",
+ "tell": "Write down what must be hidden and from whom, then pick the method for that. Remember leaks around it: IP address, timing, round amounts, cash-in and cash-out. For a private pool, don't default to BN254 proofs: check the curve and the project's notice. Privacy tools are restricted in some places: check the law.",
+ "words": "anonymous crypto payment hide amount hide sender privacy coin confidential",
+ "image": "pictures/private-payment.svg",
+ "try": {
+  "off": "pictures/private-payment-off.svg",
+  "on": "pictures/private-payment-on.svg",
+  "see": "An onlooker watches the chain. On, the names and amount are hidden."
+ },
+ "links": [
+  "bn254",
+  "zero-knowledge-proof"
+ ],
+ "url": "https://ethereum.org/privacy/",
+ "next": [
+  {
+   "ask": "What should stay hidden?",
+   "of": [
+    "stealth-address",
+    "shielded-pool",
+    "zcash",
+    "monero"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

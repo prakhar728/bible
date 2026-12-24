@@ -1,0 +1,31 @@
+{
+ "id": "lock-and-mint",
+ "topic": "chain-scaling",
+ "name": "Lock-and-mint bridge",
+ "when": "either",
+ "say": "Freeze my coin here, give me a copy there",
+ "what": "The bridge holds your token on one chain and creates a stand-in on the other. Going back destroys the stand-in and releases the original. The locked pile is a big target: if it is drained, the copies are backed by nothing.",
+ "tell": "Lock tokens in an audited vault on the home chain and mint the copy only after verifying the lock. Keep total copies no larger than the locked amount and alert if they differ. Add per-hour limits and a pause.",
+ "words": "vault mint copy collateral peg portal custody",
+ "image": "pictures/lock-and-mint.svg",
+ "url": "https://ethereum.org/developers/docs/bridges/",
+ "links": [
+  "wrapped-token",
+  "burn-and-mint",
+  "bridge-rate-limit"
+ ],
+ "pick": "Pick when the token already exists and you can't mint it elsewhere.",
+ "next": [
+  {
+   "ask": "Which tool moves it?",
+   "of": [
+    "chainlink-ccip",
+    "layerzero",
+    "wormhole",
+    "hyperlane",
+    "axelar"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "address-checksum",
+ "topic": "crypto-apps",
+ "name": "Address checksum",
+ "when": "now",
+ "say": "Stop money going to a mistyped address",
+ "what": "Many addresses carry a built-in check, so a typo can be spotted before sending. On Ethereum it hides in the capital letters; an all-lowercase address carries no check, and a valid address may still be the wrong person.",
+ "tell": "Validate every pasted or scanned address for the chosen chain before enabling Send (viem: isAddress; getAddress only reformats and won't reject a bad checksum). Show the checksummed form, and have people compare more than the first and last characters.",
+ "words": "validate wallet address typo eip-55 mixed case wrong paste bech32 verify",
+ "image": "pictures/address-checksum.svg",
+ "aka": [
+  "ERC-55"
+ ],
+ "try": {
+  "off": "pictures/address-checksum-off.svg",
+  "on": "pictures/address-checksum-on.svg",
+  "see": "Off, a one-letter typo is sent anyway. On, the form catches it first."
+ },
+ "url": "https://eips.ethereum.org/EIPS/eip-55",
+ "links": [
+  "address-poisoning",
+  "public-address",
+  "ens-name"
+ ],
+ "colour": "#74a9f7"
+}

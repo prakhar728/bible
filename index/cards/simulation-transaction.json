@@ -1,0 +1,33 @@
+{
+ "id": "simulation-transaction",
+ "topic": "contract-testing",
+ "name": "Transaction simulation",
+ "when": "now",
+ "say": "Show what will happen before I sign",
+ "what": "The app or wallet runs your transaction on a copy of the chain first and shows balance changes or the error. The chain can change before the real one lands, and a hostile contract may behave differently.",
+ "tell": "Before asking a user to sign, simulate the transaction (EVM: eth_call or a simulation service such as Tenderly; Solana: simulateTransaction), show what goes out and what comes in, and block ones that would fail.",
+ "words": "preview simulate tx balance changes before signing wallet warning eth_call",
+ "image": "pictures/simulation-transaction.svg",
+ "try": {
+  "off": "pictures/simulation-transaction-off.svg",
+  "on": "pictures/simulation-transaction-on.svg",
+  "see": "Same Sign button. On, you see 100 coins would leave before you press it."
+ },
+ "url": "https://docs.tenderly.co/simulations/overview",
+ "links": [
+  "clear-signing",
+  "wallet-drainer",
+  "gas-estimation"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Protecting people from what?",
+   "of": [
+    "wallet-drainer",
+    "approval-phishing",
+    "honeypot-contract"
+   ]
+  }
+ ]
+}

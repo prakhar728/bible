@@ -1,0 +1,33 @@
+{
+ "id": "agent-spending-policy",
+ "topic": "crypto-payments",
+ "name": "Agent spending policy",
+ "when": "now",
+ "say": "Stop my bot spending too much",
+ "what": "Rules checked before the wallet signs: how much, to whom, on which network, until when. They must sit outside the model. An instruction in a prompt is a request, not a limit.",
+ "tell": "Enforce in the signer or the contract: a cap per payment and per day, allowed recipients, tokens and networks, and an expiry. Refuse anything no rule allows, and check your provider's default does the same. Test that over-limit requests really fail.",
+ "words": "budget limit allowance cap my bot's spending policy engine permissions",
+ "image": "pictures/agent-spending-policy.svg",
+ "try": {
+  "off": "pictures/agent-spending-policy-off.svg",
+  "on": "pictures/agent-spending-policy-on.svg",
+  "see": "The bot keeps asking. On, payments past the limit bounce off."
+ },
+ "links": [
+  "agent-wallet",
+  "session-key"
+ ],
+ "url": "https://docs.privy.io/controls/policies/overview",
+ "pick": "Pick this before any agent can sign a payment.",
+ "next": [
+  {
+   "ask": "Where is the limit enforced?",
+   "of": [
+    "server-wallet",
+    "session-key",
+    "spending-limit-wallet"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "aptos-move",
+ "topic": "chain-languages",
+ "name": "Move on Aptos",
+ "when": "either",
+ "say": "Write a contract for Aptos",
+ "what": "Aptos contracts are written in Move, where assets are resources that can't be copied or thrown away by accident. Data sits under accounts and in objects. It comes with a prover that checks rules you write mathematically.",
+ "tell": "Write the Aptos modules in Move. Store assets as resources or objects, check the signer on every entry function, use the current Aptos token standards, write unit tests with aptos move test, and state key invariants for the Move Prover.",
+ "words": "aptos contract resource module safe assets proofs",
+ "image": "pictures/aptos-move.svg",
+ "url": "https://aptos.dev/build/smart-contracts",
+ "links": [
+  "sui-move",
+  "object-model",
+  "aptos-fungible-asset"
+ ],
+ "pick": "The language for Aptos.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "aptos-move-test",
+    "move-prover",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

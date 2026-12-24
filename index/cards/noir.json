@@ -1,0 +1,46 @@
+{
+ "id": "noir",
+ "topic": "chain-languages",
+ "name": "Noir",
+ "when": "later",
+ "say": "Prove something without showing the secret",
+ "what": "A Rust-like language for zero-knowledge programs: prove something while hiding the inputs. Its default proving backend uses the BN254 curve, which the Ethereum Foundation said in December 2026 to treat as insecure. A forgotten rule also lets false claims pass.",
+ "tell": "Read the BN254 warning and your backend's notices first. Don't protect money or secrets with BN254 proofs: pick a different curve or proof system, or wait. Mark private and public inputs, constrain every value, test that false statements fail, block replays.",
+ "words": "zero knowledge zk proof circuit private inputs aztec verifier nargo",
+ "image": "pictures/noir.svg",
+ "url": "https://noir-lang.org/docs/",
+ "links": [
+  "bn254",
+  "zk-circuit",
+  "verifier-contract"
+ ],
+ "pick": "Readable start for ZK. Check the BN254 warning before shipping.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "nargo-test",
+    "fuzz-testing-contracts"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "under-constrained-circuit",
+    "bn254",
+    "proof-replay"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

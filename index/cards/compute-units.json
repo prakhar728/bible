@@ -1,0 +1,18 @@
+{
+ "id": "compute-units",
+ "topic": "chain-basics",
+ "name": "Compute units",
+ "when": "later",
+ "say": "My transaction ran out of budget",
+ "what": "Solana's measure of how much work a transaction does. Every transaction has a ceiling, 1.4 million at most, and fails if it goes over. Asking for more than you use can raise the priority fee you pay.",
+ "tell": "Solana: simulate the transaction and set the compute unit limit to the measured use plus about 10%, then add the priority fee (a price per unit in legacy and v0 transactions, a total amount in v1). If one transaction cannot fit, split the job into safe steps.",
+ "words": "solana cu budget exceeded compute budget out of compute limit instruction cost",
+ "image": "pictures/compute-units.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/core/fees/compute-budget.mdx",
+ "links": [
+  "priority-fee",
+  "gas-fee",
+  "solana"
+ ],
+ "colour": "#74a9f7"
+}

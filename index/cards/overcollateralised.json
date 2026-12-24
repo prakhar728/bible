@@ -1,0 +1,35 @@
+{
+ "id": "overcollateralised",
+ "topic": "defi",
+ "name": "Overcollateralised loan",
+ "when": "either",
+ "say": "Why lock $150 to borrow $100?",
+ "what": "You lock more value than you borrow, so the lender is covered without knowing who you are. The spare amount absorbs price falls. A big or fast enough fall still gets you liquidated.",
+ "tell": "Require collateral worth clearly more than the loan, with the ratio set per token. Show the current ratio, the liquidation point and how far the price can fall, and warn well before it. Rules differ by country.",
+ "words": "over collateralized borrow less than you lock no credit check ltv crypto loan buffer",
+ "image": "pictures/overcollateralised.svg",
+ "try": {
+  "off": "pictures/overcollateralised-off.svg",
+  "on": "pictures/overcollateralised-on.svg",
+  "see": "The price drops the same way. Off, the loan is left uncovered. On, the buffer holds."
+ },
+ "url": "https://aave.com/help/borrowing/borrow-tokens",
+ "links": [
+  "collateral",
+  "health-factor",
+  "collateralised-debt-position"
+ ],
+ "pick": "The usual choice. Pick it for any loan to strangers.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "liquidation",
+    "bad-debt",
+    "oracle-manipulation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

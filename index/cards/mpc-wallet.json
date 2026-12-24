@@ -1,0 +1,24 @@
+{
+ "id": "mpc-wallet",
+ "topic": "crypto-wallets",
+ "name": "MPC wallet",
+ "when": "either",
+ "say": "Split the key so no one holds all of it",
+ "what": "The key is held as pieces in different places, and they compute a signature together without ever joining them. On chain it looks normal. You depend on the software that runs the pieces.",
+ "pick": "Pick this to split control on any chain, unseen on chain.",
+ "tell": "Use an audited MPC library or provider and keep shares with different parties or machines. Decide what happens if one share is lost or a provider goes away, and confirm the full key is never rebuilt, since some products do rebuild it to sign.",
+ "words": "multi party computation key shares split key tss institutional custody no single point",
+ "image": "pictures/mpc-wallet.svg",
+ "try": {
+  "off": "pictures/mpc-wallet-off.svg",
+  "on": "pictures/mpc-wallet-on.svg",
+  "see": "A thief raids one device. On, they get only a useless piece."
+ },
+ "url": "https://docs.metamask.com/embedded-wallets/infrastructure/mpc-architecture/",
+ "links": [
+  "threshold-signature",
+  "multisig",
+  "embedded-wallet"
+ ],
+ "colour": "#f5a25d"
+}

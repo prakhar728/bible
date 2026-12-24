@@ -1,0 +1,30 @@
+{
+ "id": "snapshot-voting",
+ "topic": "tokens-dao",
+ "name": "Off-chain vote",
+ "when": "either",
+ "say": "Let people vote without paying a fee",
+ "what": "Voters sign a message instead of sending a transaction, so voting is free; Snapshot is the well-known tool. The result doesn't run by itself: someone must be trusted to carry it out.",
+ "tell": "Set up a space, choose how voting power is calculated and the block it is read at, set voting length and quorum, and name who executes a passed vote (usually multisig signers). Say openly that the result relies on them. Snapshot X is its on-chain version.",
+ "words": "gasless voting free vote signature space signal off chain governance",
+ "image": "pictures/snapshot-voting.svg",
+ "url": "https://docs.snapshot.box/",
+ "pick": "Pick this to start: free for voters, quick to set up.",
+ "links": [
+  "safe-treasury",
+  "onchain-governor",
+  "dao"
+ ],
+ "next": [
+  {
+   "ask": "How are votes counted?",
+   "of": [
+    "governance-vote",
+    "quadratic-voting",
+    "approval-voting",
+    "ranked-choice-voting"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

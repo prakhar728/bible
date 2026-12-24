@@ -1,0 +1,29 @@
+{
+ "id": "halo2",
+ "topic": "zero-knowledge",
+ "name": "Halo2",
+ "when": "either",
+ "say": "Write my proof as a big table of cells",
+ "what": "A Rust library where you lay the computation out in a table of rows and columns, with rules between cells. Zcash's version works on the Pasta curves, not BN254. Very flexible but low level: one missing rule is a security hole.",
+ "tell": "Use zcash/halo2 (halo2_proofs, halo2_gadgets) and keep it patched: a missing constraint in its scalar multiplication gadget was fixed in 2026. Forks that switch to KZG often use BN254, which should be treated as insecure; the privacy-ethereum fork is archived. Get the circuit reviewed.",
+ "words": "zcash rust plonkish table columns gadgets orchard chips",
+ "image": "pictures/halo2.svg",
+ "pick": "Pick this if you are a Rust expert who needs full control.",
+ "ready": [
+  {
+   "name": "halo2",
+   "by": "Zcash",
+   "url": "https://zcash.github.io/halo2/",
+   "code": "https://github.com/zcash/halo2",
+   "licence": "Apache-2.0",
+   "note": "Rust. Also offered under MIT."
+  }
+ ],
+ "url": "https://zcash.github.io/halo2/",
+ "links": [
+  "plonk",
+  "under-constrained-circuit",
+  "bn254"
+ ],
+ "colour": "#a793f5"
+}

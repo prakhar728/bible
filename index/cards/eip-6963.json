@@ -1,0 +1,27 @@
+{
+ "id": "eip-6963",
+ "topic": "crypto-wallets",
+ "name": "Wallet discovery",
+ "aka": [
+  "Multi Injected Provider Discovery"
+ ],
+ "when": "either",
+ "say": "Show every wallet they have installed",
+ "what": "Without it, extension wallets fight over one spot on the page and whoever loads last wins. With EIP-6963 each one announces itself, and your site lists them all. Ethereum-style chains only.",
+ "pick": "Pick this for Ethereum and other EVM chains.",
+ "tell": "Listen for EIP-6963 announcements and let the user pick, (send eip6963:requestProvider after listening) instead of using window.ethereum alone (Wagmi does this; mipd is the small library). Show wallet icons with an img tag so SVG scripts can't run, and don't trust a wallet's name as proof it's genuine.",
+ "words": "eip6963 multiple injected providers window.ethereum conflict wallet picker list",
+ "image": "pictures/eip-6963.svg",
+ "try": {
+  "off": "pictures/eip-6963-off.svg",
+  "on": "pictures/eip-6963-on.svg",
+  "see": "Three wallets installed. On, all three show up to choose from."
+ },
+ "url": "https://eips.ethereum.org/EIPS/eip-6963",
+ "links": [
+  "wallet-connection",
+  "browser-extension-wallet",
+  "solana-wallet-standard"
+ ],
+ "colour": "#f5a25d"
+}

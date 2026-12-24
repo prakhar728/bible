@@ -1,0 +1,47 @@
+{
+ "id": "icp-rust-cdk",
+ "topic": "chain-languages",
+ "name": "Rust CDK",
+ "aka": [
+  "ic-cdk"
+ ],
+ "when": "either",
+ "say": "Write an Internet Computer app in Rust",
+ "what": "The official Rust kit for Internet Computer canisters (contracts that hold data and serve requests). You get Rust's libraries, but must take care yourself to keep data across upgrades.",
+ "tell": "Write the canister in Rust with ic-cdk and describe it in Candid. Keep lasting data in stable memory and check the caller on every update method. State can change across an await, and a trap after it keeps earlier changes. Test with PocketIC.",
+ "words": "internet computer icp canister rust dfinity ic-cdk wasm",
+ "image": "pictures/icp-rust-cdk.svg",
+ "url": "https://docs.internetcomputer.org/languages/rust/",
+ "links": [
+  "motoko",
+  "idl"
+ ],
+ "pick": "Pick this on ICP if you want Rust and its libraries.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "pocket-ic",
+    "fuzz-testing-contracts"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "reentrancy"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

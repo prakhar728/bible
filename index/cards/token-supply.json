@@ -1,0 +1,33 @@
+{
+ "id": "token-supply",
+ "topic": "tokens-dao",
+ "name": "Token supply",
+ "when": "either",
+ "say": "How many coins should there ever be?",
+ "what": "The number of units that exist now and the most that ever can. It can be fixed, capped, or growing as new ones are minted. Whoever holds the mint right can dilute everyone else.",
+ "tell": "State the supply now, the maximum and exactly who can mint. For a fixed supply, mint once at deployment and keep no mint function. If more can be made, put that right behind a multisig or a vote, with a written schedule. Token rules differ by country: have a lawyer check before launch.",
+ "words": "total supply max supply circulating supply cap inflation mint limit how many coins hard cap dilution",
+ "image": "pictures/token-supply.svg",
+ "try": {
+  "off": "pictures/token-supply-off.svg",
+  "on": "pictures/token-supply-on.svg",
+  "see": "One button keeps making coins. On, the jar has a lid: it fills once and stops."
+ },
+ "url": "https://docs.openzeppelin.com/contracts/5.x/erc20-supply",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/erc20",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. ERC-20 with a cap extension."
+  }
+ ],
+ "links": [
+  "tokenomics",
+  "token-burn",
+  "crypto-token"
+ ],
+ "colour": "#ee8db6"
+}

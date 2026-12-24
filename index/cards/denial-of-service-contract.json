@@ -1,0 +1,35 @@
+{
+ "id": "denial-of-service-contract",
+ "topic": "contract-security",
+ "name": "Gas limit DoS",
+ "when": "later",
+ "say": "One person can jam it for everyone",
+ "what": "A loop over a list that keeps growing, or a payout that fails if any one person refuses it, can make a function too costly or impossible to run. The money can stay stuck.",
+ "tell": "Never loop over a list outsiders can grow. Let each person withdraw their own share instead of pushing payments to all, cap batch sizes, and make one recipient's failure unable to block the rest. Test with thousands of entries and a recipient that always rejects.",
+ "words": "denial of service dos out of gas block limit unbounded stuck withdraw pattern jammed gas griefing",
+ "image": "pictures/denial-of-service-contract.svg",
+ "url": "https://docs.soliditylang.org/en/latest/security-considerations.html#gas-limit-and-loops",
+ "links": [
+  "gas-fee",
+  "compute-units"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "merkle-airdrop",
+    "payment-splitter"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "slither",
+    "fuzz-testing-contracts",
+    "gas-report",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "price-feed",
+ "topic": "defi",
+ "name": "Price feed",
+ "when": "now",
+ "say": "My contract needs the price of ETH",
+ "what": "An oracle service that keeps publishing a price on chain, gathered from many sources, for contracts to read. It can be late, stop, or be wrong, and a contract will act on it anyway.",
+ "tell": "Use an established feed for that exact pair and chain. Check the update time and reject old values, check the answer is positive and within sane bounds, read the decimals, and pause if it fails. Rules on financial products differ by country.",
+ "words": "chainlink pyth asset price on chain usd rate data",
+ "image": "pictures/price-feed.svg",
+ "url": "https://docs.chain.link/data-feeds/selecting-data-feeds",
+ "links": [
+  "oracle-chain",
+  "twap-oracle",
+  "health-factor"
+ ],
+ "pick": "The default for loans and anything that can be liquidated.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "oracle-manipulation",
+    "bad-debt"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

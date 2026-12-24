@@ -1,0 +1,28 @@
+{
+ "id": "move-prover",
+ "topic": "contract-testing",
+ "name": "Move Prover",
+ "when": "later",
+ "say": "Prove my Move code can never break a rule",
+ "what": "For Move contracts on Aptos: you write rules beside the code and it checks them for all inputs, not just the ones you tried. A passing proof only covers the rules you wrote. Sui has a separate tool, the Sui Prover.",
+ "tell": "Write spec blocks for the rules that guard money (totals never change except by mint and burn; only the owner can withdraw), install the prover and run aptos move prove. Keep normal tests: specs can be incomplete.",
+ "words": "formal verification mathematical proof specification spec boogie z3 aptos sui prover",
+ "image": "pictures/move-prover.svg",
+ "url": "https://aptos.dev/build/smart-contracts/prover",
+ "links": [
+  "formal-verification-contract",
+  "aptos-move",
+  "aptos-move-test"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "smart-contract-audit",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ]
+}

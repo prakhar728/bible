@@ -1,0 +1,28 @@
+{
+ "id": "contract-storage",
+ "topic": "chain-languages",
+ "name": "Contract storage",
+ "when": "now",
+ "say": "Where does my contract keep its data?",
+ "what": "The data a contract keeps between calls, such as balances. Writing it is one of the costly things on chain, and it is public even when the code marks it private. Each chain has its own rules and rent.",
+ "tell": "Store only what the contract must check later; keep large files and personal data off chain. Never put passwords or secrets in storage. If the contract is upgradeable, keep the storage layout compatible and test an upgrade with existing data.",
+ "words": "state variables slots persistent data on chain save memory gas expensive",
+ "image": "pictures/contract-storage.svg",
+ "url": "https://docs.soliditylang.org/en/latest/internals/layout_in_storage.html",
+ "links": [
+  "storage-collision",
+  "storage-rent",
+  "events-logs"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "storage-collision",
+    "uninitialised-proxy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

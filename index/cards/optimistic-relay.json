@@ -1,0 +1,21 @@
+{
+ "id": "optimistic-relay",
+ "topic": "chain-scaling",
+ "name": "Relayer",
+ "when": "either",
+ "say": "Who actually carries the message over?",
+ "what": "A program that picks up a message on one chain and submits it on another, paying the fee there. In good designs it cannot change the contents, only delay them. If nobody runs one, messages just sit.",
+ "tell": "Make sure every route has a running relayer, and let anyone deliver a stuck message by hand. Verify the proof or signatures on chain, never trust the relayer itself. Monitor age of pending messages and keep its gas wallet topped up.",
+ "words": "courier delivery bot executor pays gas stuck message pending",
+ "image": "pictures/optimistic-relay.svg",
+ "url": "https://ibcprotocol.dev/how-ibc-works",
+ "links": [
+  "message-replay-bridge",
+  "ibc",
+  "wormhole"
+ ],
+ "aka": [
+  "Executor"
+ ],
+ "colour": "#78cc8f"
+}

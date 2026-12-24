@@ -1,0 +1,31 @@
+{
+ "id": "burn-and-mint",
+ "topic": "chain-scaling",
+ "name": "Burn-and-mint",
+ "when": "either",
+ "say": "Destroy it here, make a real one there",
+ "what": "The token is destroyed on the sending chain and created fresh on the other, so there is no locked pile and every copy is the real token. The issuer must control minting on each chain, and a forged message can print money.",
+ "tell": "Give mint rights only to the bridge contract, per chain. Mint only for a verified burn, once. Cap the amount per time window and track total supply across all chains.",
+ "words": "native token transfer destroy create supply omnichain oft",
+ "image": "pictures/burn-and-mint.svg",
+ "url": "https://ethereum.org/developers/docs/bridges/",
+ "links": [
+  "lock-and-mint",
+  "cctp",
+  "bridge-rate-limit"
+ ],
+ "pick": "Pick for your own token, where you control minting everywhere.",
+ "next": [
+  {
+   "ask": "Which tool moves it?",
+   "of": [
+    "layerzero",
+    "chainlink-ccip",
+    "wormhole",
+    "hyperlane",
+    "axelar"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

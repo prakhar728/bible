@@ -1,0 +1,49 @@
+{
+ "id": "optimism",
+ "topic": "chains",
+ "name": "OP Mainnet",
+ "aka": [
+  "Optimism"
+ ],
+ "when": "either",
+ "say": "The chain that shares its kit with others",
+ "what": "The layer 2 run by the Optimism project, built on the open OP Stack that other chains also use. It runs Ethereum contracts and charges ETH. The catch: a single sequencer orders transactions, and withdrawing to Ethereum takes about 7 days.",
+ "tell": "Deploy on OP Mainnet: normal Solidity tools, fees in ETH, test on OP Sepolia. Treat a sequencer confirmation as soft until the data lands on Ethereum. Warn users that a withdrawal waits about 7 days.",
+ "words": "optimism op superchain l2 rollup cheap gas",
+ "url": "https://docs.optimism.io/op-mainnet",
+ "pick": "Pick this L2 to stay close to the open OP Stack itself.",
+ "image": "pictures/optimism.svg",
+ "links": [
+  "op-stack",
+  "optimistic-rollup",
+  "base"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you connect to it?",
+   "of": [
+    "viem",
+    "ethers",
+    "wagmi",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "Which token type?",
+   "of": [
+    "erc-20",
+    "erc-721",
+    "erc-1155"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

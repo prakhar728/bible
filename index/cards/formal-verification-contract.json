@@ -1,0 +1,44 @@
+{
+ "id": "formal-verification-contract",
+ "topic": "contract-security",
+ "name": "Formal verification",
+ "when": "later",
+ "say": "Prove it can never happen",
+ "what": "You write down what must always be true and a tool checks it against every possible input, not just the ones you tried. The proof covers only what you wrote, under its assumptions.",
+ "tell": "Start with a few rules that would lose money if broken, such as “total balances never exceed what's held”. Prove those on the core maths, keep fuzz tests for the rest, and have someone check the rules themselves.",
+ "words": "mathematical proof spec invariant prover certora symbolic guarantee every input",
+ "image": "pictures/formal-verification-contract.svg",
+ "url": "https://ethereum.org/developers/docs/smart-contracts/formal-verification/",
+ "ready": [
+  {
+   "name": "Certora Prover",
+   "by": "Certora",
+   "url": "https://docs.certora.com/en/latest/",
+   "code": "https://github.com/Certora/CertoraProver",
+   "licence": "GPL-3.0",
+   "note": "EVM, Solana, Stellar. GPL."
+  },
+  {
+   "name": "Halmos",
+   "by": "a16z",
+   "url": "https://github.com/a16z/halmos",
+   "code": "https://github.com/a16z/halmos",
+   "licence": "AGPL-3.0",
+   "note": "Foundry-style tests. AGPL. Quiet since 2025."
+  }
+ ],
+ "links": [
+  "invariant-testing"
+ ],
+ "pick": "Pick this for core maths where one edge case is fatal.",
+ "next": [
+  {
+   "ask": "Which tool for your chain?",
+   "of": [
+    "halmos",
+    "move-prover"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

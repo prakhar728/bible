@@ -1,0 +1,54 @@
+{
+ "id": "crypto-subscription",
+ "topic": "crypto-payments",
+ "name": "On-chain subscription",
+ "when": "either",
+ "say": "Take crypto from them every month",
+ "what": "A wallet can't be charged like a card. The payer signs a limited permission so a contract can pull a set amount each period. If their balance is short or they revoke it, the charge fails.",
+ "tell": "Ask for a permission capped by amount, period and end date, never an unlimited approval. Charge from a scheduled job, never twice for one period, and handle failures with reminders. Show how to cancel on-chain. Stripe: stablecoin subscriptions are a preview you must request. Subscription laws differ by country.",
+ "words": "recurring crypto payment monthly pull payment allowance autopay spend permission",
+ "image": "pictures/crypto-subscription.svg",
+ "links": [
+  "subscription",
+  "token-approval",
+  "dunning"
+ ],
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/payments/subscriptions/overview.mdx",
+ "pick": "Pick this for a fixed amount taken on a schedule.",
+ "next": [
+  {
+   "ask": "Which chain?",
+   "of": [
+    "solana",
+    "base",
+    "ethereum",
+    "polygon"
+   ]
+  },
+  {
+   "ask": "How does the money move?",
+   "of": [
+    "session-key",
+    "token-approval",
+    "payment-stream"
+   ]
+  },
+  {
+   "ask": "Want a company to run it?",
+   "of": [
+    "crypto-invoice"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "wrong-network",
+    "chain-reorg",
+    "depeg",
+    "address-poisoning"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

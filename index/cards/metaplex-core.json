@@ -1,0 +1,39 @@
+{
+ "id": "metaplex-core",
+ "topic": "contract-types",
+ "name": "Metaplex Core",
+ "when": "either",
+ "say": "Make collectibles on Solana",
+ "what": "Metaplex's current standard for Solana NFTs: each item is a single account, with plug-ins for royalties, freezing and more. It is Metaplex's own program with its own licence and fees, so read both.",
+ "tell": "Use the Core program through Metaplex's SDK rather than writing an NFT program. Group items in a collection, add only the plug-ins you need, keep update authority somewhere safe, and check the current protocol fee. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "solana collectible standard asset collection royalties mpl mint digital art",
+ "image": "pictures/metaplex-core.svg",
+ "url": "https://www.metaplex.com/docs/smart-contracts/core",
+ "aka": [
+  "MPL Core"
+ ],
+ "pick": "The usual choice for a new Solana NFT collection.",
+ "links": [
+  "nft",
+  "compressed-nft"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "anchor",
+    "solana-native-rust"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-substitution",
+    "key-compromise",
+    "approval-phishing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

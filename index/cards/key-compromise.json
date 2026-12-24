@@ -1,0 +1,40 @@
+{
+ "id": "key-compromise",
+ "topic": "contract-security",
+ "name": "Admin key risk",
+ "when": "now",
+ "say": "If my key gets stolen, is it all gone?",
+ "what": "Whoever holds the admin or upgrade key can often change the rules or take the funds, whatever the audit said. One key on one laptop is a single point of failure.",
+ "tell": "Give admin powers to a multisig on separate hardware devices, split roles so each can do little, delay big changes, and keep no deployer key in charge after launch. Write down how to rotate a lost or leaked key.",
+ "words": "private key stolen leaked deployer owner centralisation upgrade authority single signer",
+ "image": "pictures/key-compromise.svg",
+ "url": "https://frameworks.securityalliance.org/multisig-for-protocols/overview/",
+ "ready": [
+  {
+   "name": "Safe",
+   "by": "Safe",
+   "url": "https://safe.global",
+   "code": "https://github.com/safe-fndn/safe-smart-account",
+   "licence": "LGPL-3.0",
+   "note": "Multisig contracts for EVM. LGPL."
+  }
+ ],
+ "links": [
+  "access-control-bug",
+  "rug-pull",
+  "key-rotation"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "multisig",
+    "timelock",
+    "hardware-wallet",
+    "kms-signing",
+    "threshold-signature"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

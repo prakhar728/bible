@@ -1,0 +1,40 @@
+{
+ "id": "token-2022",
+ "topic": "contract-types",
+ "name": "Token Extensions",
+ "when": "either",
+ "say": "A Solana coin with built-in extras",
+ "what": "A newer Solana token program, also called Token-2022, with optional add-ons such as transfer fees, non-transferability and transfer hooks. Some wallets and apps don't handle every add-on, and most must be chosen at creation.",
+ "tell": "Pick only the extensions you need and choose them before initialising the mint. Use checked transfers, handle both token program IDs in your code, and test with the wallets and exchanges you care about. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "token2022 solana extensions transfer fee hooks non transferable confidential metadata",
+ "image": "pictures/token-2022.svg",
+ "url": "https://www.solana-program.com/docs/token-2022",
+ "aka": [
+  "Token-2022"
+ ],
+ "pick": "Pick it when you need an extension that SPL Token lacks.",
+ "links": [
+  "spl-token",
+  "soulbound-token"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "anchor",
+    "pinocchio",
+    "solana-native-rust"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-substitution",
+    "missing-signer-check",
+    "honeypot-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "erc-2612",
+ "topic": "contract-types",
+ "name": "Permit",
+ "when": "later",
+ "say": "Approve and spend in a single click",
+ "what": "The holder signs a message instead of sending an approval transaction, and someone else submits it with the action. Only tokens that built it in support it, and a signature grabbed by a scam site is dangerous.",
+ "tell": "Add the permit extension when you create the token; it can't be assumed for existing ones, so keep a normal approve path. Show the spender, amount and deadline before signing, use short deadlines, and don't fail if the permit was already used.",
+ "words": "erc2612 gasless approval signature eip712 sign once approve spend deadline",
+ "image": "pictures/erc-2612.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-2612",
+ "aka": [
+  "ERC-2612",
+  "EIP-2612"
+ ],
+ "try": {
+  "off": "pictures/erc-2612-off.svg",
+  "on": "pictures/erc-2612-on.svg",
+  "see": "Off, two separate transactions. On, one signature and one transaction."
+ },
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/api/token/erc20",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. The ERC20Permit extension."
+  }
+ ],
+ "links": [
+  "permit2",
+  "token-approval"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "approval-phishing",
+    "signature-replay",
+    "front-running"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

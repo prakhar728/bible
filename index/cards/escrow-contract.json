@@ -1,0 +1,70 @@
+{
+ "id": "escrow-contract",
+ "topic": "contract-types",
+ "name": "Escrow contract",
+ "when": "either",
+ "say": "Lock the money until both sides are happy",
+ "what": "A program that holds funds and releases or refunds them when set conditions are met. It can't see a parcel arrive, so someone or something must say so, and a stuck case can lock the money forever.",
+ "tell": "Write down every state and who may move to the next: funded, released, refunded, disputed. Add a deadline with a refund path and a named judge for disputes. Let people withdraw instead of pushing payments to them. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "hold funds trustless deal buyer seller release money back arbiter safe purchase",
+ "image": "pictures/escrow-contract.svg",
+ "url": "https://docs.soliditylang.org/en/latest/solidity-by-example.html",
+ "try": {
+  "off": "pictures/escrow-contract-off.svg",
+  "on": "pictures/escrow-contract-on.svg",
+  "see": "Off, the seller takes the money and nothing comes back. On, it waits in the box."
+ },
+ "ready": [
+  {
+   "name": "Program examples",
+   "by": "Solana Foundation",
+   "url": "https://github.com/solana-foundation/program-examples/tree/main/tokens/escrow",
+   "code": "https://github.com/solana-foundation/program-examples",
+   "licence": "MIT",
+   "note": "Solana escrow in Anchor and others. Demo."
+  }
+ ],
+ "links": [
+  "escrow",
+  "multisig"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "anchor",
+    "sui-move",
+    "aptos-move",
+    "near-sdk-rs",
+    "tolk",
+    "soroban-sdk",
+    "cosmwasm"
+   ]
+  },
+  {
+   "ask": "Which token does it hold?",
+   "of": [
+    "erc-20",
+    "spl-token",
+    "sui-coin",
+    "nep-141",
+    "jetton",
+    "aptos-fungible-asset",
+    "trustline-asset",
+    "cw20"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "reentrancy",
+    "access-control-bug",
+    "denial-of-service-contract",
+    "front-running"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

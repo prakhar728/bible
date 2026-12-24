@@ -1,0 +1,35 @@
+{
+ "id": "reinitialisation-attack",
+ "topic": "contract-security",
+ "name": "Reinitialisation attack",
+ "when": "now",
+ "say": "Someone reset my account as theirs",
+ "what": "A setup step that can run twice lets someone overwrite an existing account, replacing its owner or wiping its records. Common on Solana, and the same mistake as an unlocked setup function elsewhere.",
+ "tell": "Make setup work only once: mark the account as initialised and refuse if the mark is there. Anchor: prefer init, and use init_if_needed only with your own check for existing data. Test calling setup twice.",
+ "words": "initialise twice init_if_needed overwrite authority account solana setup again",
+ "image": "pictures/reinitialisation-attack.svg",
+ "url": "https://github.com/solana-foundation/solana-dev-skill/blob/main/skills/solana-dev/references/security.md#reinitialization-attacks",
+ "links": [
+  "uninitialised-proxy",
+  "anchor"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "anchor",
+    "openzeppelin-contracts"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "litesvm",
+    "mollusk",
+    "trident",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

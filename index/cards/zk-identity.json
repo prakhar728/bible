@@ -1,0 +1,35 @@
+{
+ "id": "zk-identity",
+ "topic": "zero-knowledge",
+ "name": "ZK identity",
+ "when": "either",
+ "say": "Show I’m a real adult, not who I am",
+ "what": "Proves facts from an ID, such as a passport chip or a signed credential, without handing over the document. It trusts whoever signed the ID, and one person may have several documents.",
+ "tell": "Say which facts you need and collect nothing else. Check which curve the app's proofs use (BN254 should be treated as insecure), check the issuer's signature and expiry, bind each proof to a fresh request, and offer a non-ZK route. ID rules differ by country.",
+ "words": "passport proof age check kyc proof of personhood self zkpassport digital id",
+ "image": "pictures/zk-identity.svg",
+ "aka": [
+  "ZK passport"
+ ],
+ "pick": "Pick this to prove facts about yourself.",
+ "try": {
+  "off": "pictures/zk-identity-off.svg",
+  "on": "pictures/zk-identity-on.svg",
+  "see": "Off, you hand over the whole ID. On, just one yes."
+ },
+ "url": "https://docs.self.xyz/",
+ "links": [
+  "bn254"
+ ],
+ "next": [
+  {
+   "ask": "Proved from what?",
+   "of": [
+    "zk-email",
+    "zktls",
+    "zk-membership"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

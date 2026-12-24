@@ -1,0 +1,30 @@
+{
+ "id": "payment-channel",
+ "topic": "chain-scaling",
+ "name": "Payment channel",
+ "when": "either",
+ "say": "Open a tab and pay tiny amounts instantly",
+ "what": "A state channel just for money: lock funds once, then pay back and forth instantly by re-signing who owns what. The Lightning Network links these channels so you can pay strangers. A payment can fail if no route has enough money.",
+ "tell": "Use payment channels for many small, instant payments, such as over Lightning on Bitcoin. Handle failed routes and refunds, keep the node online or use a watchtower, and back up channel state: publishing an old one can lose the funds.",
+ "words": "lightning network micropayments instant bitcoin tab streaming sats",
+ "image": "pictures/payment-channel.svg",
+ "url": "https://en.wikipedia.org/wiki/Lightning_Network",
+ "links": [
+  "state-channel",
+  "lightning-invoice",
+  "micropayment"
+ ],
+ "pick": "Pick for tiny instant payments, mostly on Bitcoin.",
+ "seen": "Bitcoin's Lightning Network is built from these.",
+ "ready": [
+  {
+   "name": "lnd",
+   "by": "Lightning Labs",
+   "url": "https://docs.lightning.engineering/",
+   "code": "https://github.com/lightningnetwork/lnd",
+   "licence": "MIT",
+   "note": "Go. A widely used Lightning node."
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "threshold-signature",
+ "topic": "crypto-wallets",
+ "name": "Threshold signature",
+ "aka": [
+  "Threshold signature scheme"
+ ],
+ "when": "later",
+ "say": "Any 2 of 3 can sign, and it looks like one",
+ "what": "A way for a set number of key shares to make one ordinary signature. The chain can't see who took part, which is private but leaves no record on chain of who approved.",
+ "tell": "Use an existing audited scheme that matches the chain's curve: FROST (RFC 9591) for Schnorr signatures, a maintained threshold ECDSA library for Bitcoin or Ethereum keys, and keep it patched. Log approvals yourself, and plan how shares are replaced.",
+ "words": "tss frost threshold ecdsa key shares joint signing t of n",
+ "image": "pictures/threshold-signature.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc9591.html",
+ "links": [
+  "mpc-wallet",
+  "multisig"
+ ],
+ "colour": "#f5a25d"
+}

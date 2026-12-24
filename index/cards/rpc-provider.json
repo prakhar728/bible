@@ -1,0 +1,28 @@
+{
+ "id": "rpc-provider",
+ "topic": "crypto-apps",
+ "name": "RPC provider",
+ "when": "now",
+ "say": "I don't want to run my own blockchain server",
+ "what": "A company that runs nodes and gives you a web address and key to use them. Quick to start, but it can go down, limit you, or refuse requests, and it sees what your app asks for.",
+ "tell": "Use a provider URL from an environment variable, with a second provider as a fallback (viem: fallback transport). A key shipped in browser code is public: restrict it by domain in the provider's dashboard or proxy calls through your server.",
+ "words": "node service infrastructure hosted endpoint alchemy infura quicknode",
+ "image": "pictures/rpc-provider.svg",
+ "url": "https://ethereum.org/developers/docs/nodes-and-clients/nodes-as-a-service/",
+ "links": [
+  "rpc-node",
+  "public-rpc-limits"
+ ],
+ "pick": "Start here: no server to look after.",
+ "ready": [
+  {
+   "name": "eRPC",
+   "by": "eRPC team",
+   "url": "https://docs.erpc.cloud",
+   "code": "https://github.com/erpc/erpc",
+   "licence": "Apache-2.0",
+   "note": "Proxy and failover for EVM providers."
+  }
+ ],
+ "colour": "#74a9f7"
+}

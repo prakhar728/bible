@@ -1,0 +1,46 @@
+{
+ "id": "source-verification",
+ "topic": "contract-testing",
+ "name": "Source verification",
+ "aka": [
+  "Contract verification"
+ ],
+ "when": "now",
+ "say": "Let people read my deployed code",
+ "what": "You publish your source code and compiler settings, and a service checks they build into what is on the chain. Explorers then show readable code. It proves the match, not that the code is safe.",
+ "tell": "Verify every deployed contract, proxies and their logic contracts both, on the chain’s explorer or Sourcify, using the exact compiler version and settings, straight from the deploy script (Foundry: forge script --verify).",
+ "words": "verify contract etherscan sourcify verified checkmark explorer publish source verifiable build",
+ "image": "pictures/source-verification.svg",
+ "try": {
+  "off": "pictures/source-verification-off.svg",
+  "on": "pictures/source-verification-on.svg",
+  "see": "Before: a wall of unreadable bytes. After: the matching source and a tick."
+ },
+ "url": "https://ethereum.org/developers/docs/smart-contracts/verifying/",
+ "ready": [
+  {
+   "name": "Sourcify",
+   "by": "Argot Collective",
+   "url": "https://docs.sourcify.dev/docs/intro",
+   "code": "https://github.com/argotorg/sourcify",
+   "licence": "MIT",
+   "note": "Open verifier for EVM chains."
+  }
+ ],
+ "links": [
+  "block-explorer",
+  "deploy-script",
+  "bytecode"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Which tool sends it?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "remix"
+   ]
+  }
+ ]
+}

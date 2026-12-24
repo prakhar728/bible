@@ -1,0 +1,51 @@
+{
+ "id": "x402",
+ "topic": "crypto-payments",
+ "name": "x402",
+ "when": "either",
+ "say": "Charge a bot per request, no sign-up",
+ "what": "An open standard using the web's “402 Payment Required” reply: the server names a price, the client signs a stablecoin payment and asks again. No account needed. It is young and still changing.",
+ "tell": "Return 402 with price, network, token and payee, then verify the signed payment and hand over the result only once it has settled, using the official x402 SDK for your language. The public x402.org facilitator is for testing: choose a mainnet one. Give paying clients a spending cap.",
+ "words": "http 402 payment required pay per api call agent pays facilitator usdc",
+ "image": "pictures/x402.svg",
+ "links": [
+  "agent-wallet",
+  "micropayment",
+  "machine-commerce"
+ ],
+ "url": "https://docs.x402.org/introduction",
+ "pick": "Pick this to sell single API calls to software, with no accounts.",
+ "ready": [
+  {
+   "name": "x402",
+   "by": "x402 Foundation",
+   "url": "https://docs.x402.org",
+   "code": "https://github.com/x402-foundation/x402",
+   "licence": "Apache-2.0",
+   "note": "SDKs for buyers, sellers and facilitators."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which chain?",
+   "of": [
+    "base",
+    "solana",
+    "polygon",
+    "arbitrum",
+    "stellar",
+    "aptos",
+    "near",
+    "ton"
+   ]
+  },
+  {
+   "ask": "How is an EVM token moved?",
+   "of": [
+    "eip-3009",
+    "permit2"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

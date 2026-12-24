@@ -1,0 +1,23 @@
+{
+ "id": "optimistic-ui-chain",
+ "topic": "crypto-apps",
+ "name": "Pending state",
+ "when": "now",
+ "say": "Don't make them stare at a spinner",
+ "what": "Show the expected result at once, clearly marked as waiting, then make it solid when the chain confirms or roll it back if it fails. Never treat the preview as money received.",
+ "tell": "On submit, add the item with a “pending” label and an explorer link; on success replace it with chain data; on failure or rejection remove it and say why. Keep pending items after a reload. Release goods only after the finality your risk needs.",
+ "words": "optimistic update waiting loading instant feedback unconfirmed",
+ "image": "pictures/optimistic-ui-chain.svg",
+ "try": {
+  "off": "pictures/optimistic-ui-chain-off.svg",
+  "on": "pictures/optimistic-ui-chain-on.svg",
+  "see": "Off, nothing but a spinner. On, the result shows at once, faded until confirmed."
+ },
+ "url": "https://viem.sh/docs/actions/public/waitForTransactionReceipt",
+ "links": [
+  "optimistic-ui",
+  "transaction-lifecycle",
+  "finality"
+ ],
+ "colour": "#74a9f7"
+}

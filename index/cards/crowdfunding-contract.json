@@ -1,0 +1,60 @@
+{
+ "id": "crowdfunding-contract",
+ "topic": "contract-types",
+ "name": "Crowdfunding contract",
+ "when": "either",
+ "say": "Only take the money if we hit the goal",
+ "what": "Backers pay into a contract. Reach the target by the deadline and the team can collect; miss it and everyone claims their money back. It can't make the team deliver what they promised.",
+ "tell": "Fix the goal and deadline at creation. Let backers claim refunds themselves, block team withdrawal until the goal is met, and consider releasing funds in milestones. Raising money from the public is regulated differently in each country.",
+ "words": "fundraise kickstarter goal deadline pledge money back backers campaign all or nothing",
+ "image": "pictures/crowdfunding-contract.svg",
+ "url": "https://solidity-by-example.org/app/crowd-fund/",
+ "try": {
+  "off": "pictures/crowdfunding-contract-off.svg",
+  "on": "pictures/crowdfunding-contract-on.svg",
+  "see": "The goal isn't reached. Off, the team keeps it. On, everyone gets it back."
+ },
+ "links": [
+  "escrow-contract",
+  "grants-program"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "anchor",
+    "sui-move",
+    "aptos-move",
+    "near-sdk-rs",
+    "tolk",
+    "soroban-sdk",
+    "cosmwasm"
+   ]
+  },
+  {
+   "ask": "Which token does it hold?",
+   "of": [
+    "erc-20",
+    "spl-token",
+    "sui-coin",
+    "nep-141",
+    "jetton",
+    "aptos-fungible-asset",
+    "trustline-asset",
+    "cw20"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "reentrancy",
+    "flash-loan-attack",
+    "denial-of-service-contract",
+    "honeypot-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

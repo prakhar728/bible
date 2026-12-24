@@ -1,0 +1,51 @@
+{
+ "id": "stablecoin-payment",
+ "topic": "crypto-payments",
+ "name": "Stablecoin payment",
+ "when": "either",
+ "say": "Let them pay me in digital dollars",
+ "what": "The buyer sends a token pegged to normal money, such as USDC, from their wallet to yours. No card chargebacks. The catch: sends can't be undone, the peg can break, and the issuer can freeze funds.",
+ "tell": "Name the exact token contract and network you accept and check both on your server, since anyone can make a look-alike token. Store amounts in the token's smallest unit. Ship only after the payment is final. Money and tax rules differ by country: have a professional check.",
+ "words": "usdc pay with crypto dollar token accept stablecoins checkout digital money merchant",
+ "image": "pictures/stablecoin-payment.svg",
+ "links": [
+  "stablecoin",
+  "depeg",
+  "wrong-network"
+ ],
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/payments/index.mdx",
+ "pick": "Pick this if your prices are in normal money and you want no swings.",
+ "next": [
+  {
+   "ask": "Which chain?",
+   "of": [
+    "base",
+    "solana",
+    "ethereum",
+    "polygon",
+    "arbitrum",
+    "stellar"
+   ]
+  },
+  {
+   "ask": "How do they pay you?",
+   "of": [
+    "crypto-checkout",
+    "payment-request-uri",
+    "deposit-address",
+    "crypto-invoice"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "wrong-network",
+    "chain-reorg",
+    "depeg",
+    "address-poisoning"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

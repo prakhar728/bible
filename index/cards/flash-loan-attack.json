@@ -1,0 +1,36 @@
+{
+ "id": "flash-loan-attack",
+ "topic": "contract-security",
+ "name": "Flash loan attack",
+ "when": "later",
+ "say": "A thief borrows millions for one second",
+ "what": "A flash loan lends a huge sum with no collateral if it's paid back in the same transaction. Attackers use it to push a weak price, vote or pool sum, so assume anyone can be rich for one transaction.",
+ "tell": "Design every rule to hold even when the caller has unlimited money for one transaction: no prices from live pool balances, no voting power from current balances. Write a fork test that borrows a very large sum and runs your functions in one go.",
+ "words": "flashloan borrow without collateral one exploit whale capital instant loan hack",
+ "image": "pictures/flash-loan-attack.svg",
+ "url": "https://scs.owasp.org/sctop10/SC04-FlashLoanAttacks/",
+ "links": [
+  "flash-loan",
+  "oracle-manipulation",
+  "governance-attack"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "price-feed",
+    "twap-oracle",
+    "circuit-breaker-contract"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "fork-testing",
+    "invariant-testing",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "kms-signing",
+ "topic": "crypto-wallets",
+ "name": "KMS signing",
+ "when": "later",
+ "say": "Sign without the key ever leaving the vault",
+ "what": "A cloud key service holds the key and signs on request, so your code never reads it. A hacked server can't copy the key, but can still ask for signatures while it has permission.",
+ "pick": "Pick this for server keys on a cloud you already use.",
+ "tell": "Create a signing key on your chain's curve in a cloud KMS (AWS: ECC_SECG_P256K1 for Ethereum and Bitcoin, ECC_NIST_EDWARDS25519 for Solana), let only the signing service use it, and log every request. Convert the signature to the chain's format with a maintained library, and check amounts and recipients before asking.",
+ "words": "cloud kms hsm aws google key management service sign api deploy key vault",
+ "image": "pictures/kms-signing.svg",
+ "try": {
+  "off": "pictures/kms-signing-off.svg",
+  "on": "pictures/kms-signing-on.svg",
+  "see": "A hacker breaks into the server. On, there is no key there to steal."
+ },
+ "url": "https://docs.aws.amazon.com/kms/latest/developerguide/symm-asymm-choose-key-spec.html",
+ "links": [
+  "server-wallet"
+ ],
+ "colour": "#f5a25d"
+}

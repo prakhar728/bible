@@ -1,0 +1,45 @@
+{
+ "id": "polkadot",
+ "topic": "chains",
+ "name": "Polkadot",
+ "when": "either",
+ "say": "Many chains sharing one security guard",
+ "what": "A central chain secures many side chains, called parachains. Its Hub runs Ethereum-style contracts, with fees in DOT or other assets. The catch: the ink! Rust contract language stopped being developed in 2026.",
+ "tell": "Deploy on Polkadot Hub with Solidity and normal Ethereum tools. Start a parachain (Polkadot SDK) only if contracts are not enough. Do not start new work in ink!.",
+ "words": "dot parachain chain substrate shared security hub",
+ "url": "https://docs.polkadot.com/smart-contracts/overview/",
+ "pick": "Pick this to run a chain without finding your own validators.",
+ "image": "pictures/polkadot.svg",
+ "links": [
+  "app-chain",
+  "evm-compatible",
+  "cosmos-sdk"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity"
+   ]
+  },
+  {
+   "ask": "How will you connect to it?",
+   "of": [
+    "viem",
+    "ethers",
+    "wagmi",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "Which token type?",
+   "of": [
+    "erc-20",
+    "erc-721",
+    "erc-1155"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

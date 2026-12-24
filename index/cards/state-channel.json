@@ -1,0 +1,23 @@
+{
+ "id": "state-channel",
+ "topic": "chain-scaling",
+ "name": "State channel",
+ "when": "later",
+ "say": "Play turns for free, settle once at the end",
+ "what": "Two or more people lock funds on-chain, then swap signed updates directly, as fast and as often as they like. Only opening and closing go on-chain. It suits a fixed group who stay reachable, not an open public app.",
+ "tell": "Use a state channel for repeated turns between known players. Sign every update with a rising number, settle with the latest one, and give the other side a time window to answer an old state. Someone must watch while a player is offline.",
+ "words": "offchain moves signed updates game turns open close settle channel",
+ "image": "pictures/state-channel.svg",
+ "url": "https://ethereum.org/developers/docs/scaling/state-channels/",
+ "links": [
+  "payment-channel",
+  "challenge-period"
+ ],
+ "pick": "Pick for many back-and-forth actions between the same people.",
+ "try": {
+  "off": "pictures/state-channel-off.svg",
+  "on": "pictures/state-channel-on.svg",
+  "see": "Off, every move goes to the chain. On, only the start and the end do."
+ },
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "public-rpc-limits",
+ "topic": "crypto-apps",
+ "name": "RPC rate limit",
+ "when": "now",
+ "say": "My app says too many requests",
+ "what": "Free public endpoints are shared and cap how often you can ask. It works on your laptop, then fails with real visitors. Numbers differ by service and can change without notice.",
+ "tell": "Don't ship on a public endpoint. Use your own provider key, batch reads (Multicall, or JSON-RPC batching), cache what rarely changes, and retry HTTP 429 with exponential backoff and jitter. Split very large log queries into smaller block ranges.",
+ "words": "429 throttled free endpoint quota blocked slow public node per second",
+ "image": "pictures/public-rpc-limits.svg",
+ "url": "https://viem.sh/docs/clients/transports/fallback",
+ "links": [
+  "rate",
+  "retry-with-backoff",
+  "multicall"
+ ],
+ "colour": "#74a9f7"
+}

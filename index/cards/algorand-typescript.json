@@ -1,0 +1,44 @@
+{
+ "id": "algorand-typescript",
+ "topic": "chain-languages",
+ "name": "Algorand TypeScript",
+ "when": "either",
+ "say": "Write an Algorand contract in TypeScript",
+ "what": "A strictly typed slice of TypeScript that compiles to Algorand's own instructions (TEAL). It works with normal TypeScript tools, but much of JavaScript isn't available on chain.",
+ "tell": "Write the Algorand contract in Algorand TypeScript and manage it with AlgoKit, using the generated typed client from the app. Use the chain's integer types rather than plain numbers, check the sender on privileged methods and test on a local network first.",
+ "words": "algorand puya teal avm ts js contract algokit",
+ "image": "pictures/algorand-typescript.svg",
+ "url": "https://algorandfoundation.github.io/puya-ts/language-guide/",
+ "links": [
+  "algorand-python",
+  "bytecode"
+ ],
+ "pick": "Pick this on Algorand if your app is already TypeScript.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "algokit",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

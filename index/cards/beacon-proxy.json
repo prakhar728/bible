@@ -1,0 +1,44 @@
+{
+ "id": "beacon-proxy",
+ "topic": "contract-types",
+ "name": "Beacon proxy",
+ "when": "later",
+ "say": "Upgrade a thousand copies in one go",
+ "what": "Many proxies all ask one shared beacon where their code is. Change the beacon and every one of them changes at once. That is handy, and it means a single mistake or stolen key hits them all.",
+ "tell": "Deploy an UpgradeableBeacon owned by a multisig with a delay, then create BeaconProxy copies that initialise in the same transaction. Test an upgrade against several live copies on a fork first.",
+ "words": "upgradeable beacon many instances shared implementation factory upgrade",
+ "image": "pictures/beacon-proxy.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/api/proxy",
+ "try": {
+  "off": "pictures/beacon-proxy-off.svg",
+  "on": "pictures/beacon-proxy-on.svg",
+  "see": "One upgrade. Off, only one copy changes. On, the beacon changes them all."
+ },
+ "pick": "For many copies that must upgrade together.",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/api/proxy",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "BeaconProxy and UpgradeableBeacon."
+  }
+ ],
+ "links": [
+  "factory-contract",
+  "upgradeable-contract"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "key-compromise",
+    "storage-collision",
+    "uninitialised-proxy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

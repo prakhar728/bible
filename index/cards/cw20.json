@@ -1,0 +1,39 @@
+{
+ "id": "cw20",
+ "topic": "contract-types",
+ "name": "CW20",
+ "when": "either",
+ "say": "Make a coin on a Cosmos chain",
+ "what": "The CosmWasm take on ERC-20, written in Rust for Cosmos chains. Many big chains, such as Osmosis and the Cosmos Hub, only let approved accounts upload new code, and some offer native tokens that need no contract at all.",
+ "tell": "First check the target chain: who may upload code there (anyone, listed accounts or only a governance vote), and whether a native token factory is enough. If you use CW20, start from cw20-base, have your changes reviewed, and set minter and admin on purpose. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "cosmos cosmwasm rust fungible coin wasm cw20-base minter",
+ "image": "pictures/cw20.svg",
+ "url": "https://github.com/CosmWasm/cw-plus",
+ "pick": "For tokens on CosmWasm chains that allow your code.",
+ "ready": [
+  {
+   "name": "cw-plus",
+   "by": "CosmWasm",
+   "url": "https://github.com/CosmWasm/cw-plus",
+   "code": "https://github.com/CosmWasm/cw-plus",
+   "licence": "Apache-2.0",
+   "note": "Rust cw20-base. README says unaudited."
+  }
+ ],
+ "links": [
+  "cosmwasm",
+  "cosmos-sdk"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "integer-overflow-contract",
+    "key-compromise"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "jetton",
+ "topic": "contract-types",
+ "name": "Jetton",
+ "when": "either",
+ "say": "Make a coin on TON",
+ "what": "TON's token standard. One master contract holds the facts about the coin, and every holder has their own small wallet contract for it. Transfers are messages that travel between them, so they aren't instant in code.",
+ "tell": "Start from TON's reference jetton contracts (written in FunC, now a legacy language) or a reviewed Tolk port. Verify every incoming notification really comes from the right jetton wallet, handle bounced messages, and budget TON for gas. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "ton telegram coin fungible jetton master wallet minter tep74",
+ "image": "pictures/jetton.svg",
+ "url": "https://docs.ton.org/contracts/standard/tokens/jettons/overview",
+ "pick": "The fungible token on TON.",
+ "links": [
+  "ton",
+  "tolk"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "unchecked-call",
+    "honeypot-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

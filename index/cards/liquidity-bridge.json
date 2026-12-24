@@ -1,0 +1,19 @@
+{
+ "id": "liquidity-bridge",
+ "topic": "chain-scaling",
+ "name": "Liquidity bridge",
+ "when": "either",
+ "say": "Someone pays me on the other side right away",
+ "what": "Money already waiting on the other chain is handed to you, often in seconds, while the bridge or a relayer settles up later. You pay a fee, the amount is limited by what is in the pool, and you trust how it settles.",
+ "tell": "Show the quote before the user signs: what arrives, the fee, the time and its expiry. Handle failed or partial fills with a refund path, and track the transfer until it reaches a final state.",
+ "words": "fast pool intent across hop instant transfer filler",
+ "image": "pictures/liquidity-bridge.svg",
+ "url": "https://ethereum.org/developers/docs/bridges/",
+ "links": [
+  "native-bridge",
+  "atomic-swap",
+  "challenge-period"
+ ],
+ "pick": "Pick for quick user transfers of common tokens.",
+ "colour": "#78cc8f"
+}

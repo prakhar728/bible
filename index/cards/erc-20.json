@@ -1,0 +1,57 @@
+{
+ "id": "erc-20",
+ "topic": "contract-types",
+ "name": "ERC-20 token",
+ "when": "either",
+ "say": "A coin that any Ethereum wallet understands",
+ "what": "The shared rulebook for interchangeable tokens on Ethereum and similar chains: balances, transfers and permission to spend. Some real tokens bend it, so code that handles other people's tokens must be careful.",
+ "tell": "Build on an audited ERC-20 base and don't rewrite transfer logic. Decide and publish who can mint, burn, pause or freeze. When taking in other tokens, use a safe transfer helper and measure what actually arrived. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "erc20 fungible coin points currency ethereum evm transfer allowance mint supply",
+ "image": "pictures/erc-20.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-20",
+ "pick": "The safe default for coins and points on EVM chains.",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/erc20",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. Audited base with add-ons."
+  }
+ ],
+ "links": [
+  "crypto-token",
+  "erc-2612"
+ ],
+ "next": [
+  {
+   "ask": "Which chain?",
+   "of": [
+    "base",
+    "arbitrum",
+    "ethereum",
+    "polygon",
+    "optimism"
+   ]
+  },
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "token-approval",
+    "approval-phishing",
+    "access-control-bug",
+    "front-running"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

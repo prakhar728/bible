@@ -1,0 +1,44 @@
+{
+ "id": "aiken",
+ "topic": "chain-languages",
+ "name": "Aiken",
+ "when": "either",
+ "say": "An approachable way to write on Cardano",
+ "what": "A small functional language for Cardano validators: scripts that answer yes or no to a transaction trying to spend or mint. Tests and random-input tests are built in. The app code that builds transactions is written separately.",
+ "tell": "Write the Cardano validators in Aiken and run aiken check with unit and property tests. For each validator, try transactions that should be refused, including spending several locked outputs at once, and write the off-chain transaction builder separately.",
+ "words": "cardano validator eutxo functional language on chain contract",
+ "image": "pictures/aiken.svg",
+ "url": "https://aiken-lang.org/",
+ "links": [
+  "utxo",
+  "plutus"
+ ],
+ "pick": "The friendlier start on Cardano if you do not know Haskell.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "aiken-check",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "denial-of-service-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

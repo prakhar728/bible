@@ -1,0 +1,32 @@
+{
+ "id": "zkvm",
+ "topic": "zero-knowledge",
+ "name": "zkVM",
+ "when": "either",
+ "say": "Prove any program without writing circuits",
+ "what": "A pretend computer that runs normal code, often Rust, and proves it ran correctly. Easiest way in, but much heavier than a hand-built circuit, and not every zkVM proof hides your inputs: check.",
+ "tell": "Write the guest program, commit only what should be public, and verify the program's ID as well as the proof. Check two things for the proof type you use: does it hide inputs, and does it rely on BN254 (several on-chain wrappers do, and it should be treated as insecure).",
+ "words": "zero knowledge virtual machine risc-v rust prove code guest program",
+ "image": "pictures/zkvm.svg",
+ "aka": [
+  "Zero-knowledge virtual machine"
+ ],
+ "pick": "Pick this if you want to write normal Rust.",
+ "url": "https://docs.succinct.xyz/docs/sp1/what-is-a-zkvm",
+ "links": [
+  "zk-circuit",
+  "stark",
+  "bn254"
+ ],
+ "next": [
+  {
+   "ask": "Which zkVM?",
+   "of": [
+    "sp1",
+    "risc-zero",
+    "jolt"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

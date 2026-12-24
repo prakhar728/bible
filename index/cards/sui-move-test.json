@@ -1,0 +1,45 @@
+{
+ "id": "sui-move-test",
+ "topic": "contract-testing",
+ "name": "Sui Move tests",
+ "when": "now",
+ "say": "Test my Sui contract",
+ "what": "For Move contracts on Sui: mark functions #[test] and run sui move test. #[random_test] tries random inputs, and test_scenario plays several transactions by different people. It does not copy the live chain.",
+ "tell": "Write Move tests beside the code with #[test] and #[expected_failure], use test_scenario for multi-step flows between users, and run sui move test --coverage to see what nothing touches.",
+ "words": "sui move tests scenario coverage objects",
+ "image": "pictures/sui-move-test.svg",
+ "url": "https://docs.sui.io/develop/testing-debugging/testing",
+ "ready": [
+  {
+   "name": "Sui",
+   "by": "Mysten Labs",
+   "url": "https://docs.sui.io/develop/testing-debugging/testing",
+   "code": "https://github.com/MystenLabs/sui",
+   "licence": "Apache-2.0",
+   "note": "The sui CLI has the test runner."
+  }
+ ],
+ "links": [
+  "sui-move",
+  "sui",
+  "object-model"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "fuzz-testing-contracts",
+    "smart-contract-audit"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you ship it?",
+   "of": [
+    "testnet-faucet",
+    "mainnet-launch-checklist"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "twap-oracle",
+ "topic": "defi",
+ "name": "TWAP oracle",
+ "aka": [
+  "Time-weighted average price"
+ ],
+ "when": "later",
+ "say": "Use an average price so nobody can fake it",
+ "what": "Gets a price by averaging a pool's price over a span of time, so one sudden trade barely counts. It lags real moves, and a thin pool can still be pushed by someone who keeps at it.",
+ "tell": "Average over a window long enough that holding the price off would cost more than it pays, and only from a deep pool. Uniswap v3: pools keep observations you can read; v4 has no built-in oracle. Rules differ by country.",
+ "words": "time averaged price manipulation resistant uniswap observe",
+ "image": "pictures/twap-oracle.svg",
+ "try": {
+  "off": "pictures/twap-oracle-off.svg",
+  "on": "pictures/twap-oracle-on.svg",
+  "see": "Someone spikes the price. Off, the contract reads the spike. On, it barely moves."
+ },
+ "url": "https://developers.uniswap.org/docs/protocols/v3/concepts/price-oracles",
+ "links": [
+  "price-feed",
+  "oracle-chain",
+  "oracle-manipulation"
+ ],
+ "pick": "For tokens with a deep pool but no feed. Lags fast moves.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "oracle-manipulation",
+    "flash-loan-attack"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

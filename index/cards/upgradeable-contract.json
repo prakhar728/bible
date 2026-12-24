@@ -32,5 +32,32 @@
   "multisig",
   "rug-pull"
  ],
- "colour": "#a793f5"
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "Which upgrade pattern?",
+   "of": [
+    "uups-proxy",
+    "transparent-proxy",
+    "beacon-proxy",
+    "diamond-proxy"
+   ]
+  },
+  {
+   "ask": "Who may upgrade it?",
+   "of": [
+    "multisig",
+    "timelock",
+    "onchain-governor"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "storage-collision",
+    "uninitialised-proxy"
+   ],
+   "maybe": true
+  }
+ ]
 }

@@ -1,0 +1,38 @@
+{
+ "id": "tipping-onchain",
+ "topic": "crypto-payments",
+ "name": "On-chain tipping",
+ "when": "later",
+ "say": "Let fans tip me in crypto",
+ "what": "A button, link or QR code that sends a small gift straight to a creator's wallet. It is simple, but the address and the history of who sent what can be public to everyone.",
+ "tell": "Offer a few preset amounts and a custom one, state the network and token beside the QR, and pick a cheap chain so fees don't eat the tip. Use a separate receiving wallet, not your savings. Tips are usually income: tax rules differ by country.",
+ "words": "tip jar donate creator crypto button send sats support",
+ "image": "pictures/tipping-onchain.svg",
+ "links": [
+  "donation-button",
+  "dust",
+  "micropayment"
+ ],
+ "url": "https://docs.btcpayserver.org/Apps/",
+ "next": [
+  {
+   "ask": "How do they send it?",
+   "of": [
+    "payment-request-uri",
+    "lightning-invoice",
+    "solana-pay"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "wrong-network",
+    "chain-reorg",
+    "depeg",
+    "address-poisoning"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

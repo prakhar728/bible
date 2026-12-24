@@ -1,0 +1,40 @@
+{
+ "id": "snark",
+ "topic": "zero-knowledge",
+ "name": "SNARK",
+ "when": "either",
+ "say": "A tiny proof that is quick to check",
+ "what": "A short proof that a computation was done right, checked far faster than redoing it. With zero-knowledge added (zk-SNARK) it also hides the inputs. Many kinds need a setup step you have to trust.",
+ "tell": "Pick the proof system and curve before writing any circuit: they decide proof size, setup and where it can be verified. The Ethereum Foundation warned in December 2026 to treat the BN254 curve as insecure, so start pairing-based work on BLS12-381 and check what your tool defaults to.",
+ "words": "zk-snark zksnark succinct argument small proof cheap to verify validity",
+ "image": "pictures/snark.svg",
+ "aka": [
+  "zk-SNARK"
+ ],
+ "pick": "Pick this when the proof must be tiny and cheap to check.",
+ "url": "https://ethereum.org/zero-knowledge-proofs/",
+ "links": [
+  "stark",
+  "trusted-setup",
+  "bn254"
+ ],
+ "next": [
+  {
+   "ask": "Which proof system?",
+   "of": [
+    "groth16",
+    "plonk",
+    "halo2"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "bn254",
+    "trusted-setup"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

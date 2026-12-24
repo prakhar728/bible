@@ -1,0 +1,27 @@
+{
+ "id": "prover",
+ "topic": "zero-knowledge",
+ "name": "Prover",
+ "when": "now",
+ "say": "The side that does the heavy lifting",
+ "what": "Whoever makes the proof. Proving is far slower and hungrier than checking: it can take seconds to hours and a lot of memory, depending on the size of the job. The verifier's work stays small.",
+ "tell": "Measure proving time and peak memory on the weakest device you support, early. Decide where proving runs: on the user's device (keeps secrets) or on a server (faster, but it sees the private inputs).",
+ "words": "proof generation proving time gpu memory generate",
+ "image": "pictures/prover.svg",
+ "url": "https://dev.risczero.com/api/generating-proofs/local-proving",
+ "links": [
+  "witness",
+  "verifier-contract",
+  "client-side-proving"
+ ],
+ "next": [
+  {
+   "ask": "Where does it run?",
+   "of": [
+    "client-side-proving",
+    "proving-network"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

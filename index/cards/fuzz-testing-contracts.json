@@ -1,0 +1,50 @@
+{
+ "id": "fuzz-testing-contracts",
+ "topic": "contract-testing",
+ "name": "Contract fuzz test",
+ "when": "either",
+ "say": "Try loads of random inputs on my contract",
+ "what": "You write a rule, and the tool calls your function with many random values, then shows one that breaks it. Great for edge numbers like zero or the maximum. Random tries can still miss a rare case.",
+ "tell": "Write fuzz tests for every function taking amounts or addresses: assert a rule rather than one example, limit inputs to sensible ranges, and keep each failing input as a normal test. Foundry runs 256 tries by default; raise it in CI.",
+ "words": "fuzzing random inputs property based testing edge cases stress solidity",
+ "image": "pictures/fuzz-testing-contracts.svg",
+ "try": {
+  "off": "pictures/fuzz-testing-contracts-off.svg",
+  "on": "pictures/fuzz-testing-contracts-on.svg",
+  "see": "Three hand-picked values pass. Random ones soon find the one that breaks."
+ },
+ "url": "https://www.getfoundry.sh/forge/testing",
+ "links": [
+  "invariant-testing",
+  "fuzz-testing",
+  "echidna"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Which tool for your chain?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "echidna",
+    "medusa",
+    "crucible",
+    "trident",
+    "starknet-foundry",
+    "acton",
+    "titanoboa",
+    "aiken-check",
+    "sui-move-test",
+    "clarinet"
+   ]
+  },
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "invariant-testing",
+    "smart-contract-audit"
+   ],
+   "maybe": true
+  }
+ ]
+}

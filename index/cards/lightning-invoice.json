@@ -1,0 +1,37 @@
+{
+ "id": "lightning-invoice",
+ "topic": "crypto-payments",
+ "name": "Lightning invoice",
+ "when": "either",
+ "say": "Pay a few cents of bitcoin instantly",
+ "what": "A one-time code asking for bitcoin over the Lightning Network, which settles in seconds off the main chain. It expires, and the payment needs a route with enough money on the right side.",
+ "tell": "Make a new BOLT 11 invoice per order and treat it as paid only when your node or service says it is settled. BOLT 11 invoices expire after 1 hour unless set otherwise. For a code you can reuse, look at BOLT 12 offers and check wallet support.",
+ "words": "lightning network bolt11 sats instant bitcoin qr lnbc small payment offer",
+ "image": "pictures/lightning-invoice.svg",
+ "links": [
+  "lightning-network",
+  "payment-channel",
+  "micropayment"
+ ],
+ "url": "https://github.com/lightning/bolts/blob/master/11-payment-encoding.md",
+ "pick": "Pick this for small, instant bitcoin payments.",
+ "ready": [
+  {
+   "name": "Phoenix",
+   "by": "ACINQ",
+   "url": "https://phoenix.acinq.co",
+   "code": "https://github.com/ACINQ/phoenix",
+   "licence": "Apache-2.0",
+   "note": "Phone wallet. You hold the keys."
+  },
+  {
+   "name": "lnd",
+   "by": "Lightning Labs",
+   "url": "https://docs.lightning.engineering",
+   "code": "https://github.com/lightningnetwork/lnd",
+   "licence": "MIT",
+   "note": "Run your own node. Makes invoices by API."
+  }
+ ],
+ "colour": "#78cc8f"
+}

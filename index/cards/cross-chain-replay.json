@@ -1,0 +1,40 @@
+{
+ "id": "cross-chain-replay",
+ "topic": "contract-security",
+ "name": "Cross-chain replay",
+ "when": "later",
+ "say": "My signature worked on another chain too",
+ "what": "If a signed message doesn't name the chain it was meant for, the same signature can be used again on another network running the same contract, most often between Ethereum-style chains.",
+ "tell": "Include the chain ID and the contract's address in every signed message (EIP-712 domain), and read the chain ID at run time so a chain split can't reuse it. For bridge messages also include source, destination and a one-time number.",
+ "words": "replay on other network chain id domain separator l2 same address eip-155 message",
+ "image": "pictures/cross-chain-replay.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-155",
+ "links": [
+  "signature-replay",
+  "blockchain-bridge",
+  "openzeppelin-contracts"
+ ],
+ "try": {
+  "off": "pictures/cross-chain-replay-off.svg",
+  "on": "pictures/cross-chain-replay-on.svg",
+  "see": "One signed ticket, two doors. Name the door on it and only one opens."
+ },
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "openzeppelin-contracts",
+    "typed-data-signing"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "foundry",
+    "fork-testing",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

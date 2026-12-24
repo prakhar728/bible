@@ -1,0 +1,21 @@
+{
+ "id": "hd-wallet",
+ "topic": "crypto-wallets",
+ "name": "HD wallet",
+ "aka": [
+  "Hierarchical deterministic wallet"
+ ],
+ "when": "either",
+ "say": "Many addresses from just one backup",
+ "what": "A hierarchical deterministic wallet grows any number of keys from one starting secret, so one backup covers them all. Lose that secret and every account goes with it.",
+ "tell": "Generate keys from one seed with an audited BIP-32 library instead of saving many separate keys. Give each user or purpose its own account or address. To watch deposits on a server, give it only the public key, and never put the seed there. That public key plus one leaked non-hardened child private key exposes the parent private key.",
+ "words": "hierarchical deterministic bip32 bip39 one seed many accounts new address each time xpub",
+ "image": "pictures/hd-wallet.svg",
+ "url": "https://bips.dev/32/",
+ "links": [
+  "derivation-path",
+  "seed-phrase",
+  "watch-only-wallet"
+ ],
+ "colour": "#f5a25d"
+}

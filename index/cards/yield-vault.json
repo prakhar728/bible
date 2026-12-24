@@ -1,0 +1,46 @@
+{
+ "id": "yield-vault",
+ "topic": "defi",
+ "name": "Yield vault",
+ "when": "later",
+ "say": "Deposit once and let it earn for me",
+ "what": "A contract that takes one token, gives you shares, and puts the pooled money to work, adding earnings back in. It saves effort and gas, but adds the risk of the vault and of everywhere it sends the money. It can lose.",
+ "tell": "Follow ERC-4626 on Ethereum-style chains so wallets and apps can read it. Round in the vault's favour, guard against the first-depositor share price trick, and show fees, where funds go and that returns can be negative. Rules differ by country.",
+ "words": "auto compounding vault shares earn autopilot savings yearn erc4626",
+ "image": "pictures/yield-vault.svg",
+ "try": {
+  "off": "pictures/yield-vault-off.svg",
+  "on": "pictures/yield-vault-on.svg",
+  "see": "Off, earnings sit loose beside the safe. On, they go back in and the pile grows."
+ },
+ "url": "https://eips.ethereum.org/EIPS/eip-4626",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/erc4626",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity ERC-4626 base to build a vault on"
+  }
+ ],
+ "links": [
+  "erc-4626",
+  "yield-aggregator",
+  "apr-vs-apy"
+ ],
+ "pick": "One strategy or a few, with deposits that work by themselves.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "first-depositor-attack",
+    "rounding-error-contract",
+    "reentrancy",
+    "depeg"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

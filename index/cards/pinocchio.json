@@ -1,0 +1,56 @@
+{
+ "id": "pinocchio",
+ "topic": "chain-languages",
+ "name": "Pinocchio",
+ "when": "later",
+ "say": "Make my Solana program smaller and cheaper",
+ "what": "A tiny Rust library for Solana programs with no outside dependencies, built to use less compute and produce smaller programs. You give up Anchor's automatic checks and do more of the safety work by hand.",
+ "tell": "Use Pinocchio only where compute or program size matters. Write each owner, signer and address check explicitly, keep unsafe blocks small and commented, compare compute units before and after, and fuzz the instruction parsing.",
+ "words": "solana rust no_std zero copy compute units optimise lightweight library",
+ "image": "pictures/pinocchio.svg",
+ "url": "https://github.com/anza-xyz/pinocchio",
+ "links": [
+  "solana-native-rust",
+  "anchor",
+  "compute-units"
+ ],
+ "pick": "For programs where every compute unit counts.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "mollusk",
+    "litesvm",
+    "surfpool",
+    "solana-test-validator"
+   ]
+  },
+  {
+   "ask": "Which ready-made building blocks?",
+   "of": [
+    "spl-token",
+    "token-2022",
+    "solana-pda",
+    "cross-program-invocation"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "missing-signer-check",
+    "account-substitution"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

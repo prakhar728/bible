@@ -1,0 +1,49 @@
+{
+ "id": "uninitialised-proxy",
+ "topic": "contract-security",
+ "name": "Uninitialised proxy",
+ "when": "now",
+ "say": "A stranger claimed ownership before me",
+ "what": "On Ethereum-style chains, upgradeable contracts set their owner in a one-time setup function instead of a constructor. If it's left uncalled, or the code behind the proxy is left open, the first person to call it takes control.",
+ "tell": "Set up the proxy in the same transaction that creates it, and lock the implementation so it can't be set up (OpenZeppelin: call _disableInitializers() in its constructor). Add a test that a second setup call fails, and check the owner on-chain after deploying.",
+ "words": "initialize not called takeover implementation contract initializer upgradeable owner claim",
+ "image": "pictures/uninitialised-proxy.svg",
+ "url": "https://docs.openzeppelin.com/upgrades-plugins/writing-upgradeable",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. Reusable, reviewed guards."
+  }
+ ],
+ "links": [
+  "upgradeable-contract",
+  "reinitialisation-attack"
+ ],
+ "try": {
+  "off": "pictures/uninitialised-proxy-off.svg",
+  "on": "pictures/uninitialised-proxy-on.svg",
+  "see": "The crown lies free until setup. Lock it at birth and nobody can grab it."
+ },
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "openzeppelin-contracts",
+    "deploy-script"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "slither",
+    "foundry",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

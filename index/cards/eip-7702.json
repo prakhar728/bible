@@ -1,0 +1,29 @@
+{
+ "id": "eip-7702",
+ "topic": "crypto-wallets",
+ "name": "EIP-7702",
+ "when": "later",
+ "say": "Give my old wallet smart features",
+ "what": "Lets an ordinary Ethereum account point to contract code, keeping the same address. It stays pointed there until changed, and the old key still has full power. Bad code can take everything.",
+ "pick": "Pick this if users should keep the address they already have.",
+ "tell": "Delegate only to an audited account contract, and let the wallet, not your website, ask for it. The delegate must check signed nonces, targets, values and gas, and accept setup only if signed by the account's key. Avoid chain ID 0 unless you mean every chain. Offer a way to remove it.",
+ "words": "set code delegation eoa upgrade pectra type 4 tx same address smart features",
+ "image": "pictures/eip-7702.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-7702",
+ "links": [
+  "smart-account",
+  "erc-4337",
+  "transaction-batching"
+ ],
+ "next": [
+  {
+   "ask": "What do you want it for?",
+   "of": [
+    "transaction-batching",
+    "gasless-transaction",
+    "session-key"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

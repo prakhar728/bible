@@ -1,0 +1,29 @@
+{
+ "id": "governance-vote",
+ "topic": "tokens-dao",
+ "name": "Token voting",
+ "when": "either",
+ "say": "Count votes by how many coins people hold",
+ "what": "Each token counts as voting power, so ten tokens weigh ten times as much as one. It is simple and hard to fake with extra wallets, but it hands the loudest voice to the biggest holders.",
+ "tell": "Read voting power from a snapshot taken before voting opens, so tokens can't be moved around to vote twice. Publish the pass mark, the quorum and the voting window, and add a delay before anything passed takes effect. Rules on DAOs differ by country.",
+ "words": "coin voting token weighted voting one token one vote proposal ballot holdings",
+ "image": "pictures/governance-vote.svg",
+ "url": "https://ethereum.org/dao/",
+ "pick": "Pick this as the plain default for a token DAO.",
+ "links": [
+  "dao-quorum",
+  "delegation-votes",
+  "governance-attack"
+ ],
+ "next": [
+  {
+   "ask": "Where does the vote happen?",
+   "of": [
+    "snapshot-voting",
+    "onchain-governor",
+    "optimistic-governance"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

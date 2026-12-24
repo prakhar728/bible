@@ -1,0 +1,38 @@
+{
+ "id": "liquidity-pool",
+ "topic": "defi",
+ "name": "Liquidity pool",
+ "when": "either",
+ "say": "Swap without waiting for a buyer",
+ "what": "A contract holding two or more tokens that people trade against at any time. Others deposit the tokens and earn a share of fees. Depositors can end up with less value than if they had just held.",
+ "tell": "Start from an audited, widely used pool contract instead of writing the math. Show depositors their share, the fee, and that they may get back a different mix worth less. Identify tokens by address. Rules differ by country.",
+ "words": "swap pool amm pool lp pair token reserves uniswap earn fees",
+ "image": "pictures/liquidity-pool.svg",
+ "url": "https://developers.uniswap.org/docs/protocols/v2/concepts/pools",
+ "links": [
+  "automated-market-maker",
+  "lp-token",
+  "market-maker"
+ ],
+ "pick": "Pick this so people can swap at any hour, even in quiet markets.",
+ "next": [
+  {
+   "ask": "Which pricing curve?",
+   "of": [
+    "constant-product",
+    "concentrated-liquidity",
+    "stableswap"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "impermanent-loss",
+    "sandwich-attack",
+    "rug-pull"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

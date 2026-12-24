@@ -1,0 +1,22 @@
+{
+ "id": "public-inputs",
+ "topic": "zero-knowledge",
+ "name": "Public inputs",
+ "when": "now",
+ "say": "The part of the proof everyone can see",
+ "what": "The values the checker is told, such as a list's fingerprint or the address being paid. The proof is only about these. If your contract doesn't check them, a valid proof can prove the wrong thing.",
+ "tell": "List every public input and say who checks each one. In the verifier, compare them with values you already trust (stored root, caller, chain, amount) before acting. Make sure each is used in a constraint, so it cannot be swapped.",
+ "words": "public signals instance statement visible values root",
+ "image": "pictures/public-inputs.svg",
+ "aka": [
+  "Public signals",
+  "Instance"
+ ],
+ "url": "https://github.com/iden3/circom/blob/master/mkdocs/docs/circom-language/signals.md",
+ "links": [
+  "witness",
+  "verifier-contract",
+  "proof-replay"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "halmos",
+ "topic": "contract-testing",
+ "name": "Halmos",
+ "when": "later",
+ "say": "Check every possible input, not a sample",
+ "what": "For Solidity: inputs stay as unknowns and it works through the paths, returning an exact counterexample if a rule can fail. From a16z, but quiet: no release since July 2025. Loops and hard maths can stall it. AGPL.",
+ "tell": "Before adopting Halmos, check its repository: it has had no release since July 2025 and may not support newer EVM features. Write check_ functions in Foundry test files, run halmos, and treat a timeout as “unknown”, not “safe”. Keep fuzz tests too.",
+ "words": "symbolic execution formal verification a16z proof all paths solver solidity",
+ "image": "pictures/halmos.svg",
+ "url": "https://github.com/a16z/halmos",
+ "ready": [
+  {
+   "name": "Halmos",
+   "by": "a16z",
+   "url": "https://github.com/a16z/halmos",
+   "code": "https://github.com/a16z/halmos",
+   "licence": "AGPL-3.0",
+   "note": "Foundry tests. Quiet since 2025. AGPL."
+  }
+ ],
+ "links": [
+  "formal-verification-contract",
+  "fuzz-testing-contracts",
+  "foundry"
+ ],
+ "colour": "#78cc8f",
+ "pick": "Quiet since 2025. Foundry also has its own symbolic mode.",
+ "next": [
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "smart-contract-audit",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ]
+}

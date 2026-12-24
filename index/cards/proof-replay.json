@@ -1,0 +1,23 @@
+{
+ "id": "proof-replay",
+ "topic": "zero-knowledge",
+ "name": "Proof replay",
+ "when": "now",
+ "say": "Someone reuses my valid proof",
+ "what": "A proof is just data: anyone who sees it can send it again, or send it first from their own address. It stays valid unless it is tied to one use, one sender and one place.",
+ "tell": "Put the recipient or sender, chain, contract and action into the public inputs, have the circuit use them, and check them in the verifier. Record a nullifier and reject repeats.",
+ "words": "replay attack copy proof front run steal resubmit double use",
+ "image": "pictures/proof-replay.svg",
+ "try": {
+  "off": "pictures/proof-replay-off.svg",
+  "on": "pictures/proof-replay-on.svg",
+  "see": "A thief copies your proof. Off, it pays them too."
+ },
+ "url": "https://docs.semaphore.pse.dev/guides/proofs",
+ "links": [
+  "nullifier",
+  "public-inputs",
+  "signature-replay"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "crypto-checkout",
+ "topic": "crypto-payments",
+ "name": "Crypto checkout",
+ "when": "either",
+ "say": "A pay-with-crypto button on my shop",
+ "what": "The payment step for coins: it shows the price, an address or QR code and a countdown, then watches the chain and tells your shop. Unlike a card form, the buyer sends the money themselves.",
+ "tell": "Create one payment record per order with its own address or reference, a fixed amount and an expiry. Show paid only when your server has checked token, network, amount and finality. Handle too little, too much and too late. Stripe: stablecoins for US businesses; EU, Hong Kong, Mexico, Switzerland in private preview. Rules differ by country.",
+ "words": "pay with crypto button merchant gateway accept bitcoin shop payment processor qr",
+ "image": "pictures/crypto-checkout.svg",
+ "links": [
+  "hosted-checkout",
+  "settlement-finality-payments",
+  "payment-reconciliation-crypto"
+ ],
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/payments/checkout.mdx",
+ "pick": "Pick this if people buy from a shop or app, then pay at once.",
+ "next": [
+  {
+   "ask": "Who runs the checkout?",
+   "of": [
+    "btcpay-server"
+   ]
+  },
+  {
+   "ask": "How does the buyer pay?",
+   "of": [
+    "payment-request-uri",
+    "deposit-address",
+    "lightning-invoice",
+    "solana-pay"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "wrong-network",
+    "chain-reorg",
+    "depeg",
+    "address-poisoning"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

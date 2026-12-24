@@ -1,0 +1,32 @@
+{
+ "id": "aptos-fungible-asset",
+ "topic": "contract-types",
+ "name": "Aptos Fungible Asset",
+ "when": "either",
+ "say": "Make a coin on Aptos",
+ "what": "Aptos's newer token standard, replacing its old Coin module. Balances sit in small store objects made for each holder, and the creator can add controls such as freezing or custom transfer rules.",
+ "tell": "Use the Fungible Asset framework for new tokens, not the legacy coin module. Store the mint, transfer and burn references only where needed and protect them. Publish which controls exist. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "aptos move coin currency fa fungible store mint ref object metadata",
+ "image": "pictures/aptos-fungible-asset.svg",
+ "url": "https://aptos.dev/build/smart-contracts/fungible-asset",
+ "aka": [
+  "FA standard"
+ ],
+ "pick": "The fungible token on Aptos.",
+ "links": [
+  "aptos",
+  "aptos-move"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "key-compromise",
+    "honeypot-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "hyperliquid",
+ "topic": "chains",
+ "name": "Hyperliquid",
+ "when": "either",
+ "say": "Build on top of a trading exchange chain",
+ "what": "A chain made for trading: its order books live on the chain itself. A second part, HyperEVM, runs Ethereum contracts that can use them, with HYPE as gas. The catch: the two parts update on different timings, so read those rules.",
+ "tell": "Build on HyperEVM: deploy Solidity contracts and pay gas in HYPE. Read the HyperCore interaction and timing docs before assuming a trade or transfer happened in the same step.",
+ "words": "hype hyperevm hypercore perps dex trading chain",
+ "url": "https://hyperliquid.gitbook.io/hyperliquid-docs",
+ "pick": "Pick this only if your app needs its trading books.",
+ "image": "pictures/hyperliquid.svg",
+ "links": [
+  "on-chain-order-book",
+  "perpetual-futures",
+  "evm"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you connect to it?",
+   "of": [
+    "viem",
+    "ethers",
+    "wagmi",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "Which token type?",
+   "of": [
+    "erc-20",
+    "erc-721",
+    "erc-1155"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "fork-testing",
+ "topic": "contract-testing",
+ "name": "Fork testing",
+ "when": "either",
+ "say": "Try it against the real chain, safely",
+ "what": "Tests run on a local copy of a live chain, so your contract meets the real tokens and protocols and no real money moves. The copy is frozen at one block and needs an RPC service to fetch data.",
+ "tell": "Add fork tests for every outside contract you call. Pin a block number so results repeat, give test accounts the balances they need, and keep the RPC key out of the code.",
+ "words": "mainnet forked state simulate real protocols integration copy of chain",
+ "image": "pictures/fork-testing.svg",
+ "try": {
+  "off": "pictures/fork-testing-off.svg",
+  "on": "pictures/fork-testing-on.svg",
+  "see": "Off, your contract meets an empty stand-in. On, a copy of the live pool."
+ },
+ "url": "https://www.getfoundry.sh/guides/fork-testing",
+ "links": [
+  "anvil",
+  "surfpool",
+  "simulation-transaction"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Which tool will fork?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "surfpool",
+    "starknet-foundry",
+    "titanoboa",
+    "ape-framework",
+    "stellar-cli",
+    "acton"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "foundry",
+ "topic": "contract-testing",
+ "name": "Foundry",
+ "when": "either",
+ "say": "Test my Solidity with tests in Solidity",
+ "what": "For Solidity on Ethereum and other EVM chains: build, test, fuzz and deploy from the terminal, with tests written in Solidity too. Less comfy if your team only knows JavaScript.",
+ "tell": "Set up Foundry: put contracts in src/, tests in test/ as Name.t.sol and deploy scripts in script/. Run forge test on every change. Turn parameters into test inputs so forge fuzzes them, and add invariant tests for anything holding money. For symbolic checks there is forge test --symbolic, still an early version.",
+ "words": "forge cast chisel solidity toolkit ethereum dev tool rust testing framework evm",
+ "image": "pictures/foundry.svg",
+ "url": "https://www.getfoundry.sh/forge/testing",
+ "ready": [
+  {
+   "name": "Foundry",
+   "by": "Foundry team",
+   "url": "https://www.getfoundry.sh/",
+   "code": "https://github.com/foundry-rs/foundry",
+   "licence": "Apache-2.0",
+   "note": "Solidity on EVM chains. Fast, CLI only."
+  }
+ ],
+ "links": [
+  "anvil",
+  "hardhat",
+  "solidity"
+ ],
+ "pick": "Pick this if you want tests in Solidity. A safe default.",
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Which contract language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "fuzz-testing-contracts",
+    "invariant-testing",
+    "fork-testing",
+    "gas-report",
+    "smart-contract-audit"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Want a second tool to hunt bugs?",
+   "of": [
+    "echidna",
+    "medusa",
+    "halmos",
+    "slither"
+   ]
+  },
+  {
+   "ask": "How will you ship it?",
+   "of": [
+    "deploy-script",
+    "testnet-faucet",
+    "source-verification",
+    "mainnet-launch-checklist"
+   ]
+  }
+ ]
+}

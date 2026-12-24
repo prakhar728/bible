@@ -1,0 +1,45 @@
+{
+ "id": "isolated-market",
+ "topic": "defi",
+ "name": "Isolated lending market",
+ "when": "later",
+ "say": "One bad coin shouldn't sink everyone",
+ "what": "Each lending market has one collateral and one loan token, with its own limits, so a failure stays inside it. Funds are split into smaller pots, and anyone may be able to open a risky market.",
+ "tell": "Keep accounting per market: one collateral token, one loan token, one price source, one threshold. Show those before anyone deposits, and don't let losses cross markets. Lending rules differ by country.",
+ "words": "separate pools risk walled off per pair morpho permissionless market isolation",
+ "image": "pictures/isolated-market.svg",
+ "try": {
+  "off": "pictures/isolated-market-off.svg",
+  "on": "pictures/isolated-market-on.svg",
+  "see": "One token fails. Off, it drains the shared pot. On, only its own box empties."
+ },
+ "url": "https://docs.morpho.org/learn/concepts/blue/",
+ "ready": [
+  {
+   "name": "Morpho Blue",
+   "by": "Morpho",
+   "url": "https://docs.morpho.org/learn/concepts/blue/",
+   "code": "https://github.com/morpho-org/morpho-blue",
+   "licence": "GPL-2.0",
+   "note": "Small Solidity core; some parts MIT"
+  }
+ ],
+ "links": [
+  "defi-lending",
+  "bad-debt",
+  "price-feed"
+ ],
+ "pick": "For newer or riskier tokens. Shared pools give deeper funds.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "bad-debt",
+    "oracle-manipulation",
+    "liquidation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

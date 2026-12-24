@@ -1,0 +1,22 @@
+{
+ "id": "sign-in-with-ethereum",
+ "topic": "crypto-apps",
+ "name": "Sign-In with Ethereum",
+ "when": "now",
+ "say": "Log in with a wallet, no password",
+ "what": "The user signs a plain-text message naming your site, and your server checks the signature and starts a session. No fee. It proves control of an address, not who the person is, and you still have to manage sessions.",
+ "tell": "Follow ERC-4361: server issues a random one-time nonce, message includes domain, address, chain ID and expiry, server verifies signature, domain and nonce (support ERC-1271 for contract wallets), then sets a secure HttpOnly session cookie.",
+ "words": "siwe wallet login authentication message signature nonce passwordless web3 auth",
+ "image": "pictures/sign-in-with-ethereum.svg",
+ "aka": [
+  "SIWE"
+ ],
+ "url": "https://eips.ethereum.org/EIPS/eip-4361",
+ "links": [
+  "wallet-connection",
+  "session-cookie",
+  "typed-data-signing"
+ ],
+ "pick": "The standard wallet login on EVM chains.",
+ "colour": "#74a9f7"
+}

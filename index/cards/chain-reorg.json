@@ -1,0 +1,21 @@
+{
+ "id": "chain-reorg",
+ "topic": "chain-basics",
+ "name": "Reorg",
+ "aka": [
+  "Chain reorganisation"
+ ],
+ "when": "later",
+ "say": "A block I saw just disappeared",
+ "what": "When two versions of the chain compete, nodes switch to the winning one and drop blocks from the other. Transactions in them go back to waiting, or never happen. Short ones are normal.",
+ "tell": "Make your indexer able to undo: store each block's hash and parent hash, roll back when they stop matching and replay. Do not send emails, credit balances or release goods from a block that is not yet final, or make those steps reversible.",
+ "words": "reorganisation orphan stale rolled back vanished tx indexer undo disappeared",
+ "image": "pictures/chain-reorg.svg",
+ "url": "https://developer.bitcoin.org/devguide/block_chain.html",
+ "links": [
+  "finality",
+  "confirmations",
+  "fork-hard-soft"
+ ],
+ "colour": "#74a9f7"
+}

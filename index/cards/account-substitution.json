@@ -1,0 +1,36 @@
+{
+ "id": "account-substitution",
+ "topic": "contract-security",
+ "name": "Account confusion",
+ "when": "now",
+ "say": "It accepted a fake account as the real one",
+ "what": "Solana programs receive accounts from the caller, so an attacker can pass a look-alike: wrong owner, wrong type or someone else's. Unless each one is checked, the program trusts its contents.",
+ "tell": "Check every account's owner program, type tag, address or seeds, and its links to the others. Anchor: typed Account<…>, seeds and bump, has_one, address. Avoid UncheckedAccount unless you check it by hand. Write tests that pass the wrong account on purpose.",
+ "words": "solana account validation owner check type cosplay discriminator pda seeds fake account swapped",
+ "image": "pictures/account-substitution.svg",
+ "url": "https://github.com/solana-foundation/solana-dev-skill/blob/main/skills/solana-dev/references/security.md#missing-owner-checks",
+ "links": [
+  "missing-signer-check",
+  "solana-pda",
+  "account-model"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "anchor",
+    "solana-pda"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "litesvm",
+    "mollusk",
+    "trident",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

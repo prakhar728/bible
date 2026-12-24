@@ -1,0 +1,39 @@
+{
+ "id": "inscription",
+ "topic": "contract-types",
+ "name": "Ordinals inscription",
+ "when": "either",
+ "say": "Stamp a picture onto Bitcoin itself",
+ "what": "Content written into a Bitcoin transaction and tied to one particular satoshi, which then works like a collectible. No smart contract is involved, and only wallets that understand Ordinals avoid spending it by mistake.",
+ "tell": "Keep files small, because you pay Bitcoin fees by size, and assume the content is public and permanent. Use an Ordinals-aware wallet with coin control so an inscribed sat isn't spent as a fee. Test on regtest or signet first. Rules for tokens and money differ by country, so have a lawyer check before real people use it.",
+ "words": "ordinals bitcoin satoshi collectible on chain art sats",
+ "image": "pictures/inscription.svg",
+ "url": "https://docs.ordinals.com/inscriptions.html",
+ "pick": "For collectibles that live on Bitcoin itself.",
+ "ready": [
+  {
+   "name": "ord",
+   "by": "ordinals",
+   "url": "https://docs.ordinals.com",
+   "code": "https://github.com/ordinals/ord",
+   "licence": "CC0-1.0",
+   "note": "Rust wallet, indexer and explorer."
+  }
+ ],
+ "links": [
+  "bitcoin",
+  "utxo"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "approval-phishing",
+    "key-compromise",
+    "address-poisoning"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

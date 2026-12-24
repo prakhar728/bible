@@ -1,0 +1,23 @@
+{
+ "id": "network-switching",
+ "topic": "crypto-apps",
+ "name": "Network switch",
+ "when": "now",
+ "say": "Their wallet is on the wrong chain",
+ "what": "Wallets point at one chain at a time. Your app can ask to switch, or to add a chain it lacks; the user may say no. Sending on the wrong network can fail or move funds somewhere unexpected.",
+ "tell": "Compare the wallet's chain ID with the one you need before every write. Offer a “Switch network” button (wagmi: useSwitchChain, using wallet_switchEthereumChain), add unknown chains with wallet_addEthereumChain, handle refusal, and update on chainChanged.",
+ "words": "wrong network chain id switch chain add network metamask mismatch",
+ "image": "pictures/network-switching.svg",
+ "try": {
+  "off": "pictures/network-switching-off.svg",
+  "on": "pictures/network-switching-on.svg",
+  "see": "Off, the send hits the wrong chain and fails. On, one tap switches first."
+ },
+ "url": "https://eips.ethereum.org/EIPS/eip-3326",
+ "links": [
+  "wallet-connection",
+  "testnet",
+  "evm-compatible"
+ ],
+ "colour": "#74a9f7"
+}

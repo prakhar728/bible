@@ -1,0 +1,24 @@
+{
+ "id": "deposit-address",
+ "topic": "crypto-payments",
+ "name": "Deposit address",
+ "when": "either",
+ "say": "Give each order its own address",
+ "what": "A fresh receiving address for one order or customer, so whatever lands there is theirs. You must then watch many addresses and later gather the money, which costs fees.",
+ "tell": "Derive a new address per order from a public key (xpub) so the web server holds no private key, and store which order owns it. Never reuse or recycle one. Keep watching expired ones for late payments, and plan how to sweep the funds.",
+ "words": "unique address per customer order receiving address sweep hd xpub",
+ "image": "pictures/deposit-address.svg",
+ "try": {
+  "off": "pictures/deposit-address-off.svg",
+  "on": "pictures/deposit-address-on.svg",
+  "see": "Three orders, one address each. Off, the coins pile up in one."
+ },
+ "links": [
+  "hd-wallet",
+  "payment-reconciliation-crypto",
+  "address-poisoning"
+ ],
+ "url": "https://docs.btcpayserver.org/FAQ/General/",
+ "pick": "Pick this if payers send from any wallet or exchange.",
+ "colour": "#78cc8f"
+}

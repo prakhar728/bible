@@ -1,0 +1,47 @@
+{
+ "id": "solana-kit",
+ "topic": "crypto-apps",
+ "name": "Solana Kit",
+ "when": "either",
+ "say": "A JavaScript library to talk to Solana",
+ "what": "Solana's JavaScript SDK, formerly web3.js 2: small functions you combine, so apps ship less code. It works very differently from the old @solana/web3.js 1.x that most tutorials still show.",
+ "tell": "Use @solana/kit, not @solana/web3.js, for new code. Create RPC and subscription clients, build transaction messages with a fee payer and recent blockhash, sign with signers, and rebuild if the blockhash expires. Generate program clients with Codama.",
+ "words": "solana javascript web3js 2 anza rpc transactions programs",
+ "image": "pictures/solana-kit.svg",
+ "url": "https://www.solanakit.com/",
+ "links": [
+  "anchor",
+  "idl"
+ ],
+ "pick": "The default for new Solana code in JavaScript.",
+ "ready": [
+  {
+   "name": "Kit",
+   "by": "Anza",
+   "url": "https://www.solanakit.com",
+   "code": "https://github.com/anza-xyz/kit",
+   "licence": "MIT",
+   "note": "For Node, web and React Native."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will people connect a wallet?",
+   "of": [
+    "solana-wallet-standard",
+    "mobile-wallet",
+    "embedded-wallet"
+   ]
+  },
+  {
+   "ask": "How will you read past data?",
+   "of": [
+    "helius",
+    "envio",
+    "subsquid",
+    "chain-data-warehouse"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "oracle-manipulation",
+ "topic": "contract-security",
+ "name": "Price oracle manipulation",
+ "when": "now",
+ "say": "Someone fakes the price my app trusts",
+ "what": "The contract reads a price that can be pushed around, such as the live ratio in a small trading pool. The attacker moves it, borrows or trades at the fake price, then moves it back. A problem on any chain with lending or trading.",
+ "tell": "Never price anything from one pool's current balance. Read a reputable multi-source price feed or a time-weighted average, reject prices that are old or far from a second source, and test on a fork by dumping a huge trade into the pool just before your function runs.",
+ "words": "price feed attack spot price pool skew fake price lending drain manipulate market thumb on scale",
+ "image": "pictures/oracle-manipulation.svg",
+ "url": "https://scs.owasp.org/sctop10/SC03-PriceOracleManipulation/",
+ "links": [
+  "oracle-chain",
+  "flash-loan-attack",
+  "stale-price-feed"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "price-feed",
+    "twap-oracle",
+    "circuit-breaker-contract"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "fork-testing",
+    "invariant-testing",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

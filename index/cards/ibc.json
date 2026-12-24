@@ -1,0 +1,32 @@
+{
+ "id": "ibc",
+ "topic": "chain-scaling",
+ "name": "IBC",
+ "when": "either",
+ "say": "Chains that talk to each other by standard",
+ "what": "Inter-Blockchain Communication: an open standard for sending tokens and messages between chains, checked by light clients and carried by relayers. It grew up in Cosmos, and each new connection needs support on both ends.",
+ "tell": "Use IBC between chains that already support it. Run or confirm a relayer for every channel, handle timeouts so tokens return to the sender, and check which kind of client verifies each connection.",
+ "words": "cosmos interchain protocol channels packets open standard connections",
+ "image": "pictures/ibc.svg",
+ "url": "https://ibcprotocol.dev/how-ibc-works",
+ "links": [
+  "light-client-bridge",
+  "optimistic-relay",
+  "cosmwasm"
+ ],
+ "pick": "The default between Cosmos chains.",
+ "aka": [
+  "Inter-Blockchain Communication"
+ ],
+ "ready": [
+  {
+   "name": "ibc-go",
+   "by": "Cosmos",
+   "url": "https://ibcprotocol.dev/",
+   "code": "https://github.com/lfdt-ibc/ibc-go",
+   "licence": "Apache-2.0",
+   "note": "Go. IBC for Cosmos SDK chains."
+  }
+ ],
+ "colour": "#78cc8f"
+}

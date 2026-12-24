@@ -1,0 +1,50 @@
+{
+ "id": "upgrade-safety-check",
+ "topic": "contract-testing",
+ "name": "Upgrade safety check",
+ "when": "later",
+ "say": "Make sure the new version keeps the data",
+ "what": "For upgradeable (proxy) contracts: a tool compares the old and new versions and stops you if stored variables would move or vanish. It checks layout and known hazards, not whether the new logic is right.",
+ "tell": "Run OpenZeppelin’s Upgrades plugin (Foundry or Hardhat) before every upgrade: only append new storage variables, never reorder or retype old ones, protect the initialiser, then rehearse the upgrade on a fork.",
+ "words": "storage layout validation upgrade proxy openzeppelin validate upgrade compatible",
+ "image": "pictures/upgrade-safety-check.svg",
+ "try": {
+  "off": "pictures/upgrade-safety-check-off.svg",
+  "on": "pictures/upgrade-safety-check-on.svg",
+  "see": "A new variable slips in and shifts the old data. On, the check stops it."
+ },
+ "url": "https://docs.openzeppelin.com/upgrades-plugins",
+ "ready": [
+  {
+   "name": "OpenZeppelin Upgrades",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/upgrades-plugins",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-upgrades",
+   "licence": "MIT",
+   "note": "Plugins for Foundry and Hardhat."
+  }
+ ],
+ "links": [
+  "storage-collision",
+  "upgradeable-contract",
+  "fork-testing"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Which kind of proxy?",
+   "of": [
+    "uups-proxy",
+    "transparent-proxy",
+    "beacon-proxy"
+   ]
+  },
+  {
+   "ask": "Which tool runs the check?",
+   "of": [
+    "foundry",
+    "hardhat"
+   ]
+  }
+ ]
+}

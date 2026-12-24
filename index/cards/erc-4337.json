@@ -1,0 +1,29 @@
+{
+ "id": "erc-4337",
+ "topic": "crypto-wallets",
+ "name": "ERC-4337",
+ "when": "later",
+ "say": "Smart wallets without changing the chain",
+ "what": "An Ethereum standard: the wallet sends a “user operation”, a bundler delivers it, and one shared EntryPoint contract checks it. More moving parts and gas than a plain transfer.",
+ "pick": "Pick this for new accounts that are contracts from the start.",
+ "tell": "Use the canonical EntryPoint and the version your account, bundler and paymaster all support. Use a hosted bundler or run an open one, and simulate each user operation before sending. Don't write your own EntryPoint.",
+ "words": "aa standard useroperation userop entrypoint alt mempool aa",
+ "image": "pictures/erc-4337.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-4337",
+ "links": [
+  "bundler",
+  "paymaster",
+  "eip-7702"
+ ],
+ "ready": [
+  {
+   "name": "account-abstraction",
+   "by": "eth-infinitism",
+   "url": "https://docs.erc4337.io/",
+   "code": "https://github.com/eth-infinitism/account-abstraction",
+   "licence": "GPL-3.0",
+   "note": "The EntryPoint contracts themselves. GPL."
+  }
+ ],
+ "colour": "#f5a25d"
+}

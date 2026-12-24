@@ -1,0 +1,39 @@
+{
+ "id": "bitcoinjs",
+ "topic": "crypto-apps",
+ "name": "bitcoinjs-lib",
+ "when": "either",
+ "say": "Build Bitcoin transactions in JavaScript",
+ "what": "A low-level JavaScript library for Bitcoin addresses, scripts and transactions. It doesn't find your coins, choose them, set fees or broadcast: you supply those, and a mistake with change can lose money.",
+ "tell": "Build a PSBT with bitcoinjs-lib: add the inputs you found through your own node or an Esplora API, add payment and change outputs, check the fee equals inputs minus outputs, then sign and finalise. Test on regtest or signet first.",
+ "words": "bitcoin javascript psbt utxo address script library btc node",
+ "image": "pictures/bitcoinjs.svg",
+ "url": "https://github.com/bitcoinjs/bitcoinjs-lib",
+ "links": [
+  "utxo",
+  "bitcoin-script",
+  "bitcoin-regtest"
+ ],
+ "pick": "Pick this for hand-built transactions in JavaScript.",
+ "ready": [
+  {
+   "name": "bitcoinjs-lib",
+   "by": "bitcoinjs",
+   "url": "https://github.com/bitcoinjs/bitcoinjs-lib",
+   "code": "https://github.com/bitcoinjs/bitcoinjs-lib",
+   "licence": "MIT",
+   "note": "JavaScript building blocks."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Who signs?",
+   "of": [
+    "hardware-wallet",
+    "air-gapped-signing",
+    "browser-extension-wallet"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

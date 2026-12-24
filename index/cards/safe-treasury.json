@@ -1,0 +1,29 @@
+{
+ "id": "safe-treasury",
+ "topic": "tokens-dao",
+ "name": "Safe",
+ "when": "either",
+ "say": "A shared wallet several of us sign from",
+ "what": "Widely used smart account on Ethereum-style chains: set owners and how many must approve. Formerly Gnosis Safe. It is only as safe as what signers check: a faked screen can trick them.",
+ "tell": "Create a Safe with owners on separate hardware wallets and a threshold that survives a lost key (such as 2 of 3 or 3 of 5). Verify the transaction on the signing device, not only the web page. Add modules or guards only if audited: a module can move funds without signatures.",
+ "words": "gnosis safe wallet team wallet treasury co signers smart account threshold",
+ "image": "pictures/safe-treasury.svg",
+ "url": "https://docs.safe.global/home/glossary",
+ "ready": [
+  {
+   "name": "Safe",
+   "by": "Safe",
+   "url": "https://safe.global",
+   "code": "https://github.com/safe-fndn/safe-smart-account",
+   "licence": "LGPL-3.0",
+   "note": "Audited multisig contracts. LGPL."
+  }
+ ],
+ "pick": "Pick this for a team treasury on Ethereum-style chains.",
+ "links": [
+  "multisig",
+  "treasury",
+  "hardware-wallet"
+ ],
+ "colour": "#ee8db6"
+}

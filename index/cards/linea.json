@@ -1,0 +1,46 @@
+{
+ "id": "linea",
+ "topic": "chains",
+ "name": "Linea",
+ "when": "either",
+ "say": "Cheaper chain where my contracts just work",
+ "what": "A layer 2 incubated at Consensys, the MetaMask company. It runs Ethereum contracts, proves them with zero-knowledge maths and charges ETH. A few instructions behave differently, so read that short list before launch.",
+ "tell": "Deploy on Linea: ordinary Solidity and Ethereum tools, fees in ETH, test on Linea Sepolia. Check the Ethereum differences page, mainly blob instructions, precompile limits and randomness. Its proofs are checked on Ethereum with BN254, now treated as insecure: read Linea’s latest notice first.",
+ "words": "consensys metamask zkevm l2 zk rollup lineth",
+ "url": "https://docs.linea.build/network/overview/ethereum-differences",
+ "pick": "Pick this zk L2 to stay very close to how Ethereum behaves.",
+ "image": "pictures/linea.svg",
+ "links": [
+  "zk-rollup",
+  "evm-compatible",
+  "bn254"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper"
+   ]
+  },
+  {
+   "ask": "How will you connect to it?",
+   "of": [
+    "viem",
+    "ethers",
+    "wagmi",
+    "web3-py",
+    "alloy"
+   ]
+  },
+  {
+   "ask": "Which token type?",
+   "of": [
+    "erc-20",
+    "erc-721",
+    "erc-1155"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

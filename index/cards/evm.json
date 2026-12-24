@@ -1,0 +1,32 @@
+{
+ "id": "evm",
+ "topic": "chains",
+ "name": "EVM",
+ "aka": [
+  "Ethereum Virtual Machine"
+ ],
+ "when": "either",
+ "say": "The thing that runs Ethereum contracts",
+ "what": "The Ethereum Virtual Machine: the sandbox every node uses to run contract code, step by step, charging “gas” for each step. Many other chains copy it. When the gas runs out, the whole action is undone.",
+ "tell": "Target the EVM: write Solidity or Vyper, compile for the hard fork your chain supports, and test gas use. Keep every function small enough to finish within the block gas limit.",
+ "words": "virtual machine bytecode opcodes gas contract engine sandbox",
+ "url": "https://ethereum.org/developers/docs/evm/",
+ "pick": "Pick this to reuse the biggest pool of tools and code.",
+ "image": "pictures/evm.svg",
+ "links": [
+  "bytecode",
+  "ethereum",
+  "evm-compatible"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "vyper",
+    "yul"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

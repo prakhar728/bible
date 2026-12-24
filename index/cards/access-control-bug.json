@@ -1,0 +1,51 @@
+{
+ "id": "access-control-bug",
+ "topic": "contract-security",
+ "name": "Missing access control",
+ "when": "now",
+ "say": "Anyone can press the admin button",
+ "what": "A function that should be only for the owner lets anyone call it, for example to mint coins or swap the code. It happens on every chain, and it tops OWASP's 2026 list of contract risks.",
+ "tell": "List every function that changes money, settings or code and write down who may call it. Enforce that in the code, and add a test that calls each one from a stranger's account and expects failure. Solidity: Ownable or AccessControl. Solana: check the signer and the stored authority.",
+ "words": "onlyowner permission admin unprotected mint anyone can call authorization roles owner check",
+ "image": "pictures/access-control-bug.svg",
+ "url": "https://scs.owasp.org/sctop10/SC01-AccessControlVulnerabilities/",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Solidity. Reusable, reviewed guards."
+  }
+ ],
+ "links": [
+  "least-privilege",
+  "key-compromise"
+ ],
+ "try": {
+  "off": "pictures/access-control-bug-off.svg",
+  "on": "pictures/access-control-bug-on.svg",
+  "see": "A stranger tries the admin door, without and with the check."
+ },
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "access-control-contract",
+    "ownable",
+    "openzeppelin-contracts",
+    "anchor"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "slither",
+    "invariant-testing",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

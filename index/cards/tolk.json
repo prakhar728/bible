@@ -1,0 +1,44 @@
+{
+ "id": "tolk",
+ "topic": "chain-languages",
+ "name": "Tolk",
+ "when": "either",
+ "say": "Write a smart contract on TON",
+ "what": "TON's recommended contract language, grown from the older FunC. Tact is deprecated and FunC is no longer developed, so old tutorials mislead. TON contracts talk by sending messages that arrive later.",
+ "tell": "Write new TON contracts in Tolk, not Tact or FunC. Design each flow as a chain of messages that can partly fail: handle bounced messages, check the sender, and keep enough coin on the contract for storage fees. Test the whole message chain.",
+ "words": "ton telegram open network contract func tact language jetton",
+ "image": "pictures/tolk.svg",
+ "url": "https://docs.ton.org/tolk/overview",
+ "links": [
+  "jetton",
+  "bytecode"
+ ],
+ "pick": "The choice for new TON code. Tact and FunC are legacy.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "acton",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "unchecked-call"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

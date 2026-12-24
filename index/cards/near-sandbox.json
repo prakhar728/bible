@@ -1,0 +1,28 @@
+{
+ "id": "near-sandbox",
+ "topic": "contract-testing",
+ "name": "NEAR Sandbox",
+ "when": "now",
+ "say": "Test my NEAR contract on a local chain",
+ "what": "For NEAR contracts, tested from Rust or TypeScript: your test starts a small local NEAR node, makes accounts, deploys and calls, and can skip ahead in time. It takes over from near-workspaces, whose Rust version is deprecated. The sandbox library is GPL.",
+ "tell": "Test NEAR contracts in two layers: unit tests for logic, then near-sandbox tests (Rust or TypeScript) that deploy the built contract and call it from several accounts, including failing cross-contract calls. Don’t start new work on near-workspaces.",
+ "words": "near protocol local node workspaces rust javascript",
+ "image": "pictures/near-sandbox.svg",
+ "url": "https://docs.near.org/smart-contracts/testing/integration-test",
+ "links": [
+  "near",
+  "near-sdk-rs",
+  "integration-test"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "smart-contract-audit",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ]
+}

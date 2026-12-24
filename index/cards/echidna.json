@@ -1,0 +1,40 @@
+{
+ "id": "echidna",
+ "topic": "contract-testing",
+ "name": "Echidna",
+ "when": "later",
+ "say": "A robot that hunts for ways to break it",
+ "what": "For Solidity on EVM chains: a fuzzer from Trail of Bits. You write true-or-false rules in Solidity and it searches for call sequences that make one false. A separate tool to learn and set up. AGPL.",
+ "tell": "Add Echidna property functions (named echidna_… and returning true while all is well) for the core rules, run it with a long test limit before release, and turn each failing sequence into a normal test.",
+ "words": "property fuzzer trail of bits crytic haskell ethereum security tool",
+ "image": "pictures/echidna.svg",
+ "url": "https://secure-contracts.com/program-analysis/echidna/index.html",
+ "ready": [
+  {
+   "name": "Echidna",
+   "by": "Trail of Bits",
+   "url": "https://secure-contracts.com/program-analysis/echidna/index.html",
+   "code": "https://github.com/crytic/echidna",
+   "licence": "AGPL-3.0",
+   "note": "EVM property fuzzer. AGPL."
+  }
+ ],
+ "links": [
+  "medusa",
+  "invariant-testing",
+  "slither"
+ ],
+ "pick": "Pick this for long-proven property fuzzing.",
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "halmos",
+    "slither",
+    "smart-contract-audit"
+   ],
+   "maybe": true
+  }
+ ]
+}

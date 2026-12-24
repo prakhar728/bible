@@ -1,0 +1,33 @@
+{
+ "id": "tezos",
+ "topic": "chains",
+ "name": "Tezos",
+ "when": "either",
+ "say": "A chain that upgrades without splitting",
+ "what": "A staked chain where upgrades are voted on and then switch on by themselves, without splitting the chain. Fees are paid in tez (XTZ). Contracts use LIGO or SmartPy. The catch: its contract languages are its own, so Ethereum code does not move straight over.",
+ "tell": "Build on Tezos: write contracts in LIGO or SmartPy, test on a public testnet, and recheck gas and behaviour after protocol upgrades.",
+ "words": "xtz tez baking self amending governance michelson",
+ "url": "https://docs.tezos.com/architecture/governance",
+ "pick": "Pick this if on-chain upgrade votes matter to you.",
+ "image": "pictures/tezos.svg",
+ "links": [
+  "fork-hard-soft",
+  "governance-vote",
+  "delegation-stake"
+ ],
+ "try": {
+  "off": "pictures/tezos-off.svg",
+  "on": "pictures/tezos-on.svg",
+  "see": "Off, a disagreement splits the chain. On, a vote upgrades it in place."
+ },
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "ligo",
+    "smartpy"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

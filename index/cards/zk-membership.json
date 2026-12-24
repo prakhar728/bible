@@ -1,0 +1,47 @@
+{
+ "id": "zk-membership",
+ "topic": "zero-knowledge",
+ "name": "Membership proof",
+ "when": "either",
+ "say": "I’m on the list, but not saying which one",
+ "what": "Proves your secret belongs to one entry of a list, usually a Merkle tree, without showing which. A list with only a few entries hides almost nothing.",
+ "tell": "Publish the list's root, prove the path to it inside the circuit, and add a nullifier if each member may act only once. Accept only roots you know, and say how large the crowd is. Several ready tools use BN254, now treated as insecure: check before choosing.",
+ "words": "allowlist proof anonymous group member merkle proof set membership",
+ "image": "pictures/zk-membership.svg",
+ "aka": [
+  "Set membership proof"
+ ],
+ "pick": "Pick this to prove you belong to a group.",
+ "try": {
+  "off": "pictures/zk-membership-off.svg",
+  "on": "pictures/zk-membership-on.svg",
+  "see": "The checker sees a yes. Off, it also learns exactly who you are."
+ },
+ "url": "https://docs.semaphore.pse.dev/",
+ "links": [
+  "merkle-tree",
+  "nullifier",
+  "bn254"
+ ],
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "gnark",
+    "o1js",
+    "circom",
+    "noir",
+    "semaphore-protocol"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "bn254",
+    "proof-replay"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

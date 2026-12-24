@@ -1,0 +1,46 @@
+{
+ "id": "intent-based-trading",
+ "topic": "defi",
+ "name": "Intent-based trading",
+ "when": "later",
+ "say": "I say what I want, someone else does it",
+ "what": "You sign the result you want, such as at least this much for that, and specialists compete to deliver it. Often no gas is paid on failure. An order can sit unfilled, and you rely on enough honest competitors.",
+ "tell": "Have the user sign an order with token, minimum received, receiver and expiry, not a list of calls. Show its state: waiting, filled, expired. Allow cancelling, and verify limits in the settlement contract. Trading rules differ by country.",
+ "words": "intents gasless swap signed order fillers uniswapx cow protocol outcome",
+ "image": "pictures/intent-based-trading.svg",
+ "url": "https://docs.cow.fi/cow-protocol/concepts/introduction/intents",
+ "ready": [
+  {
+   "name": "UniswapX",
+   "by": "Uniswap Labs",
+   "url": "https://developers.uniswap.org/docs/liquidity/uniswapx/overview",
+   "code": "https://github.com/Uniswap/UniswapX",
+   "licence": "GPL-3.0",
+   "note": "Signed swap orders filled by auction. GPL"
+  }
+ ],
+ "links": [
+  "solver",
+  "batch-auction",
+  "decentralised-exchange"
+ ],
+ "pick": "Pick this for gasless swaps where someone else finds the route.",
+ "next": [
+  {
+   "ask": "How are orders priced?",
+   "of": [
+    "batch-auction",
+    "dutch-auction"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "signature-replay",
+    "approval-phishing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

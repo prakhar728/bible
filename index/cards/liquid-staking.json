@@ -1,0 +1,48 @@
+{
+ "id": "liquid-staking",
+ "topic": "defi",
+ "name": "Liquid staking",
+ "when": "either",
+ "say": "Stake my coins but still use them",
+ "what": "You stake through a pool and get a token that stands for your stake and its rewards, which you can trade or lend. You trust the pool's contracts and operators, and the token can trade below what it stands for.",
+ "tell": "Say whether the token rebases (your balance grows) or has a rising exchange rate (each is worth more), and support that in your accounting. Price it by market and redemption rate, not 1:1. Show exit waits and slashing risk. Rules differ by country.",
+ "words": "lst staking token steth reth receipt token stake eth without 32 lido",
+ "image": "pictures/liquid-staking.svg",
+ "url": "https://ethereum.org/staking/pools/",
+ "ready": [
+  {
+   "name": "Rocket Pool",
+   "by": "Rocket Pool",
+   "url": "https://github.com/rocket-pool/rocketpool",
+   "code": "https://github.com/rocket-pool/rocketpool",
+   "licence": "GPL-3.0",
+   "note": "Ethereum liquid staking contracts. GPL"
+  },
+  {
+   "name": "Lido",
+   "by": "Lido",
+   "url": "https://lido.fi/",
+   "code": "https://github.com/lidofinance/core",
+   "licence": "GPL-3.0",
+   "note": "The stETH contracts, Solidity. GPL"
+  }
+ ],
+ "links": [
+  "staking",
+  "restaking",
+  "wallet-connection"
+ ],
+ "pick": "To stake any amount and keep a token you can move.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "slashing",
+    "depeg",
+    "key-compromise"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

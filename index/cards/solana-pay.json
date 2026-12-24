@@ -1,0 +1,28 @@
+{
+ "id": "solana-pay",
+ "topic": "crypto-payments",
+ "name": "Solana Pay",
+ "when": "either",
+ "say": "Scan a code and pay on Solana",
+ "what": "An open standard for solana: links and QR codes. A simple one asks for a transfer; another kind lets your server build the whole transaction. Only for Solana, and the code alone proves nothing was paid.",
+ "tell": "Put a fresh reference key in each request, then have your server find the transaction by it and check recipient, amount and token mint, and that it is confirmed (now the same as finalized). JavaScript: @solana/pay, whose code now lives in the solana-foundation/pay repository beside pay.sh. The spec is in the Solana docs.",
+ "words": "qr solana usdc till in-person reference key wallet scan",
+ "image": "pictures/solana-pay.svg",
+ "links": [
+  "payment-request-uri",
+  "payment-reconciliation-crypto"
+ ],
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/tools/solana-pay/overview.mdx",
+ "pick": "Pick this if you take payments on Solana.",
+ "ready": [
+  {
+   "name": "@solana/pay",
+   "by": "Solana Foundation",
+   "url": "https://github.com/solana-foundation/pay/tree/main/typescript/packages/solana-pay/core",
+   "code": "https://github.com/solana-foundation/pay",
+   "licence": "MIT",
+   "note": "JavaScript. Shares a repo with pay.sh."
+  }
+ ],
+ "colour": "#78cc8f"
+}

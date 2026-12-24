@@ -1,0 +1,47 @@
+{
+ "id": "ape-framework",
+ "topic": "contract-testing",
+ "name": "Ape",
+ "when": "either",
+ "say": "Test my contracts from Python",
+ "what": "For Vyper and Solidity on Ethereum-style (EVM) chains: compile, test and call contracts from Python. Each language is a plugin you add. Smaller community than Foundry or Hardhat.",
+ "tell": "Set up Ape (pip install eth-ape), add the compiler plugin for your language (ape-vyper or ape-solidity) and write pytest tests. Add the ape-foundry plugin when you need a forked chain.",
+ "words": "apeworx python web3 ethereum vyper solidity brownie successor",
+ "image": "pictures/ape-framework.svg",
+ "url": "https://docs.apeworx.io/ape/stable/userguides/quickstart.html",
+ "ready": [
+  {
+   "name": "Ape",
+   "by": "ApeWorX",
+   "url": "https://docs.apeworx.io/ape/stable/userguides/quickstart.html",
+   "code": "https://github.com/ApeWorX/ape",
+   "licence": "Apache-2.0",
+   "note": "Python. EVM chains, languages as plugins."
+  }
+ ],
+ "links": [
+  "titanoboa",
+  "anvil",
+  "vyper"
+ ],
+ "pick": "Pick this if your scripts and data work are already Python.",
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Which contract language?",
+   "of": [
+    "vyper",
+    "solidity"
+   ]
+  },
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "fork-testing",
+    "fuzz-testing-contracts",
+    "smart-contract-audit"
+   ],
+   "maybe": true
+  }
+ ]
+}

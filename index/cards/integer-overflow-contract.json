@@ -1,0 +1,33 @@
+{
+ "id": "integer-overflow-contract",
+ "topic": "contract-security",
+ "name": "Integer overflow",
+ "when": "now",
+ "say": "The number went past max and became zero",
+ "what": "A sum too big for its box wraps around, so a balance can jump to nearly nothing or a huge number. Solidity 0.8 and later stops this by default, but not inside unchecked blocks or unsafe type shrinking. Rust release builds wrap unless checks are on.",
+ "tell": "Keep checked maths on. Solidity: compiler 0.8 or newer, use unchecked only with a written proof, and SafeCast when shrinking types. Rust contracts (Solana, NEAR and others): set overflow-checks = true in the release profile or use checked_add and friends.",
+ "words": "underflow wraparound wrap number too big uint unchecked math odometer arithmetic",
+ "image": "pictures/integer-overflow-contract.svg",
+ "url": "https://scs.owasp.org/sctop10/SC09-IntegerOverflowUnderflow/",
+ "links": [
+  "rounding-error-contract"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "solidity",
+    "openzeppelin-contracts"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "fuzz-testing-contracts",
+    "invariant-testing",
+    "halmos"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

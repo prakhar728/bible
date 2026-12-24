@@ -1,0 +1,34 @@
+{
+ "id": "gas-optimisation",
+ "topic": "contract-testing",
+ "name": "Gas optimisation",
+ "when": "later",
+ "say": "Make my contract cheaper to use",
+ "what": "Changing code so calls cost less gas, mostly by writing to the chain’s storage less. Every trick makes code harder to read and can add bugs, so measure first and keep the tests.",
+ "tell": "Measure with a gas report, then fix the biggest costs: fewer storage writes, no loops over lists that keep growing, data kept off-chain or in events where nothing on-chain reads it. Re-run all tests after each change.",
+ "words": "reduce fees cheaper transactions storage packing optimizer runs efficiency",
+ "image": "pictures/gas-optimisation.svg",
+ "try": {
+  "off": "pictures/gas-optimisation-off.svg",
+  "on": "pictures/gas-optimisation-on.svg",
+  "see": "The same job. On, it writes to storage once instead of five times, so it costs less."
+ },
+ "url": "https://docs.soliditylang.org/en/latest/internals/optimizer.html",
+ "links": [
+  "gas-report",
+  "gas-fee",
+  "contract-storage"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "gas-report",
+    "fuzz-testing-contracts",
+    "denial-of-service-contract"
+   ],
+   "maybe": true
+  }
+ ]
+}

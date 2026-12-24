@@ -1,0 +1,58 @@
+{
+ "id": "payment-stream",
+ "topic": "contract-types",
+ "name": "Payment stream",
+ "when": "later",
+ "say": "Pay someone a little every second",
+ "what": "Money becomes claimable continuously, so a salary or grant builds up second by second. Nothing moves until someone claims or the balance is worked out, and an empty sender means the flow stops.",
+ "tell": "Use an established streaming protocol before writing your own. Work out what is owed from the rate and the time passed, handle cancel and top-up, and warn before funds run dry. Payroll and tax rules differ by country.",
+ "words": "salary per second money streaming drip continuous payroll subscription flow",
+ "image": "pictures/payment-stream.svg",
+ "url": "https://docs.superfluid.org/docs/concepts/overview/money-streaming",
+ "aka": [
+  "Money streaming"
+ ],
+ "seen": "Superfluid and Sablier stream tokens this way.",
+ "links": [
+  "crypto-payroll",
+  "vesting-contract"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "solidity",
+    "anchor",
+    "sui-move",
+    "aptos-move",
+    "near-sdk-rs",
+    "tolk",
+    "soroban-sdk",
+    "cosmwasm"
+   ]
+  },
+  {
+   "ask": "Which token does it hold?",
+   "of": [
+    "erc-20",
+    "spl-token",
+    "sui-coin",
+    "nep-141",
+    "jetton",
+    "aptos-fungible-asset",
+    "trustline-asset",
+    "cw20"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "rounding-error-contract",
+    "timestamp-dependence",
+    "access-control-bug"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

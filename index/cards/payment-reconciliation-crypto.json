@@ -1,0 +1,28 @@
+{
+ "id": "payment-reconciliation-crypto",
+ "topic": "crypto-payments",
+ "name": "Payment matching",
+ "when": "now",
+ "say": "Which order did this money pay for?",
+ "what": "Tying each incoming transfer to the order it pays. A plain transfer only shows sender, amount and time, and two buyers can pay the same amount at once.",
+ "tell": "Match on a per-order address, memo or reference, never on amount alone or sender. Save every transaction signature once with a unique constraint. Handle under, over, late, twice and wrong token, and re-scan the chain regularly in case a notice was missed.",
+ "words": "reconciliation match transactions to orders accounting who paid missing payment indexer",
+ "image": "pictures/payment-reconciliation-crypto.svg",
+ "links": [
+  "cash-application",
+  "indexer",
+  "idem"
+ ],
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/payments/accept-payments/verification-tools.mdx",
+ "next": [
+  {
+   "ask": "How do you tell orders apart?",
+   "of": [
+    "deposit-address",
+    "payment-memo",
+    "solana-pay"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

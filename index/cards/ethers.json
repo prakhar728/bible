@@ -1,0 +1,49 @@
+{
+ "id": "ethers",
+ "topic": "crypto-apps",
+ "name": "ethers.js",
+ "when": "either",
+ "say": "The classic JavaScript Ethereum library",
+ "what": "A long-used, all-in-one library for Ethereum and compatible chains: providers, signers, contracts and ENS. Version 6 differs a lot from version 5, and many old tutorials show the old one.",
+ "tell": "Use ethers v6: BrowserProvider for a browser wallet, JsonRpcProvider for a server, Contract with an ABI, parseUnits and formatUnits for amounts, and native bigint. Don't copy v5 code such as ethers.providers or BigNumber.",
+ "words": "ethersjs javascript ethereum provider signer contract web3js alternative",
+ "image": "pictures/ethers.svg",
+ "url": "https://docs.ethers.org/v6/getting-started/",
+ "links": [
+  "viem",
+  "wagmi"
+ ],
+ "pick": "Pick this if your code or team already uses it.",
+ "ready": [
+  {
+   "name": "ethers.js",
+   "by": "ethers-io",
+   "url": "https://docs.ethers.org/v6/",
+   "code": "https://github.com/ethers-io/ethers.js",
+   "licence": "MIT",
+   "note": "JavaScript and TypeScript. EVM."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will people connect a wallet?",
+   "of": [
+    "browser-extension-wallet",
+    "walletconnect",
+    "embedded-wallet",
+    "eip-6963"
+   ]
+  },
+  {
+   "ask": "How will you read past data?",
+   "of": [
+    "ponder",
+    "the-graph",
+    "envio",
+    "subsquid",
+    "chain-data-warehouse"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

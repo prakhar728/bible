@@ -1,0 +1,34 @@
+{
+ "id": "read-only-reentrancy",
+ "topic": "contract-security",
+ "name": "Read-only reentrancy",
+ "when": "later",
+ "say": "Someone read my numbers mid-update",
+ "what": "On Ethereum-style chains, a view function can report half-updated numbers while your contract is mid-change and calling out. Another app that trusts them, often as a price, gets fooled even though your money stays put.",
+ "tell": "Finish all your own bookkeeping before any outside call, and make important view functions refuse to answer while the lock is held (OpenZeppelin: nonReentrantView). If you read another protocol's numbers, check how it guards them.",
+ "words": "view stale state reentrant lp price curve mid wrong reading",
+ "image": "pictures/read-only-reentrancy.svg",
+ "url": "https://www.chainsecurity.com/blog/curve-lp-oracle-manipulation-post-mortem/index.html",
+ "links": [
+  "reentrancy",
+  "oracle-manipulation"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "checks-effects-interactions",
+    "reentrancy-guard"
+   ]
+  },
+  {
+   "ask": "How do you check for it?",
+   "of": [
+    "fork-testing",
+    "invariant-testing",
+    "smart-contract-audit"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

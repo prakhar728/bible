@@ -1,0 +1,28 @@
+{
+ "id": "rpc-node",
+ "topic": "crypto-apps",
+ "name": "RPC node",
+ "when": "now",
+ "say": "How does my app even talk to the chain?",
+ "what": "A computer that keeps up with the chain and answers your app's requests: read a balance, send a transaction. Your app sees only what that node tells it, and an ordinary node may not keep old history.",
+ "tell": "Read and send through an RPC endpoint kept in configuration, never hard-coded. Check the chain ID it reports before sending. For old state, use an archive node or an indexer. Never expose your own node's admin methods to the internet.",
+ "words": "json-rpc endpoint url connect to server read chain remote procedure call",
+ "image": "pictures/rpc-node.svg",
+ "url": "https://ethereum.org/developers/docs/nodes-and-clients/",
+ "links": [
+  "full-node",
+  "indexer",
+  "rpc-provider"
+ ],
+ "next": [
+  {
+   "ask": "Run one or rent one?",
+   "of": [
+    "rpc-provider",
+    "full-node",
+    "archive-node"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}
