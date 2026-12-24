@@ -6,6 +6,7 @@
 import concurrent.futures as cf, glob, json, os, re, subprocess, sys
 here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(here, '../skills/bible'))
 from check import card_problems
+if any(x.startswith('-') and x not in ('--folder', '--online') for x in sys.argv[1:]): sys.exit(__doc__)
 new = sys.argv[sys.argv.index('--folder') + 1] if '--folder' in sys.argv else None
 root = new or here; E, W, cards = [], [], {}
 topics = json.load(open(f'{here}/topics.json')); T = {t['id']: t for t in topics}
