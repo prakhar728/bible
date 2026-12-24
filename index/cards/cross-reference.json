@@ -1,0 +1,36 @@
+{
+ "id": "cross-reference",
+ "topic": "documents",
+ "name": "Cross-reference",
+ "aka": [
+  "Xref"
+ ],
+ "when": "later",
+ "say": "“See page 12” that updates itself",
+ "what": "A pointer to another spot in the same document, such as “see Figure 3”. Made as a live link, its number follows when things move. Typed by hand, it goes stale.",
+ "tell": "Never type page, figure or section numbers by hand. Label each target and refer to the label, so numbers are filled in at build time (LaTeX: \\label and \\pageref; CSS target-counter, which browsers need a tool such as Paged.js for). Fail on a missing target.",
+ "words": "see page figure number auto update xref internal link reference not found",
+ "image": "pictures/cross-reference.svg",
+ "try": {
+  "off": "pictures/cross-reference-off.svg",
+  "on": "pictures/cross-reference-on.svg",
+  "see": "The picture moves to page 5. On, the sentence follows it."
+ },
+ "ready": [
+  {
+   "name": "Paged.js",
+   "by": "Paged.js team",
+   "url": "https://pagedjs.org/",
+   "code": "https://github.com/pagedjs/pagedjs",
+   "licence": "MIT",
+   "note": "Adds page numbers to links in print."
+  }
+ ],
+ "links": [
+  "table-of-contents",
+  "footnote",
+  "latex"
+ ],
+ "url": "https://pagedjs.org/en/documentation/-cross-references/",
+ "colour": "#f98b74"
+}

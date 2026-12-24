@@ -1,0 +1,38 @@
+{
+ "id": "pdf-merge",
+ "topic": "documents",
+ "name": "PDF merge",
+ "aka": [
+  "Combine PDFs"
+ ],
+ "when": "either",
+ "say": "Stick these PDFs into one file",
+ "what": "Joins several PDFs into one, page after page. Check the result: form fields with the same name, bookmarks and links can clash or get lost.",
+ "tell": "Let people pick several PDFs, drag them into order and download one file. Use a PDF library that copies pages, not screenshots of them, so text stays selectable (Python: pypdf PdfWriter.append). Keep files on the device or delete them after.",
+ "words": "combine pdfs append concatenate single file binder split reorder pages",
+ "image": "pictures/pdf-merge.svg",
+ "ready": [
+  {
+   "name": "Stirling PDF",
+   "by": "Stirling PDF Inc.",
+   "url": "https://docs.stirlingpdf.com/",
+   "code": "https://github.com/Stirling-Tools/Stirling-PDF",
+   "licence": "MIT",
+   "note": "App or server. Update often. Parts paid."
+  },
+  {
+   "name": "qpdf",
+   "by": "Jay Berkenbilt",
+   "url": "https://qpdf.readthedocs.io/en/stable/cli.html",
+   "code": "https://github.com/qpdf/qpdf",
+   "licence": "Apache-2.0",
+   "note": "Command line. Merges and splits pages."
+  }
+ ],
+ "links": [
+  "fillable-pdf-form",
+  "pdf-generation"
+ ],
+ "url": "https://pypdf.readthedocs.io/en/stable/user/merging-pdfs.html",
+ "colour": "#f98b74"
+}

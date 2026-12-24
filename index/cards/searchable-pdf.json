@@ -1,0 +1,33 @@
+{
+ "id": "searchable-pdf",
+ "topic": "documents",
+ "name": "Searchable PDF",
+ "when": "either",
+ "say": "Let me search the words in my scans",
+ "what": "A scan with an invisible layer of recognised text behind the picture, so you can search and copy it. The page looks the same, and misread words will not be found.",
+ "tell": "Run OCR on scanned PDFs and keep the original page image with the text as a hidden layer (OCRmyPDF does this). Set the right language, straighten crooked pages, skip pages that already have text, and don’t promise the text is error-free.",
+ "words": "scanned pdf ctrl f find text layer scan can’t select copy",
+ "image": "pictures/searchable-pdf.svg",
+ "try": {
+  "off": "pictures/searchable-pdf-off.svg",
+  "on": "pictures/searchable-pdf-on.svg",
+  "see": "Search a scanned page for “tax”. On, the word in the picture is found."
+ },
+ "ready": [
+  {
+   "name": "OCRmyPDF",
+   "by": "James R. Barlow",
+   "url": "https://ocrmypdf.readthedocs.io/en/latest/introduction.html",
+   "code": "https://github.com/ocrmypdf/OCRmyPDF",
+   "licence": "MPL-2.0",
+   "note": "Command line. Adds a text layer to scans."
+  }
+ ],
+ "links": [
+  "ocr",
+  "document-scanner",
+  "pdf-a"
+ ],
+ "url": "https://ocrmypdf.readthedocs.io/en/latest/introduction.html",
+ "colour": "#f98b74"
+}
