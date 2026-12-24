@@ -1,0 +1,35 @@
+{
+ "id": "medication-reminder",
+ "topic": "fitness",
+ "name": "Medication reminder",
+ "aka": [
+  "Pill reminder"
+ ],
+ "when": "either",
+ "say": "Remind me to take my pills",
+ "what": "An alert at set times, with a way to mark a dose taken or skipped. It can fail: phones delay or drop alerts, for example to save battery. It is not a safety device, so never make it the only safeguard.",
+ "tell": "Build medication reminders: store name and dose exactly as typed; never suggest either or what to do about a missed dose. Offer taken, skipped, later and a history. Handle time zones and clock changes. Android: inexact alarms can be late and a reboot clears alarms, so reschedule them; use exact alarms where allowed. Say in the app that reminders can fail and it is not a safety device or medical advice. Hide medicine names on the lock screen by default. This is private health data: ask before collecting it, keep it out of analytics and ads, and allow export and delete. Medical and privacy rules differ by country.",
+ "words": "pill alarm meds tablets dose prescription take medicine",
+ "image": "pictures/medication-reminder.svg",
+ "try": {
+  "off": "pictures/medication-reminder-off.svg",
+  "on": "pictures/medication-reminder-on.svg",
+  "see": "Same time, same pills. On, the phone speaks up."
+ },
+ "ready": [
+  {
+   "name": "MedTimer",
+   "by": "Futsch1",
+   "url": "https://github.com/Futsch1/medTimer",
+   "code": "https://github.com/Futsch1/medTimer",
+   "licence": "MIT",
+   "note": "Android app. Works offline."
+  }
+ ],
+ "links": [
+  "system-notification",
+  "reminder",
+  "snooze"
+ ],
+ "colour": "#56c7c0"
+}

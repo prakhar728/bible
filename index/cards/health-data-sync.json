@@ -1,0 +1,36 @@
+{
+ "id": "health-data-sync",
+ "topic": "fitness",
+ "name": "Health data sync",
+ "when": "later",
+ "say": "Pull in the steps my phone already has",
+ "what": "Reading and writing data in the phone’s shared health store, HealthKit on iPhone or Health Connect on Android, once the person allows each kind. Websites cannot reach these; you need a native app.",
+ "tell": "Sync with HealthKit (iPhone) and Health Connect (Android). Ask only for the data types a feature uses, when it is used, and keep working if refused: HealthKit does not tell you that reading was denied. Health Connect by default reads back only 30 days before first permission. Do not use health data for ads or sell it, publish a privacy policy, and check store review rules and your country’s law: health data gets extra protection in places such as the EU.",
+ "words": "healthkit health connect apple health google fit wearable watch import integration",
+ "image": "pictures/health-data-sync.svg",
+ "url": "https://developer.android.com/health-and-fitness/health-connect",
+ "ready": [
+  {
+   "name": "React Native HealthKit",
+   "by": "Kingstinct",
+   "url": "https://github.com/kingstinct/react-native-healthkit",
+   "code": "https://github.com/kingstinct/react-native-healthkit",
+   "licence": "MIT",
+   "note": "iPhone side, for React Native and Expo."
+  },
+  {
+   "name": "RN Health Connect",
+   "by": "matinzd",
+   "url": "https://github.com/matinzd/react-native-health-connect",
+   "code": "https://github.com/matinzd/react-native-health-connect",
+   "licence": "MIT",
+   "note": "Android side, for React Native."
+  }
+ ],
+ "links": [
+  "permission-prompt",
+  "data-export",
+  "background-sync"
+ ],
+ "colour": "#56c7c0"
+}

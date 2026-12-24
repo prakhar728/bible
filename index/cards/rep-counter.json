@@ -1,0 +1,25 @@
+{
+ "id": "rep-counter",
+ "topic": "fitness",
+ "name": "Rep counter",
+ "aka": [
+  "Repetition counting"
+ ],
+ "when": "later",
+ "say": "Count my squats so I don’t have to",
+ "what": "Uses the camera or motion sensors to count each repeat of a movement. Bad light, loose clothes or an odd camera angle make it miscount, so people need a way to correct it.",
+ "tell": "Add a rep counter: detect body points with a pose model, and count one rep only after the movement reaches the bottom position and then leaves it, with separate enter and leave thresholds so a wobble is not counted twice. Start with one exercise. Show the count very large, give plus and minus buttons, process video on the device and do not save it unless the person asks.",
+ "words": "count reps automatically camera exercise squats pushups ai trainer counting",
+ "image": "pictures/rep-counter.svg",
+ "try": {
+  "off": "pictures/rep-counter-off.svg",
+  "on": "pictures/rep-counter-on.svg",
+  "see": "Same squats. On, joints are tracked and the count goes up by itself."
+ },
+ "url": "https://developers.google.com/ml-kit/vision/pose-detection/classifying-poses",
+ "links": [
+  "pose-estimation",
+  "workout-plan"
+ ],
+ "colour": "#56c7c0"
+}
