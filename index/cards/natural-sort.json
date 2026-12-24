@@ -1,0 +1,36 @@
+{
+ "id": "natural-sort",
+ "topic": "files-text",
+ "name": "Natural sort",
+ "aka": [
+  "Natural order",
+  "Human sorting"
+ ],
+ "when": "now",
+ "say": "file10 comes before file2, make it stop",
+ "what": "Plain A to Z compares one character at a time, so “10” lands before “2”. Natural sort reads the digits as whole numbers, giving the order a person expects.",
+ "tell": "Sort names that contain numbers with natural order. JavaScript: new Intl.Collator(undefined, {numeric: true}).compare. Python: the natsort package. Don't rename people's files to add zeros.",
+ "words": "numbers in wrong order 1 10 2 alphabetical filenames human order version list",
+ "image": "pictures/natural-sort.svg",
+ "try": {
+  "off": "pictures/natural-sort-off.svg",
+  "on": "pictures/natural-sort-on.svg",
+  "see": "The same five files, sorted two ways."
+ },
+ "url": "https://en.wikipedia.org/wiki/Natural_sort_order",
+ "ready": [
+  {
+   "name": "natsort",
+   "by": "Seth Morton",
+   "url": "https://natsort.readthedocs.io/",
+   "code": "https://github.com/SethMMorton/natsort",
+   "licence": "MIT",
+   "note": "Python. Numbers, versions and locales."
+  }
+ ],
+ "links": [
+  "sorting",
+  "iso-8601"
+ ],
+ "colour": "#74a9f7"
+}

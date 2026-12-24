@@ -1,0 +1,31 @@
+{
+ "id": "patch-file",
+ "topic": "files-text",
+ "name": "Patch file",
+ "aka": [
+  "Diff file",
+  "Unified diff"
+ ],
+ "when": "later",
+ "say": "Send my code changes as one small file",
+ "what": "A text file listing only what changed: lines removed, lines added and a little around them. Someone else can apply it to their copy, but it may fail if their file has moved on too far.",
+ "tell": "Make one with git diff HEAD > change.patch. It skips new files until you git add them; add --binary if images changed. Before applying, run git apply --check change.patch, then git apply change.patch.",
+ "words": "diff unified git apply plus minus lines send changes email hunk .diff",
+ "image": "pictures/patch-file.svg",
+ "url": "https://en.wikipedia.org/wiki/Patch_(Unix)",
+ "ready": [
+  {
+   "name": "jsdiff",
+   "by": "kpdecker",
+   "url": "https://github.com/kpdecker/jsdiff",
+   "code": "https://github.com/kpdecker/jsdiff",
+   "licence": "BSD-3-Clause",
+   "note": "JavaScript. Makes and applies patches."
+  }
+ ],
+ "links": [
+  "diff-view",
+  "line-endings"
+ ],
+ "colour": "#74a9f7"
+}

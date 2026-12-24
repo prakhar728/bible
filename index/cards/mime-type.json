@@ -1,0 +1,31 @@
+{
+ "id": "mime-type",
+ "topic": "files-text",
+ "name": "MIME type",
+ "aka": [
+  "Media type",
+  "Content type"
+ ],
+ "when": "now",
+ "say": "How the browser knows what a file is",
+ "what": "A label like image/png or text/html sent with a file to say what it is. Browsers go by this label, not the file name, so a wrong one can make a page or download misbehave.",
+ "tell": "Serve every file with the right Content-Type and add the header X-Content-Type-Options: nosniff. Use application/octet-stream for unknown binary files. Don't trust the type a user's upload claims; check the file's contents on the server.",
+ "words": "content type header media type image/png octet-stream downloads instead of showing wrong type",
+ "image": "pictures/mime-type.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/MIME_types",
+ "ready": [
+  {
+   "name": "file-type",
+   "by": "Sindre Sorhus",
+   "url": "https://github.com/sindresorhus/file-type",
+   "code": "https://github.com/sindresorhus/file-type",
+   "licence": "MIT",
+   "note": "JavaScript. Guesses binary types from bytes."
+  }
+ ],
+ "links": [
+  "file-extension",
+  "file-upload"
+ ],
+ "colour": "#74a9f7"
+}

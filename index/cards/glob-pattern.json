@@ -1,0 +1,31 @@
+{
+ "id": "glob-pattern",
+ "topic": "files-text",
+ "name": "Glob pattern",
+ "aka": [
+  "Globbing",
+  "Wildcard pattern"
+ ],
+ "when": "either",
+ "say": "Pick all the files ending in .js at once",
+ "what": "A short pattern for matching many file names: * stands for any characters, ? for one, and ** often means any depth of folders. It's not the same as regex, and tools differ slightly.",
+ "tell": "Use glob patterns such as src/**/*.ts to choose files. Quote them in commands when the tool, not your shell, should expand them. Hidden dot files are usually skipped unless asked for.",
+ "words": "wildcard asterisk star match many files *.txt include exclude ignore rules",
+ "image": "pictures/glob-pattern.svg",
+ "url": "https://en.wikipedia.org/wiki/Glob_(programming)",
+ "ready": [
+  {
+   "name": "picomatch",
+   "by": "micromatch",
+   "url": "https://github.com/micromatch/picomatch",
+   "code": "https://github.com/micromatch/picomatch",
+   "licence": "MIT",
+   "note": "JavaScript matcher used by many tools."
+  }
+ ],
+ "links": [
+  "hidden-file",
+  "file-extension"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "relative-path",
+ "topic": "files-text",
+ "name": "Relative vs absolute path",
+ "when": "now",
+ "say": "Works on my computer, file not found on yours",
+ "what": "An absolute path spells out the whole route from the top of the disk, so it often only exists on your machine. A relative path starts from where you are now, often the folder you ran the program in.",
+ "tell": "Never hard-code paths like /Users/me/… or C:\\Users\\…. Build paths from the project or the current file's folder using the language's path library, not by joining strings. Python: Path(__file__).parent. Node (ES modules): import.meta.dirname; CommonJS: __dirname.",
+ "words": "file not found directory folder dot slash enoent working directory broken link images",
+ "image": "pictures/relative-path.svg",
+ "try": {
+  "off": "pictures/relative-path-off.svg",
+  "on": "pictures/relative-path-on.svg",
+  "see": "The project moves to another computer. One path still finds the photo."
+ },
+ "url": "https://en.wikipedia.org/wiki/Path_(computing)",
+ "links": [
+  "glob-pattern",
+  "symlink",
+  "environment-variables"
+ ],
+ "colour": "#74a9f7"
+}

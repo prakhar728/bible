@@ -1,0 +1,30 @@
+{
+ "id": "parquet",
+ "topic": "files-text",
+ "name": "Parquet",
+ "aka": [
+  "Apache Parquet"
+ ],
+ "when": "later",
+ "say": "My huge CSV is way too slow to query",
+ "what": "A compact file format for big tables that stores each column together, so a query reads only the columns it needs. You can't open it in a text editor, and it's poor for editing row by row.",
+ "tell": "Use Parquet to store and analyse large tables that are written once and read often. Keep CSV for small files people open by hand. DuckDB can query a Parquet file directly with SQL.",
+ "words": "columnar column storage big data analytics large dataset smaller faster duckdb",
+ "image": "pictures/parquet.svg",
+ "url": "https://parquet.apache.org/docs/overview/",
+ "ready": [
+  {
+   "name": "DuckDB",
+   "by": "DuckDB team",
+   "url": "https://duckdb.org/docs/stable/data/parquet/overview",
+   "code": "https://github.com/duckdb/duckdb",
+   "licence": "MIT",
+   "note": "Run SQL straight on Parquet files."
+  }
+ ],
+ "links": [
+  "json-lines",
+  "csv-export"
+ ],
+ "colour": "#74a9f7"
+}

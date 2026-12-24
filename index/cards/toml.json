@@ -1,0 +1,28 @@
+{
+ "id": "toml",
+ "topic": "files-text",
+ "name": "TOML",
+ "when": "either",
+ "say": "Settings file with [sections] in brackets",
+ "what": "A settings format made of name = value lines grouped under [headings]. Easier to get right than YAML, but awkward for deeply nested data.",
+ "seen": "Python’s pyproject.toml and Rust’s Cargo.toml.",
+ "tell": "Use TOML for hand-edited config with a few levels of nesting. Parse it with a library. Python 3.11+: tomllib reads it, but doesn't write it.",
+ "words": "config ini file settings pyproject cargo key equals value sections",
+ "image": "pictures/toml.svg",
+ "url": "https://toml.io/en/",
+ "ready": [
+  {
+   "name": "smol-toml",
+   "by": "Squirrel Chat",
+   "url": "https://github.com/squirrelchat/smol-toml",
+   "code": "https://github.com/squirrelchat/smol-toml",
+   "licence": "BSD-3-Clause",
+   "note": "Small JavaScript reader and writer."
+  }
+ ],
+ "links": [
+  "yaml",
+  "json"
+ ],
+ "colour": "#74a9f7"
+}

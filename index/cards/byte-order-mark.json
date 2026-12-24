@@ -1,0 +1,25 @@
+{
+ "id": "byte-order-mark",
+ "topic": "files-text",
+ "name": "Byte order mark",
+ "aka": [
+  "BOM"
+ ],
+ "when": "later",
+ "say": "Weird invisible junk at the start of my file",
+ "what": "A hidden marker some programs put at the very start of a text file. It can show up as “ï»¿” or break the first column name, yet Excel relies on it to open UTF-8 CSV files correctly.",
+ "tell": "Accept and strip a leading byte order mark when reading text files. Don't write one, except in CSV files meant to be opened in Excel. Python: encoding=\"utf-8-sig\" handles it.",
+ "words": "bom ï»¿ strange characters first line header column not found invisible excel",
+ "image": "pictures/byte-order-mark.svg",
+ "try": {
+  "off": "pictures/byte-order-mark-off.svg",
+  "on": "pictures/byte-order-mark-on.svg",
+  "see": "The hidden marker sticks to the first column name. Stripped, it matches."
+ },
+ "url": "https://www.unicode.org/faq/utf_bom.html",
+ "links": [
+  "utf-8",
+  "csv-quoting"
+ ],
+ "colour": "#74a9f7"
+}

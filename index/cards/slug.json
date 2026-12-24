@@ -1,0 +1,31 @@
+{
+ "id": "slug",
+ "topic": "files-text",
+ "name": "URL slug",
+ "when": "now",
+ "say": "Clean words in the web address, not %20",
+ "what": "The readable last part of a web address, like /my-first-post, made from a title. Two posts can end up with the same one, and changing it later breaks old links.",
+ "tell": "Make slugs from titles: lowercase, words joined with hyphens, punctuation removed. Keep them unique (add -2 on a clash), store them, and don't regenerate them when a title changes. If one must change, redirect the old address.",
+ "words": "clean url permalink pretty link friendly address title hyphens seo percent",
+ "image": "pictures/slug.svg",
+ "try": {
+  "off": "pictures/slug-off.svg",
+  "on": "pictures/slug-on.svg",
+  "see": "The same post title as a web address."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Glossary/Slug",
+ "ready": [
+  {
+   "name": "slugify",
+   "by": "Sindre Sorhus",
+   "url": "https://github.com/sindresorhus/slugify",
+   "code": "https://github.com/sindresorhus/slugify",
+   "licence": "MIT",
+   "note": "JavaScript. Handles accents and symbols."
+  }
+ ],
+ "links": [
+  "404-page"
+ ],
+ "colour": "#74a9f7"
+}

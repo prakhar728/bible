@@ -1,0 +1,36 @@
+{
+ "id": "csv-quoting",
+ "topic": "files-text",
+ "name": "CSV delimiters and quoting",
+ "aka": [
+  "Delimiter collision"
+ ],
+ "when": "now",
+ "say": "The commas in my spreadsheet broke columns",
+ "what": "A CSV file splits columns with commas, so a value containing one must be wrapped in quotes. Some countries’ spreadsheets use semicolons, and apps like Excel may drop leading zeros.",
+ "tell": "Read and write CSV with a CSV library, never split(\",\"). Quote values that contain the delimiter, quotes or line breaks, and double any quote inside. Detect or let people choose the delimiter. Keep IDs, phone numbers and postcodes as text.",
+ "words": "semicolon separator quotes columns shifted leading zeros excel parse broken spreadsheet",
+ "image": "pictures/csv-quoting.svg",
+ "try": {
+  "off": "pictures/csv-quoting-off.svg",
+  "on": "pictures/csv-quoting-on.svg",
+  "see": "One name has a comma in it. Watch the columns."
+ },
+ "url": "https://www.rfc-editor.org/info/rfc4180/",
+ "ready": [
+  {
+   "name": "Papa Parse",
+   "by": "Matt Holt",
+   "url": "https://www.papaparse.com/",
+   "code": "https://github.com/mholt/PapaParse",
+   "licence": "MIT",
+   "note": "JavaScript. Guesses the delimiter."
+  }
+ ],
+ "links": [
+  "csv-import",
+  "csv-export",
+  "byte-order-mark"
+ ],
+ "colour": "#74a9f7"
+}

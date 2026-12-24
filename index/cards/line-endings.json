@@ -1,0 +1,26 @@
+{
+ "id": "line-endings",
+ "topic": "files-text",
+ "name": "Line endings",
+ "aka": [
+  "Newline",
+  "EOL"
+ ],
+ "when": "later",
+ "say": "Git says every line changed, I changed one",
+ "what": "Invisible characters mark where each line ends: Windows uses two (CRLF), Mac and Linux one (LF). Mix them and diffs light up everywhere, or a script refuses to run.",
+ "tell": "Pick LF in the repository. Add a .gitattributes file containing \"* text=auto eol=lf\", marking files that truly need CRLF, such as .bat, with eol=crlf. Run git add --renormalize . once to fix files already committed.",
+ "words": "crlf lf newline windows mac carriage return whole file changed bad interpreter",
+ "image": "pictures/line-endings.svg",
+ "try": {
+  "off": "pictures/line-endings-off.svg",
+  "on": "pictures/line-endings-on.svg",
+  "see": "One word changed. See how many lines get marked."
+ },
+ "url": "https://docs.github.com/en/get-started/git-basics/configuring-git-to-handle-line-endings",
+ "links": [
+  "diff-view",
+  "byte-order-mark"
+ ],
+ "colour": "#74a9f7"
+}

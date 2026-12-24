@@ -1,0 +1,26 @@
+{
+ "id": "character-escaping",
+ "topic": "files-text",
+ "name": "Character escaping",
+ "aka": [
+  "Escape sequence"
+ ],
+ "when": "now",
+ "say": "A quote mark in the text broke everything",
+ "what": "Marking a special character so it's read as ordinary text, like \\\" inside a string or &lt; in HTML. Each language has its own rules, so escaping for one doesn't protect another.",
+ "tell": "Don't build JSON, HTML, SQL or shell commands by gluing strings together. Use the library that escapes for you: JSON.stringify, your template engine's auto-escaping, parameterised queries, argument lists instead of a shell string.",
+ "words": "backslash quotes apostrophe special characters escaping ampersand &lt; unterminated",
+ "image": "pictures/character-escaping.svg",
+ "try": {
+  "off": "pictures/character-escaping-off.svg",
+  "on": "pictures/character-escaping-on.svg",
+  "see": "A quote inside the text ends it early. Escaped, it is just a letter."
+ },
+ "url": "https://en.wikipedia.org/wiki/Escape_character",
+ "links": [
+  "xss",
+  "sql-injection",
+  "utf-8"
+ ],
+ "colour": "#74a9f7"
+}
