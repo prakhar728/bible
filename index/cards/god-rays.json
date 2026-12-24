@@ -1,0 +1,45 @@
+{
+ "id": "god-rays",
+ "topic": "visual-effects",
+ "name": "God rays",
+ "aka": [
+  "Light shafts",
+  "Volumetric light"
+ ],
+ "when": "either",
+ "say": "Sunbeams streaming through from behind",
+ "what": "Shafts of light fan out from a bright source past whatever blocks it, as through trees or clouds. It adds drama and depth to a scene. In real time it is costly, and easy to overdo.",
+ "tell": "Add light shafts from the light source, blocked by the objects in front of it. In 3D, use a screen-space light scattering pass, and check for flicker as blockers cross the screen edge. For flat pages, a slowly turning faint ray gradient behind the subject is enough.",
+ "words": "light rays sunbeams volumetric light shafts crepuscular sunburst beams dramatic",
+ "image": "pictures/god-rays-on.svg",
+ "try": {
+  "off": "pictures/god-rays-off.svg",
+  "on": "pictures/god-rays-on.svg",
+  "see": "Same sun and tree. On, beams spill round everything in the way."
+ },
+ "url": "https://developer.nvidia.com/gpugems/gpugems3/part-ii-light-and-shadows/chapter-13-volumetric-light-scattering-post-process",
+ "ready": [
+  {
+   "name": "postprocessing God Rays",
+   "by": "pmndrs",
+   "url": "https://pmndrs.github.io/postprocessing/public/demo/#god-rays",
+   "code": "https://github.com/pmndrs/postprocessing",
+   "licence": "Zlib",
+   "note": "For three.js scenes."
+  },
+  {
+   "name": "Paper Shaders god rays",
+   "by": "Paper",
+   "url": "https://shaders.paper.design/god-rays",
+   "code": "https://github.com/paper-design/shaders",
+   "licence": "Apache-2.0",
+   "note": "Flat animated rays. JS or React."
+  }
+ ],
+ "links": [
+  "bloom",
+  "post-processing",
+  "vignette"
+ ],
+ "colour": "#56c7c0"
+}

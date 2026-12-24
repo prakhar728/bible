@@ -1,0 +1,36 @@
+{
+ "id": "dithering",
+ "topic": "visual-effects",
+ "name": "Dithering",
+ "aka": [
+  "Dither"
+ ],
+ "when": "either",
+ "say": "Fake more shades with only two colours",
+ "what": "Mixes dots of the few colours you have, so the eye blends them into shades in between. It removes ugly stripes in gradients and gives a retro computer look. Up close it looks speckled.",
+ "tell": "Dither when reducing colours: compare each pixel with a repeating threshold pattern (ordered, such as a Bayer matrix) or spread the rounding error to neighbours (Floyd–Steinberg). For the retro look, render small and scale up with no smoothing.",
+ "words": "1-bit retro pixels bayer floyd steinberg banding stripes mac gameboy",
+ "image": "pictures/dithering-on.svg",
+ "try": {
+  "off": "pictures/dithering-off.svg",
+  "on": "pictures/dithering-on.svg",
+  "see": "Both use the same few flat colours. On, mixed dots fake the in-betweens."
+ },
+ "url": "https://en.wikipedia.org/wiki/Dither",
+ "ready": [
+  {
+   "name": "Paper Shaders dithering",
+   "by": "Paper",
+   "url": "https://shaders.paper.design/dithering",
+   "code": "https://github.com/paper-design/shaders",
+   "licence": "Apache-2.0",
+   "note": "Animated dithered shapes. JS or React."
+  }
+ ],
+ "links": [
+  "halftone",
+  "pixel-art",
+  "film-grain"
+ ],
+ "colour": "#56c7c0"
+}

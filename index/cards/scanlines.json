@@ -1,0 +1,33 @@
+{
+ "id": "scanlines",
+ "topic": "visual-effects",
+ "name": "Scanlines",
+ "when": "either",
+ "say": "Those thin stripes on old TV screens",
+ "what": "Thin dark lines across the screen, imitating how old tube TVs drew the picture row by row. Instantly retro. They dim the image and make small text harder to read.",
+ "tell": "Lay a non-clickable overlay of repeating thin horizontal dark stripes over the screen, faint enough that text stays readable. Snap the stripe height to whole pixels to avoid moiré. Skip flicker, or make it barely visible and off for reduced motion.",
+ "words": "crt retro tv lines arcade monitor old screen stripes vhs cathode",
+ "image": "pictures/scanlines-on.svg",
+ "try": {
+  "off": "pictures/scanlines-off.svg",
+  "on": "pictures/scanlines-on.svg",
+  "see": "The same game screen. On, dark lines and a rolling band age it."
+ },
+ "url": "https://aleclownes.com/2017/02/01/crt-display.html",
+ "ready": [
+  {
+   "name": "postprocessing Scanline",
+   "by": "pmndrs",
+   "url": "https://pmndrs.github.io/postprocessing/public/demo/#pattern",
+   "code": "https://github.com/pmndrs/postprocessing",
+   "licence": "Zlib",
+   "note": "For three.js. Demo is under Pattern."
+  }
+ ],
+ "links": [
+  "glitch-effect",
+  "terminal-ui",
+  "pixel-art"
+ ],
+ "colour": "#56c7c0"
+}

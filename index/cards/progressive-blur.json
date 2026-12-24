@@ -1,0 +1,37 @@
+{
+ "id": "progressive-blur",
+ "topic": "visual-effects",
+ "name": "Progressive blur",
+ "aka": [
+  "Gradient blur",
+  "Variable blur"
+ ],
+ "when": "either",
+ "say": "Blur that gets stronger toward the edge",
+ "what": "The blur builds gradually, from sharp to fully soft, so content slides under a header or caption with no hard line. It takes several layers, which costs speed, especially on phones.",
+ "tell": "Stack a few absolutely placed layers over the edge, each with a stronger backdrop-filter blur (start by doubling it each time) and a gradient mask that lets it show a bit further along. Make them ignore clicks, keep the area small, and add a slight tint if text sits on top.",
+ "words": "gradual blur fade edge header bottom ios backdrop",
+ "image": "pictures/progressive-blur-on.svg",
+ "try": {
+  "off": "pictures/progressive-blur-off.svg",
+  "on": "pictures/progressive-blur-on.svg",
+  "see": "The list scrolls. On, it softens gradually behind the title."
+ },
+ "url": "https://kennethnym.com/blog/progressive-blur-in-css/",
+ "ready": [
+  {
+   "name": "Magic UI Progressive Blur",
+   "by": "Magic UI",
+   "url": "https://magicui.design/docs/components/progressive-blur",
+   "code": "https://github.com/magicuidesign/magicui",
+   "licence": "MIT",
+   "note": "Edge blur. React and Tailwind."
+  }
+ ],
+ "links": [
+  "glassmorphism",
+  "masking",
+  "blur-up"
+ ],
+ "colour": "#56c7c0"
+}
