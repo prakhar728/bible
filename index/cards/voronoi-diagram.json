@@ -1,0 +1,30 @@
+{
+ "id": "voronoi-diagram",
+ "topic": "generative-art",
+ "name": "Voronoi diagram",
+ "aka": [
+  "Thiessen polygons"
+ ],
+ "when": "either",
+ "say": "Cracked-glass cells around dots",
+ "what": "Scatter some points, then give every spot on the screen to its nearest point. The result looks like giraffe skin, foam or cracked mud. Fully random points give uneven, slivery cells.",
+ "tell": "Draw a Voronoi diagram from a set of seed points so each cell holds everything closest to its seed. Use a library for the geometry, and space the seeds evenly first (for example with Poisson disk sampling) for tidy cells.",
+ "words": "cells stained pattern giraffe foam shatter nearest point regions thiessen worley",
+ "image": "pictures/voronoi-diagram.svg",
+ "url": "https://en.wikipedia.org/wiki/Voronoi_diagram",
+ "ready": [
+  {
+   "name": "d3-delaunay",
+   "by": "Mike Bostock / D3",
+   "url": "https://d3js.org/d3-delaunay",
+   "code": "https://github.com/d3/d3-delaunay",
+   "licence": "ISC",
+   "note": "JavaScript. Fast Voronoi cells."
+  }
+ ],
+ "links": [
+  "delaunay-triangulation",
+  "poisson-disk-sampling"
+ ],
+ "colour": "#56c7c0"
+}

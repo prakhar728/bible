@@ -1,0 +1,33 @@
+{
+ "id": "marching-squares",
+ "topic": "generative-art",
+ "name": "Marching squares",
+ "when": "later",
+ "say": "Draw a smooth outline around blobby data",
+ "what": "Looks at a grid of values four at a time and draws the line where they cross a chosen level, like height lines on a map. A coarse grid gives lumpy or missing shapes.",
+ "tell": "Extract contour lines with marching squares: for each grid square, note which corners are above the threshold, pick the matching line segments, and place their ends by interpolating between corner values. Use a library for filled bands.",
+ "words": "contour lines isolines outline blobs topographic elevation isobars marching cubes",
+ "image": "pictures/marching-squares.svg",
+ "try": {
+  "off": "pictures/marching-squares-off.svg",
+  "on": "pictures/marching-squares-on.svg",
+  "see": "The same grid. On, the ends slide between dots, so the edge turns smooth."
+ },
+ "url": "https://en.wikipedia.org/wiki/Marching_squares",
+ "ready": [
+  {
+   "name": "d3-contour",
+   "by": "Mike Bostock / D3",
+   "url": "https://d3js.org/d3-contour",
+   "code": "https://github.com/d3/d3-contour",
+   "licence": "ISC",
+   "note": "JavaScript. Filled contour polygons."
+  }
+ ],
+ "links": [
+  "metaballs",
+  "voronoi-diagram",
+  "perlin-noise"
+ ],
+ "colour": "#56c7c0"
+}

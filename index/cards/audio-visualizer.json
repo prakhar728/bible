@@ -1,0 +1,31 @@
+{
+ "id": "audio-visualizer",
+ "topic": "generative-art",
+ "name": "Audio visualizer",
+ "aka": [
+  "Spectrum analyser",
+  "FFT visualizer"
+ ],
+ "when": "either",
+ "say": "Bars that jump to the music",
+ "what": "Splits the playing sound into low to high pitches and moves shapes by how loud each is. Browsers only start audio after a click or tap, and raw bars flicker unless smoothed.",
+ "tell": "Make an audio visualizer: on a click, connect the sound to a Web Audio AnalyserNode, then each frame read getByteFrequencyData and draw it. fftSize must be a power of 2 (default 2048). Group bins so bass doesn’t crowd out the rest.",
+ "words": "music bars animation spectrum fft reactive winamp sound wave",
+ "image": "pictures/audio-visualizer.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Visualizations_with_Web_Audio_API",
+ "ready": [
+  {
+   "name": "audioMotion-analyzer",
+   "by": "Henrique Vianna",
+   "url": "https://audioMotion.dev",
+   "code": "https://github.com/hvianna/audioMotion-analyzer",
+   "licence": "AGPL-3.0",
+   "note": "JavaScript spectrum bars. AGPL."
+  }
+ ],
+ "links": [
+  "waveform",
+  "spectrogram"
+ ],
+ "colour": "#56c7c0"
+}

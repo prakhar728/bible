@@ -1,0 +1,37 @@
+{
+ "id": "wave-function-collapse",
+ "topic": "generative-art",
+ "name": "Wave function collapse",
+ "aka": [
+  "WFC"
+ ],
+ "when": "later",
+ "say": "Random levels where the pieces always fit",
+ "what": "Fills a grid one cell at a time, only allowing tiles that match their neighbours, starting where there are fewest choices. It can paint itself into a corner and need a restart.",
+ "seen": "Townscaper and Bad North build levels with it.",
+ "tell": "Generate the grid with wave function collapse: list which tiles may touch on each side, repeatedly pick the cell with the fewest options, choose one, and pass the limits on to its neighbours. On a contradiction, restart or backtrack.",
+ "words": "wfc tile map dungeon matching edges procedural level constraint tiles",
+ "image": "pictures/wave-function-collapse.svg",
+ "try": {
+  "off": "pictures/wave-function-collapse-off.svg",
+  "on": "pictures/wave-function-collapse-on.svg",
+  "see": "The same tile set. On, every pipe meets another."
+ },
+ "url": "https://github.com/mxgmn/WaveFunctionCollapse",
+ "ready": [
+  {
+   "name": "WaveFunctionCollapse",
+   "by": "Maxim Gumin",
+   "url": "https://github.com/mxgmn/WaveFunctionCollapse",
+   "code": "https://github.com/mxgmn/WaveFunctionCollapse",
+   "licence": "MIT",
+   "note": "The original, in C#. Sample art not included."
+  }
+ ],
+ "links": [
+  "procedural-generation",
+  "tilemap",
+  "constraint-solver"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "poisson-disk-sampling",
+ "topic": "generative-art",
+ "name": "Poisson disk sampling",
+ "aka": [
+  "Poisson disc sampling"
+ ],
+ "when": "later",
+ "say": "Scatter things randomly but not clumped",
+ "what": "Places random points that are never closer than a set distance. Good for trees, stars and stipples, because plain random leaves clumps and bald patches. The set distance limits how many fit.",
+ "tell": "Scatter with Poisson disk sampling (Bridson’s method): keep a list of active points, try new ones between r and 2r from one of them, accept those at least r from all others, and drop the point after a set number of failed tries (start with about 30).",
+ "words": "even random blue noise spacing no overlap scatter trees stipple natural placement",
+ "image": "pictures/poisson-disk-sampling.svg",
+ "try": {
+  "off": "pictures/poisson-disk-sampling-off.svg",
+  "on": "pictures/poisson-disk-sampling-on.svg",
+  "see": "The same number of dots. On, no two are allowed to sit too close."
+ },
+ "url": "https://www.jasondavies.com/poisson-disc/",
+ "links": [
+  "circle-packing",
+  "voronoi-diagram",
+  "procedural-generation"
+ ],
+ "colour": "#56c7c0"
+}

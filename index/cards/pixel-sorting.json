@@ -1,0 +1,32 @@
+{
+ "id": "pixel-sorting",
+ "topic": "generative-art",
+ "name": "Pixel sorting",
+ "when": "later",
+ "say": "Melt a photo into streaks",
+ "what": "Takes runs of pixels in a row or column and reorders them by brightness or colour, leaving glitchy drips. Sorting everything gives plain bands, so a threshold decides where each run starts and stops.",
+ "tell": "Sort pixels: walk each column, find runs where brightness stays within a threshold range, and sort only those runs by brightness. Leave the rest untouched and expose the thresholds as sliders.",
+ "words": "glitch art drip streaks melt photo effect databend smear",
+ "image": "pictures/pixel-sorting.svg",
+ "try": {
+  "off": "pictures/pixel-sorting-off.svg",
+  "on": "pictures/pixel-sorting-on.svg",
+  "see": "The same picture. On, runs of pixels line up from dark to light."
+ },
+ "url": "https://github.com/kimasendorf/ASDFPixelSort",
+ "ready": [
+  {
+   "name": "pixelsort",
+   "by": "satyarth",
+   "url": "https://github.com/satyarth/pixelsort",
+   "code": "https://github.com/satyarth/pixelsort",
+   "licence": "MIT",
+   "note": "Python command line, many sorting modes."
+  }
+ ],
+ "links": [
+  "glitch-effect",
+  "slit-scan"
+ ],
+ "colour": "#56c7c0"
+}

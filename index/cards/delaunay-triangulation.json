@@ -1,0 +1,33 @@
+{
+ "id": "delaunay-triangulation",
+ "topic": "generative-art",
+ "name": "Delaunay triangulation",
+ "when": "either",
+ "say": "Join dots into neat triangles",
+ "what": "Connects a set of points into triangles while avoiding long, thin slivers. It is behind many low-poly pictures and terrain meshes. Move one point and nearby triangles can flip suddenly.",
+ "tell": "Triangulate the points with a Delaunay library rather than writing your own, since the edge cases are fiddly. For a low-poly image, add points along the border and more where detail is, then fill each triangle with one colour.",
+ "words": "lowpoly triangles from points polygon art crystal facets triangulate",
+ "image": "pictures/delaunay-triangulation.svg",
+ "try": {
+  "off": "pictures/delaunay-triangulation-off.svg",
+  "on": "pictures/delaunay-triangulation-on.svg",
+  "see": "The same dots. On, the thin slivers give way to well-shaped triangles."
+ },
+ "url": "https://en.wikipedia.org/wiki/Delaunay_triangulation",
+ "ready": [
+  {
+   "name": "Delaunator",
+   "by": "Mapbox",
+   "url": "https://mapbox.github.io/delaunator/",
+   "code": "https://github.com/mapbox/delaunator",
+   "licence": "ISC",
+   "note": "JavaScript. Very fast, 2D."
+  }
+ ],
+ "links": [
+  "voronoi-diagram",
+  "low-poly",
+  "mesh"
+ ],
+ "colour": "#56c7c0"
+}
