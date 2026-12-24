@@ -1,0 +1,17 @@
+{
+ "id": "selfdestruct",
+ "topic": "evm-deep",
+ "name": "SELFDESTRUCT",
+ "when": "later",
+ "say": "Can I delete my contract?",
+ "what": "Mostly not any more. Since 2024 it only sends the contract’s ETH away; code and data stay, unless it runs in the same transaction that created the contract. Solidity marks it deprecated.",
+ "tell": "Don’t use it. To retire a contract, add a pause or closed flag that makes functions refuse, and let people withdraw what is theirs. Don’t copy old tricks that relied on destroying and redeploying at one address.",
+ "words": "destroy kill contract remove delete eip-6780 deprecated suicide",
+ "image": "pictures/selfdestruct.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-6780",
+ "links": [
+  "pausable",
+  "payable-function"
+ ],
+ "colour": "#56c7c0"
+}

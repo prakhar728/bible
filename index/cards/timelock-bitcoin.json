@@ -1,0 +1,45 @@
+{
+ "id": "timelock-bitcoin",
+ "topic": "bitcoin-build",
+ "name": "Bitcoin timelock",
+ "when": "later",
+ "say": "Lock my coins until a date",
+ "what": "A spending rule that only works after a certain block or time, or after the coins have sat still for a while. Nobody can skip the wait, including you, so a mistake in the date or keys is costly.",
+ "tell": "Decide between a fixed date and a delay that restarts when coins move. Relative delays top out at 65,535 blocks, a bit over a year. Use an established wallet or Miniscript, rehearse on a test network, and give recovery a second key.",
+ "words": "locktime checklocktimeverify csv cltv inheritance vault hodl future",
+ "image": "pictures/timelock-bitcoin.svg",
+ "url": "https://bitcoinops.org/en/topics/timelocks/",
+ "aka": [
+  "Locktime"
+ ],
+ "links": [
+  "htlc",
+  "miniscript",
+  "timelock"
+ ],
+ "ready": [
+  {
+   "name": "Liana",
+   "by": "Wizardsardine",
+   "url": "https://wizardsardine.com/liana",
+   "code": "https://github.com/wizardsardine/liana",
+   "licence": "BSD-3-Clause",
+   "note": "Wallet with a delayed recovery key."
+  }
+ ],
+ "try": {
+  "off": "pictures/timelock-bitcoin-off.svg",
+  "on": "pictures/timelock-bitcoin-on.svg",
+  "see": "The same try to spend. On, the coin stays put until the time is up."
+ },
+ "next": [
+  {
+   "ask": "What is it for?",
+   "of": [
+    "inheritance-wallet",
+    "htlc"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

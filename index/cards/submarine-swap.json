@@ -1,0 +1,19 @@
+{
+ "id": "submarine-swap",
+ "topic": "bitcoin-build",
+ "name": "Submarine swap",
+ "when": "either",
+ "say": "Move money between Lightning and chain",
+ "what": "A trade between an on-chain coin and a Lightning payment, tied by one secret so both happen or both are refunded. A swap service takes the other side and charges for it; you may have to claim or refund in time.",
+ "tell": "Use the service's official SDK, which handles the claim and refund cases. Show all fees and limits first, store the swap details until it settles, and build and test the refund path.",
+ "words": "swap in swap out boltz onchain to lightning offchain trustless exchange",
+ "image": "pictures/submarine-swap.svg",
+ "url": "https://bitcoinops.org/en/topics/submarine-swaps/",
+ "pick": "Moving funds in or out without touching channels yourself.",
+ "links": [
+  "htlc",
+  "inbound-liquidity",
+  "atomic-swap"
+ ],
+ "colour": "#f5a25d"
+}

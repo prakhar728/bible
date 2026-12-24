@@ -1,0 +1,26 @@
+{
+ "id": "table-compaction",
+ "topic": "data-warehouse",
+ "name": "File compaction",
+ "aka": [
+  "Data compaction"
+ ],
+ "when": "later",
+ "say": "Thousands of tiny files are slowing me",
+ "what": "Frequent small writes leave a table as a heap of tiny files, and every query must open each one. Compaction rewrites them into fewer, bigger files. The rewrite itself uses computing, and old files stay until cleaned up.",
+ "tell": "Schedule compaction for tables that receive many small writes, then expire old versions so replaced files are really deleted. Iceberg: rewriteDataFiles and expireSnapshots. Delta Lake: OPTIMIZE and VACUUM. Write in larger batches to make fewer small files.",
+ "words": "small files problem optimize rewrite data files combine slow reads",
+ "image": "pictures/table-compaction.svg",
+ "try": {
+  "off": "pictures/table-compaction-off.svg",
+  "on": "pictures/table-compaction-on.svg",
+  "see": "Same data. Off, the reader hops across scraps. On, it opens three full files."
+ },
+ "url": "https://iceberg.apache.org/docs/latest/maintenance/",
+ "links": [
+  "apache-iceberg",
+  "delta-lake",
+  "parquet"
+ ],
+ "colour": "#74a9f7"
+}

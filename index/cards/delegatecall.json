@@ -1,0 +1,45 @@
+{
+ "id": "delegatecall",
+ "topic": "evm-deep",
+ "name": "Delegatecall",
+ "when": "later",
+ "say": "Run their code on my own data",
+ "what": "Runs another contract’s code as if it were yours: it reads and writes your storage and money, and the caller stays the same. It powers proxies, and handing it the wrong code can lose everything.",
+ "tell": "Only delegatecall code you chose and reviewed, never an address supplied by a user. Keep storage layouts matching on both sides, check the returned success value, and prefer a well-tested proxy or library over writing it yourself.",
+ "words": "delegate call proxy logic borrowed code context opcode forwarding implementation",
+ "image": "pictures/delegatecall.svg",
+ "url": "https://docs.soliditylang.org/en/latest/introduction-to-smart-contracts.html#delegatecall-and-libraries",
+ "try": {
+  "off": "pictures/delegatecall-off.svg",
+  "on": "pictures/delegatecall-on.svg",
+  "see": "An ordinary call writes in their book. Delegatecall writes in yours."
+ },
+ "links": [
+  "staticcall",
+  "library-solidity",
+  "upgradeable-contract"
+ ],
+ "next": [
+  {
+   "ask": "How is it used?",
+   "of": [
+    "uups-proxy",
+    "transparent-proxy",
+    "beacon-proxy",
+    "minimal-proxy",
+    "diamond-proxy",
+    "library-solidity"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "delegatecall-risk",
+    "storage-collision"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

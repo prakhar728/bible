@@ -1,0 +1,19 @@
+{
+ "id": "opfs",
+ "topic": "web-platform",
+ "name": "Origin private file system",
+ "when": "later",
+ "say": "A fast private disk for my web app",
+ "what": "A hidden file store just for your site, built for quick reads and in-place writes, such as a database in the browser. People can't see it, and clearing site data deletes it. All major browsers have it.",
+ "tell": "Get the root with navigator.storage.getDirectory(). For fast in-place writes use createSyncAccessHandle inside a dedicated Web Worker. Check space with navigator.storage.estimate, and sync anything precious to a server.",
+ "words": "wasm in browser private storage files quota persistent",
+ "image": "pictures/opfs.svg",
+ "links": [
+  "indexeddb",
+  "file-system-access",
+  "local-storage"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/File_System_API/Origin_private_file_system",
+ "pick": "Pick this for big files or a database engine in the browser.",
+ "colour": "#74a9f7"
+}

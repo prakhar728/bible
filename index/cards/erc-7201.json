@@ -1,0 +1,23 @@
+{
+ "id": "erc-7201",
+ "topic": "evm-deep",
+ "name": "Namespaced storage",
+ "when": "later",
+ "say": "Give each module its own drawer",
+ "what": "A standard way to keep each module’s variables in a struct at a far-apart storage position worked out from its name, so upgrades and add-ons don’t write over each other.",
+ "tell": "For upgradeable or modular contracts, put each module’s state in one struct marked @custom:storage-location erc7201:<name>, at the position ERC-7201 derives from that name. Only append fields, never reorder them, and run an upgrade safety check.",
+ "words": "erc-7201 storage namespace layout collision upgrade slot custom storage",
+ "image": "pictures/erc-7201.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-7201",
+ "try": {
+  "off": "pictures/erc-7201-off.svg",
+  "on": "pictures/erc-7201-on.svg",
+  "see": "Two modules: both writing in one drawer, or each in its own."
+ },
+ "links": [
+  "storage-slot",
+  "storage-collision",
+  "upgrade-safety-check"
+ ],
+ "colour": "#56c7c0"
+}

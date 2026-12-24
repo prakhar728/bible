@@ -1,0 +1,19 @@
+{
+ "id": "versioned-transaction",
+ "topic": "solana-deep",
+ "name": "Versioned transaction",
+ "when": "now",
+ "say": "Why can't my app read newer transactions?",
+ "what": "Solana has three transaction formats: legacy, v0 and v1. v1 allows 4,096 bytes today and puts limits and priority fee inside the message. Readers that don't opt in fail when they meet one.",
+ "tell": "Pass maxSupportedTransactionVersion: 1, as a number, to getTransaction and getBlock. Update client libraries before reading or sending v1, and don't work out fees by looking for compute budget instructions: v1 ignores them.",
+ "words": "v0 v1 legacy format maxSupportedTransactionVersion error getblock larger",
+ "image": "pictures/versioned-transaction.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/core/transactions/versioned-transactions.mdx",
+ "links": [
+  "address-lookup-table",
+  "transaction-size-limit",
+  "solana-kit"
+ ],
+ "pick": "Use v1 when you need the room and your tools support it.",
+ "colour": "#a793f5"
+}

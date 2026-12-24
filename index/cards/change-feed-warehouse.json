@@ -1,0 +1,34 @@
+{
+ "id": "change-feed-warehouse",
+ "topic": "data-warehouse",
+ "name": "Copying from your database",
+ "when": "either",
+ "say": "Keep reports in step with my app’s database",
+ "what": "Reads the database's own log of changes and replays each insert, edit and delete into the warehouse, instead of rereading whole tables. Deletes are not lost. A copier that stops can leave the source holding logs until its disk fills.",
+ "tell": "Use log-based change data capture with a dedicated low-privilege replication user. PostgreSQL: needs logical replication; monitor each replication slot and drop unused ones, since they hold log files. Plan the first full copy, test a delete and a new column, and copy only needed columns.",
+ "words": "cdc replicate postgres to warehouse sync database logical binlog mirror",
+ "image": "pictures/change-feed-warehouse.svg",
+ "try": {
+  "off": "pictures/change-feed-warehouse-off.svg",
+  "on": "pictures/change-feed-warehouse-on.svg",
+  "see": "A row is deleted and another edited. Off, the copy never hears. On, it follows."
+ },
+ "url": "https://dlthub.com/docs/dlt-ecosystem/verified-sources/pg_replication",
+ "links": [
+  "change-data-capture",
+  "read-replica",
+  "schema-drift"
+ ],
+ "next": [
+  {
+   "ask": "What reads the changes?",
+   "of": [
+    "airbyte",
+    "fivetran",
+    "debezium",
+    "dlt-loader"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

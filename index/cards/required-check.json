@@ -1,0 +1,39 @@
+{
+ "id": "required-check",
+ "topic": "ci-cd",
+ "name": "Required check",
+ "when": "now",
+ "say": "Don't let broken code be merged",
+ "what": "A rule on your main branch: chosen checks must pass before a change can be merged. On GitHub a skipped job counts as passed, while a skipped whole workflow can leave the merge stuck waiting.",
+ "tell": "In the branch rules, require the test and build checks and give each job a unique name. Don't require a workflow that path filters can skip. GitHub: branch protection on private repositories needs a paid plan. Decide whether admins may bypass it.",
+ "words": "status check stop merging green tick protection rule must pass gate",
+ "image": "pictures/required-check.svg",
+ "try": {
+  "off": "pictures/required-check-off.svg",
+  "on": "pictures/required-check-on.svg",
+  "see": "A failing change. Off, it gets into main. On, the barrier stays down."
+ },
+ "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+ "links": [
+  "protected-branch",
+  "merge-queue",
+  "continuous-integration"
+ ],
+ "aka": [
+  "Required status check"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What should every change pass?",
+   "of": [
+    "unit-test",
+    "linter",
+    "type-checking",
+    "static-analysis",
+    "secret-scanning"
+   ],
+   "maybe": true
+  }
+ ]
+}

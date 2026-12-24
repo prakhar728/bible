@@ -1,0 +1,23 @@
+{
+ "id": "page-visibility",
+ "topic": "web-platform",
+ "name": "Page Visibility API",
+ "when": "now",
+ "say": "Pause it when they switch tabs",
+ "what": "Tells your page when it is hidden or back in view, so you can pause a game or video and stop needless requests. All major browsers have it.",
+ "tell": "Listen for visibilitychange and check document.visibilityState. On hidden, pause, save state and stop polling; on visible, refresh stale data and resume. Don't count on a later event: hidden may be your last.",
+ "words": "visibilitychange hidden tab background inactive pause game save battery focus",
+ "image": "pictures/page-visibility.svg",
+ "try": {
+  "off": "pictures/page-visibility-off.svg",
+  "on": "pictures/page-visibility-on.svg",
+  "see": "They look at another tab. Off, the game runs on and they lose. On, it waits."
+ },
+ "links": [
+  "pause-menu",
+  "beacon-api",
+  "wake-lock"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API",
+ "colour": "#74a9f7"
+}

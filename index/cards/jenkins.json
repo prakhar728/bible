@@ -1,0 +1,59 @@
+{
+ "id": "jenkins",
+ "topic": "ci-cd",
+ "name": "Jenkins",
+ "when": "either",
+ "say": "Run my own build server for free",
+ "what": "A long-running open-source automation server that you install and look after yourself. Thousands of plugins connect it to almost anything, and each plugin is one more thing to update and secure.",
+ "tell": "Define each pipeline in a Jenkinsfile in the repository, not by clicking. Keep secrets in the credentials store, run builds on separate agents rather than the controller, install few plugins, and apply security updates promptly.",
+ "words": "jenkinsfile build server controller agents plugins self hosted ci",
+ "image": "pictures/jenkins.svg",
+ "url": "https://www.jenkins.io/doc/book/pipeline/jenkinsfile/",
+ "links": [
+  "ci-pipeline",
+  "self-hosted-runner",
+  "ci-runner"
+ ],
+ "pick": "Pick this if you must host everything yourself and can maintain it.",
+ "ready": [
+  {
+   "name": "Jenkins",
+   "by": "Jenkins project",
+   "url": "https://www.jenkins.io",
+   "code": "https://github.com/jenkinsci/jenkins",
+   "licence": "MIT",
+   "note": "Run your own server. Needs upkeep."
+  }
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What should every change pass?",
+   "of": [
+    "unit-test",
+    "linter",
+    "type-checking",
+    "static-analysis",
+    "secret-scanning"
+   ]
+  },
+  {
+   "ask": "How will you make it faster?",
+   "of": [
+    "build-cache",
+    "affected-only"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "untrusted-pr",
+    "supply-chain-attack",
+    "exposed-secrets",
+    "flaky-test"
+   ],
+   "maybe": true
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "move-event",
+ "topic": "move-deep",
+ "name": "Move event",
+ "when": "later",
+ "say": "Tell my app that something just happened",
+ "what": "Sui and Aptos: a small record a transaction sends out, for feeds, history and alerts. Apps outside the chain can read it, but contracts can’t, so it is never your proof of who owns what.",
+ "tell": "Emit one clearly named event per action, with the IDs, amounts and addresses an app needs. Sui: a copy + drop struct from the same module, sent with sui::event::emit. Aptos: mark a drop + store struct #[event] and call event::emit.",
+ "words": "emit log notification history feed listen activity",
+ "image": "pictures/move-event.svg",
+ "url": "https://move-book.com/programmability/events",
+ "links": [
+  "indexer",
+  "events-logs"
+ ],
+ "colour": "#56c7c0"
+}

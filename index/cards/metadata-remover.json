@@ -1,0 +1,41 @@
+{
+ "id": "metadata-remover",
+ "topic": "personal-privacy",
+ "name": "Metadata remover",
+ "when": "either",
+ "say": "Clean the hidden details out of my files",
+ "what": "Photos and documents can carry hidden notes such as where, when, on what device and by whom. A remover strips them before you send. It can’t hide what is visible in the picture or written in the text.",
+ "tell": "Before posting or sending a file, remove its hidden details. iPhone: in the share sheet, open Options and turn off Location, which removes location only. On a computer use a cleaner, keep it updated, and check the copy. Don’t assume an app or site strips anything for you.",
+ "words": "remove exif strip gps from photo scrub document properties clean image before sharing author name",
+ "image": "pictures/metadata-remover.svg",
+ "try": {
+  "off": "pictures/metadata-remover-off.svg",
+  "on": "pictures/metadata-remover-on.svg",
+  "see": "Off, place, time and name ride along. On, only the picture arrives."
+ },
+ "url": "https://support.apple.com/guide/personal-safety/manage-location-metadata-in-photos-ips0d7a5df82/web",
+ "ready": [
+  {
+   "name": "ExifCleaner",
+   "by": "szTheory",
+   "url": "https://exifcleaner.com",
+   "code": "https://github.com/szTheory/exifcleaner",
+   "licence": "MIT",
+   "note": "Drag and drop on a computer. Free."
+  },
+  {
+   "name": "ExifTool",
+   "by": "Phil Harvey",
+   "url": "https://exiftool.org",
+   "code": "https://github.com/exiftool/exiftool",
+   "licence": "GPL-3.0",
+   "note": "Command line. Reads and edits almost all."
+  }
+ ],
+ "links": [
+  "exif",
+  "photo-metadata",
+  "face-blur"
+ ],
+ "colour": "#78cc8f"
+}

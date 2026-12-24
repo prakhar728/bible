@@ -1,0 +1,27 @@
+{
+ "id": "child-pays-for-parent",
+ "topic": "bitcoin-build",
+ "name": "Child pays for parent",
+ "when": "either",
+ "say": "Speed up money someone sent me",
+ "what": "You spend the still-waiting coins in a new payment with a high fee. A miner can only take that one if they take the first one too, so both go through. You pay the extra, and it can't work on coins you don't control.",
+ "tell": "When a stuck incoming payment or your own change is yours to spend, send a child with a fee high enough to lift the pair to the rate you want. Show the total cost first. A parent too cheap to be relayed may need package relay.",
+ "words": "cpfp accelerate incoming stuck unconfirmed package fee bump receiver",
+ "image": "pictures/child-pays-for-parent.svg",
+ "url": "https://bitcoinops.org/en/topics/cpfp/",
+ "aka": [
+  "CPFP"
+ ],
+ "pick": "You can't change the first payment but can spend its output.",
+ "links": [
+  "replace-by-fee",
+  "transaction-pinning",
+  "mempool"
+ ],
+ "try": {
+  "off": "pictures/child-pays-for-parent-off.svg",
+  "on": "pictures/child-pays-for-parent-on.svg",
+  "see": "Off, the cheap payment sits. On, a rich child tows it into the block."
+ },
+ "colour": "#f5a25d"
+}

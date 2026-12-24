@@ -1,0 +1,21 @@
+{
+ "id": "rent-exemption",
+ "topic": "solana-deep",
+ "name": "Rent exemption",
+ "when": "now",
+ "say": "How much SOL must a new account hold?",
+ "what": "Every account must hold a minimum balance that grows with its size. It is a deposit, not a fee: nothing is taken over time, and closing the account gets it back. The rate is a network setting and changes.",
+ "tell": "Ask the network with getMinimumBalanceForRentExemption for the exact size; never hard-code it. Local test networks can use a different rate from mainnet. Show users who pays the deposit and where it goes on closing.",
+ "words": "minimum balance rent lamports per byte storage cost sol locked",
+ "image": "pictures/rent-exemption.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/core/rent.mdx",
+ "links": [
+  "storage-rent",
+  "account-closing",
+  "account-reallocation"
+ ],
+ "aka": [
+  "Rent-exempt minimum"
+ ],
+ "colour": "#a793f5"
+}

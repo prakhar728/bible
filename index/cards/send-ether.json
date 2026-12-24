@@ -1,0 +1,36 @@
+{
+ "id": "send-ether",
+ "topic": "evm-deep",
+ "name": "Sending ETH with call",
+ "when": "now",
+ "say": "Pay someone from inside my contract",
+ "what": "The current way to send ETH is call with a value. It returns true or false rather than stopping your code, and hands the receiver enough gas to run code of their own, even to call you back.",
+ "tell": "Use (bool ok, ) = to.call{value: amount}(\"\"); require(ok); after updating your own records, with a reentrancy guard. Don’t use transfer or send: Solidity has deprecated them. Ignore large return data from untrusted receivers.",
+ "words": "transfer ether call value withdraw 2300 gas send money",
+ "image": "pictures/send-ether.svg",
+ "url": "https://docs.soliditylang.org/en/latest/types.html#members-of-addresses",
+ "links": [
+  "payable-function",
+  "unchecked-call"
+ ],
+ "pick": "Pick this for one payment to a single known recipient.",
+ "next": [
+  {
+   "ask": "How do you stop re-entry?",
+   "of": [
+    "checks-effects-interactions",
+    "reentrancy-guard"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "reentrancy",
+    "unchecked-call",
+    "denial-of-service-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

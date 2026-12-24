@@ -1,0 +1,24 @@
+{
+ "id": "jito-bundle",
+ "topic": "solana-deep",
+ "name": "Jito bundle",
+ "when": "later",
+ "say": "These few must all happen, in this order",
+ "what": "Up to five transactions sent to Jito's block engine to run in order, all or none, in one slot. You pay a tip. It only happens if a Jito-connected leader takes it, so a tip is a bid, not a promise.",
+ "tell": "Send bundles only when several transactions truly must succeed together; otherwise use one transaction. Tip at least 1,000 lamports, often more, inside the transaction that does the work, and check the bundle status. Don't get tip accounts from a lookup table.",
+ "words": "bundle jito tip atomic engine sendbundle sandwich all or nothing",
+ "image": "pictures/jito-bundle.svg",
+ "url": "https://docs.jito.wtf/lowlatencytxnsend/",
+ "links": [
+  "mev",
+  "sandwich-attack",
+  "solana-priority-fee"
+ ],
+ "pick": "When several transactions must all succeed or all fail.",
+ "try": {
+  "off": "pictures/jito-bundle-off.svg",
+  "on": "pictures/jito-bundle-on.svg",
+  "see": "Off, one parcel fails and the others still arrive. On, tied together, none go."
+ },
+ "colour": "#a793f5"
+}

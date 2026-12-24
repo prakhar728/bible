@@ -1,0 +1,38 @@
+{
+ "id": "lnd",
+ "topic": "bitcoin-build",
+ "name": "LND",
+ "when": "either",
+ "say": "The popular ready-made Lightning server",
+ "what": "A full Lightning node from Lightning Labs, written in Go, that apps control over gRPC or REST. Widely used and well documented. Its own safety guide still calls it beta, so keep sums modest.",
+ "tell": "Read the safety guide first. Run the newest release: since December 2026 only v0.22 gets security fixes. Guard the macaroons and TLS key, store channel.backup elsewhere, test on regtest. It can receive BOLT 12 offers (off by default) but not pay them.",
+ "words": "daemon lightning labs golang macaroon node",
+ "image": "pictures/lnd.svg",
+ "url": "https://docs.lightning.engineering",
+ "pick": "A ready server with the widest tooling around it.",
+ "links": [
+  "lightning-node",
+  "channel-backup",
+  "nostr-wallet-connect"
+ ],
+ "ready": [
+  {
+   "name": "lnd",
+   "by": "Lightning Labs",
+   "url": "https://docs.lightning.engineering",
+   "code": "https://github.com/lightningnetwork/lnd",
+   "licence": "MIT",
+   "note": "Go. Upgrade to the newest release."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "bitcoin-regtest",
+    "signet"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

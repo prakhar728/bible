@@ -1,0 +1,40 @@
+{
+ "id": "evidence-dev",
+ "topic": "data-warehouse",
+ "name": "Evidence",
+ "when": "either",
+ "say": "Write reports as text files with SQL",
+ "what": "Reports written in Markdown with SQL inside, shown as web pages with charts and reviewed like code. It suits people who write SQL. Self-hosted, everyone sees the same data: per-person access rules need the hosted Evidence Studio.",
+ "tell": "Evidence: keep each report as a Markdown file in version control and use a read-only warehouse account. Self-hosted, every viewer's query runs through that one account, so put a sign-in in front. It was rebuilt: guides for static-site builds describe the legacy version.",
+ "words": "bi as code text reports static site evidence.dev data apps",
+ "image": "pictures/evidence-dev.svg",
+ "url": "https://docs.evidence.dev/",
+ "pick": "Pick this for polished reports that live in git.",
+ "ready": [
+  {
+   "name": "Evidence",
+   "by": "Evidence",
+   "url": "https://docs.evidence.dev/",
+   "code": "https://github.com/evidence-dev/evidence",
+   "licence": "MIT",
+   "note": "Self-host free; Studio adds access rules."
+  }
+ ],
+ "links": [
+  "business-intelligence",
+  "scheduled-report",
+  "embedded-analytics"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "data-freshness",
+    "schema-drift",
+    "query-cost"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

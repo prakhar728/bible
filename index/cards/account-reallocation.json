@@ -1,0 +1,49 @@
+{
+ "id": "account-reallocation",
+ "topic": "solana-deep",
+ "name": "Account resizing",
+ "when": "later",
+ "say": "My record outgrew its space",
+ "what": "A program can grow or shrink an account it owns. It can grow by at most 10 KiB per instruction, up to 10 MiB, and a bigger account needs a bigger deposit.",
+ "tell": "Resize only accounts your program owns, top up the deposit first, and check the signer may do it. Anchor: the realloc constraint with realloc::payer. For very large accounts grow in several steps. Test growing and shrinking.",
+ "words": "realloc grow shrink space data size increase migrate",
+ "image": "pictures/account-reallocation.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/core/accounts/modification-rules.mdx",
+ "links": [
+  "rent-exemption",
+  "zero-copy-account",
+  "account-closing"
+ ],
+ "ready": [
+  {
+   "name": "Program examples",
+   "by": "Solana Foundation",
+   "url": "https://github.com/solana-foundation/program-examples/tree/main/basics/account-lifecycle",
+   "code": "https://github.com/solana-foundation/program-examples",
+   "licence": "MIT",
+   "note": "Create, resize and close an account."
+  }
+ ],
+ "aka": [
+  "realloc"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "anchor",
+    "pinocchio",
+    "solana-native-rust"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "missing-signer-check",
+    "account-substitution"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

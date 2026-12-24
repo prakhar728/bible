@@ -1,0 +1,49 @@
+{
+ "id": "solana-account",
+ "topic": "solana-deep",
+ "name": "Solana account",
+ "when": "now",
+ "say": "Where does my app keep its data on Solana?",
+ "what": "Everything on Solana is an account: a record with a balance, some data and an owner program. Only the owner can change the data or take the balance, but anyone can send money to it.",
+ "tell": "For each piece of state, decide which account holds it, which program owns it, how big it is and who pays its deposit. In every instruction, check the owner of each account before you trust its data.",
+ "words": "record storage state lamports data owner executable where is data saved",
+ "image": "pictures/solana-account.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/core/accounts/account-structure.mdx",
+ "links": [
+  "account-model",
+  "solana-pda",
+  "rent-exemption"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "anchor",
+    "pinocchio",
+    "solana-native-rust"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-substitution",
+    "missing-signer-check",
+    "reinitialisation-attack"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Opening and closing accounts?",
+   "of": [
+    "associated-token-account",
+    "rent-exemption",
+    "account-reallocation",
+    "account-closing",
+    "zero-copy-account",
+    "account-discriminator"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

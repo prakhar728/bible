@@ -1,0 +1,29 @@
+{
+ "id": "member-invite",
+ "topic": "saas-parts",
+ "name": "Team invite",
+ "when": "now",
+ "say": "Email my teammate so they can join",
+ "what": "An email that asks one named person to join a team, usually with a role already chosen. It can sit unopened, go to spam or be typed wrong, so people need to resend it or take it back.",
+ "tell": "Let allowed members invite by email address with a role. Use a single-use link that expires (start with about 48 hours), bound to that address. List pending invites with resend and revoke. Check for a free seat, and never let someone grant a role above their own.",
+ "words": "invitation add member colleague coworker organisation pending invite teammate onboarding",
+ "image": "pictures/member-invite.svg",
+ "links": [
+  "invite-link",
+  "roles-and-permissions",
+  "seat-management"
+ ],
+ "url": "https://workos.com/docs/authkit/invitations",
+ "pick": "The usual choice: you know exactly who you are letting in.",
+ "next": [
+  {
+   "ask": "How do they sign in?",
+   "of": [
+    "magic-link",
+    "social-login",
+    "single-sign-on"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

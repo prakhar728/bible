@@ -1,0 +1,18 @@
+{
+ "id": "try-catch-solidity",
+ "topic": "evm-deep",
+ "name": "Solidity try / catch",
+ "when": "later",
+ "say": "If their contract fails, carry on",
+ "what": "Lets your contract survive a failed call to another contract and do something else instead. It only catches outside calls and contract creation, not mistakes in your own code.",
+ "tell": "Wrap calls to untrusted or optional contracts in try/catch, include a bare catch, and record what failed. Remember the callee can burn most of the gas, and errors decoding its reply are not caught.",
+ "words": "exception handling external call failure recover catch error",
+ "image": "pictures/try-catch-solidity.svg",
+ "url": "https://docs.soliditylang.org/en/latest/control-structures.html#try-catch",
+ "links": [
+  "unchecked-call",
+  "custom-error",
+  "require-statement"
+ ],
+ "colour": "#56c7c0"
+}

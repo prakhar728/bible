@@ -1,0 +1,44 @@
+{
+ "id": "apache-iceberg",
+ "topic": "data-warehouse",
+ "name": "Apache Iceberg",
+ "when": "later",
+ "say": "Let many tools share one big table",
+ "what": "An open format that turns a folder of data files into a proper table: a list records which files belong, so several engines can read and write safely. It isn't a database by itself; you still need an engine and a catalog.",
+ "tell": "Use a catalog that speaks the Iceberg REST protocol, and check each engine supports the table version and features you write. Schedule maintenance: compact small files and expire old snapshots. Change columns through the table format, never by editing files.",
+ "words": "open table format snapshots hidden partitioning multi engine big tables",
+ "image": "pictures/apache-iceberg.svg",
+ "url": "https://iceberg.apache.org/",
+ "pick": "Pick this if several different engines must share the tables.",
+ "ready": [
+  {
+   "name": "Apache Iceberg",
+   "by": "Apache Software Foundation",
+   "url": "https://iceberg.apache.org/",
+   "code": "https://github.com/apache/iceberg",
+   "licence": "Apache-2.0",
+   "note": "Java reference; Spark, Flink and more."
+  }
+ ],
+ "links": [
+  "table-catalog",
+  "table-compaction",
+  "table-time-travel"
+ ],
+ "next": [
+  {
+   "ask": "Which engine reads it?",
+   "of": [
+    "trino",
+    "spark",
+    "duckdb",
+    "bigquery",
+    "snowflake",
+    "databricks",
+    "redshift",
+    "clickhouse"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

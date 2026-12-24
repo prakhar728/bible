@@ -1,0 +1,38 @@
+{
+ "id": "seal-sui",
+ "topic": "move-deep",
+ "name": "Seal",
+ "when": "either",
+ "say": "Lock files so only some people can open them",
+ "what": "Sui: you encrypt on the user’s device, and key servers hand out a key only if a Move rule you wrote says yes. Removing someone can’t take back a key they already fetched.",
+ "tell": "Write the access rule in Move, pick several key servers with a threshold, and encrypt big data with your own key that Seal protects. Not for wallet keys or health records. It isn’t post-quantum yet, so don’t rely on it alone for long secrets.",
+ "words": "encryption access control secrets paid content decrypt private files",
+ "image": "pictures/seal-sui.svg",
+ "url": "https://docs.sui.io/sui-stack/seal/",
+ "links": [
+  "post-quantum",
+  "walrus-storage",
+  "envelope-encryption"
+ ],
+ "ready": [
+  {
+   "name": "Seal",
+   "by": "Mysten Labs",
+   "url": "https://docs.sui.io/sui-stack/seal/",
+   "code": "https://github.com/MystenLabs/seal",
+   "licence": "Apache-2.0",
+   "note": "Key server. Read its terms of service."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where will the locked files live?",
+   "of": [
+    "walrus-storage",
+    "ipfs",
+    "object-storage"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

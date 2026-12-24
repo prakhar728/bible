@@ -1,0 +1,23 @@
+{
+ "id": "covenant",
+ "topic": "bitcoin-build",
+ "name": "Covenant",
+ "when": "later",
+ "say": "Limit where my coins can go next",
+ "what": "A rule on a coin that restricts the transaction spending it, such as only back to your own safe. Bitcoin has no general way to do this yet: the best-known proposals aren't active, and the workaround is signing payments in advance.",
+ "tell": "Don't design a mainnet product around a covenant opcode that isn't active; check the status of proposals such as BIP 119 and BIP 347 first. For vault-like behaviour today use timelocks, multisig or pre-signed transactions, and say what each leaves open.",
+ "words": "vault opcode ctv op_cat restrict spending soft proposal",
+ "image": "pictures/covenant.svg",
+ "url": "https://bitcoinops.org/en/topics/covenants/",
+ "links": [
+  "timelock-bitcoin",
+  "multisig",
+  "bitvm"
+ ],
+ "try": {
+  "off": "pictures/covenant-off.svg",
+  "on": "pictures/covenant-on.svg",
+  "see": "A thief tries to send the coin away. On, it can only travel to your safe."
+ },
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "view-pure-functions",
+ "topic": "evm-deep",
+ "name": "View and pure functions",
+ "when": "now",
+ "say": "Just let me read it, without paying",
+ "what": "View functions read saved data without changing it; pure ones don’t even read it. An app can ask them for free without sending a transaction. Called inside a transaction, they still cost gas.",
+ "tell": "Mark every read-only function view or pure. Read from your app with a call (viem readContract, ethers static call), not a transaction. Don’t let a view loop grow without limit: nodes cap how much a read may do.",
+ "words": "read only getter free call eth_call no gas query",
+ "image": "pictures/view-pure-functions.svg",
+ "url": "https://docs.soliditylang.org/en/latest/contracts.html#view-functions",
+ "links": [
+  "staticcall",
+  "multicall",
+  "function-visibility"
+ ],
+ "colour": "#56c7c0"
+}

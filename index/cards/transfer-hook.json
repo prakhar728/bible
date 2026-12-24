@@ -1,0 +1,54 @@
+{
+ "id": "transfer-hook",
+ "topic": "solana-deep",
+ "name": "Transfer hook",
+ "when": "later",
+ "say": "Run my own check every time the coin moves",
+ "what": "A Token Extensions setting that makes every transfer call your program, which can refuse it. Wallets and apps must pass the extra accounts it needs, and some don't support it. The sender's signing power is not passed on.",
+ "tell": "Choose it when creating the mint. In the hook, check the mint, that the token accounts belong to it and that their transferring flag is set, so nobody can call it directly. List extra accounts in the ExtraAccountMetaList and test with real wallets and exchanges.",
+ "words": "token 2022 blocklist royalty check on transfer rule custom code",
+ "image": "pictures/transfer-hook.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/tokens/extensions/transfer-hook.mdx",
+ "links": [
+  "token-2022",
+  "transfer-fee-token",
+  "permanent-delegate"
+ ],
+ "pick": "When a transfer must obey a rule of your own.",
+ "ready": [
+  {
+   "name": "Program examples",
+   "by": "Solana Foundation",
+   "url": "https://github.com/solana-foundation/program-examples/tree/main/tokens/token-2022/transfer-hook",
+   "code": "https://github.com/solana-foundation/program-examples",
+   "licence": "MIT",
+   "note": "Allow list, block list and counter hooks."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "anchor",
+    "solana-native-rust"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "litesvm",
+    "surfpool",
+    "solana-test-validator"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-substitution",
+    "honeypot-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

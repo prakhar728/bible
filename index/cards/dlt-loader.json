@@ -1,0 +1,43 @@
+{
+ "id": "dlt-loader",
+ "topic": "data-warehouse",
+ "name": "dlt",
+ "when": "either",
+ "say": "Load an API into a database with Python",
+ "what": "A free Python library, short for data load tool, that pulls from APIs, databases or files, works out the columns and writes tables. It's code you run yourself, so scheduling, alerts and hosting are your job.",
+ "tell": "dlt: write one pipeline per source, try it locally into DuckDB first, then switch the destination. Declare a primary key and an incremental cursor so reruns don't duplicate rows, keep secrets in its secrets file or environment variables, and lock the schema where surprises would hurt.",
+ "words": "data load tool ingestion pipeline library dlthub api to table extract",
+ "image": "pictures/dlt-loader.svg",
+ "url": "https://dlthub.com/docs/intro",
+ "pick": "Pick this if you write Python and want no extra server.",
+ "ready": [
+  {
+   "name": "dlt",
+   "by": "dltHub",
+   "url": "https://dlthub.com/docs/intro",
+   "code": "https://github.com/dlt-hub/dlt",
+   "licence": "Apache-2.0",
+   "note": "Python. Paid dltHub add-ons are separate."
+  }
+ ],
+ "links": [
+  "elt",
+  "elt-vs-etl",
+  "incremental-load"
+ ],
+ "next": [
+  {
+   "ask": "Where does it land?",
+   "of": [
+    "duckdb",
+    "bigquery",
+    "snowflake",
+    "databricks",
+    "redshift",
+    "motherduck",
+    "clickhouse"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

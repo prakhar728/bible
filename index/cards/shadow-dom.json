@@ -1,0 +1,22 @@
+{
+ "id": "shadow-dom",
+ "topic": "web-platform",
+ "name": "Shadow DOM",
+ "when": "later",
+ "say": "Stop the page's styles breaking my widget",
+ "what": "Gives one element its own private tree, so the page's selectors don't reach in and yours don't leak out. Inherited things like font and colour still pass through. It is not a security wall. All major browsers have it.",
+ "tell": "Use element.attachShadow({ mode: \"open\" }) and put the widget's markup and styles inside. Offer CSS custom properties or part for theming, reset inherited styles on :host if needed, and test forms and screen readers across the boundary.",
+ "words": "encapsulation isolate css widget embed scoped styles leak shadow root",
+ "image": "pictures/shadow-dom.svg",
+ "try": {
+  "off": "pictures/shadow-dom-off.svg",
+  "on": "pictures/shadow-dom-on.svg",
+  "see": "The page turns all buttons orange. Off, your widget changes too. On, it stays itself."
+ },
+ "links": [
+  "web-components",
+  "css-has"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_shadow_DOM",
+ "colour": "#74a9f7"
+}

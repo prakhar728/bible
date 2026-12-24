@@ -1,0 +1,41 @@
+{
+ "id": "agentkit-coinbase",
+ "topic": "crypto-ai",
+ "name": "AgentKit",
+ "when": "either",
+ "say": "Give my agent a wallet and crypto actions",
+ "what": "Coinbase’s open-source toolkit that hands an AI agent a wallet and ready-made actions such as transfers and swaps, and plugs into common agent frameworks. Every action you switch on is one a tricked agent can use.",
+ "tell": "Add only the action providers the task needs, not all of them. Start on a test network such as Base Sepolia, keep keys in server secrets, and put spending limits in the wallet, not the prompt. The maker calls the software experimental and you accept Coinbase’s developer terms.",
+ "words": "coinbase developer platform cdp toolkit onchain actions langchain",
+ "image": "pictures/agentkit-coinbase.svg",
+ "url": "https://github.com/coinbase/agentkit",
+ "ready": [
+  {
+   "name": "AgentKit",
+   "by": "Coinbase",
+   "url": "https://github.com/coinbase/agentkit",
+   "code": "https://github.com/coinbase/agentkit",
+   "licence": "Apache-2.0",
+   "note": "TypeScript or Python. Quickstart uses CDP."
+  }
+ ],
+ "links": [
+  "onchain-agent",
+  "wallet-policy-engine",
+  "goat-sdk"
+ ],
+ "pick": "A wallet plus actions, inside an agent framework you already use.",
+ "colour": "#ee8db6",
+ "next": [
+  {
+   "ask": "Which chain?",
+   "of": [
+    "base",
+    "ethereum",
+    "solana",
+    "arbitrum",
+    "polygon"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "goat-sdk",
+ "topic": "crypto-ai",
+ "name": "On-chain tools for agents",
+ "when": "either",
+ "say": "Let my chatbot send crypto when I ask",
+ "what": "Small named functions, such as check balance, send or swap, that a language model can call. The model only fills in the form; your code does the signing. Wrong amounts or addresses are a real risk.",
+ "tell": "Define each tool with strict typed inputs, validate addresses and amounts in code, return clear errors, and require a person’s yes for anything that moves value. Offer as few tools as the job needs. GOAT SDK, once a popular choice, is archived: don’t start with it.",
+ "words": "crypto actions mcp goat web3 llm tools agent toolkit wallet commands",
+ "image": "pictures/goat-sdk.svg",
+ "url": "https://github.com/coinbase/agentkit",
+ "ready": [
+  {
+   "name": "AgentKit",
+   "by": "Coinbase",
+   "url": "https://github.com/coinbase/agentkit",
+   "code": "https://github.com/coinbase/agentkit",
+   "licence": "Apache-2.0",
+   "note": "TypeScript or Python. Quickstart uses CDP."
+  }
+ ],
+ "links": [
+  "agentkit-coinbase",
+  "tool-design",
+  "human-approval"
+ ],
+ "colour": "#ee8db6",
+ "pick": "Pick this to write a few narrow actions yourself."
+}

@@ -1,0 +1,50 @@
+{
+ "id": "pinned-action",
+ "topic": "ci-cd",
+ "name": "Pinned action",
+ "when": "later",
+ "say": "Don't let a borrowed step change under me",
+ "what": "Pipelines borrow steps others wrote. A label like v3 can be moved to different code, so you lock the exact commit instead. The catch: you now have to update it, and fixes don't arrive by themselves.",
+ "tell": "Pin every third-party action to a full commit SHA, noting the version in a comment, from the original repository. GitHub: its workflow lockfile (gh actions-lock) is stronger, also covering actions used by actions; still SHA-pin reusable workflows.",
+ "words": "sha hash tag moved third party uses lock supply chain",
+ "image": "pictures/pinned-action.svg",
+ "try": {
+  "off": "pictures/pinned-action-off.svg",
+  "on": "pictures/pinned-action-on.svg",
+  "see": "The v3 label moves to bad code. On, the pin keeps you on the code you checked."
+ },
+ "url": "https://docs.github.com/en/actions/reference/security/secure-use",
+ "links": [
+  "supply-chain-attack",
+  "dependency-pinning",
+  "workflow-file"
+ ],
+ "ready": [
+  {
+   "name": "pinact",
+   "by": "suzuki-shunsuke",
+   "url": "https://github.com/suzuki-shunsuke/pinact",
+   "code": "https://github.com/suzuki-shunsuke/pinact",
+   "licence": "MIT",
+   "note": "Rewrites GitHub Actions to commit SHAs."
+  },
+  {
+   "name": "zizmor",
+   "by": "zizmorcore",
+   "url": "https://docs.zizmor.sh",
+   "code": "https://github.com/zizmorcore/zizmor",
+   "licence": "MIT",
+   "note": "Finds unpinned and risky workflows."
+  }
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Who keeps the pins up to date?",
+   "of": [
+    "dependabot",
+    "renovate"
+   ]
+  }
+ ]
+}

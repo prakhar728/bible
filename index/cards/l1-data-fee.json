@@ -1,0 +1,18 @@
+{
+ "id": "l1-data-fee",
+ "topic": "evm-deep",
+ "name": "L1 data fee",
+ "when": "later",
+ "say": "Why did my cheap chain get pricier?",
+ "what": "On many rollups you pay to run your transaction there, plus a share of posting its data to Ethereum. That second part moves with Ethereum’s prices, even when the rollup is quiet.",
+ "tell": "Show both parts in fee estimates: the usual gas estimate misses this charge on OP Stack chains, so also ask the GasPriceOracle (or your library’s L1 fee helper). Keep calldata small, and check how your particular rollup charges.",
+ "words": "rollup fee posting cost gaspriceoracle expensive",
+ "image": "pictures/l1-data-fee.svg",
+ "url": "https://docs.optimism.io/op-stack/transactions/fees",
+ "links": [
+  "calldata",
+  "blob-data",
+  "gas-estimation"
+ ],
+ "colour": "#56c7c0"
+}

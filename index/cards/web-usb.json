@@ -1,0 +1,18 @@
+{
+ "id": "web-usb",
+ "topic": "web-platform",
+ "name": "WebUSB",
+ "when": "either",
+ "say": "Flash a gadget over the cable, no install",
+ "what": "Lets a page talk directly to a USB device that the computer has no driver holding. You speak the device's own protocol. Chrome and Edge only; Firefox and Safari lack it.",
+ "tell": "Call navigator.usb.requestDevice with vendor filters from a click, then open, select the configuration, claim the interface and transfer. Keyboards, drives and other class devices are off limits or taken by the system. For serial boards use Web Serial.",
+ "words": "usb device driver firmware flashing vendor id raw transfer hardware browser",
+ "image": "pictures/web-usb.svg",
+ "links": [
+  "web-serial",
+  "web-bluetooth"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebUSB_API",
+ "pick": "Pick this for custom USB hardware that isn't a serial port.",
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "account-closing",
+ "topic": "solana-deep",
+ "name": "Closing an account",
+ "when": "now",
+ "say": "Delete it and get my deposit back",
+ "what": "Empty the account and send its balance somewhere. Done halfway, it can be revived later in the same transaction with its old data still there, so a spent ticket works again.",
+ "tell": "Move all lamports out, clear the data and hand the account back to the System Program; check who may close it and where the money goes. Anchor: close = destination does this. Test closing and then refunding it within one transaction.",
+ "words": "close delete reclaim rent revive revival attack leftover empty wipe",
+ "image": "pictures/account-closing.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/core/accounts/modification-rules.mdx",
+ "links": [
+  "rent-exemption",
+  "reinitialisation-attack",
+  "account-discriminator"
+ ],
+ "ready": [
+  {
+   "name": "Program examples",
+   "by": "Solana Foundation",
+   "url": "https://github.com/solana-foundation/program-examples/tree/main/basics/account-lifecycle",
+   "code": "https://github.com/solana-foundation/program-examples",
+   "licence": "MIT",
+   "note": "Create, resize and close an account."
+  }
+ ],
+ "try": {
+  "off": "pictures/account-closing-off.svg",
+  "on": "pictures/account-closing-on.svg",
+  "see": "Off, a coin sent back revives the old record. On, it finds nothing."
+ },
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "anchor",
+    "pinocchio",
+    "solana-native-rust"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "reinitialisation-attack",
+    "account-substitution",
+    "missing-signer-check"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

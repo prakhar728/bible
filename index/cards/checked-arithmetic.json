@@ -1,0 +1,22 @@
+{
+ "id": "checked-arithmetic",
+ "topic": "evm-deep",
+ "name": "Checked arithmetic",
+ "when": "now",
+ "say": "Stop if the number won’t fit",
+ "what": "Since Solidity 0.8, a sum that goes past its type’s limit undoes the whole call instead of wrapping round to a small number. Code inside unchecked, and casts to smaller types, are not protected.",
+ "tell": "Compile with Solidity 0.8 or newer. Use unchecked only where you can prove the sum cannot overflow, with a comment saying why. Shrink numbers with a checked cast (OpenZeppelin SafeCast), and fuzz the limits.",
+ "words": "safemath overflow underflow wrap around unchecked max value",
+ "image": "pictures/checked-arithmetic.svg",
+ "url": "https://docs.soliditylang.org/en/latest/control-structures.html#checked-or-unchecked-arithmetic",
+ "try": {
+  "off": "pictures/checked-arithmetic-off.svg",
+  "on": "pictures/checked-arithmetic-on.svg",
+  "see": "A counter at its top: it rolls over to zero, or it refuses to move."
+ },
+ "links": [
+  "integer-overflow-contract",
+  "fuzz-testing-contracts"
+ ],
+ "colour": "#56c7c0"
+}

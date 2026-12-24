@@ -1,0 +1,23 @@
+{
+ "id": "history-api",
+ "topic": "web-platform",
+ "name": "History API",
+ "when": "now",
+ "say": "Make the Back button work in my app",
+ "what": "Lets a one-page app add entries to the browser's history and change the address bar without reloading, so Back and shared links behave. All major browsers have it.",
+ "tell": "Use your router if the framework has one. Otherwise history.pushState on each new view and redraw on popstate. Make the server return the app for those addresses, so reload works. The newer Navigation API is tidier but missing from older browsers.",
+ "words": "pushstate popstate spa url back forward address bar navigation api",
+ "image": "pictures/history-api.svg",
+ "try": {
+  "off": "pictures/history-api-off.svg",
+  "on": "pictures/history-api-on.svg",
+  "see": "Press Back. Off, you land outside the app. On, you go back one screen."
+ },
+ "links": [
+  "deep-link",
+  "react-router",
+  "server-side-rendering"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/History_API",
+ "colour": "#74a9f7"
+}

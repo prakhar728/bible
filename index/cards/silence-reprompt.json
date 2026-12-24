@@ -1,0 +1,27 @@
+{
+ "id": "silence-reprompt",
+ "topic": "voice-ai",
+ "name": "Silence check-in",
+ "when": "later",
+ "say": "Ask “are you still there?” after silence",
+ "what": "A timer for when the caller says nothing: the bot checks in, then ends the call politely. Too short and it rushes people who are thinking or looking for a card; too long and dead calls run on.",
+ "tell": "Start a timer when the bot finishes speaking and pause it while anyone talks or a task runs. After a while, ask a gentle question; after a second or third silence, say goodbye and hang up. LiveKit marks the user away after 15 seconds by default; tune it on real calls.",
+ "words": "no input idle timeout user away still there dead air hang up silent caller",
+ "image": "pictures/silence-reprompt.svg",
+ "url": "https://docs.pipecat.ai/pipecat/fundamentals/detecting-user-idle",
+ "try": {
+  "off": "pictures/silence-reprompt-off.svg",
+  "on": "pictures/silence-reprompt-on.svg",
+  "see": "The caller goes quiet. On, the bot checks in."
+ },
+ "aka": [
+  "Idle detection",
+  "No-input prompt"
+ ],
+ "links": [
+  "silence",
+  "turn-detection",
+  "voice-activity-detection"
+ ],
+ "colour": "#ee8db6"
+}

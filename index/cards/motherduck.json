@@ -1,0 +1,47 @@
+{
+ "id": "motherduck",
+ "topic": "data-warehouse",
+ "name": "MotherDuck",
+ "when": "either",
+ "say": "DuckDB, but shared with my team online",
+ "what": "A hosted warehouse built on DuckDB. Your data sits in the cloud, each user gets their own computing, and one query can join a file on your laptop with a table online. It has a free tier and paid plans, separate from the free DuckDB project.",
+ "tell": "MotherDuck: connect with a DuckDB client using an md: database path and keep the access token out of code and logs. Share data with read-only shares, plan database boundaries around who may see what, and remember that readers of a share see writes only after it updates.",
+ "words": "hosted serverless warehouse cloud duck small team dual execution",
+ "image": "pictures/motherduck.svg",
+ "url": "https://motherduck.com/docs/concepts/architecture-and-capabilities/",
+ "pick": "Pick this if DuckDB works and now others need the same data.",
+ "links": [
+  "duckdb",
+  "ducklake",
+  "analytics-database"
+ ],
+ "next": [
+  {
+   "ask": "How does data get in?",
+   "of": [
+    "dlt-loader",
+    "airbyte",
+    "fivetran"
+   ]
+  },
+  {
+   "ask": "What shapes the tables?",
+   "of": [
+    "dbt",
+    "sqlmesh"
+   ]
+  },
+  {
+   "ask": "What draws the charts?",
+   "of": [
+    "metabase",
+    "superset",
+    "lightdash",
+    "evidence-dev",
+    "power-bi",
+    "tableau"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

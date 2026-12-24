@@ -1,0 +1,39 @@
+{
+ "id": "zero-copy-account",
+ "topic": "solana-deep",
+ "name": "Zero-copy account",
+ "when": "later",
+ "say": "My account is too big to load",
+ "what": "The program reads and changes the account's bytes where they are, without first copying them all into memory. It suits large fixed-size data. The catch: a rigid layout, with no growable lists or strings.",
+ "tell": "Use it for large accounts such as order books, not small ones. Anchor: AccountLoader with #[account(zero_copy)]; space fields as fixed arrays. Measure compute units before and after, and plan how the layout can change.",
+ "words": "accountloader large no deserialize bytemuck memory heap huge",
+ "image": "pictures/zero-copy-account.svg",
+ "url": "https://www.anchor-lang.com/docs/features/zero-copy",
+ "links": [
+  "account-discriminator",
+  "account-reallocation",
+  "compute-units"
+ ],
+ "try": {
+  "off": "pictures/zero-copy-account-off.svg",
+  "on": "pictures/zero-copy-account-on.svg",
+  "see": "Off, the whole shelf is copied to the desk. On, one line is read where it is."
+ },
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "anchor",
+    "pinocchio"
+   ]
+  },
+  {
+   "ask": "How will you measure it?",
+   "of": [
+    "mollusk",
+    "litesvm"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

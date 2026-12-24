@@ -1,0 +1,23 @@
+{
+ "id": "programmable-transaction",
+ "topic": "move-deep",
+ "name": "Programmable transaction",
+ "when": "later",
+ "say": "Do several steps at once, or none at all",
+ "what": "Sui: one transaction made of many commands, where one command’s result feeds the next, without publishing new code. If any command fails, the whole thing is undone. It can’t loop.",
+ "tell": "Sui: build it with the TypeScript SDK’s Transaction (splitCoins, moveCall, transferObjects), pass results straight into the next call, and simulate before asking for a signature. Show the person in plain words every step they are signing.",
+ "words": "ptb atomic bundle batch multi step compose calls",
+ "image": "pictures/programmable-transaction.svg",
+ "url": "https://docs.sui.io/develop/transactions/ptbs/prog-txn-blocks",
+ "try": {
+  "off": "pictures/programmable-transaction-off.svg",
+  "on": "pictures/programmable-transaction-on.svg",
+  "see": "Buy a sword in three steps and the last fails. Off, the coin is gone. On, undone."
+ },
+ "links": [
+  "sui-ts-sdk",
+  "transaction-batching",
+  "hot-potato"
+ ],
+ "colour": "#56c7c0"
+}

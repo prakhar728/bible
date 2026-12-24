@@ -1,0 +1,34 @@
+{
+ "id": "transfer-fee-token",
+ "topic": "solana-deep",
+ "name": "Transfer fee token",
+ "when": "later",
+ "say": "Take a small cut every time my coin moves",
+ "what": "A Token Extensions setting that holds back a share of each transfer, with a cap. The fee stays on the receiver's account until collected, so they get less than was sent. It is chosen when the token is created.",
+ "tell": "Set the fee in basis points and a maximum, and use TransferCheckedWithFee so senders see the amount. In programs, measure what arrived instead of trusting what was sent. Fee changes take effect two epochs later. Money rules differ by country: ask a lawyer.",
+ "words": "tax token fee on transfer basis points withheld token 2022",
+ "image": "pictures/transfer-fee-token.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/tokens/extensions/transfer-fees.mdx",
+ "links": [
+  "token-2022",
+  "transfer-hook",
+  "weird-erc20"
+ ],
+ "pick": "When every transfer should pay a fee, enforced by the token.",
+ "ready": [
+  {
+   "name": "Program examples",
+   "by": "Solana Foundation",
+   "url": "https://github.com/solana-foundation/program-examples/tree/main/tokens/token-2022/extensions",
+   "code": "https://github.com/solana-foundation/program-examples",
+   "licence": "MIT",
+   "note": "Anchor, native and Pinocchio extension demos."
+  }
+ ],
+ "try": {
+  "off": "pictures/transfer-fee-token-off.svg",
+  "on": "pictures/transfer-fee-token-on.svg",
+  "see": "Off, the whole coin arrives. On, a slice stays behind in a jar."
+ },
+ "colour": "#a793f5"
+}

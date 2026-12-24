@@ -1,0 +1,47 @@
+{
+ "id": "private-browser",
+ "topic": "personal-privacy",
+ "name": "Private browser",
+ "when": "now",
+ "say": "A browser that doesn’t follow me around",
+ "what": "A web browser that blocks many trackers out of the box. Incognito mode is different: it mainly stops your own device keeping history, and sites and your network can still see you.",
+ "tell": "Pick a browser that blocks trackers by default, keep it updated and add few extensions, since each one can read pages and makes you easier to recognise. For anonymity use Tor Browser; no ordinary browser hides who you are.",
+ "words": "incognito private window brave firefox stop tracking web browser that does not spy no history",
+ "image": "pictures/private-browser.svg",
+ "try": {
+  "off": "pictures/private-browser-off.svg",
+  "on": "pictures/private-browser-on.svg",
+  "see": "Watchers trail the page. On, they stop at the wall."
+ },
+ "url": "https://www.privacyguides.org/en/desktop-browsers/",
+ "ready": [
+  {
+   "name": "Brave",
+   "by": "Brave",
+   "url": "https://brave.com",
+   "code": "https://github.com/brave/brave-browser",
+   "licence": "MPL-2.0",
+   "note": "Blocks ads and trackers. Has paid extras."
+  }
+ ],
+ "links": [
+  "tracker-blocking",
+  "browser-fingerprinting",
+  "tor"
+ ],
+ "pick": "Pick this to cut tracking with almost no setup.",
+ "next": [
+  {
+   "ask": "What else cuts the tracking?",
+   "of": [
+    "ad-blocker",
+    "private-search-engine",
+    "vpn",
+    "ad-id-reset",
+    "email-alias"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

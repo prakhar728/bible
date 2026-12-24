@@ -1,0 +1,28 @@
+{
+ "id": "table-catalog",
+ "topic": "data-warehouse",
+ "name": "Table catalog",
+ "when": "later",
+ "say": "Which files make up this table right now?",
+ "what": "The service that keeps the official list of lakehouse tables and points each one to its current version, so two writers don't overwrite each other. It isn't a data catalog, which helps people find and understand data.",
+ "tell": "Choose one catalog as the owner of each table and point every engine at it; two catalogs writing the same table can corrupt it. Prefer one that speaks the Iceberg REST protocol, require authentication, give each engine only the access it needs and keep it updated and backed up.",
+ "words": "iceberg rest catalog metastore hive glue polaris service table list",
+ "image": "pictures/table-catalog.svg",
+ "url": "https://iceberg.apache.org/rest-catalog-spec/",
+ "ready": [
+  {
+   "name": "Apache Polaris",
+   "by": "Apache Software Foundation",
+   "url": "https://polaris.apache.org/",
+   "code": "https://github.com/apache/polaris",
+   "licence": "Apache-2.0",
+   "note": "Open catalog server for Iceberg tables."
+  }
+ ],
+ "links": [
+  "apache-iceberg",
+  "lakehouse",
+  "data-catalog"
+ ],
+ "colour": "#74a9f7"
+}

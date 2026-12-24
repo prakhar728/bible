@@ -1,0 +1,27 @@
+{
+ "id": "replace-by-fee",
+ "topic": "bitcoin-build",
+ "name": "Replace-by-fee",
+ "when": "either",
+ "say": "My payment is stuck, send it again faster",
+ "what": "While a payment is still waiting, the sender can swap it for a new version with a higher fee. It also means an unconfirmed payment can be changed to go somewhere else, so it is not final.",
+ "tell": "Offer a \"speed up\" button that rebuilds the same payment with a higher fee, taken from the change. Never treat an unconfirmed payment as settled, whatever it signals; wait for confirmations that match the amount at stake.",
+ "words": "rbf speed up bump fee double spend unconfirmed accelerate",
+ "image": "pictures/replace-by-fee.svg",
+ "url": "https://bitcoinops.org/en/topics/replace-by-fee/",
+ "aka": [
+  "RBF"
+ ],
+ "pick": "You sent it and can sign it again.",
+ "links": [
+  "child-pays-for-parent",
+  "confirmations",
+  "mempool"
+ ],
+ "try": {
+  "off": "pictures/replace-by-fee-off.svg",
+  "on": "pictures/replace-by-fee-on.svg",
+  "see": "The slow payment is swapped for one with a bigger fee, which goes first."
+ },
+ "colour": "#f5a25d"
+}

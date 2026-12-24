@@ -1,0 +1,69 @@
+{
+ "id": "livekit",
+ "topic": "voice-ai",
+ "name": "LiveKit",
+ "when": "either",
+ "say": "An open server for live voice and video bots",
+ "what": "An open-source media server plus an Agents framework: people and your AI join the same “room” and hear each other in real time. Self-host it or use its cloud. Some extras, such as enhanced noise removal, are cloud only.",
+ "tell": "Use LiveKit for the media transport and LiveKit Agents (Python: livekit-agents, JavaScript: @livekit/agents) for the bot. Do not install the npm package “livekit-agents”: it is flagged as malware. For phones, connect a SIP trunk. Its turn detector models have their own licence.",
+ "words": "sfu media server rooms realtime agents framework open source voice video infrastructure",
+ "image": "pictures/livekit.svg",
+ "url": "https://docs.livekit.io/agents/",
+ "links": [
+  "voice-agent",
+  "pipecat",
+  "webrtc"
+ ],
+ "pick": "Pick this to run media server and agents as one open stack.",
+ "ready": [
+  {
+   "name": "LiveKit Agents",
+   "by": "LiveKit",
+   "url": "https://docs.livekit.io/agents/",
+   "code": "https://github.com/livekit/agents",
+   "licence": "Apache-2.0",
+   "note": "Use 1.6.10+. Turn models: own licence."
+  },
+  {
+   "name": "LiveKit server",
+   "by": "LiveKit",
+   "url": "https://docs.livekit.io/transport/self-hosting/",
+   "code": "https://github.com/livekit/livekit",
+   "licence": "Apache-2.0",
+   "note": "The media server, to host yourself."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How is the bot built?",
+   "of": [
+    "voice-pipeline",
+    "realtime-speech-model"
+   ]
+  },
+  {
+   "ask": "What must you settle first?",
+   "of": [
+    "ai-disclosure-call",
+    "call-recording-consent",
+    "robocall-consent"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do callers reach it?",
+   "of": [
+    "webrtc",
+    "sip-trunk"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "voice-eval",
+    "regression-eval"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

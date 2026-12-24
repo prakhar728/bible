@@ -1,0 +1,27 @@
+{
+ "id": "voicemail-detection",
+ "topic": "voice-ai",
+ "name": "Voicemail detection",
+ "when": "later",
+ "say": "Notice when an answering machine picks up",
+ "what": "On outgoing calls, software guesses whether a person or a recording answered, so the bot can leave a message or hang up. It does guess wrong: a chatty human looks like a machine, a short greeting looks like a person.",
+ "tell": "On outbound calls, classify who answered before delivering the message. For a machine, wait for the greeting to end, leave a short message with a callback number, or hang up. If unsure, treat it as a person. Test with real voicemail boxes and phone screening features.",
+ "words": "answering machine detection amd beep leave a message outbound call screening",
+ "image": "pictures/voicemail-detection.svg",
+ "url": "https://www.twilio.com/docs/voice/answering-machine-detection",
+ "try": {
+  "off": "pictures/voicemail-detection-off.svg",
+  "on": "pictures/voicemail-detection-on.svg",
+  "see": "Blue is the greeting. On, the bot waits for the beep."
+ },
+ "aka": [
+  "Answering machine detection",
+  "AMD"
+ ],
+ "links": [
+  "voice-activity-detection",
+  "robocall-consent",
+  "twilio-voice"
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "confidential-transfer",
+ "topic": "solana-deep",
+ "name": "Confidential transfer",
+ "when": "later",
+ "say": "Send tokens without showing the amount",
+ "what": "A Token Extensions setting that hides balances and transfer amounts with encryption and proofs. Who sent to whom stays public. An auditor key can be added to read amounts. Wallet and tool support needs checking.",
+ "tell": "Enable it when creating the mint and decide on approval and an auditor key. Test on devnet: the local test validator may lack support. What is encrypted on chain stays there for good: for long-lived secrets check current elliptic-curve guidance. Ask a lawyer.",
+ "words": "private amount hidden balance confidential balances elgamal privacy token",
+ "image": "pictures/confidential-transfer.svg",
+ "url": "https://www.solana-program.com/docs/confidential-balances",
+ "links": [
+  "token-2022",
+  "zero-knowledge-proof",
+  "post-quantum"
+ ],
+ "pick": "When amounts must be private but addresses may be seen.",
+ "try": {
+  "off": "pictures/confidential-transfer-off.svg",
+  "on": "pictures/confidential-transfer-on.svg",
+  "see": "Off, anyone reads the amount. On, only the two ends are visible."
+ },
+ "aka": [
+  "Confidential Balances"
+ ],
+ "colour": "#a793f5"
+}

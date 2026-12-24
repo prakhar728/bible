@@ -1,0 +1,35 @@
+{
+ "id": "elt-vs-etl",
+ "topic": "data-warehouse",
+ "name": "ELT or ETL",
+ "when": "either",
+ "say": "Clean the data before loading, or after?",
+ "what": "ETL changes data on the way, then stores the result. ELT stores it raw, then changes it inside the warehouse, so you can redo the cleaning. The catch with ELT: everything lands, including private fields you never meant to keep.",
+ "tell": "Default to ELT when the warehouse can do the work: load raw, then build tables with versioned SQL. Clean before loading when data must not arrive at all (personal or secret fields), must be reshaped to fit, or the destination can't process it. Mixing both is normal.",
+ "words": "etl extract transform load order difference pipeline which first",
+ "image": "pictures/elt-vs-etl.svg",
+ "url": "https://en.wikipedia.org/wiki/Extract,_transform,_load",
+ "links": [
+  "elt",
+  "data-minimisation",
+  "medallion"
+ ],
+ "next": [
+  {
+   "ask": "What copies the data?",
+   "of": [
+    "dlt-loader",
+    "airbyte",
+    "fivetran"
+   ]
+  },
+  {
+   "ask": "What shapes it afterwards?",
+   "of": [
+    "dbt",
+    "sqlmesh"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

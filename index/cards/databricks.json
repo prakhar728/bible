@@ -1,0 +1,54 @@
+{
+ "id": "databricks",
+ "topic": "data-warehouse",
+ "name": "Databricks",
+ "when": "either",
+ "say": "One place for data work and AI models",
+ "what": "A hosted platform on AWS, Azure or Google Cloud for preparing data, running SQL reports and training models over the same tables, built around Apache Spark. It does a lot, so there is more to learn and set up than with a plain warehouse.",
+ "tell": "Databricks: store tables as Delta (the default) under Unity Catalog so access and lineage are managed in one place. Use a SQL warehouse for reports and job compute for scheduled work, set auto-termination on every cluster, and keep code in version control, not only in notebooks.",
+ "words": "spark platform notebooks data engineering machine learning delta catalog",
+ "image": "pictures/databricks.svg",
+ "url": "https://docs.databricks.com/aws/en/introduction/",
+ "pick": "Pick this if data engineering and machine learning share the data.",
+ "links": [
+  "spark",
+  "lakehouse",
+  "medallion"
+ ],
+ "next": [
+  {
+   "ask": "How does data get in?",
+   "of": [
+    "dlt-loader",
+    "airbyte",
+    "fivetran"
+   ]
+  },
+  {
+   "ask": "Which table format?",
+   "of": [
+    "delta-lake",
+    "apache-iceberg"
+   ]
+  },
+  {
+   "ask": "What shapes the tables?",
+   "of": [
+    "dbt",
+    "sqlmesh"
+   ]
+  },
+  {
+   "ask": "What draws the charts?",
+   "of": [
+    "metabase",
+    "superset",
+    "lightdash",
+    "evidence-dev",
+    "power-bi",
+    "tableau"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

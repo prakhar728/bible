@@ -1,0 +1,35 @@
+{
+ "id": "mint-authority",
+ "topic": "solana-deep",
+ "name": "Mint authority",
+ "when": "now",
+ "say": "Who can print more of this coin?",
+ "what": "The address allowed to create new units of a Solana token. While it is set, supply can grow at any time. Setting it to none is permanent: nobody can ever mint again.",
+ "tell": "Decide before launch: a program address if code should control supply, a multisig if people should, or none if supply is final. Remove it with SetAuthority only after minting everything you need. Show holders who holds it.",
+ "words": "print more supply inflate mint revoke authority unlimited coins",
+ "image": "pictures/mint-authority.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/tokens/basics/set-authority.mdx",
+ "links": [
+  "freeze-authority",
+  "spl-token",
+  "rug-pull"
+ ],
+ "next": [
+  {
+   "ask": "Who should hold it?",
+   "of": [
+    "squads-multisig",
+    "pda-signer"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "key-compromise",
+    "rug-pull"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

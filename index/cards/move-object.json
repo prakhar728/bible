@@ -1,0 +1,37 @@
+{
+ "id": "move-object",
+ "topic": "move-deep",
+ "name": "Move object",
+ "when": "later",
+ "say": "Give every item its own ID and owner",
+ "what": "Sui: a struct with the key ability and a unique id. It is stored on its own, with a version and an owner: one address, another object, everyone, or nobody (frozen). Anyone can read what is inside.",
+ "tell": "Sui: define a struct with has key and id: UID first, create it with object::new, then transfer, share or freeze it. Choose the owner type early: sharing can’t be undone. Never put unencrypted secrets in an object.",
+ "words": "uid item asset on chain thing unique id stored",
+ "image": "pictures/move-object.svg",
+ "url": "https://docs.sui.io/develop/objects/",
+ "links": [
+  "object-model",
+  "sui-move",
+  "aptos-object-model"
+ ],
+ "pick": "Sui: each thing stored on its own.",
+ "next": [
+  {
+   "ask": "Who may use it?",
+   "of": [
+    "owned-object",
+    "shared-object",
+    "party-object"
+   ]
+  },
+  {
+   "ask": "How will it hold more things?",
+   "of": [
+    "dynamic-field",
+    "object-wrapping"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

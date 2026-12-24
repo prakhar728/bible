@@ -1,0 +1,30 @@
+{
+ "id": "seat-management",
+ "topic": "saas-parts",
+ "name": "Seats",
+ "when": "later",
+ "say": "They pay for each person on the team",
+ "what": "Per-seat pricing: the bill follows how many people can use the account. Easy to understand, but teams may share one login to save money, and you must decide what happens when someone leaves.",
+ "tell": "Store the number of seats bought and who holds each one. Block or upsell an invite when none are free, show used and total, free a seat when someone is removed, and send the new quantity to your billing provider with the charge difference shown first.",
+ "words": "per user pricing licences licenses team size headcount add users quantity per head",
+ "image": "pictures/seat-management.svg",
+ "links": [
+  "member-invite",
+  "proration",
+  "plan-tier"
+ ],
+ "url": "https://docs.stripe.com/subscriptions/pricing-models/per-seat-pricing",
+ "pick": "Pick this if each person who joins gets more out of it.",
+ "next": [
+  {
+   "ask": "How do people get a seat?",
+   "of": [
+    "member-invite",
+    "invite-link",
+    "domain-auto-join",
+    "scim"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

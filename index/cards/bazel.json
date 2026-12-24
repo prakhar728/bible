@@ -1,0 +1,41 @@
+{
+ "id": "bazel",
+ "topic": "ci-cd",
+ "name": "Bazel",
+ "when": "either",
+ "say": "Build a huge codebase in many languages",
+ "what": "A build tool from Google for large codebases in several languages. You declare every input, so it can safely reuse and share results. Setting it up and keeping the build files right takes real effort.",
+ "tell": "Choose Bazel only when simpler tools can't cope. Declare every dependency in BUILD files, keep actions hermetic (no hidden files or network), pin toolchain versions, and add a shared remote cache once local builds are correct.",
+ "words": "google build system hermetic starlark polyglot c++ large scale",
+ "image": "pictures/bazel.svg",
+ "url": "https://bazel.build/about/intro",
+ "links": [
+  "monorepo",
+  "build-cache",
+  "affected-only"
+ ],
+ "pick": "Pick this for very large, many-language code with people to run it.",
+ "ready": [
+  {
+   "name": "Bazel",
+   "by": "Google",
+   "url": "https://bazel.build",
+   "code": "https://github.com/bazelbuild/bazel",
+   "licence": "Apache-2.0",
+   "note": "Many languages. Steep to learn."
+  }
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Which service runs it in CI?",
+   "of": [
+    "github-actions",
+    "gitlab-ci",
+    "circleci",
+    "buildkite"
+   ],
+   "maybe": true
+  }
+ ]
+}

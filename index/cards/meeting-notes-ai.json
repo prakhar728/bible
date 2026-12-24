@@ -1,0 +1,59 @@
+{
+ "id": "meeting-notes-ai",
+ "topic": "voice-ai",
+ "name": "Meeting notes",
+ "when": "either",
+ "say": "Write up our meeting so nobody has to",
+ "what": "An app records the meeting, turns it into text and asks a model for a summary and to-dos. Some send a bot into the call, others listen on your computer. It can get names and decisions wrong.",
+ "tell": "Tell everyone and get the agreement the law needs before recording. Keep the transcript with timestamps beside the summary so claims can be checked, have a person approve action items, and set who can read it and when it is deleted.",
+ "words": "ai notetaker meeting assistant minutes zoom teams meet bot to-dos record summarise",
+ "image": "pictures/meeting-notes-ai.svg",
+ "url": "https://github.com/Vexa-ai/vexa",
+ "aka": [
+  "AI notetaker",
+  "Meeting assistant"
+ ],
+ "links": [
+  "call-recording-consent",
+  "transcript",
+  "system-audio-capture"
+ ],
+ "ready": [
+  {
+   "name": "Meetily",
+   "by": "Zackriya Solutions",
+   "url": "https://meetily.ai",
+   "code": "https://github.com/Zackriya-Solutions/meetily",
+   "licence": "MIT",
+   "note": "Runs locally. Speaker names are paid (PRO)."
+  },
+  {
+   "name": "Vexa",
+   "by": "Vexa",
+   "url": "https://vexa.ai",
+   "code": "https://github.com/Vexa-ai/vexa",
+   "licence": "Apache-2.0",
+   "note": "A bot joins Meet, Teams or Zoom. Self-host."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What writes the words down?",
+   "of": [
+    "deepgram",
+    "whisper",
+    "parakeet"
+   ]
+  },
+  {
+   "ask": "What should the notes include?",
+   "of": [
+    "transcript-summary",
+    "speaker-diarization",
+    "word-timestamps"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

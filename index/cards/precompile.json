@@ -1,0 +1,18 @@
+{
+ "id": "precompile",
+ "topic": "evm-deep",
+ "name": "Precompile",
+ "when": "later",
+ "say": "Built-in shortcuts for heavy maths",
+ "what": "Special fixed addresses where the chain’s own software does costly work, such as hashing or signature checks, far cheaper than contract code could. Which ones exist differs between chains.",
+ "tell": "Call them through Solidity built-ins or a tested library, and confirm each exists on every chain you deploy to. Don’t pick the BN254 ones for new designs (see the BN254 card), keep signature schemes easy to swap, and check current guidance.",
+ "words": "built in contract address sha256 bls p256 modexp native",
+ "image": "pictures/precompile.svg",
+ "url": "https://www.evm.codes/precompiled",
+ "links": [
+  "ecrecover",
+  "bn254",
+  "post-quantum"
+ ],
+ "colour": "#56c7c0"
+}

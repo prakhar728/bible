@@ -1,0 +1,27 @@
+{
+ "id": "silent-payment",
+ "topic": "bitcoin-build",
+ "name": "Silent payment",
+ "when": "either",
+ "say": "One address I can post, still private",
+ "what": "You publish one code, and each sender's wallet turns it into a new, unlinkable address only you can spend. Your wallet has to scan the chain to find payments, and not all wallets can send to it.",
+ "tell": "Offer it for donation pages and public profiles (BIP 352). Check which sending wallets support it, budget for scanning on the receiving side, and keep an ordinary address as a fallback. Its signatures rest on elliptic curves, so keep the scheme easy to change and check current guidance before locking money away for years.",
+ "words": "static address donation private reusable code bip352 stealth receive",
+ "image": "pictures/silent-payment.svg",
+ "url": "https://bitcoinops.org/en/topics/silent-payments/",
+ "aka": [
+  "Silent Payments"
+ ],
+ "pick": "A public code to post once, with no server.",
+ "links": [
+  "address-reuse",
+  "post-quantum",
+  "payjoin"
+ ],
+ "try": {
+  "off": "pictures/silent-payment-off.svg",
+  "on": "pictures/silent-payment-on.svg",
+  "see": "Same posted code. Off, payments pile at one address; on, they scatter."
+ },
+ "colour": "#f5a25d"
+}

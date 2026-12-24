@@ -1,0 +1,18 @@
+{
+ "id": "require-statement",
+ "topic": "evm-deep",
+ "name": "require()",
+ "when": "now",
+ "say": "Stop right here unless this is true",
+ "what": "A guard line: if the condition is false, the call ends and its changes are undone, with an optional reason. Gas already used is still paid. Use assert only for things that should be impossible.",
+ "tell": "At the top of each function, require that the caller, inputs and state are valid, with a custom error or short message. Do these checks before changing state or calling out.",
+ "words": "assert guard validate condition check precondition",
+ "image": "pictures/require-statement.svg",
+ "url": "https://docs.soliditylang.org/en/latest/control-structures.html#error-handling-assert-require-revert-and-exceptions",
+ "links": [
+  "custom-error",
+  "function-modifier",
+  "checks-effects-interactions"
+ ],
+ "colour": "#56c7c0"
+}

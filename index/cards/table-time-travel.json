@@ -1,0 +1,23 @@
+{
+ "id": "table-time-travel",
+ "topic": "data-warehouse",
+ "name": "Time travel",
+ "when": "later",
+ "say": "Show the table as it was yesterday",
+ "what": "Query a table as it stood at an earlier moment, to undo a bad update or rerun an old report. It only reaches back as far as old versions are kept, so it doesn't replace backups.",
+ "tell": "Check how long history is kept before relying on it, and set it on purpose: longer costs storage. BigQuery: 7 days by default. Snowflake: 1 day by default, up to 90 on Enterprise. Delta Lake VACUUM and Iceberg snapshot expiry remove older versions. Keep separate backups.",
+ "words": "query old version restore deleted rows undo history as of yesterday",
+ "image": "pictures/table-time-travel.svg",
+ "try": {
+  "off": "pictures/table-time-travel-off.svg",
+  "on": "pictures/table-time-travel-on.svg",
+  "see": "A row was deleted by mistake. Off, it’s gone. On, the table rewinds and it’s there."
+ },
+ "url": "https://docs.snowflake.com/en/user-guide/data-time-travel",
+ "links": [
+  "point-in-time-recovery",
+  "apache-iceberg",
+  "delta-lake"
+ ],
+ "colour": "#74a9f7"
+}

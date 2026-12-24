@@ -1,0 +1,35 @@
+{
+ "id": "taproot",
+ "topic": "bitcoin-build",
+ "name": "Taproot",
+ "when": "later",
+ "say": "Make my fancy wallet rules look ordinary",
+ "what": "A newer kind of Bitcoin address, starting bc1p. Coins can be spent with one signature, or by showing just the one hidden rule you used. Unused rules stay private; not every wallet supports all of it.",
+ "tell": "Use Taproot (pay-to-taproot, bech32m addresses) through a maintained wallet library. Make the most common way of spending the single-key path and put fallbacks in script leaves. Back up the whole descriptor, not only the seed. Its signatures rest on elliptic curves, so keep the scheme easy to change and check current guidance before locking money away for years.",
+ "words": "bc1p schnorr tapscript bech32m key path script path mast privacy upgrade",
+ "image": "pictures/taproot.svg",
+ "url": "https://bitcoinops.org/en/topics/taproot/",
+ "links": [
+  "schnorr-signature",
+  "segwit",
+  "post-quantum"
+ ],
+ "seen": "Addresses that start with bc1p.",
+ "try": {
+  "off": "pictures/taproot-off.svg",
+  "on": "pictures/taproot-on.svg",
+  "see": "Both spend the same coin. Off shows every rule; on shows only what was used."
+ },
+ "pick": "Hidden spending rules, if your senders can pay bc1p.",
+ "next": [
+  {
+   "ask": "Add your own spending rules?",
+   "of": [
+    "miniscript",
+    "bitcoin-script"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

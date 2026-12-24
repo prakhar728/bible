@@ -1,0 +1,18 @@
+{
+ "id": "web-serial",
+ "topic": "web-platform",
+ "name": "Web Serial",
+ "when": "either",
+ "say": "Talk to my Arduino from a web page",
+ "what": "Lets a page read and write a serial port, the plain text line many boards and printers use over USB. Chrome, Edge and newer desktop Firefox have it; Safari does not.",
+ "tell": "Call navigator.serial.requestPort from a click, then port.open with the baud rate your device uses. Read through a stream in a loop, handle unplugging, and close the port cleanly. Show which browsers work before asking people to plug in.",
+ "words": "com baud 3d printer usb cable dev board maker electronics",
+ "image": "pictures/web-serial.svg",
+ "links": [
+  "web-usb",
+  "web-bluetooth"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Serial_API",
+ "pick": "Pick this if the board shows up as a serial port. Try it first.",
+ "colour": "#74a9f7"
+}

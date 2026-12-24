@@ -1,0 +1,28 @@
+{
+ "id": "file-system-access",
+ "topic": "web-platform",
+ "name": "File System Access",
+ "when": "later",
+ "say": "Save straight back into the same file",
+ "what": "Lets a web app open a file or folder the person picks and write changes back into it, like a desktop editor. Firefox and Safari lack the pickers, so keep an upload and download fallback.",
+ "tell": "Call showOpenFilePicker or showSaveFilePicker from a click, keep the returned handle and write to it on Save. Handle the person cancelling or refusing permission. Where the pickers are missing, fall back to <input type=\"file\"> and a download.",
+ "words": "open save local disk folder editor overwrite picker handle native files",
+ "image": "pictures/file-system-access.svg",
+ "links": [
+  "opfs",
+  "data-export"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/File_System_API",
+ "pick": "Pick this to edit files the person can see on their own computer.",
+ "ready": [
+  {
+   "name": "browser-fs-access",
+   "by": "Google Chrome Labs",
+   "url": "https://googlechromelabs.github.io/browser-fs-access/demo/",
+   "code": "https://github.com/GoogleChromeLabs/browser-fs-access",
+   "licence": "Apache-2.0",
+   "note": "Uses the pickers, falls back where missing."
+  }
+ ],
+ "colour": "#74a9f7"
+}

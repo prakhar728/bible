@@ -1,0 +1,23 @@
+{
+ "id": "block-stm",
+ "topic": "move-deep",
+ "name": "Block-STM",
+ "when": "later",
+ "say": "Run everything at once, redo only clashes",
+ "what": "Aptos: the engine that runs a block’s transactions side by side as a guess, then redoes any that touched the same data, so the result matches running them in order. You declare nothing. A shared hot spot still slows it.",
+ "tell": "Write ordinary Move, but avoid one value that every transaction writes, such as a global counter or one pool balance. Split state per user or use an aggregator, then load-test with realistic traffic.",
+ "words": "optimistic parallel speculative conflicts re-execute engine",
+ "image": "pictures/block-stm.svg",
+ "url": "https://aptos.dev/network/blockchain/execution",
+ "try": {
+  "off": "pictures/block-stm-off.svg",
+  "on": "pictures/block-stm-on.svg",
+  "see": "Two of them want the same thing. Off, all queue. On, only the second one is redone."
+ },
+ "links": [
+  "parallel-execution",
+  "aptos-aggregator",
+  "aptos"
+ ],
+ "colour": "#56c7c0"
+}

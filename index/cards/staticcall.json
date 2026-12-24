@@ -1,0 +1,23 @@
+{
+ "id": "staticcall",
+ "topic": "evm-deep",
+ "name": "Staticcall",
+ "when": "later",
+ "say": "Let them answer, but change nothing",
+ "what": "A call that is not allowed to change anything on chain: if the code called tries to write, the call fails. Solidity uses it when one contract calls another’s view function. The answer can still be a lie.",
+ "tell": "Read from other contracts through an interface function marked view, or use staticcall for low-level reads, and check success and the length of the returned data. Don’t trust the value just because the call could not write.",
+ "words": "read only call no state change view opcode eip-214 query",
+ "image": "pictures/staticcall.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-214",
+ "try": {
+  "off": "pictures/staticcall-off.svg",
+  "on": "pictures/staticcall-on.svg",
+  "see": "Without the rule the visitor can scribble on the number. With it, only look."
+ },
+ "links": [
+  "view-pure-functions",
+  "delegatecall",
+  "read-only-reentrancy"
+ ],
+ "colour": "#56c7c0"
+}

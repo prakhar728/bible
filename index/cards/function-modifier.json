@@ -1,0 +1,28 @@
+{
+ "id": "function-modifier",
+ "topic": "evm-deep",
+ "name": "Function modifier",
+ "when": "now",
+ "say": "Put the same check on many functions",
+ "what": "A named wrapper that runs a check before, or around, any function you tag with it, such as onlyOwner. It saves repeating yourself, but can hide what really happens, and a forgotten tag leaves a door open.",
+ "tell": "Use modifiers for short checks (who may call, is it paused) and keep state changes in ordinary functions. Mark where the body runs with _;. Test that each protected function refuses a stranger.",
+ "words": "onlyowner guard wrapper precondition reuse check underscore",
+ "image": "pictures/function-modifier.svg",
+ "url": "https://docs.soliditylang.org/en/latest/contracts.html#function-modifiers",
+ "links": [
+  "require-statement",
+  "function-visibility"
+ ],
+ "next": [
+  {
+   "ask": "What should it check?",
+   "of": [
+    "ownable",
+    "access-control-contract",
+    "pausable",
+    "reentrancy-guard"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,62 @@
+{
+ "id": "pipecat",
+ "topic": "voice-ai",
+ "name": "Pipecat",
+ "when": "either",
+ "say": "Snap speech services together in Python",
+ "what": "An open-source Python framework where audio flows through a chain of parts you choose: transport, speech-to-text, model, voice. Swapping a provider is a small change. You still have to host and watch it yourself.",
+ "tell": "Build the bot as a Pipecat pipeline: transport in, speech-to-text, context, language model, text-to-speech, transport out. Turn on metrics to see which stage is slow. It is moving fast, so pin the version and read the migration notes before upgrading.",
+ "words": "voice bot framework pipeline frames daily open source orchestration bot",
+ "image": "pictures/pipecat.svg",
+ "url": "https://docs.pipecat.ai/pipecat/get-started/introduction",
+ "links": [
+  "livekit",
+  "voice-pipeline",
+  "voice-agent"
+ ],
+ "pick": "Pick this to mix services in Python and pick your transport.",
+ "ready": [
+  {
+   "name": "Pipecat",
+   "by": "Daily",
+   "url": "https://docs.pipecat.ai",
+   "code": "https://github.com/pipecat-ai/pipecat",
+   "licence": "BSD-2-Clause",
+   "note": "Python. Use 1.19+. Many services to plug in."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How is the bot built?",
+   "of": [
+    "voice-pipeline",
+    "realtime-speech-model"
+   ]
+  },
+  {
+   "ask": "What must you settle first?",
+   "of": [
+    "ai-disclosure-call",
+    "call-recording-consent",
+    "robocall-consent"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do callers reach it?",
+   "of": [
+    "webrtc",
+    "twilio-voice",
+    "sip-trunk"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "voice-eval",
+    "regression-eval"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "semantic-release",
+ "topic": "ci-cd",
+ "name": "Automatic versioning",
+ "when": "later",
+ "say": "Pick the version number and publish for me",
+ "what": "semantic-release reads your commit messages, works out the next version number, writes release notes and publishes, with no one pressing anything. A wrongly worded commit gives a wrong version.",
+ "tell": "Run semantic-release in CI only after tests pass on the release branch. Agree a commit message format and check it, fetch the full git history and tags, and publish with trusted publishing or a narrowly scoped token. Do a dry run first.",
+ "words": "semantic-release semver bump version number auto publish from commits",
+ "image": "pictures/semantic-release.svg",
+ "url": "https://semantic-release.org/",
+ "links": [
+  "semantic-versioning",
+  "conventional-commits",
+  "release-tag"
+ ],
+ "pick": "Pick this if every merge should release with no human step.",
+ "ready": [
+  {
+   "name": "semantic-release",
+   "by": "semantic-release team",
+   "url": "https://semantic-release.org",
+   "code": "https://github.com/semantic-release/semantic-release",
+   "licence": "MIT",
+   "note": "Node tool; plugins for other targets."
+  }
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "How do you publish safely?",
+   "of": [
+    "trusted-publishing",
+    "ci-secret"
+   ]
+  }
+ ]
+}

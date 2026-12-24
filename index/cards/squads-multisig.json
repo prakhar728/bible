@@ -1,0 +1,30 @@
+{
+ "id": "squads-multisig",
+ "topic": "solana-deep",
+ "name": "Squads",
+ "when": "later",
+ "say": "A shared team wallet on Solana",
+ "what": "A multisig on Solana: several members, a threshold, and optional time locks and spending limits. It can hold funds and control program upgrades and token authorities. Signers must still check what they approve.",
+ "tell": "Put treasury, upgrade and mint powers in a Squad with a threshold that survives one lost key, such as 2 of 3, on separate devices, and add a time lock. Send funds to the vault address, not the multisig account. The program is AGPL.",
+ "words": "squads protocol treasury team wallet vault approve threshold",
+ "image": "pictures/squads-multisig.svg",
+ "url": "https://docs.squads.xyz/introduction",
+ "links": [
+  "multisig",
+  "program-upgrade-authority",
+  "timelock"
+ ],
+ "pick": "For team control of funds or upgrades on Solana.",
+ "next": [
+  {
+   "ask": "What will it control?",
+   "of": [
+    "program-upgrade-authority",
+    "mint-authority",
+    "freeze-authority"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

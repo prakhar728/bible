@@ -1,0 +1,38 @@
+{
+ "id": "ducklake",
+ "topic": "data-warehouse",
+ "name": "DuckLake",
+ "when": "later",
+ "say": "Keep the file list in a normal database",
+ "what": "An open lakehouse format that keeps the data in Parquet files but the bookkeeping in an ordinary SQL database, such as PostgreSQL or SQLite. It's simple to set up. It is newer than Iceberg and Delta, and fewer tools can read it.",
+ "tell": "DuckLake: choose the catalog database first. A DuckDB file suits one client; use PostgreSQL when several machines write. Back up the catalog database together with the files, since one is useless without the other. Before choosing it, check that every tool you need can read it.",
+ "words": "open table format catalog database small duck files",
+ "image": "pictures/ducklake.svg",
+ "url": "https://ducklake.select/",
+ "pick": "Pick this for a small lakehouse run mostly with DuckDB.",
+ "ready": [
+  {
+   "name": "DuckLake",
+   "by": "DuckDB team",
+   "url": "https://ducklake.select/",
+   "code": "https://github.com/duckdb/ducklake",
+   "licence": "MIT",
+   "note": "DuckDB extension, SQL-based catalog."
+  }
+ ],
+ "links": [
+  "lakehouse",
+  "duckdb",
+  "table-catalog"
+ ],
+ "next": [
+  {
+   "ask": "Which engine reads it?",
+   "of": [
+    "duckdb",
+    "motherduck"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

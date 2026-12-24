@@ -1,0 +1,35 @@
+{
+ "id": "freeze-authority",
+ "topic": "solana-deep",
+ "name": "Freeze authority",
+ "when": "now",
+ "say": "Can someone lock my tokens so I can't move?",
+ "what": "An address that can freeze any holder's token account for that token, so it can't send until unfrozen. Some regulated coins need it. Others should remove it, which can't be undone.",
+ "tell": "Keep it only if you have a stated reason, hold it in a multisig and publish the rules for freezing. Otherwise set it to none when creating the mint. Programs that accept outside tokens should check for it.",
+ "words": "freeze account blacklist lock holder token authority unfreeze",
+ "image": "pictures/freeze-authority.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/tokens/basics/freeze-account.mdx",
+ "links": [
+  "mint-authority",
+  "permanent-delegate",
+  "honeypot-contract"
+ ],
+ "next": [
+  {
+   "ask": "Who should hold it?",
+   "of": [
+    "squads-multisig",
+    "pda-signer"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "key-compromise",
+    "honeypot-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

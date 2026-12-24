@@ -1,0 +1,44 @@
+{
+ "id": "electrum-server",
+ "topic": "bitcoin-build",
+ "name": "Electrum server",
+ "when": "later",
+ "say": "Let my wallet ask my own server",
+ "what": "An index beside a full node that quickly answers a wallet's question: what has happened at these addresses? A public one learns which addresses are yours, so running your own protects privacy.",
+ "tell": "Run it next to your own Bitcoin Core node and point the wallet at it over TLS or Tor. Expect a long first index and more disk. electrs and Fulcrum both need a node that is not pruned, and Fulcrum also needs txindex=1.",
+ "words": "electrs fulcrum electrumx address spv wallet backend self hosted privacy",
+ "image": "pictures/electrum-server.svg",
+ "url": "https://electrumx.readthedocs.io/en/latest/protocol-basics.html",
+ "links": [
+  "bitcoin-core",
+  "light-client",
+  "block-explorer"
+ ],
+ "ready": [
+  {
+   "name": "electrs",
+   "by": "Roman Zeyde",
+   "url": "https://github.com/romanz/electrs",
+   "code": "https://github.com/romanz/electrs",
+   "licence": "MIT",
+   "note": "Rust. Light enough for a home node."
+  },
+  {
+   "name": "Fulcrum",
+   "by": "Calin Culianu",
+   "url": "https://github.com/cculianu/Fulcrum",
+   "code": "https://github.com/cculianu/Fulcrum",
+   "licence": "GPL-3.0",
+   "note": "C++, fast. GPL."
+  },
+  {
+   "name": "ElectrumX",
+   "by": "spesmilo",
+   "url": "https://electrumx.readthedocs.io",
+   "code": "https://github.com/spesmilo/electrumx",
+   "licence": "MIT",
+   "note": "Python server."
+  }
+ ],
+ "colour": "#f5a25d"
+}

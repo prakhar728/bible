@@ -1,0 +1,47 @@
+{
+ "id": "pda-signer",
+ "topic": "solana-deep",
+ "name": "PDA signer",
+ "when": "now",
+ "say": "Let my program sign without any key",
+ "what": "A program can sign for an address derived from its own ID when it calls another program, for example to pay out of a vault. No private key exists, so your program's checks are the only guard.",
+ "tell": "Sign with invoke_signed (Anchor: CpiContext with_signer), using the exact seeds and the stored bump. Build the seeds from accounts you have already checked, never straight from input, and put the user or mint in the seeds of any address that holds funds.",
+ "words": "invoke_signed vault authority program signs seeds keyless signature",
+ "image": "pictures/pda-signer.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/core/cpi/cpi-with-pda.mdx",
+ "links": [
+  "solana-pda",
+  "cross-program-invocation",
+  "pda-bump"
+ ],
+ "ready": [
+  {
+   "name": "Program examples",
+   "by": "Solana Foundation",
+   "url": "https://github.com/solana-foundation/program-examples/tree/main/basics/pda-rent-payer",
+   "code": "https://github.com/solana-foundation/program-examples",
+   "licence": "MIT",
+   "note": "Anchor, native and Pinocchio versions."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "anchor",
+    "pinocchio",
+    "solana-native-rust"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "missing-signer-check",
+    "account-substitution",
+    "arbitrary-external-call"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

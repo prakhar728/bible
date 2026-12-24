@@ -1,0 +1,23 @@
+{
+ "id": "intersection-observer",
+ "topic": "web-platform",
+ "name": "Intersection Observer",
+ "when": "later",
+ "say": "Load things only when they scroll into view",
+ "what": "The browser tells your code when an element enters or leaves the screen, without you measuring on every scroll. Good for loading more, lazy work and counting views. All major browsers have it.",
+ "tell": "Create one IntersectionObserver and observe the elements. Use rootMargin to start a little early (start with about 200px) and unobserve after one-off work. For plain images and iframes, loading=\"lazy\" needs no script.",
+ "words": "visible viewport on screen scroll detect load more appear sentinel",
+ "image": "pictures/intersection-observer.svg",
+ "try": {
+  "off": "pictures/intersection-observer-off.svg",
+  "on": "pictures/intersection-observer-on.svg",
+  "see": "Scroll along. Off, every picture loads at once. On, each loads as it arrives."
+ },
+ "links": [
+  "lazy-loading",
+  "infinite-scroll",
+  "scroll-triggered-animation"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API",
+ "colour": "#74a9f7"
+}

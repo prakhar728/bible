@@ -1,0 +1,18 @@
+{
+ "id": "deploy-freeze",
+ "topic": "ci-cd",
+ "name": "Deploy freeze",
+ "when": "later",
+ "say": "No releases over the holidays",
+ "what": "A set period when releases to live are blocked, such as holidays or a big sale, when few people can fix things. Changes pile up, so the first release afterwards is bigger and riskier.",
+ "tell": "Announce the dates early, block the deploy job automatically rather than relying on memory, and write down who may approve an urgent fix. GitLab freeze periods only set CI_DEPLOY_FREEZE: your deploy job must check it. Keep it short and keep testing.",
+ "words": "code freeze change holiday stop releases black friday no friday deploys",
+ "image": "pictures/deploy-freeze.svg",
+ "url": "https://docs.gitlab.com/user/project/releases/#prevent-unintentional-releases-by-setting-a-deploy-freeze",
+ "links": [
+  "manual-approval",
+  "continuous-deployment",
+  "rollback"
+ ],
+ "colour": "#78cc8f"
+}

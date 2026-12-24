@@ -1,0 +1,32 @@
+{
+ "id": "rounding-direction",
+ "topic": "evm-deep",
+ "name": "Rounding direction",
+ "when": "now",
+ "say": "Who gets the leftover crumb?",
+ "what": "Whole-number division drops the remainder, so every formula favours someone. The usual rule: round against the person asking, so the contract never pays out a crumb more than it holds.",
+ "tell": "For each division decide who gains. Round down what you give out and up what you take in (ERC-4626 asks vaults to favour the vault). Use mulDiv with an explicit rounding choice, and test with many tiny amounts.",
+ "words": "round up round down truncate remainder favour the protocol division",
+ "image": "pictures/rounding-direction.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-4626",
+ "try": {
+  "off": "pictures/rounding-direction-off.svg",
+  "on": "pictures/rounding-direction-on.svg",
+  "see": "Ten coins shared three ways: who walks off with the spare one?"
+ },
+ "links": [
+  "fixed-point-math",
+  "erc-4626"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "rounding-error-contract",
+    "first-depositor-attack"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

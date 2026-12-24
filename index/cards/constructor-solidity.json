@@ -1,0 +1,18 @@
+{
+ "id": "constructor-solidity",
+ "topic": "evm-deep",
+ "name": "Constructor",
+ "when": "now",
+ "say": "Set things up once, at the very start",
+ "what": "Code that runs exactly once, while the contract is being deployed, to set things such as the owner. It does not run again, and behind a proxy it does not set up the proxy’s data.",
+ "tell": "Set owners, addresses and limits in the constructor and reject obviously wrong values such as the zero address. For proxy-based upgrades use an initializer that can run only once, and disable it on the implementation contract.",
+ "words": "init setup deploy time arguments initialiser run once owner",
+ "image": "pictures/constructor-solidity.svg",
+ "url": "https://docs.soliditylang.org/en/latest/contracts.html#constructors",
+ "links": [
+  "immutable-constant",
+  "uninitialised-proxy",
+  "deploy-script"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "lnurl",
+ "topic": "bitcoin-build",
+ "name": "LNURL",
+ "when": "either",
+ "say": "Pay someone at name@site like email",
+ "what": "A set of small web rules for Lightning: a link or name@domain that a wallet calls to fetch a fresh invoice, log in or withdraw. It needs a web server that stays up, and that server sees who asks.",
+ "tell": "For a payment name, serve the Lightning Address endpoint over HTTPS on your domain and return a new invoice for each request. Set minimum and maximum amounts, rate limit it, and check which LNURL parts target wallets support.",
+ "words": "lightning address lnurl-pay withdraw auth tips qr link name@domain",
+ "image": "pictures/lnurl.svg",
+ "url": "https://github.com/lnurl/luds",
+ "aka": [
+  "Lightning Address"
+ ],
+ "pick": "You have a domain and want wide wallet support today.",
+ "links": [
+  "lightning-invoice",
+  "bolt12",
+  "nostr-wallet-connect"
+ ],
+ "ready": [
+  {
+   "name": "LNbits",
+   "by": "LNbits team",
+   "url": "https://lnbits.com",
+   "code": "https://github.com/lnbits/lnbits",
+   "licence": "MIT",
+   "note": "Web app with LNURL add-ons."
+  }
+ ],
+ "colour": "#f5a25d"
+}

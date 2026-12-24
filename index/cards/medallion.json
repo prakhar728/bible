@@ -1,0 +1,30 @@
+{
+ "id": "medallion",
+ "topic": "data-warehouse",
+ "name": "Bronze, silver, gold",
+ "aka": [
+  "Medallion architecture"
+ ],
+ "when": "later",
+ "say": "Raw first, then cleaned, then ready to use",
+ "what": "A way to lay out data in three layers: bronze keeps it as it arrived, silver is checked and de-duplicated, gold is shaped for reports. You can rebuild from bronze, but you store the same data more than once.",
+ "tell": "Keep bronze append-only with source and load time, build silver from bronze with types, checks and de-duplication, and build gold from silver for named uses. Don't add layers nobody needs, and apply access limits and deletion rules to every copy, bronze included.",
+ "words": "architecture layers raw clean curated staging multi hop",
+ "image": "pictures/medallion.svg",
+ "url": "https://docs.databricks.com/aws/en/lakehouse/medallion",
+ "links": [
+  "elt",
+  "lakehouse",
+  "data-quality-test"
+ ],
+ "next": [
+  {
+   "ask": "What builds the layers?",
+   "of": [
+    "dbt",
+    "sqlmesh"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

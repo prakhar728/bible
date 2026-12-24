@@ -1,0 +1,36 @@
+{
+ "id": "move-language",
+ "topic": "move-deep",
+ "name": "Move",
+ "when": "either",
+ "say": "Code where money can’t be copied by mistake",
+ "what": "Sui and Aptos: a contract language where a coin or item is a value the compiler won’t let you copy or lose by accident. The two chains use different flavours, so code doesn’t simply move across. It can still have logic bugs.",
+ "tell": "Choose the chain first, then write for its flavour of Move: Sui stores each thing as an object, Aptos keeps resources at addresses. Don’t copy code between them unchanged. Test every refusal path and review who may call each public function.",
+ "words": "contract language diem libra assets linear types coins tokens",
+ "image": "pictures/move-language.svg",
+ "url": "https://move-book.com/object/digital-assets",
+ "links": [
+  "sui-move",
+  "aptos-move",
+  "object-model"
+ ],
+ "next": [
+  {
+   "ask": "Which chain’s Move?",
+   "of": [
+    "sui-move",
+    "aptos-move"
+   ]
+  },
+  {
+   "ask": "What keeps assets safe?",
+   "of": [
+    "move-ability",
+    "move-resource",
+    "move-object"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

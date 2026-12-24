@@ -1,0 +1,33 @@
+{
+ "id": "affected-only",
+ "topic": "ci-cd",
+ "name": "Test only what changed",
+ "when": "later",
+ "say": "Don't re-test the parts I didn't touch",
+ "what": "The pipeline works out which parts a change can reach and runs only their tests and builds. Much faster. If a dependency isn't declared, it skips something that should have run.",
+ "tell": "Compare against the main branch (on main itself, the last passing run), run the changed projects plus all that depend on them, and fetch enough git history. Bazel does this through its cache, so share a remote one. Run the full set before releases.",
+ "words": "affected selective tests skip unchanged incremental ci faster impacted",
+ "image": "pictures/affected-only.svg",
+ "try": {
+  "off": "pictures/affected-only-off.svg",
+  "on": "pictures/affected-only-on.svg",
+  "see": "One file changed. On, only the tests it can reach run."
+ },
+ "url": "https://nx.dev/docs/features/ci-features/affected",
+ "links": [
+  "monorepo",
+  "build-cache",
+  "merge-queue"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Which tool works it out?",
+   "of": [
+    "turborepo",
+    "nx",
+    "bazel"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "sip-trunk",
+ "topic": "voice-ai",
+ "name": "SIP trunk",
+ "when": "either",
+ "say": "Plug my phone number into my own software",
+ "what": "A phone line that runs over the internet, using a standard called SIP, to join your software to the ordinary phone network. One trunk carries many calls. Setup is fiddly: logins, allowed addresses and audio formats must match.",
+ "tell": "Take a SIP trunk from a carrier and connect it to your voice server, with separate settings for incoming and outgoing calls. Limit which addresses may connect, use strong credentials, allow only the countries you need to call and set spending alerts or limits, or strangers may run up calls you pay for (toll fraud). Use TLS and SRTP where offered.",
+ "words": "voip trunking pbx carrier connect existing number internet telephone line byoc",
+ "image": "pictures/sip-trunk.svg",
+ "url": "https://en.wikipedia.org/wiki/SIP_trunking",
+ "links": [
+  "twilio-voice",
+  "virtual-phone-number",
+  "livekit"
+ ],
+ "pick": "Pick this to keep your carrier or number and plug it in.",
+ "ready": [
+  {
+   "name": "LiveKit SIP",
+   "by": "LiveKit",
+   "url": "https://docs.livekit.io/telephony/",
+   "code": "https://github.com/livekit/sip",
+   "licence": "Apache-2.0",
+   "note": "Bridges SIP calls into LiveKit rooms."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What answers the calls?",
+   "of": [
+    "livekit",
+    "vapi",
+    "pipecat"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

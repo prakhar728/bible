@@ -1,0 +1,40 @@
+{
+ "id": "lightdash",
+ "topic": "data-warehouse",
+ "name": "Lightdash",
+ "when": "either",
+ "say": "Charts that use my dbt definitions",
+ "what": "A dashboard tool where measures such as revenue are defined once in code, often in a dbt project, and every chart reuses them. It needs a supported warehouse and someone who maintains those definitions. Some features are paid.",
+ "tell": "Define metrics and joins next to your dbt models or in Lightdash YAML, review changes in pull requests and preview before deploying. Give it read-only warehouse access. Self-hosted: the core is MIT, enterprise folders are not, and keep it updated for security fixes.",
+ "words": "bi tool measures as code dashboards open source looker alternative",
+ "image": "pictures/lightdash.svg",
+ "url": "https://docs.lightdash.com/introduction",
+ "pick": "Pick this if your tables are already modelled with dbt.",
+ "ready": [
+  {
+   "name": "Lightdash",
+   "by": "Lightdash",
+   "url": "https://docs.lightdash.com/introduction",
+   "code": "https://github.com/lightdash/lightdash",
+   "licence": "MIT",
+   "note": "MIT core; enterprise folders are separate."
+  }
+ ],
+ "links": [
+  "dbt",
+  "semantic-layer",
+  "business-intelligence"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "data-freshness",
+    "schema-drift",
+    "query-cost"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

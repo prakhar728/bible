@@ -1,0 +1,19 @@
+{
+ "id": "web-bluetooth",
+ "topic": "web-platform",
+ "name": "Web Bluetooth",
+ "when": "either",
+ "say": "Pair my web page with a heart-rate strap",
+ "what": "Lets a page talk to nearby Bluetooth Low Energy gadgets after the person picks one. Mainly Chrome and Edge: Firefox and Safari, including every iPhone browser, lack it.",
+ "tell": "Call navigator.bluetooth.requestDevice from a click, filtering by the service you need. Connect to GATT, subscribe to notifications and reconnect on gattserverdisconnected. Say up front which browsers work, or build a native app for iPhone.",
+ "words": "pair device gatt sensor wearable fitness gadget wireless",
+ "image": "pictures/web-bluetooth.svg",
+ "links": [
+  "bluetooth-low-energy",
+  "web-serial",
+  "web-usb"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API",
+ "pick": "Pick this if the gadget talks Bluetooth Low Energy.",
+ "colour": "#74a9f7"
+}

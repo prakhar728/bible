@@ -1,0 +1,41 @@
+{
+ "id": "account-discriminator",
+ "topic": "solana-deep",
+ "name": "Account discriminator",
+ "when": "now",
+ "say": "How does it know what kind of record it is?",
+ "what": "A few bytes at the start of an account's data that say which type it is. Without them, a program can read one kind of record as another, such as a user as an admin.",
+ "tell": "Put a unique type tag at the start of every account your program owns and check it, with the owner, before reading. Anchor: #[account] does this with 8 bytes; give generic structs distinct tags. Native or Pinocchio: write and check your own.",
+ "words": "type tag first eight bytes type cosplay confusion header marker",
+ "image": "pictures/account-discriminator.svg",
+ "url": "https://www.anchor-lang.com/docs/basics/program-structure",
+ "links": [
+  "account-substitution",
+  "solana-account",
+  "zero-copy-account"
+ ],
+ "try": {
+  "off": "pictures/account-discriminator-off.svg",
+  "on": "pictures/account-discriminator-on.svg",
+  "see": "Off, two records look alike and the wrong one gets in. On, its tag turns it away."
+ },
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "anchor",
+    "pinocchio",
+    "solana-native-rust"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "account-substitution",
+    "reinitialisation-attack"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

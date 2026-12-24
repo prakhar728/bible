@@ -1,0 +1,38 @@
+{
+ "id": "eclair",
+ "topic": "bitcoin-build",
+ "name": "Eclair",
+ "when": "either",
+ "say": "A Lightning node for the Java world",
+ "what": "A Lightning node in Scala from ACINQ, controlled over a JSON API. It runs on the JVM and needs your own Bitcoin Core node, configured the way its docs say.",
+ "tell": "Follow the official docs, not old tutorials. Run Bitcoin Core on the same machine or behind an encrypted, authenticated tunnel, back up both its wallet and Eclair, and keep both updated.",
+ "words": "acinq jvm lightning server daemon implementation",
+ "image": "pictures/eclair.svg",
+ "url": "https://github.com/ACINQ/eclair",
+ "pick": "Your team runs JVM services.",
+ "links": [
+  "lightning-node",
+  "bitcoin-core",
+  "splicing"
+ ],
+ "ready": [
+  {
+   "name": "eclair",
+   "by": "ACINQ",
+   "url": "https://github.com/ACINQ/eclair",
+   "code": "https://github.com/ACINQ/eclair",
+   "licence": "Apache-2.0",
+   "note": "Scala. Needs Bitcoin Core."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "bitcoin-regtest",
+    "signet"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

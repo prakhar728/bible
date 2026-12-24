@@ -1,0 +1,30 @@
+{
+ "id": "associated-token-account",
+ "topic": "solana-deep",
+ "name": "Associated token account",
+ "when": "now",
+ "say": "Where do I send someone's tokens?",
+ "what": "On Solana a wallet doesn't hold tokens itself: each token type sits in its own token account. The associated one is the standard address worked out from the wallet and the token. It may not exist yet.",
+ "tell": "Derive the address from the wallet, the mint and the right token program. Create it if missing with the idempotent create instruction, and decide who pays its deposit. Don't assume it is the wallet's only account for that token.",
+ "words": "ata token account receive spl holding account where to send",
+ "image": "pictures/associated-token-account.svg",
+ "url": "https://www.solana-program.com/docs/associated-token-account",
+ "links": [
+  "spl-token",
+  "token-2022",
+  "rent-exemption"
+ ],
+ "aka": [
+  "ATA"
+ ],
+ "next": [
+  {
+   "ask": "Which token program?",
+   "of": [
+    "spl-token",
+    "token-2022"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

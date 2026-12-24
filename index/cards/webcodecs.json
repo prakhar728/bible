@@ -1,0 +1,28 @@
+{
+ "id": "webcodecs",
+ "topic": "web-platform",
+ "name": "WebCodecs",
+ "when": "later",
+ "say": "Cut and export video inside the browser",
+ "what": "Low-level access to the browser's video and audio encoders and decoders, frame by frame. It doesn't read or write MP4 files by itself: a library does that. Firefox on Android lacks it.",
+ "tell": "Check isConfigSupported before using a codec. Demux and mux with a library, run the work in a Web Worker, call close() on every VideoFrame when done, and pause feeding when the encode or decode queue grows long.",
+ "words": "video editor encode decode frames mp4 transcode h264 av1 hardware acceleration",
+ "image": "pictures/webcodecs.svg",
+ "links": [
+  "web-worker",
+  "webassembly",
+  "recorder"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebCodecs_API",
+ "ready": [
+  {
+   "name": "Mediabunny",
+   "by": "Vanilagy",
+   "url": "https://mediabunny.dev",
+   "code": "https://github.com/Vanilagy/mediabunny",
+   "licence": "MPL-2.0",
+   "note": "TypeScript. Reads and writes MP4, WebM."
+  }
+ ],
+ "colour": "#74a9f7"
+}

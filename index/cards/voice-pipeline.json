@@ -1,0 +1,59 @@
+{
+ "id": "voice-pipeline",
+ "topic": "voice-ai",
+ "name": "Voice pipeline",
+ "when": "now",
+ "say": "Make my app listen, think and talk back",
+ "what": "Three parts in a row: one turns speech into text, a language model writes the reply, another reads it aloud. You can see and swap each step. Each step adds delay, and tone of voice is lost in the text.",
+ "tell": "Chain speech-to-text, a language model and text-to-speech, and stream each stage into the next instead of waiting for it to finish. Add voice activity detection, turn detection and interruption handling. Keep the text of both sides so mistakes can be traced.",
+ "words": "cascaded pipeline chained stt llm tts talking bot voice chat architecture sandwich",
+ "image": "pictures/voice-pipeline.svg",
+ "url": "https://docs.livekit.io/agents/models/pipelines/",
+ "aka": [
+  "Cascaded pipeline",
+  "Chained voice pipeline",
+  "STT-LLM-TTS"
+ ],
+ "links": [
+  "realtime-speech-model",
+  "turn-detection",
+  "barge-in"
+ ],
+ "pick": "Pick this first: you can read and change the text in the middle.",
+ "next": [
+  {
+   "ask": "What turns speech into text?",
+   "of": [
+    "deepgram",
+    "whisper",
+    "parakeet"
+   ]
+  },
+  {
+   "ask": "Which voice speaks?",
+   "of": [
+    "elevenlabs",
+    "kokoro",
+    "piper"
+   ]
+  },
+  {
+   "ask": "What runs the conversation?",
+   "of": [
+    "livekit",
+    "pipecat"
+   ]
+  },
+  {
+   "ask": "How do you make it feel natural?",
+   "of": [
+    "turn-detection",
+    "barge-in",
+    "voice-prompting",
+    "filler-response"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

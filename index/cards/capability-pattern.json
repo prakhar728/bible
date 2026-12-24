@@ -1,0 +1,34 @@
+{
+ "id": "capability-pattern",
+ "topic": "move-deep",
+ "name": "Capability pattern",
+ "when": "later",
+ "say": "Only whoever holds the key can do this",
+ "what": "Sui: the right to do something is an object, such as AdminCap. A function asks for it as an argument, so only its holder can call it. Whoever gets that object gets the power, so losing or leaking it is serious.",
+ "tell": "Sui: define AdminCap has key, create it once in init, and take &AdminCap as a parameter on every admin function. Use separate caps for separate powers. Add store only if it must move freely, and keep high-value caps in a multisig.",
+ "words": "admincap admin rights permission owner only treasurycap",
+ "image": "pictures/capability-pattern.svg",
+ "url": "https://move-book.com/programmability/capability",
+ "try": {
+  "off": "pictures/capability-pattern-off.svg",
+  "on": "pictures/capability-pattern-on.svg",
+  "see": "A stranger tries the admin door. Off, it opens. On, it opens only for the key holder."
+ },
+ "links": [
+  "access-control-contract",
+  "multisig",
+  "move-ability"
+ ],
+ "pick": "Pick this to guard admin actions.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "key-compromise",
+    "access-control-bug"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "incremental-load",
+ "topic": "data-warehouse",
+ "name": "Incremental loading",
+ "when": "now",
+ "say": "Only copy what’s new since last time",
+ "what": "Each run picks up only rows added or changed since the last one, not the whole table, so it is faster and cheaper. The catch: rows edited without a new timestamp, or deleted, are easy to miss.",
+ "tell": "Pick a column that always moves forward, such as an updated-at time, save the highest value seen and merge on a primary key so reruns don't duplicate. Re-read a short overlap for late rows, handle deletes separately, and keep a way to reload everything from scratch.",
+ "words": "delta load only new rows high cursor append full refresh since last run",
+ "image": "pictures/incremental-load.svg",
+ "try": {
+  "off": "pictures/incremental-load-off.svg",
+  "on": "pictures/incremental-load-on.svg",
+  "see": "Off, every day’s block is carried again. On, only the new one moves."
+ },
+ "url": "https://dlthub.com/docs/general-usage/incremental-loading",
+ "links": [
+  "idem",
+  "backfill",
+  "change-feed-warehouse"
+ ],
+ "colour": "#74a9f7"
+}

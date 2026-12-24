@@ -1,0 +1,18 @@
+{
+ "id": "function-selector",
+ "topic": "evm-deep",
+ "name": "Function selector",
+ "when": "later",
+ "say": "How does it know which function I meant?",
+ "what": "The first four bytes of a call, taken from a hash of the function’s name and input types. The contract jumps to the match. Return types don’t count, and two different names can, rarely, share a selector.",
+ "tell": "Don’t type selectors by hand: use this.fn.selector, an interface, or abi.encodeCall. In a proxy, check that admin and logic functions never share a selector. Foundry: cast sig and cast 4byte look them up.",
+ "words": "4 bytes method id signature hash msg.sig keccak clash lookup",
+ "image": "pictures/function-selector.svg",
+ "url": "https://docs.soliditylang.org/en/latest/abi-spec.html#function-selector",
+ "links": [
+  "abi",
+  "calldata",
+  "fallback-function"
+ ],
+ "colour": "#56c7c0"
+}

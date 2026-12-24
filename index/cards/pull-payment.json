@@ -1,0 +1,33 @@
+{
+ "id": "pull-payment",
+ "topic": "evm-deep",
+ "name": "Pull payment",
+ "when": "now",
+ "say": "Let them collect it themselves",
+ "what": "Instead of sending money out to people, note what each is owed and let them withdraw it. One person who cannot receive no longer blocks everyone else. They pay the gas to collect.",
+ "tell": "Record amounts owed in a mapping and give a withdraw() that sets the caller’s balance to zero before sending, with a reentrancy guard. OpenZeppelin removed its PullPayment helper in version 5, so write this small function and test it.",
+ "words": "withdrawal pattern claim withdraw push vs pull refunds",
+ "image": "pictures/pull-payment.svg",
+ "url": "https://docs.soliditylang.org/en/latest/common-patterns.html#withdrawal-from-contracts",
+ "try": {
+  "off": "pictures/pull-payment-off.svg",
+  "on": "pictures/pull-payment-on.svg",
+  "see": "One locked mailbox: the whole delivery stops, or the others still collect."
+ },
+ "links": [
+  "send-ether",
+  "payment-splitter",
+  "merkle-airdrop"
+ ],
+ "pick": "Pick this when paying many people, or addresses you don’t control.",
+ "next": [
+  {
+   "ask": "How do you stop re-entry?",
+   "of": [
+    "checks-effects-interactions",
+    "reentrancy-guard"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

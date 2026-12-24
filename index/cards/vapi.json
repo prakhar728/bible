@@ -1,0 +1,54 @@
+{
+ "id": "vapi",
+ "topic": "voice-ai",
+ "name": "Vapi",
+ "when": "either",
+ "say": "A phone bot without running servers",
+ "what": "A paid, hosted platform for voice agents that make and take calls. You set the prompt, voice and tools; it runs the speech, model and phone plumbing. Call audio goes through its service, and you depend on its prices and uptime.",
+ "tell": "Create a Vapi assistant with a short spoken-style prompt, give it a phone number, and connect your own actions as tools. Keep your prompt and business logic in your own repository so you can move later. Check where audio and transcripts are stored and for how long.",
+ "words": "hosted voice ai platform phone agent builder managed no servers calls service",
+ "image": "pictures/vapi.svg",
+ "url": "https://docs.vapi.ai/quickstart/introduction",
+ "links": [
+  "retell-ai",
+  "voice-agent",
+  "twilio-voice"
+ ],
+ "pick": "Hosted: pick it to choose each speech and model provider.",
+ "next": [
+  {
+   "ask": "How do calls reach it?",
+   "of": [
+    "virtual-phone-number",
+    "sip-trunk",
+    "webrtc"
+   ]
+  },
+  {
+   "ask": "What must you settle first?",
+   "of": [
+    "ai-disclosure-call",
+    "call-recording-consent",
+    "robocall-consent"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What must it handle on a call?",
+   "of": [
+    "call-transfer",
+    "voicemail-detection",
+    "dtmf"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "voice-eval",
+    "regression-eval"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

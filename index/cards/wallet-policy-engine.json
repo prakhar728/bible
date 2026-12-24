@@ -1,0 +1,24 @@
+{
+ "id": "wallet-policy-engine",
+ "topic": "crypto-ai",
+ "name": "Wallet policy",
+ "when": "now",
+ "say": "Check every payment against my rules",
+ "what": "Rules the key service checks before it signs, such as maximum amount, allowed addresses, contracts and networks. It protects only what goes through that service, so whoever can edit the rules can lift them.",
+ "tell": "Deny by default, then allow exact recipients, contracts, functions and amounts. Keep rule changes behind a different person or key from the one the bot uses, and test that forbidden requests are refused. Turnkey and Privy both offer this.",
+ "words": "policy engine signing rules transfer limit turnkey privy key rules",
+ "image": "pictures/wallet-policy-engine.svg",
+ "try": {
+  "off": "pictures/wallet-policy-engine-off.svg",
+  "on": "pictures/wallet-policy-engine-on.svg",
+  "see": "A payment over the limit. On, the rules stop it before the key."
+ },
+ "url": "https://docs.privy.io/controls/policies/overview",
+ "links": [
+  "agent-spending-policy",
+  "server-wallet",
+  "agent-guardrail-onchain"
+ ],
+ "pick": "Quick to set up; the wallet provider enforces it off the chain.",
+ "colour": "#ee8db6"
+}

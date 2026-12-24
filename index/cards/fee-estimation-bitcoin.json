@@ -1,0 +1,31 @@
+{
+ "id": "fee-estimation-bitcoin",
+ "topic": "bitcoin-build",
+ "name": "Bitcoin fee estimate",
+ "when": "now",
+ "say": "How much fee should I pay today?",
+ "what": "A guess at the fee rate that will get a payment into a block soon, based on recent blocks and what is waiting now. It is a guess: a sudden rush can leave it too low.",
+ "tell": "Ask your node or a fee service for a rate per virtual byte at a few targets (soon, today, whenever) and let the user choose. Never hard-code a number. Cap the maximum, and keep a speed-up path for when the guess is wrong.",
+ "words": "sat per vbyte estimatesmartfee how long confirm cheap fast priority rate",
+ "image": "pictures/fee-estimation-bitcoin.svg",
+ "url": "https://bitcoinops.org/en/topics/fee-estimation/",
+ "aka": [
+  "Fee estimation"
+ ],
+ "links": [
+  "mempool",
+  "segwit",
+  "replace-by-fee"
+ ],
+ "next": [
+  {
+   "ask": "Still stuck anyway?",
+   "of": [
+    "replace-by-fee",
+    "child-pays-for-parent"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

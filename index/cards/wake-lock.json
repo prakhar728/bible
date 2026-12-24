@@ -1,0 +1,23 @@
+{
+ "id": "wake-lock",
+ "topic": "web-platform",
+ "name": "Screen wake lock",
+ "when": "either",
+ "say": "Don't let the screen switch off",
+ "what": "Asks the device to keep the screen lit while your page is in view, for recipes, tickets or maps. It drops when the page is hidden, and the system can refuse. All major browsers have it.",
+ "tell": "Call navigator.wakeLock.request(\"screen\") when the person starts the task, inside try/catch. Request it again on visibilitychange when the page is visible, release it when the task ends, and don't hold it all the time.",
+ "words": "keep awake no sleep dim lock display recipe presentation kiosk",
+ "image": "pictures/wake-lock.svg",
+ "try": {
+  "off": "pictures/wake-lock-off.svg",
+  "on": "pictures/wake-lock-on.svg",
+  "see": "Hands are busy while time passes. Off, the screen goes dark. On, it stays lit."
+ },
+ "links": [
+  "cook-mode",
+  "page-visibility"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Screen_Wake_Lock_API",
+ "pick": "Pick this for a web page. Native apps have their own switch.",
+ "colour": "#74a9f7"
+}

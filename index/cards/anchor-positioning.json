@@ -1,0 +1,33 @@
+{
+ "id": "anchor-positioning",
+ "topic": "web-platform",
+ "name": "Anchor positioning",
+ "when": "later",
+ "say": "Keep a tooltip stuck to its button",
+ "what": "CSS that pins one floating box to another element and can flip it when there is no room. It used to need a script. Only recent browser versions have it, so older ones need a fallback.",
+ "tell": "Give the button anchor-name: --x; on the floating box set position: absolute, position-anchor: --x, position-area and position-try-fallbacks: flip-block. For older browsers use a library such as Floating UI.",
+ "words": "tether position-area placement flip floating css anchor-name stick",
+ "image": "pictures/anchor-positioning.svg",
+ "try": {
+  "off": "pictures/anchor-positioning-off.svg",
+  "on": "pictures/anchor-positioning-on.svg",
+  "see": "The button sits near the edge. Off, the tip is cut off. On, it flips above."
+ },
+ "links": [
+  "tooltip",
+  "popover-api"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Anchor_positioning",
+ "ready": [
+  {
+   "name": "Floating UI",
+   "by": "Floating UI team",
+   "url": "https://floating-ui.com",
+   "code": "https://github.com/floating-ui/floating-ui",
+   "licence": "MIT",
+   "note": "Script fallback that places and flips."
+  }
+ ],
+ "pick": "Pick this to pin a floating box to something without a script.",
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "trino",
+ "topic": "data-warehouse",
+ "name": "Trino",
+ "when": "later",
+ "say": "Join data from two places without copying",
+ "what": "An engine that runs one SQL query across data where it already sits, such as lakehouse files and ordinary databases. It stores nothing itself and isn't a database for your app. Big joins need several machines and someone to run them.",
+ "tell": "Add one Trino catalog per source with read-only credentials. Filter early so sources send less data, watch the load on live databases, and save heavy results into tables instead of rerunning federated joins. Keep it updated and never expose it without authentication.",
+ "words": "presto federated query engine distributed query across sources prestosql",
+ "image": "pictures/trino.svg",
+ "url": "https://trino.io/docs/current/overview/use-cases.html",
+ "pick": "Pick this to query very large or scattered data where it sits.",
+ "ready": [
+  {
+   "name": "Trino",
+   "by": "Trino Software Foundation",
+   "url": "https://trino.io",
+   "code": "https://github.com/trinodb/trino",
+   "licence": "Apache-2.0",
+   "note": "Java. Many connectors, runs as a cluster."
+  }
+ ],
+ "links": [
+  "lakehouse",
+  "duckdb",
+  "table-catalog"
+ ],
+ "next": [
+  {
+   "ask": "Which table format?",
+   "of": [
+    "apache-iceberg",
+    "delta-lake"
+   ]
+  },
+  {
+   "ask": "What draws the charts?",
+   "of": [
+    "metabase",
+    "superset",
+    "lightdash"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

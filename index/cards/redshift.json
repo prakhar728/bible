@@ -1,0 +1,47 @@
+{
+ "id": "redshift",
+ "topic": "data-warehouse",
+ "name": "Amazon Redshift",
+ "when": "either",
+ "say": "A warehouse inside my Amazon account",
+ "what": "Amazon's data warehouse. It splits each big question across many machines and sits next to your other AWS services and files. You choose Serverless or a cluster you size yourself; a cluster that is left running keeps costing.",
+ "tell": "Amazon Redshift: start with Serverless unless usage is steady enough to size a cluster. Leave sort and distribution keys on AUTO until query plans show a need, load in bulk from S3 with COPY instead of single inserts, set a usage limit, and keep it off the public internet.",
+ "words": "amazon warehouse cluster serverless s3 spectrum",
+ "image": "pictures/redshift.svg",
+ "url": "https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html",
+ "pick": "Pick this if your data and team already live in AWS.",
+ "links": [
+  "query-cost",
+  "data-warehouse",
+  "apache-iceberg"
+ ],
+ "next": [
+  {
+   "ask": "How does data get in?",
+   "of": [
+    "dlt-loader",
+    "airbyte",
+    "fivetran"
+   ]
+  },
+  {
+   "ask": "What shapes the tables?",
+   "of": [
+    "dbt",
+    "sqlmesh"
+   ]
+  },
+  {
+   "ask": "What draws the charts?",
+   "of": [
+    "metabase",
+    "superset",
+    "lightdash",
+    "evidence-dev",
+    "power-bi",
+    "tableau"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

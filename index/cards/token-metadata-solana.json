@@ -1,0 +1,28 @@
+{
+ "id": "token-metadata-solana",
+ "topic": "solana-deep",
+ "name": "Token metadata",
+ "when": "now",
+ "say": "Give my token a name and a picture",
+ "what": "A bare Solana token is just a number: name, symbol and picture live in metadata. Token Extensions can keep it on the mint itself; classic tokens use a separate Metaplex account. The picture is usually a web link.",
+ "tell": "Classic SPL Token: use Metaplex Token Metadata. Token Extensions: use the metadata pointer and token metadata extensions, and fund the mint for the extra space. Host the JSON somewhere lasting and decide who may change it. Never trust a name as proof of identity.",
+ "words": "name symbol logo image uri metaplex ticker icon",
+ "image": "pictures/token-metadata-solana.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/tokens/extensions/metadata.mdx",
+ "links": [
+  "nft-metadata",
+  "metaplex-core",
+  "token-2022"
+ ],
+ "ready": [
+  {
+   "name": "Program examples",
+   "by": "Solana Foundation",
+   "url": "https://github.com/solana-foundation/program-examples/tree/main/tokens/token-metadata",
+   "code": "https://github.com/solana-foundation/program-examples",
+   "licence": "MIT",
+   "note": "Anchor, native and Pinocchio versions."
+  }
+ ],
+ "colour": "#a793f5"
+}

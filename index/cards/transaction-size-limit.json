@@ -1,0 +1,28 @@
+{
+ "id": "transaction-size-limit",
+ "topic": "solana-deep",
+ "name": "Transaction size limit",
+ "when": "now",
+ "say": "It says my transaction is too large",
+ "what": "A Solana transaction, with its signatures and addresses, must fit in a fixed number of bytes. Today that is 1,232 for legacy and v0, 4,096 for v1. Long account lists are the usual cause.",
+ "tell": "First remove accounts and instruction data you don't need. Then choose: v1 for more room, a lookup table with v0, or split the work, using a bundle only if the parts must succeed together. Send large ones as base64.",
+ "words": "too large 1232 bytes encoding overruns versionedtransaction fit",
+ "image": "pictures/transaction-size-limit.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/core/transactions/versioned-transactions.mdx",
+ "links": [
+  "versioned-transaction",
+  "address-lookup-table",
+  "compute-budget"
+ ],
+ "next": [
+  {
+   "ask": "How do you make it fit?",
+   "of": [
+    "versioned-transaction",
+    "address-lookup-table",
+    "jito-bundle"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

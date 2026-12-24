@@ -1,0 +1,38 @@
+{
+ "id": "release-please",
+ "topic": "ci-cd",
+ "name": "Release Please",
+ "when": "later",
+ "say": "Prepare each release for me to approve",
+ "what": "A tool Google publishes that keeps a release pull request up to date from your commit messages, with the next version and notes. Merging it tags the release. It does not publish packages for you.",
+ "tell": "Use Conventional Commit messages and run Release Please on pushes to the main branch. Merge the release pull request when you want to ship, and add a separate publish job that runs only when a release was created.",
+ "words": "release-please release pr google version bump tag notes googleapis",
+ "image": "pictures/release-please.svg",
+ "url": "https://github.com/googleapis/release-please",
+ "links": [
+  "conventional-commits",
+  "semantic-versioning",
+  "release-tag"
+ ],
+ "pick": "Pick this if you want to decide when each release happens.",
+ "ready": [
+  {
+   "name": "Release Please",
+   "by": "googleapis",
+   "url": "https://github.com/googleapis/release-please",
+   "code": "https://github.com/googleapis/release-please",
+   "licence": "Apache-2.0",
+   "note": "Opens release pull requests on GitHub."
+  }
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "How do you publish safely?",
+   "of": [
+    "trusted-publishing",
+    "ci-secret"
+   ]
+  }
+ ]
+}

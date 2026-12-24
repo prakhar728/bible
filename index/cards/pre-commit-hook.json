@@ -1,0 +1,56 @@
+{
+ "id": "pre-commit-hook",
+ "topic": "ci-cd",
+ "name": "Pre-commit hook",
+ "when": "now",
+ "say": "Check my code before it gets saved to git",
+ "what": "A script Git runs on your computer before each commit, and can stop it. Quick to catch slips. It isn't shared by cloning and anyone can skip it with --no-verify, so repeat the checks in CI.",
+ "tell": "Use a hook manager so the setup lives in the repository. Run only fast checks on changed files: format, lint, secret scan. Keep it to a few seconds, leave slow tests to CI, and run the same checks there.",
+ "words": "git husky lefthook lint staged before committing local check stop bad",
+ "image": "pictures/pre-commit-hook.svg",
+ "url": "https://git-scm.com/docs/githooks",
+ "links": [
+  "continuous-integration",
+  "linter",
+  "secret-scanning"
+ ],
+ "ready": [
+  {
+   "name": "pre-commit",
+   "by": "pre-commit",
+   "url": "https://pre-commit.com",
+   "code": "https://github.com/pre-commit/pre-commit",
+   "licence": "MIT",
+   "note": "Ready hooks for many languages."
+  },
+  {
+   "name": "Lefthook",
+   "by": "Evil Martians",
+   "url": "https://lefthook.dev",
+   "code": "https://github.com/evilmartians/lefthook",
+   "licence": "MIT",
+   "note": "Single program. Runs hooks in parallel."
+  },
+  {
+   "name": "Husky",
+   "by": "typicode",
+   "url": "https://typicode.github.io/husky/",
+   "code": "https://github.com/typicode/husky",
+   "licence": "MIT",
+   "note": "Small. For JavaScript projects."
+  }
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What should it run?",
+   "of": [
+    "code-formatter",
+    "linter",
+    "secret-scanning",
+    "type-checking"
+   ],
+   "maybe": true
+  }
+ ]
+}

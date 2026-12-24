@@ -1,0 +1,36 @@
+{
+ "id": "ai-oracle",
+ "topic": "crypto-ai",
+ "name": "AI oracle",
+ "when": "either",
+ "say": "Let my contract ask an AI a question",
+ "what": "A service that sends a contract’s question to an AI model off the chain and writes the answer back. The contract can’t tell whether the answer is true, or whether that model really produced it.",
+ "tell": "Ask for a fixed format, such as yes, no or a number in a range, and reject anything else. Pin the model and prompt, treat text in the input as untrusted, and add a delay and a way to dispute before money moves. Chainlink Functions is retired: its docs point to the Chainlink Runtime Environment.",
+ "words": "llm on chain inference chainlink cre ask gpt contract calls model",
+ "image": "pictures/ai-oracle.svg",
+ "url": "https://docs.chain.link/cre",
+ "links": [
+  "oracle-chain",
+  "verifiable-inference",
+  "ritual-chain"
+ ],
+ "colour": "#ee8db6",
+ "next": [
+  {
+   "ask": "How do you check the answer?",
+   "of": [
+    "tee-smart-contract",
+    "zkml",
+    "optimistic-ml"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "prompt-injection",
+    "hallucination"
+   ],
+   "maybe": true
+  }
+ ]
+}

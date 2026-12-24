@@ -1,0 +1,32 @@
+{
+ "id": "fivetran",
+ "topic": "data-warehouse",
+ "name": "Fivetran",
+ "when": "either",
+ "say": "Pay someone to keep the data flowing in",
+ "what": "A hosted service that copies data from apps and databases into your warehouse and adjusts when the source changes, so you don't maintain the scripts. It's paid by how much data changes, so busy tables can make the bill jump.",
+ "tell": "Sync only the tables and columns you need, with a read-only source account, and block or hash personal fields you don't need. Watch the monthly active rows after adding a source, set alerts for failed syncs, and still test freshness in the warehouse yourself.",
+ "words": "managed connectors hosted ingestion saas sync service monthly active rows",
+ "image": "pictures/fivetran.svg",
+ "url": "https://fivetran.com/docs/core-concepts",
+ "pick": "Pick this if engineer time costs more than the subscription.",
+ "links": [
+  "elt-vs-etl",
+  "schema-drift",
+  "data-freshness"
+ ],
+ "next": [
+  {
+   "ask": "Where does it land?",
+   "of": [
+    "bigquery",
+    "snowflake",
+    "databricks",
+    "redshift",
+    "motherduck",
+    "clickhouse"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

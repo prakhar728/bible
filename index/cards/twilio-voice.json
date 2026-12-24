@@ -1,0 +1,41 @@
+{
+ "id": "twilio-voice",
+ "topic": "voice-ai",
+ "name": "Phone calls by code",
+ "when": "either",
+ "say": "Make my app ring a real phone",
+ "what": "A telephony service such as Twilio lets your code place and answer ordinary phone calls, play audio, record and transfer. You rent a number and pay per use. Countries limit who may get numbers and whom you may call.",
+ "tell": "Use a programmable voice API: rent a number, point its webhook at your server and check the request signature. For an AI bot, connect the call to your server over a WebSocket (Twilio: Media Streams for raw audio both ways, or ConversationRelay, where Twilio does the speech parts and you exchange text).",
+ "words": "twilio programmable voice api telephony outbound inbound call from code telnyx plivo",
+ "image": "pictures/twilio-voice.svg",
+ "url": "https://www.twilio.com/docs/voice",
+ "aka": [
+  "Programmable voice"
+ ],
+ "links": [
+  "virtual-phone-number",
+  "sip-trunk",
+  "phone-audio"
+ ],
+ "pick": "Pick this when your own code should drive every call.",
+ "next": [
+  {
+   "ask": "Who talks on the call?",
+   "of": [
+    "voice-pipeline",
+    "realtime-speech-model",
+    "call-menu"
+   ]
+  },
+  {
+   "ask": "What must you settle first?",
+   "of": [
+    "robocall-consent",
+    "call-recording-consent",
+    "ai-disclosure-call"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

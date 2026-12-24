@@ -1,0 +1,24 @@
+{
+ "id": "view-transitions",
+ "topic": "web-platform",
+ "name": "View Transition API",
+ "when": "later",
+ "say": "Morph one screen smoothly into the next",
+ "what": "The browser snapshots the old view, you change the page, and it animates between the two. Works within one page or between pages of one site. Newer: older browsers just switch.",
+ "tell": "Wrap the update in document.startViewTransition if it exists, otherwise just update. Between same-origin pages, add @view-transition { navigation: auto; } to both. Give matching elements the same view-transition-name, and switch motion off for reduced motion.",
+ "words": "startviewtransition morph spa mpa animate navigation native",
+ "image": "pictures/view-transitions.svg",
+ "try": {
+  "off": "pictures/view-transitions-off.svg",
+  "on": "pictures/view-transitions-on.svg",
+  "see": "A thumbnail is tapped. Off, the page jumps. On, the picture grows into place."
+ },
+ "links": [
+  "page-transition",
+  "shared-element-transition",
+  "web-animations"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API",
+ "pick": "Pick this to animate between two states or pages.",
+ "colour": "#74a9f7"
+}

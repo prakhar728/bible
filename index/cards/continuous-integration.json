@@ -38,13 +38,35 @@
    "ask": "What runs it?",
    "of": [
     "github-actions",
-    "gitlab-ci"
+    "gitlab-ci",
+    "circleci",
+    "buildkite"
    ]
   },
   {
    "ask": "On whose machine?",
    "of": [
+    "ci-runner",
     "self-hosted-runner"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Choosing the whole setup?",
+   "of": [
+    "ci-pipeline",
+    "trusted-publishing",
+    "pinned-action"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Good team habits?",
+   "of": [
+    "trunk-based",
+    "pre-commit-hook",
+    "dora-metrics",
+    "deploy-freeze"
    ],
    "maybe": true
   }

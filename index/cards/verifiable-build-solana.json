@@ -1,0 +1,21 @@
+{
+ "id": "verifiable-build-solana",
+ "topic": "solana-deep",
+ "name": "Verified build",
+ "when": "later",
+ "say": "Prove the live program is my public code",
+ "what": "You build your program in a fixed Docker image, so anyone can rebuild it and compare the hash with what runs on chain. It shows the code matches, not that it is safe.",
+ "tell": "Use solana-verify: commit the source, run solana-verify build, deploy that exact file, then verify-from-repo and upload the build data with the upgrade authority so explorers can show it. Repeat after each upgrade.",
+ "words": "solana-verify source match hash docker osec explorer badge",
+ "image": "pictures/verifiable-build-solana.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/programs/verified-builds.mdx",
+ "links": [
+  "source-verification",
+  "program-upgrade-authority",
+  "smart-contract-audit"
+ ],
+ "aka": [
+  "Verifiable build"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "change-output",
+ "topic": "bitcoin-build",
+ "name": "Change output",
+ "when": "now",
+ "say": "Where does the leftover money go?",
+ "what": "A coin is spent whole. Whatever you did not mean to pay has to be sent back to a fresh address of your own. Leave that part out of a hand-built payment and the miner keeps it as fee.",
+ "tell": "Let a wallet library build the change. Send it to a new internal address, never a reused one. Before signing, show the amount paid, the change and the fee, and refuse or warn loudly when the fee is unusually large.",
+ "words": "leftover money back to me fee overpaid change address internal",
+ "image": "pictures/change-output.svg",
+ "url": "https://bitcoinops.org/en/topics/coin-selection/",
+ "aka": [
+  "Change address"
+ ],
+ "links": [
+  "utxo",
+  "coin-selection",
+  "hd-wallet"
+ ],
+ "try": {
+  "off": "pictures/change-output-off.svg",
+  "on": "pictures/change-output-on.svg",
+  "see": "The same big coin is spent. Without change, the rest becomes the miner’s fee."
+ },
+ "colour": "#f5a25d"
+}

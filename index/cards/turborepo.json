@@ -1,0 +1,41 @@
+{
+ "id": "turborepo",
+ "topic": "ci-cd",
+ "name": "Turborepo",
+ "when": "either",
+ "say": "Stop rebuilding everything in my monorepo",
+ "what": "A task runner for JavaScript and TypeScript repositories that runs tasks in order and in parallel, and replays saved results when inputs haven't changed. Undeclared inputs can give stale results.",
+ "tell": "Add turbo.json, declare each task's dependencies, outputs and the environment variables that change them, then run tasks through turbo run. Cache only repeatable tasks, never deploys. Give CI enough git history if you use --affected.",
+ "words": "turbo task runner remote workspaces faster builds",
+ "image": "pictures/turborepo.svg",
+ "url": "https://turborepo.dev/docs",
+ "links": [
+  "monorepo",
+  "build-cache",
+  "affected-only"
+ ],
+ "pick": "Pick this for a JS or TS monorepo and the lightest setup.",
+ "ready": [
+  {
+   "name": "Turborepo",
+   "by": "Vercel",
+   "url": "https://turborepo.dev",
+   "code": "https://github.com/vercel/turborepo",
+   "licence": "MIT",
+   "note": "JavaScript and TypeScript monorepos."
+  }
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Which service runs it in CI?",
+   "of": [
+    "github-actions",
+    "gitlab-ci",
+    "circleci",
+    "buildkite"
+   ],
+   "maybe": true
+  }
+ ]
+}

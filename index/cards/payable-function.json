@@ -1,0 +1,26 @@
+{
+ "id": "payable-function",
+ "topic": "evm-deep",
+ "name": "Payable function",
+ "when": "now",
+ "say": "Let my contract accept money",
+ "what": "A function marked payable can receive the chain’s own coin along with the call; msg.value says how much. Others refuse it. Plan the way out too, or the money is stuck for good.",
+ "tell": "Mark only the functions that should take value, check msg.value, and give a protected way to withdraw. Don’t rely on the contract’s balance matching your records: coins can be forced in without calling your code.",
+ "words": "msg.value send eth to contract receive money stuck funds",
+ "image": "pictures/payable-function.svg",
+ "url": "https://docs.soliditylang.org/en/latest/types.html#address",
+ "links": [
+  "fallback-function",
+  "native-token"
+ ],
+ "next": [
+  {
+   "ask": "How does money get out?",
+   "of": [
+    "pull-payment",
+    "send-ether"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

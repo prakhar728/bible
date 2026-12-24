@@ -1,0 +1,22 @@
+{
+ "id": "channel-backup",
+ "topic": "bitcoin-build",
+ "name": "Channel backup",
+ "when": "now",
+ "say": "My node died. Is my money gone?",
+ "what": "Seed words bring back your on-chain coins, but not the channels. A channel backup lets a new node ask your partners to close them and pay out your share. It can't resume them, and it relies on those partners answering.",
+ "tell": "Back up the file your software gives for this (LND: channel.backup) off the machine, again after every channel change. Never restart an old copy of a live node database: publishing outdated state can cost you the channel.",
+ "words": "static channel scb restore recover lost node disk failure",
+ "image": "pictures/channel-backup.svg",
+ "url": "https://bitcoinops.org/en/topics/static-channel-backups/",
+ "aka": [
+  "Static channel backup"
+ ],
+ "pick": "Every node needs it, watchtower or not.",
+ "links": [
+  "lightning-channel",
+  "seed-phrase",
+  "backup"
+ ],
+ "colour": "#f5a25d"
+}

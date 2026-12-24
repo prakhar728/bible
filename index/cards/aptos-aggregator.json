@@ -1,0 +1,22 @@
+{
+ "id": "aptos-aggregator",
+ "topic": "move-deep",
+ "name": "Aptos aggregator",
+ "when": "later",
+ "say": "A busy total that doesn’t make a queue",
+ "what": "Aptos: a special number that many transactions can add to or take from at the same time. Only adding and subtracting stay parallel: reading the value brings the queue back.",
+ "tell": "Aptos: use aptos_framework::aggregator_v2 for supply, vote or visit counters. Use try_add and try_sub with a maximum, take a snapshot to record the value, and avoid read inside busy transactions.",
+ "words": "parallel counter total supply hot spot contention aggregator_v2",
+ "image": "pictures/aptos-aggregator.svg",
+ "url": "https://aptos-labs.github.io/framework-book/aptos-framework/aggregator_v2.html",
+ "try": {
+  "off": "pictures/aptos-aggregator-off.svg",
+  "on": "pictures/aptos-aggregator-on.svg",
+  "see": "Six add to one total. Off, one by one. On, all land together."
+ },
+ "links": [
+  "block-stm",
+  "parallel-execution"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "mapping-solidity",
+ "topic": "evm-deep",
+ "name": "Mapping",
+ "when": "now",
+ "say": "Look up a balance by address",
+ "what": "A lookup table from a key, such as an address, to a value. Every key already exists and reads as zero. It has no length and cannot list its keys.",
+ "tell": "Use mapping(address => uint256) for per-user values. If you must list the keys, keep a separate array or emit events and index them off chain. Don’t loop over a list that users can grow without limit.",
+ "words": "dictionary hash map key value table balances lookup",
+ "image": "pictures/mapping-solidity.svg",
+ "url": "https://docs.soliditylang.org/en/latest/types.html#mapping-types",
+ "try": {
+  "off": "pictures/mapping-solidity-off.svg",
+  "on": "pictures/mapping-solidity-on.svg",
+  "see": "Finding one entry: check the list one by one, or go straight to it."
+ },
+ "links": [
+  "struct-solidity",
+  "storage-slot",
+  "indexer"
+ ],
+ "colour": "#56c7c0"
+}

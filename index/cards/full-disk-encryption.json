@@ -1,0 +1,35 @@
+{
+ "id": "full-disk-encryption",
+ "topic": "personal-privacy",
+ "name": "Full-disk encryption",
+ "when": "now",
+ "say": "If my laptop is stolen, are my files safe?",
+ "what": "Scrambles the whole drive so a thief who takes it out reads nonsense. It protects a machine that is off or locked, not one already open. Lose both password and recovery key and the files are gone.",
+ "tell": "Turn on FileVault on a Mac, or Device Encryption or BitLocker on Windows, and check it really is on. Use a strong login password, save the recovery key somewhere apart from the computer, and keep a backup. On phones, set a screen lock.",
+ "words": "filevault bitlocker encrypt hard drive stolen laptop protect files disk password veracrypt luks",
+ "image": "pictures/full-disk-encryption.svg",
+ "try": {
+  "off": "pictures/full-disk-encryption-off.svg",
+  "on": "pictures/full-disk-encryption-on.svg",
+  "see": "A thief opens the drive. On, there is only scramble."
+ },
+ "url": "https://support.microsoft.com/en-us/windows/security/encryption/device-encryption-in-windows",
+ "links": [
+  "encryption-at-rest",
+  "lost-device",
+  "backup"
+ ],
+ "pick": "Pick this for every laptop. It is usually free and built in.",
+ "next": [
+  {
+   "ask": "What else guards a lost device?",
+   "of": [
+    "lost-device",
+    "passphrase",
+    "backup"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

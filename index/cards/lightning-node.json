@@ -1,0 +1,52 @@
+{
+ "id": "lightning-node",
+ "topic": "bitcoin-build",
+ "name": "Lightning node",
+ "when": "later",
+ "say": "Run my own Lightning, not a hosted app",
+ "what": "A program that holds your channels, finds routes and signs payments, beside a way to watch the Bitcoin chain. You keep control, and you take on the work: staying online, backups, fees and updates.",
+ "tell": "Pick one implementation, start on regtest then signet, and move to mainnet with small sums. Keep it patched: several had security fixes in late 2026. Never expose its control interface to the open internet.",
+ "words": "ln node run my own self hosted channels daemon",
+ "image": "pictures/lightning-node.svg",
+ "url": "https://docs.lightning.engineering/the-lightning-network",
+ "links": [
+  "lightning-network",
+  "lightning-channel",
+  "full-node"
+ ],
+ "next": [
+  {
+   "ask": "Which software?",
+   "of": [
+    "lnd",
+    "core-lightning",
+    "ldk",
+    "eclair"
+   ]
+  },
+  {
+   "ask": "How will people pay you?",
+   "of": [
+    "lightning-invoice",
+    "bolt12",
+    "lnurl"
+   ]
+  },
+  {
+   "ask": "How do you protect the funds?",
+   "of": [
+    "channel-backup",
+    "watchtower"
+   ]
+  },
+  {
+   "ask": "What must you set up to get paid?",
+   "of": [
+    "lightning-channel",
+    "inbound-liquidity"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

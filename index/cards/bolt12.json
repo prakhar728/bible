@@ -1,0 +1,22 @@
+{
+ "id": "bolt12",
+ "topic": "bitcoin-build",
+ "name": "BOLT 12",
+ "when": "either",
+ "say": "One Lightning code that gets paid again",
+ "what": "Offers: a reusable Lightning payment code. The wallet asks your node for a fresh invoice over Lightning itself, so no web server is needed and your node can stay partly hidden. Support is still uneven.",
+ "tell": "Check that your node and your payers' wallets support offers before relying on them: LND can only receive them (off by default, needs its SQL database) and can't pay them yet. Keep an ordinary invoice as a fallback.",
+ "words": "offers reusable lightning qr static no server tip jar",
+ "image": "pictures/bolt12.svg",
+ "url": "https://bitcoinops.org/en/topics/offers/",
+ "aka": [
+  "Offers"
+ ],
+ "pick": "No web server, and both ends support it.",
+ "links": [
+  "lightning-invoice",
+  "lnurl",
+  "lightning-node"
+ ],
+ "colour": "#f5a25d"
+}

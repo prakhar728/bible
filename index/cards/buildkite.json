@@ -1,0 +1,67 @@
+{
+ "id": "buildkite",
+ "topic": "ci-cd",
+ "name": "Buildkite",
+ "when": "either",
+ "say": "Run builds on my own machines, managed online",
+ "what": "Buildkite's website schedules your builds and shows results, while agent programs run the jobs on your own machines or on Buildkite's hosted ones. With your own, you must secure and update them.",
+ "tell": "Put steps in .buildkite/pipeline.yml. Keep each trust level in its own cluster of agents, use a fresh machine for each job where you can, keep secrets out of the YAML, and don't run public pull requests on agents that can reach production.",
+ "words": "build kite agents hybrid self hosted pipeline.yml queues",
+ "image": "pictures/buildkite.svg",
+ "url": "https://buildkite.com/docs/pipelines/architecture",
+ "links": [
+  "ci-pipeline",
+  "ci-runner",
+  "self-hosted-runner"
+ ],
+ "pick": "Pick this if jobs must run on your own hardware or network.",
+ "ready": [
+  {
+   "name": "Buildkite Agent",
+   "by": "Buildkite",
+   "url": "https://buildkite.com/docs/agent",
+   "code": "https://github.com/buildkite/agent",
+   "licence": "MIT",
+   "note": "The agent. Needs a Buildkite account."
+  }
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What should every change pass?",
+   "of": [
+    "unit-test",
+    "linter",
+    "type-checking",
+    "static-analysis",
+    "secret-scanning"
+   ]
+  },
+  {
+   "ask": "How will you make it faster?",
+   "of": [
+    "build-cache",
+    "affected-only"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How does it reach your cloud?",
+   "of": [
+    "ci-oidc",
+    "ci-secret"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "untrusted-pr",
+    "supply-chain-attack",
+    "exposed-secrets",
+    "flaky-test"
+   ],
+   "maybe": true
+  }
+ ]
+}

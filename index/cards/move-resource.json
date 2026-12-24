@@ -1,0 +1,19 @@
+{
+ "id": "move-resource",
+ "topic": "move-deep",
+ "name": "Move resource",
+ "when": "later",
+ "say": "A record that lives under my own address",
+ "what": "Aptos: a struct with the key ability, stored at an address. By default only the module that defines it can create it, change it or take it out. One address holds at most one of each exact type, so many items need objects or a table.",
+ "tell": "Aptos: give the struct has key, publish it with move_to and a signer, and read it with borrow_global. Check the caller’s address before moving or changing anything. For many items per user, use Aptos objects or a table instead.",
+ "words": "global storage key move_to borrow_global account data",
+ "image": "pictures/move-resource.svg",
+ "url": "https://aptos.dev/network/blockchain/resources",
+ "links": [
+  "move-ability",
+  "aptos-object-model",
+  "aptos-move"
+ ],
+ "pick": "Aptos: data kept at an address.",
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "metabase",
+ "topic": "data-warehouse",
+ "name": "Metabase",
+ "when": "either",
+ "say": "Charts my team can make without SQL",
+ "what": "A dashboard tool where people click through questions about the data and get charts, with a SQL editor for harder ones. Host it yourself or pay for its cloud. The free edition is AGPL, and some features are paid.",
+ "tell": "Connect with a read-only database user, preferably to a warehouse or replica, not the live app database. Set permissions before inviting people, review public sharing links, and stay on the latest release: it had critical security fixes in 2026.",
+ "words": "dashboard bi tool no code questions charts self service reporting open source",
+ "image": "pictures/metabase.svg",
+ "url": "https://www.metabase.com/docs/latest/",
+ "pick": "The easy default for people who do not write SQL.",
+ "ready": [
+  {
+   "name": "Metabase",
+   "by": "Metabase",
+   "url": "https://www.metabase.com/docs/latest/",
+   "code": "https://github.com/metabase/metabase",
+   "licence": "AGPL-3.0",
+   "note": "AGPL. No SQL needed; paid parts differ."
+  }
+ ],
+ "links": [
+  "business-intelligence",
+  "embedded-analytics",
+  "semantic-layer"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "data-freshness",
+    "schema-drift",
+    "query-cost"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

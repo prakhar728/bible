@@ -1,0 +1,23 @@
+{
+ "id": "custom-error",
+ "topic": "evm-deep",
+ "name": "Custom error",
+ "when": "now",
+ "say": "Tell them why it refused, cheaply",
+ "what": "A named error, with values, that a contract sends back when it refuses, such as InsufficientBalance(have, need). It costs less than a text message, and the app needs the ABI to turn it into words.",
+ "tell": "Declare errors (error TooLate(uint256 deadline);) and raise them with revert, or require(condition, TooLate(deadline)) on a recent compiler (0.8.27 or newer). Include the values someone needs to fix the problem, and map each error to a plain sentence in your app.",
+ "words": "gas cheaper decode why did it fail",
+ "image": "pictures/custom-error.svg",
+ "url": "https://docs.soliditylang.org/en/latest/contracts.html#custom-errors",
+ "try": {
+  "off": "pictures/custom-error-off.svg",
+  "on": "pictures/custom-error-on.svg",
+  "see": "A bare refusal tells you nothing. A named error says what was short."
+ },
+ "links": [
+  "require-statement",
+  "error-decoding",
+  "try-catch-solidity"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "container-query",
+ "topic": "web-platform",
+ "name": "Container query",
+ "when": "now",
+ "say": "Change the card when its column is narrow",
+ "what": "CSS that styles something by the width of its own box, not the whole screen. One card can sit wide in the main column and stacked in a sidebar. All major browsers have it.",
+ "tell": "Set container-type: inline-size on the wrapper, then write @container (width > 30rem) { … } for the children. A box can't restyle itself from its own query. Keep media queries for page-wide changes.",
+ "words": "@container element query responsive box width columns layout css",
+ "image": "pictures/container-query.svg",
+ "try": {
+  "off": "pictures/container-query-off.svg",
+  "on": "pictures/container-query-on.svg",
+  "see": "The same card in a narrow column. Off, it squashes. On, it stacks."
+ },
+ "links": [
+  "responsive-breakpoints",
+  "resize-observer",
+  "css-has"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries",
+ "pick": "Pick this when only the styling depends on the space.",
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "fixed-point-math",
+ "topic": "evm-deep",
+ "name": "Fixed-point maths",
+ "when": "now",
+ "say": "No decimals, so how do I take 2.5%?",
+ "what": "Contracts work in whole numbers, so fractions are stored scaled up: 2.5% as 250 parts in 10,000, or amounts in millionths. Multiply before dividing, or small values turn into zero.",
+ "tell": "Keep every amount in its smallest unit, name the scale in one constant (BPS = 10_000 or WAD = 1e18), multiply before dividing, and use a full-precision mulDiv for big products. Never assume every token has 18 decimals.",
+ "words": "decimals fraction percent basis points wad 1e18 scaling muldiv precision float",
+ "image": "pictures/fixed-point-math.svg",
+ "url": "https://docs.soliditylang.org/en/latest/types.html#fixed-point-numbers",
+ "links": [
+  "bigint-units",
+  "rounding-direction"
+ ],
+ "next": [
+  {
+   "ask": "Which maths library?",
+   "of": [
+    "openzeppelin-contracts",
+    "solady"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

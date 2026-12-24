@@ -1,0 +1,34 @@
+{
+ "id": "msg-sender",
+ "topic": "evm-deep",
+ "name": "msg.sender",
+ "when": "now",
+ "say": "Who is calling me right now?",
+ "what": "The address that made this call. It may be a person’s wallet or another contract, and it changes at each hop. It is not always the person who started the transaction.",
+ "tell": "Check permissions against msg.sender, never tx.origin. Don’t assume the caller is a person: it may be a contract or a smart account. If you accept relayed (gasless) calls, follow one audited forwarding standard.",
+ "words": "caller identity who sent sender address authentication global",
+ "image": "pictures/msg-sender.svg",
+ "url": "https://docs.soliditylang.org/en/latest/units-and-global-variables.html#block-and-transaction-properties",
+ "links": [
+  "externally-owned-account",
+  "delegatecall"
+ ],
+ "next": [
+  {
+   "ask": "How will you limit who calls?",
+   "of": [
+    "ownable",
+    "access-control-contract"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "tx-origin",
+    "access-control-bug"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

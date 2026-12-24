@@ -1,0 +1,18 @@
+{
+ "id": "struct-solidity",
+ "topic": "evm-deep",
+ "name": "Struct",
+ "when": "now",
+ "say": "Keep the details of one order together",
+ "what": "Your own record type that groups related values, such as buyer, price and paid. It can sit in a mapping or a list. In storage, the order of its fields decides how tightly they pack.",
+ "tell": "Group fields that describe one thing into a struct and store it by id: mapping(uint256 => Order). Edit it through a storage reference, place small fields side by side, and in upgradeable contracts add new fields only where the layout stays safe.",
+ "words": "record object custom type group fields order data model",
+ "image": "pictures/struct-solidity.svg",
+ "url": "https://docs.soliditylang.org/en/latest/types.html#structs",
+ "links": [
+  "mapping-solidity",
+  "storage-packing",
+  "memory-vs-storage"
+ ],
+ "colour": "#56c7c0"
+}

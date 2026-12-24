@@ -1,0 +1,32 @@
+{
+ "id": "airbyte",
+ "topic": "data-warehouse",
+ "name": "Airbyte",
+ "when": "either",
+ "say": "Pull data from all our apps into one place",
+ "what": "A tool with hundreds of ready-made connectors that copies data from apps and databases into your warehouse on a schedule. Run it yourself or use its cloud; both were attacked in November 2026. The main code (Elastic License 2.0) can't be resold as a service.",
+ "tell": "Give each source a read-only account. Self-hosted: run 2.6.0 or newer. On 25 November 2026 tampered 2.5.0 platform and nine connector images could send credentials away: check Airbyte's advisory, upgrade affected connectors too, rotate exposed secrets at the source. Cloud: rotate if Airbyte told you to.",
+ "words": "connectors sync data ingestion self hosted pipeline copy saas apps",
+ "image": "pictures/airbyte.svg",
+ "url": "https://airbyte.com/blog/advisory-for-open-source",
+ "pick": "Pick this to self-host connectors for many different sources.",
+ "links": [
+  "elt-vs-etl",
+  "change-feed-warehouse",
+  "incremental-load"
+ ],
+ "next": [
+  {
+   "ask": "Where does it land?",
+   "of": [
+    "bigquery",
+    "snowflake",
+    "databricks",
+    "redshift",
+    "motherduck",
+    "clickhouse"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

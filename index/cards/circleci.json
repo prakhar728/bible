@@ -1,0 +1,57 @@
+{
+ "id": "circleci",
+ "topic": "ci-cd",
+ "name": "CircleCI",
+ "when": "either",
+ "say": "A separate service to test and ship my code",
+ "what": "A hosted CI service that connects to your code host. A .circleci/config.yml file describes jobs and the order they run in. It is another account and another bill beside your code host.",
+ "tell": "Add .circleci/config.yml with jobs for install, test and build, joined by a workflow. Keep secrets in contexts or project environment variables, pin orbs (shared config packages) to an exact version, and limit who can use deploy contexts.",
+ "words": "circle ci orbs config.yml hosted build service parallel jobs",
+ "image": "pictures/circleci.svg",
+ "url": "https://circleci.com/docs/reference/concepts/",
+ "links": [
+  "ci-pipeline",
+  "workflow-file",
+  "ci-runner"
+ ],
+ "pick": "Pick this for a hosted service that isn't tied to one code host.",
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What should every change pass?",
+   "of": [
+    "unit-test",
+    "linter",
+    "type-checking",
+    "static-analysis",
+    "secret-scanning"
+   ]
+  },
+  {
+   "ask": "How will you make it faster?",
+   "of": [
+    "build-cache",
+    "affected-only"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How does it reach your cloud?",
+   "of": [
+    "ci-oidc",
+    "ci-secret"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "untrusted-pr",
+    "supply-chain-attack",
+    "exposed-secrets",
+    "flaky-test"
+   ],
+   "maybe": true
+  }
+ ]
+}

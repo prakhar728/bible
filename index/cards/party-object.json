@@ -1,0 +1,18 @@
+{
+ "id": "party-object",
+ "topic": "move-deep",
+ "name": "Party object",
+ "when": "either",
+ "say": "One owner, but many actions waiting in line",
+ "what": "Sui: an object with a single owner that the network puts in order for them, like a shared object. The owner can send several transactions at once without them clashing. It can’t pay gas, and groups of owners aren’t supported yet.",
+ "tell": "Sui: use transfer::party_transfer (public_party_transfer for store types) with a single-owner Party when one account or bot sends many transactions on the same object. Keep ordinary owned objects otherwise, and check the docs for current limits.",
+ "words": "consensus address owner inflight transactions bot concurrent",
+ "image": "pictures/party-object.svg",
+ "url": "https://docs.sui.io/develop/objects/object-ownership/party",
+ "links": [
+  "owned-object",
+  "shared-object"
+ ],
+ "pick": "Pick this if one owner sends many actions at once.",
+ "colour": "#56c7c0"
+}

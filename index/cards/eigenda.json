@@ -3,17 +3,16 @@
  "topic": "chain-scaling",
  "name": "EigenDA",
  "when": "either",
- "say": "Data storage backed by restaked ETH",
- "what": "A data service built on EigenLayer: a disperser cuts your data into coded pieces, and operators who have restaked ETH store them and sign that they have them. It is not Ethereum itself, and the disperser is a central point.",
- "tell": "Use EigenDA through your rollup kit's supported integration. Have the chain fall back to Ethereum blobs if the central disperser is down. Say that data sits with EigenDA operators, not on Ethereum, and check whether bad operators can lose stake yet.",
+ "say": "Closing down: choose another data layer",
+ "what": "A data service built on EigenLayer: operators who have restaked ETH store coded pieces of your chain's data. Its makers said in December 2026 that they are winding it down and moving customers to other providers.",
+ "tell": "Do not start a new chain on EigenDA: Eigen Labs is winding it down. If a chain already uses it, plan the move to Ethereum blobs or Celestia now, and test reading the old data before the switch.",
  "words": "eigenlayer avs restaking data layer disperser cheap high throughput",
  "image": "pictures/eigenda.svg",
- "url": "https://layr-labs.github.io/eigenda/protocol/architecture.html",
+ "url": "https://www.eigenlabs.org/blog/open-intelligence-darkbloom-yukon/",
  "links": [
   "data-availability",
   "celestia",
   "blob-data"
  ],
- "pick": "Pick for very large data volume, if you accept restaking trust.",
  "colour": "#78cc8f"
 }

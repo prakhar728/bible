@@ -1,0 +1,34 @@
+{
+ "id": "hot-potato",
+ "topic": "move-deep",
+ "name": "Hot potato",
+ "when": "later",
+ "say": "Make them give it back before it ends",
+ "what": "Sui and Aptos: a struct with no abilities. It can’t be stored, copied or thrown away, so the transaction only succeeds if it is handed back to its module. Used for flash loans and borrowing.",
+ "tell": "Return a struct with no abilities alongside what you lend, and provide one function that unpacks it after checking the amount or the item’s ID is what you expect. Test that returning a different or smaller thing fails.",
+ "words": "receipt borrow repay must consume no-tag promise",
+ "image": "pictures/hot-potato.svg",
+ "url": "https://move-book.com/programmability/hot-potato-pattern",
+ "try": {
+  "off": "pictures/hot-potato-off.svg",
+  "on": "pictures/hot-potato-on.svg",
+  "see": "They borrow and walk off. Off, it goes through. On, nothing counts until it’s back."
+ },
+ "links": [
+  "move-ability",
+  "flash-loan",
+  "programmable-transaction"
+ ],
+ "pick": "Pick this to force a repay or a return.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "flash-loan-attack",
+    "access-control-bug"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

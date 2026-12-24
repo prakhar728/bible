@@ -1,0 +1,22 @@
+{
+ "id": "splicing",
+ "topic": "bitcoin-build",
+ "name": "Splicing",
+ "when": "either",
+ "say": "Top up a channel without closing it",
+ "what": "Adding money to, or taking money out of, a live Lightning channel with one on-chain transaction. Payments can carry on while it confirms. Both sides must support it.",
+ "tell": "Core Lightning, Eclair and LDK have splicing; don't count on it with LND. Check that your node and your peer both support it, keep them updated, and budget an on-chain fee each time.",
+ "words": "splice in splice out resize channel add funds withdraw without closing",
+ "image": "pictures/splicing.svg",
+ "url": "https://bitcoinops.org/en/topics/splicing/",
+ "aka": [
+  "Splice"
+ ],
+ "pick": "Your peer supports it and you want the same channel.",
+ "links": [
+  "lightning-channel",
+  "submarine-swap",
+  "psbt"
+ ],
+ "colour": "#f5a25d"
+}

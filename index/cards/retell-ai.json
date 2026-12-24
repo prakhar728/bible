@@ -1,0 +1,54 @@
+{
+ "id": "retell-ai",
+ "topic": "voice-ai",
+ "name": "Retell AI",
+ "when": "either",
+ "say": "Draw my phone bot’s script as a flow",
+ "what": "A paid, hosted platform for phone and chat agents. You can write one prompt or draw a flow of steps, then test it with pretend callers. As with any hosted service, your call audio passes through their systems.",
+ "tell": "Build the agent in Retell with a flow for anything with fixed steps, such as booking, and a plain prompt for open questions. Add a path to a person from every step. Run its simulation tests after each change, then a few real phone calls.",
+ "words": "hosted voice platform node builder visual script phone agent call center service",
+ "image": "pictures/retell-ai.svg",
+ "url": "https://docs.retellai.com/general/introduction",
+ "links": [
+  "vapi",
+  "voice-eval",
+  "voice-agent"
+ ],
+ "pick": "Hosted: pick it to draw strict call steps as a flow.",
+ "next": [
+  {
+   "ask": "How do calls reach it?",
+   "of": [
+    "virtual-phone-number",
+    "sip-trunk",
+    "webrtc"
+   ]
+  },
+  {
+   "ask": "What must you settle first?",
+   "of": [
+    "ai-disclosure-call",
+    "call-recording-consent",
+    "robocall-consent"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What must it handle on a call?",
+   "of": [
+    "call-transfer",
+    "voicemail-detection",
+    "dtmf"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "voice-eval",
+    "regression-eval"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

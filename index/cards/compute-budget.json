@@ -1,0 +1,18 @@
+{
+ "id": "compute-budget",
+ "topic": "solana-deep",
+ "name": "Compute budget",
+ "when": "now",
+ "say": "My transaction needs more working room",
+ "what": "Each Solana transaction has a ceiling on how much work it may do, and you can set it. Too low and it fails. Too high and, with a priority fee on legacy or v0, you pay for room you never use.",
+ "tell": "Simulate the transaction, then set the compute unit limit about 10% above what it used. Legacy and v0: add SetComputeUnitLimit, once. v1: set it in the message config, where unset limits are zero. The most per transaction is 1.4 million units.",
+ "words": "setcomputeunitlimit computebudgetprogram exceeded units limit simulate",
+ "image": "pictures/compute-budget.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/core/fees/compute-budget.mdx",
+ "links": [
+  "compute-units",
+  "solana-priority-fee",
+  "transaction-landing"
+ ],
+ "colour": "#a793f5"
+}

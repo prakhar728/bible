@@ -1,0 +1,34 @@
+{
+ "id": "move-package-upgrade",
+ "topic": "move-deep",
+ "name": "Package upgrade",
+ "when": "later",
+ "say": "Fix my contract after it’s live",
+ "what": "Sui and Aptos: publishing new code that must stay compatible with old data. Sui gives it a new address and old versions stay callable. Aptos updates it in place. Whoever can upgrade can change what users rely on.",
+ "tell": "Decide before launch who may upgrade, or make it immutable. Don’t change existing struct fields or public signatures. Sui: keep the UpgradeCap in a multisig and check a version field on shared objects. Aptos: set upgrade_policy in Move.toml.",
+ "words": "upgradecap immutable upgrade policy publish new version bug fix compatible",
+ "image": "pictures/move-package-upgrade.svg",
+ "url": "https://move-book.com/programmability/package-upgrades",
+ "links": [
+  "upgradeable-contract",
+  "upgrade-safety-check"
+ ],
+ "next": [
+  {
+   "ask": "Who holds the upgrade key?",
+   "of": [
+    "multisig",
+    "timelock"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "key-compromise",
+    "access-control-bug"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

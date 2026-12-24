@@ -1,0 +1,43 @@
+{
+ "id": "lightning-channel",
+ "topic": "bitcoin-build",
+ "name": "Lightning channel",
+ "when": "later",
+ "say": "Open a channel and get my money back out",
+ "what": "The funded link between your Lightning node and one other. Opening and closing it are on-chain transactions with fees. If your partner vanishes, you can force it closed, which costs more and makes you wait for your money.",
+ "tell": "Open channels with well-connected, reliable peers, and keep spare on-chain coins to pay closing fees. Close cooperatively when you can. Keep the node online, back it up the way its software says, and keep it updated.",
+ "words": "channel open close force close capacity funding stuck funds peer",
+ "image": "pictures/lightning-channel.svg",
+ "url": "https://docs.lightning.engineering/the-lightning-network/payment-channels",
+ "links": [
+  "payment-channel",
+  "lightning-network",
+  "inbound-liquidity"
+ ],
+ "next": [
+  {
+   "ask": "How do you protect it?",
+   "of": [
+    "channel-backup",
+    "watchtower"
+   ]
+  },
+  {
+   "ask": "Resize or move funds later?",
+   "of": [
+    "splicing",
+    "submarine-swap"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "transaction-pinning",
+    "key-compromise"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

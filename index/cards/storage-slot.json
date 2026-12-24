@@ -1,0 +1,28 @@
+{
+ "id": "storage-slot",
+ "topic": "evm-deep",
+ "name": "Storage slot",
+ "when": "later",
+ "say": "Where exactly is this variable kept?",
+ "what": "A contract’s saved data sits in numbered 32-byte boxes. Variables take them in the order declared, and mapping entries land in boxes worked out by hashing. Anyone can read any box, private ones too.",
+ "tell": "Treat storage layout as public and, behind a proxy, as fixed: never reorder, remove or retype existing variables. Print the layout before an upgrade (Foundry: forge inspect <Contract> storageLayout) and never store secrets on chain.",
+ "words": "layout position 32 bytes word sload sstore state private readable",
+ "image": "pictures/storage-slot.svg",
+ "url": "https://docs.soliditylang.org/en/latest/internals/layout_in_storage.html",
+ "links": [
+  "contract-storage",
+  "storage-packing",
+  "erc-7201"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "storage-collision",
+    "uninitialised-proxy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "data-contract",
+ "topic": "data-warehouse",
+ "name": "Data contract",
+ "when": "later",
+ "say": "Agree what data you’ll send me, in writing",
+ "what": "A written, checkable promise from the team that produces data to the teams that use it: which columns, what types and rules, how fresh, and who to ask. A document nobody checks automatically soon stops being true.",
+ "tell": "Write it as a file next to the producer's code: columns, types, allowed values, freshness and owner (the Open Data Contract Standard is one format). Check it in CI and at load time, fail or set aside data that breaks it, and give consumers notice before breaking changes.",
+ "words": "agreement producer consumer promise odcs owner sla breaking changes",
+ "image": "pictures/data-contract.svg",
+ "try": {
+  "off": "pictures/data-contract-off.svg",
+  "on": "pictures/data-contract-on.svg",
+  "see": "A wrong-shaped record arrives. Off, it reaches the reader. On, the gate stops it."
+ },
+ "url": "https://bitol-io.github.io/open-data-contract-standard/latest/",
+ "ready": [
+  {
+   "name": "Data Contract CLI",
+   "by": "Data Contract project",
+   "url": "https://datacontract.com/",
+   "code": "https://github.com/datacontract/datacontract-cli",
+   "licence": "MIT",
+   "note": "Tests data against ODCS contract files."
+  }
+ ],
+ "links": [
+  "schema-drift",
+  "data-quality-test",
+  "data-catalog"
+ ],
+ "next": [
+  {
+   "ask": "What checks it?",
+   "of": [
+    "data-quality-test",
+    "great-expectations",
+    "schema-registry"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

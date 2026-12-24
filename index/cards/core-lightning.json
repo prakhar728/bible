@@ -1,0 +1,42 @@
+{
+ "id": "core-lightning",
+ "topic": "bitcoin-build",
+ "name": "Core Lightning",
+ "when": "either",
+ "say": "A lean Lightning node I add plugins to",
+ "what": "A Lightning node written in C, maintained by Blockstream, that follows the shared specs closely and is extended with plugins in almost any language. It works alongside a Bitcoin Core node.",
+ "tell": "Run the newest release, since it had security fixes in late 2026, and treat every plugin as code that can touch your money. Test on regtest, back up as its docs describe, and lock down the RPC and REST access.",
+ "words": "cln c-lightning blockstream plugins lightningd node",
+ "image": "pictures/core-lightning.svg",
+ "url": "https://docs.corelightning.org/docs/home",
+ "aka": [
+  "CLN",
+  "c-lightning"
+ ],
+ "pick": "Lightweight and very customisable through plugins.",
+ "links": [
+  "lightning-node",
+  "bolt12",
+  "bitcoin-core"
+ ],
+ "ready": [
+  {
+   "name": "Core Lightning",
+   "by": "Blockstream and contributors",
+   "url": "https://docs.corelightning.org/docs/home",
+   "code": "https://github.com/ElementsProject/lightning",
+   "licence": "MIT",
+   "note": "C. Some bundled modules differ."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "bitcoin-regtest",
+    "signet"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "shared-object",
+ "topic": "move-deep",
+ "name": "Shared object",
+ "when": "either",
+ "say": "Let everyone use the same pool or counter",
+ "what": "Sui: an object anyone can use in a transaction, such as a market or pool. Changes to one shared object happen one at a time, so a popular one slows down. Sharing is permanent, and Sui itself checks no permissions on it.",
+ "tell": "Sui: create it with transfer::share_object and check in your own code who may do each action (a capability or the sender’s address). Keep it small and split busy state into several objects. Plan a version field before the first upgrade.",
+ "words": "market pool everyone contention consensus congestion",
+ "image": "pictures/shared-object.svg",
+ "url": "https://docs.sui.io/develop/objects/object-ownership/shared",
+ "links": [
+  "owned-object",
+  "capability-pattern",
+  "parallel-execution"
+ ],
+ "pick": "Pick this when strangers must change the same thing.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "front-running"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

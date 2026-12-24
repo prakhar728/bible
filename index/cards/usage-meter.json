@@ -1,0 +1,51 @@
+{
+ "id": "usage-meter",
+ "topic": "saas-parts",
+ "name": "Usage meter",
+ "when": "later",
+ "say": "Show how much of their allowance is left",
+ "what": "A running count of what each account has used, shown as a number or bar and often fed into billing. Count twice or miss events and the bill is wrong, which people notice fast.",
+ "tell": "Record each billable event once, with a unique id so retries don't count twice, and keep the raw events. Show used, allowed and reset date, warn before the limit (start with about 80%), and let the server decide what happens at 100%.",
+ "words": "usage bar remaining consumption metering progress allowance tracker",
+ "image": "pictures/usage-meter.svg",
+ "try": {
+  "off": "pictures/usage-meter-off.svg",
+  "on": "pictures/usage-meter-on.svg",
+  "see": "Same five messages. On, the bar shows the limit coming before it hits."
+ },
+ "links": [
+  "usage-quota",
+  "idem",
+  "usage-based-billing"
+ ],
+ "url": "https://openmeter.io/docs/metering/overview",
+ "ready": [
+  {
+   "name": "OpenMeter",
+   "by": "OpenMeter (Kong)",
+   "url": "https://openmeter.io",
+   "code": "https://github.com/openmeterio/openmeter",
+   "licence": "Apache-2.0",
+   "note": "Counts usage events. Beta; owned by Kong."
+  },
+  {
+   "name": "Lago",
+   "by": "Lago",
+   "url": "https://getlago.com",
+   "code": "https://github.com/getlago/lago",
+   "licence": "AGPL-3.0",
+   "note": "AGPL. Self-host sends usage stats; opt out."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What happens at the limit?",
+   "of": [
+    "usage-quota",
+    "overage",
+    "usage-credits"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

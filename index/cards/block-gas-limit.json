@@ -1,0 +1,28 @@
+{
+ "id": "block-gas-limit",
+ "topic": "evm-deep",
+ "name": "Block gas limit",
+ "when": "later",
+ "say": "Will it even fit in one block?",
+ "what": "Each block has a ceiling on total work, and Ethereum also caps the computing one transaction may do (about 16.7 million gas). A job that needs more can never run, so a loop over a list that keeps growing eventually jams.",
+ "tell": "Never loop over a list users can grow: page through it in batches or let people claim one at a time. Ethereum’s block limit was 60 million in December 2026; upgrades change both the limits and how gas is counted, and other chains differ, so read current values.",
+ "words": "out of gas too big cap batch ceiling 16777216",
+ "image": "pictures/block-gas-limit.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-7825",
+ "links": [
+  "denial-of-service-contract",
+  "gas-report"
+ ],
+ "next": [
+  {
+   "ask": "How do you stay under it?",
+   "of": [
+    "pull-payment",
+    "merkle-airdrop",
+    "gas-optimisation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

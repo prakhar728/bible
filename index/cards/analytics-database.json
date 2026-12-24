@@ -1,0 +1,62 @@
+{
+ "id": "analytics-database",
+ "topic": "data-warehouse",
+ "name": "Analytics database",
+ "aka": [
+  "OLAP database"
+ ],
+ "when": "now",
+ "say": "Where should I crunch all these numbers?",
+ "what": "A database built to add up millions of rows for reports, apart from the one your app saves to. First ask if the data fits in one file on one computer. If it does, you may not need a server or a cloud bill at all.",
+ "tell": "Start small: note how much data there is, how fast it grows and who must query it at once. If one person or job reads it and it fits on one machine, query files with DuckDB. Move to a shared warehouse when several people need the same fresh tables. Keep app writes in the app's database.",
+ "words": "olap database where to put data for reports big data crunch numbers which warehouse reporting engine one file",
+ "image": "pictures/analytics-database.svg",
+ "url": "https://en.wikipedia.org/wiki/Online_analytical_processing",
+ "links": [
+  "data-warehouse",
+  "oltp-vs-olap",
+  "lakehouse"
+ ],
+ "next": [
+  {
+   "ask": "Where will the data live?",
+   "of": [
+    "duckdb",
+    "motherduck",
+    "bigquery",
+    "snowflake",
+    "clickhouse",
+    "databricks",
+    "redshift"
+   ]
+  },
+  {
+   "ask": "How does data get in?",
+   "of": [
+    "dlt-loader",
+    "airbyte",
+    "fivetran",
+    "change-feed-warehouse"
+   ]
+  },
+  {
+   "ask": "What cleans it up?",
+   "of": [
+    "dbt",
+    "sqlmesh"
+   ]
+  },
+  {
+   "ask": "What draws the charts?",
+   "of": [
+    "metabase",
+    "superset",
+    "lightdash",
+    "evidence-dev",
+    "power-bi",
+    "tableau"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

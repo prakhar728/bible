@@ -1,0 +1,23 @@
+{
+ "id": "hot-account",
+ "topic": "solana-deep",
+ "name": "Hot account",
+ "when": "later",
+ "say": "Everyone is queuing on one shared record",
+ "what": "Solana runs transactions side by side only if they don't write the same account. If every user writes one counter or pool, they take turns, and there is a cap on work per written account in each block.",
+ "tell": "Split shared state: an account per user or per market, or several counters you add up later. Mark accounts writable only when you change them. Pay priority fees based on the busy account.",
+ "words": "write lock contention parallel shared counter local fee market slow",
+ "image": "pictures/hot-account.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/core/fees/compute-budget.mdx",
+ "links": [
+  "parallel-execution",
+  "solana-pda",
+  "solana-priority-fee"
+ ],
+ "try": {
+  "off": "pictures/hot-account-off.svg",
+  "on": "pictures/hot-account-on.svg",
+  "see": "Off, everyone waits for one record. On, each writes their own at once."
+ },
+ "colour": "#a793f5"
+}

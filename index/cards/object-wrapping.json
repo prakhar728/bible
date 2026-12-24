@@ -1,0 +1,18 @@
+{
+ "id": "object-wrapping",
+ "topic": "move-deep",
+ "name": "Object wrapping",
+ "when": "either",
+ "say": "Put one item inside another",
+ "what": "Sui: storing an object as a field of another. The inner one can no longer be found by its ID or used directly until it is taken out. Good for locking things up or equipping a character.",
+ "tell": "Sui: make the inner type have store, hold it as a field, Option or vector, and write the function that takes it out again with its permission check. If wallets or explorers must still see it, use a dynamic object field.",
+ "words": "nest inside lock equip wrapped child hide",
+ "image": "pictures/object-wrapping.svg",
+ "url": "https://docs.sui.io/develop/objects/object-ownership/wrapped",
+ "links": [
+  "move-object",
+  "dynamic-field"
+ ],
+ "pick": "Pick this to hide or lock a known item inside another.",
+ "colour": "#56c7c0"
+}

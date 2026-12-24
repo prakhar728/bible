@@ -1,0 +1,29 @@
+{
+ "id": "coin-selection",
+ "topic": "bitcoin-build",
+ "name": "Coin selection",
+ "when": "later",
+ "say": "Which of my coins should pay for this?",
+ "what": "A wallet holds separate pieces of bitcoin and has to pick which ones to spend. The choice changes the fee, how many tiny leftovers pile up, and how much an onlooker can link together.",
+ "tell": "Don't write your own picker: use your wallet library's. Let power users choose coins by hand, warn when a payment would merge coins that shouldn't be linked, and skip pieces that cost more in fees than they are worth.",
+ "words": "picking coin control and bound consolidation inputs wallet algorithm",
+ "image": "pictures/coin-selection.svg",
+ "url": "https://bitcoinops.org/en/topics/coin-selection/",
+ "links": [
+  "utxo",
+  "change-output",
+  "dust"
+ ],
+ "next": [
+  {
+   "ask": "How to make coins harder to link?",
+   "of": [
+    "payjoin",
+    "silent-payment",
+    "coinjoin"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

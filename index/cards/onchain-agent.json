@@ -1,0 +1,51 @@
+{
+ "id": "onchain-agent",
+ "topic": "crypto-ai",
+ "name": "On-chain agent",
+ "when": "either",
+ "say": "A bot that does things on the chain itself",
+ "what": "An AI program that reads a blockchain and sends its own transactions, such as paying or swapping. A wrong or tricked decision moves real money and usually can’t be undone.",
+ "tell": "Run the model off the chain and let it propose transactions through a few narrow tools. Check each one in code against fixed limits and simulate it before signing. Give it its own wallet with a small balance, keep a log, and start on a test network.",
+ "words": "crypto bot autonomous trading wallet defai web3 automate transactions",
+ "image": "pictures/onchain-agent.svg",
+ "url": "https://ethereum.org/en/ai-agents/",
+ "links": [
+  "agent-wallet",
+  "transaction-simulation-agent",
+  "agent-registry"
+ ],
+ "colour": "#ee8db6",
+ "next": [
+  {
+   "ask": "What do you build it with?",
+   "of": [
+    "agentkit-coinbase",
+    "goat-sdk",
+    "eliza-framework"
+   ]
+  },
+  {
+   "ask": "What limits its spending?",
+   "of": [
+    "wallet-policy-engine",
+    "agent-guardrail-onchain"
+   ]
+  },
+  {
+   "ask": "How do you stop a bad send?",
+   "of": [
+    "transaction-simulation-agent",
+    "human-approval"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "prompt-injection",
+    "excessive-agency",
+    "key-compromise"
+   ],
+   "maybe": true
+  }
+ ]
+}

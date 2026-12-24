@@ -1,0 +1,21 @@
+{
+ "id": "pda-bump",
+ "topic": "solana-deep",
+ "name": "Bump seed",
+ "when": "now",
+ "say": "What's that extra number by the address?",
+ "what": "An extra byte added to a program address's seeds until the result has no private key. The search starts at 255 and counts down; the first that works is the canonical bump. Others may also work.",
+ "tell": "Find it once when you create the account, store it in the account, and use the stored value afterwards. Never accept a bump from the caller without checking it is the canonical one. Anchor: seeds and bump.",
+ "words": "canonical bump find_program_address off curve 255",
+ "image": "pictures/pda-bump.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/core/pda/pda-derivation.mdx",
+ "links": [
+  "solana-pda",
+  "pda-signer",
+  "account-substitution"
+ ],
+ "aka": [
+  "Canonical bump"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "dependabot",
+ "topic": "ci-cd",
+ "name": "Dependabot",
+ "when": "either",
+ "say": "Tell me when my packages need updating",
+ "what": "GitHub's built-in bot that opens pull requests to update libraries and actions, including security fixes. A pull request isn't proof the update is safe: run your tests and read the notes.",
+ "tell": "Add .github/dependabot.yml with each package ecosystem, including github-actions, and turn on security updates. Group small updates to cut noise, keep the waiting period for brand-new releases, and don't auto-merge without good tests.",
+ "words": "github bot update libraries security dependabot.yml outdated",
+ "image": "pictures/dependabot.svg",
+ "url": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-version-updates",
+ "links": [
+  "dependency-scanning",
+  "dependency",
+  "pinned-action"
+ ],
+ "pick": "Pick this if you're on GitHub and want the least setup.",
+ "ready": [
+  {
+   "name": "dependabot-core",
+   "by": "GitHub",
+   "url": "https://docs.github.com/en/code-security/dependabot",
+   "code": "https://github.com/dependabot/dependabot-core",
+   "licence": "MIT",
+   "note": "The engine behind GitHub’s Dependabot."
+  }
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What gates each update?",
+   "of": [
+    "required-check",
+    "unit-test"
+   ],
+   "maybe": true
+  }
+ ]
+}

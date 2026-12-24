@@ -1,0 +1,19 @@
+{
+ "id": "calldata",
+ "topic": "evm-deep",
+ "name": "Calldata",
+ "when": "later",
+ "say": "The raw data I send with my call",
+ "what": "The bytes sent along with a call: which function, plus its inputs. A contract can read them but not change them. Every byte costs gas, which matters on rollups that post it to Ethereum.",
+ "tell": "For large array, bytes or string inputs of external functions that you only read, declare them calldata instead of memory so they are not copied. Keep inputs small: send a hash or a Merkle proof rather than a long list.",
+ "words": "input data msg.data arguments read only bytes hex payload",
+ "image": "pictures/calldata.svg",
+ "url": "https://docs.soliditylang.org/en/latest/types.html#data-location",
+ "links": [
+  "function-selector",
+  "abi",
+  "memory-vs-storage"
+ ],
+ "pick": "Pick this for inputs you only read and never change.",
+ "colour": "#56c7c0"
+}

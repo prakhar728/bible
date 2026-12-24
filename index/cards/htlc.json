@@ -1,0 +1,21 @@
+{
+ "id": "htlc",
+ "topic": "bitcoin-build",
+ "name": "Hash time-locked contract",
+ "when": "later",
+ "say": "Pay only if they show the secret in time",
+ "what": "A coin locked two ways: the receiver gets it by revealing a secret number before a deadline; after that, the sender can take it back. Lightning payments and swaps are built on it.",
+ "tell": "Use a tested library rather than writing the script. Give each hop or chain a shorter deadline than the one before, leave time for blocks to be slow, and watch the chain: someone must act before the deadline.",
+ "words": "htlc hash lock preimage deadline conditional payment",
+ "image": "pictures/htlc.svg",
+ "url": "https://bitcoinops.org/en/topics/htlc/",
+ "aka": [
+  "HTLC"
+ ],
+ "links": [
+  "atomic-swap",
+  "submarine-swap",
+  "timelock-bitcoin"
+ ],
+ "colour": "#f5a25d"
+}

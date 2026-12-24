@@ -1,0 +1,27 @@
+{
+ "id": "library-solidity",
+ "topic": "evm-deep",
+ "name": "Solidity library",
+ "when": "later",
+ "say": "Write a helper once, use it everywhere",
+ "what": "A bundle of reusable functions with no storage of its own. Internal ones are copied into your contract when compiled; public ones live at a separate address and are run with delegatecall.",
+ "tell": "Put shared, stateless logic in a library with internal functions, and attach it with using X for Y. Use an audited library before writing your own maths or token handling, and pin its version.",
+ "words": "using for reusable code helper functions shared safeerc20 linking",
+ "image": "pictures/library-solidity.svg",
+ "url": "https://docs.soliditylang.org/en/latest/contracts.html#libraries",
+ "links": [
+  "delegatecall",
+  "inheritance-solidity"
+ ],
+ "pick": "Pick this to share helper functions that keep no data of their own.",
+ "next": [
+  {
+   "ask": "Which ready-made library?",
+   "of": [
+    "openzeppelin-contracts",
+    "solady"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

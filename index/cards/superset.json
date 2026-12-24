@@ -1,0 +1,40 @@
+{
+ "id": "superset",
+ "topic": "data-warehouse",
+ "name": "Apache Superset",
+ "when": "either",
+ "say": "Free dashboards with every chart type",
+ "what": "An open-source dashboard tool with many chart types and a strong SQL editor, run by the Apache Software Foundation. It suits teams with SQL skills. Setting it up and upgrading it is more work than with friendlier tools.",
+ "tell": "Install the driver for your database, connect with a read-only user and enforce row limits there, not only in Superset. Change the default secret key, use roles for access, and keep it updated, since security fixes are published regularly.",
+ "words": "dashboard bi open source charts lab visualisation self hosted apache",
+ "image": "pictures/superset.svg",
+ "url": "https://superset.apache.org/user-docs/intro/",
+ "pick": "Pick this for a free, self-hosted tool that SQL users drive.",
+ "ready": [
+  {
+   "name": "Apache Superset",
+   "by": "Apache Software Foundation",
+   "url": "https://superset.apache.org",
+   "code": "https://github.com/apache/superset",
+   "licence": "Apache-2.0",
+   "note": "Many chart types and a SQL editor."
+  }
+ ],
+ "links": [
+  "business-intelligence",
+  "embedded-analytics",
+  "metabase"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "data-freshness",
+    "schema-drift",
+    "query-cost"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

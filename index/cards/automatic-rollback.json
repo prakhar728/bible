@@ -1,0 +1,59 @@
+{
+ "id": "automatic-rollback",
+ "topic": "ci-cd",
+ "name": "Automatic rollback",
+ "when": "later",
+ "say": "If the update breaks, undo it by itself",
+ "what": "After a release the system watches health checks or error rates and returns to the last good version if they go bad. It only catches what it measures, and it won't undo database changes.",
+ "tell": "Choose a few signals that mean users are hurting, such as error rate and failed health checks, with a threshold and a time window. Tell a person when it fires. Keep database changes working with the old version, and test the rollback on purpose.",
+ "words": "auto undo deploy failing checks error spike alarm progressive delivery abort",
+ "image": "pictures/automatic-rollback.svg",
+ "try": {
+  "off": "pictures/automatic-rollback-off.svg",
+  "on": "pictures/automatic-rollback-on.svg",
+  "see": "A bad release pushes errors up. On, it goes back to v1 and errors fall."
+ },
+ "url": "https://docs.aws.amazon.com/codedeploy/latest/userguide/deployments-rollback-and-redeploy.html",
+ "links": [
+  "rollback",
+  "canary-release",
+  "expand-contract"
+ ],
+ "ready": [
+  {
+   "name": "Argo Rollouts",
+   "by": "Argo Project",
+   "url": "https://argo-rollouts.readthedocs.io/en/stable/features/analysis/",
+   "code": "https://github.com/argoproj/argo-rollouts",
+   "licence": "Apache-2.0",
+   "note": "Kubernetes. Aborts on bad metrics."
+  },
+  {
+   "name": "Flagger",
+   "by": "Flux project",
+   "url": "https://docs.flagger.app/",
+   "code": "https://github.com/fluxcd/flagger",
+   "licence": "Apache-2.0",
+   "note": "Kubernetes. Shifts traffic, then reverts."
+  }
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "How do you roll out?",
+   "of": [
+    "canary-release",
+    "blue-green-deployment"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What if the database changes?",
+   "of": [
+    "expand-contract",
+    "zero-downtime-migration"
+   ],
+   "maybe": true
+  }
+ ]
+}

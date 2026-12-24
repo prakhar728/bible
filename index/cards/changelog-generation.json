@@ -1,0 +1,47 @@
+{
+ "id": "changelog-generation",
+ "topic": "ci-cd",
+ "name": "Generated changelog",
+ "when": "later",
+ "say": "Write the list of changes for me",
+ "what": "A list of what changed, built from commit messages or merged pull request titles. It saves typing and misses nothing that was recorded, but vague titles give vague notes.",
+ "tell": "Generate notes from pull request titles or Conventional Commits, group them into breaking changes, new features and fixes, and leave out noise such as dependency bumps. Have a person rewrite the important lines in words users understand.",
+ "words": "release notes what changed auto history git-cliff release drafter",
+ "image": "pictures/changelog-generation.svg",
+ "url": "https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes",
+ "links": [
+  "changelog-page",
+  "conventional-commits",
+  "release-tag"
+ ],
+ "ready": [
+  {
+   "name": "git-cliff",
+   "by": "orhun",
+   "url": "https://git-cliff.org",
+   "code": "https://github.com/orhun/git-cliff",
+   "licence": "Apache-2.0",
+   "note": "Any language. Builds from git history."
+  },
+  {
+   "name": "Release Drafter",
+   "by": "release-drafter",
+   "url": "https://github.com/release-drafter/release-drafter",
+   "code": "https://github.com/release-drafter/release-drafter",
+   "licence": "ISC",
+   "note": "Drafts GitHub releases from pull requests."
+  }
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Should a tool also set the version?",
+   "of": [
+    "release-please",
+    "semantic-release",
+    "changesets"
+   ],
+   "maybe": true
+  }
+ ]
+}

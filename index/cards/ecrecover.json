@@ -1,0 +1,28 @@
+{
+ "id": "ecrecover",
+ "topic": "evm-deep",
+ "name": "ecrecover",
+ "when": "later",
+ "say": "Check who signed this, on chain",
+ "what": "A built-in that works out which address produced a signature. It returns zero when it fails, accepts a twin form of the same signature, and cannot check smart contract wallets.",
+ "tell": "Use a tested wrapper (OpenZeppelin SignatureChecker or ECDSA) rather than raw ecrecover, bind the message to chain, contract and a one-time number, and keep the signature scheme easy to swap: check current guidance on elliptic curves.",
+ "words": "verify signature recover signer v s offchain approval",
+ "image": "pictures/ecrecover.svg",
+ "url": "https://docs.soliditylang.org/en/latest/units-and-global-variables.html#mathematical-and-cryptographic-functions",
+ "links": [
+  "typed-data-signing",
+  "erc-1271",
+  "post-quantum"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "signature-replay",
+    "signature-malleability"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "program-upgrade-authority",
+ "topic": "solana-deep",
+ "name": "Upgrade authority",
+ "when": "now",
+ "say": "Who can change my program after launch?",
+ "what": "A Solana program can be replaced by whoever holds its upgrade authority, often the wallet that deployed it. One stolen key can swap in any code. Removing the authority freezes the program forever.",
+ "tell": "Before real money, move the authority off the deploy laptop to a multisig, with a delay if possible. Make it final only when you are sure you will never need a fix. Check with solana program show.",
+ "words": "upgradeable deploy key immutable final replace code admin",
+ "image": "pictures/program-upgrade-authority.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/core/programs/program-deployment.mdx",
+ "links": [
+  "upgradeable-contract",
+  "verifiable-build-solana",
+  "key-compromise"
+ ],
+ "next": [
+  {
+   "ask": "How do you guard the key?",
+   "of": [
+    "squads-multisig",
+    "timelock"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "key-compromise",
+    "rug-pull"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do people know it is your code?",
+   "of": [
+    "verifiable-build-solana"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "segwit",
+ "topic": "bitcoin-build",
+ "name": "SegWit",
+ "when": "now",
+ "say": "Make my Bitcoin payments cheaper to send",
+ "what": "Short for segregated witness: signatures sit in their own part of a transaction, which counts for less towards block space. So fees are lower. It also lets a payment's ID stay fixed while it waits.",
+ "tell": "Use native SegWit (bc1q) or Taproot (bc1p) for new wallets and avoid the old address types. Let your library work out size in virtual bytes, and check that the sites you pay can send to the address type you hand out.",
+ "words": "segregated bc1q bech32 native discount virtual bytes cheaper fees",
+ "image": "pictures/segwit.svg",
+ "url": "https://bitcoinops.org/en/topics/segregated-witness/",
+ "links": [
+  "taproot",
+  "signature-malleability",
+  "fee-estimation-bitcoin"
+ ],
+ "seen": "Addresses that start with bc1q.",
+ "try": {
+  "off": "pictures/segwit-off.svg",
+  "on": "pictures/segwit-on.svg",
+  "see": "The signature moves to its own pocket, and the weight that sets the fee drops."
+ },
+ "pick": "The safe default: widely supported bc1q addresses.",
+ "colour": "#f5a25d"
+}

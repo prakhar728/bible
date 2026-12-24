@@ -1,0 +1,23 @@
+{
+ "id": "ci-oidc",
+ "topic": "ci-cd",
+ "name": "Keyless deploy",
+ "when": "later",
+ "say": "Deploy without saving a cloud password",
+ "what": "The pipeline proves which repository and job it is with a signed token, and the cloud hands back a pass that soon expires. No stored key to steal. A loose trust rule lets the wrong jobs in.",
+ "tell": "Set up OpenID Connect between the CI service and your cloud. In the trust rule, check the audience and limit the subject to one repository and one branch or environment. GitHub: give only the deploy job id-token: write. Then delete the old stored keys.",
+ "words": "oidc short-lived token federation azure gcp role no keys",
+ "image": "pictures/ci-oidc.svg",
+ "try": {
+  "off": "pictures/ci-oidc-off.svg",
+  "on": "pictures/ci-oidc-on.svg",
+  "see": "Off, a saved key that never expires. On, a pass that soon runs out."
+ },
+ "url": "https://docs.github.com/en/actions/concepts/security/openid-connect",
+ "links": [
+  "ci-secret",
+  "trusted-publishing",
+  "oidc"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,58 @@
+{
+ "id": "ci-pipeline",
+ "topic": "ci-cd",
+ "name": "CI pipeline",
+ "when": "now",
+ "say": "Check, build and ship my code by itself",
+ "what": "The chain of steps a server runs after each push: check, build, deploy. Continuous integration is the habit of merging and testing often; this is the machinery, and it can ship too. A failed step normally stops the rest.",
+ "tell": "Write the pipeline as a file in the repository: install from the lockfile, check, test, build once, then deploy that same build. Give each job only the secrets it needs. Start with one short pipeline and add steps when something hurts.",
+ "words": "build stages jobs steps devops push deploy automatically",
+ "image": "pictures/ci-pipeline.svg",
+ "url": "https://about.gitlab.com/topics/ci-cd/cicd-pipeline/",
+ "links": [
+  "continuous-integration",
+  "required-check",
+  "workflow-file"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Which service runs it?",
+   "of": [
+    "github-actions",
+    "gitlab-ci",
+    "circleci",
+    "buildkite",
+    "jenkins"
+   ]
+  },
+  {
+   "ask": "How does it go live?",
+   "of": [
+    "continuous-deployment",
+    "manual-approval",
+    "rolling-update",
+    "blue-green-deployment",
+    "canary-release"
+   ]
+  },
+  {
+   "ask": "How do you undo a bad release?",
+   "of": [
+    "rollback",
+    "automatic-rollback",
+    "feature-flag"
+   ]
+  },
+  {
+   "ask": "Who writes versions and notes?",
+   "of": [
+    "release-please",
+    "semantic-release",
+    "changesets",
+    "changelog-generation"
+   ],
+   "maybe": true
+  }
+ ]
+}

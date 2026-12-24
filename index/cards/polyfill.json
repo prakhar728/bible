@@ -1,0 +1,28 @@
+{
+ "id": "polyfill",
+ "topic": "web-platform",
+ "name": "Polyfill",
+ "when": "later",
+ "say": "Fake a new feature in an old browser",
+ "what": "Code that supplies a missing browser feature, so the rest of your code can act as if it were there. It adds weight, and some things, like hardware access, can't be faked.",
+ "tell": "Check for the feature first and load the polyfill only where it is missing. Pin the version and serve it yourself rather than from an unknown domain. Remove it once your supported browsers all have the feature.",
+ "words": "shim backport old browser legacy support missing method core-js transpile",
+ "image": "pictures/polyfill.svg",
+ "links": [
+  "baseline-support",
+  "progressive-enhancement"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Glossary/Polyfill",
+ "pick": "Pick this when old browsers must run the very same code.",
+ "ready": [
+  {
+   "name": "core-js",
+   "by": "Denis Pushkarev",
+   "url": "https://core-js.io",
+   "code": "https://github.com/zloirock/core-js",
+   "licence": "MIT",
+   "note": "For newer JavaScript built-ins."
+  }
+ ],
+ "colour": "#74a9f7"
+}

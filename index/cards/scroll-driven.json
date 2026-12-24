@@ -1,0 +1,24 @@
+{
+ "id": "scroll-driven",
+ "topic": "web-platform",
+ "name": "Scroll-driven animation",
+ "when": "later",
+ "say": "Tie an animation to how far they scroll",
+ "what": "CSS where scrolling, not the clock, moves the animation: a reading bar, or pictures that fade in as they arrive. Newer: older browsers lack it, so the page must read fine without.",
+ "tell": "Use normal @keyframes, then set animation-timeline: scroll() or view() after the animation shorthand, which resets it. Wrap it in @supports (animation-timeline: view()) and prefers-reduced-motion: no-preference.",
+ "words": "animation-timeline scroll css view timeline reading indicator",
+ "image": "pictures/scroll-driven.svg",
+ "try": {
+  "off": "pictures/scroll-driven-off.svg",
+  "on": "pictures/scroll-driven-on.svg",
+  "see": "The page scrolls. Off, the top bar stays empty. On, it fills as you read."
+ },
+ "links": [
+  "scroll-triggered-animation",
+  "parallax",
+  "web-animations"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations",
+ "pick": "Pick this when the scroll position should steer the movement.",
+ "colour": "#74a9f7"
+}

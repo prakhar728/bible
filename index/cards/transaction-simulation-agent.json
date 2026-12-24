@@ -1,0 +1,24 @@
+{
+ "id": "transaction-simulation-agent",
+ "topic": "crypto-ai",
+ "name": "Simulate before sign",
+ "when": "now",
+ "say": "Make my bot dry-run it before signing",
+ "what": "The agent runs each transaction on a copy of the chain, and code compares what would change with what was meant before signing. The real result can differ if the chain moves or a contract detects the test.",
+ "tell": "Before every signature, simulate with the same sender and data. Have plain code, not the model, check balance changes, approvals and recipients against the intent, and refuse on any surprise or failed call. Add minimum-received limits in the transaction itself, since the chain can change.",
+ "words": "agent preflight check balance changes tenderly eth_simulatev1 safety before signing",
+ "image": "pictures/transaction-simulation-agent.svg",
+ "try": {
+  "off": "pictures/transaction-simulation-agent-off.svg",
+  "on": "pictures/transaction-simulation-agent-on.svg",
+  "see": "A trap transaction. On, a practice run shows the loss first."
+ },
+ "url": "https://docs.tenderly.co/simulations/overview",
+ "links": [
+  "simulation-transaction",
+  "wallet-policy-engine",
+  "human-approval"
+ ],
+ "colour": "#ee8db6",
+ "pick": "Pick this to catch surprises automatically, on every send."
+}

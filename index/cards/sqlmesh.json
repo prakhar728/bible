@@ -1,0 +1,44 @@
+{
+ "id": "sqlmesh",
+ "topic": "data-warehouse",
+ "name": "SQLMesh",
+ "when": "either",
+ "say": "Try a table change before the real thing",
+ "what": "A tool for building report tables from SQL or Python that first shows what a change will affect and lets you try it in a separate environment. It can run many dbt projects. Its community and add-ons are much smaller than dbt's.",
+ "tell": "SQLMesh: keep models in version control, give each change its own virtual environment, read the plan output before applying it, and add audits and unit tests on important models. It is now a Linux Foundation project; check its current docs for your engine before moving a dbt project over.",
+ "words": "transformation models plan apply environments dbt-compatible alternative tobiko",
+ "image": "pictures/sqlmesh.svg",
+ "url": "https://sqlmesh.readthedocs.io/en/stable/",
+ "pick": "Pick this if you want to preview changes before they touch data.",
+ "ready": [
+  {
+   "name": "SQLMesh",
+   "by": "SQLMesh project",
+   "url": "https://sqlmesh.readthedocs.io/en/stable/",
+   "code": "https://github.com/SQLMesh/sqlmesh",
+   "licence": "Apache-2.0",
+   "note": "SQL and Python; reads many dbt projects."
+  }
+ ],
+ "links": [
+  "dbt",
+  "data-quality-test",
+  "medallion"
+ ],
+ "next": [
+  {
+   "ask": "Where does it run?",
+   "of": [
+    "duckdb",
+    "bigquery",
+    "snowflake",
+    "databricks",
+    "redshift",
+    "motherduck",
+    "clickhouse",
+    "trino"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

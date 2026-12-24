@@ -1,0 +1,29 @@
+{
+ "id": "trusted-publishing",
+ "topic": "ci-cd",
+ "name": "Trusted publishing",
+ "when": "later",
+ "say": "Publish my package without a token",
+ "what": "A package registry such as npm or PyPI is told which pipeline may publish, and checks a short-lived signed token from it. No publish token to leak. Anyone who can change that pipeline can still publish.",
+ "tell": "On the registry, add a trusted publisher with your exact repository and workflow file name. Let only that job request the identity token, protect the release branch or environment, then revoke old publish tokens. Check which CI services and runners the registry supports.",
+ "words": "pypi publish oidc release library tokenless registry upload",
+ "image": "pictures/trusted-publishing.svg",
+ "url": "https://docs.npmjs.com/trusted-publishers/",
+ "links": [
+  "ci-oidc",
+  "provenance-attestation",
+  "supply-chain-attack"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "How do versions get numbered?",
+   "of": [
+    "release-please",
+    "semantic-release",
+    "changesets"
+   ],
+   "maybe": true
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "noise-suppression-voice",
+ "topic": "voice-ai",
+ "name": "Noise suppression",
+ "when": "later",
+ "say": "Ignore the TV and people behind them",
+ "what": "Cleans the caller’s audio before the bot hears it. Some filters remove steady noise like fans; “voice isolation” also turns down other people talking. It can also clip the voice you wanted.",
+ "tell": "Clean incoming audio before turn detection and speech-to-text. Use voice isolation when one person should be heard, plain noise suppression when several should. Do not stack two filters. Compare accuracy with the filter on and off, using your own noisy recordings.",
+ "words": "voice isolation background noise cancellation tv crowd street krisp filter clean audio",
+ "image": "pictures/noise-suppression-voice.svg",
+ "url": "https://docs.livekit.io/transport/media/noise-cancellation/",
+ "try": {
+  "off": "pictures/noise-suppression-voice-off.svg",
+  "on": "pictures/noise-suppression-voice-on.svg",
+  "see": "TV noise (white) mixes with the voice. On, it is filtered out."
+ },
+ "aka": [
+  "Voice isolation",
+  "Noise cancellation"
+ ],
+ "links": [
+  "noise",
+  "echo-cancellation",
+  "voice-activity-detection"
+ ],
+ "colour": "#ee8db6"
+}

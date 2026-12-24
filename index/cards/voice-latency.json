@@ -1,0 +1,33 @@
+{
+ "id": "voice-latency",
+ "topic": "voice-ai",
+ "name": "Voice latency",
+ "when": "now",
+ "say": "Why is there a gap before it answers?",
+ "what": "The wait between you finishing and the app starting to speak: hearing you, deciding you are done, thinking, then making sound. People notice gaps quickly in talk, and a long one feels like a dropped call.",
+ "tell": "Measure from the end of the user’s speech to the first sound back, and time each stage separately. Aim for under about one second (LiveKit’s guide). Stream every stage, keep replies short, and test on real phone calls, not only your own laptop.",
+ "words": "lag slow response awkward pause time to first audio voice to voice ttfa",
+ "image": "pictures/voice-latency.svg",
+ "url": "https://docs.retellai.com/reliability/troubleshoot-latency",
+ "aka": [
+  "Response latency"
+ ],
+ "links": [
+  "latency-first-token",
+  "turn-detection",
+  "streaming"
+ ],
+ "next": [
+  {
+   "ask": "How do you shrink or hide the wait?",
+   "of": [
+    "streaming",
+    "turn-detection",
+    "filler-response",
+    "realtime-speech-model"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

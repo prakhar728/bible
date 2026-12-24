@@ -1,0 +1,18 @@
+{
+ "id": "witness-pattern",
+ "topic": "move-deep",
+ "name": "Witness pattern",
+ "when": "later",
+ "say": "Prove this request came from my module",
+ "what": "Mostly Sui: a module shows it owns a type by making a value of it, which outsiders can’t do. Libraries use it to let only you create things for your type. Sui’s one-time witness can exist only once, at publish.",
+ "tell": "Declare an empty struct with drop, construct it only inside your module, and pass it to the library function. Never return it from a public function. Sui one-time: name it after the module in capitals, no fields, and receive it in init.",
+ "words": "otw one-time proof of type authorisation phantom publisher",
+ "image": "pictures/witness-pattern.svg",
+ "url": "https://move-book.com/programmability/witness-pattern",
+ "links": [
+  "move-generics",
+  "move-coin-type"
+ ],
+ "pick": "Pick this to prove which module is asking.",
+ "colour": "#56c7c0"
+}

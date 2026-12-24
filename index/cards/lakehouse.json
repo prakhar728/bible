@@ -1,0 +1,47 @@
+{
+ "id": "lakehouse",
+ "topic": "data-warehouse",
+ "name": "Lakehouse",
+ "when": "later",
+ "say": "Can my pile of files act like a database?",
+ "what": "Cheap file storage, like a data lake, plus a table layer that gives it warehouse manners: safe updates, fixed columns and old versions. Several tools can read the same tables. You now have files, a table format and a catalog to look after.",
+ "tell": "Use one only when files are already the home of the data or several engines must share it. Keep tables in an open format (Apache Iceberg or Delta Lake), pick one catalog to own the table list, schedule file compaction and old-version cleanup, and set who can read the storage directly.",
+ "words": "files with tables open table format warehouse on s3",
+ "image": "pictures/lakehouse.svg",
+ "url": "https://docs.databricks.com/aws/en/lakehouse/",
+ "links": [
+  "data-lake",
+  "data-warehouse",
+  "table-catalog"
+ ],
+ "next": [
+  {
+   "ask": "Which table format?",
+   "of": [
+    "apache-iceberg",
+    "delta-lake",
+    "ducklake"
+   ]
+  },
+  {
+   "ask": "Which engine reads it?",
+   "of": [
+    "databricks",
+    "trino",
+    "spark",
+    "duckdb"
+   ]
+  },
+  {
+   "ask": "What keeps it tidy?",
+   "of": [
+    "table-catalog",
+    "table-compaction",
+    "table-time-travel",
+    "medallion"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

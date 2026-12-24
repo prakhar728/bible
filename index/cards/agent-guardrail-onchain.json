@@ -1,0 +1,43 @@
+{
+ "id": "agent-guardrail-onchain",
+ "topic": "crypto-ai",
+ "name": "Agent spending guard",
+ "when": "later",
+ "say": "Make the chain itself cap my bot’s spending",
+ "what": "A smart contract holds the money and lets the agent spend only within set rules, such as an amount per day or a list of addresses. It holds even if the bot is fooled, but a bug in the rules is a hole.",
+ "tell": "Keep the funds in a smart account the owner controls, and give the agent limited rights the owner can remove at once. Test that over-limit calls fail. Safe: the Allowance module caps each token per period but not recipients; Zodiac Roles can also limit targets and functions.",
+ "words": "bot budget cap on-chain guard zodiac roles allowance module daily limit agent leash",
+ "image": "pictures/agent-guardrail-onchain.svg",
+ "try": {
+  "off": "pictures/agent-guardrail-onchain-off.svg",
+  "on": "pictures/agent-guardrail-onchain-on.svg",
+  "see": "The bot keeps sending coins. On, the contract shuts after two."
+ },
+ "url": "https://docs.safefoundation.org/smart-account/modules",
+ "links": [
+  "agent-spending-policy",
+  "spending-limit-wallet",
+  "session-key"
+ ],
+ "pick": "The limit must hold even if your own servers are hacked.",
+ "colour": "#ee8db6",
+ "next": [
+  {
+   "ask": "Which chain?",
+   "of": [
+    "base",
+    "ethereum",
+    "arbitrum",
+    "polygon"
+   ]
+  },
+  {
+   "ask": "How do agents find each other?",
+   "of": [
+    "agent-registry",
+    "near-intents"
+   ],
+   "maybe": true
+  }
+ ]
+}

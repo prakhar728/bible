@@ -1,0 +1,42 @@
+{
+ "id": "ldk",
+ "topic": "bitcoin-build",
+ "name": "LDK",
+ "when": "either",
+ "say": "Build Lightning right into my own app",
+ "what": "Lightning Development Kit: a Rust library with the channel and payment logic, where you choose how it stores data, reads the chain and holds keys. More freedom, and more for you to get right. LDK Node is a ready-wired version.",
+ "tell": "Start with LDK Node unless you need your own parts. Persist channel state safely before acting on it, never restore stale state, keep the app able to watch the chain, and stay on the newest release.",
+ "words": "lightning development kit library embed ldk node",
+ "image": "pictures/ldk.svg",
+ "url": "https://lightningdevkit.org/",
+ "aka": [
+  "Lightning Dev Kit",
+  "rust-lightning"
+ ],
+ "pick": "A wallet or custom node where you write the code.",
+ "links": [
+  "lightning-node",
+  "bitcoin-dev-kit",
+  "channel-backup"
+ ],
+ "ready": [
+  {
+   "name": "rust-lightning",
+   "by": "LDK contributors",
+   "url": "https://lightningdevkit.org/",
+   "code": "https://github.com/lightningdevkit/rust-lightning",
+   "licence": "MIT",
+   "note": "Rust library. MIT or Apache-2.0."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "bitcoin-regtest",
+    "signet"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

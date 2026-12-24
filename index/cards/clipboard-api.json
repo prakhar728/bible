@@ -1,0 +1,18 @@
+{
+ "id": "clipboard-api",
+ "topic": "web-platform",
+ "name": "Clipboard API",
+ "when": "later",
+ "say": "Let people paste a screenshot straight in",
+ "what": "How a page reads and writes the clipboard: text, and also pictures. Writing is easy; reading is guarded, and browsers may show a prompt first. It needs HTTPS. All major browsers have it.",
+ "tell": "For pasting, listen for the paste event and read event.clipboardData, which needs no extra permission. To copy, call navigator.clipboard.writeText or write from a click. Only use readText or read for a real Paste button, and handle refusal.",
+ "words": "paste image copy screenshot ctrl v cmd v cut pasteboard clipboard access",
+ "image": "pictures/clipboard-api.svg",
+ "links": [
+  "copy-button",
+  "drag-and-drop-upload",
+  "permission-prompt"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Clipboard_API",
+ "colour": "#74a9f7"
+}

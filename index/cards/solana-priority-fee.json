@@ -1,0 +1,24 @@
+{
+ "id": "solana-priority-fee",
+ "topic": "solana-deep",
+ "name": "Solana priority fee",
+ "when": "now",
+ "say": "Pay extra so Solana picks mine first",
+ "what": "An optional extra paid to the block's leader so your transaction is scheduled sooner. On legacy and v0 it is price per unit times the limit you asked for, not what you used. It is charged even if the transaction fails.",
+ "tell": "Read recent prices with getRecentPrioritizationFees or your provider's fee estimate for the accounts you write to, set a ceiling, and set a tight compute limit. v1 takes one total in lamports instead of a price per unit.",
+ "words": "prioritization fee micro lamports setcomputeunitprice tip congestion",
+ "image": "pictures/solana-priority-fee.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/core/fees/fee-structure.mdx",
+ "links": [
+  "priority-fee",
+  "compute-budget",
+  "jito-bundle"
+ ],
+ "pick": "The usual first step when transactions are slow to land.",
+ "try": {
+  "off": "pictures/solana-priority-fee-off.svg",
+  "on": "pictures/solana-priority-fee-on.svg",
+  "see": "Off, yours waits at the back. On, the extra coin moves it to the front."
+ },
+ "colour": "#a793f5"
+}

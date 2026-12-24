@@ -1,0 +1,38 @@
+{
+ "id": "changesets",
+ "topic": "ci-cd",
+ "name": "Changesets",
+ "when": "later",
+ "say": "Let each change say how big it is",
+ "what": "With each change you add a small file saying which packages it affects, how big the change is and what to tell users. Later these are combined into new versions and notes. People can forget the file.",
+ "tell": "Add Changesets and ask for a changeset file in every pull request that changes a published package; check for it in CI. Let a release pull request gather them, review the versions and notes there, then publish on merge.",
+ "words": "changeset version packages workspaces bump notes releases library",
+ "image": "pictures/changesets.svg",
+ "url": "https://github.com/changesets/changesets",
+ "links": [
+  "semantic-versioning",
+  "monorepo",
+  "trusted-publishing"
+ ],
+ "pick": "Pick this for a JavaScript monorepo with several packages.",
+ "ready": [
+  {
+   "name": "Changesets",
+   "by": "Changesets",
+   "url": "https://changesets.dev",
+   "code": "https://github.com/changesets/changesets",
+   "licence": "MIT",
+   "note": "For JavaScript packages and monorepos."
+  }
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "How do you publish safely?",
+   "of": [
+    "trusted-publishing",
+    "ci-secret"
+   ]
+  }
+ ]
+}

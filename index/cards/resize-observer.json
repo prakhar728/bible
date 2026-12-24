@@ -1,0 +1,24 @@
+{
+ "id": "resize-observer",
+ "topic": "web-platform",
+ "name": "Resize Observer",
+ "when": "later",
+ "say": "Redraw my chart when its box changes size",
+ "what": "Tells your code when one element changes size, for any reason: a sidebar opening, text wrapping, a phone turning. Window resize events miss many of these. All major browsers have it.",
+ "tell": "Observe the container, read entry.contentBoxSize and redraw from that. Avoid changing the observed element's own size in the callback, or it can loop. If only styling must change, use a container query instead.",
+ "words": "element size changed responsive canvas chart redraw width watch box",
+ "image": "pictures/resize-observer.svg",
+ "try": {
+  "off": "pictures/resize-observer-off.svg",
+  "on": "pictures/resize-observer-on.svg",
+  "see": "A panel opens and squeezes the chart. Off, it gets cut off. On, it redraws to fit."
+ },
+ "links": [
+  "container-query",
+  "intersection-observer",
+  "html-canvas"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Resize_Observer_API",
+ "pick": "Pick this if a script needs the size, as for canvas or charts.",
+ "colour": "#74a9f7"
+}

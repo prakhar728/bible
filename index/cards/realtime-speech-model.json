@@ -1,0 +1,41 @@
+{
+ "id": "realtime-speech-model",
+ "topic": "voice-ai",
+ "name": "Realtime speech model",
+ "when": "either",
+ "say": "One AI that hears me and talks right back",
+ "what": "A single model takes in sound and answers in sound, with no text step you control. It replies quickly and can hear tone. You get less say over exact wording, and its transcript can arrive late. It is not a voice changer.",
+ "tell": "Stream microphone audio straight to a realtime voice model and play its audio back. Stop playback when the user talks. Check amounts, names and bookings in your own code before acting, and if exact scripted lines matter, use a speech-to-text, model, text-to-speech chain instead.",
+ "words": "realtime voice api native audio live model talk to gpt gemini live full duplex s2s",
+ "image": "pictures/realtime-speech-model.svg",
+ "url": "https://developers.openai.com/api/docs/guides/voice-agents",
+ "aka": [
+  "Speech-to-speech model",
+  "Native audio model"
+ ],
+ "links": [
+  "voice-pipeline",
+  "speech-to-speech",
+  "barge-in"
+ ],
+ "pick": "Pick this when quick, natural talk matters more than control.",
+ "next": [
+  {
+   "ask": "What connects it to callers?",
+   "of": [
+    "livekit",
+    "pipecat"
+   ]
+  },
+  {
+   "ask": "How do you make it feel natural?",
+   "of": [
+    "barge-in",
+    "turn-detection",
+    "voice-prompting"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

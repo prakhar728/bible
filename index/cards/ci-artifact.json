@@ -1,0 +1,22 @@
+{
+ "id": "ci-artifact",
+ "topic": "ci-cd",
+ "name": "Build artefact",
+ "when": "later",
+ "say": "Keep the file my build made",
+ "what": "A file a pipeline run produces and saves: an app, a package, logs, a test report. Later jobs or people can download it. It is not a cache, and services delete it after a set time.",
+ "tell": "Upload what later jobs or people need, give it a name that includes the version or commit, and set how long to keep it. Build once and deploy that same artefact to every environment. Never put secrets or .env files inside.",
+ "words": "build output binary download upload-artifact package apk exe report keep",
+ "image": "pictures/ci-artifact.svg",
+ "url": "https://docs.github.com/en/actions/concepts/workflows-and-actions/workflow-artifacts",
+ "links": [
+  "ci-pipeline",
+  "build-cache",
+  "provenance-attestation"
+ ],
+ "aka": [
+  "Build artifact",
+  "Workflow artifact"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "transaction-pinning",
+ "topic": "bitcoin-build",
+ "name": "Transaction pinning",
+ "when": "later",
+ "say": "Someone blocks my fee bump on purpose",
+ "what": "In a payment two people can both change, one of them attaches something that makes raising the fee very expensive or impossible. In Lightning, a delay like that can cost money if a deadline passes.",
+ "tell": "In multi-party protocols, use the newer replaceable transaction rules (TRUC, version 3) and anchor outputs, keep deadlines generous, and have the protocol reviewed by someone who knows Bitcoin relay rules.",
+ "words": "attack fee bump blocked truc v3 policy",
+ "image": "pictures/transaction-pinning.svg",
+ "url": "https://bitcoinops.org/en/topics/transaction-pinning/",
+ "aka": [
+  "Pinning attack"
+ ],
+ "links": [
+  "replace-by-fee",
+  "child-pays-for-parent",
+  "htlc"
+ ],
+ "colour": "#f5a25d"
+}

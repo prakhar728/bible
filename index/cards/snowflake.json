@@ -1,0 +1,47 @@
+{
+ "id": "snowflake",
+ "topic": "data-warehouse",
+ "name": "Snowflake",
+ "when": "either",
+ "say": "One team’s big report slows everyone",
+ "what": "A hosted data warehouse that keeps data in one place and lets each team run its own “virtual warehouse”, a separate block of computing, against it. You pay while those run, so ones left on keep costing. You can't install it on your own computer.",
+ "tell": "Snowflake: give each workload its own virtual warehouse, start with the smallest size, turn on auto-suspend and auto-resume, and set a resource monitor. Grant access through roles, not to single people. Load raw data into a separate schema from the report tables.",
+ "words": "cloud warehouse virtual warehouse credits separate compute storage platform",
+ "image": "pictures/snowflake.svg",
+ "url": "https://docs.snowflake.com/en/user-guide/intro-key-concepts",
+ "pick": "Pick this if many teams share data and should not slow each other.",
+ "links": [
+  "query-cost",
+  "clustering-key",
+  "table-time-travel"
+ ],
+ "next": [
+  {
+   "ask": "How does data get in?",
+   "of": [
+    "dlt-loader",
+    "airbyte",
+    "fivetran"
+   ]
+  },
+  {
+   "ask": "What shapes the tables?",
+   "of": [
+    "dbt",
+    "sqlmesh"
+   ]
+  },
+  {
+   "ask": "What draws the charts?",
+   "of": [
+    "metabase",
+    "superset",
+    "lightdash",
+    "evidence-dev",
+    "power-bi",
+    "tableau"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

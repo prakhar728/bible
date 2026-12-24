@@ -1,0 +1,22 @@
+{
+ "id": "beacon-api",
+ "topic": "web-platform",
+ "name": "Beacon",
+ "when": "later",
+ "say": "Send one last note as they leave",
+ "what": "navigator.sendBeacon hands the browser a small message to deliver in the background, even as the page closes. You get no reply. All major browsers have it.",
+ "tell": "On visibilitychange to hidden, call navigator.sendBeacon(url, data); don't rely on unload. Keep it small (queued data is capped at 64 KiB) and check it returns true. Need headers or a reply? Use fetch with keepalive.",
+ "words": "sendbeacon analytics unload tab close log leaving page exit",
+ "image": "pictures/beacon-api.svg",
+ "try": {
+  "off": "pictures/beacon-api-off.svg",
+  "on": "pictures/beacon-api-on.svg",
+  "see": "The tab closes mid-send. Off, the note is lost. On, it still arrives."
+ },
+ "links": [
+  "page-visibility",
+  "web-analytics"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Beacon_API",
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "schema-drift",
+ "topic": "data-warehouse",
+ "name": "Schema drift",
+ "when": "later",
+ "say": "They renamed a column and my report broke",
+ "what": "The source changes its columns or types without telling you: one is renamed, added or becomes text. Loads fail or, worse, carry on and fill your report with blanks or wrong totals.",
+ "tell": "Decide per table what a new, missing or retyped column should do: accept, set aside or stop the load. Never silently drop it. Alert on schema changes, build report tables from named columns instead of SELECT *, and agree notice periods with whoever owns the source.",
+ "words": "column renamed changed type new field pipeline broke upstream change evolution",
+ "image": "pictures/schema-drift.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/data-factory/concepts-data-flow-schema-drift",
+ "links": [
+  "data-contract",
+  "data-lineage",
+  "fivetran"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it surprising you?",
+   "of": [
+    "data-contract",
+    "data-quality-test",
+    "great-expectations",
+    "schema-registry"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

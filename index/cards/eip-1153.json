@@ -1,0 +1,18 @@
+{
+ "id": "eip-1153",
+ "topic": "evm-deep",
+ "name": "Transient storage",
+ "when": "later",
+ "say": "A note that’s wiped after the transaction",
+ "what": "Cheap storage that lasts for one transaction, then clears itself. Good for locks and notes passed between calls. It is not cleared between calls, so a leftover value can surprise the next one.",
+ "tell": "Use it for reentrancy locks and short-lived flags, and reset each value before your function returns. Check your chain supports the Cancun opcodes TSTORE and TLOAD. Solidity: the transient keyword works for simple value types.",
+ "words": "tstore tload eip-1153 temporary per lock cheap cancun",
+ "image": "pictures/eip-1153.svg",
+ "url": "https://docs.soliditylang.org/en/latest/contracts.html#transient-storage",
+ "links": [
+  "memory-vs-storage",
+  "reentrancy-guard"
+ ],
+ "pick": "Pick this for values needed only until the transaction ends.",
+ "colour": "#56c7c0"
+}

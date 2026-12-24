@@ -1,0 +1,19 @@
+{
+ "id": "immutable-constant",
+ "topic": "evm-deep",
+ "name": "Constant and immutable",
+ "when": "now",
+ "say": "This value must never change",
+ "what": "Constant values are fixed when you write the code; immutable ones are set once at deployment. Both live in the code itself rather than storage, so reading them is cheap. Neither can be corrected later.",
+ "tell": "Mark fixed numbers constant and deploy-time settings (token address, fee cap) immutable. Keep anything you may need to change in storage behind a permission check. In proxies, remember immutables belong to the implementation’s code.",
+ "words": "readonly fixed value cheap read gas config never changes",
+ "image": "pictures/immutable-constant.svg",
+ "url": "https://docs.soliditylang.org/en/latest/contracts.html#constant-and-immutable-state-variables",
+ "links": [
+  "constructor-solidity",
+  "storage-slot",
+  "gas-optimisation"
+ ],
+ "pick": "Pick this for settings that will never need changing.",
+ "colour": "#56c7c0"
+}

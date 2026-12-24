@@ -1,0 +1,41 @@
+{
+ "id": "nx",
+ "topic": "ci-cd",
+ "name": "Nx",
+ "when": "either",
+ "say": "Manage a big repo with many apps in it",
+ "what": "A build system for monorepos that maps how projects depend on each other, runs only what a change touches and caches results. It does more than a task runner, so there is more to learn.",
+ "tell": "Run Nx's setup on the existing repository, check the project graph it finds, declare task inputs and outputs, and use nx affected in CI with full enough git history. Add plugins only for tools you actually use.",
+ "words": "nrwl project graph affected plugins generators workspace",
+ "image": "pictures/nx.svg",
+ "url": "https://nx.dev/docs/getting-started/intro",
+ "links": [
+  "monorepo",
+  "affected-only",
+  "build-cache"
+ ],
+ "pick": "Pick this for a bigger monorepo wanting a project graph and plugins.",
+ "ready": [
+  {
+   "name": "Nx",
+   "by": "Nrwl",
+   "url": "https://nx.dev",
+   "code": "https://github.com/nrwl/nx",
+   "licence": "MIT",
+   "note": "JS and TS first; plugins for others."
+  }
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Which service runs it in CI?",
+   "of": [
+    "github-actions",
+    "gitlab-ci",
+    "circleci",
+    "buildkite"
+   ],
+   "maybe": true
+  }
+ ]
+}

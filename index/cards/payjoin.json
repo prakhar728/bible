@@ -1,0 +1,27 @@
+{
+ "id": "payjoin",
+ "topic": "bitcoin-build",
+ "name": "PayJoin",
+ "when": "either",
+ "say": "Let the shop chip in coins too",
+ "what": "The person being paid adds some of their own coins to your payment. Onlookers can no longer assume every input is the payer's. It needs support on both sides, and the payer must check the changes before signing.",
+ "tell": "Use a maintained PayJoin library and run its full checks on the returned transaction, including how each of your inputs is signed, before signing. Fall back to a normal payment if the receiver doesn't answer.",
+ "words": "pay payment bip77 bip78 receiver adds input pay to endpoint privacy",
+ "image": "pictures/payjoin.svg",
+ "url": "https://payjoin.org/",
+ "aka": [
+  "Pay-to-endpoint"
+ ],
+ "pick": "Privacy built into an ordinary payment to one person.",
+ "links": [
+  "coinjoin",
+  "psbt",
+  "silent-payment"
+ ],
+ "try": {
+  "off": "pictures/payjoin-off.svg",
+  "on": "pictures/payjoin-on.svg",
+  "see": "Off, the onlooker knows who paid. On, coins from both sides are in the mix."
+ },
+ "colour": "#f5a25d"
+}

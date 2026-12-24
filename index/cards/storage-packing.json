@@ -1,0 +1,23 @@
+{
+ "id": "storage-packing",
+ "topic": "evm-deep",
+ "name": "Storage packing",
+ "when": "later",
+ "say": "Squeeze small values into one box",
+ "what": "Small values declared next to each other can share one 32-byte storage slot, so writing them together costs less gas. Touching just one of them can cost extra work, so measure before and after.",
+ "tell": "Declare variables that are written together next to each other, using smaller types (uint64, address, bool) only where their range is truly enough, and cast with checks. Never reorder variables of an already deployed upgradeable contract. Confirm the saving with a gas report.",
+ "words": "tight packing uint128 save gas order of declarations slot sharing",
+ "image": "pictures/storage-packing.svg",
+ "url": "https://docs.soliditylang.org/en/latest/internals/layout_in_storage.html",
+ "try": {
+  "off": "pictures/storage-packing-off.svg",
+  "on": "pictures/storage-packing-on.svg",
+  "see": "Three small values: three boxes to pay for, or one box they share."
+ },
+ "links": [
+  "storage-slot",
+  "gas-optimisation",
+  "gas-report"
+ ],
+ "colour": "#56c7c0"
+}

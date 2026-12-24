@@ -1,0 +1,40 @@
+{
+ "id": "delta-lake",
+ "topic": "data-warehouse",
+ "name": "Delta Lake",
+ "when": "later",
+ "say": "Stop half-written files ruining my table",
+ "what": "An open format that adds a logbook to Parquet files, so a write either fully happens or doesn't and older versions stay readable. It's the default on Databricks. Other engines can use it, though not all support every newer feature.",
+ "tell": "Delta Lake: write through a Delta-aware engine, never by dropping files into the folder. Compact small files with OPTIMIZE and clean up with VACUUM, which by default removes unused files older than 7 days and so limits how far back you can go. Check reader support before enabling new features.",
+ "words": "logbook versions open table format half written corrupt table",
+ "image": "pictures/delta-lake.svg",
+ "url": "https://docs.delta.io/",
+ "pick": "Pick this if you're on Databricks or mainly use Spark.",
+ "ready": [
+  {
+   "name": "Delta Lake",
+   "by": "Delta Lake project",
+   "url": "https://delta.io",
+   "code": "https://github.com/delta-io/delta",
+   "licence": "Apache-2.0",
+   "note": "Spark, plus connectors for other engines."
+  }
+ ],
+ "links": [
+  "lakehouse",
+  "table-compaction",
+  "table-time-travel"
+ ],
+ "next": [
+  {
+   "ask": "Which engine reads it?",
+   "of": [
+    "databricks",
+    "spark",
+    "trino",
+    "duckdb"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

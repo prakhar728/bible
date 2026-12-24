@@ -1,0 +1,18 @@
+{
+ "id": "stack-too-deep",
+ "topic": "evm-deep",
+ "name": "Stack too deep",
+ "when": "later",
+ "say": "Too many variables, it won’t compile",
+ "what": "A compiler error: the EVM can only reach a short way down its working stack (classically the top 16 items), so a function juggling too many variables and inputs can’t be built as written.",
+ "tell": "Split the function into smaller ones, or gather related values into a struct in memory. Or compile with via-IR (viaIR: true), which can move variables to memory, then rerun all tests since behaviour and gas can differ.",
+ "words": "compiler error local variables 16 via-ir yulexception too many parameters",
+ "image": "pictures/stack-too-deep.svg",
+ "url": "https://docs.soliditylang.org/en/latest/ir-breaking-changes.html",
+ "links": [
+  "compiler-version",
+  "struct-solidity",
+  "yul"
+ ],
+ "colour": "#56c7c0"
+}

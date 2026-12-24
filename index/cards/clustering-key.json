@@ -1,0 +1,23 @@
+{
+ "id": "clustering-key",
+ "topic": "data-warehouse",
+ "name": "Clustering key",
+ "when": "later",
+ "say": "Store similar rows together to read less",
+ "what": "Keeps rows with similar values near each other in a big table, so a filtered query can skip most of it. It helps only queries that filter on the chosen columns, and keeping the order can cost money.",
+ "tell": "Cluster only large tables, on the columns most queries filter by, and measure before and after. BigQuery: clustering columns, order matters. Snowflake: clustering key. Redshift: sort key, AUTO by default. Databricks: liquid clustering.",
+ "words": "sort key cluster by liquid data skipping pruning order rows",
+ "image": "pictures/clustering-key.svg",
+ "try": {
+  "off": "pictures/clustering-key-off.svg",
+  "on": "pictures/clustering-key-on.svg",
+  "see": "Looking for orange. Off, every shelf is searched. On, sorted, so just one."
+ },
+ "url": "https://docs.cloud.google.com/bigquery/docs/clustered-tables",
+ "links": [
+  "table-partitioning",
+  "query-cost",
+  "columnar-storage"
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "great-expectations",
+ "topic": "data-warehouse",
+ "name": "Great Expectations",
+ "when": "either",
+ "say": "Write rules my data must pass, in Python",
+ "what": "A Python library, now called GX Core, where you state what good data looks like, such as no blanks or prices above zero, and check real tables against it. It reports failures; your pipeline has to decide what to do about them.",
+ "tell": "GX Core: start with a few expectations on keys, required fields, ranges and row counts for the tables people rely on. Run them as a pipeline step, stop or set aside data when a critical one fails, alert an owner, and keep the rules in version control. Its repository is now under Fivetran.",
+ "words": "gx checks expectations quality rules assertions validate tables",
+ "image": "pictures/great-expectations.svg",
+ "url": "https://docs.greatexpectations.io/docs/core/introduction/",
+ "pick": "Pick this for checks in Python that also work outside dbt.",
+ "ready": [
+  {
+   "name": "GX Core",
+   "by": "Fivetran",
+   "url": "https://docs.greatexpectations.io/docs/core/introduction/",
+   "code": "https://github.com/fivetran/great_expectations",
+   "licence": "Apache-2.0",
+   "note": "Python. Checks tables and dataframes."
+  }
+ ],
+ "links": [
+  "data-quality-test",
+  "data-contract",
+  "dbt"
+ ],
+ "colour": "#74a9f7"
+}

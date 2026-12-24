@@ -1,0 +1,19 @@
+{
+ "id": "zklogin",
+ "topic": "move-deep",
+ "name": "zkLogin",
+ "when": "either",
+ "say": "Sign in with Google and get a Sui wallet",
+ "what": "Sui: a person signs in with Google, Apple or another provider and gets an address, with no seed phrase, and the link is hidden by a zero-knowledge proof. You must keep a per-user salt: lose it and the address is gone.",
+ "tell": "Store and back up each user’s salt. Its proofs use the BN254 curve, which the Ethereum Foundation now says to treat as insecure: check what Sui says about it before relying on it, and offer a normal wallet for anything valuable.",
+ "words": "oauth google apple enoki passwordless onboarding walletless",
+ "image": "pictures/zklogin.svg",
+ "url": "https://docs.sui.io/sui-stack/zklogin-integration/",
+ "links": [
+  "bn254",
+  "social-login",
+  "embedded-wallet"
+ ],
+ "pick": "Pick this on Sui for familiar sign-in with no seed phrase.",
+ "colour": "#56c7c0"
+}

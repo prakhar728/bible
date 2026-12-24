@@ -1,0 +1,27 @@
+{
+ "id": "trunk-based",
+ "topic": "ci-cd",
+ "name": "Trunk-based development",
+ "when": "later",
+ "say": "Everyone merges small changes into main daily",
+ "what": "People work on one main branch, directly or through branches that live a day or two, so there are no giant merges. It needs fast, trusted tests and a way to hide half-built features.",
+ "tell": "Keep branches short-lived and pull requests small, merge at least daily, run tests before merging and fix a broken main first. Hide unfinished work behind flags. Cut a release branch only when you need one, and delete it afterwards.",
+ "words": "one main short branches no gitflow small prs integrate often",
+ "image": "pictures/trunk-based.svg",
+ "url": "https://trunkbaseddevelopment.com/",
+ "links": [
+  "continuous-integration",
+  "feature-flag",
+  "pull-request"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What keeps main working?",
+   "of": [
+    "required-check",
+    "merge-queue"
+   ]
+  }
+ ]
+}

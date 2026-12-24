@@ -1,0 +1,18 @@
+{
+ "id": "aptos-object-model",
+ "topic": "move-deep",
+ "name": "Aptos object",
+ "when": "later",
+ "say": "Bundle an item’s data and hand it over",
+ "what": "Aptos: a thing with its own address that can hold several resources and be owned, so they move together. Anyone can pass any object to your function, so owning is something your code must check.",
+ "tell": "Aptos: create with object::create_object, add resources through the object’s signer, and check object::owner is the caller before acting. Never return or expose the ConstructorRef: it can mint powers that let the creator take control later.",
+ "words": "asset container transfer object address refs group resources",
+ "image": "pictures/aptos-object-model.svg",
+ "url": "https://aptos.dev/build/smart-contracts/objects",
+ "links": [
+  "move-resource",
+  "move-object",
+  "fungible-store"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "query-cost",
+ "topic": "data-warehouse",
+ "name": "Query cost",
+ "when": "now",
+ "say": "Why did one query cost so much?",
+ "what": "Cloud warehouses charge for the data a query reads or the time computing runs. Selecting every column of a huge table, or a dashboard refreshing all day, adds up fast. The bill often arrives after the damage.",
+ "tell": "Set a hard limit and budget alerts before giving people access. Read only needed columns and dates, save results that many dashboards repeat, slow refresh rates to what people use, and suspend idle computing. Check the estimate or query plan, and your provider's current pricing.",
+ "words": "warehouse bill expensive query bytes scanned credits budget finops optimise spend",
+ "image": "pictures/query-cost.svg",
+ "try": {
+  "off": "pictures/query-cost-off.svg",
+  "on": "pictures/query-cost-on.svg",
+  "see": "Off, the query reads every column. On, it reads two, and the bill stays small."
+ },
+ "url": "https://docs.cloud.google.com/bigquery/docs/best-practices-costs",
+ "links": [
+  "bigquery",
+  "snowflake",
+  "cache"
+ ],
+ "next": [
+  {
+   "ask": "How do you bring it down?",
+   "of": [
+    "columnar-storage",
+    "table-partitioning",
+    "clustering-key",
+    "materialized-view",
+    "incremental-load"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

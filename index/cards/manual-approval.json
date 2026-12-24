@@ -1,0 +1,26 @@
+{
+ "id": "manual-approval",
+ "topic": "ci-cd",
+ "name": "Approval gate",
+ "when": "later",
+ "say": "Ask me before it goes live",
+ "what": "The pipeline stops before a chosen step until a named person clicks approve. It helps for risky releases. If people approve without looking, it only adds waiting.",
+ "tell": "Put the live deploy behind a protected environment with named reviewers, keep live secrets there and show what will ship. GitHub: required reviewers on private repositories need an Enterprise plan. GitLab: deployment approvals need Premium.",
+ "words": "manual approval confirm button sign off protected environment reviewers hold release",
+ "image": "pictures/manual-approval.svg",
+ "try": {
+  "off": "pictures/manual-approval-off.svg",
+  "on": "pictures/manual-approval-on.svg",
+  "see": "The same release. On, it waits at the gate until a person says yes."
+ },
+ "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments",
+ "links": [
+  "continuous-deployment",
+  "staging-environment",
+  "deploy-freeze"
+ ],
+ "aka": [
+  "Deployment approval"
+ ],
+ "colour": "#78cc8f"
+}

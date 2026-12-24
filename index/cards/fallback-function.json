@@ -1,0 +1,18 @@
+{
+ "id": "fallback-function",
+ "topic": "evm-deep",
+ "name": "Fallback function",
+ "when": "later",
+ "say": "Catch calls that match nothing",
+ "what": "The function that runs when a call names no function the contract has. Proxies use it to forward everything. A separate receive function handles plain money transfers that carry no data.",
+ "tell": "Add a fallback only when you need one, such as for a proxy. To accept plain ETH write receive() external payable and keep it tiny. Without either, a plain transfer is rejected, which is often what you want.",
+ "words": "receive default catch all unknown plain transfer proxy forward",
+ "image": "pictures/fallback-function.svg",
+ "url": "https://docs.soliditylang.org/en/latest/contracts.html#fallback-function",
+ "links": [
+  "payable-function",
+  "function-selector",
+  "delegatecall"
+ ],
+ "colour": "#56c7c0"
+}

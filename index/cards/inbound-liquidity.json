@@ -1,0 +1,30 @@
+{
+ "id": "inbound-liquidity",
+ "topic": "bitcoin-build",
+ "name": "Inbound liquidity",
+ "when": "now",
+ "say": "Why can't I get paid on Lightning?",
+ "what": "You can only receive as much as sits on the other side of your channels. A brand-new channel you paid for has all the money on your side, so nothing can come in until some moves across.",
+ "tell": "Before asking anyone to pay you, check you can receive that amount. Get room by buying it from a provider or by moving your own balance out, and show users their receive limit instead of letting payments fail.",
+ "words": "receive capacity incoming cannot receive payment failed channel balance",
+ "image": "pictures/inbound-liquidity.svg",
+ "url": "https://docs.lightning.engineering/the-lightning-network/liquidity/understanding-liquidity",
+ "aka": [
+  "Receiving capacity"
+ ],
+ "links": [
+  "lightning-channel",
+  "lightning-invoice",
+  "lightning-service-provider"
+ ],
+ "next": [
+  {
+   "ask": "How will you get some?",
+   "of": [
+    "lightning-service-provider",
+    "submarine-swap"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

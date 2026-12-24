@@ -1,0 +1,27 @@
+{
+ "id": "merkle-proof-contract",
+ "topic": "evm-deep",
+ "name": "Merkle proof check",
+ "when": "later",
+ "say": "Is this address on my allow list?",
+ "what": "The contract keeps one short fingerprint of a whole list. Someone shows their entry plus a few hashes, and the contract checks they lead to it. The list itself stays off chain, so publish it somewhere.",
+ "tell": "Store the Merkle root; build leaves from the claimer’s address and amount; verify with a tested library (OpenZeppelin MerkleProof, with its matching tree builder, which avoids 64-byte leaf mix-ups); and record each claim so it cannot be used twice.",
+ "words": "whitelist root verify leaf claim proof presale",
+ "image": "pictures/merkle-proof-contract.svg",
+ "url": "https://docs.openzeppelin.com/contracts/5.x/api/utils/cryptography",
+ "links": [
+  "merkle-tree",
+  "merkle-airdrop"
+ ],
+ "ready": [
+  {
+   "name": "OpenZeppelin merkle-tree",
+   "by": "OpenZeppelin",
+   "url": "https://github.com/OpenZeppelin/merkle-tree",
+   "code": "https://github.com/OpenZeppelin/merkle-tree",
+   "licence": "MIT",
+   "note": "JavaScript: builds trees and proofs."
+  }
+ ],
+ "colour": "#56c7c0"
+}

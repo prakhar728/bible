@@ -1,0 +1,24 @@
+{
+ "id": "filler-response",
+ "topic": "voice-ai",
+ "name": "Filler while thinking",
+ "when": "later",
+ "say": "Say “one sec” instead of going silent",
+ "what": "A short line spoken while a slow task runs, such as “Let me check that”. It hides the wait but does not shorten it. The same phrase every time, or a filler before quick answers, gets irritating.",
+ "tell": "When a tool or lookup will take a noticeable moment, speak a brief acknowledgement, run the work without blocking the conversation, then give the result. Vary the wording, skip it for fast replies, never claim success before the tool confirms, and allow interruption.",
+ "words": "thinking sound hold on let me check dead air silence while loading tool call",
+ "image": "pictures/filler-response.svg",
+ "url": "https://docs.livekit.io/agents/logic/tools/async/",
+ "try": {
+  "off": "pictures/filler-response-off.svg",
+  "on": "pictures/filler-response-on.svg",
+  "see": "The same slow lookup. On, the bot says it is checking."
+ },
+ "links": [
+  "voice-latency",
+  "tool-calling",
+  "barge-in"
+ ],
+ "pick": "For slow lookups: it covers the wait, not removes it.",
+ "colour": "#ee8db6"
+}

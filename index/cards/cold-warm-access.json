@@ -1,0 +1,18 @@
+{
+ "id": "cold-warm-access",
+ "topic": "evm-deep",
+ "name": "Cold and warm access",
+ "when": "later",
+ "say": "Why does the first read cost more?",
+ "what": "The first time a transaction touches a storage slot or address it pays a “cold” price; after that it is “warm” and much cheaper. So where and how often you read matters.",
+ "tell": "In one function, read a storage value once into a local variable and reuse it, writing back at the end; take care this doesn’t go stale across outside calls. Don’t hard-code gas costs: upgrades reprice them.",
+ "words": "eip-2929 access list sload first time expensive gas price",
+ "image": "pictures/cold-warm-access.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-2929",
+ "links": [
+  "gas-optimisation",
+  "storage-slot",
+  "gas-report"
+ ],
+ "colour": "#56c7c0"
+}

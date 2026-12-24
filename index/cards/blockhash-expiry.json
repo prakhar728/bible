@@ -1,0 +1,18 @@
+{
+ "id": "blockhash-expiry",
+ "topic": "solana-deep",
+ "name": "Blockhash expiry",
+ "when": "now",
+ "say": "My transaction just vanished after a while",
+ "what": "Each transaction carries a recent blockhash. If it isn't in a block before that hash is 150 blocks old, about 30 seconds, it is dropped for good. That also makes a safe retry possible.",
+ "tell": "Keep lastValidBlockHeight from getLatestBlockhash. Resend the same signed transaction until then. Only after it has passed, check it did not land, then rebuild with a fresh blockhash and sign again. Fetch the hash just before signing.",
+ "words": "blockhash not found expired dropped timeout 150 blocks lastvalidblockheight",
+ "image": "pictures/blockhash-expiry.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/core/transactions/confirmation.mdx",
+ "links": [
+  "durable-nonce",
+  "transaction-landing",
+  "commitment-level"
+ ],
+ "colour": "#a793f5"
+}

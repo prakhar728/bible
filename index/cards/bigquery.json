@@ -1,0 +1,47 @@
+{
+ "id": "bigquery",
+ "topic": "data-warehouse",
+ "name": "BigQuery",
+ "when": "either",
+ "say": "Crunch huge tables with no servers to run",
+ "what": "Google's data warehouse. You load tables and ask questions in SQL; Google finds the machines. On the on-demand plan you pay for the data each query reads, so one careless query over a huge table can cost real money.",
+ "tell": "BigQuery: select only the columns you need, partition large tables by date and cluster them on common filters. Check the estimate with a dry run, set a maximum bytes billed and daily quotas. LIMIT does not shrink the bill on an unclustered table. The sandbox lets you try it without a card.",
+ "words": "gcp serverless warehouse big query pay per query terabytes",
+ "image": "pictures/bigquery.svg",
+ "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+ "pick": "Pick this if you're on Google Cloud or want nothing to size.",
+ "links": [
+  "query-cost",
+  "table-partitioning",
+  "clustering-key"
+ ],
+ "next": [
+  {
+   "ask": "How does data get in?",
+   "of": [
+    "dlt-loader",
+    "airbyte",
+    "fivetran"
+   ]
+  },
+  {
+   "ask": "What shapes the tables?",
+   "of": [
+    "dbt",
+    "sqlmesh"
+   ]
+  },
+  {
+   "ask": "What draws the charts?",
+   "of": [
+    "metabase",
+    "superset",
+    "lightdash",
+    "evidence-dev",
+    "power-bi",
+    "tableau"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

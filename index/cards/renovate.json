@@ -1,0 +1,39 @@
+{
+ "id": "renovate",
+ "topic": "ci-cd",
+ "name": "Renovate",
+ "when": "either",
+ "say": "Update my packages in tidy batches",
+ "what": "A bot that opens update pull requests for many languages on several code hosts, with very detailed rules for grouping and timing. All those options take some setting up.",
+ "tell": "Start from the recommended preset in renovate.json. Group related updates, set a schedule and a minimum release age, keep major versions separate, and auto-merge only low-risk updates that pass required checks.",
+ "words": "mend renovatebot update libraries gitlab bitbucket renovate.json grouping schedule",
+ "image": "pictures/renovate.svg",
+ "url": "https://docs.renovatebot.com/",
+ "links": [
+  "dependency-scanning",
+  "dependency",
+  "pinned-action"
+ ],
+ "pick": "Pick this for GitLab and others, or for fine control of updates.",
+ "ready": [
+  {
+   "name": "Renovate",
+   "by": "Mend",
+   "url": "https://docs.renovatebot.com",
+   "code": "https://github.com/renovatebot/renovate",
+   "licence": "AGPL-3.0",
+   "note": "AGPL. Self-host it or use Mend’s app."
+  }
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What gates each update?",
+   "of": [
+    "required-check",
+    "unit-test"
+   ],
+   "maybe": true
+  }
+ ]
+}

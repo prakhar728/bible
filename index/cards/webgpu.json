@@ -1,0 +1,19 @@
+{
+ "id": "webgpu",
+ "topic": "web-platform",
+ "name": "WebGPU",
+ "when": "later",
+ "say": "Use the graphics card from a web page",
+ "what": "A newer way for a page to use the graphics chip, for 3D drawing or heavy sums such as running AI models. Some browsers and systems still lack it, so check and fall back.",
+ "tell": "Check navigator.gpu exists and that requestAdapter() returns something, over HTTPS. Offer a WebGL or plain fallback, or say clearly what is needed. Handle the device being lost. For 3D, start with a library such as three.js rather than raw calls.",
+ "words": "gpu graphics compute webgl successor 3d fast parallel wgsl",
+ "image": "pictures/webgpu.svg",
+ "links": [
+  "threejs",
+  "shader",
+  "browser-inference"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebGPU_API",
+ "pick": "Pick this for heavy graphics or maths. Canvas is simpler.",
+ "colour": "#74a9f7"
+}

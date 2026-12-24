@@ -1,0 +1,39 @@
+{
+ "id": "transaction-landing",
+ "topic": "solana-deep",
+ "name": "Landing a transaction",
+ "when": "now",
+ "say": "My transactions keep getting lost",
+ "what": "Sending a transaction is only a request: it can be dropped before reaching a block, especially when the chain is busy. Landing it takes a fresh blockhash, the right limit and fee, and your own retries.",
+ "tell": "Use a private RPC provider, simulate, set a tight compute limit and a priority fee, and send with preflight on unless you have just simulated. Set maxRetries to 0 and resend yourself until the blockhash expires, then confirm the status.",
+ "words": "dropped not landing retries send reliability congestion rpc",
+ "image": "pictures/transaction-landing.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/tools/transaction-landing.mdx",
+ "links": [
+  "blockhash-expiry",
+  "transaction-lifecycle",
+  "commitment-level"
+ ],
+ "next": [
+  {
+   "ask": "How do you improve the odds?",
+   "of": [
+    "compute-budget",
+    "solana-priority-fee",
+    "rpc-provider",
+    "jito-bundle"
+   ]
+  },
+  {
+   "ask": "Why did it not go through?",
+   "of": [
+    "blockhash-expiry",
+    "transaction-size-limit",
+    "hot-account",
+    "durable-nonce"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

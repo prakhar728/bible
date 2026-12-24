@@ -1,0 +1,28 @@
+{
+ "id": "solana-events",
+ "topic": "solana-deep",
+ "name": "Program logs and events",
+ "when": "later",
+ "say": "See what my program did, from the outside",
+ "what": "Programs write log messages and structured events that apps can watch. Logs can be cut short by data providers, and a failed transaction can still show logs, so they are not a record of truth.",
+ "tell": "Keep anything the program needs in accounts. Anchor: emit! for ordinary notices, emit_cpi! when losing one would matter, at extra compute. In readers, check the transaction succeeded and that your program emitted it, and backfill after disconnects.",
+ "words": "msg log emit emit_cpi truncated listener subscribe notify",
+ "image": "pictures/solana-events.svg",
+ "url": "https://www.anchor-lang.com/docs/features/events",
+ "links": [
+  "events-logs",
+  "yellowstone-grpc",
+  "idl"
+ ],
+ "next": [
+  {
+   "ask": "How will apps receive them?",
+   "of": [
+    "websocket-subscription-chain",
+    "helius",
+    "yellowstone-grpc"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

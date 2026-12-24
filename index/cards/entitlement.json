@@ -1,0 +1,38 @@
+{
+ "id": "entitlement",
+ "topic": "saas-parts",
+ "name": "Entitlement",
+ "when": "now",
+ "say": "Who is allowed to use which feature?",
+ "what": "A record that this account may use a feature, or a certain amount of it. The app asks that question, not which plan they are on. It must stay in step with billing, or people get too much or too little.",
+ "tell": "Keep one function the whole app calls, such as can(account, feature), answered from stored entitlements. Update them from verified billing webhooks, enforce on the server, and allow manual grants for trials and special deals. Stripe: Billing Entitlements.",
+ "words": "feature gating access rights plan limits paid features unlock allowed",
+ "image": "pictures/entitlement.svg",
+ "links": [
+  "plan-tier",
+  "paywall-saas",
+  "payment-webhook"
+ ],
+ "url": "https://docs.stripe.com/billing/entitlements",
+ "ready": [
+  {
+   "name": "OpenMeter",
+   "by": "OpenMeter (Kong)",
+   "url": "https://openmeter.io",
+   "code": "https://github.com/openmeterio/openmeter",
+   "licence": "Apache-2.0",
+   "note": "Usage limits per feature. Releases are beta."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How does support fix an account?",
+   "of": [
+    "admin-panel",
+    "impersonation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "merge-queue",
+ "topic": "ci-cd",
+ "name": "Merge queue",
+ "when": "later",
+ "say": "Two good changes broke main together",
+ "what": "Approved changes line up, and each is tested together with the ones ahead of it before it lands. That keeps main working on busy teams. It adds waiting, and flaky tests stall the line.",
+ "tell": "Turn it on only when merges often collide. GitHub: add the merge_group trigger to required workflows; it needs an organisation repository, and private ones need Enterprise Cloud. GitLab calls it merge trains, on Premium and Ultimate.",
+ "words": "train line up semantic conflict main broken batch",
+ "image": "pictures/merge-queue.svg",
+ "try": {
+  "off": "pictures/merge-queue-off.svg",
+  "on": "pictures/merge-queue-on.svg",
+  "see": "Off, two changes land apart and main breaks. On, they queue and are tested together."
+ },
+ "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue",
+ "links": [
+  "required-check",
+  "trunk-based",
+  "flaky-test"
+ ],
+ "aka": [
+  "Merge train"
+ ],
+ "colour": "#78cc8f"
+}

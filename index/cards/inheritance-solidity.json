@@ -1,0 +1,27 @@
+{
+ "id": "inheritance-solidity",
+ "topic": "evm-deep",
+ "name": "Contract inheritance",
+ "when": "now",
+ "say": "Build on a contract someone wrote",
+ "what": "One contract takes over another’s functions and variables by writing “is”, then adds or overrides its own. It all compiles into one contract. With several parents, their order matters.",
+ "tell": "Inherit audited base contracts instead of copying their code, keep the chain of parents shallow, and check which override really runs. Every public function you inherit is now yours to secure and counts towards the size limit.",
+ "words": "extends is override virtual super parent contract reuse abstract",
+ "image": "pictures/inheritance-solidity.svg",
+ "url": "https://docs.soliditylang.org/en/latest/contracts.html#inheritance",
+ "links": [
+  "library-solidity",
+  "contract-size-limit"
+ ],
+ "next": [
+  {
+   "ask": "Which building blocks?",
+   "of": [
+    "openzeppelin-contracts",
+    "solady"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

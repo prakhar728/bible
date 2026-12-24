@@ -1,0 +1,26 @@
+{
+ "id": "address-lookup-table",
+ "topic": "solana-deep",
+ "name": "Address lookup table",
+ "when": "later",
+ "say": "Too many addresses to fit in one go",
+ "what": "An on-chain list of addresses that a v0 transaction points into with one byte each, instead of writing all 32. The newer v1 format has no lookup tables, and removing v0 has been proposed, so check first.",
+ "tell": "Use tables only with v0 transactions, when the address list is what makes it too big. Signers can't come from a table. A table holds up to 256 addresses. Keep its authority safe, and check whether v1 now fits your case without one.",
+ "words": "alt lookup table v0 too many accounts compress addresses",
+ "image": "pictures/address-lookup-table.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/core/transactions/versioned-transactions.mdx",
+ "links": [
+  "versioned-transaction",
+  "transaction-size-limit"
+ ],
+ "pick": "For v0 transactions that reuse the same long list.",
+ "try": {
+  "off": "pictures/address-lookup-table-off.svg",
+  "on": "pictures/address-lookup-table-on.svg",
+  "see": "Off, full addresses spill out of the envelope. On, short numbers point to a list."
+ },
+ "aka": [
+  "ALT"
+ ],
+ "colour": "#a793f5"
+}

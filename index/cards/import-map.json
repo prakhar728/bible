@@ -1,0 +1,27 @@
+{
+ "id": "import-map",
+ "topic": "web-platform",
+ "name": "Import map",
+ "when": "later",
+ "say": "Use import 'react' with no build step",
+ "what": "A small JSON block in the page that says which web address each bare import name means. It keeps simple sites bundler-free. Every file still downloads separately. All major browsers have it.",
+ "tell": "Add <script type=\"importmap\"> before any module script, map each name to a pinned version's URL, and use a trailing slash for folders. It does not apply inside workers. For large apps with many files, bundle instead.",
+ "words": "importmap es modules bare specifier no build esm script type module",
+ "image": "pictures/import-map.svg",
+ "links": [
+  "cdn",
+  "web-components"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/script/type/importmap",
+ "ready": [
+  {
+   "name": "es-module-shims",
+   "by": "Guy Bedford",
+   "url": "https://github.com/guybedford/es-module-shims",
+   "code": "https://github.com/guybedford/es-module-shims",
+   "licence": "MIT",
+   "note": "Adds newer module features to older browsers."
+  }
+ ],
+ "colour": "#74a9f7"
+}

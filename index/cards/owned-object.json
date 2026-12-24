@@ -1,0 +1,31 @@
+{
+ "id": "owned-object",
+ "topic": "move-deep",
+ "name": "Owned object",
+ "when": "either",
+ "say": "Only the owner can touch their own things",
+ "what": "Sui: an object held by one address. Only that owner’s signed transaction can use it, so other users never queue behind it. The catch: avoid sending two transactions that use it at the same moment, as only one can win.",
+ "tell": "Sui: hand each user’s things to them with transfer::transfer (or public_transfer for key + store types). Don’t fire parallel transactions with the same object or gas coin: chain them in one programmable transaction, or queue them.",
+ "words": "address-owned private item single holder personal",
+ "image": "pictures/owned-object.svg",
+ "url": "https://docs.sui.io/develop/objects/object-ownership/address-owned",
+ "links": [
+  "move-object",
+  "shared-object"
+ ],
+ "pick": "The default: one person’s thing that only they change.",
+ "next": [
+  {
+   "ask": "What else is worth knowing?",
+   "of": [
+    "programmable-transaction",
+    "move-event",
+    "move-overflow",
+    "move-coin-type",
+    "move-registry"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

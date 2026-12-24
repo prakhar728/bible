@@ -1,0 +1,23 @@
+{
+ "id": "memory-vs-storage",
+ "topic": "evm-deep",
+ "name": "Memory vs storage",
+ "when": "now",
+ "say": "My change vanished after the call",
+ "what": "Storage is kept on chain between transactions; memory is a scratch copy that is gone when the call ends. Copy a record into memory, edit it, and the saved one has not changed.",
+ "tell": "Use a storage reference (Item storage item = items[id]) when you mean to change the saved record, and memory when you only need a copy. Write a test that reads the value back in a second call.",
+ "words": "data location keyword copy reference state not saved temporary persistent",
+ "image": "pictures/memory-vs-storage.svg",
+ "url": "https://docs.soliditylang.org/en/latest/types.html#data-location",
+ "try": {
+  "off": "pictures/memory-vs-storage-off.svg",
+  "on": "pictures/memory-vs-storage-on.svg",
+  "see": "Same edit to a saved number: on a copy it is lost, on storage it stays."
+ },
+ "links": [
+  "calldata",
+  "eip-1153",
+  "storage-slot"
+ ],
+ "colour": "#56c7c0"
+}

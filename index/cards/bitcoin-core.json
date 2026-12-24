@@ -1,0 +1,64 @@
+{
+ "id": "bitcoin-core",
+ "topic": "bitcoin-build",
+ "name": "Bitcoin Core",
+ "when": "now",
+ "say": "Run the real Bitcoin software myself",
+ "what": "The most widely used Bitcoin node software: it downloads and checks every block, relays payments and includes a wallet. Your own copy means trusting no one else for the data. It needs disk space and time to sync.",
+ "tell": "Download from bitcoincore.org and verify the signatures. Use pruned mode if disk is tight (some add-ons need the full history), keep the RPC port private, and develop on regtest first.",
+ "words": "bitcoind client rpc daemon reference implementation sync",
+ "image": "pictures/bitcoin-core.svg",
+ "url": "https://bitcoincore.org/",
+ "aka": [
+  "bitcoind"
+ ],
+ "links": [
+  "full-node",
+  "electrum-server",
+  "bitcoin-regtest"
+ ],
+ "ready": [
+  {
+   "name": "Bitcoin Core",
+   "by": "Bitcoin Core contributors",
+   "url": "https://bitcoincore.org/",
+   "code": "https://github.com/bitcoin/bitcoin",
+   "licence": "MIT",
+   "note": "Full node and wallet."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you test against it?",
+   "of": [
+    "bitcoin-regtest",
+    "signet"
+   ]
+  },
+  {
+   "ask": "How will you keep the keys safe?",
+   "of": [
+    "hardware-wallet",
+    "multisig",
+    "cold-storage"
+   ]
+  },
+  {
+   "ask": "What must sending money handle?",
+   "of": [
+    "fee-estimation-bitcoin",
+    "change-output",
+    "coin-selection"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which kind of address?",
+   "of": [
+    "segwit",
+    "taproot"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

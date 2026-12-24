@@ -1,0 +1,18 @@
+{
+ "id": "move-coin-type",
+ "topic": "move-deep",
+ "name": "Coin type",
+ "when": "later",
+ "say": "Make sure it’s the real coin, not a fake",
+ "what": "Sui and Aptos: anyone can publish a token with a copied name and symbol. On Sui the real one is told apart by its type, Coin<package::module::NAME>. Aptos newer tokens use the address of a metadata object instead.",
+ "tell": "Store and compare the full coin type (Sui, legacy Aptos coins) or the metadata address (Aptos Fungible Asset), never the name or symbol. Keep your own list of accepted tokens and show the address to the user.",
+ "words": "fake token spoof symbol ticker identity address phantom",
+ "image": "pictures/move-coin-type.svg",
+ "url": "https://docs.sui.io/onchain-finance/fungible-tokens/",
+ "links": [
+  "sui-coin",
+  "aptos-fungible-asset",
+  "move-generics"
+ ],
+ "colour": "#56c7c0"
+}

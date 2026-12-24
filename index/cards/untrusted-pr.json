@@ -1,0 +1,21 @@
+{
+ "id": "untrusted-pr",
+ "topic": "ci-cd",
+ "name": "Untrusted pull request",
+ "when": "later",
+ "say": "A stranger's change could steal my keys",
+ "what": "A pull request from outside can carry code that your pipeline then runs: tests, install scripts, build files. If that job holds secrets or write access, the stranger gets them.",
+ "tell": "Run outside pull requests with no secrets, a read-only token and throwaway runners. GitHub: use pull_request, not pull_request_target with the contributor's code checked out. Never paste titles or branch names straight into shell commands.",
+ "words": "pwn request pull_request_target outside contributor malicious ci injection",
+ "image": "pictures/untrusted-pr.svg",
+ "url": "https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target",
+ "links": [
+  "ci-secret",
+  "supply-chain-attack",
+  "self-hosted-runner"
+ ],
+ "aka": [
+  "Pwn request"
+ ],
+ "colour": "#78cc8f"
+}

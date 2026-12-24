@@ -1,0 +1,52 @@
+{
+ "id": "service-worker",
+ "topic": "web-platform",
+ "name": "Service worker",
+ "when": "later",
+ "say": "Open my site even with no internet",
+ "what": "A small script the browser keeps beside your site. It can answer page requests from saved copies, so the site opens offline. The catch: a bad cache can keep showing an old version. All major browsers have it.",
+ "tell": "Register a service worker over HTTPS (localhost works for testing). Cache the app shell, decide per kind of request whether cache or network goes first, and version the caches. A new worker waits while old tabs are open: offer a “reload to update” button.",
+ "words": "offline background script install pwa sw workbox caching stale old version",
+ "image": "pictures/service-worker.svg",
+ "try": {
+  "off": "pictures/service-worker-off.svg",
+  "on": "pictures/service-worker-on.svg",
+  "see": "The line is down. Off, an error page. On, the saved copy of the page opens."
+ },
+ "links": [
+  "progressive-web-app",
+  "offline-mode",
+  "web-worker"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API",
+ "ready": [
+  {
+   "name": "Workbox",
+   "by": "Google Chrome team",
+   "url": "https://developer.chrome.com/docs/workbox",
+   "code": "https://github.com/GoogleChrome/workbox",
+   "licence": "MIT",
+   "note": "Ready-made caching recipes for the worker."
+  }
+ ],
+ "pick": "Pick this when pages must open with no connection.",
+ "next": [
+  {
+   "ask": "Where should offline data live?",
+   "of": [
+    "indexeddb",
+    "opfs"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What else should run in the background?",
+   "of": [
+    "background-sync",
+    "web-push"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

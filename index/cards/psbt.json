@@ -1,0 +1,40 @@
+{
+ "id": "psbt",
+ "topic": "bitcoin-build",
+ "name": "PSBT",
+ "when": "later",
+ "say": "Pass a half-signed payment around",
+ "what": "Partially signed Bitcoin transaction: a standard file holding an unfinished payment, so wallets, devices and co-signers can each add their part. It moves by file, QR code or cable, and each signer must still check what it pays.",
+ "tell": "Use PSBT for any flow where the app that builds a payment isn't the one that signs it. Before signing, show every destination, amount, change and fee on the signing device. Check which PSBT version (0 or 2) each tool reads.",
+ "words": "partially signed unsigned file cosign offline signing qr bip174",
+ "image": "pictures/psbt.svg",
+ "url": "https://bitcoinops.org/en/topics/psbt/",
+ "aka": [
+  "Partially signed transaction"
+ ],
+ "links": [
+  "multisig",
+  "air-gapped-signing",
+  "clear-signing"
+ ],
+ "ready": [
+  {
+   "name": "Sparrow",
+   "by": "Sparrow Wallet",
+   "url": "https://sparrowwallet.com",
+   "code": "https://github.com/sparrowwallet/sparrow",
+   "licence": "Apache-2.0",
+   "note": "Desktop wallet built around PSBT."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Who signs it?",
+   "of": [
+    "hardware-wallet",
+    "air-gapped-signing"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

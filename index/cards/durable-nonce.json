@@ -1,0 +1,20 @@
+{
+ "id": "durable-nonce",
+ "topic": "solana-deep",
+ "name": "Durable nonce",
+ "when": "later",
+ "say": "Sign it today, send it next week",
+ "what": "A stored value used in place of the recent blockhash, so a signed transaction doesn't expire. Handy for offline or slow approvals, but a signature stays live until the nonce moves on. Removing it has been proposed.",
+ "tell": "Use it only when signing and sending really must be far apart, and put AdvanceNonceAccount first. Tell signers that the approval does not expire, show them exactly what it does, and advance the nonce to cancel. Check it has not been removed, and keep another way ready.",
+ "words": "offline signing no expiry presigned later nonce account advancenonceaccount",
+ "image": "pictures/durable-nonce.svg",
+ "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/core/transactions/durable-nonces.mdx",
+ "links": [
+  "blockhash-expiry",
+  "squads-multisig",
+  "nonce-transaction"
+ ],
+ "pick": "Only when a blockhash would expire before everyone signs.",
+ "seen": "Attackers used pre-signed approvals against Drift in April 2026.",
+ "colour": "#a793f5"
+}

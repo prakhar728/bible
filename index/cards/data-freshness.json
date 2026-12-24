@@ -1,0 +1,33 @@
+{
+ "id": "data-freshness",
+ "topic": "data-warehouse",
+ "name": "Data freshness",
+ "when": "now",
+ "say": "Are these numbers from today or last week?",
+ "what": "How old the newest data is. A load can stop quietly and the dashboard still looks perfectly normal, showing last week's figures. Showing the age and alerting on it catches that; it says nothing about whether the values are right.",
+ "tell": "For each important table record when data last arrived, agree how old is too old, and alert when it is older. Measure the newest event time, not only when the job ran, and show “updated at” with a time zone on every dashboard.",
+ "words": "stale data last updated out of date lag sla recency old numbers",
+ "image": "pictures/data-freshness.svg",
+ "try": {
+  "off": "pictures/data-freshness-off.svg",
+  "on": "pictures/data-freshness-on.svg",
+  "see": "The load stopped days ago. Off, the chart looks fine. On, its age is stamped on it."
+ },
+ "url": "https://docs.getdbt.com/docs/deploy/source-freshness",
+ "links": [
+  "data-quality-test",
+  "data-contract",
+  "scheduled-report"
+ ],
+ "next": [
+  {
+   "ask": "What checks it?",
+   "of": [
+    "dbt",
+    "great-expectations",
+    "data-quality-test"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

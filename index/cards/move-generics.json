@@ -1,0 +1,17 @@
+{
+ "id": "move-generics",
+ "topic": "move-deep",
+ "name": "Generics in Move",
+ "when": "later",
+ "say": "Write it once, use it for any coin",
+ "what": "Sui and Aptos: a type or function with a blank, like Pool<T>, filled in with a real type when used. Coin<A> and Coin<B> count as different types, so they can’t be mixed up. The blank can be any type a caller likes.",
+ "tell": "Use a type parameter for code shared across assets, mark it phantom when no field stores it, and add ability constraints only where needed. When a function takes money, check the type parameter matches the pool or vault it goes into.",
+ "words": "type parameter phantom angle brackets reusable template any token",
+ "image": "pictures/move-generics.svg",
+ "url": "https://move-book.com/move-basics/generics",
+ "links": [
+  "move-coin-type",
+  "witness-pattern"
+ ],
+ "colour": "#56c7c0"
+}

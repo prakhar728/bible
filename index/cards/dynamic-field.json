@@ -1,0 +1,18 @@
+{
+ "id": "dynamic-field",
+ "topic": "move-deep",
+ "name": "Dynamic field",
+ "when": "either",
+ "say": "Add new things to an item later",
+ "what": "Sui: extra data hung on an object under any name, added and removed while the app runs. Good for inventories and big maps. It costs more than a normal field, and deleting the parent can strand what was attached.",
+ "tell": "Sui: use sui::dynamic_field, or dynamic_object_field when wallets and explorers must still find the child by its ID. Table and Bag wrap these with a count. Remove attached entries before deleting the parent.",
+ "words": "table bag extend object map key value attach",
+ "image": "pictures/dynamic-field.svg",
+ "url": "https://docs.sui.io/develop/objects/dynamic-fields",
+ "links": [
+  "move-object",
+  "object-wrapping"
+ ],
+ "pick": "Pick this when you don’t know in advance what it will hold.",
+ "colour": "#56c7c0"
+}
