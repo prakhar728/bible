@@ -1,0 +1,28 @@
+{
+ "id": "game-session-key",
+ "topic": "chain-games",
+ "name": "Game session key",
+ "when": "now",
+ "say": "Stop asking me to sign every move",
+ "what": "At the start of play, the player approves a temporary key that can make only certain moves for a limited time. The game signs with it silently. Anyone who steals it can do whatever it was allowed to do.",
+ "tell": "Scope the key to your game's move functions, give it a short expiry (start with about a match or a day; MagicBlock session keys allow a week at most) and a spend cap your own program enforces, never token or item transfers. Show what is allowed before approval and offer a revoke button.",
+ "words": "no popups auto sign moves play without confirming temporary game wallet burner",
+ "image": "pictures/game-session-key.svg",
+ "url": "https://docs.magicblock.gg/pages/tools/session-keys/introduction",
+ "links": [
+  "session-key",
+  "smart-account",
+  "gasless-play"
+ ],
+ "pick": "Pick this when one match means dozens of signed actions.",
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What gives you one?",
+   "of": [
+    "smart-account",
+    "magicblock"
+   ]
+  }
+ ]
+}

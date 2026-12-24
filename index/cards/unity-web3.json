@@ -1,0 +1,29 @@
+{
+ "id": "unity-web3",
+ "topic": "chain-games",
+ "name": "Web3 in Unity",
+ "when": "later",
+ "say": "Connect my Unity game to a wallet",
+ "what": "Kits that let a Unity game sign players in, read what they own and send transactions. Which kit depends on the chain. Wallet pop-ups behave differently on web, phone and desktop, so test each one.",
+ "tell": "Choose the chain first, then its Unity kit. Never ship a private key or a paid service secret inside the build. Check ownership on your server before granting anything, keep the game usable while a transaction waits, and test every target platform.",
+ "words": "web3 wallet kit c# csharp crypto items",
+ "image": "pictures/unity-web3.svg",
+ "url": "https://portal.thirdweb.com/unity/v6",
+ "links": [
+  "unity",
+  "embedded-wallet",
+  "game-item-token"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Which chain will it talk to?",
+   "of": [
+    "base",
+    "immutable-chain",
+    "solana",
+    "ronin"
+   ]
+  }
+ ]
+}

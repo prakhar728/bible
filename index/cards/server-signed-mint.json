@@ -1,0 +1,19 @@
+{
+ "id": "server-signed-mint",
+ "topic": "chain-games",
+ "name": "Signed mint voucher",
+ "when": "now",
+ "say": "Turn a won prize into an item safely",
+ "what": "Your server checks the result, then signs a slip saying this player may mint this item. The player's transaction shows the slip and the contract checks the signature. Whoever steals the signing key can print anything.",
+ "tell": "Sign typed data (EIP-712 on Ethereum-style chains) with the player, item, amount, nonce, expiry, chain and contract, and refuse a used nonce, since the standard gives no replay protection. Keep the key in a key vault, limit what it can mint, and keep the signature scheme easy to swap.",
+ "words": "claim reward mint signature server authorise loot drop anti replay",
+ "image": "pictures/server-signed-mint.svg",
+ "url": "https://eips.ethereum.org/EIPS/eip-712",
+ "links": [
+  "typed-data-signing",
+  "game-item-token",
+  "post-quantum"
+ ],
+ "pick": "Pick this when your server decides who earned what.",
+ "colour": "#78cc8f"
+}

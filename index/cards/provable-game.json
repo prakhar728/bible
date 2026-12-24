@@ -1,0 +1,27 @@
+{
+ "id": "provable-game",
+ "topic": "chain-games",
+ "name": "Provable game",
+ "when": "later",
+ "say": "Prove my high score without cheating",
+ "what": "The game runs on the player's own machine and produces a mathematical proof that the result followed the rules, which others can check quickly. Writing a game that can be proved is hard, and it cannot keep bots out.",
+ "tell": "Make the game logic deterministic, feed it recorded inputs and a seed fixed in advance, and verify the proof with the player and seed bound in so it cannot be reused. Measure proving time early. Do not default to BN254 proof tools: pick another curve or proof system.",
+ "words": "proof of score replay verify zk game cheat proof high score",
+ "image": "pictures/provable-game.svg",
+ "links": [
+  "bn254",
+  "leaderboard",
+  "deterministic-lockstep"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "What will you prove it with?",
+   "of": [
+    "cairo",
+    "zkvm",
+    "zk-circuit"
+   ]
+  }
+ ]
+}

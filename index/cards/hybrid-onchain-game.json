@@ -1,0 +1,54 @@
+{
+ "id": "hybrid-onchain-game",
+ "topic": "chain-games",
+ "name": "Hybrid on-chain game",
+ "when": "now",
+ "say": "Put only the items on chain, not the game",
+ "what": "The game runs on normal servers and only a few things, such as rare items or trades, are recorded on a blockchain. It plays like any other game. Players still have to trust your server for everything else.",
+ "tell": "Run the game on your own authoritative server and keep the save data in your database. Put only tradable items on chain, minted from results the server has checked. Make the game playable without a wallet, and treat the chain as slow: never block a frame on a transaction.",
+ "words": "web2.5 mostly off chain items only server game partly on chain",
+ "image": "pictures/hybrid-onchain-game.svg",
+ "links": [
+  "on-chain-off-chain",
+  "authoritative-server",
+  "unity-web3"
+ ],
+ "pick": "Pick this unless the game rules themselves must be on chain.",
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Where do coins and items live?",
+   "of": [
+    "soft-currency-game",
+    "game-item-token"
+   ]
+  },
+  {
+   "ask": "Which chain?",
+   "of": [
+    "base",
+    "immutable-chain",
+    "solana",
+    "ronin",
+    "sui"
+   ]
+  },
+  {
+   "ask": "What are you making it with?",
+   "of": [
+    "unity",
+    "godot",
+    "unreal-engine"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you roll fair dice?",
+   "of": [
+    "lottery-vrf",
+    "commit-reveal-game"
+   ],
+   "maybe": true
+  }
+ ]
+}

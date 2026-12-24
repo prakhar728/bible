@@ -1,0 +1,25 @@
+{
+ "id": "fog-of-war-zk",
+ "topic": "chain-games",
+ "name": "ZK fog of war",
+ "when": "later",
+ "say": "Hide where my army is, but no cheating",
+ "what": "Players keep their positions to themselves and publish zero-knowledge proofs that each move is legal. The chain checks the rules without seeing the map. Circuits are hard to write, and proving costs time on the player's device.",
+ "tell": "Publish only commitments and a proof that each move follows the rules from the committed state. Time proving on a cheap phone early. Do not default to BN254, which many ZK tools use and the Ethereum Foundation calls insecure since December 2026: choose another curve or proof system.",
+ "words": "hidden moves cryptographic fog dark forest secret map private state",
+ "image": "pictures/fog-of-war-zk.svg",
+ "seen": "Dark Forest, a space strategy game on Ethereum.",
+ "try": {
+  "off": "pictures/fog-of-war-zk-off.svg",
+  "on": "pictures/fog-of-war-zk-on.svg",
+  "see": "The same map. On, the enemy stays in the fog and only a proof of the move appears."
+ },
+ "url": "https://blog.zkga.me/announcing-darkforest",
+ "links": [
+  "zk-circuit",
+  "bn254",
+  "hidden-information"
+ ],
+ "pick": "Pick this when positions must stay secret without a referee.",
+ "colour": "#78cc8f"
+}

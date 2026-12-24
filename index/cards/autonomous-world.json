@@ -1,0 +1,37 @@
+{
+ "id": "autonomous-world",
+ "topic": "chain-games",
+ "name": "Autonomous world",
+ "when": "either",
+ "say": "A game world that runs even if we leave",
+ "what": "A shared world whose rules and history live on a blockchain, so nobody in charge is needed to keep it going and others can add to it. Bugs stay around too, and every move is public unless you hide it.",
+ "tell": "Put rules and state in contracts, allow others to add systems through clear permissions, and make sure the state can be rebuilt from chain data alone. Plan upgrades and who may make them before launch. Publish an open client so the world does not depend on your website.",
+ "words": "fully onchain world persistent permissionless mods never shuts down digital physics",
+ "image": "pictures/autonomous-world.svg",
+ "links": [
+  "onchain-game",
+  "game-indexing",
+  "magicblock"
+ ],
+ "pick": "Pick this if strangers should be able to extend the world.",
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Which chain will hold the world?",
+   "of": [
+    "base",
+    "arbitrum",
+    "solana"
+   ]
+  },
+  {
+   "ask": "How will you hide secrets?",
+   "of": [
+    "commit-reveal-game",
+    "fog-of-war-zk",
+    "private-ephemeral-rollup"
+   ],
+   "maybe": true
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "crafting-recipe-onchain",
+ "topic": "chain-games",
+ "name": "On-chain crafting",
+ "when": "later",
+ "say": "Combine two items into a new one",
+ "what": "A contract takes the ingredients, destroys them and creates the result in one transaction, so it cannot half happen. Anyone can read the recipe and check it. Changing a bad recipe needs a plan made in advance.",
+ "tell": "Burn the inputs and mint the output in a single transaction. Keep recipes as data only an authorised role can change, with a way to pause. If the outcome is random, use a randomness service, never block values, and publish the odds.",
+ "words": "craft forge burn to mint upgrade items combine fuse",
+ "image": "pictures/crafting-recipe-onchain.svg",
+ "links": [
+  "erc-1155",
+  "lottery-vrf",
+  "game-economy"
+ ],
+ "pick": "Pick this when anyone should be able to check a recipe.",
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "game-indexing",
+ "topic": "chain-games",
+ "name": "Game state indexing",
+ "when": "now",
+ "say": "Show the leaderboard without waiting",
+ "what": "A service reads the chain's changes and keeps them in a normal database, so the game can ask for all swords of one player or the top ten. It runs slightly behind the chain, and it is one more thing that can stop.",
+ "tell": "Emit an event for every state change you need to show. Index into a database, make handlers safe to run twice, handle chain reorganisations, and show your own player's pending move at once while the index catches up. Contracts, not the index, decide what is allowed.",
+ "words": "query items lookup events database sync game data onchain scoreboard",
+ "image": "pictures/game-indexing.svg",
+ "url": "https://thegraph.com/docs/en/about/",
+ "links": [
+  "indexer",
+  "leaderboard",
+  "optimistic-ui-chain"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Which indexer?",
+   "of": [
+    "ponder",
+    "subgraph"
+   ]
+  }
+ ]
+}

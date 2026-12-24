@@ -1,0 +1,24 @@
+{
+ "id": "private-ephemeral-rollup",
+ "topic": "chain-games",
+ "name": "Private ephemeral rollup",
+ "when": "either",
+ "say": "Hide each player's cards on Solana",
+ "what": "A MagicBlock fast lane that runs inside sealed hardware, so only the players you allow can read an account. Nobody has to write zero-knowledge circuits, but you are trusting the chip maker and the operator.",
+ "tell": "Give every secret account an explicit permission list: an account without one is public (Solana token accounts aside). Check the hardware attestation before sending secrets, reveal only what the rules need, and never commit a secret back to the public chain unsealed. Plan for a flaw in the hardware.",
+ "words": "per hidden hand sealed bid secret state confidential game hardware",
+ "image": "pictures/private-ephemeral-rollup.svg",
+ "try": {
+  "off": "pictures/private-ephemeral-rollup-off.svg",
+  "on": "pictures/private-ephemeral-rollup-on.svg",
+  "see": "Player two looks at the table. On, player one's cards stay face down to them."
+ },
+ "url": "https://docs.magicblock.gg/pages/private-ephemeral-rollups-pers/introduction/onchain-privacy",
+ "links": [
+  "magicblock",
+  "hidden-information",
+  "fog-of-war-zk"
+ ],
+ "pick": "Pick this on Solana when hands must stay secret.",
+ "colour": "#78cc8f"
+}

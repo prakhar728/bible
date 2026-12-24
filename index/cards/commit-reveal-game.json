@@ -1,0 +1,24 @@
+{
+ "id": "commit-reveal-game",
+ "topic": "chain-games",
+ "name": "Commit and reveal",
+ "when": "now",
+ "say": "Both pick in secret, then show together",
+ "what": "Each player first sends a scrambled stamp of their move, and only later the move itself. Nobody can copy or counter what they see. It takes two steps, and a sore loser may simply never reveal.",
+ "tell": "Commit hash(match id, player, move, fresh random secret). Accept reveals only after all commits are in, check each against its hash, and set a deadline with a clear forfeit rule for anyone who does not reveal. Never send the secret before the reveal step.",
+ "words": "rock paper scissors sealed choice hash then reveal simultaneous turns anti cheat",
+ "image": "pictures/commit-reveal-game.svg",
+ "try": {
+  "off": "pictures/commit-reveal-game-off.svg",
+  "on": "pictures/commit-reveal-game-on.svg",
+  "see": "Player two answers player one's move. On, both are sealed until both are in."
+ },
+ "url": "https://docs.soliditylang.org/en/latest/solidity-by-example.html",
+ "links": [
+  "commitment-scheme",
+  "front-running",
+  "hidden-information"
+ ],
+ "pick": "Pick this for simple turns, such as rock paper scissors.",
+ "colour": "#78cc8f"
+}

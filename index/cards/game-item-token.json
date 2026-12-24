@@ -1,0 +1,51 @@
+{
+ "id": "game-item-token",
+ "topic": "chain-games",
+ "name": "Game item token",
+ "when": "either",
+ "say": "Let players truly own the sword",
+ "what": "An item recorded on a blockchain, so a player can hold it, give it away or sell it outside your game. Ownership is all the chain gives: your game still decides what the sword does, or whether it does anything.",
+ "tell": "Use one multi-token contract for stackable things and a unique token only where each item differs. Decide who can mint, burn and change stats, and show it. Make the game handle an item leaving mid-match. Promise no resale value. Check app store rules before items unlock features.",
+ "words": "own weapon skin tradable on chain collectible sword",
+ "image": "pictures/game-item-token.svg",
+ "url": "https://ethereum.org/developers/docs/standards/tokens/erc-1155/",
+ "links": [
+  "game-inventory",
+  "nft",
+  "game-asset-export"
+ ],
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "Which token standard?",
+   "of": [
+    "erc-1155",
+    "erc-721",
+    "compressed-nft"
+   ]
+  },
+  {
+   "ask": "How do new items get made?",
+   "of": [
+    "server-signed-mint",
+    "crafting-recipe-onchain"
+   ]
+  },
+  {
+   "ask": "Can it be lent or locked to one owner?",
+   "of": [
+    "nft-rental",
+    "soulbound-token"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "wallet-drainer",
+    "store-rules-chain-games"
+   ],
+   "maybe": true
+  }
+ ]
+}

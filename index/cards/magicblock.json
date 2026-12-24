@@ -1,0 +1,38 @@
+{
+ "id": "magicblock",
+ "topic": "chain-games",
+ "name": "MagicBlock",
+ "when": "either",
+ "say": "Make my Solana game respond in real time",
+ "what": "A service and toolkit that runs chosen Solana accounts on its own fast runners, then writes the results back to Solana. Your program changes to hand accounts over and take them back. Its old Bolt game framework is deprecated.",
+ "tell": "Add delegate, commit and undelegate steps to your Solana program with the Ephemeral Rollups SDK. Send fast moves to the rollup and everything else to Solana. Results are not saved back by themselves: schedule commits. Do not start new work on Bolt.",
+ "words": "gaming rollup delegation realtime onchain engine ephemeral",
+ "image": "pictures/magicblock.svg",
+ "url": "https://docs.magicblock.gg/pages/get-started/introduction/why-magicblock",
+ "links": [
+  "ephemeral-rollup",
+  "solana",
+  "anchor"
+ ],
+ "pick": "Pick this for a Solana game that needs fast, cheap moves.",
+ "colour": "#78cc8f",
+ "next": [
+  {
+   "ask": "How will you write the program?",
+   "of": [
+    "anchor",
+    "solana-native-rust"
+   ]
+  },
+  {
+   "ask": "What else does the game need?",
+   "of": [
+    "game-session-key",
+    "lottery-vrf",
+    "onchain-tick",
+    "private-ephemeral-rollup"
+   ],
+   "maybe": true
+  }
+ ]
+}
