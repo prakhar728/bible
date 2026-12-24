@@ -1,0 +1,36 @@
+{
+ "id": "reconnect-window",
+ "topic": "multiplayer",
+ "name": "Reconnect grace period",
+ "aka": [
+  "Disconnect grace period"
+ ],
+ "when": "now",
+ "say": "Don't kick me if my wifi blinks",
+ "what": "A dropped player's seat is kept for a short while so they can come back. Everyone else needs to know what's happening while they wait.",
+ "tell": "On an unexpected disconnect, keep the seat and state, show \"reconnecting\" to others, and let the same player back in with a saved token (start with about 30 seconds). Leaving on purpose frees the seat at once. Then forfeit, or hand over to a bot.",
+ "words": "disconnect rejoin dropped connection lost seat held timeout come back mid match",
+ "image": "pictures/reconnect-window.svg",
+ "try": {
+  "off": "pictures/reconnect-window-off.svg",
+  "on": "pictures/reconnect-window-on.svg",
+  "see": "The connection drops. On, the seat is kept and they get back in."
+ },
+ "url": "https://docs.colyseus.io/room/reconnection",
+ "ready": [
+  {
+   "name": "Colyseus",
+   "by": "Colyseus",
+   "url": "https://docs.colyseus.io/room/reconnection",
+   "code": "https://github.com/colyseus/colyseus",
+   "licence": "MIT",
+   "note": "Node.js. allowReconnection holds a seat."
+  }
+ ],
+ "links": [
+  "auto-reconnect",
+  "bot-backfill",
+  "heartbeat"
+ ],
+ "colour": "#74a9f7"
+}

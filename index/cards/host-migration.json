@@ -1,0 +1,23 @@
+{
+ "id": "host-migration",
+ "topic": "multiplayer",
+ "name": "Host migration",
+ "when": "later",
+ "say": "Keep going when the host quits",
+ "what": "When one player's device runs the game and they leave, another takes over. There is a pause, and anything since the last saved snapshot can be lost.",
+ "tell": "If a player hosts, save the state needed to resume often. When the host drops, pick a new one by a rule everyone agrees on, hand it the latest snapshot, reconnect the others and show a short \"changing host\" notice. Or use a dedicated server.",
+ "words": "host left game ended listen server peer hosting new host takeover disconnect",
+ "image": "pictures/host-migration.svg",
+ "try": {
+  "off": "pictures/host-migration-off.svg",
+  "on": "pictures/host-migration-on.svg",
+  "see": "The host leaves. On, someone else takes the crown and play goes on."
+ },
+ "url": "https://doc.photonengine.com/fusion/v2/manual/advanced/host-migration",
+ "links": [
+  "leader-election",
+  "lobby",
+  "reconnect-window"
+ ],
+ "colour": "#74a9f7"
+}

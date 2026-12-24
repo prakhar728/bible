@@ -1,0 +1,23 @@
+{
+ "id": "entity-interpolation",
+ "topic": "multiplayer",
+ "name": "Entity interpolation",
+ "when": "later",
+ "say": "Other players jump around, make them glide",
+ "what": "Other players are drawn gliding between the last two positions the server sent. It looks smooth, but you always see them slightly in the past.",
+ "tell": "Buffer server snapshots and draw remote players about one update behind, blending between the two around that time (at 10 updates a second that is 100 ms). Snap, don't glide, on teleports and respawns.",
+ "words": "jittery choppy teleporting smooth other players netcode stutter lerp",
+ "image": "pictures/entity-interpolation.svg",
+ "try": {
+  "off": "pictures/entity-interpolation-off.svg",
+  "on": "pictures/entity-interpolation-on.svg",
+  "see": "The same updates arrive. On, they glide between them instead of jumping."
+ },
+ "url": "https://www.gabrielgambetta.com/entity-interpolation.html",
+ "links": [
+  "client-side-prediction",
+  "tick-rate",
+  "lag-compensation"
+ ],
+ "colour": "#74a9f7"
+}

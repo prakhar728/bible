@@ -1,0 +1,19 @@
+{
+ "id": "deterministic-lockstep",
+ "topic": "multiplayer",
+ "name": "Deterministic lockstep",
+ "when": "either",
+ "say": "Thousands of units, all in sync online",
+ "what": "Only players' commands are sent, and every computer runs the identical game. Tiny traffic even with huge armies, but one small difference in the maths breaks the sync.",
+ "seen": "Strategy games such as Age of Empires used it.",
+ "tell": "Run the simulation in fixed steps and send only inputs, tagged with the step they apply to; advance once everyone's have arrived. Use seeded randomness, a fixed update order and maths that matches on every machine, and compare state checksums to catch drift.",
+ "words": "lockstep rts strategy sync inputs only determinism desync same simulation",
+ "image": "pictures/deterministic-lockstep.svg",
+ "url": "https://gafferongames.com/post/deterministic_lockstep/",
+ "links": [
+  "rollback-netcode",
+  "peer-to-peer",
+  "authoritative-server"
+ ],
+ "colour": "#74a9f7"
+}

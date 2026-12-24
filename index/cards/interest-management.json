@@ -1,0 +1,36 @@
+{
+ "id": "interest-management",
+ "topic": "multiplayer",
+ "name": "Interest management",
+ "aka": [
+  "Area of interest"
+ ],
+ "when": "later",
+ "say": "Only send players what's near them",
+ "what": "The server sends each player only what matters to them, not the whole world. It saves data and hides things cheats could read. Things can pop into view if the range is too tight.",
+ "tell": "Filter updates per player by distance, grid cell, room or team, and send only what they could see or hear. Make the range for leaving a bit larger than for entering so objects don't flicker.",
+ "words": "relevancy culling area of interest mmo bandwidth visibility only nearby players netcode",
+ "image": "pictures/interest-management.svg",
+ "try": {
+  "off": "pictures/interest-management-off.svg",
+  "on": "pictures/interest-management-on.svg",
+  "see": "One map, one player. On, only nearby things are sent, so less data."
+ },
+ "url": "https://mirror-networking.gitbook.io/docs/manual/interest-management",
+ "ready": [
+  {
+   "name": "Mirror",
+   "by": "Mirror Networking",
+   "url": "https://mirror-networking.gitbook.io/docs/manual/interest-management",
+   "code": "https://github.com/MirrorNetworking/Mirror",
+   "licence": "MIT",
+   "note": "Unity. Distance and grid filters built in."
+  }
+ ],
+ "links": [
+  "authoritative-server",
+  "fog-of-war",
+  "tick-rate"
+ ],
+ "colour": "#74a9f7"
+}

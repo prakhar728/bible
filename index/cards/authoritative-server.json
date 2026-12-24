@@ -1,0 +1,36 @@
+{
+ "id": "authoritative-server",
+ "topic": "multiplayer",
+ "name": "Authoritative server",
+ "aka": [
+  "Server-authoritative"
+ ],
+ "when": "now",
+ "say": "Stop players faking their own health",
+ "what": "The server alone decides what really happened; players' devices only send what they want to do. It stops many cheats, but adds delay and needs a server.",
+ "tell": "Keep the real game state on the server. Clients send inputs such as \"move right\" or \"attack\", never positions, health or scores. The server checks each one is possible, applies it, and sends the result to everyone.",
+ "words": "server authoritative dont trust the client cheating validation netcode server side truth multiplayer hacking",
+ "image": "pictures/authoritative-server.svg",
+ "try": {
+  "off": "pictures/authoritative-server-off.svg",
+  "on": "pictures/authoritative-server-on.svg",
+  "see": "One player claims 999 health. On, the server says it is really 10."
+ },
+ "url": "https://www.gabrielgambetta.com/client-server-game-architecture.html",
+ "ready": [
+  {
+   "name": "Colyseus",
+   "by": "Colyseus",
+   "url": "https://docs.colyseus.io/",
+   "code": "https://github.com/colyseus/colyseus",
+   "licence": "MIT",
+   "note": "Node.js. State lives on the server."
+  }
+ ],
+ "links": [
+  "client-side-prediction",
+  "anti-cheat",
+  "lag-compensation"
+ ],
+ "colour": "#74a9f7"
+}

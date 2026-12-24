@@ -1,0 +1,23 @@
+{
+ "id": "lag-compensation",
+ "topic": "multiplayer",
+ "name": "Lag compensation",
+ "when": "later",
+ "say": "I clearly hit them, why did it miss?",
+ "what": "The server rewinds to what the shooter saw when they fired and judges the hit there. Shots feel fair to the shooter, but the target can be hit just after reaching cover.",
+ "tell": "On the server, keep a short history of positions. When a shot arrives, rewind targets to where the shooter saw them (their delay plus interpolation), test the hit, then restore. Cap how far back you rewind.",
+ "words": "hit registration hitreg server rewind shooter missed shot netcode ping favour the shooter",
+ "image": "pictures/lag-compensation.svg",
+ "try": {
+  "off": "pictures/lag-compensation-off.svg",
+  "on": "pictures/lag-compensation-on.svg",
+  "see": "The shot is aimed where they were. On, the server looks back and counts it."
+ },
+ "url": "https://www.gabrielgambetta.com/lag-compensation.html",
+ "links": [
+  "entity-interpolation",
+  "authoritative-server",
+  "hitbox-and-hurtbox"
+ ],
+ "colour": "#74a9f7"
+}

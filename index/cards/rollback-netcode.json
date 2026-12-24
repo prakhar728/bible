@@ -1,0 +1,34 @@
+{
+ "id": "rollback-netcode",
+ "topic": "multiplayer",
+ "name": "Rollback netcode",
+ "when": "later",
+ "say": "Make online fighting feel instant",
+ "what": "Your moves happen at once while the game guesses the other player's. If the guess was wrong, it rewinds and replays. The game must be able to redo frames exactly.",
+ "seen": "Skullgirls, a fighting game, uses it.",
+ "tell": "Run the local player's input at once and predict the remote one (usually a repeat of their last). Save state every frame; when a real input differs, load that frame and re-simulate to now without drawing. The simulation must be deterministic.",
+ "words": "fighting game netcode ggpo input lag prediction rewind resimulate online",
+ "image": "pictures/rollback-netcode.svg",
+ "try": {
+  "off": "pictures/rollback-netcode-off.svg",
+  "on": "pictures/rollback-netcode-on.svg",
+  "see": "Punch is pressed at the same moment. Off, it waits for the network."
+ },
+ "url": "https://www.ggpo.net/",
+ "ready": [
+  {
+   "name": "GGRS",
+   "by": "gschup",
+   "url": "https://github.com/gschup/ggrs",
+   "code": "https://github.com/gschup/ggrs",
+   "licence": "MIT",
+   "note": "Rust. Also offered under Apache-2.0."
+  }
+ ],
+ "links": [
+  "client-side-prediction",
+  "deterministic-lockstep",
+  "peer-to-peer"
+ ],
+ "colour": "#74a9f7"
+}
