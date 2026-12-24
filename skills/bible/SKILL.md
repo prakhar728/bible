@@ -43,7 +43,7 @@ Think through what this exact idea needs, including what a beginner wouldn't kno
 
 First list, for yourself, everything this idea needs, in the words the person would use. Then look those up in the shared index. `GET` below means `sh <this skill's folder>/get.sh`.
 
-1. `GET names`: every card in the index, as short ids grouped by topic. The first call downloads the index and keeps it for a day. It comes in parts, and the last line says how to get the next one: get them all. Read all of it and match it against your list yourself. You know what the words mean; a word search doesn't.
+1. `GET names`: every card in the index, as short ids grouped by topic. The first call downloads the index and keeps it for a day. It comes in parts, and the last line says how to get the next one: get them all, each in a command of its own, or the middle gets cut off. Read all of it and match it against your list yourself. You know what the words mean; a word search doesn't.
 2. `GET topic <topic-id>`: read the two to four topics closest to the idea in full, one line per card. For a need you still can't place, `GET find "spread out requests" "live updates"` searches for many at once. Its top answer isn't always right.
 3. `GET cards <canvas folder> <id> <id> ...`: fetch the ones you want, about ten at a time so nothing is cut off. It prints the cards and saves their pictures in the canvas folder. Don't read the picture files as text; you'll see them drawn in step 5.
 4. Look in `~/.bible/library/` for entries from the user's earlier projects, if that folder exists.
