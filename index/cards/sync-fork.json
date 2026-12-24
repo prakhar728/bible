@@ -1,0 +1,18 @@
+{
+ "id": "sync-fork",
+ "topic": "git-deep",
+ "name": "Sync a fork",
+ "when": "either",
+ "say": "My copy has fallen behind the original",
+ "what": "A fork does not update by itself. Syncing brings the original project's new commits into your copy. If you changed the same lines, you get conflicts to solve.",
+ "tell": "On GitHub press Sync fork, then Update branch, and git pull locally. Or use gh repo sync owner/fork -b main. By hand: git fetch upstream, git switch main, git merge upstream/main, git push. Avoid gh's --force and any button that discards commits: they overwrite your own work.",
+ "words": "update forked copy behind upstream pull original changes outdated",
+ "image": "pictures/sync-fork.svg",
+ "url": "https://docs.github.com/en/pull-requests/how-tos/work-with-forks/syncing-a-fork",
+ "links": [
+  "fork",
+  "git-remote",
+  "merge-conflict"
+ ],
+ "colour": "#f5a25d"
+}

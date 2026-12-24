@@ -1,0 +1,43 @@
+{
+ "id": "parallel-tests",
+ "topic": "testing-deep",
+ "name": "Parallel tests",
+ "when": "later",
+ "say": "My tests take forever, run them faster",
+ "what": "Several tests run at the same time on different workers, so the whole set finishes sooner. Tests that share a database, file or account can then trip over each other.",
+ "tell": "Turn on your runner’s workers once tests don’t share data: give each worker its own database or account. If a test fails only in parallel, fix the sharing rather than switching workers off. pytest: pytest-xdist with -n auto. Playwright: workers.",
+ "words": "concurrent workers shards speed up slow test suite xdist at the same time ci",
+ "image": "pictures/parallel-tests.svg",
+ "try": {
+  "off": "pictures/parallel-tests-off.svg",
+  "on": "pictures/parallel-tests-on.svg",
+  "see": "Four tests. Off, they queue one behind another. On, all four run at once."
+ },
+ "url": "https://playwright.dev/docs/test-parallel",
+ "ready": [
+  {
+   "name": "pytest-xdist",
+   "by": "pytest-dev",
+   "url": "https://pytest-xdist.readthedocs.io",
+   "code": "https://github.com/pytest-dev/pytest-xdist",
+   "licence": "MIT",
+   "note": "For pytest. Spreads tests over CPUs."
+  }
+ ],
+ "links": [
+  "test-isolation",
+  "test-database",
+  "affected-only"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "flaky-test",
+    "race"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

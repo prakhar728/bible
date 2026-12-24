@@ -1,0 +1,39 @@
+{
+ "id": "update-without-where",
+ "topic": "sql-deep",
+ "name": "UPDATE without WHERE",
+ "when": "now",
+ "say": "I just changed every row by mistake",
+ "what": "UPDATE and DELETE act on every row unless a WHERE says which. One slip can wipe or overwrite a whole table. Once committed there is no undo: you need a backup.",
+ "tell": "Before changing data by hand: BEGIN, run the same WHERE as a SELECT, run the change, check the row count, then COMMIT or ROLLBACK. Already committed? Stop, restore a backup to a separate copy, and copy the lost rows back. MySQL client: use --safe-updates.",
+ "words": "deleted wrong rows missing condition forgot where accident overwrote table undo",
+ "image": "pictures/update-without-where.svg",
+ "url": "https://www.postgresql.org/docs/current/sql-update.html",
+ "links": [
+  "where-clause",
+  "transaction"
+ ],
+ "try": {
+  "off": "pictures/update-without-where-off.svg",
+  "on": "pictures/update-without-where-on.svg",
+  "see": "Off, all five rows are painted over. On, just the one you meant."
+ },
+ "next": [
+  {
+   "ask": "How do you get them back?",
+   "of": [
+    "point-in-time-recovery",
+    "backup"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "transaction",
+    "postgres-role"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

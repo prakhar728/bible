@@ -1,0 +1,23 @@
+{
+ "id": "reverse-polarity",
+ "topic": "electronics",
+ "name": "Polarity protection",
+ "when": "later",
+ "say": "What if the battery goes in backwards?",
+ "what": "A part that stops a backwards battery or swapped power wires from reaching the circuit. A series diode is simplest but loses some voltage; a MOSFET circuit loses less but takes more care.",
+ "tell": "Add it wherever people can insert cells or wire power by hand. Also use a plug or holder that only fits one way. For a series diode, check its current rating and voltage drop; test by reversing the supply with a low current limit set.",
+ "words": "wrong way round swapped wires backwards battery protect plus minus",
+ "image": "pictures/reverse-polarity.svg",
+ "try": {
+  "off": "pictures/reverse-polarity-off.svg",
+  "on": "pictures/reverse-polarity-on.svg",
+  "see": "A battery goes in backwards. Off, the chip burns. On, a diode blocks it."
+ },
+ "links": [
+  "diode",
+  "mosfet",
+  "current-limit"
+ ],
+ "url": "https://learn.sparkfun.com/tutorials/diodes/all",
+ "colour": "#f5a25d"
+}

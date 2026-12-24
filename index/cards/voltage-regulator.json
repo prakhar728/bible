@@ -1,0 +1,33 @@
+{
+ "id": "voltage-regulator",
+ "topic": "electronics",
+ "name": "Voltage regulator",
+ "when": "now",
+ "say": "Keep the voltage steady for my board",
+ "what": "A part that takes an uneven or higher voltage and holds it at a set value. It can’t invent power: it has limits on input voltage and current, and it may get hot or need capacitors to stay stable.",
+ "tell": "Add up the peak current of everything powered, then choose a regulator with margin above it and an input range covering a full and a flat battery. Fit the capacitors the datasheet asks for. Never build a mains supply: use a certified adapter.",
+ "words": "steady 5v 3.3v supply stable power rail step down up convert",
+ "image": "pictures/voltage-regulator.svg",
+ "links": [
+  "capacitor-component",
+  "usb-power",
+  "datasheet"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Voltage_regulator",
+ "kinds": [
+  "linear-regulator",
+  "buck-converter",
+  "boost-converter"
+ ],
+ "next": [
+  {
+   "ask": "Which kind?",
+   "of": [
+    "linear-regulator",
+    "buck-converter",
+    "boost-converter"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

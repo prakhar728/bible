@@ -1,0 +1,33 @@
+{
+ "id": "query-rewrite",
+ "topic": "sql-deep",
+ "name": "Sargable query",
+ "when": "later",
+ "say": "I added an index and it’s still slow",
+ "what": "A condition is “sargable” when the database can use an index to jump to the rows. Wrapping the column in a function or maths usually stops that, so it reads everything.",
+ "tell": "Leave the indexed column bare: write created_at >= '2026-01-01' AND created_at < '2027-01-01', not YEAR(created_at) = 2026. A leading % in LIKE can’t use a normal index. Check with EXPLAIN.",
+ "words": "slow query fix rewrite column wrapped ignored full table scan like",
+ "image": "pictures/query-rewrite.svg",
+ "url": "https://use-the-index-luke.com/sql/where-clause/obfuscation",
+ "links": [
+  "explain-analyze",
+  "index",
+  "where-clause"
+ ],
+ "try": {
+  "off": "pictures/query-rewrite-off.svg",
+  "on": "pictures/query-rewrite-on.svg",
+  "see": "Off, every drawer gets opened. On, only the right one."
+ },
+ "next": [
+  {
+   "ask": "Still need an index for it?",
+   "of": [
+    "index-design",
+    "expression-index"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

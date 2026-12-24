@@ -1,0 +1,40 @@
+{
+ "id": "keeper-bot",
+ "topic": "protocol-ops",
+ "name": "Keeper bot",
+ "when": "now",
+ "say": "Something has to press the button on time",
+ "what": "A contract can’t wake itself. A keeper is a program outside the chain that watches for “now is the time” and sends the transaction. It can stall, run out of gas money or send twice.",
+ "tell": "Let the contract check for itself that the action is due, so anyone may call it and a repeat does nothing. Give the bot its own low-value key, keep its gas topped up, alert when a run is missed, and write down how a person does it by hand.",
+ "words": "schedule upkeep harvest cron scheduled job liquidate on time",
+ "image": "pictures/keeper-bot.svg",
+ "try": {
+  "off": "pictures/keeper-bot-off.svg",
+  "on": "pictures/keeper-bot-on.svg",
+  "see": "Nothing on a chain starts itself. On, a bot comes by and presses the button."
+ },
+ "links": [
+  "onchain-tick",
+  "liquidation-bot",
+  "gas-budget"
+ ],
+ "next": [
+  {
+   "ask": "What runs or sends it?",
+   "of": [
+    "cron-job",
+    "chainlink-cre",
+    "openzeppelin-relayer"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "key-compromise",
+    "denial-of-service-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

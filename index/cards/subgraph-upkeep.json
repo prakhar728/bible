@@ -1,0 +1,18 @@
+{
+ "id": "subgraph-upkeep",
+ "topic": "protocol-ops",
+ "name": "Keeping the indexer alive",
+ "when": "later",
+ "say": "My app shows old data since this morning",
+ "what": "The indexer that feeds your app can stall on an error, fall behind or miss a new contract address, while the contract carries on fine. Users then see wrong balances and think money is gone.",
+ "tell": "Alert when the indexed block falls behind the chain head and when errors appear (The Graph: the _meta field has block and hasIndexingErrors). Show “data delayed” in the app, read critical values from the chain, and keep the redeploy steps written down.",
+ "words": "indexing stuck lagging sync failed stale dashboard graph node redeploy",
+ "image": "pictures/subgraph-upkeep.svg",
+ "url": "https://thegraph.com/docs/en/subgraphs/best-practices/grafting-hotfix/",
+ "links": [
+  "indexer",
+  "subgraph",
+  "status-page"
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "recursive-query",
+ "topic": "sql-deep",
+ "name": "Recursive query",
+ "when": "either",
+ "say": "Get every folder inside this folder",
+ "what": "A WITH RECURSIVE query that starts with some rows, then keeps adding their children until none are left. If the data loops back on itself it can run for ever.",
+ "tell": "Write WITH RECURSIVE: the starting rows, UNION ALL, then a join from the table to the rows found so far. Carry a depth column and cap it, or track visited ids (PostgreSQL 14+: CYCLE).",
+ "words": "walk hierarchy all descendants nested comments parents children with recursive",
+ "image": "pictures/recursive-query.svg",
+ "url": "https://www.postgresql.org/docs/current/queries-with.html",
+ "links": [
+  "common-table-expression",
+  "tree",
+  "self-join"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "boundary-test",
+ "topic": "testing-deep",
+ "name": "Boundary value analysis",
+ "when": "now",
+ "say": "Try zero, exactly the limit and one over",
+ "what": "Bugs often hide at the edge of a rule, such as > written instead of >=. So you test the values on each side of every limit. It only helps if you know where the limits really are.",
+ "tell": "For every limit, test the last value on one side and the first on the other: 17 and 18 for “18 and over”. Add zero, one, empty, the maximum and one above it. For dates, try the last day of a month.",
+ "words": "edge cases off by one limits minimum maximum corner case range",
+ "image": "pictures/boundary-test.svg",
+ "try": {
+  "off": "pictures/boundary-test-off.svg",
+  "on": "pictures/boundary-test-on.svg",
+  "see": "An “18 and over” rule. Off, 1 and 40 pass. On, testing 17 and 18 finds the bug."
+ },
+ "url": "https://en.wikipedia.org/wiki/Boundary-value_analysis",
+ "pick": "Pick this for numbers, lengths, dates and limits.",
+ "links": [
+  "negative-test",
+  "parameterized-test",
+  "unit-test"
+ ],
+ "colour": "#78cc8f"
+}

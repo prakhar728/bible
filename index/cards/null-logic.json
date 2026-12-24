@@ -1,0 +1,23 @@
+{
+ "id": "null-logic",
+ "topic": "sql-deep",
+ "name": "SQL NULL",
+ "when": "now",
+ "say": "Why does it skip the blank ones?",
+ "what": "NULL means “unknown”, so comparing anything with it, even another NULL, is neither true nor false. Rows quietly drop out of filters, and NOT IN can return nothing.",
+ "tell": "Test with IS NULL or IS NOT NULL, never = NULL. Compare two maybe-empty values with IS NOT DISTINCT FROM (PostgreSQL) or <=> (MySQL). Make columns NOT NULL where a value is required.",
+ "words": "blank empty missing three valued logic is not equal surprises unknown",
+ "image": "pictures/null-logic.svg",
+ "url": "https://www.postgresql.org/docs/current/functions-comparison.html",
+ "links": [
+  "null",
+  "anti-join",
+  "coalesce-sql"
+ ],
+ "try": {
+  "off": "pictures/null-logic-off.svg",
+  "on": "pictures/null-logic-on.svg",
+  "see": "= NULL finds nothing. IS NULL finds the two blank rows."
+ },
+ "colour": "#78cc8f"
+}

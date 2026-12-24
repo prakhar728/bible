@@ -1,0 +1,18 @@
+{
+ "id": "upstream-branch",
+ "topic": "git-deep",
+ "name": "Upstream branch",
+ "when": "either",
+ "say": "It says my branch has no upstream",
+ "what": "Each local branch can remember which server branch it pairs with. A new branch has none, so a bare git push or git pull does not know where to go.",
+ "tell": "On the first push run git push -u origin HEAD. After that plain git push and git pull work. To do this automatically for new branches: git config --global push.autoSetupRemote true. git branch -vv shows what each branch is paired with.",
+ "words": "no upstream set-upstream tracking push -u first push new",
+ "image": "pictures/upstream-branch.svg",
+ "url": "https://git-scm.com/docs/git-push",
+ "links": [
+  "git-remote",
+  "push-and-pull",
+  "branch"
+ ],
+ "colour": "#f5a25d"
+}

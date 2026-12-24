@@ -1,0 +1,28 @@
+{
+ "id": "denormalisation",
+ "topic": "sql-deep",
+ "name": "Denormalization",
+ "when": "later",
+ "say": "Keep a copy so I don’t look it up",
+ "what": "Storing the same fact in more than one place so reading is quicker or history is kept. Every copy now has to be updated, or they disagree.",
+ "tell": "Start with each fact in one place. Copy a value only to freeze history (price at time of order) or after measuring a slow read. Say which copy is the truth and what updates the others.",
+ "words": "denormalisation duplicate data on purpose redundant column cached total faster reads",
+ "image": "pictures/denormalisation.svg",
+ "url": "https://en.wikipedia.org/wiki/Denormalization",
+ "links": [
+  "normalization",
+  "join",
+  "materialized-view"
+ ],
+ "next": [
+  {
+   "ask": "How do the copies stay right?",
+   "of": [
+    "database-trigger",
+    "materialized-view",
+    "transaction"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

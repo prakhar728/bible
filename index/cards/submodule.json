@@ -1,0 +1,19 @@
+{
+ "id": "submodule",
+ "topic": "git-deep",
+ "name": "Submodule",
+ "when": "either",
+ "say": "Use another repo inside mine",
+ "what": "Your repository records one exact commit of another repository in a folder. It does not follow that project's updates, and a plain clone leaves the folder empty.",
+ "tell": "Add with git submodule add <url> <folder> and commit. Others clone with git clone --recurse-submodules, or run git submodule update --init --recursive. To update, check out the new commit inside the folder, then commit that in the outer repository. Push inner commits first.",
+ "words": "gitmodules nested external library folder empty vendor",
+ "image": "pictures/submodule.svg",
+ "url": "https://git-scm.com/docs/git-submodule",
+ "links": [
+  "git-subtree",
+  "monorepo",
+  "clone"
+ ],
+ "pick": "Pick this to pin an exact version of a separate repo.",
+ "colour": "#f5a25d"
+}

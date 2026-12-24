@@ -1,0 +1,29 @@
+{
+ "id": "jujutsu",
+ "topic": "git-deep",
+ "name": "Jujutsu",
+ "when": "later",
+ "say": "Git, but with an easier undo button",
+ "what": "A different tool, jj, that works on ordinary Git repositories. Your edits are saved into a commit automatically, and jj undo steps back. It calls itself experimental and does not run Git hooks.",
+ "tell": "In an existing repository run jj git init --colocate, so jj and git both work. jj log looks, jj describe names a change, jj new starts the next, jj undo steps back (it cannot take back what you already pushed), jj git push shares. It does not open pull requests. Check the compatibility page if you rely on hooks, submodules or LFS.",
+ "words": "jj version control vcs git alternative undo anonymous working copy",
+ "image": "pictures/jujutsu.svg",
+ "url": "https://docs.jj-vcs.dev/latest/git-compatibility/",
+ "links": [
+  "reflog",
+  "rebase",
+  "stacked-prs"
+ ],
+ "pick": "Pick this to try a new way of working on the same Git repos.",
+ "ready": [
+  {
+   "name": "Jujutsu",
+   "by": "the jj-vcs team",
+   "url": "https://docs.jj-vcs.dev/latest/",
+   "code": "https://github.com/jj-vcs/jj",
+   "licence": "Apache-2.0",
+   "note": "Says it is experimental. Uses Git storage."
+  }
+ ],
+ "colour": "#f5a25d"
+}

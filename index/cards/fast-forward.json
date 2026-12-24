@@ -1,0 +1,23 @@
+{
+ "id": "fast-forward",
+ "topic": "git-deep",
+ "name": "Fast-forward",
+ "when": "either",
+ "say": "Just move my branch up to the newest",
+ "what": "When your branch has no commits of its own, Git can simply slide its label forward to the newer commit. No merge commit and no conflicts. It is impossible once the two sides have diverged.",
+ "tell": "Use git merge --ff-only <branch> or git pull --ff-only to update without surprises: it stops if the branches have diverged, so you can choose merge or rebase. Use git merge --no-ff if you want a merge commit that records the branch existed.",
+ "words": "ff ff-only no-ff pointer linear update linear",
+ "image": "pictures/fast-forward.svg",
+ "url": "https://git-scm.com/docs/git-merge",
+ "links": [
+  "merge",
+  "rebase",
+  "git-fetch"
+ ],
+ "try": {
+  "off": "pictures/fast-forward-off.svg",
+  "on": "pictures/fast-forward-on.svg",
+  "see": "Off records an extra merge commit. On just slides the label along."
+ },
+ "colour": "#f5a25d"
+}

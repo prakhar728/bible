@@ -1,0 +1,27 @@
+{
+ "id": "migration-plan-contract",
+ "topic": "protocol-ops",
+ "name": "Moving to a new contract",
+ "when": "later",
+ "say": "We need a new contract, move everyone",
+ "what": "When the old one can’t be upgraded, you deploy a fresh one and bring balances, data and users across. It is slow, can cost much gas, and some people never move.",
+ "tell": "Decide whether users move themselves or you copy their records from a snapshot block. Pause new deposits on the old one, keep withdrawals open, test on a fork, check totals match, then publish the new address and tell integrators and exchanges.",
+ "words": "v2 redeploy copy balances switch users old version deprecate",
+ "image": "pictures/migration-plan-contract.svg",
+ "url": "https://ethereum.org/developers/docs/smart-contracts/upgrading/",
+ "links": [
+  "upgradeable-contract",
+  "sunset-contract",
+  "deployment-registry"
+ ],
+ "next": [
+  {
+   "ask": "How do balances get across?",
+   "of": [
+    "holder-snapshot",
+    "merkle-airdrop"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

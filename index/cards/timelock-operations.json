@@ -1,0 +1,42 @@
+{
+ "id": "timelock-operations",
+ "topic": "protocol-ops",
+ "name": "Timelock in practice",
+ "when": "later",
+ "say": "We queued a change, who is watching it?",
+ "what": "Living with a delay on admin changes: announce it, watch the queue, check the queued data matches what was agreed, cancel if not, then run it. A delay nobody watches protects nobody.",
+ "tell": "Alert on every schedule, execute and cancel event, and publish each queued change in plain words. Name who can cancel. Start with about 2 days, and a week or more for upgrades. Keep the emergency path to pausing only.",
+ "words": "admin change waiting period cancel proposer executor scheduled upgrade",
+ "image": "pictures/timelock-operations.svg",
+ "try": {
+  "off": "pictures/timelock-operations-off.svg",
+  "on": "pictures/timelock-operations-on.svg",
+  "see": "On, the change waits in the open and can be cancelled. Off, it runs at once."
+ },
+ "url": "https://frameworks.securityalliance.org/multisig-for-protocols/use-case-specific-requirements/",
+ "ready": [
+  {
+   "name": "TimelockController",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/api/governance#TimelockController",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Ready-made delay contract for EVM."
+  }
+ ],
+ "links": [
+  "timelock",
+  "alert-rules-contract",
+  "verify-calldata"
+ ],
+ "next": [
+  {
+   "ask": "What watches the queue?",
+   "of": [
+    "openzeppelin-monitor",
+    "tenderly-alerts"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

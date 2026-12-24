@@ -31,18 +31,35 @@
    ]
   },
   {
-   "ask": "Who pays the fees?",
+   "ask": "Which wallet will people use?",
+   "of": [
+    "hedera-wallet-connect",
+    "embedded-wallet"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What trips people up?",
    "of": [
     "native-token",
     "gasless-transaction"
-   ]
+   ],
+   "maybe": true
   },
   {
    "ask": "Which parts will you need?",
    "of": [
-    "hedera-wallet-connect",
     "hedera-mirror-node",
     "hedera-consensus-service"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
    ],
    "maybe": true
   }

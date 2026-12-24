@@ -22,7 +22,7 @@
  },
  "next": [
   {
-   "ask": "Which language?",
+   "ask": "What will you write it in?",
    "of": [
     "anchor",
     "solana-native-rust",
@@ -36,15 +36,27 @@
     "token-2022",
     "metaplex-core",
     "compressed-nft"
-   ]
+   ],
+   "maybe": true
   },
   {
-   "ask": "What else should you know?",
+   "ask": "Which wallet will people use?",
    "of": [
-    "compute-units",
-    "storage-rent",
-    "priority-fee",
-    "idl"
+    "solana-wallet-standard",
+    "mobile-wallet-adapter",
+    "embedded-wallet",
+    "passkey-wallet"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you check it is safe?",
+   "of": [
+    "missing-signer-check",
+    "account-substitution",
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
    ],
    "maybe": true
   },
@@ -58,6 +70,16 @@
     "transaction-landing",
     "program-upgrade-authority",
     "commitment-level"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What will it cost to run?",
+   "of": [
+    "compute-units",
+    "storage-rent",
+    "priority-fee",
+    "idl"
    ],
    "maybe": true
   }

@@ -1,0 +1,30 @@
+{
+ "id": "front-end-hijack",
+ "topic": "protocol-ops",
+ "name": "Hijacked front end",
+ "when": "now",
+ "say": "Our website is asking people to sign junk",
+ "what": "The contract is fine but the web page lies: a bad package, hosting account or build step slips in code that swaps the transaction. Users trust your site, so they approve it.",
+ "tell": "Lock hosting, build and package accounts with hardware-key 2FA, pin dependencies, and compare what is live with what you built. Plan now how to take the site down and warn users on other channels telling them not to sign.",
+ "words": "website compromised drainer injected script supply chain dapp ui fake popup",
+ "image": "pictures/front-end-hijack.svg",
+ "url": "https://frameworks.securityalliance.org/incident-management/incident-response-template/runbooks/frontend-compromise/",
+ "links": [
+  "dns-hijack-dapp",
+  "wallet-drainer",
+  "supply-chain-attack"
+ ],
+ "next": [
+  {
+   "ask": "How do you guard against it?",
+   "of": [
+    "phishing-resistant-mfa",
+    "lockfile-integrity",
+    "dependency-scanning",
+    "content-security-policy",
+    "subresource-integrity"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

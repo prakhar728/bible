@@ -1,0 +1,19 @@
+{
+ "id": "git-subtree",
+ "topic": "git-deep",
+ "name": "Git subtree",
+ "when": "either",
+ "say": "Copy their code in, and still update it",
+ "what": "Another project's files are committed into a folder of yours, so cloning just works. You can pull their updates or send changes back, with longer commands and a busier history.",
+ "tell": "Add with git subtree add --prefix=vendor/lib <url> main --squash, and update with git subtree pull using the same prefix, URL and --squash. Keep your own edits to that folder in separate commits. It is a contributed script, so check git subtree runs on your install.",
+ "words": "vendor code folder alternative include library nested project",
+ "image": "pictures/git-subtree.svg",
+ "url": "https://github.com/git/git/blob/master/contrib/subtree/git-subtree.adoc",
+ "links": [
+  "submodule",
+  "monorepo",
+  "git-remote"
+ ],
+ "pick": "Pick this so people can clone without any extra steps.",
+ "colour": "#f5a25d"
+}

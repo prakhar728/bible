@@ -1,0 +1,29 @@
+{
+ "id": "gh-cli",
+ "topic": "git-deep",
+ "name": "GitHub CLI",
+ "when": "either",
+ "say": "Do the GitHub stuff without the website",
+ "what": "GitHub's official gh command: open and check pull requests, read issues, clone and make releases from the terminal. It acts as you, and it sends usage telemetry unless you turn it off.",
+ "tell": "Run gh auth login once. gh pr create opens a pull request, gh pr checks shows test results, gh pr checkout <number> gets someone's branch. To stop telemetry set GH_TELEMETRY=false. In scripts and CI use a token with only the permissions needed.",
+ "words": "gh command line pr issues releases auth login",
+ "image": "pictures/gh-cli.svg",
+ "url": "https://cli.github.com/",
+ "links": [
+  "pull-request",
+  "issue",
+  "release-tag"
+ ],
+ "pick": "Pick this to handle pull requests from the terminal or scripts.",
+ "ready": [
+  {
+   "name": "GitHub CLI",
+   "by": "GitHub",
+   "url": "https://cli.github.com/",
+   "code": "https://github.com/cli/cli",
+   "licence": "MIT",
+   "note": "Official. Sends telemetry by default."
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "pause-guardian",
+ "topic": "protocol-ops",
+ "name": "Pause guardian",
+ "when": "now",
+ "say": "Someone who can stop it, and nothing else",
+ "what": "A role whose only power is to halt things quickly, without the slow vote. It can’t upgrade or move funds, so a stolen guardian key does limited harm, but it can still freeze your users.",
+ "tell": "Give a separate role or small multisig only the pause function, with no upgrade or withdrawal power. Keep unpause with the slower, wider group. Make sure someone is reachable at any hour, and practise on a testnet.",
+ "words": "emergency role pauser stop power limited permissions security council",
+ "image": "pictures/pause-guardian.svg",
+ "url": "https://frameworks.securityalliance.org/multisig-for-protocols/runbooks/emergency-pause/",
+ "links": [
+  "pausable",
+  "emergency-drill",
+  "multisig"
+ ],
+ "next": [
+  {
+   "ask": "What can they stop?",
+   "of": [
+    "pausable",
+    "circuit-breaker-contract"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "key-compromise",
+    "access-control-bug"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

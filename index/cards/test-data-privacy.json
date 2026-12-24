@@ -1,0 +1,51 @@
+{
+ "id": "test-data-privacy",
+ "topic": "testing-deep",
+ "name": "Test data privacy",
+ "when": "now",
+ "say": "Can I test with my real customers’ details?",
+ "what": "Copying live records into a test system spreads people’s details somewhere with weaker protection. Made-up data avoids that. Privacy laws differ by country, so ask a professional if you must use real records.",
+ "tell": "Fill test systems with invented people, not copies of live data. If real data truly can’t be avoided, get sign-off, mask it irreversibly first and guard the test system as well as the live one. Use example.com emails. Privacy rules differ by country.",
+ "words": "production data copy dummy customers faker privacy law scrub anonymise staging personal information",
+ "image": "pictures/test-data-privacy.svg",
+ "try": {
+  "off": "pictures/test-data-privacy-off.svg",
+  "on": "pictures/test-data-privacy-on.svg",
+  "see": "Off, real people are copied into tests. On, only made-up ones live there."
+ },
+ "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-122.pdf",
+ "ready": [
+  {
+   "name": "Faker (JavaScript)",
+   "by": "faker-js",
+   "url": "https://fakerjs.dev",
+   "code": "https://github.com/faker-js/faker",
+   "licence": "MIT",
+   "note": "Use @faker-js/faker, version 10.5 or newer."
+  },
+  {
+   "name": "Faker (Python)",
+   "by": "Daniele Faraglia",
+   "url": "https://faker.readthedocs.io",
+   "code": "https://github.com/joke2k/faker",
+   "licence": "MIT",
+   "note": "For Python. Many languages of data."
+  }
+ ],
+ "links": [
+  "data-anonymization",
+  "test-database",
+  "gdpr"
+ ],
+ "next": [
+  {
+   "ask": "Where do the fake ones come from?",
+   "of": [
+    "test-factory",
+    "seed-data",
+    "synthetic-data"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

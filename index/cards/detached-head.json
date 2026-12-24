@@ -1,0 +1,18 @@
+{
+ "id": "detached-head",
+ "topic": "git-deep",
+ "name": "Detached HEAD",
+ "when": "either",
+ "say": "Git says I am not on any branch",
+ "what": "You opened an old commit or tag directly, so no branch moves with you. Looking around is safe. New commits made here are easy to lose once you switch away.",
+ "tell": "To just look, switch back with git switch - when done. To keep commits made here, run git switch -c new-branch-name before leaving. Already left? Find the commit in git reflog and run git branch rescue <commit>. Git eventually deletes commits no branch or tag points to.",
+ "words": "detached state checkout old version lost lose work warning head",
+ "image": "pictures/detached-head.svg",
+ "url": "https://git-scm.com/docs/git-checkout",
+ "links": [
+  "branch",
+  "reflog",
+  "commit"
+ ],
+ "colour": "#f5a25d"
+}

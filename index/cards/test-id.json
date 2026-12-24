@@ -1,0 +1,26 @@
+{
+ "id": "test-id",
+ "topic": "testing-deep",
+ "name": "Test ID",
+ "when": "later",
+ "say": "Tests break when I change a button’s words",
+ "what": "A hidden label on an element that only tests use to find it, so new wording or styling doesn’t break them. It also won’t notice if the visible words go missing or become wrong.",
+ "tell": "Find elements by role and visible label first. Where those change often or don’t exist, add a test id such as data-testid with a stable, meaningful name, and assert any wording that matters separately. Never select by styling classes.",
+ "words": "data-testid selector locator find element styling broke",
+ "image": "pictures/test-id.svg",
+ "try": {
+  "off": "pictures/test-id-off.svg",
+  "on": "pictures/test-id-on.svg",
+  "see": "The button’s words change. Off, the test can’t find it. On, the hidden id still works."
+ },
+ "url": "https://playwright.dev/docs/locators#locate-by-test-id",
+ "aka": [
+  "data-testid"
+ ],
+ "links": [
+  "end-to-end-test",
+  "testing-library",
+  "accessible-name"
+ ],
+ "colour": "#78cc8f"
+}

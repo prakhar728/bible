@@ -1,0 +1,23 @@
+{
+ "id": "decoupling-capacitor",
+ "topic": "electronics",
+ "name": "Decoupling capacitor",
+ "when": "now",
+ "say": "My chip acts up when things switch on",
+ "what": "A small capacitor right beside a chip’s power pins. It supplies sudden gulps of current and quiets noise on the supply. Placed far away on long wires, it helps much less.",
+ "tell": "Put a ceramic capacitor across power and ground next to every chip, with the shortest possible path; start with about 0.1 µF unless the datasheet says otherwise. Add a larger one where power enters (Espressif suggests at least 10 µF for ESP32 boards).",
+ "words": "bypass cap supply noise glitch random restarts power pins 100nf 0.1uf",
+ "image": "pictures/decoupling-capacitor.svg",
+ "try": {
+  "off": "pictures/decoupling-capacitor-off.svg",
+  "on": "pictures/decoupling-capacitor-on.svg",
+  "see": "The chip’s supply line. Off, it dips and jitters. On, the dips are filled in."
+ },
+ "links": [
+  "capacitor-component",
+  "pcb-ground-plane",
+  "watchdog-hardware"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Decoupling_capacitor",
+ "colour": "#f5a25d"
+}

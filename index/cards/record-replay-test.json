@@ -1,0 +1,34 @@
+{
+ "id": "record-replay-test",
+ "topic": "testing-deep",
+ "name": "Record and replay",
+ "when": "later",
+ "say": "Save the real reply once and reuse it",
+ "what": "The first run calls the real service and saves what came back; later runs use the saved copy, so they are fast and work offline. The copy goes stale if the service changes.",
+ "tell": "Record replies from the service’s test mode, strip keys, tokens and personal details before saving, and commit the files. Make unexpected requests fail, and re-record now and then. Load only saved files you trust. Python: VCR.py 8.2.1 or newer.",
+ "words": "vcr cassette saved http response replay api calls offline tests stub",
+ "image": "pictures/record-replay-test.svg",
+ "try": {
+  "off": "pictures/record-replay-test-off.svg",
+  "on": "pictures/record-replay-test-on.svg",
+  "see": "Off, every run calls the web service. On, the test plays back a saved reply."
+ },
+ "url": "https://vcrpy.readthedocs.io/en/latest/",
+ "pick": "Pick this when an outside API is slow, costly or flaky.",
+ "ready": [
+  {
+   "name": "VCR.py",
+   "by": "Kevin McCarthy",
+   "url": "https://vcrpy.readthedocs.io",
+   "code": "https://github.com/kevin1024/vcrpy",
+   "licence": "MIT",
+   "note": "For Python. Use 8.2.1 or newer."
+  }
+ ],
+ "links": [
+  "mocking",
+  "msw",
+  "contract-testing-api"
+ ],
+ "colour": "#78cc8f"
+}

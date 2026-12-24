@@ -1,0 +1,28 @@
+{
+ "id": "test-spy",
+ "topic": "testing-deep",
+ "name": "Test spy",
+ "when": "later",
+ "say": "Did it actually send the email?",
+ "what": "A stand-in that also writes down how it was called, so the test can check afterwards: how many times, and with what. Checking calls too closely makes tests break on harmless changes.",
+ "tell": "Where the point of an action is a side effect, such as an email or a charge, record the calls and assert the count and the important details, including that nothing was sent when it shouldn’t be. Don’t spy on your own internal helpers. Vitest: vi.spyOn. Jest: jest.spyOn.",
+ "words": "was it called how many times record calls verify what was sent spy on",
+ "image": "pictures/test-spy.svg",
+ "url": "https://martinfowler.com/bliki/TestDouble.html",
+ "ready": [
+  {
+   "name": "Sinon.JS",
+   "by": "Sinon.JS",
+   "url": "https://sinonjs.org",
+   "code": "https://github.com/sinonjs/sinon",
+   "licence": "BSD-3-Clause",
+   "note": "For JavaScript. Spies, stubs and mocks."
+  }
+ ],
+ "links": [
+  "mocking",
+  "email-testing-inbox",
+  "assertion"
+ ],
+ "colour": "#78cc8f"
+}

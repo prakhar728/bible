@@ -4,6 +4,7 @@
   branch.py INDEX pool FOLDER ID[:levels] ...   puts those cards, and every option under them, in FOLDER/pool.json"""
 import json, os, re, shutil, sys
 index, cmd, args = sys.argv[1], sys.argv[2], sys.argv[3:]
+if not args or (cmd == 'pool' and len(args) < 2): sys.exit('Say which card. Run get.sh with nothing after it to see how.')
 cache = {}
 def card(i):
     if i not in cache:

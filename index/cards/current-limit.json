@@ -1,0 +1,24 @@
+{
+ "id": "current-limit",
+ "topic": "electronics",
+ "name": "Current limit",
+ "when": "now",
+ "say": "Stop a wiring mistake cooking my board",
+ "what": "A ceiling on how much current a supply will give. Bench power supplies let you set it, so a short makes the voltage drop instead of parts burning. It lowers the risk, but does not remove it.",
+ "tell": "When first powering a new circuit, use an adjustable bench supply: set the voltage, set the limit just above what you expect, then connect. If it hits the limit, switch off and find the fault. Don’t just raise the limit.",
+ "words": "bench power supply constant current protect first power on smoke overcurrent",
+ "image": "pictures/current-limit.svg",
+ "try": {
+  "off": "pictures/current-limit-off.svg",
+  "on": "pictures/current-limit-on.svg",
+  "see": "A short appears. Off, current soars and the wire glows. On, it stops at the line."
+ },
+ "links": [
+  "short-circuit",
+  "fuse",
+  "multimeter"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Current_limiting",
+ "pick": "Pick it while building and testing on the bench.",
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "git-log",
+ "topic": "git-deep",
+ "name": "Git history",
+ "when": "either",
+ "say": "Show me what changed, and when",
+ "what": "git log lists past commits, newest first, with who made them and why. It can draw the branches, follow one file, or find the commit that added or removed a piece of text.",
+ "tell": "git log --oneline --graph --all shows the shape. git log -p -- <file> shows one file's changes over time. git log -S\"text\" finds commits that changed how often that text appears. Press q to leave the pager.",
+ "words": "git log graph past commits timeline browse search history who when",
+ "image": "pictures/git-log.svg",
+ "url": "https://git-scm.com/docs/git-log",
+ "links": [
+  "git-blame",
+  "git-bisect",
+  "git-delta"
+ ],
+ "next": [
+  {
+   "ask": "Would you rather see it in an app?",
+   "of": [
+    "github-desktop",
+    "lazygit"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

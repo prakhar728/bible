@@ -1,0 +1,39 @@
+{
+ "id": "battery-choice",
+ "topic": "electronics",
+ "name": "Choosing a battery",
+ "when": "now",
+ "say": "What battery should this run on?",
+ "what": "Pick by voltage, peak current, how long it must last, size, and whether it recharges. The number on the label alone misleads: some small cells can’t deliver a sudden burst.",
+ "tell": "List the voltage range, average and peak current and hours needed, then pick. Life is about capacity (mAh) ÷ average current (mA), so expect less. If unsure, start with AA cells. Outdoors, check the temperature range. Lithium needs protection and a matching charger.",
+ "words": "power portable mah capacity battery life garden outdoor sensor rechargeable",
+ "image": "pictures/battery-choice.svg",
+ "links": [
+  "deep-sleep",
+  "voltage-regulator",
+  "battery-protection"
+ ],
+ "url": "https://learn.sparkfun.com/tutorials/battery-technologies/all",
+ "next": [
+  {
+   "ask": "Which power source?",
+   "of": [
+    "aa-batteries",
+    "usb-power",
+    "lipo-battery",
+    "cell-18650",
+    "coin-cell"
+   ]
+  },
+  {
+   "ask": "What helps it last outdoors?",
+   "of": [
+    "deep-sleep",
+    "solar-charging",
+    "waterproof-enclosure"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

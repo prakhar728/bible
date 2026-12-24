@@ -1,0 +1,56 @@
+{
+ "id": "select-query",
+ "topic": "sql-deep",
+ "name": "SQL SELECT",
+ "when": "now",
+ "say": "Show me just these bits of my data",
+ "what": "The command that reads from a database. You name the columns you want and the table they live in, and get rows back. It changes nothing unless it calls something that does.",
+ "tell": "Write SELECT with the column names listed, FROM the table. Avoid SELECT * in app code. Add LIMIT while exploring a big table, and pass any user input as a parameter, never glued into the text.",
+ "words": "read fetch get rows columns from table look up pull data first",
+ "image": "pictures/select-query.svg",
+ "url": "https://www.postgresql.org/docs/current/tutorial-select.html",
+ "links": [
+  "sql-language",
+  "raw-sql"
+ ],
+ "next": [
+  {
+   "ask": "Trim the list?",
+   "of": [
+    "where-clause",
+    "order-by-limit"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Need a second table?",
+   "of": [
+    "join",
+    "left-join",
+    "anti-join",
+    "subquery"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Adding things up?",
+   "of": [
+    "pandas-groupby",
+    "window-function",
+    "pivot-sql"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Where will you type it?",
+   "of": [
+    "dbeaver",
+    "psql",
+    "beekeeper-studio",
+    "pgadmin",
+    "db-browser-sqlite"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

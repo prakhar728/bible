@@ -1,0 +1,23 @@
+{
+ "id": "auto-merge",
+ "topic": "git-deep",
+ "name": "Pull request auto-merge",
+ "when": "later",
+ "say": "Merge it by itself once tests pass",
+ "what": "A button on a pull request: GitHub merges it for you as soon as every required review and check passes. With weak rules there is little to wait for, so set those first.",
+ "tell": "Set required checks and review on the branch first. Then allow auto-merge in the repository settings and choose Enable auto-merge on the pull request (or gh pr merge --auto --squash). If nothing required is pending, gh merges at once. On GitHub Free it works only in public repositories.",
+ "words": "green checks waiting ci when ready automatically",
+ "image": "pictures/auto-merge.svg",
+ "url": "https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/automatically-merging-a-pull-request",
+ "links": [
+  "protected-branch",
+  "merge-queue",
+  "continuous-integration"
+ ],
+ "try": {
+  "off": "pictures/auto-merge-off.svg",
+  "on": "pictures/auto-merge-on.svg",
+  "see": "Checks turn green. On, the merge happens without anyone clicking."
+ },
+ "colour": "#f5a25d"
+}

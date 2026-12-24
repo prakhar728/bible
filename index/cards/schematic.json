@@ -1,0 +1,37 @@
+{
+ "id": "schematic",
+ "topic": "electronics",
+ "name": "Schematic",
+ "when": "now",
+ "say": "Draw how my circuit is wired up",
+ "what": "A map of a circuit using standard symbols. It shows what connects to what, not where things sit. A dot joins crossing wires; a plain crossing usually does not.",
+ "tell": "Draw a schematic before building. Give every part a label and value (R1, 330 Ω), mark every supply and ground, and name the pins. Check each connection against the parts’ datasheets, then keep the drawing up to date when the build changes.",
+ "words": "wiring diagram symbols drawing plan connections electronics blueprint netlist",
+ "image": "pictures/schematic.svg",
+ "links": [
+  "kicad",
+  "datasheet"
+ ],
+ "url": "https://learn.sparkfun.com/tutorials/how-to-read-a-schematic/all",
+ "ready": [
+  {
+   "name": "KiCad",
+   "by": "KiCad team",
+   "url": "https://www.kicad.org",
+   "code": "https://github.com/KiCad/kicad-source-mirror",
+   "licence": "GPL-3.0",
+   "note": "Free schematic and board editor. GPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where will you build it?",
+   "of": [
+    "breadboard",
+    "perfboard",
+    "pcb-order"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

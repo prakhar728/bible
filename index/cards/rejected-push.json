@@ -1,0 +1,28 @@
+{
+ "id": "rejected-push",
+ "topic": "git-deep",
+ "name": "Rejected push",
+ "when": "either",
+ "say": "It will not let me push my work",
+ "what": "The server has commits you do not have, so accepting yours would lose them. Git calls it non-fast-forward. Nothing is broken and nothing is lost: get their commits first, then push.",
+ "tell": "Read the reason: this is for “fetch first” or “non-fast-forward”. Commit, run git fetch, then git rebase origin/<branch> or git merge origin/<branch>, fix conflicts, test and git push. Do not use --force: it deletes the commits you were missing. If only your own amend or rebase caused it, see Force push.",
+ "words": "non-fast-forward failed to push some refs updates were rejected behind error",
+ "image": "pictures/rejected-push.svg",
+ "url": "https://docs.github.com/en/get-started/using-git/dealing-with-non-fast-forward-errors",
+ "links": [
+  "git-fetch",
+  "force-push",
+  "push-and-pull"
+ ],
+ "next": [
+  {
+   "ask": "How will you catch up?",
+   "of": [
+    "rebase",
+    "merge"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

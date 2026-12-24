@@ -1,0 +1,19 @@
+{
+ "id": "anti-join",
+ "topic": "sql-deep",
+ "name": "Anti-join",
+ "when": "either",
+ "say": "Who has never ordered anything?",
+ "what": "Finds rows with no partner in another table. Usually written with NOT EXISTS. The tempting NOT IN returns nothing at all if the list holds a single NULL (a missing value).",
+ "tell": "Write WHERE NOT EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.id), or LEFT JOIN … WHERE o.id IS NULL. Avoid NOT IN with a subquery.",
+ "words": "not exists not in missing without never unmatched orphan rows left over",
+ "image": "pictures/anti-join.svg",
+ "url": "https://www.postgresql.org/docs/current/functions-subquery.html",
+ "links": [
+  "left-join",
+  "null-logic",
+  "subquery"
+ ],
+ "pick": "Pick this to list what has no match at all.",
+ "colour": "#78cc8f"
+}

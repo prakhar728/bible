@@ -1,0 +1,17 @@
+{
+ "id": "sql-view",
+ "topic": "sql-deep",
+ "name": "View",
+ "when": "either",
+ "say": "Save this query so I can reuse it",
+ "what": "A named query you can select from like a table. It stores no rows: it runs again each time, so it is always current and no faster than the query inside.",
+ "tell": "CREATE VIEW name AS SELECT …; list the columns instead of *. Use it to give one clear shape to a messy join. If it is slow and slightly old data is fine, use a materialized view.",
+ "words": "create view virtual table saved reusable report shortcut",
+ "image": "pictures/sql-view.svg",
+ "url": "https://www.postgresql.org/docs/current/sql-createview.html",
+ "links": [
+  "materialized-view",
+  "common-table-expression"
+ ],
+ "colour": "#78cc8f"
+}

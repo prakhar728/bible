@@ -1,0 +1,17 @@
+{
+ "id": "union-sql",
+ "topic": "sql-deep",
+ "name": "UNION",
+ "when": "either",
+ "say": "Stack two lists into one",
+ "what": "Puts the results of two queries on top of each other. Plain UNION also removes repeated rows, which costs time and can hide real repeats; UNION ALL keeps everything.",
+ "tell": "Both queries need the same number of columns, in the same order, with compatible types. Use UNION ALL unless you truly want duplicates removed. One ORDER BY goes at the very end.",
+ "words": "combine append two results union all together concatenate",
+ "image": "pictures/union-sql.svg",
+ "url": "https://www.postgresql.org/docs/current/queries-union.html",
+ "links": [
+  "join",
+  "go-select"
+ ],
+ "colour": "#78cc8f"
+}

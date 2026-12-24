@@ -1,0 +1,23 @@
+{
+ "id": "test-isolation",
+ "topic": "testing-deep",
+ "name": "Test isolation",
+ "when": "now",
+ "say": "One test shouldn’t break the next one",
+ "what": "Each test gets its own fresh state, so it passes alone, in any order or beside others. The price is a bit more setup and time.",
+ "tell": "Give every test its own data and clean state, never rely on an earlier test having run, and reset anything shared: database rows, files, the clock, stored browser data. Check by running one test alone and the whole set in random order.",
+ "words": "independent order leftover shared state pollution clean slate passes alone fails together",
+ "image": "pictures/test-isolation.svg",
+ "try": {
+  "off": "pictures/test-isolation-off.svg",
+  "on": "pictures/test-isolation-on.svg",
+  "see": "Test 1 spills something. Off, test 2 trips on it. On, each has its own data."
+ },
+ "url": "https://playwright.dev/docs/browser-contexts",
+ "links": [
+  "flaky-test",
+  "test-database",
+  "fixture"
+ ],
+ "colour": "#78cc8f"
+}

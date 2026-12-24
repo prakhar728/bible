@@ -1,0 +1,30 @@
+{
+ "id": "index-design",
+ "topic": "sql-deep",
+ "name": "Index design",
+ "when": "later",
+ "say": "Which columns should I index?",
+ "what": "Choosing indexes to match the questions your app really asks: which columns, and in what order. Each extra one slows saving and takes space.",
+ "tell": "List your frequent slow queries. Index the columns they filter and join on: equality columns first, then the range or sort column. Test with realistic data using EXPLAIN, and drop unused ones.",
+ "words": "indexing strategy which column order choose composite speed up filter",
+ "image": "pictures/index-design.svg",
+ "url": "https://use-the-index-luke.com/sql/where-clause/the-equals-operator/concatenated-keys",
+ "links": [
+  "index",
+  "explain-analyze",
+  "unused-index"
+ ],
+ "pick": "Pick this to choose the columns and their order.",
+ "next": [
+  {
+   "ask": "Which shape of index?",
+   "of": [
+    "composite-index",
+    "partial-index",
+    "covering-index",
+    "expression-index"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

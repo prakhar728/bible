@@ -1,0 +1,24 @@
+{
+ "id": "registrar-lock",
+ "topic": "protocol-ops",
+ "name": "Registry lock",
+ "when": "later",
+ "say": "Nobody moves my domain without a phone call",
+ "what": "A lock held by the registry itself, so transferring the domain or changing its nameservers needs extra manual checks. It costs extra, not every ending offers it, and it doesn’t stop edits inside your DNS account.",
+ "tell": "Ask your registrar for a registry lock (server-level EPP codes such as serverUpdateProhibited), check with an RDAP or WHOIS lookup that they show, and separately lock down the DNS provider account. Agree who may ask for an unlock and how they prove it.",
+ "words": "domain lock transfer prohibited epp registrar serverupdateprohibited hijack protection",
+ "image": "pictures/registrar-lock.svg",
+ "try": {
+  "off": "pictures/registrar-lock-off.svg",
+  "on": "pictures/registrar-lock-on.svg",
+  "see": "On, the padlock stops the swap. Off, your name can be moved to their copy."
+ },
+ "url": "https://frameworks.securityalliance.org/infrastructure/domain-and-dns-security/registrar-and-locks/",
+ "pick": "Pick this for the domain people connect wallets to.",
+ "links": [
+  "dns-hijack-dapp",
+  "dnssec",
+  "domain-buying"
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "stacked-prs",
+ "topic": "git-deep",
+ "name": "Stacked pull requests",
+ "when": "later",
+ "say": "Split one giant change into small reviews",
+ "what": "A chain of pull requests, each built on the one below, so reviewers see one small step at a time and you keep working. They merge from the bottom up, and a fix low down means rebasing everything above.",
+ "tell": "Put each step on its own branch, on top of the previous one, and open each pull request against the branch below. Put foundations at the bottom. Keep every layer able to pass checks alone. Merge from the bottom. GitHub's own stacks need all branches in the same repository, not a fork.",
+ "words": "chain dependent prs large pr too big split review diffs layered",
+ "image": "pictures/stacked-prs.svg",
+ "url": "https://docs.github.com/en/pull-requests/get-started/about-stacked-prs",
+ "links": [
+  "pull-request",
+  "rebase",
+  "code-review"
+ ],
+ "try": {
+  "off": "pictures/stacked-prs-off.svg",
+  "on": "pictures/stacked-prs-on.svg",
+  "see": "One huge review, or three small ones that stand on each other."
+ },
+ "next": [
+  {
+   "ask": "Which tool will manage the stack?",
+   "of": [
+    "gh-stack",
+    "git-spice",
+    "jujutsu"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

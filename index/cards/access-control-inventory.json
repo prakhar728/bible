@@ -1,0 +1,27 @@
+{
+ "id": "access-control-inventory",
+ "topic": "protocol-ops",
+ "name": "List of admin powers",
+ "when": "now",
+ "say": "Who can change what in our contracts?",
+ "what": "A table of every privileged role: what it can do, on which contract, who holds it, what limits it and how bad it would be if stolen. It goes stale unless updated with each deploy.",
+ "tell": "For every owner, role and upgrade right, record the holder address, contract, functions, limits such as a timelock, and worst-case damage. Check it against the chain, not memory, after each deploy, and remove powers nobody needs.",
+ "words": "permissions owners privileged functions damage audit table who has access",
+ "image": "pictures/access-control-inventory.svg",
+ "url": "https://frameworks.securityalliance.org/multisig-for-protocols/planning-and-classification/",
+ "links": [
+  "access-control-contract",
+  "safe-operations",
+  "access-control-bug"
+ ],
+ "next": [
+  {
+   "ask": "What should guard the big ones?",
+   "of": [
+    "multisig",
+    "timelock"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

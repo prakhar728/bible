@@ -1,0 +1,18 @@
+{
+ "id": "chainlink-cre",
+ "topic": "protocol-ops",
+ "name": "Chainlink CRE",
+ "when": "either",
+ "say": "Let a network run my scheduled jobs",
+ "what": "Chainlink Runtime Environment: you write a job that starts on a timer or event, and a group of nodes runs it and writes to your contract. It replaces Chainlink Automation. For now, deploying needs approval.",
+ "tell": "Write the workflow in TypeScript or Go with a cron or log trigger, simulate it with the CRE CLI, then request deploy access. In the receiving contract accept reports only from the Chainlink forwarder and check the workflow’s identity. Chainlink Automation is deprecated: don’t start there.",
+ "words": "chainlink keepers workflow decentralised upkeep node network jobs",
+ "image": "pictures/chainlink-cre.svg",
+ "url": "https://docs.chain.link/cre",
+ "pick": "Pick this so the job doesn’t hang on one server of yours.",
+ "links": [
+  "keeper-bot",
+  "price-feed"
+ ],
+ "colour": "#f5a25d"
+}

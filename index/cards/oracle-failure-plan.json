@@ -1,0 +1,42 @@
+{
+ "id": "oracle-failure-plan",
+ "topic": "protocol-ops",
+ "name": "When the price feed stops",
+ "when": "now",
+ "say": "What if the price stops updating?",
+ "what": "A decision made in advance about what your contract does when its price is old, absurd, paused or retired: which actions stop, which stay open and who acts. Guessing during a crash goes badly.",
+ "tell": "Reject prices that are too old or outside sane bounds, then block new borrowing and liquidations while still letting people repay or add collateral where safe. Alert on it, watch the provider’s deprecation notices, and test with a mocked dead feed. On a layer 2, handle sequencer downtime too.",
+ "words": "price down stale spare data source retired plan outage",
+ "image": "pictures/oracle-failure-plan.svg",
+ "url": "https://docs.chain.link/data-feeds/selecting-data-feeds",
+ "links": [
+  "price-feed",
+  "stale-price-feed",
+  "sequencer-uptime-feed"
+ ],
+ "next": [
+  {
+   "ask": "What can you shut off?",
+   "of": [
+    "pausable",
+    "circuit-breaker-contract"
+   ]
+  },
+  {
+   "ask": "How do you notice?",
+   "of": [
+    "alert-rules-contract",
+    "sequencer-uptime-feed"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "stale-price-feed",
+    "oracle-manipulation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

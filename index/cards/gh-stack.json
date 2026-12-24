@@ -1,0 +1,29 @@
+{
+ "id": "gh-stack",
+ "topic": "git-deep",
+ "name": "gh stack",
+ "when": "later",
+ "say": "Let GitHub handle my chain of reviews",
+ "what": "GitHub's own extension for the gh command. It creates the branch chain, rebases the layers and opens linked pull requests. All branches must be in one repository.",
+ "tell": "Install with gh extension install github/gh-stack. Start with gh stack init, add each layer with gh stack add <name>, then gh stack submit. After editing a lower layer run gh stack rebase and gh stack push, which force-pushes the layers with a lease. Merge from the bottom up.",
+ "words": "github stacked prs cli submit restack chain",
+ "image": "pictures/gh-stack.svg",
+ "url": "https://docs.github.com/en/pull-requests/how-tos/stacked-pull-requests",
+ "links": [
+  "stacked-prs",
+  "gh-cli",
+  "rebase"
+ ],
+ "pick": "Pick this if your code is on GitHub. The safe default.",
+ "ready": [
+  {
+   "name": "gh-stack",
+   "by": "GitHub",
+   "url": "https://github.com/github/gh-stack",
+   "code": "https://github.com/github/gh-stack",
+   "licence": "MIT",
+   "note": "Official gh extension."
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "pcb-order",
+ "topic": "electronics",
+ "name": "Ordering a board",
+ "when": "later",
+ "say": "Send my design off to be made",
+ "what": "A board factory makes copies from your exported files. You choose size, layers, thickness and finish. What it can make, delivery time and import charges vary, so check before paying.",
+ "tell": "Set the factory’s limits (track width, spacing, holes) as design rules first. Export Gerber and drill files, check them in a viewer, print full size to test part fit, and order a few. Keep it low-voltage: a mains board needs a qualified designer.",
+ "words": "pcb fab manufacture first real board factory order gerbers made",
+ "image": "pictures/pcb-order.svg",
+ "links": [
+  "gerber-file",
+  "design-rule-check",
+  "emc-test"
+ ],
+ "url": "https://docs.kicad.org/master/en/getting_started_in_kicad/getting_started_in_kicad.html",
+ "pick": "Pick it when you need a neat board you can repeat.",
+ "next": [
+  {
+   "ask": "What must be right first?",
+   "of": [
+    "design-rule-check",
+    "pcb-footprint",
+    "gerber-file"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who solders the parts?",
+   "of": [
+    "soldering",
+    "pcb-assembly"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

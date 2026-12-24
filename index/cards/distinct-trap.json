@@ -1,0 +1,33 @@
+{
+ "id": "distinct-trap",
+ "topic": "sql-deep",
+ "name": "Join fan-out",
+ "when": "now",
+ "say": "My totals came out way too big",
+ "what": "A join repeats one row for every match on the other side, so sums count it again and again. Sprinkling DISTINCT on top hides repeated rows without fixing the total.",
+ "tell": "When a total is wrong after a join, check which side has many rows per key. Add up that side first in a subquery or WITH, then join one row to one row. Don’t patch it with DISTINCT.",
+ "words": "duplicate rows double counting inflated sum distinct hiding bug",
+ "image": "pictures/distinct-trap.svg",
+ "url": "https://docs.getdbt.com/docs/build/join-logic",
+ "links": [
+  "join",
+  "pandas-groupby",
+  "left-join"
+ ],
+ "try": {
+  "off": "pictures/distinct-trap-off.svg",
+  "on": "pictures/distinct-trap-on.svg",
+  "see": "One order of 50, three items. Off, the sum says 150. On, 50."
+ },
+ "next": [
+  {
+   "ask": "Add it up first where?",
+   "of": [
+    "common-table-expression",
+    "subquery"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

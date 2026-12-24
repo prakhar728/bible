@@ -27,14 +27,23 @@
    "of": [
     "mesh-js",
     "evolution-sdk"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "aiken-check",
+    "testnet-faucet"
    ]
   },
   {
-   "ask": "Who pays the fees?",
+   "ask": "Which wallet will people use?",
    "of": [
-    "native-token",
-    "gasless-transaction"
-   ]
+    "cardano-wallet-connect",
+    "embedded-wallet"
+   ],
+   "maybe": true
   },
   {
    "ask": "What trips people up?",
@@ -42,8 +51,16 @@
     "eutxo",
     "datum-redeemer",
     "cardano-native-token",
-    "cardano-wallet-connect",
     "blockfrost"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
    ],
    "maybe": true
   }

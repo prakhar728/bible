@@ -1,0 +1,23 @@
+{
+ "id": "force-push",
+ "topic": "git-deep",
+ "name": "Force push",
+ "when": "later",
+ "say": "Overwrite what is on the server with mine",
+ "what": "Replaces the branch on the server with your version. Commits that only the server had drop off it, including a teammate's. Plain --force does this without checking.",
+ "tell": "Never force push a shared branch such as main. On your own rebased branch use git push --force-with-lease --force-if-includes, which refuses if the server has work you have not taken in. If commits were wiped, anyone who still has them locally can push them back.",
+ "words": "push --force -f overwrite history deleted work vanished force-with-lease lease",
+ "image": "pictures/force-push.svg",
+ "url": "https://git-scm.com/docs/git-push",
+ "links": [
+  "protected-branch",
+  "rebase",
+  "reflog"
+ ],
+ "try": {
+  "off": "pictures/force-push-off.svg",
+  "on": "pictures/force-push-on.svg",
+  "see": "A teammate pushed a commit. Off, --force wipes it. On, the lease refuses the push."
+ },
+ "colour": "#f5a25d"
+}

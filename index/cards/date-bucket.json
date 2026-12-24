@@ -1,0 +1,19 @@
+{
+ "id": "date-bucket",
+ "topic": "sql-deep",
+ "name": "Grouping by day",
+ "when": "either",
+ "say": "Count the sign-ups for each day",
+ "what": "Trims each timestamp to its day, week or month, then counts or adds up each one. “Which day” depends on the time zone, and days with nothing in them don’t appear.",
+ "tell": "PostgreSQL: GROUP BY date_trunc('day', created_at, 'Europe/London') on a timestamptz column, with your zone; 'month' for months. SQLite: date() or strftime('%Y-%m', …). MySQL: DATE() or DATE_FORMAT. For empty days, LEFT JOIN from a list of all days.",
+ "words": "total sales per month week day date trunc time series counts chart",
+ "image": "pictures/date-bucket.svg",
+ "url": "https://www.postgresql.org/docs/current/functions-datetime.html",
+ "links": [
+  "pandas-groupby",
+  "time-zone",
+  "cross-join"
+ ],
+ "pick": "Pick this for totals per day, week or month.",
+ "colour": "#78cc8f"
+}

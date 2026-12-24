@@ -1,0 +1,18 @@
+{
+ "id": "coalesce-sql",
+ "topic": "sql-deep",
+ "name": "COALESCE",
+ "when": "either",
+ "say": "Show “Guest” when the name is blank",
+ "what": "Returns the first value in a list that isn’t NULL (missing). Useful for fallbacks. An empty string counts as a real value, so it won’t be skipped.",
+ "tell": "Use COALESCE(nickname, first_name, 'Guest'). To treat empty text as missing, wrap it: NULLIF(nickname, ''). Don’t replace NULL with 0 where unknown and zero mean different things.",
+ "words": "default value if empty ifnull nvl isnull placeholder replace blank",
+ "image": "pictures/coalesce-sql.svg",
+ "url": "https://www.postgresql.org/docs/current/functions-conditional.html",
+ "links": [
+  "null-logic",
+  "case-expression",
+  "left-join"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "code-owners",
+ "topic": "git-deep",
+ "name": "Code owners",
+ "when": "later",
+ "say": "The right person should check that part",
+ "what": "A CODEOWNERS file says who looks after which folders. When a pull request touches them, GitHub asks those people to review. It only blocks merging if branch rules require their approval.",
+ "tell": "Add .github/CODEOWNERS with lines like /billing/ @org/payments. The last matching line wins. Owners need write access. Give the file itself an owner, and turn on Require review from Code Owners. On GitHub, private repositories need a paid plan.",
+ "words": "codeowners auto assign reviewer who approves folder responsible team required review",
+ "image": "pictures/code-owners.svg",
+ "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners",
+ "links": [
+  "protected-branch",
+  "code-review",
+  "pull-request"
+ ],
+ "try": {
+  "off": "pictures/code-owners-off.svg",
+  "on": "pictures/code-owners-on.svg",
+  "see": "The change touches billing. With the file, its owner is called in by name."
+ },
+ "colour": "#f5a25d"
+}

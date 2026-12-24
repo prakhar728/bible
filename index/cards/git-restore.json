@@ -1,0 +1,18 @@
+{
+ "id": "git-restore",
+ "topic": "git-deep",
+ "name": "Discard changes",
+ "when": "either",
+ "say": "Undo my edits to this one file",
+ "what": "git restore puts a file back to the last staged or committed version. The edits you had not staged are thrown away, and Git keeps no copy of them.",
+ "tell": "This cannot be undone, so check git diff first; unsure? git stash push <file> keeps a copy. git restore <file> drops unstaged edits and brings back a deleted tracked file. git restore --staged <file> only unstages and keeps your edits. git restore --source <commit> <file> takes an older version.",
+ "words": "git restore checkout -- file discard uncommitted unstage throw away",
+ "image": "pictures/git-restore.svg",
+ "url": "https://git-scm.com/docs/git-restore",
+ "links": [
+  "stash",
+  "reset",
+  "staging-area"
+ ],
+ "colour": "#f5a25d"
+}

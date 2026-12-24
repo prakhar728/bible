@@ -1,0 +1,29 @@
+{
+ "id": "group-by",
+ "topic": "sql-deep",
+ "name": "SQL GROUP BY",
+ "when": "now",
+ "say": "Total sales for each customer",
+ "what": "Squashes rows that share a value into one row each, so you can count or add them up. Every other column you show must be summed up in some way, or grouped too.",
+ "tell": "Use GROUP BY on the columns that name each group, with COUNT, SUM, AVG, MIN or MAX for the rest. COUNT(*) counts rows; COUNT(col) skips NULL. Check joins do not repeat rows before summing.",
+ "words": "aggregate count sum average per each total by category subtotal roll up",
+ "image": "pictures/group-by.svg",
+ "url": "https://www.postgresql.org/docs/current/tutorial-agg.html",
+ "links": [
+  "date-bucket",
+  "window-function"
+ ],
+ "pick": "Pick this when you want one row per group.",
+ "next": [
+  {
+   "ask": "Shape the totals?",
+   "of": [
+    "date-bucket",
+    "having-clause",
+    "pivot-sql"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

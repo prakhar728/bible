@@ -1,0 +1,18 @@
+{
+ "id": "order-by-limit",
+ "topic": "sql-deep",
+ "name": "ORDER BY and LIMIT",
+ "when": "now",
+ "say": "Show the ten biggest, newest first",
+ "what": "ORDER BY sorts the result and LIMIT keeps only the first few. Without ORDER BY the database may return rows in any order, so “the first ten” means nothing.",
+ "tell": "Add ORDER BY whenever order matters, with a unique tie-break such as id as the last key, then LIMIT n. SQL Server: TOP or OFFSET … FETCH. State where empty values go (PostgreSQL: NULLS LAST).",
+ "words": "sort top ten newest first biggest descending asc desc first n rows",
+ "image": "pictures/order-by-limit.svg",
+ "url": "https://www.postgresql.org/docs/current/queries-limit.html",
+ "links": [
+  "keyset-pagination",
+  "sorting"
+ ],
+ "pick": "Pick this when you want the top few, in order.",
+ "colour": "#78cc8f"
+}

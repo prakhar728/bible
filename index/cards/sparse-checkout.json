@@ -1,0 +1,23 @@
+{
+ "id": "sparse-checkout",
+ "topic": "git-deep",
+ "name": "Sparse checkout",
+ "when": "later",
+ "say": "Only give me the folder I work on",
+ "what": "Shows just the folders you choose from a huge repository. The rest is still in Git, only not written out. Git's manual still marks the command experimental.",
+ "tell": "For a big repository: git clone --filter=blob:none --sparse <url>, then git sparse-checkout set path/one path/two. Add more with git sparse-checkout add, and go back to everything with git sparse-checkout disable. Check that builds and tools cope with missing folders.",
+ "words": "partial huge subset folders only some files slow big repo",
+ "image": "pictures/sparse-checkout.svg",
+ "url": "https://git-scm.com/docs/git-sparse-checkout",
+ "links": [
+  "monorepo",
+  "clone",
+  "git-worktree"
+ ],
+ "try": {
+  "off": "pictures/sparse-checkout-off.svg",
+  "on": "pictures/sparse-checkout-on.svg",
+  "see": "The same big repository. On, only your folder lands on your disk."
+ },
+ "colour": "#f5a25d"
+}

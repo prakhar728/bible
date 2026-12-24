@@ -1,0 +1,42 @@
+{
+ "id": "led",
+ "topic": "electronics",
+ "name": "LED",
+ "when": "now",
+ "say": "My tiny indicator light won’t light up",
+ "what": "A diode that lights up. It only works one way round, and it does not limit its own current: connect it straight across a supply and it can be destroyed. The longer leg is usually plus.",
+ "tell": "Always put a resistor in series (or use a constant-current driver). Resistor = (supply voltage − LED voltage) ÷ wanted current, from the datasheet. Long leg (anode) towards plus. Start low from a chip pin. If it stays dark, check it isn’t backwards, with power off.",
+ "words": "light emitting indicator lamp blink won't light burnt out backwards",
+ "image": "pictures/led.svg",
+ "try": {
+  "off": "pictures/led-off.svg",
+  "on": "pictures/led-on.svg",
+  "see": "The same small light. Off, no resistor: it burns out. On, it glows steadily."
+ },
+ "links": [
+  "resistor",
+  "pwm",
+  "addressable-led-strip"
+ ],
+ "url": "https://learn.sparkfun.com/tutorials/light-emitting-diodes-leds/all",
+ "next": [
+  {
+   "ask": "Why might it stay dark?",
+   "of": [
+    "cold-solder-joint",
+    "short-circuit",
+    "solder-bridge"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you find the fault?",
+   "of": [
+    "multimeter",
+    "datasheet"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

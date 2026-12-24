@@ -1,0 +1,34 @@
+{
+ "id": "rotten-green-test",
+ "topic": "testing-deep",
+ "name": "Rotten green test",
+ "when": "later",
+ "say": "It passes but never checks anything",
+ "what": "A test that shows green although its check never runs, for instance inside a loop over an empty list or an if that is never true. It looks like proof and isn’t.",
+ "tell": "Make every new test fail once, by breaking the code, before trusting it. Put checks where they always run, assert the list isn’t empty before looping, and make sure the runner waits for async checks.",
+ "words": "false pass useless test fake green always passes nothing checked never runs",
+ "image": "pictures/rotten-green-test.svg",
+ "try": {
+  "off": "pictures/rotten-green-test-off.svg",
+  "on": "pictures/rotten-green-test-on.svg",
+  "see": "Off, the light is green. On, you see the check inside was skipped all along."
+ },
+ "url": "https://pdxscholar.library.pdx.edu/compsci_fac/243/",
+ "pick": "Watch for this when a test has never once failed.",
+ "links": [
+  "assertion",
+  "testing-ai-code",
+  "flaky-test"
+ ],
+ "next": [
+  {
+   "ask": "How do you catch it?",
+   "of": [
+    "test-driven-development",
+    "stryker"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

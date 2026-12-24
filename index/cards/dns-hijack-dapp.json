@@ -1,0 +1,28 @@
+{
+ "id": "dns-hijack-dapp",
+ "topic": "protocol-ops",
+ "name": "Hijacked address",
+ "when": "now",
+ "say": "Our web address leads to their copy",
+ "what": "Someone takes over your domain or its DNS settings, often by tricking the registrar, and sends visitors to a look-alike that empties wallets. Your servers can be untouched and you may not notice first.",
+ "tell": "Treat the domain like a key: hardware-key 2FA, few admins, a registry lock, DNSSEC and alerts on record and nameserver changes. Keep the registrar’s emergency contact written down, and a way to warn users that doesn’t use the domain.",
+ "words": "domain stolen takeover registrar lookalike site redirect dapp url",
+ "image": "pictures/dns-hijack-dapp.svg",
+ "url": "https://frameworks.securityalliance.org/infrastructure/domain-and-dns-security/overview/",
+ "links": [
+  "front-end-hijack",
+  "dns-record",
+  "subdomain-takeover"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "registrar-lock",
+    "phishing-resistant-mfa",
+    "dnssec"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

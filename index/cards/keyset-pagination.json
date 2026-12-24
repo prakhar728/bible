@@ -1,0 +1,23 @@
+{
+ "id": "keyset-pagination",
+ "topic": "sql-deep",
+ "name": "Keyset pagination",
+ "when": "either",
+ "say": "Page 500 takes forever to load",
+ "what": "Instead of skipping rows with OFFSET, ask for rows after the last one you saw. The database can jump straight there with an index. You can’t leap to page 40.",
+ "tell": "Order by (created_at, id); for the next page use WHERE (created_at, id) < (:last_created, :last_id) ORDER BY created_at DESC, id DESC LIMIT 20. Index the same columns. Use NOT NULL columns. SQL Server has no (a, b) comparison: write it with OR.",
+ "words": "seek method offset slow deep pages after last id row comparison",
+ "image": "pictures/keyset-pagination.svg",
+ "url": "https://use-the-index-luke.com/no-offset",
+ "links": [
+  "cursor-pagination",
+  "composite-index",
+  "deep-pagination"
+ ],
+ "try": {
+  "off": "pictures/keyset-pagination-off.svg",
+  "on": "pictures/keyset-pagination-on.svg",
+  "see": "Off, it walks past 24 rows to reach the page. On, it starts there."
+ },
+ "colour": "#78cc8f"
+}

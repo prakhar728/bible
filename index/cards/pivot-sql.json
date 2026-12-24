@@ -1,0 +1,18 @@
+{
+ "id": "pivot-sql",
+ "topic": "sql-deep",
+ "name": "Pivot",
+ "when": "either",
+ "say": "Turn the months into columns",
+ "what": "Turns values in rows into columns, like a spreadsheet summary table. In plain SQL you list the columns yourself, so a new value needs a new line.",
+ "tell": "Portable way: GROUP BY the row label and write one SUM(CASE WHEN month = 'Jan' THEN amount END) per column. PostgreSQL can use SUM(amount) FILTER (WHERE …). DuckDB and SQL Server have PIVOT.",
+ "words": "crosstab rows to columns wide table transpose report per month",
+ "image": "pictures/pivot-sql.svg",
+ "url": "https://www.postgresql.org/docs/current/tablefunc.html",
+ "links": [
+  "case-expression",
+  "pivot-table"
+ ],
+ "pick": "Pick this when totals should sit side by side.",
+ "colour": "#78cc8f"
+}

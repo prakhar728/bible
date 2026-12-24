@@ -1,0 +1,24 @@
+{
+ "id": "left-join",
+ "topic": "sql-deep",
+ "name": "LEFT JOIN",
+ "when": "now",
+ "say": "Keep every customer, even with no orders",
+ "what": "Joins two tables but keeps every row from the first one. Where nothing matches, the other table’s columns come back empty. Filtering those columns in WHERE quietly drops the rows again.",
+ "tell": "Use LEFT JOIN when the left-hand row must stay. Put conditions on the right-hand table in the ON clause, not in WHERE. Count matches with COUNT(right.id), not COUNT(*).",
+ "words": "left outer keep all rows missing match include empty customers without",
+ "image": "pictures/left-join.svg",
+ "url": "https://www.postgresql.org/docs/current/tutorial-join.html",
+ "links": [
+  "join",
+  "anti-join",
+  "coalesce-sql"
+ ],
+ "try": {
+  "off": "pictures/left-join-off.svg",
+  "on": "pictures/left-join-on.svg",
+  "see": "Off, the person with no order vanishes. On, they stay with a blank."
+ },
+ "pick": "Pick this when rows with no match must still show.",
+ "colour": "#78cc8f"
+}

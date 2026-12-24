@@ -1,0 +1,17 @@
+{
+ "id": "returning-clause",
+ "topic": "sql-deep",
+ "name": "RETURNING",
+ "when": "either",
+ "say": "Give me the new row’s ID right away",
+ "what": "Makes an insert, update or delete hand back the rows it touched, so you don’t ask again. Not every database has it: MySQL doesn’t.",
+ "tell": "Add RETURNING id (or the columns you need) to INSERT, UPDATE or DELETE. PostgreSQL and SQLite 3.35+ support it; MariaDB has it for some commands; SQL Server uses OUTPUT.",
+ "words": "get inserted id last insert generated after output rows changed",
+ "image": "pictures/returning-clause.svg",
+ "url": "https://www.postgresql.org/docs/current/dml-returning.html",
+ "links": [
+  "upsert",
+  "raw-sql"
+ ],
+ "colour": "#78cc8f"
+}

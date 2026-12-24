@@ -1,0 +1,33 @@
+{
+ "id": "git-delta",
+ "topic": "git-deep",
+ "name": "delta",
+ "when": "later",
+ "say": "Make changes easier to read in terminal",
+ "what": "A viewer that Git passes its output through. It colours the code by language and marks the exact words that changed. It changes only what you see, never your files.",
+ "tell": "Install delta, then git config --global core.pager delta, interactive.diffFilter \"delta --color-only\" and delta.navigate true, so n and N jump between files.",
+ "words": "diff colouring pager side by side word diff colors git-delta",
+ "image": "pictures/git-delta.svg",
+ "url": "https://github.com/dandavison/delta",
+ "links": [
+  "git-log",
+  "diff-view",
+  "lazygit"
+ ],
+ "ready": [
+  {
+   "name": "delta",
+   "by": "Dan Davison",
+   "url": "https://dandavison.github.io/delta/",
+   "code": "https://github.com/dandavison/delta",
+   "licence": "MIT",
+   "note": "Works as Git pager. Any platform."
+  }
+ ],
+ "try": {
+  "off": "pictures/git-delta-off.svg",
+  "on": "pictures/git-delta-on.svg",
+  "see": "The same change. On, the two words that differ stand out."
+ },
+ "colour": "#f5a25d"
+}

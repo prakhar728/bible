@@ -1,0 +1,23 @@
+{
+ "id": "auto-waiting",
+ "topic": "testing-deep",
+ "name": "Auto-waiting",
+ "when": "later",
+ "say": "Stop my tests clicking before it’s ready",
+ "what": "The test tool waits until a button is visible, still and enabled before using it, instead of sleeping for a guessed time. It can’t know your app’s own idea of ready, such as data still loading.",
+ "tell": "Remove fixed sleeps. Use actions and assertions that wait and retry, and wait for something the user would see, such as the saved message. Playwright waits before actions by itself; don’t force clicks to get past a check.",
+ "words": "sleep wait timeout element not found too early flaky browser test retry",
+ "image": "pictures/auto-waiting.svg",
+ "try": {
+  "off": "pictures/auto-waiting-off.svg",
+  "on": "pictures/auto-waiting-on.svg",
+  "see": "Save appears late. Off, the robot clicks too soon. On, it waits, then clicks."
+ },
+ "url": "https://playwright.dev/docs/actionability",
+ "links": [
+  "flaky-test",
+  "end-to-end-test",
+  "playwright"
+ ],
+ "colour": "#78cc8f"
+}

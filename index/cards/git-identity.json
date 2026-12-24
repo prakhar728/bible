@@ -1,0 +1,18 @@
+{
+ "id": "git-identity",
+ "topic": "git-deep",
+ "name": "Commit author",
+ "when": "now",
+ "say": "My commits show the wrong name",
+ "what": "Every commit is stamped with the name and email set on your computer. The email decides whose profile it shows under, and it stays visible in the history of any repository you push to.",
+ "tell": "Set git config --global user.name \"...\" and user.email \"...\" (GitHub offers a private noreply address). Use git config user.email inside one repository for work. To fix your last commit: git commit --amend --reset-author. Older commits need a history rewrite.",
+ "words": "user.name user.email wrong account noreply private email config author",
+ "image": "pictures/git-identity.svg",
+ "url": "https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address",
+ "links": [
+  "git-amend",
+  "signed-commit",
+  "commit"
+ ],
+ "colour": "#f5a25d"
+}

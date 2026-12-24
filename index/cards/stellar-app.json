@@ -30,11 +30,22 @@
    ]
   },
   {
-   "ask": "Who pays the fees?",
+   "ask": "Which wallet will people use?",
    "of": [
-    "native-token",
-    "stellar-fee-sponsorship"
-   ]
+    "stellar-wallets-kit",
+    "embedded-wallet",
+    "passkey-wallet"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you check it is safe?",
+   "of": [
+    "smart-contract-audit",
+    "audit-contest",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
   },
   {
    "ask": "What trips people up?",
@@ -42,8 +53,15 @@
     "trustline-stellar",
     "payment-memo",
     "stellar-anchor",
-    "stellar-rpc",
-    "stellar-wallets-kit"
+    "stellar-rpc"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who pays the fees?",
+   "of": [
+    "native-token",
+    "stellar-fee-sponsorship"
    ],
    "maybe": true
   }

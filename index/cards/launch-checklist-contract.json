@@ -1,0 +1,50 @@
+{
+ "id": "launch-checklist-contract",
+ "topic": "protocol-ops",
+ "name": "Contract launch checklist",
+ "when": "now",
+ "say": "What do I check before and after deploy?",
+ "what": "A written list you tick off around going live: published code, admin keys in the right hands, alerts on, a way to stop, people to call. It catches forgotten steps, not bugs in the code.",
+ "tell": "Write the list in the repository and give every line an owner. After deploying, check on chain who holds each admin role, remove the deploy key’s powers, publish the source, record the addresses, send a test alert and try the pause on a copy.",
+ "words": "live now what mainnet deployment steps preflight release day before launch",
+ "image": "pictures/launch-checklist-contract.svg",
+ "url": "https://ethereum.org/developers/docs/smart-contracts/security/",
+ "links": [
+  "access-control-inventory",
+  "mainnet-launch-checklist",
+  "alert-rules-contract"
+ ],
+ "next": [
+  {
+   "ask": "What guards the admin keys?",
+   "of": [
+    "multisig",
+    "timelock"
+   ]
+  },
+  {
+   "ask": "What watches it once live?",
+   "of": [
+    "openzeppelin-monitor",
+    "tenderly-alerts"
+   ]
+  },
+  {
+   "ask": "How do you stop it in a hurry?",
+   "of": [
+    "pausable",
+    "circuit-breaker-contract",
+    "pause-guardian"
+   ]
+  },
+  {
+   "ask": "Help lined up for a bad day?",
+   "of": [
+    "seal-911",
+    "safe-harbor"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

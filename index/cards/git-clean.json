@@ -1,0 +1,18 @@
+{
+ "id": "git-clean",
+ "topic": "git-deep",
+ "name": "git clean",
+ "when": "later",
+ "say": "Clear out the junk files Git doesn't track",
+ "what": "Removes files Git is not tracking, such as build leftovers. They do not go to the bin and Git cannot bring them back. With -x it also deletes ignored files, including your .env.",
+ "tell": "Preview first with git clean -nd, read the list, then run git clean -fd: what it deletes is gone for good. To keep a way back use git stash -u instead. -X deletes only ignored files and -x ignored and new ones; both can remove .env, so preview with the same letter (-ndX). git clean -i asks first.",
+ "words": "remove untracked files build output leftovers fresh folder preview xdf",
+ "image": "pictures/git-clean.svg",
+ "url": "https://git-scm.com/docs/git-clean",
+ "links": [
+  "gitignore",
+  "git-restore",
+  "stash"
+ ],
+ "colour": "#f5a25d"
+}

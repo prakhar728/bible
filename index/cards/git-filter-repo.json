@@ -1,0 +1,28 @@
+{
+ "id": "git-filter-repo",
+ "topic": "git-deep",
+ "name": "git filter-repo",
+ "when": "later",
+ "say": "Scrub a file out of all past commits",
+ "what": "A tool that rewrites a repository's whole history to remove files or text. Every affected commit gets a new ID, signatures are lost, and teammates' old clones can put the data back.",
+ "tell": "Change any leaked secret first. Back up, work in a fresh clone and merge open pull requests. Then git filter-repo --sensitive-data-removal --invert-paths --path <file> (or --replace-text). The force push after it overwrites every branch and tag, losing anything pushed meanwhile: stop pushes first and have everyone re-clone.",
+ "words": "rewrite history purge remove large file bfg filter-branch erase past commits",
+ "image": "pictures/git-filter-repo.svg",
+ "url": "https://github.com/newren/git-filter-repo",
+ "links": [
+  "leaked-secret-git",
+  "force-push",
+  "key-rotation"
+ ],
+ "ready": [
+  {
+   "name": "git-filter-repo",
+   "by": "Elijah Newren",
+   "url": "https://github.com/newren/git-filter-repo",
+   "code": "https://github.com/newren/git-filter-repo",
+   "licence": "MIT",
+   "note": "Python script. Test on a fresh clone."
+  }
+ ],
+ "colour": "#f5a25d"
+}

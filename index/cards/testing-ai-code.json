@@ -1,0 +1,55 @@
+{
+ "id": "testing-ai-code",
+ "topic": "testing-deep",
+ "name": "Testing AI-written code",
+ "when": "now",
+ "say": "The AI says it works. Make it prove it",
+ "what": "An AI can write code that looks right and isn’t, and even change a test to fit it. Ask for proof: the command it ran and what came out. Green tests only cover what they actually check.",
+ "tell": "State what must happen, with examples and the awkward cases, before the code is written. Run the tests, type check and build, and show the command and its output. Never delete, skip or weaken a test to make it pass, or replace the code under test with a stand-in. Then try the main journey yourself.",
+ "words": "verify ai output tests pass but app broken check llm cheating",
+ "image": "pictures/testing-ai-code.svg",
+ "url": "https://docs.github.com/en/copilot/tutorials/review-ai-generated-code",
+ "links": [
+  "ai-generated-code-review",
+  "verification-check",
+  "acceptance-criteria"
+ ],
+ "next": [
+  {
+   "ask": "How will you check it works?",
+   "of": [
+    "end-to-end-test",
+    "acceptance-test",
+    "unit-test",
+    "manual-test-script",
+    "smoke-test"
+   ]
+  },
+  {
+   "ask": "Which awkward cases get tried?",
+   "of": [
+    "negative-test",
+    "boundary-test",
+    "exploratory-testing"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How could the tests fool you?",
+   "of": [
+    "rotten-green-test",
+    "flaky-test"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you know the tests are any good?",
+   "of": [
+    "stryker",
+    "test-coverage"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "transistor-switch",
+ "topic": "electronics",
+ "name": "Transistor switch",
+ "when": "now",
+ "say": "Let a tiny signal switch something big",
+ "what": "One small signal turns a much larger current on or off. A chip pin can supply only a little, so the transistor does the heavy work. The two main kinds, bipolar and MOSFET, are wired differently, and the wrong part runs hot.",
+ "tell": "Don’t power motors, strips or relays straight from a chip pin. Use a transistor rated well above the load’s voltage and current, a base resistor for a bipolar one, a shared ground, and a diode across coils and motors. Low-voltage DC only, never mains.",
+ "words": "bjt npn driver amplify switch load from pin too much current burnt",
+ "image": "pictures/transistor-switch.svg",
+ "try": {
+  "off": "pictures/transistor-switch-off.svg",
+  "on": "pictures/transistor-switch-on.svg",
+  "see": "One small pin drives a lamp. Off, direct: dim lamp, hot pin. On, bright."
+ },
+ "links": [
+  "flyback-diode",
+  "pwm",
+  "current-limit"
+ ],
+ "url": "https://learn.sparkfun.com/tutorials/transistors/all",
+ "next": [
+  {
+   "ask": "What do you switch it with?",
+   "of": [
+    "mosfet",
+    "relay",
+    "motor-driver"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

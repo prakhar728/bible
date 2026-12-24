@@ -1,0 +1,36 @@
+{
+ "id": "cnc-router",
+ "topic": "cutting-and-craft",
+ "name": "CNC router",
+ "when": "either",
+ "say": "Cut furniture parts from a big board",
+ "what": "A spinning bit moves under computer control to cut and carve wood, plastic or soft metal from flat sheets. It is loud and dusty, grabs loose things, and needs training.",
+ "tell": "Get trained first. Fix the sheet down, check the simulated toolpath, then run it once above the material. Wear eye and hearing protection, extract the dust, tie back hair and loose clothes, keep hands out while the bit spins and stay next to the machine.",
+ "words": "shapeoko x-carve plywood sheet carving sign making flatbed cnc machine",
+ "image": "pictures/cnc-router.svg",
+ "url": "https://en.wikipedia.org/wiki/CNC_router",
+ "pick": "For big flat wood parts and carving with real depth.",
+ "links": [
+  "cnc-milling",
+  "toolpath",
+  "workholding"
+ ],
+ "next": [
+  {
+   "ask": "Which drawing file will you send it?",
+   "of": [
+    "dxf",
+    "svg-for-cutting"
+   ]
+  },
+  {
+   "ask": "How will the parts join?",
+   "of": [
+    "finger-joint",
+    "mortise-and-tenon"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

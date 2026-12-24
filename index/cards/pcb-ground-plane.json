@@ -1,0 +1,23 @@
+{
+ "id": "pcb-ground-plane",
+ "topic": "electronics",
+ "name": "Ground plane",
+ "when": "later",
+ "say": "Why is my board so noisy?",
+ "what": "A large sheet of copper on a circuit board connected to ground. It gives return current a short, wide path, which cuts noise. Slots and gaps in it can force long detours.",
+ "tell": "Fill one layer with a continuous ground pour where the board has two or more layers. Don’t route tracks that split it, keep fast signals over unbroken copper, and connect ground pins to it with short vias. Antenna areas follow the module’s datasheet.",
+ "words": "copper pour fill return current noise layer interference vias board",
+ "image": "pictures/pcb-ground-plane.svg",
+ "try": {
+  "off": "pictures/pcb-ground-plane-off.svg",
+  "on": "pictures/pcb-ground-plane-on.svg",
+  "see": "The return current. Off, it takes a long loop. On, it runs right underneath."
+ },
+ "links": [
+  "decoupling-capacitor",
+  "emc-test",
+  "ground-loop"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Ground_plane",
+ "colour": "#f5a25d"
+}

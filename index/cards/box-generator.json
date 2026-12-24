@@ -1,0 +1,38 @@
+{
+ "id": "box-generator",
+ "topic": "cutting-and-craft",
+ "name": "Box generator",
+ "when": "either",
+ "say": "Draw me a box that fits together",
+ "what": "You type the sizes and material thickness, and it draws every side with its tabs ready to cut. A wrong thickness or cut width gives a box that rattles or won't close.",
+ "tell": "Don't draw tabs by hand. Measure the sheet with calipers, say if sizes are inside or outside, and test one corner to set the cut width (Boxes.py: burn). Never leave the laser running alone, never cut PVC or vinyl, protect your eyes and extract fumes.",
+ "words": "boxes.py makercase enclosure maker template laser cut panels parametric",
+ "image": "pictures/box-generator.svg",
+ "url": "https://boxes.hackerspace-bamberg.de/",
+ "ready": [
+  {
+   "name": "Boxes.py",
+   "by": "Florian Festi",
+   "url": "https://boxes.hackerspace-bamberg.de/",
+   "code": "https://github.com/florianfesti/boxes",
+   "licence": "GPL-3.0",
+   "note": "Online or Inkscape plug-in. GPL."
+  }
+ ],
+ "links": [
+  "kerf",
+  "laser-cutting",
+  "laser-safety"
+ ],
+ "next": [
+  {
+   "ask": "How should the corners go?",
+   "of": [
+    "finger-joint",
+    "living-hinge"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

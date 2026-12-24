@@ -1,0 +1,36 @@
+{
+ "id": "characterisation-test",
+ "topic": "testing-deep",
+ "name": "Characterisation test",
+ "when": "later",
+ "say": "Don’t let a tidy-up change how it behaves",
+ "what": "Before changing old code, you record what it does now, odd bits included, and check the new version still does it. It protects current behaviour, so existing bugs are locked in until you fix them on purpose.",
+ "tell": "Before refactoring untested code, run it with many real-looking inputs, save the outputs as tests and confirm they pass on the old code. Then change the code in small steps with those tests green. Fix odd behaviour separately, on purpose.",
+ "words": "legacy code refactor safely pin down behaviour golden master before rewrite rewrite safety net",
+ "image": "pictures/characterisation-test.svg",
+ "try": {
+  "off": "pictures/characterisation-test-off.svg",
+  "on": "pictures/characterisation-test-on.svg",
+  "see": "Old code is tidied. Off, a quirk vanishes unseen. On, the traced shape must match."
+ },
+ "url": "https://en.wikipedia.org/wiki/Characterization_test",
+ "aka": [
+  "Golden master testing"
+ ],
+ "links": [
+  "regression-test",
+  "refactoring",
+  "test-oracle"
+ ],
+ "next": [
+  {
+   "ask": "How do you check nothing changed?",
+   "of": [
+    "snapshot-test",
+    "differential-testing",
+    "visual-regression-test"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

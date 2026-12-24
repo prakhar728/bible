@@ -1,0 +1,35 @@
+{
+ "id": "test-database",
+ "topic": "testing-deep",
+ "name": "Test database",
+ "when": "now",
+ "say": "Don’t let tests wipe my real data",
+ "what": "A separate database that exists only for tests, so they can add, change and delete freely. If it differs from the live one, such as another engine, some bugs will slip past.",
+ "tell": "Run tests against their own database, never the live one: use separate credentials and have the test setup refuse to start if the address isn’t a test one. Use the same engine and version as live, apply the real migrations, and reset between tests.",
+ "words": "separate db for testing throwaway production protection wiped in memory",
+ "image": "pictures/test-database.svg",
+ "url": "https://docs.djangoproject.com/en/stable/topics/testing/overview/#the-test-database",
+ "links": [
+  "test-isolation",
+  "integration-test",
+  "migration"
+ ],
+ "next": [
+  {
+   "ask": "Where does it run?",
+   "of": [
+    "testcontainers",
+    "database-branching"
+   ]
+  },
+  {
+   "ask": "How does it get starting data?",
+   "of": [
+    "test-factory",
+    "fixture",
+    "seed-data"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

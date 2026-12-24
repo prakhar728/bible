@@ -1,0 +1,40 @@
+{
+ "id": "alert-rules-contract",
+ "topic": "protocol-ops",
+ "name": "On-chain alerts",
+ "when": "now",
+ "say": "Wake me if money or control moves",
+ "what": "Choosing which on-chain events are worth waking someone for, such as a big outflow, a new admin, an upgrade or a pause. Too many rules become noise, and each needs a named owner and a first step.",
+ "tell": "Alert on upgrades, owner and role changes, timelock queue events, pauses and outflows above a threshold set from normal traffic. Give each alert a named person and a written first action, send it over two channels, and test it regularly. A contract holding money needs someone who can be woken.",
+ "words": "notification watch events admin change large withdrawal detection warning",
+ "image": "pictures/alert-rules-contract.svg",
+ "try": {
+  "off": "pictures/alert-rules-contract-off.svg",
+  "on": "pictures/alert-rules-contract-on.svg",
+  "see": "Coins leave both times. On, the bell rings and someone is awake to act."
+ },
+ "url": "https://frameworks.securityalliance.org/monitoring/guidelines/",
+ "links": [
+  "contract-monitoring",
+  "on-call",
+  "alert-fatigue"
+ ],
+ "next": [
+  {
+   "ask": "What will watch the chain?",
+   "of": [
+    "openzeppelin-monitor",
+    "tenderly-alerts"
+   ]
+  },
+  {
+   "ask": "When it rings, what then?",
+   "of": [
+    "incident-response-onchain",
+    "pausable",
+    "runbook"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

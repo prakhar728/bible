@@ -1,0 +1,23 @@
+{
+ "id": "interactive-rebase",
+ "topic": "git-deep",
+ "name": "Interactive rebase",
+ "when": "later",
+ "say": "Tidy up my messy commits before sharing",
+ "what": "Git lists your recent commits and lets you reorder, rename, merge or drop them. The result is new commits. The old ones stay findable in the reflog for a while; dropped changes are gone from the branch.",
+ "tell": "On a branch only you use, first run git branch backup so you can get back. Then git rebase -i main: keep pick, or change it to reword, fixup (merge into the one above) or drop. git rebase --abort puts things back while it runs. To fix an older commit: git commit --fixup <commit>, then git rebase -i --autosquash main.",
+ "words": "-i clean history reorder reword drop fixup autosquash tidy rewrite",
+ "image": "pictures/interactive-rebase.svg",
+ "url": "https://git-scm.com/docs/git-rebase",
+ "links": [
+  "squash",
+  "force-push",
+  "reflog"
+ ],
+ "try": {
+  "off": "pictures/interactive-rebase-off.svg",
+  "on": "pictures/interactive-rebase-on.svg",
+  "see": "Four scrappy commits become two clear ones. The work inside stays."
+ },
+ "colour": "#f5a25d"
+}

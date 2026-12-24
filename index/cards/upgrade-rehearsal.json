@@ -1,0 +1,41 @@
+{
+ "id": "upgrade-rehearsal",
+ "topic": "protocol-ops",
+ "name": "Upgrade rehearsal",
+ "when": "later",
+ "say": "Try the upgrade on a copy first",
+ "what": "You run the whole upgrade against a copy of the live chain, with the real data and the real steps, then check that balances and permissions survived. It proves only what you thought to check.",
+ "tell": "Fork mainnet, run the exact upgrade script as the multisig or timelock would, then assert balances, roles, settings and the key user actions before and after. Save the calldata it produced and compare it with what signers are asked to approve. Write down how to roll back.",
+ "words": "practice copy of mainnet simulation staging proxy test before release",
+ "image": "pictures/upgrade-rehearsal.svg",
+ "try": {
+  "off": "pictures/upgrade-rehearsal-off.svg",
+  "on": "pictures/upgrade-rehearsal-on.svg",
+  "see": "On, a copy is upgraded first. Off, the real one is where you find the mistake."
+ },
+ "url": "https://getfoundry.sh/forge/fork-testing",
+ "links": [
+  "upgrade-safety-check",
+  "fork-testing",
+  "upgradeable-contract"
+ ],
+ "next": [
+  {
+   "ask": "Which tool makes the copy?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "surfpool"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "storage-collision",
+    "uninitialised-proxy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "ground-loop",
+ "topic": "electronics",
+ "name": "Common ground",
+ "when": "now",
+ "say": "Why don’t my two boards understand?",
+ "what": "Signals are voltages measured against ground, so boards that talk over wires usually need their grounds joined. A “ground loop” is a different problem: a second ground path that picks up hum or noise.",
+ "tell": "Join the grounds of boards, sensors and separate supplies that exchange signals. Keep motor return current off the thin signal ground, and join at one sensible point. Don’t cut a safety earth to stop hum, and ask a qualified person where mains gear is involved.",
+ "words": "shared ground gnd reference garbled data two boards separate supplies serial sensor",
+ "image": "pictures/ground-loop.svg",
+ "try": {
+  "off": "pictures/ground-loop-off.svg",
+  "on": "pictures/ground-loop-on.svg",
+  "see": "Two boards talk. Off, no ground wire: garbled. On, grounds joined: clean."
+ },
+ "links": [
+  "uart",
+  "level-shifter",
+  "pcb-ground-plane"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Ground_(electricity)",
+ "colour": "#f5a25d"
+}

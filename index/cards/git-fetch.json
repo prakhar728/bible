@@ -1,0 +1,29 @@
+{
+ "id": "git-fetch",
+ "topic": "git-deep",
+ "name": "Fetch",
+ "when": "either",
+ "say": "See what is new without changing my files",
+ "what": "Downloads the latest commits and branches from the server into your local record of it. Your own branch and files stay exactly as they were until you merge or rebase.",
+ "tell": "Run git fetch, then git log HEAD..@{u} --oneline to see what arrived, and git status to see how far behind you are. Add --prune to forget branches deleted on the server. Bring changes in with merge or rebase when you are ready.",
+ "words": "download updates check for new prune origin without pulling behind",
+ "image": "pictures/git-fetch.svg",
+ "url": "https://git-scm.com/docs/git-fetch",
+ "links": [
+  "push-and-pull",
+  "git-remote",
+  "merge"
+ ],
+ "next": [
+  {
+   "ask": "How will you bring the changes in?",
+   "of": [
+    "merge",
+    "rebase",
+    "fast-forward"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

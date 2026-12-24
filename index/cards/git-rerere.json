@@ -1,0 +1,23 @@
+{
+ "id": "git-rerere",
+ "topic": "git-deep",
+ "name": "Reuse conflict fixes",
+ "when": "later",
+ "say": "Stop making me fix the same clash twice",
+ "what": "Git's rerere records how you solved a conflict and applies the same answer when that exact clash returns, as often happens in long rebases. A wrong fix gets repeated too.",
+ "tell": "Turn it on with git config --global rerere.enabled true. After Git reapplies a fix, still read the file and test before git add. If a recorded answer was wrong, run git rerere forget <file> and solve it again.",
+ "words": "rerere recorded resolution repeated conflict long running",
+ "image": "pictures/git-rerere.svg",
+ "url": "https://git-scm.com/docs/git-rerere",
+ "links": [
+  "merge-conflict",
+  "rebase",
+  "merge"
+ ],
+ "try": {
+  "off": "pictures/git-rerere-off.svg",
+  "on": "pictures/git-rerere-on.svg",
+  "see": "The same clash comes back. On, Git fills in your earlier answer."
+ },
+ "colour": "#f5a25d"
+}

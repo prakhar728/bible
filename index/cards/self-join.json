@@ -1,0 +1,18 @@
+{
+ "id": "self-join",
+ "topic": "sql-deep",
+ "name": "Self-join",
+ "when": "either",
+ "say": "Show each person next to their boss",
+ "what": "A table joined to itself, using two nicknames for it, so one row can be compared with another. It goes one step; a whole chain of bosses needs a recursive query.",
+ "tell": "Join the table to itself with two aliases, e.g. FROM staff e LEFT JOIN staff m ON e.manager_id = m.id. When pairing rows, add a.id < b.id to avoid mirror pairs.",
+ "words": "same table twice manager employee hierarchy compare rows pairs alias parent",
+ "image": "pictures/self-join.svg",
+ "url": "https://www.postgresql.org/docs/current/tutorial-join.html",
+ "links": [
+  "join",
+  "recursive-query",
+  "left-join"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "fake-clock",
+ "topic": "testing-deep",
+ "name": "Fake clock",
+ "when": "later",
+ "say": "Test what happens in 30 days, right now",
+ "what": "The test takes over the computer’s clock: it sets the date and jumps ahead instead of waiting. It only controls code that reads the faked clock, so a server or database may still show real time.",
+ "tell": "Never wait in real time or depend on today’s date. Freeze the clock at a chosen moment, move it forward in the test and restore it after. Vitest: vi.useFakeTimers. Playwright: page.clock. Python: time-machine. Also try month ends and clock changes.",
+ "words": "mock time freeze date fake timers skip ahead expiry trial ends timeout sleep",
+ "image": "pictures/fake-clock.svg",
+ "try": {
+  "off": "pictures/fake-clock-off.svg",
+  "on": "pictures/fake-clock-on.svg",
+  "see": "A 30 day trial. Off, the test just sits there. On, time jumps and it expires."
+ },
+ "url": "https://playwright.dev/docs/clock",
+ "ready": [
+  {
+   "name": "time-machine",
+   "by": "Adam Johnson",
+   "url": "https://time-machine.readthedocs.io",
+   "code": "https://github.com/adamchainz/time-machine",
+   "licence": "MIT",
+   "note": "For Python. Set and move the time."
+  },
+  {
+   "name": "fake-timers",
+   "by": "Sinon.JS",
+   "url": "https://github.com/sinonjs/fake-timers",
+   "code": "https://github.com/sinonjs/fake-timers",
+   "licence": "BSD-3-Clause",
+   "note": "For JavaScript. Fakes timers and dates."
+  }
+ ],
+ "links": [
+  "flaky-test",
+  "mocking",
+  "time-zone"
+ ],
+ "colour": "#78cc8f"
+}

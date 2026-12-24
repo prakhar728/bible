@@ -1,0 +1,18 @@
+{
+ "id": "lateral-join",
+ "topic": "sql-deep",
+ "name": "LATERAL join",
+ "when": "either",
+ "say": "The last two orders for each customer",
+ "what": "Lets a small query on the right look at the current row on the left, so it runs once per row. SQL Server calls it APPLY. Without a fitting index it can be slow.",
+ "tell": "PostgreSQL or MySQL: LEFT JOIN LATERAL (SELECT … WHERE o.customer_id = c.id ORDER BY created_at DESC LIMIT 2) t ON true. SQL Server: OUTER APPLY. Index (customer_id, created_at).",
+ "words": "top n per group cross apply outer apply correlated latest few each row",
+ "image": "pictures/lateral-join.svg",
+ "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+ "links": [
+  "window-function",
+  "composite-index",
+  "subquery"
+ ],
+ "colour": "#78cc8f"
+}

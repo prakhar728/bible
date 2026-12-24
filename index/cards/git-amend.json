@@ -1,0 +1,18 @@
+{
+ "id": "git-amend",
+ "topic": "git-deep",
+ "name": "Amend",
+ "when": "either",
+ "say": "Fix the commit I just made",
+ "what": "Replaces your last commit with a new one that includes what you staged, or a new message. The old commit leaves the branch but stays in the reflog for a while. Awkward once you have pushed.",
+ "tell": "Stage the forgotten change, then git commit --amend --no-edit (message only: git commit --amend with nothing staged). To take the commit back but keep the work: git reset --soft HEAD~1. Already pushed? On a shared branch make a new commit (git revert to undo). On your own: git push --force-with-lease --force-if-includes.",
+ "words": "amend last message typo forgot a file redo change wording",
+ "image": "pictures/git-amend.svg",
+ "url": "https://git-scm.com/docs/git-commit",
+ "links": [
+  "reset",
+  "force-push",
+  "reflog"
+ ],
+ "colour": "#f5a25d"
+}

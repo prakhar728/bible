@@ -1,0 +1,18 @@
+{
+ "id": "having-clause",
+ "topic": "sql-deep",
+ "name": "HAVING",
+ "when": "either",
+ "say": "Only customers with more than 3 orders",
+ "what": "A filter on the groups, applied after they are counted or added up. WHERE filters single rows first and can’t see those totals.",
+ "tell": "Put conditions on totals in HAVING, e.g. GROUP BY customer_id HAVING COUNT(*) > 3. Keep conditions on plain columns in WHERE, so fewer rows get grouped.",
+ "words": "filter totals after grouping count greater than aggregate condition more than",
+ "image": "pictures/having-clause.svg",
+ "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+ "links": [
+  "pandas-groupby",
+  "where-clause"
+ ],
+ "pick": "Pick this to keep only some of the groups.",
+ "colour": "#78cc8f"
+}

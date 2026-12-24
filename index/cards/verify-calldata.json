@@ -1,0 +1,44 @@
+{
+ "id": "verify-calldata",
+ "topic": "protocol-ops",
+ "name": "Check what you sign",
+ "when": "now",
+ "say": "How do I know what this really does?",
+ "what": "Before approving, you decode the raw transaction yourself and compare it with what your signing device shows, using a tool other than the web page asking you. A faked screen can show one thing and send another.",
+ "tell": "Decode the target, function and values independently, compare the hash on the hardware wallet, and simulate. Stop on an unexpected delegatecall, approval or hidden batch. A simulation can be fooled, so it never replaces reading the data. No match, no signature.",
+ "words": "blind signing decode raw data hash compare hardware screen bybit",
+ "image": "pictures/verify-calldata.svg",
+ "try": {
+  "off": "pictures/verify-calldata-off.svg",
+  "on": "pictures/verify-calldata-on.svg",
+  "see": "The web page says send 1. On, the signing device shows what it really does."
+ },
+ "url": "https://frameworks.securityalliance.org/wallet-security/signing-and-verification/secure-multisig-safe-verification/",
+ "ready": [
+  {
+   "name": "safe-tx-hashes-util",
+   "by": "pcaversaccio",
+   "url": "https://github.com/pcaversaccio/safe-tx-hashes-util",
+   "code": "https://github.com/pcaversaccio/safe-tx-hashes-util",
+   "licence": "AGPL-3.0",
+   "note": "Script for Safe hashes and calldata. AGPL."
+  }
+ ],
+ "links": [
+  "clear-signing",
+  "calldata",
+  "hardware-wallet"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "approval-phishing",
+    "delegatecall-risk",
+    "address-poisoning"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

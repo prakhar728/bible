@@ -1,0 +1,28 @@
+{
+ "id": "parameterized-test",
+ "topic": "testing-deep",
+ "name": "Parameterised test",
+ "when": "later",
+ "say": "Run the same test with lots of examples",
+ "what": "One test written once and run for each row in a list of inputs and expected answers. Adding a case is one line. If rows need different logic, write separate tests instead.",
+ "tell": "When tests differ only in their values, make one parameterised test with a table of input and expected result, and give each row a readable label so a failure says which. pytest: parametrize. Vitest and Jest: test.each.",
+ "words": "table driven data driven test each many inputs parametrize theory rows",
+ "image": "pictures/parameterized-test.svg",
+ "url": "https://docs.pytest.org/en/stable/how-to/parametrize.html",
+ "links": [
+  "unit-test",
+  "property-based-testing"
+ ],
+ "next": [
+  {
+   "ask": "Which examples go in the list?",
+   "of": [
+    "boundary-test",
+    "negative-test",
+    "decision-table-test",
+    "pairwise-testing"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "json-in-sql",
+ "topic": "sql-deep",
+ "name": "JSON in SQL",
+ "when": "either",
+ "say": "Dig a value out of that blob",
+ "what": "Operators that reach inside a JSON value stored in a column, to read, filter or unpack it. A misspelt key just comes back empty, with no error.",
+ "tell": "PostgreSQL: data->>'gift' reads text, data->'a'->'b' goes deeper, data @> '{\"gift\":true}' filters and can use a GIN index on jsonb. Cast text before comparing numbers. SQLite has ->> too.",
+ "words": "extract nested field arrow jsonb query inside column value",
+ "image": "pictures/json-in-sql.svg",
+ "url": "https://www.postgresql.org/docs/current/datatype-json.html",
+ "links": [
+  "jsonb",
+  "gin-index",
+  "null-logic"
+ ],
+ "colour": "#78cc8f"
+}
