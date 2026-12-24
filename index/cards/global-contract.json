@@ -1,0 +1,24 @@
+{
+ "id": "global-contract",
+ "topic": "near-deep",
+ "name": "Global contract",
+ "when": "later",
+ "say": "Use one copy of the code for many accounts",
+ "what": "On NEAR, code can be published once and many accounts point to it, each keeping its own data. It saves storage when you have lots of copies. Publishing burns far more NEAR than a normal deploy locks, and you never get it back.",
+ "tell": "Use it when the same code runs on many accounts (NEAR’s docs suggest around 10 or more). Reference by code hash for code that must never change, or by publisher account ID to update every user at once. Treat that publisher key as control of all of them.",
+ "words": "nep-591 shared code deploy once reuse wasm code hash",
+ "image": "pictures/global-contract.svg",
+ "try": {
+  "off": "pictures/global-contract-off.svg",
+  "on": "pictures/global-contract-on.svg",
+  "see": "Off, every account carries its own heavy copy. On, they all point at one."
+ },
+ "url": "https://docs.near.org/smart-contracts/global-contracts",
+ "links": [
+  "near-factory",
+  "near-upgrade",
+  "storage-staking"
+ ],
+ "pick": "Pick this when many accounts run the very same code.",
+ "colour": "#56c7c0"
+}

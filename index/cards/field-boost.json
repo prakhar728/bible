@@ -1,0 +1,24 @@
+{
+ "id": "field-boost",
+ "topic": "search-tools",
+ "name": "Field boost",
+ "when": "later",
+ "say": "A match in the title should count more",
+ "what": "Gives some parts of each item more say in the ranking, such as the title over the body. Push it too far and a weak title match beats a page that is plainly about the subject.",
+ "tell": "Rank matches in the title or name above the summary, and the summary above the body. Start with a modest weight and check real searches after each change (Elasticsearch: title^3 in multi_match; Meilisearch: order searchableAttributes).",
+ "words": "weighting weight title higher priority attribute ranking order rank fields important",
+ "image": "pictures/field-boost.svg",
+ "links": [
+  "ranking-and-relevance",
+  "bm25",
+  "relevance-judgement"
+ ],
+ "url": "https://www.elastic.co/docs/reference/query-languages/query-dsl/query-dsl-multi-match-query",
+ "try": {
+  "off": "pictures/field-boost-off.svg",
+  "on": "pictures/field-boost-on.svg",
+  "see": "Off, the page repeating the word wins. On, the page titled with it comes first."
+ },
+ "pick": "Do this when the right item is found but sits too low.",
+ "colour": "#74a9f7"
+}

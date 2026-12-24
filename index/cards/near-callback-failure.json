@@ -1,0 +1,23 @@
+{
+ "id": "near-callback-failure",
+ "topic": "near-deep",
+ "name": "Callback failure",
+ "when": "now",
+ "say": "The first half happened, the second didn’t",
+ "what": "A NEAR callback always runs, but it can itself crash or run out of gas. Only its own changes are undone. What your first method already saved stays, refunds are never sent, and nothing retries.",
+ "tell": "Make callbacks cheap and unable to panic: no unwrap on outside data, no loops that grow with users, bounded result size. Reserve fixed gas for them and measure it with large state. Save state so that a lost callback errs in the contract’s favour and can be repaired.",
+ "words": "callback_result panic out of gas stuck funds half done partial execution",
+ "image": "pictures/near-callback-failure.svg",
+ "try": {
+  "off": "pictures/near-callback-failure-off.svg",
+  "on": "pictures/near-callback-failure-on.svg",
+  "see": "Both lose the second half. On, the contract was ready and the coin is still safe."
+ },
+ "url": "https://docs.near.org/smart-contracts/security/cross-contract-calls/callback-failures",
+ "links": [
+  "near-callback",
+  "near-gas",
+  "cross-contract-call-near"
+ ],
+ "colour": "#56c7c0"
+}

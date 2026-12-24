@@ -1,0 +1,39 @@
+{
+ "id": "wasm-target",
+ "topic": "compilers",
+ "name": "WebAssembly target",
+ "when": "either",
+ "say": "Make my language run in the browser",
+ "what": "Your compiler outputs WebAssembly, a compact format that browsers and other hosts run safely at near-native speed. It can't touch the page or files by itself; the host must hand those in.",
+ "tell": "Emit WebAssembly with LLVM or Binaryen, validate every module in tests, and keep the list of imports small and documented. Decide how strings and memory cross to JavaScript before writing code. Check the features you use exist in your hosts.",
+ "words": "wasm compile to browser output web portable sandbox codegen binaryen",
+ "image": "pictures/wasm-target.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/WebAssembly/Guides/Concepts",
+ "links": [
+  "webassembly",
+  "wasm-sandbox",
+  "llvm"
+ ],
+ "pick": "It must run in a browser or be safely embedded.",
+ "ready": [
+  {
+   "name": "Binaryen",
+   "by": "WebAssembly group",
+   "url": "https://github.com/WebAssembly/binaryen",
+   "code": "https://github.com/WebAssembly/binaryen",
+   "licence": "Apache-2.0",
+   "note": "Builds and shrinks Wasm. C API."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "golden-test-language",
+    "fuzz-testing",
+    "property-based-testing"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "stop-words",
+ "topic": "search-tools",
+ "name": "Stop words",
+ "when": "later",
+ "say": "Ignore words like “the” and “of”",
+ "what": "A list of very common words that the index skips, saving space and noise. The catch: some searches are made of them, such as a band called The Who, and then nothing useful matches.",
+ "tell": "Don’t remove stop words unless size or noise is a real problem: modern ranking already gives common words little weight. If you do, use a list for each language, test names and phrases made of common words, and reindex.",
+ "words": "common words filler words ignore the and of noise words stoplist",
+ "image": "pictures/stop-words.svg",
+ "links": [
+  "search-tokenizer",
+  "bm25",
+  "stemming"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Stop_word",
+ "try": {
+  "off": "pictures/stop-words-off.svg",
+  "on": "pictures/stop-words-on.svg",
+  "see": "On, the little words are thrown away and the index keeps fewer entries."
+ },
+ "colour": "#74a9f7"
+}

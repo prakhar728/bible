@@ -1,0 +1,24 @@
+{
+ "id": "pick-path",
+ "topic": "delivery-logistics",
+ "name": "Pick path",
+ "when": "later",
+ "say": "Walk the warehouse without doubling back",
+ "what": "The order in which a picker visits shelves. A good one cuts walking, which is often much of the job. The shortest route on paper may clash with one-way aisles or heavy items.",
+ "tell": "Give each location a walking sequence number and sort pick lists by it, snaking up one aisle and down the next. Put heavy items early. Only try a route solver if this simple rule is not enough.",
+ "words": "walking route picker aisle order serpentine travel distance shelves",
+ "image": "pictures/pick-path.svg",
+ "links": [
+  "pick-list",
+  "bin-location",
+  "slotting"
+ ],
+ "url": "https://www.roodbergen.com/warehouse/background.php",
+ "try": {
+  "off": "pictures/pick-path-off.svg",
+  "on": "pictures/pick-path-on.svg",
+  "see": "Same five items. On, the picker snakes through the aisles once."
+ },
+ "pick": "Pick this first: it only reorders the pick list.",
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "near-account-model",
+ "topic": "near-deep",
+ "name": "NEAR accounts",
+ "when": "now",
+ "say": "My name is the account, not a long code",
+ "what": "One NEAR account holds a balance, several keys and, if you want, a contract with its own data. So a program and a person use the same kind of address. Unlike Ethereum, you can swap keys and keep the account.",
+ "tell": "Treat the account ID, not a public key, as the identity. Expect several keys per account with different powers. Keys can be Ed25519, secp256k1 or post-quantum ML-DSA-65: keep the algorithm easy to swap and check current guidance for long-held value.",
+ "words": "protocol account id keys balance code on same address",
+ "image": "pictures/near-account-model.svg",
+ "url": "https://docs.near.org/protocol/accounts-contracts/account-model",
+ "links": [
+  "near-access-keys",
+  "named-account",
+  "post-quantum"
+ ],
+ "colour": "#56c7c0",
+ "next": [
+  {
+   "ask": "Which kind of address?",
+   "of": [
+    "named-account",
+    "near-implicit-account"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will it reach other chains?",
+   "of": [
+    "chain-signatures",
+    "near-intents"
+   ],
+   "maybe": true
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "driver-app",
+ "topic": "delivery-logistics",
+ "name": "Driver app",
+ "when": "now",
+ "say": "Give my drivers their jobs on a phone",
+ "what": "The screen drivers carry: today’s stops in order, directions, and buttons to mark each one done or failed. It must work with poor signal and be quick to use at a doorstep.",
+ "tell": "Show one next stop with a big main button. Save every action on the phone and send it when signal returns, with its own time. Open the phone’s map app for directions, ask for location only while on shift, and never require typing while driving.",
+ "words": "courier phone screen rider jobs stops driver side mobile",
+ "pick": "Pick this if your own people do the delivering.",
+ "image": "pictures/driver-app.svg",
+ "links": [
+  "offline-queue",
+  "proof-of-delivery",
+  "live-location-tracking"
+ ],
+ "url": "https://github.com/fleetbase/navigator-app",
+ "next": [
+  {
+   "ask": "How will they prove each drop?",
+   "of": [
+    "proof-of-delivery",
+    "delivery-code"
+   ]
+  },
+  {
+   "ask": "How will customers follow along?",
+   "of": [
+    "live-location-tracking",
+    "eta-prediction"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

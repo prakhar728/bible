@@ -1,0 +1,28 @@
+{
+ "id": "chevrotain",
+ "topic": "compilers",
+ "name": "Chevrotain",
+ "when": "either",
+ "say": "Write the reader in plain JavaScript",
+ "what": "A JavaScript toolkit where the grammar is ordinary code, with no generate step, so you can step through it in a debugger. It reads LL(k) grammars, so left recursion must be rewritten.",
+ "tell": "Define tokens with createToken. Extend CstParser with one rule per method and call performSelfAnalysis() at the end of the constructor. Build your own AST with a visitor from getBaseCstVisitorConstructor(). For half-broken input, set recoveryEnabled: true.",
+ "words": "js ts parsing library toolkit no code generation fast ll k",
+ "image": "pictures/chevrotain.svg",
+ "url": "https://chevrotain.io/docs/",
+ "links": [
+  "recursive-descent",
+  "langium"
+ ],
+ "pick": "JavaScript or TypeScript, with no generated files.",
+ "ready": [
+  {
+   "name": "Chevrotain",
+   "by": "Chevrotain team",
+   "url": "https://chevrotain.io/playground/",
+   "code": "https://github.com/Chevrotain/chevrotain",
+   "licence": "Apache-2.0",
+   "note": "JavaScript. Try it in the playground."
+  }
+ ],
+ "colour": "#a793f5"
+}

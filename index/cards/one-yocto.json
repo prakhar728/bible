@@ -1,0 +1,23 @@
+{
+ "id": "one-yocto",
+ "topic": "near-deep",
+ "name": "One yoctoNEAR check",
+ "when": "now",
+ "say": "Make them approve this in their wallet",
+ "what": "A trick for sensitive actions: require a deposit of the tiniest amount of NEAR. A limited app key can’t attach money, so the call needs a stronger key, which normally means the user sees it and approves.",
+ "tell": "For transfers, withdrawals and permission changes, mark the method #[payable] and require exactly 1 yoctoNEAR, in addition to checking who is calling. Do not use it for routine actions that a limited key should do without a popup.",
+ "words": "assert_one_yocto payable security app key confirm nft_transfer",
+ "image": "pictures/one-yocto.svg",
+ "try": {
+  "off": "pictures/one-yocto-off.svg",
+  "on": "pictures/one-yocto-on.svg",
+  "see": "An app key tries to take your picture. Off, it walks out. On, it is stopped."
+ },
+ "url": "https://docs.near.org/smart-contracts/security/one_yocto",
+ "links": [
+  "near-access-keys",
+  "near-private-callback",
+  "nep-standard"
+ ],
+ "colour": "#56c7c0"
+}

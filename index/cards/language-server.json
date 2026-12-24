@@ -1,0 +1,36 @@
+{
+ "id": "language-server",
+ "topic": "compilers",
+ "name": "Language server",
+ "when": "later",
+ "say": "Give my language autocomplete in any editor",
+ "what": "A separate program that knows your language and tells editors what to show: errors, suggestions, jump to definition. Write it once for every editor that speaks the protocol (LSP).",
+ "tell": "Speak the Language Server Protocol and reuse your compiler's parser and checker as a library, so both agree. Ship diagnostics first, then hover, go to definition and completion. The parser must cope with half-typed code.",
+ "words": "lsp completion hover definition vscode editor ide support rename",
+ "image": "pictures/language-server.svg",
+ "url": "https://microsoft.github.io/language-server-protocol/",
+ "links": [
+  "error-recovery",
+  "syntax-highlighting"
+ ],
+ "try": {
+  "off": "pictures/language-server-off.svg",
+  "on": "pictures/language-server-on.svg",
+  "see": "The same half-typed word. On, the editor underlines it and offers names."
+ },
+ "aka": [
+  "LSP"
+ ],
+ "pick": "When people will write it daily in their own editor.",
+ "ready": [
+  {
+   "name": "vscode-languageserver",
+   "by": "Microsoft",
+   "url": "https://code.visualstudio.com/api/language-extensions/language-server-extension-guide",
+   "code": "https://github.com/microsoft/vscode-languageserver-node",
+   "licence": "MIT",
+   "note": "TypeScript libraries for server and client."
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "internal-tool-hosting",
+ "topic": "internal-tools",
+ "name": "Private hosting",
+ "when": "now",
+ "say": "Only our staff should even reach it",
+ "what": "The tool sits behind a gate that checks who you are before any page loads, such as company sign-in or a private network. A secret web address is not a gate: links get shared and found.",
+ "tell": "Do not leave the tool open on the public internet. Put it behind an identity-aware proxy or a private network, make sure the app cannot be reached by going around that gate, and still check permissions inside the app.",
+ "words": "hide from public behind login identity aware proxy lock down internal url intranet",
+ "image": "pictures/internal-tool-hosting.svg",
+ "try": {
+  "off": "pictures/internal-tool-hosting-off.svg",
+  "on": "pictures/internal-tool-hosting-on.svg",
+  "see": "A stranger walks up to your tool. On, the door stops them and staff still get in."
+ },
+ "links": [
+  "zero-trust",
+  "cloudflare-tunnel",
+  "internal-tool"
+ ],
+ "url": "https://docs.cloud.google.com/iap/docs/concepts-overview",
+ "next": [
+  {
+   "ask": "How do you lock the door?",
+   "of": [
+    "single-sign-on",
+    "mesh-vpn"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "platform-as-a-service",
+    "virtual-private-server",
+    "coolify",
+    "cloud-run"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

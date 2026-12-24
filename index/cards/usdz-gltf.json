@@ -1,0 +1,38 @@
+{
+ "id": "usdz-gltf",
+ "topic": "xr-kits",
+ "name": "USDZ or glTF",
+ "when": "now",
+ "say": "Which 3D file for iPhone and Android AR?",
+ "what": "Two common 3D packages. Apple’s AR viewer and RealityKit want USDZ; Android’s viewer and the web want glTF (usually one .glb file). Converting can change materials or lose animation.",
+ "tell": "Keep one source model and export GLB for web and Android and USDZ for Apple. model-viewer can make the USDZ on the fly; supply your own with ios-src if it looks wrong or needs animation. Check size and materials on both phones.",
+ "words": "usdz glb model format convert apple android ar file which one iphone",
+ "image": "pictures/usdz-gltf.svg",
+ "url": "https://modelviewer.dev/examples/augmentedreality/",
+ "links": [
+  "gltf",
+  "mesh-compression"
+ ],
+ "ready": [
+  {
+   "name": "model-viewer",
+   "by": "Google",
+   "url": "https://modelviewer.dev/examples/augmentedreality/",
+   "code": "https://github.com/google/model-viewer",
+   "licence": "Apache-2.0",
+   "note": "Web tag. One button for Android and iPhone."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What will open the model?",
+   "of": [
+    "model-viewer",
+    "ar-quick-look",
+    "scene-viewer",
+    "realitykit"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

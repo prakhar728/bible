@@ -1,0 +1,29 @@
+{
+ "id": "pagefind",
+ "topic": "search-tools",
+ "name": "Pagefind",
+ "when": "either",
+ "say": "Search on a static site, with no server",
+ "what": "Reads your built HTML and writes a search index in small pieces, so the browser downloads only what a search needs. The index is only as fresh as your last build.",
+ "tell": "Run it after the site generator, pointed at the output folder (npx -y pagefind --site public), and publish the files it writes. Mark the main content so menus aren’t indexed, and set the lang attribute on each page. Rebuild on every content change.",
+ "words": "static site search no backend blog docs jamstack html chunks",
+ "image": "pictures/pagefind.svg",
+ "links": [
+  "static-site-generator",
+  "docsearch",
+  "minisearch"
+ ],
+ "url": "https://pagefind.app/",
+ "pick": "Pick this for a static site, blog or docs with no server.",
+ "ready": [
+  {
+   "name": "Pagefind",
+   "by": "Pagefind",
+   "url": "https://pagefind.app/",
+   "code": "https://github.com/pagefind/pagefind",
+   "licence": "MIT",
+   "note": "Runs on any built HTML. Includes a UI."
+  }
+ ],
+ "colour": "#74a9f7"
+}

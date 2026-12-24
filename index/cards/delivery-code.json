@@ -1,0 +1,22 @@
+{
+ "id": "delivery-code",
+ "topic": "delivery-logistics",
+ "name": "Delivery code",
+ "when": "either",
+ "say": "Only hand it over if they know the code",
+ "what": "A one-time code sent to the customer, which the driver must enter before handing over. It makes wrong handovers harder, but people lose codes and someone must be there.",
+ "tell": "Make a short code per delivery, send it only to the recipient when the driver is on the way, limit wrong tries, and let the driver record why it couldn’t be used. Use it for costly or age-limited items, not everything.",
+ "words": "pin otp one time password at the door handover verify recipient",
+ "image": "pictures/delivery-code.svg",
+ "links": [
+  "proof-of-delivery",
+  "failed-delivery"
+ ],
+ "url": "https://www.dhl.de/en/geschaeftskunden/paket/leistungen-und-services/services/service-loesungen/einmal-code.html",
+ "try": {
+  "off": "pictures/delivery-code-off.svg",
+  "on": "pictures/delivery-code-on.svg",
+  "see": "Off, the driver can’t tell who this is. On, the right code releases the parcel."
+ },
+ "colour": "#f5a25d"
+}

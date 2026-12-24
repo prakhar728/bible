@@ -1,0 +1,47 @@
+{
+ "id": "peg-parser",
+ "topic": "compilers",
+ "name": "PEG",
+ "when": "either",
+ "say": "Try the choices in order, first match wins",
+ "what": "Parsing expression grammar: rules where choices are tried in order, so there is never a second reading. The catch: a badly ordered choice can silently hide a later one.",
+ "tell": "Put longer, more specific alternatives before shorter ones and test that each can be reached. Check whether your tool allows left recursion (many don't, Ohm does). Turn on memoisation only if backtracking is measurably slow.",
+ "words": "parsing expression ordered choice packrat peggy ohm alternatives",
+ "image": "pictures/peg-parser.svg",
+ "url": "https://en.wikipedia.org/wiki/Parsing_expression_grammar",
+ "links": [
+  "grammar",
+  "parser-generator"
+ ],
+ "aka": [
+  "Parsing expression grammar"
+ ],
+ "pick": "No separate lexer, and choices are simply tried in order.",
+ "ready": [
+  {
+   "name": "Ohm",
+   "by": "Ohm team",
+   "url": "https://ohmjs.org",
+   "code": "https://github.com/ohmjs/ohm",
+   "licence": "MIT",
+   "note": "JavaScript. Grammar kept apart from actions."
+  },
+  {
+   "name": "Peggy",
+   "by": "Peggy team",
+   "url": "https://peggyjs.org",
+   "code": "https://github.com/peggyjs/peggy",
+   "licence": "MIT",
+   "note": "JavaScript. Successor to PEG.js."
+  },
+  {
+   "name": "pest",
+   "by": "pest team",
+   "url": "https://pest.rs",
+   "code": "https://github.com/pest-parser/pest",
+   "licence": "Apache-2.0",
+   "note": "Rust. Grammar in its own file."
+  }
+ ],
+ "colour": "#a793f5"
+}

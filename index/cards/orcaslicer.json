@@ -1,0 +1,48 @@
+{
+ "id": "orcaslicer",
+ "topic": "cad-printing",
+ "name": "OrcaSlicer",
+ "when": "either",
+ "say": "A slicer with test prints to tune my printer",
+ "what": "A free, open-source slicer for many printer brands, with built-in calibration tests such as temperature towers. It has lots of options, and copycat download sites exist.",
+ "tell": "Download only from orcaslicer.com or its GitHub page: the project warns that look-alike sites are unsafe. Pick your printer profile, then run temperature and flow tests for new filament.",
+ "words": "orca slicing software tower test bambu creality voron tune",
+ "image": "pictures/orcaslicer.svg",
+ "url": "https://www.orcaslicer.com/",
+ "links": [
+  "slicer",
+  "bambu-studio"
+ ],
+ "pick": "Pick this to tune mixed brands of printer with one program.",
+ "ready": [
+  {
+   "name": "OrcaSlicer",
+   "by": "OrcaSlicer team",
+   "url": "https://www.orcaslicer.com/",
+   "code": "https://github.com/OrcaSlicer/OrcaSlicer",
+   "licence": "AGPL-3.0",
+   "note": "Many brands. Bambu plugin is closed. AGPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you watch the print?",
+   "of": [
+    "mainsail",
+    "octoprint"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "overhang",
+    "first-layer",
+    "stringing",
+    "elephant-foot"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "parcel-tracking-webhook",
+ "topic": "delivery-logistics",
+ "name": "Tracking updates",
+ "when": "later",
+ "say": "Tell me the moment the parcel moves",
+ "what": "The carrier or shipping service calls your server when a parcel’s status changes, so you don’t keep asking. Messages can arrive twice, late or out of order.",
+ "tell": "Check the sender is genuine, save the event, answer quickly, then process it. Ignore repeats and older events, map each carrier’s statuses to a few of your own, and poll now and then for parcels that went quiet.",
+ "words": "delivery status events carrier push shipment notifications in transit delivered",
+ "image": "pictures/parcel-tracking-webhook.svg",
+ "links": [
+  "webhook",
+  "webhook-signature",
+  "order-tracking"
+ ],
+ "url": "https://docs.easypost.com/docs/trackers",
+ "try": {
+  "off": "pictures/parcel-tracking-webhook-off.svg",
+  "on": "pictures/parcel-tracking-webhook-on.svg",
+  "see": "Off, the customer asks where it is. On, each new step appears by itself."
+ },
+ "aka": [
+  "Tracking webhook"
+ ],
+ "colour": "#f5a25d"
+}

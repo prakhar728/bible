@@ -1,0 +1,30 @@
+{
+ "id": "multi-carrier",
+ "topic": "delivery-logistics",
+ "name": "Multi-carrier shipping",
+ "when": "later",
+ "say": "Pick the cheapest courier for each parcel",
+ "what": "One service that talks to many parcel companies, so you can compare prices and buy labels in one place. Less code, but another fee and another company that can fail.",
+ "tell": "Ask for rates with the real weight and size, choose by rule (cheapest that arrives in time), then buy the label and store the carrier and tracking number. Keep your own copy of shipment data so you can switch provider.",
+ "words": "compare couriers shipping aggregator rates one integration prices",
+ "pick": "Pick this to compare carriers without building each one.",
+ "image": "pictures/multi-carrier.svg",
+ "links": [
+  "parcel-tracking-webhook",
+  "shipping-rates",
+  "dimensional-weight"
+ ],
+ "url": "https://docs.goshippo.com/",
+ "next": [
+  {
+   "ask": "What must you hand the carrier?",
+   "of": [
+    "shipping-label",
+    "shipping-manifest",
+    "customs-form"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

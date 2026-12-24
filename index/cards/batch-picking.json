@@ -1,0 +1,24 @@
+{
+ "id": "batch-picking",
+ "topic": "delivery-logistics",
+ "name": "Batch picking",
+ "when": "either",
+ "say": "Collect several orders in one walk",
+ "what": "One picker gathers items for many orders in a single trip, then they are split per order. Far less walking, especially for popular items, but sorting mistakes can creep in.",
+ "tell": "Group orders that share items or aisles, show the total to take at each shelf, and confirm by scan which order tote each unit goes into.",
+ "words": "multi order picking cluster cart totes less walking",
+ "pick": "Pick this first when orders are small and items repeat.",
+ "image": "pictures/batch-picking.svg",
+ "links": [
+  "pick-list",
+  "pick-path",
+  "warehouse-management"
+ ],
+ "url": "https://www.odoo.com/documentation/18.0/applications/inventory_and_mrp/inventory/shipping_receiving/picking_methods/batch.html",
+ "try": {
+  "off": "pictures/batch-picking-off.svg",
+  "on": "pictures/batch-picking-on.svg",
+  "see": "Off, one trip per order. On, one trip with three totes."
+ },
+ "colour": "#f5a25d"
+}

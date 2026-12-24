@@ -1,0 +1,37 @@
+{
+ "id": "cross-contract-call-near",
+ "topic": "near-deep",
+ "name": "Cross-contract call",
+ "when": "now",
+ "say": "Ask another contract to do something",
+ "what": "One NEAR contract calls another. It is not instant: the request travels as a message and runs in a later block, then the answer comes back in another. Other people can use your contract in between.",
+ "tell": "Treat it as send now, hear back later. Before calling, record or deduct what is at stake; in a private callback, confirm on success or undo on failure. Attach enough gas for both the call and the callback. Test the failure path, not just the happy one.",
+ "words": "xcc async contract to contract external call receipt composability",
+ "image": "pictures/cross-contract-call-near.svg",
+ "url": "https://docs.near.org/smart-contracts/anatomy/crosscontract",
+ "links": [
+  "near-promise",
+  "near-callback",
+  "near-sharding"
+ ],
+ "pick": "Pick this when another contract has the answer.",
+ "colour": "#56c7c0",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "near-callback-failure",
+    "reentrancy"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you protect it?",
+   "of": [
+    "near-private-callback",
+    "checks-effects-interactions"
+   ],
+   "maybe": true
+  }
+ ]
+}

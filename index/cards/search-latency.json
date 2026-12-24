@@ -1,0 +1,18 @@
+{
+ "id": "search-latency",
+ "topic": "search-tools",
+ "name": "Search speed",
+ "when": "later",
+ "say": "Results should keep up with my typing",
+ "what": "The time from a keystroke to seeing results. About a tenth of a second feels instant. It includes the network and drawing the list, not only the engine.",
+ "tell": "Measure slow cases (95th percentile) from the user’s side. Debounce typing briefly, cancel or ignore out-of-date requests, return only the fields shown, and keep the engine near users with enough memory. Aim to feel instant: about 0.1 seconds.",
+ "words": "fast slow search performance response time lag instant milliseconds",
+ "image": "pictures/search-latency.svg",
+ "links": [
+  "debounce",
+  "tail-latency",
+  "search-as-you-type"
+ ],
+ "url": "https://www.nngroup.com/articles/response-times-3-important-limits/",
+ "colour": "#74a9f7"
+}

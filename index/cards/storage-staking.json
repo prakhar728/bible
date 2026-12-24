@@ -1,0 +1,18 @@
+{
+ "id": "storage-staking",
+ "topic": "near-deep",
+ "name": "NEAR storage deposit",
+ "when": "now",
+ "say": "Coins are set aside for the data I save",
+ "what": "A NEAR account must keep some NEAR locked for the data it stores, about 1 NEAR per 100 KB. It is not a fee: delete the data and the amount is free again. When the free balance runs out, new writes fail.",
+ "tell": "Estimate bytes per user early. Charge users for the space they add, record their deposit, and let them delete data and get it back (NEP-145 is the standard interface). Keep large files off chain and store a link or hash.",
+ "words": "state rent lock balance bytes cost lackbalanceforstate",
+ "image": "pictures/storage-staking.svg",
+ "url": "https://docs.near.org/protocol/storage/storage-staking",
+ "links": [
+  "storage-rent",
+  "near-storage-attack",
+  "near-collections"
+ ],
+ "colour": "#56c7c0"
+}

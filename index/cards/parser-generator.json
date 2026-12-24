@@ -1,0 +1,28 @@
+{
+ "id": "parser-generator",
+ "topic": "compilers",
+ "name": "Parser generator",
+ "when": "either",
+ "say": "Make the reader from my list of rules",
+ "what": "A tool that turns a grammar file into parser code. You get a checked, consistent parser quickly, but the tool adds a build step and its error messages can be hard to shape.",
+ "tell": "Keep the grammar file in the repository and generate the parser in the build, never edit generated code. Treat every conflict or ambiguity warning as a bug. Check early that the tool lets you write the error messages your users need.",
+ "words": "compiler compiler generate code from rules yacc bison tool automatic build",
+ "image": "pictures/parser-generator.svg",
+ "url": "https://en.wikipedia.org/wiki/Compiler-compiler",
+ "links": [
+  "grammar",
+  "recursive-descent"
+ ],
+ "pick": "When the grammar is large or must stay easy to check.",
+ "next": [
+  {
+   "ask": "Which one?",
+   "of": [
+    "antlr",
+    "tree-sitter",
+    "lezer"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

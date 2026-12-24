@@ -1,0 +1,47 @@
+{
+ "id": "expression-language",
+ "topic": "compilers",
+ "name": "Expression language",
+ "when": "either",
+ "say": "Let users type a formula or a filter rule",
+ "what": "A tiny language for one-line rules such as price > 100 && vip. Safer than letting people run real code, as long as it can only read what you pass in and can't loop for ever.",
+ "tell": "Never use eval on user text. Use an existing expression library, expose only named values and functions, check the rule when it is saved, and limit length, run time and memory. Show errors beside the field.",
+ "words": "formula rules engine filter condition user defined eval calculator cel",
+ "image": "pictures/expression-language.svg",
+ "url": "https://cel.dev/",
+ "links": [
+  "template-language",
+  "sandboxing"
+ ],
+ "pick": "For rules, filters and formulas inside your own app.",
+ "ready": [
+  {
+   "name": "CEL-Go",
+   "by": "Google and CEL team",
+   "url": "https://cel.dev/",
+   "code": "https://github.com/cel-expr/cel-go",
+   "licence": "Apache-2.0",
+   "note": "Go. Cannot loop for ever by design."
+  },
+  {
+   "name": "Expr",
+   "by": "expr-lang",
+   "url": "https://expr-lang.org",
+   "code": "https://github.com/expr-lang/expr",
+   "licence": "MIT",
+   "note": "Go. Type checked, always finishes."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Writing your own? How to parse it?",
+   "of": [
+    "pratt-parser",
+    "recursive-descent",
+    "peg-parser"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

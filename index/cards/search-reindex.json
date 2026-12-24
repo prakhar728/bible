@@ -1,0 +1,18 @@
+{
+ "id": "search-reindex",
+ "topic": "search-tools",
+ "name": "Reindexing",
+ "when": "later",
+ "say": "I changed the rules, rebuild the search",
+ "what": "Feeding every document through the index again, needed after changing how text is split or what type a field is. It takes time on big sets, and edits made meanwhile can be missed.",
+ "tell": "Keep the true data elsewhere and make the whole index rebuildable with one command. Build a new index beside the old one, send it the edits that arrive during the copy, compare counts and test searches, then switch.",
+ "words": "rebuild again migrate change refresh all documents bulk load",
+ "image": "pictures/search-reindex.svg",
+ "links": [
+  "index-alias",
+  "incremental-indexing",
+  "zero-downtime-migration"
+ ],
+ "url": "https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reindex-indices",
+ "colour": "#74a9f7"
+}

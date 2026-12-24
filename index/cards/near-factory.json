@@ -1,0 +1,18 @@
+{
+ "id": "near-factory",
+ "topic": "near-deep",
+ "name": "NEAR factory",
+ "when": "later",
+ "say": "A contract that makes more contracts for me",
+ "what": "A contract that creates sub-accounts under itself and puts code on each, for example one account per token or auction. Each gets its own data and storage cost. A new sub-account has no keys unless you add them.",
+ "tell": "Create the sub-account, fund its storage, attach the code and call its init method in one batch of actions, so a failure leaves nothing half made. Publish the code once as a global contract. Decide on purpose whether each child gets a key or stays locked.",
+ "words": "deploy many sub accounts spawn contracts token launcher",
+ "image": "pictures/near-factory.svg",
+ "url": "https://docs.near.org/smart-contracts/tutorials/factories/factory",
+ "links": [
+  "global-contract",
+  "near-locked-account",
+  "factory-contract"
+ ],
+ "colour": "#56c7c0"
+}

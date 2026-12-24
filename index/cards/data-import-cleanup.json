@@ -1,0 +1,57 @@
+{
+ "id": "data-import-cleanup",
+ "topic": "internal-tools",
+ "name": "Import clean-up",
+ "when": "now",
+ "say": "Our old spreadsheet is a mess, get it in",
+ "what": "Before old data goes into the new tool, you fix what is wrong: doubles, odd dates, blank fields, three spellings of one company. Skip it and every screen shows the mess from day one.",
+ "tell": "Load the file into a holding area first. Map its columns, trim and standardise values, flag duplicates and invalid rows for a person to decide, show a preview, then import. Keep the original file so you can redo it.",
+ "words": "dirty data migrate excel messy csv duplicates fix before upload onboarding tidy",
+ "image": "pictures/data-import-cleanup.svg",
+ "aka": [
+  "Data cleansing",
+  "Data cleaning"
+ ],
+ "try": {
+  "off": "pictures/data-import-cleanup-off.svg",
+  "on": "pictures/data-import-cleanup-on.svg",
+  "see": "Off, crooked rows land in the table as they are. On, they are cleaned on the way in."
+ },
+ "links": [
+  "csv-import",
+  "deduplication",
+  "dry-run"
+ ],
+ "ready": [
+  {
+   "name": "OpenRefine",
+   "by": "OpenRefine community",
+   "url": "https://openrefine.org/",
+   "code": "https://github.com/OpenRefine/OpenRefine",
+   "licence": "BSD-3-Clause",
+   "note": "Desktop tool for cleaning messy tables."
+  }
+ ],
+ "url": "https://en.wikipedia.org/wiki/Data_cleansing",
+ "next": [
+  {
+   "ask": "How will you tidy it?",
+   "of": [
+    "deduplication",
+    "data-validation",
+    "tidy-data",
+    "text-to-columns"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "byte-order-mark",
+    "csv-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

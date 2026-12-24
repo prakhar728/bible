@@ -1,0 +1,32 @@
+{
+ "id": "intermediate-representation",
+ "topic": "compilers",
+ "name": "Compiler IR",
+ "when": "later",
+ "say": "A simpler middle form before machine code",
+ "what": "A tidied-up version of the program that sits between your source and the final output. Optimising and supporting new targets happen there, at the cost of one more stage to build.",
+ "tell": "Lower the syntax tree into a small set of plain instructions with explicit jumps and temporaries. Make it printable as text and check it after each pass. Add it only when you have two targets or real optimisations; before that, the tree will do.",
+ "words": "ir lowering ssa middle stage compiler passes optimise internal form",
+ "image": "pictures/intermediate-representation.svg",
+ "url": "https://en.wikipedia.org/wiki/Intermediate_representation",
+ "links": [
+  "abstract-syntax-tree",
+  "virtual-machine-language"
+ ],
+ "aka": [
+  "Intermediate representation",
+  "IR"
+ ],
+ "next": [
+  {
+   "ask": "What will it become?",
+   "of": [
+    "llvm",
+    "cranelift",
+    "wasm-target",
+    "virtual-machine-language"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "tree-sitter",
+ "topic": "compilers",
+ "name": "Tree-sitter",
+ "when": "either",
+ "say": "Re-read only the bit I just typed",
+ "what": "A parser generator built for editors. As you type it updates the syntax tree instead of starting again, and still gives a useful tree when the code is half-written.",
+ "tell": "Use an existing Tree-sitter grammar if there is one. For your own, write grammar.js, add test cases in the corpus folder and write highlight queries. Pass each edit to the old tree before reparsing so unchanged parts are reused.",
+ "words": "incremental parsing editor fast keystroke syntax highlight queries neovim",
+ "image": "pictures/tree-sitter.svg",
+ "url": "https://tree-sitter.github.io/tree-sitter/",
+ "links": [
+  "syntax-highlighting",
+  "lezer"
+ ],
+ "seen": "GitHub uses it to jump between definitions in code.",
+ "pick": "Fast rereading as you type. VS Code colouring needs TextMate.",
+ "ready": [
+  {
+   "name": "Tree-sitter",
+   "by": "Tree-sitter team",
+   "url": "https://tree-sitter.github.io/tree-sitter/",
+   "code": "https://github.com/tree-sitter/tree-sitter",
+   "licence": "MIT",
+   "note": "C library with bindings for many languages."
+  }
+ ],
+ "colour": "#a793f5"
+}

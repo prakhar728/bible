@@ -1,0 +1,52 @@
+{
+ "id": "build-on-near",
+ "topic": "near-deep",
+ "name": "Build on NEAR",
+ "when": "now",
+ "say": "I want to make an app on NEAR",
+ "what": "A NEAR app is usually a contract written in Rust, plus a website where people sign in with a wallet. The catch: calls between contracts finish later, not all at once, so plan for failure from the start.",
+ "tell": "Write the contract in Rust with near-sdk and build it with cargo-near; the JavaScript SDK (near-sdk-js) is deprecated, so don’t start with it. Treat every cross-contract call as asynchronous and handle failure in a private callback. Test on near-sandbox, then testnet, and get a review before real money.",
+ "words": "protocol dapp getting started tutorial first project build an app",
+ "image": "pictures/build-on-near.svg",
+ "url": "https://docs.near.org/smart-contracts/quickstart",
+ "links": [
+  "near-sdk-rs",
+  "cargo-near",
+  "near-account-model"
+ ],
+ "colour": "#56c7c0",
+ "next": [
+  {
+   "ask": "Who has the answer it needs?",
+   "of": [
+    "cross-contract-call-near",
+    "yield-resume"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do people sign in?",
+   "of": [
+    "near-connect",
+    "embedded-wallet"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "near-sandbox",
+    "near-testnet"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "near-callback-failure",
+    "near-storage-attack",
+    "reentrancy",
+    "access-control-bug"
+   ],
+   "maybe": true
+  }
+ ]
+}

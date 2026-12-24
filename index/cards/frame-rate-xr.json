@@ -1,0 +1,34 @@
+{
+ "id": "frame-rate-xr",
+ "topic": "xr-kits",
+ "name": "Headset frame rate",
+ "when": "now",
+ "say": "It stutters in the headset and I feel sick",
+ "what": "A headset redraws many times a second, for two eyes. Miss that beat and the world judders, which can make people ill. It allows far less time per picture than a normal screen game.",
+ "tell": "Hit the headset’s refresh rate every frame: 72 Hz leaves 13.9 ms, 90 Hz 11.1 ms. Measure on the real device, not the PC, with the maker’s performance tool. Cut draw calls, overlapping transparency and full-screen effects first.",
+ "words": "fps lag judder 72hz 90hz performance vr choppy refresh budget optimise motion sickness",
+ "image": "pictures/frame-rate-xr.svg",
+ "url": "https://developers.meta.com/vr/documentation/unity/unity-set-disp-freq/",
+ "links": [
+  "reprojection",
+  "comfort-settings",
+  "profiler"
+ ],
+ "try": {
+  "off": "pictures/frame-rate-xr-off.svg",
+  "on": "pictures/frame-rate-xr-on.svg",
+  "see": "The same ball crossing. On, more frames arrive in the same second."
+ },
+ "next": [
+  {
+   "ask": "How will you save drawing time?",
+   "of": [
+    "foveated-rendering",
+    "level-of-detail",
+    "instancing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

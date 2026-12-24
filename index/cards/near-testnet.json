@@ -1,0 +1,36 @@
+{
+ "id": "near-testnet",
+ "topic": "near-deep",
+ "name": "NEAR testnet",
+ "when": "now",
+ "say": "Try it online without real money",
+ "what": "NEAR’s public practice network. Accounts end in .testnet, and free tokens come from faucets. It behaves much like the real one, but its data is not promised to last and faucets can run dry.",
+ "tell": "Deploy to testnet with a separate testnet account and key. Run the whole user path with a real wallet, including failures. Keep contract addresses in per-network settings, and never reuse a mainnet key.",
+ "words": "test network free tokens practice staging .testnet account",
+ "image": "pictures/near-testnet.svg",
+ "url": "https://docs.near.org/protocol/network/networks",
+ "links": [
+  "testnet",
+  "testnet-faucet",
+  "near-sandbox"
+ ],
+ "pick": "Pick this to try it with real wallets and other contracts.",
+ "colour": "#56c7c0",
+ "next": [
+  {
+   "ask": "Who can change it after launch?",
+   "of": [
+    "near-upgrade",
+    "near-locked-account"
+   ]
+  },
+  {
+   "ask": "Who checks it before mainnet?",
+   "of": [
+    "smart-contract-audit",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ]
+}

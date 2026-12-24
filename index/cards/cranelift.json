@@ -1,0 +1,29 @@
+{
+ "id": "cranelift",
+ "topic": "compilers",
+ "name": "Cranelift",
+ "when": "either",
+ "say": "Make machine code quickly, without the bulk",
+ "what": "A smaller compiler backend written in Rust. It produces machine code much faster than LLVM-style tools, for code that is good but usually not quite as fast.",
+ "tell": "Use it from Rust through cranelift-frontend with cranelift-jit or cranelift-object. Check that your target chip is supported (x86-64, ARM64, s390x and RISC-V 64) before you start, and follow Wasmtime's releases.",
+ "words": "backend codegen fast compile wasmtime jit lightweight alliance",
+ "image": "pictures/cranelift.svg",
+ "url": "https://cranelift.dev/",
+ "links": [
+  "llvm",
+  "just-in-time"
+ ],
+ "seen": "Wasmtime uses it to run WebAssembly.",
+ "pick": "Fast compiling matters more than the last bit of speed, as in a JIT.",
+ "ready": [
+  {
+   "name": "Cranelift",
+   "by": "Bytecode Alliance",
+   "url": "https://cranelift.dev/",
+   "code": "https://github.com/bytecodealliance/wasmtime",
+   "licence": "Apache-2.0",
+   "note": "Rust. Lives in the Wasmtime repo."
+  }
+ ],
+ "colour": "#a793f5"
+}

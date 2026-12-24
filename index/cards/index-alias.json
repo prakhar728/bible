@@ -1,0 +1,23 @@
+{
+ "id": "index-alias",
+ "topic": "search-tools",
+ "name": "Index alias",
+ "when": "later",
+ "say": "Swap in the new index with no gap",
+ "what": "A nickname your app searches, pointing at the real index. Rebuild a second copy, then move the nickname across in one step. You need room for both copies for a while.",
+ "tell": "Never hard-code the real index name. Search and write through an alias, build the new index under a versioned name, then remove and add the alias in one atomic request (Elasticsearch and OpenSearch: the _aliases API). Keep the old one until you are sure.",
+ "words": "blue green swap downtime switch pointer versioned nickname",
+ "image": "pictures/index-alias.svg",
+ "links": [
+  "search-reindex",
+  "blue-green-deployment",
+  "elasticsearch"
+ ],
+ "url": "https://www.elastic.co/docs/manage-data/data-store/aliases",
+ "try": {
+  "off": "pictures/index-alias-off.svg",
+  "on": "pictures/index-alias-on.svg",
+  "see": "Off, rebuilding in place leaves search half empty. On, the name jumps to a full copy."
+ },
+ "colour": "#74a9f7"
+}

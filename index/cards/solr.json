@@ -1,0 +1,39 @@
+{
+ "id": "solr",
+ "topic": "search-tools",
+ "name": "Solr",
+ "when": "either",
+ "say": "A proven search server I run myself",
+ "what": "A search server on top of Lucene, with faceting, a web API and clustering. Mature and open source under the Apache licence, but it takes real setup and someone to run it.",
+ "tell": "Define the schema explicitly rather than relying on guessed fields, and keep the configuration in version control. Never expose Solr to the public internet: put your app in front. Run several nodes if search must stay up. Run 9.11 or 10.1 or newer: older releases have serious known holes.",
+ "words": "apache solr solrcloud enterprise search server facets",
+ "image": "pictures/solr.svg",
+ "links": [
+  "lucene",
+  "elasticsearch",
+  "opensearch"
+ ],
+ "url": "https://solr.apache.org/features.html",
+ "pick": "Pick this if your team or platform already runs it.",
+ "ready": [
+  {
+   "name": "Apache Solr",
+   "by": "Apache",
+   "url": "https://solr.apache.org/",
+   "code": "https://github.com/apache/solr",
+   "licence": "Apache-2.0",
+   "note": "Java server with a web API."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will changes reach it?",
+   "of": [
+    "transactional-outbox",
+    "job-queue"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

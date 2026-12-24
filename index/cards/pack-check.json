@@ -1,0 +1,29 @@
+{
+ "id": "pack-check",
+ "topic": "delivery-logistics",
+ "name": "Pack verification",
+ "when": "later",
+ "say": "Catch the wrong item before it ships",
+ "what": "At the packing bench each item is scanned against the order, and the box can’t be closed until it matches. It adds a few seconds and catches mistakes before the customer does.",
+ "tell": "Scan the order, then every item; block on an extra, missing or wrong barcode with a clear sound and message. Allow a supervisor override with a reason, and print the label only after it passes.",
+ "words": "scan to pack packing station check wrong item order accuracy",
+ "image": "pictures/pack-check.svg",
+ "links": [
+  "barcode-scanner",
+  "packing-slip",
+  "pick-list"
+ ],
+ "url": "https://docs.oracle.com/cd/F10642_01/oroms/pdf/182/cws_help/WPPV.htm",
+ "try": {
+  "off": "pictures/pack-check-off.svg",
+  "on": "pictures/pack-check-on.svg",
+  "see": "The same wrong item. Off, it is sent. On, the scan stops it."
+ },
+ "aka": [
+  "Scan to verify",
+  "Pick/pack verification",
+  "Packing validation"
+ ],
+ "pick": "Pick this first: a scanner at the bench is enough.",
+ "colour": "#f5a25d"
+}

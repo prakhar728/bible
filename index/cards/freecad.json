@@ -1,0 +1,47 @@
+{
+ "id": "freecad",
+ "topic": "cad-printing",
+ "name": "FreeCAD",
+ "when": "either",
+ "say": "A free CAD program I can keep forever",
+ "what": "Free, open-source parametric design for Windows, Mac and Linux. You draw flat sketches with set sizes and turn them into solids. Powerful, but takes real practice.",
+ "tell": "Use version 1.1.4 or newer: older ones could write files onto your computer when opening a booby-trapped document. Use the Part Design workbench: one body, fully constrain each sketch (no loose geometry), name key dimensions, and add fillets last. Export STEP for a machine shop, STL or 3MF to print.",
+ "words": "open source free desktop parametric solid modelling linux offline sketch constraints",
+ "image": "pictures/freecad.svg",
+ "url": "https://www.freecad.org/",
+ "links": [
+  "cad",
+  "parametric-design"
+ ],
+ "pick": "Pick this for free, offline, editable parts with no limits on use.",
+ "ready": [
+  {
+   "name": "FreeCAD",
+   "by": "FreeCAD team",
+   "url": "https://www.freecad.org/",
+   "code": "https://github.com/FreeCAD/FreeCAD",
+   "licence": "LGPL-2.1",
+   "note": "Free desktop CAD for Windows, Mac, Linux"
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you make it?",
+   "of": [
+    "3d-printing",
+    "cnc-milling",
+    "sheet-metal-bend",
+    "laser-cutting"
+   ]
+  },
+  {
+   "ask": "Which file do you send to print?",
+   "of": [
+    "three-mf",
+    "stl-file",
+    "step-file"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

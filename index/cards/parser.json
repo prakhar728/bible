@@ -1,0 +1,45 @@
+{
+ "id": "parser",
+ "topic": "compilers",
+ "name": "Parser",
+ "when": "now",
+ "say": "Work out what the typed text means",
+ "what": "Takes the lexer's tokens, checks they follow the language's rules and builds a tree showing what belongs to what. The hard part is saying something useful when the input is wrong.",
+ "tell": "Turn tokens into an abstract syntax tree where every node keeps its start and end position. Keep parsing separate from running. Never build one from regular expressions alone once things can nest.",
+ "words": "parsing read input understand text structure syntax analysis nested",
+ "image": "pictures/parser.svg",
+ "url": "https://craftinginterpreters.com/parsing-expressions.html",
+ "links": [
+  "lexer",
+  "grammar",
+  "abstract-syntax-tree"
+ ],
+ "next": [
+  {
+   "ask": "How will you build it?",
+   "of": [
+    "recursive-descent",
+    "parser-generator",
+    "peg-parser",
+    "chevrotain"
+   ]
+  },
+  {
+   "ask": "How should mistakes be handled?",
+   "of": [
+    "helpful-compiler-error",
+    "error-recovery"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "golden-test-language",
+    "fuzz-testing",
+    "property-based-testing"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

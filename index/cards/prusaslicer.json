@@ -1,0 +1,48 @@
+{
+ "id": "prusaslicer",
+ "topic": "cad-printing",
+ "name": "PrusaSlicer",
+ "when": "either",
+ "say": "A dependable program to slice my prints",
+ "what": "A free, open-source slicer from Prusa Research with a detailed layer preview. It works with many printers, not only Prusa’s. It also handles some resin printers.",
+ "tell": "Start from the built-in profile for your exact printer, nozzle and filament, change one setting at a time, and check the layer preview before exporting. AGPL licence.",
+ "words": "prusa open source slicing software profiles layer preview",
+ "image": "pictures/prusaslicer.svg",
+ "url": "https://www.prusa3d.com/p/prusaslicer/",
+ "links": [
+  "slicer",
+  "orcaslicer"
+ ],
+ "pick": "Pick this for Prusa printers, or for a calm, well documented start.",
+ "ready": [
+  {
+   "name": "PrusaSlicer",
+   "by": "Prusa Research",
+   "url": "https://www.prusa3d.com/p/prusaslicer/",
+   "code": "https://github.com/prusa3d/PrusaSlicer",
+   "licence": "AGPL-3.0",
+   "note": "Windows, Mac, Linux. AGPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you watch the print?",
+   "of": [
+    "octoprint",
+    "mainsail"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "overhang",
+    "first-layer",
+    "stringing",
+    "elephant-foot"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

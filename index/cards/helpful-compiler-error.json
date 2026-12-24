@@ -1,0 +1,37 @@
+{
+ "id": "helpful-compiler-error",
+ "topic": "compilers",
+ "name": "Helpful error message",
+ "when": "now",
+ "say": "Tell me where I went wrong and how to fix it",
+ "what": "An error that names the problem in plain words, points at the exact spot and suggests a fix. It takes real work: keep positions through every stage and collect confusing cases.",
+ "tell": "Show file, line and column, the source line with the bad part underlined, what was expected and what was found, and a suggestion only when it is likely right. Use the words of your language, not parser internals. Save each message as a test.",
+ "words": "compiler diagnostics friendly clear caret underline did you mean line column",
+ "image": "pictures/helpful-compiler-error.svg",
+ "url": "https://rustc-dev-guide.rust-lang.org/diagnostics.html",
+ "links": [
+  "error-recovery",
+  "syntax-error",
+  "golden-test-language"
+ ],
+ "try": {
+  "off": "pictures/helpful-compiler-error-off.svg",
+  "on": "pictures/helpful-compiler-error-on.svg",
+  "see": "The same typo. Off, just a code number. On, it points and suggests."
+ },
+ "aka": [
+  "Diagnostic"
+ ],
+ "pick": "The first thing to give anyone who writes your language.",
+ "ready": [
+  {
+   "name": "miette",
+   "by": "zkat",
+   "url": "https://docs.rs/miette",
+   "code": "https://github.com/zkat/miette",
+   "licence": "Apache-2.0",
+   "note": "Rust. Underlines source and adds hints."
+  }
+ ],
+ "colour": "#a793f5"
+}

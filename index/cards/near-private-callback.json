@@ -1,0 +1,23 @@
+{
+ "id": "near-private-callback",
+ "topic": "near-deep",
+ "name": "Private callback",
+ "when": "now",
+ "say": "Don’t let strangers fake the reply",
+ "what": "A callback has to be a public method, so anyone could try calling it and pretend the other step succeeded. Marking it private lets only your own contract run it. Forgetting that one line can give money away.",
+ "tell": "Put #[private] on every callback and internal method in near-sdk, which rejects any caller other than the contract itself. Do not rely on the result argument as proof. Add a test where another account calls the callback directly and must be refused.",
+ "words": "private predecessor current account security spoof fake result",
+ "image": "pictures/near-private-callback.svg",
+ "try": {
+  "off": "pictures/near-private-callback-off.svg",
+  "on": "pictures/near-private-callback-on.svg",
+  "see": "A stranger posts a fake “it worked”. Off, coins pour out. On, it bounces."
+ },
+ "url": "https://docs.near.org/smart-contracts/security/cross-contract-calls/callbacks",
+ "links": [
+  "near-callback",
+  "access-control-bug",
+  "near-callback-failure"
+ ],
+ "colour": "#56c7c0"
+}

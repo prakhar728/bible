@@ -1,0 +1,35 @@
+{
+ "id": "arkit",
+ "topic": "xr-kits",
+ "name": "ARKit",
+ "when": "either",
+ "say": "AR inside my own iPhone app",
+ "what": "Apple’s toolkit that follows how an iPhone or iPad moves and understands the surfaces around it, so virtual things stay put. Apple devices only, and some features need newer hardware.",
+ "tell": "Use ARKit with RealityKit for drawing (SceneKit is deprecated). Check isSupported for each configuration before offering it, explain why you need the camera, and coach people to move the phone until tracking is good.",
+ "words": "apple ar ios ipad camera tracking native iphone ar",
+ "image": "pictures/arkit.svg",
+ "url": "https://developer.apple.com/documentation/arkit",
+ "pick": "Pick this for an iPhone or iPad app only.",
+ "links": [
+  "realitykit",
+  "ar-coaching",
+  "ar-quick-look"
+ ],
+ "next": [
+  {
+   "ask": "What should it do in the room?",
+   "of": [
+    "ar-hit-test",
+    "plane-detection",
+    "image-target",
+    "ar-occlusion",
+    "light-estimation",
+    "shared-ar",
+    "geospatial-ar",
+    "room-scan"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

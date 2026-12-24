@@ -1,0 +1,24 @@
+{
+ "id": "ar-hit-test",
+ "topic": "xr-kits",
+ "name": "Hit test",
+ "when": "now",
+ "say": "Tap the floor and the chair lands there",
+ "what": "Sends an invisible line from your tap or gaze into the real room and reports the spot it meets. That is where the object goes. It needs a surface the device has already noticed.",
+ "tell": "Cast a ray from the screen point (ARCore hitTest, ARKit raycast, WebXR hit-test feature), take the nearest result, show a marker there before placing, then attach an anchor. If nothing is hit, ask the person to keep scanning.",
+ "words": "ar raycast place object on surface tap to place reticle where i point real world",
+ "image": "pictures/ar-hit-test.svg",
+ "url": "https://developers.google.com/ar/develop/hit-test",
+ "pick": "Use this to place things where people point.",
+ "links": [
+  "plane-detection",
+  "spatial-anchor",
+  "raycasting"
+ ],
+ "try": {
+  "off": "pictures/ar-hit-test-off.svg",
+  "on": "pictures/ar-hit-test-on.svg",
+  "see": "The same tap. On, the chair stands on the floor instead of floating."
+ },
+ "colour": "#56c7c0"
+}

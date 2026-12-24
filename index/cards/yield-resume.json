@@ -1,0 +1,24 @@
+{
+ "id": "yield-resume",
+ "topic": "near-deep",
+ "name": "Yield and resume",
+ "when": "later",
+ "say": "Pause until an outside service answers",
+ "what": "A NEAR contract can park a request and finish it later, when something off chain, such as an oracle or an AI service, sends the answer. It only waits 200 blocks: then it runs anyway, with a timeout error.",
+ "tell": "Create the yielded promise, store its yield id, and let your service call a method that resumes it. Check who is calling that method, since it is public. Handle the timeout path: clean up and refund. If the wait can exceed 200 blocks, use a normal two-step request instead.",
+ "words": "promise yield pause wait for off chain response async agent timeout",
+ "image": "pictures/yield-resume.svg",
+ "try": {
+  "off": "pictures/yield-resume-off.svg",
+  "on": "pictures/yield-resume-on.svg",
+  "see": "The answer comes late. Off, the request is over. On, it wakes and finishes."
+ },
+ "url": "https://docs.near.org/smart-contracts/anatomy/yield-resume",
+ "links": [
+  "near-promise",
+  "ai-oracle",
+  "near-indexer"
+ ],
+ "pick": "Pick this when the answer comes from off the chain.",
+ "colour": "#56c7c0"
+}

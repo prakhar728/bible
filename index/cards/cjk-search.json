@@ -1,0 +1,33 @@
+{
+ "id": "cjk-search",
+ "topic": "search-tools",
+ "name": "Chinese & Japanese search",
+ "when": "later",
+ "say": "There are no spaces, so it finds nothing",
+ "what": "Chinese and Japanese don’t put spaces between words, so splitting on spaces fails. Use a dictionary-based splitter, or index overlapping pairs of characters. Each way misses some things.",
+ "tell": "Use an analyzer made for the language (Japanese: kuromoji or Lindera; Chinese: a smart Chinese plugin, Lindera or jieba, unreleased since 2020), with character pairs as a fallback. Normalise full and half width forms. Test names and new words.",
+ "words": "cjk korean word breaking bigram kuromoji jieba asian languages",
+ "image": "pictures/cjk-search.svg",
+ "links": [
+  "search-tokenizer",
+  "ngram-index",
+  "multilingual-search"
+ ],
+ "url": "https://www.elastic.co/docs/reference/text-analysis/analysis-cjk-bigram-tokenfilter",
+ "ready": [
+  {
+   "name": "Lindera",
+   "by": "Lindera",
+   "url": "https://lindera.github.io/lindera/",
+   "code": "https://github.com/lindera/lindera",
+   "licence": "MIT",
+   "note": "Rust. Each dictionary has its own licence."
+  }
+ ],
+ "try": {
+  "off": "pictures/cjk-search-off.svg",
+  "on": "pictures/cjk-search-on.svg",
+  "see": "No spaces in the sentence. Cut into words, the search for Kyoto finds it."
+ },
+ "colour": "#74a9f7"
+}

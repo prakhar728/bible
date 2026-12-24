@@ -1,0 +1,37 @@
+{
+ "id": "code-cad",
+ "topic": "cad-printing",
+ "name": "Code CAD",
+ "when": "either",
+ "say": "Make the shape by writing code",
+ "what": "You describe the part in a script and the program builds the shape. Sizes are variables, and changes can be tracked like any code. You can’t just drag a face, which is slow for free-form shapes.",
+ "tell": "Put every important size in a named variable at the top of the script, build from those, and keep the script in version control. Render and check the shape after each change.",
+ "words": "programmatic as code script parts text based modelling generate variables",
+ "image": "pictures/code-cad.svg",
+ "links": [
+  "cad",
+  "parametric-design"
+ ],
+ "pick": "Pick this if you like code more than dragging shapes.",
+ "ready": [
+  {
+   "name": "OCP CAD Viewer",
+   "by": "Bernhard Walter",
+   "url": "https://github.com/bernhard-42/vscode-ocp-cad-viewer",
+   "code": "https://github.com/bernhard-42/vscode-ocp-cad-viewer",
+   "licence": "Apache-2.0",
+   "note": "3D view in VS Code for Python CAD"
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "openscad",
+    "build123d",
+    "cadquery"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

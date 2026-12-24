@@ -1,0 +1,18 @@
+{
+ "id": "deep-pagination",
+ "topic": "search-tools",
+ "name": "Deep pagination",
+ "when": "later",
+ "say": "Why is page 1,000 so slow?",
+ "what": "To skip ahead by number, the engine must collect and sort everything before that page. So late pages cost far more than early ones, and many engines refuse beyond a limit.",
+ "tell": "Offer filters and better ranking instead of endless page numbers. To walk a long list, continue from the last item seen (a cursor or search_after) with a unique tie-breaker. Elasticsearch stops from plus size at 10,000 by default.",
+ "words": "offset from size cursor search after result window scrolling far pages",
+ "image": "pictures/deep-pagination.svg",
+ "links": [
+  "cursor-pagination",
+  "pagination",
+  "search-latency"
+ ],
+ "url": "https://www.elastic.co/docs/reference/elasticsearch/rest-apis/paginate-search-results",
+ "colour": "#74a9f7"
+}

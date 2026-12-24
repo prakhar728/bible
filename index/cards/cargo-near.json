@@ -1,0 +1,34 @@
+{
+ "id": "cargo-near",
+ "topic": "near-deep",
+ "name": "cargo-near",
+ "when": "now",
+ "say": "Turn my Rust code into a NEAR contract",
+ "what": "The official add-on to Rust’s cargo tool for NEAR: it starts a project, builds the Wasm file and can deploy it. A reproducible build, which needs Docker, lets others check the deployed code matches your source.",
+ "tell": "Run cargo near new to start, then cargo near build. For anything public, commit your code and use the reproducible build and deploy, which needs Docker and records source metadata (NEP-330). Use the non-reproducible build only for quick local work.",
+ "words": "build deploy new project wasm compile reproducible",
+ "image": "pictures/cargo-near.svg",
+ "url": "https://github.com/near/cargo-near",
+ "links": [
+  "near-sdk-rs",
+  "source-verification",
+  "near-cli-rs"
+ ],
+ "colour": "#56c7c0",
+ "next": [
+  {
+   "ask": "Where will you try it?",
+   "of": [
+    "near-sandbox",
+    "near-testnet"
+   ]
+  },
+  {
+   "ask": "Who can change it after launch?",
+   "of": [
+    "near-upgrade",
+    "near-locked-account"
+   ]
+  }
+ ]
+}

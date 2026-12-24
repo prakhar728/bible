@@ -1,0 +1,34 @@
+{
+ "id": "auto-assignment",
+ "topic": "delivery-logistics",
+ "name": "Automatic assignment",
+ "when": "later",
+ "say": "Give each job to the best driver by itself",
+ "what": "Software matches jobs to drivers using distance, load, skills and working time. Nearest-first is easy but can leave far jobs stranded. People still need a way to overrule it.",
+ "tell": "First remove drivers who can’t take the job (shift, capacity, skills), then score the rest, and match all waiting jobs together instead of one by one when volume is high. Log why each was chosen and let a dispatcher override.",
+ "words": "auto dispatch match orders to riders nearest driver allocate jobs",
+ "pick": "Pick this when one person can’t keep up with new jobs.",
+ "image": "pictures/auto-assignment.svg",
+ "links": [
+  "assignment-problem",
+  "dispatch-board",
+  "route-optimisation"
+ ],
+ "url": "https://developers.google.com/optimization/assignment",
+ "try": {
+  "off": "pictures/auto-assignment-off.svg",
+  "on": "pictures/auto-assignment-on.svg",
+  "see": "Same drivers, same parcels. On, nobody crosses town for a job next to another."
+ },
+ "next": [
+  {
+   "ask": "What will do the matching?",
+   "of": [
+    "or-tools",
+    "vroom",
+    "timefold"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "online-part-service",
+ "topic": "cad-printing",
+ "name": "Online part service",
+ "when": "either",
+ "say": "Upload a file and get the part posted",
+ "what": "Companies that make your design and ship it: printing, machining, laser cutting, sheet metal. No machine to buy, but you wait for delivery and pay per order.",
+ "tell": "Read the service’s design rules before modelling, check units and material in the quote, order one sample before a batch, and check what they do with your files and what import charges apply where you are.",
+ "words": "order custom parts manufacturing bureau send file cnc printed for me",
+ "image": "pictures/online-part-service.svg",
+ "links": [
+  "design-for-manufacture",
+  "technical-drawing"
+ ],
+ "pick": "Pick this when you have no machine, or need metal or a better finish.",
+ "next": [
+  {
+   "ask": "What do you send them?",
+   "of": [
+    "step-file",
+    "technical-drawing",
+    "three-mf",
+    "stl-file"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

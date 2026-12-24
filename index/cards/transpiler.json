@@ -1,0 +1,50 @@
+{
+ "id": "transpiler",
+ "topic": "compilers",
+ "name": "Transpiler",
+ "when": "either",
+ "say": "Turn my code into another language",
+ "what": "A compiler whose output is source code in another language, such as JavaScript. You borrow that language's speed and tools, but errors can point at code your user never wrote.",
+ "tell": "Parse to a tree, rewrite it, then print the target language from the tree, never with find and replace. Emit source maps so errors point at the original. Escape names that clash with the target's reserved words.",
+ "words": "source to source compiler convert translate output babel",
+ "image": "pictures/transpiler.svg",
+ "url": "https://en.wikipedia.org/wiki/Source-to-source_compiler",
+ "links": [
+  "source-maps",
+  "abstract-syntax-tree"
+ ],
+ "aka": [
+  "Source-to-source compiler"
+ ],
+ "seen": "Babel rewrites new JavaScript so older browsers can run it.",
+ "pick": "The shortest path if a good host language already runs where you need.",
+ "ready": [
+  {
+   "name": "Babel",
+   "by": "Babel team",
+   "url": "https://babeljs.io/repl",
+   "code": "https://github.com/babel/babel",
+   "licence": "MIT",
+   "note": "JavaScript. Write your own plugins."
+  },
+  {
+   "name": "SWC",
+   "by": "SWC project",
+   "url": "https://swc.rs",
+   "code": "https://github.com/swc-project/swc",
+   "licence": "Apache-2.0",
+   "note": "Rust. Fast JavaScript and TypeScript."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "golden-test-language",
+    "fuzz-testing",
+    "property-based-testing"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

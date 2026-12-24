@@ -1,0 +1,45 @@
+{
+ "id": "openscad",
+ "topic": "cad-printing",
+ "name": "OpenSCAD",
+ "when": "either",
+ "say": "Build a part by adding and cutting shapes",
+ "what": "A free program that turns a script into a solid by joining, subtracting and extruding shapes. Simple to learn if you code, but it gives triangle meshes, not STEP files.",
+ "tell": "Define sizes as variables, wrap repeated shapes in modules, and use difference() to cut holes, making the cutting shape a little longer than the wall. Export 3MF or STL.",
+ "words": "script solid geometry csg difference union code modelling customiser free",
+ "image": "pictures/openscad.svg",
+ "url": "https://openscad.org/about.html",
+ "links": [
+  "code-cad",
+  "parametric-design"
+ ],
+ "pick": "Pick this for simple, boxy parts that people can resize.",
+ "ready": [
+  {
+   "name": "OpenSCAD",
+   "by": "OpenSCAD team",
+   "url": "https://openscad.org/",
+   "code": "https://github.com/openscad/openscad",
+   "licence": "GPL-2.0",
+   "note": "The program itself. GPL."
+  },
+  {
+   "name": "BOSL2",
+   "by": "BelfrySCAD",
+   "url": "https://github.com/BelfrySCAD/BOSL2",
+   "code": "https://github.com/BelfrySCAD/BOSL2",
+   "licence": "BSD-2-Clause",
+   "note": "Shapes and helpers library. Marked beta."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which file do you send to print?",
+   "of": [
+    "three-mf",
+    "stl-file"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

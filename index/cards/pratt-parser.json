@@ -1,0 +1,26 @@
+{
+ "id": "pratt-parser",
+ "topic": "compilers",
+ "name": "Pratt parser",
+ "when": "either",
+ "say": "Make times happen before plus",
+ "what": "A short, neat way to read sums: each operator gets a strength, and the stronger one grabs the number next to it. It handles only expressions, so it lives inside a bigger parser.",
+ "tell": "Parse expressions with a Pratt loop: give each operator a left and right binding power in one table, and recurse while the next operator binds tighter. Unequal powers on the two sides give left or right associativity. Test 1-2-3 and 2^3^2.",
+ "words": "precedence binding power order of operations maths sums top down bodmas",
+ "image": "pictures/pratt-parser.svg",
+ "url": "https://matklad.github.io/2020/04/13/simple-but-powerful-pratt-parsing.html",
+ "links": [
+  "recursive-descent",
+  "parser"
+ ],
+ "try": {
+  "off": "pictures/pratt-parser-off.svg",
+  "on": "pictures/pratt-parser-on.svg",
+  "see": "The same 1 + 2 × 3. Off, + grabs the 2 first. On, the stronger × takes it."
+ },
+ "aka": [
+  "Top-down operator precedence"
+ ],
+ "pick": "For sums and operators inside a parser you write yourself.",
+ "colour": "#a793f5"
+}

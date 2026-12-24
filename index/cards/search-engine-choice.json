@@ -1,0 +1,66 @@
+{
+ "id": "search-engine-choice",
+ "topic": "search-tools",
+ "name": "Search engine choice",
+ "when": "now",
+ "say": "Which thing should run my search?",
+ "what": "Search can live in the database you already have, in the visitor’s browser, on a server of its own, or in a hosted service. Each step up buys features and adds something to feed and watch.",
+ "tell": "Before adding a search service, try the database’s built-in text search, or an in-browser library for a small or static site. Move to a search server or hosted service when typo forgiveness, facets or ranking control are missing. Keep the database as the true copy.",
+ "words": "which search tool service library compare pick add search to my app site backend",
+ "image": "pictures/search-engine-choice.svg",
+ "links": [
+  "full-text-search",
+  "ranking-and-relevance",
+  "permission-aware-search"
+ ],
+ "url": "https://www.elastic.co/docs/solutions/search",
+ "next": [
+  {
+   "ask": "What will do the searching?",
+   "of": [
+    "full-text-search-pg",
+    "meilisearch",
+    "typesense",
+    "algolia",
+    "elasticsearch",
+    "opensearch",
+    "pagefind",
+    "minisearch",
+    "orama",
+    "fuse-js",
+    "sqlite-fts5",
+    "vespa"
+   ]
+  },
+  {
+   "ask": "How will you improve the results?",
+   "of": [
+    "field-boost",
+    "fuzzy-search",
+    "synonyms",
+    "multilingual-search",
+    "pinned-results"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What goes around the search box?",
+   "of": [
+    "faceted-filters",
+    "no-results-page",
+    "search-as-you-type",
+    "search-highlighting"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you know search works?",
+   "of": [
+    "search-analytics",
+    "relevance-judgement"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

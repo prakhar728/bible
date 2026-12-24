@@ -1,0 +1,28 @@
+{
+ "id": "sheet-metal-bend",
+ "topic": "cad-printing",
+ "name": "Sheet metal bending",
+ "when": "either",
+ "say": "Fold a flat metal sheet into a bracket",
+ "what": "A press pushes a flat sheet into a shape along straight lines. Strong and cheap for brackets and boxes, but each bend has a rounded inside, springs back a little and can crack if too tight.",
+ "tell": "Model it with a sheet metal tool so the flat pattern is calculated. Use the shop’s bend radius (start with about the sheet thickness), keep holes away from bends, and send STEP plus the material and thickness.",
+ "words": "press brake fold metalwork flange enclosure aluminium steel bend radius",
+ "image": "pictures/sheet-metal-bend.svg",
+ "url": "https://en.wikipedia.org/wiki/Bending_(metalworking)",
+ "links": [
+  "step-file",
+  "online-part-service"
+ ],
+ "pick": "Pick this for thin, strong brackets, boxes and panels.",
+ "ready": [
+  {
+   "name": "SheetMetal workbench",
+   "by": "shaise and others",
+   "url": "https://wiki.freecad.org/SheetMetal_Workbench",
+   "code": "https://github.com/shaise/FreeCAD_SheetMetal",
+   "licence": "LGPL-2.1",
+   "note": "Add-on for FreeCAD. Unfolds flat."
+  }
+ ],
+ "colour": "#f5a25d"
+}

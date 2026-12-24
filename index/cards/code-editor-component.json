@@ -1,0 +1,38 @@
+{
+ "id": "code-editor-component",
+ "topic": "compilers",
+ "name": "Code editor component",
+ "when": "either",
+ "say": "Put a real code editor inside my web page",
+ "what": "A ready-made editor you drop into a site, with line numbers, colours, undo and search. It knows nothing about your own language until you teach it.",
+ "tell": "Use an existing editor, not a textarea. CodeMirror is modular and works on phones; Monaco, the editor from VS Code, does not support mobile browsers. Load it only when needed, label it, and make sure the keyboard can leave it.",
+ "words": "monaco codemirror embed web ide textbox line numbers browser vscode",
+ "image": "pictures/code-editor-component.svg",
+ "url": "https://codemirror.net/",
+ "links": [
+  "syntax-highlighting",
+  "code-playground",
+  "lezer"
+ ],
+ "ready": [
+  {
+   "name": "Monaco Editor",
+   "by": "Microsoft",
+   "url": "https://microsoft.github.io/monaco-editor/",
+   "code": "https://github.com/microsoft/monaco-editor",
+   "licence": "MIT",
+   "note": "VS Code's editor. Not for phones."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What help should it give writers?",
+   "of": [
+    "syntax-highlighting",
+    "language-server"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

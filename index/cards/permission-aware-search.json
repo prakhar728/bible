@@ -1,0 +1,23 @@
+{
+ "id": "permission-aware-search",
+ "topic": "search-tools",
+ "name": "Permission-aware search",
+ "when": "now",
+ "say": "People must not find what they can’t open",
+ "what": "The search applies each person’s access rights, so titles, snippets and counts from hidden items never appear. Checking only when someone clicks is already too late.",
+ "tell": "Store who may see each item in the index and filter on it inside the query, with the filter set by the server or a signed scoped key, never by the browser alone. Update the index quickly when access is removed. Test with two users.",
+ "words": "access control security trimming tenant token secured acl document level",
+ "image": "pictures/permission-aware-search.svg",
+ "links": [
+  "row-level-security",
+  "permission-aware-rag",
+  "multi-tenancy"
+ ],
+ "url": "https://www.meilisearch.com/docs/capabilities/security/overview",
+ "try": {
+  "off": "pictures/permission-aware-search-off.svg",
+  "on": "pictures/permission-aware-search-on.svg",
+  "see": "Off, a locked salary file shows up in the results. On, it never appears."
+ },
+ "colour": "#74a9f7"
+}

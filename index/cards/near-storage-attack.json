@@ -1,0 +1,23 @@
+{
+ "id": "near-storage-attack",
+ "topic": "near-deep",
+ "name": "Storage attack",
+ "when": "now",
+ "say": "Someone fills it with junk and it jams",
+ "what": "On NEAR the contract’s own money is locked for every byte it stores. If writing is nearly free for visitors, one can add junk until the balance is all tied up and the contract stops working. The fix: they pay for their data.",
+ "tell": "Measure the storage each call adds and require an attached deposit that covers it, or use the NEP-145 storage deposit methods. Cap string and list sizes. Refund when data is deleted. Test by spamming small entries.",
+ "words": "million cheap data additions small entries spam state bloat lock balance",
+ "image": "pictures/near-storage-attack.svg",
+ "try": {
+  "off": "pictures/near-storage-attack-off.svg",
+  "on": "pictures/near-storage-attack-on.svg",
+  "see": "Junk notes pile up. Off, your coins lock one by one. On, each note pays for itself."
+ },
+ "url": "https://docs.near.org/smart-contracts/security/storage",
+ "links": [
+  "storage-staking",
+  "near-collections",
+  "nep-standard"
+ ],
+ "colour": "#56c7c0"
+}

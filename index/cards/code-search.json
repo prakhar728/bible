@@ -1,0 +1,28 @@
+{
+ "id": "code-search",
+ "topic": "search-tools",
+ "name": "Code search",
+ "when": "either",
+ "say": "Find where this is used across all our code",
+ "what": "Search built for source code: exact text, punctuation and patterns across many repositories. Ordinary text search is poor at it, because it drops symbols and trims word endings.",
+ "tell": "Index exact text, usually as trigrams, with no stemming or stop words. Support regular expressions, filters by repository and file, and rank definitions higher. Respect each repository’s access rights. For one checkout on your machine, a tool like ripgrep is enough.",
+ "words": "source code grep regex repositories symbol search trigram developer",
+ "image": "pictures/code-search.svg",
+ "links": [
+  "ngram-index",
+  "inverted-index",
+  "permission-aware-search"
+ ],
+ "url": "https://swtch.com/~rsc/regexp/regexp4.html",
+ "ready": [
+  {
+   "name": "Zoekt",
+   "by": "Sourcegraph",
+   "url": "https://github.com/sourcegraph/zoekt",
+   "code": "https://github.com/sourcegraph/zoekt",
+   "licence": "Apache-2.0",
+   "note": "Trigram code search over many repos."
+  }
+ ],
+ "colour": "#74a9f7"
+}

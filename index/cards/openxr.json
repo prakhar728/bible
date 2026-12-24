@@ -1,0 +1,38 @@
+{
+ "id": "openxr",
+ "topic": "xr-kits",
+ "name": "OpenXR",
+ "when": "either",
+ "say": "One build that runs on many headsets",
+ "what": "An open standard from the Khronos Group: apps talk to one interface and each headset maker plugs in behind it. Extras still differ by device, and Apple isn’t on its list of supporting makers.",
+ "tell": "Target OpenXR through your engine’s OpenXR plugin, not one maker’s API. Treat extensions (hands, eyes, passthrough) as optional: check they exist at start-up, keep a fallback, and test on each headset you claim to support.",
+ "words": "cross platform headset api khronos standard steamvr pc vr portable",
+ "image": "pictures/openxr.svg",
+ "url": "https://www.khronos.org/openxr/",
+ "pick": "Pick this so one build can reach several headset makers.",
+ "links": [
+  "xr-platform",
+  "controller-input"
+ ],
+ "ready": [
+  {
+   "name": "OpenXR SDK Source",
+   "by": "Khronos Group",
+   "url": "https://www.khronos.org/openxr/",
+   "code": "https://github.com/KhronosGroup/OpenXR-SDK-Source",
+   "licence": "Apache-2.0",
+   "note": "Loader and hello_xr sample in C++."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which engine will use it?",
+   "of": [
+    "unity",
+    "godot",
+    "unreal-engine"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

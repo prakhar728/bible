@@ -1,0 +1,19 @@
+{
+ "id": "sqlite-fts5",
+ "topic": "search-tools",
+ "name": "SQLite FTS5",
+ "when": "either",
+ "say": "Search inside my app’s own database file",
+ "what": "Full-text search built into SQLite: a special table indexes your text and ranks matches. No extra server. It has no typo forgiveness, and a separate copy must be kept in step.",
+ "tell": "Create an fts5 virtual table and order results with bm25(). If the text lives in another table, use an external content table with triggers, or the two drift apart. Choose a tokenizer on purpose: unicode61 for words, porter for English stems, trigram for substrings.",
+ "words": "full text search virtual table mobile desktop local database match",
+ "image": "pictures/sqlite-fts5.svg",
+ "links": [
+  "embedded-database",
+  "bm25",
+  "inverted-index"
+ ],
+ "url": "https://www.sqlite.org/fts5.html",
+ "pick": "Pick this when your data is already in SQLite.",
+ "colour": "#74a9f7"
+}

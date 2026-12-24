@@ -1,0 +1,29 @@
+{
+ "id": "tantivy",
+ "topic": "search-tools",
+ "name": "Tantivy",
+ "when": "either",
+ "say": "Build search into my Rust program",
+ "what": "A search library for Rust, inspired by Lucene: it indexes and ranks inside your own program. It is not a server, and spreading it over several machines is out of scope.",
+ "tell": "Use it when search must be part of a Rust program. Design the schema first, use one index writer, commit in batches and reload readers to see changes. If you want an HTTP server and clustering, use a search engine instead.",
+ "words": "crate full text library like embedded indexing",
+ "image": "pictures/tantivy.svg",
+ "links": [
+  "lucene",
+  "zinc-quickwit",
+  "inverted-index"
+ ],
+ "url": "https://github.com/quickwit-oss/tantivy",
+ "pick": "Pick this to embed search in Rust code.",
+ "ready": [
+  {
+   "name": "Tantivy",
+   "by": "Quickwit",
+   "url": "https://docs.rs/tantivy/",
+   "code": "https://github.com/quickwit-oss/tantivy",
+   "licence": "MIT",
+   "note": "Rust library. Chinese via add-ons."
+  }
+ ],
+ "colour": "#74a9f7"
+}

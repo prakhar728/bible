@@ -1,0 +1,18 @@
+{
+ "id": "search-tokenizer",
+ "topic": "search-tools",
+ "name": "Search tokenizer",
+ "when": "later",
+ "say": "Chop the text into words it can look up",
+ "what": "The part that cuts text into the pieces that get indexed, and usually tidies them: lower case, no accents. Search only finds pieces that match, so a bad cut hides things that are really there.",
+ "tell": "Run the same text processing on documents and on queries. Test it with your awkward cases: hyphens, apostrophes, accents, product codes, emoji and each language you serve (Elasticsearch: the _analyze API shows the pieces). Reindex after changing it.",
+ "words": "analyzer analyser split words tokenisation text analysis lowercase hyphen apostrophe accents",
+ "image": "pictures/search-tokenizer.svg",
+ "links": [
+  "stemming",
+  "cjk-search",
+  "ngram-index"
+ ],
+ "url": "https://www.elastic.co/docs/manage-data/data-store/text-analysis/anatomy-of-an-analyzer",
+ "colour": "#74a9f7"
+}

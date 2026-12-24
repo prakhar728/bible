@@ -1,0 +1,28 @@
+{
+ "id": "vroom",
+ "topic": "delivery-logistics",
+ "name": "VROOM",
+ "when": "either",
+ "say": "Plan many drivers’ rounds in seconds",
+ "what": "A free engine that shares stops between vehicles and orders them, with time windows and load limits. It needs a routing engine or your own table of travel times.",
+ "tell": "Send vehicles and jobs as JSON, with time windows, capacities and skills. Point it at OSRM, openrouteservice or Valhalla for travel times, or pass your own matrix. Show unassigned jobs to the dispatcher instead of dropping them silently.",
+ "words": "vehicle rounds optimiser open source stops drivers fast engine",
+ "pick": "Pick this for ready-made JSON in, routes out.",
+ "image": "pictures/vroom.svg",
+ "links": [
+  "route-optimisation",
+  "distance-matrix",
+  "or-tools"
+ ],
+ "url": "https://github.com/VROOM-Project/vroom",
+ "next": [
+  {
+   "ask": "Where will travel times come from?",
+   "of": [
+    "osrm",
+    "valhalla"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

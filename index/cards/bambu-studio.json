@@ -1,0 +1,40 @@
+{
+ "id": "bambu-studio",
+ "topic": "cad-printing",
+ "name": "Bambu Studio",
+ "when": "either",
+ "say": "The app that came with my Bambu printer",
+ "what": "Bambu Lab’s slicer, built on PrusaSlicer, with plates, multi-colour painting and remote control of their printers. The network plugin is not open source.",
+ "tell": "Use the preset for your exact Bambu printer and plate, check the preview before sending, and decide whether you want the cloud connection or local network printing only.",
+ "words": "bambulab slicing software multi colour painting plates remote send",
+ "image": "pictures/bambu-studio.svg",
+ "url": "https://github.com/bambulab/BambuStudio",
+ "links": [
+  "slicer",
+  "orcaslicer"
+ ],
+ "pick": "Pick this for a Bambu printer with the least setup.",
+ "ready": [
+  {
+   "name": "Bambu Studio",
+   "by": "Bambu Lab",
+   "url": "https://github.com/bambulab/BambuStudio",
+   "code": "https://github.com/bambulab/BambuStudio",
+   "licence": "AGPL-3.0",
+   "note": "AGPL. Network plugin is closed."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "overhang",
+    "first-layer",
+    "stringing",
+    "elephant-foot"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

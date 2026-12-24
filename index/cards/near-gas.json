@@ -1,0 +1,18 @@
+{
+ "id": "near-gas",
+ "topic": "near-deep",
+ "name": "NEAR gas",
+ "when": "now",
+ "say": "How much computing can one call use?",
+ "what": "Work on NEAR is counted in gas, shown in TGas. You attach a budget, pay for what is used and get the rest back. Calls onward and their callbacks share that budget, so too little stops things half way.",
+ "tell": "Set gas explicitly for each cross-contract call and callback, based on measurements from sandbox or testnet runs. A transaction can attach at most 1,000 TGas (older pages still say 300). Extra does not make it faster. Keep loops bounded so a method cannot outgrow the limit.",
+ "words": "tgas exceeded the prepaid gas limit execution cost petagas unused returned",
+ "image": "pictures/near-gas.svg",
+ "url": "https://docs.near.org/protocol/transactions/gas",
+ "links": [
+  "gas-fee",
+  "near-callback-failure",
+  "near-view-call"
+ ],
+ "colour": "#56c7c0"
+}

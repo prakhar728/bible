@@ -1,0 +1,56 @@
+{
+ "id": "template-language",
+ "topic": "compilers",
+ "name": "Template language",
+ "when": "either",
+ "say": "Text with blanks that get filled in",
+ "what": "A page or message with placeholders, plus simple ifs and loops, filled with data to make the final text. Letting strangers write templates is risky unless the engine is built for it.",
+ "tell": "Use an existing template engine. Pass user text in as data, never glue it into the template. Turn on escaping for the output format. If users write templates, use a sandboxed engine and limit time and memory.",
+ "words": "placeholders variables handlebars jinja liquid mustache curly braces",
+ "image": "pictures/template-language.svg",
+ "url": "https://shopify.github.io/liquid/",
+ "links": [
+  "template-injection",
+  "merge-field",
+  "email-template"
+ ],
+ "seen": "Shopify themes are written in Liquid.",
+ "pick": "When the output is mostly text with a few gaps.",
+ "ready": [
+  {
+   "name": "LiquidJS",
+   "by": "Jun Yang",
+   "url": "https://liquidjs.com",
+   "code": "https://github.com/harttle/liquidjs",
+   "licence": "MIT",
+   "note": "JavaScript. Not a sandbox; keep it updated."
+  },
+  {
+   "name": "Liquid",
+   "by": "Shopify",
+   "url": "https://shopify.github.io/liquid/",
+   "code": "https://github.com/Shopify/liquid",
+   "licence": "MIT",
+   "note": "Ruby. Made for user-written templates."
+  },
+  {
+   "name": "Jinja",
+   "by": "Pallets",
+   "url": "https://jinja.palletsprojects.com",
+   "code": "https://github.com/pallets/jinja",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Use its sandbox for users."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "template-injection",
+    "xss"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

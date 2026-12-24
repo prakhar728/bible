@@ -1,0 +1,24 @@
+{
+ "id": "meta-transaction-near",
+ "topic": "near-deep",
+ "name": "NEAR meta transaction",
+ "when": "later",
+ "say": "Let new users act without owning NEAR",
+ "what": "The user signs what they want done, and your server, called a relayer, sends it and pays the gas. NEAR supports this in the protocol (NEP-366). You pay for everyone, so bots and abuse are your problem.",
+ "tell": "Have the client sign a delegate action with a short expiry; your relayer checks the receiver, method, amounts and a per-user limit before submitting. Keep the relayer key on the server. Check the wallet you use can sign delegate actions.",
+ "words": "delegate action gasless sponsored nep-366 pay fees for users",
+ "image": "pictures/meta-transaction-near.svg",
+ "try": {
+  "off": "pictures/meta-transaction-near-off.svg",
+  "on": "pictures/meta-transaction-near-on.svg",
+  "see": "The user has no coins. Off, the gate stays shut. On, a helper pays the toll."
+ },
+ "url": "https://docs.near.org/protocol/transactions/meta-tx",
+ "links": [
+  "gasless-transaction",
+  "near-gas-key",
+  "near-connect"
+ ],
+ "pick": "Pick this when your app will pay people’s fees.",
+ "colour": "#56c7c0"
+}

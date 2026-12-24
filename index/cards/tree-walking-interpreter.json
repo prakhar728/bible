@@ -1,0 +1,39 @@
+{
+ "id": "tree-walking-interpreter",
+ "topic": "compilers",
+ "name": "Tree-walking interpreter",
+ "when": "either",
+ "say": "Just run the code straight from the tree",
+ "what": "Runs a program by visiting its syntax tree node by node and doing what each says. The simplest way to make a language work, and often slow for heavy loops.",
+ "tell": "Write one eval function with a case per node type, passing an environment for variables. Resolve variable names once before running. Limit steps and recursion depth if the code comes from users, so a loop can't hang the app.",
+ "words": "interpret evaluate execute ast walker eval simplest run script visitor",
+ "image": "pictures/tree-walking-interpreter.svg",
+ "url": "https://craftinginterpreters.com/evaluating-expressions.html",
+ "links": [
+  "abstract-syntax-tree",
+  "symbol-table"
+ ],
+ "aka": [
+  "Tree-walk interpreter"
+ ],
+ "pick": "Start here: the least code, and fast enough for small scripts.",
+ "next": [
+  {
+   "ask": "What if it gets too slow?",
+   "of": [
+    "virtual-machine-language",
+    "transpiler"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "golden-test-language",
+    "fuzz-testing",
+    "property-based-testing"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

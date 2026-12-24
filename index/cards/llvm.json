@@ -1,0 +1,28 @@
+{
+ "id": "llvm",
+ "topic": "compilers",
+ "name": "LLVM",
+ "when": "either",
+ "say": "Build fast programs for many kinds of chip",
+ "what": "A large toolkit that optimises code and produces machine code for many processors. You only write the front half. The price is a big dependency and slower builds.",
+ "tell": "Emit LLVM IR through the C++ or C API, or a maintained binding, and run the standard optimisation passes instead of writing your own. Run the verifier on every module in tests. Pin one LLVM version: the C++ API changes between releases.",
+ "words": "compiler backend native machine code optimiser clang toolchain cross platform",
+ "image": "pictures/llvm.svg",
+ "url": "https://llvm.org/",
+ "links": [
+  "cranelift",
+  "intermediate-representation"
+ ],
+ "pick": "When the finished program must run as fast as possible.",
+ "ready": [
+  {
+   "name": "LLVM",
+   "by": "LLVM project",
+   "url": "https://llvm.org/docs/tutorial/",
+   "code": "https://github.com/llvm/llvm-project",
+   "licence": "Apache-2.0",
+   "note": "With LLVM exceptions. Tutorial included."
+  }
+ ],
+ "colour": "#a793f5"
+}

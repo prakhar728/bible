@@ -1,0 +1,35 @@
+{
+ "id": "meta-xr-sdk",
+ "topic": "xr-kits",
+ "name": "Meta XR SDK",
+ "when": "either",
+ "say": "Make a game for the Quest headset",
+ "what": "Meta’s add-on packages for Unity and Unreal: controller and hand actions, mixed reality, spatial sound and store features. Handy on Quest, but code built on them is harder to move elsewhere.",
+ "tell": "Unity: add the Meta XR Core SDK first, then only the packages you use (Interaction, Audio, Mixed Reality Utility Kit, Platform). Prefer OpenXR-based input, keep Meta-only calls in one place, and test on the oldest headset you support.",
+ "words": "oculus horizon meta vr package interaction toolkit mixed reality headset",
+ "image": "pictures/meta-xr-sdk.svg",
+ "url": "https://developers.meta.com/vr/documentation/unity/unity-sdks-overview/",
+ "pick": "Pick this if Quest is your main target.",
+ "links": [
+  "openxr",
+  "headset-store",
+  "passthrough"
+ ],
+ "next": [
+  {
+   "ask": "Which engine will you use?",
+   "of": [
+    "unity",
+    "unreal-engine"
+   ]
+  },
+  {
+   "ask": "What will players use to act?",
+   "of": [
+    "controller-input",
+    "hand-tracking"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

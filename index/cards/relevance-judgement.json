@@ -1,0 +1,29 @@
+{
+ "id": "relevance-judgement",
+ "topic": "search-tools",
+ "name": "Relevance judgement",
+ "when": "later",
+ "say": "Mark which results are actually good",
+ "what": "People grade results for a set of real searches, so ranking changes can be scored instead of argued about. Grading takes effort, graders disagree, and the grades age as content changes.",
+ "tell": "Collect real queries, common and rare. Have people who know the need grade the top results on a short scale, with written rules. Score every ranking change against the grades before shipping (Elasticsearch: the ranking evaluation API).",
+ "words": "judgment list grading ground truth rated results search quality test",
+ "image": "pictures/relevance-judgement.svg",
+ "links": [
+  "retrieval-eval",
+  "precision-recall",
+  "search-analytics"
+ ],
+ "url": "https://www.elastic.co/docs/reference/elasticsearch/rest-apis/search-rank-eval",
+ "ready": [
+  {
+   "name": "Quepid",
+   "by": "OpenSource Connections",
+   "url": "https://www.quepidapp.com/",
+   "code": "https://github.com/o19s/quepid",
+   "licence": "Apache-2.0",
+   "note": "Grade results for several engines."
+  }
+ ],
+ "pick": "Add this to compare ranking changes before you ship them.",
+ "colour": "#74a9f7"
+}

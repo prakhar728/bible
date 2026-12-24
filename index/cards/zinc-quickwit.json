@@ -1,0 +1,29 @@
+{
+ "id": "zinc-quickwit",
+ "topic": "search-tools",
+ "name": "Quickwit",
+ "when": "either",
+ "say": "Search piles of logs without a huge bill",
+ "what": "An open-source engine for logs and traces that keeps its index in object storage such as S3, so storage stays cheap. Meant for data that doesn’t change once written, not for app or shop search.",
+ "tell": "Use it for logs and traces, not for records that change. Set a retention period and a timestamp field so searches skip old data. Its team joined Datadog in January 2025; releases continued into late 2026, so check activity before relying on it.",
+ "words": "log search engine s3 traces compatible",
+ "image": "pictures/zinc-quickwit.svg",
+ "links": [
+  "log-aggregation",
+  "elasticsearch",
+  "tantivy"
+ ],
+ "url": "https://quickwit.io/docs/overview/introduction",
+ "pick": "Pick this for large log search on a small budget.",
+ "ready": [
+  {
+   "name": "Quickwit",
+   "by": "Quickwit",
+   "url": "https://quickwit.io/docs/overview/introduction",
+   "code": "https://github.com/quickwit-oss/quickwit",
+   "licence": "Apache-2.0",
+   "note": "Logs and traces over S3-style storage."
+  }
+ ],
+ "colour": "#74a9f7"
+}

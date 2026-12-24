@@ -1,0 +1,23 @@
+{
+ "id": "near-collections",
+ "topic": "near-deep",
+ "name": "NEAR collections",
+ "when": "now",
+ "say": "Keep a big list without loading all of it",
+ "what": "A normal Rust list is read and rewritten whole on every call, so it gets costly and can one day stop working. The NEAR SDK’s collections store each entry separately and fetch only what you touch.",
+ "tell": "Use native Vec or HashMap only for small data read together (up to about 100 entries). Otherwise use near_sdk::store: LookupMap if you never list it, IterableMap if you do, Vector for ordered items. Give each a unique prefix. Changing types later needs a migration.",
+ "words": "near_sdk store lookupmap iterablemap unorderedmap vector state hashmap gas",
+ "image": "pictures/near-collections.svg",
+ "try": {
+  "off": "pictures/near-collections-off.svg",
+  "on": "pictures/near-collections-on.svg",
+  "see": "You want one item. Off, the whole load is hauled out. On, one drawer opens."
+ },
+ "url": "https://docs.near.org/smart-contracts/anatomy/collections",
+ "links": [
+  "storage-staking",
+  "near-gas",
+  "near-upgrade"
+ ],
+ "colour": "#56c7c0"
+}

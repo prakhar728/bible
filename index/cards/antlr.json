@@ -1,0 +1,37 @@
+{
+ "id": "antlr",
+ "topic": "compilers",
+ "name": "ANTLR",
+ "when": "either",
+ "say": "One grammar, parsers in many languages",
+ "what": "A widely used parser generator. You write one grammar and it produces a parser in Java, Python, TypeScript, Go, C++ and more. The generator itself needs Java to run.",
+ "tell": "Write an ANTLR 4 .g4 grammar with no actions in it. Generate with -visitor (only listeners are made by default) and walk the tree. Pin the tool and runtime to the same version. Call removeErrorListeners() on lexer and parser, then add your own.",
+ "words": "g4 jvm tool rule files visitor listener generate targets terence parr",
+ "image": "pictures/antlr.svg",
+ "url": "https://www.antlr.org/about.html",
+ "links": [
+  "grammar",
+  "tree-sitter"
+ ],
+ "seen": "Hibernate's query language is built with it.",
+ "pick": "A full language, or the same grammar in several programming languages.",
+ "ready": [
+  {
+   "name": "ANTLR 4",
+   "by": "ANTLR team",
+   "url": "https://www.antlr.org",
+   "code": "https://github.com/antlr/antlr4",
+   "licence": "BSD-3-Clause",
+   "note": "The tool and its runtimes."
+  },
+  {
+   "name": "grammars-v4",
+   "by": "ANTLR community",
+   "url": "https://github.com/antlr/grammars-v4",
+   "code": "https://github.com/antlr/grammars-v4",
+   "licence": "MIT",
+   "note": "Many ready grammars. Check each file."
+  }
+ ],
+ "colour": "#a793f5"
+}

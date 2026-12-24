@@ -1,0 +1,32 @@
+{
+ "id": "ar-foundation",
+ "topic": "xr-kits",
+ "name": "AR Foundation",
+ "when": "either",
+ "say": "One AR app for both iPhone and Android",
+ "what": "Unity’s shared layer over ARKit, ARCore and headset AR: write the feature once and a plug-in per device does the work. Not every feature exists on every device.",
+ "tell": "In Unity, add AR Foundation plus the provider plug-in for each target (Apple ARKit, Google ARCore, or an OpenXR package for headsets). Before using a feature, check the subsystem says it is supported and hide it if not.",
+ "words": "cross platform ios android mobile ar c# one codebase both phones",
+ "image": "pictures/ar-foundation.svg",
+ "url": "https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@6.7/manual/index.html",
+ "pick": "Pick this to write AR once for both kinds of phone.",
+ "links": [
+  "unity",
+  "arkit",
+  "arcore"
+ ],
+ "next": [
+  {
+   "ask": "What should it do in the room?",
+   "of": [
+    "ar-hit-test",
+    "plane-detection",
+    "image-target",
+    "ar-occlusion",
+    "light-estimation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

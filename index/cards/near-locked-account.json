@@ -1,0 +1,24 @@
+{
+ "id": "near-locked-account",
+ "topic": "near-deep",
+ "name": "Locked account",
+ "when": "later",
+ "say": "Nobody can change it, not even me",
+ "what": "A NEAR account with every key removed. No person can sign for it, so only its own contract can move its funds or change its code. A bug then stays for ever, unless the contract was written with its own way to fix it.",
+ "tell": "Remove all access keys only after testing and review, and only if the contract needs no human rescue. Check what can still change it: its own upgrade or add-key methods, or a global contract referenced by account ID, which follows whatever that publisher releases.",
+ "words": "delete all keys immutable contract renounce owner no admin trustless",
+ "image": "pictures/near-locked-account.svg",
+ "try": {
+  "off": "pictures/near-locked-account-off.svg",
+  "on": "pictures/near-locked-account-on.svg",
+  "see": "Off, a key can still swap the code. On, no key is left and it keeps running."
+ },
+ "url": "https://docs.near.org/protocol/accounts-contracts/access-keys",
+ "links": [
+  "near-upgrade",
+  "global-contract",
+  "near-access-keys"
+ ],
+ "colour": "#56c7c0",
+ "pick": "Pick this when users must know nobody can change it."
+}

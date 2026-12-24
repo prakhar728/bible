@@ -1,0 +1,23 @@
+{
+ "id": "near-callback",
+ "topic": "near-deep",
+ "name": "NEAR callback",
+ "when": "now",
+ "say": "Tell me whether that call actually worked",
+ "what": "A second method on your contract that runs after a call to another one, and is told success or failure. It runs even when the call failed, so this is where you keep the change or put things back.",
+ "tell": "For every call that moves value or changes state, chain a callback. Mark it #[private], read the outcome with #[callback_result], and undo or refund on error: attached NEAR returns to your contract, not to the user. Keep it small and give it its own gas.",
+ "words": "callback_result then handler undo promise result success failure",
+ "image": "pictures/near-callback.svg",
+ "try": {
+  "off": "pictures/near-callback-off.svg",
+  "on": "pictures/near-callback-on.svg",
+  "see": "The transfer fails. Off, your books stay wrong. On, the coins are put back."
+ },
+ "url": "https://docs.near.org/smart-contracts/anatomy/crosscontract",
+ "links": [
+  "cross-contract-call-near",
+  "near-private-callback",
+  "near-callback-failure"
+ ],
+ "colour": "#56c7c0"
+}

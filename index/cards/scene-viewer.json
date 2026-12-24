@@ -1,0 +1,29 @@
+{
+ "id": "scene-viewer",
+ "topic": "xr-kits",
+ "name": "Scene Viewer",
+ "when": "either",
+ "say": "See it in my room from an Android phone",
+ "what": "Google’s ready-made Android viewer: a link opens your 3D model (glTF or GLB) full screen and can stand it in the room. No app to build. Without AR support it falls back to a 3D view.",
+ "tell": "Link to an https glTF or GLB with the Scene Viewer intent and set S.browser_fallback_url, or use <model-viewer> with the ar attribute, which does it for you. Model things in real size, in metres.",
+ "words": "android ar viewer glb link view in your space product preview google no app",
+ "image": "pictures/scene-viewer.svg",
+ "url": "https://developers.google.com/ar/develop/scene-viewer",
+ "pick": "Pick this for one model on Android, with no app.",
+ "links": [
+  "ar-quick-look",
+  "model-viewer",
+  "usdz-gltf"
+ ],
+ "ready": [
+  {
+   "name": "model-viewer",
+   "by": "Google",
+   "url": "https://modelviewer.dev/examples/augmentedreality/",
+   "code": "https://github.com/google/model-viewer",
+   "licence": "Apache-2.0",
+   "note": "Web tag. One button for Android and iPhone."
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "webxr-link",
+ "topic": "xr-kits",
+ "name": "WebXR session",
+ "when": "either",
+ "say": "Add an “Enter VR” button to my page",
+ "what": "A web page asks the browser for an immersive session, VR or AR, when someone taps a button. No store, just a link. Not every browser has it (iPhone Safari doesn’t), so the page must still make sense without.",
+ "tell": "Check navigator.xr.isSessionSupported('immersive-vr' or 'immersive-ar') and show the button only if true. Call requestSession from the button click, serve over HTTPS, ask for extras as optionalFeatures, and keep a flat 3D view for everyone else.",
+ "words": "enter ar button immersive mode browser headset link requestsession navigator.xr web vr",
+ "image": "pictures/webxr-link.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/XRSystem/requestSession",
+ "pick": "Pick this to share by link, with no app store.",
+ "links": [
+  "webxr",
+  "xr-testing"
+ ],
+ "ready": [
+  {
+   "name": "WebXR Samples",
+   "by": "Immersive Web group",
+   "url": "https://immersive-web.github.io/webxr-samples/",
+   "code": "https://github.com/immersive-web/webxr-samples",
+   "licence": "MIT",
+   "note": "Small plain demos, one feature each."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which library draws the 3D?",
+   "of": [
+    "threejs",
+    "react-three-xr",
+    "a-frame",
+    "babylonjs",
+    "playcanvas"
+   ]
+  },
+  {
+   "ask": "What should it notice in the room?",
+   "of": [
+    "ar-hit-test",
+    "light-estimation",
+    "ar-occlusion"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

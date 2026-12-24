@@ -1,0 +1,37 @@
+{
+ "id": "cartonisation",
+ "topic": "delivery-logistics",
+ "name": "Cartonisation",
+ "when": "later",
+ "say": "Which box should this order go in?",
+ "what": "Software chooses the box, or boxes, for an order from item sizes and weights. It saves postage and filler, but only if your measurements are right and it knows what can’t be squashed.",
+ "tell": "Store length, width, height and weight for every item and box, allow for padding, mark fragile or upright-only items, then choose the smallest box that fits. Let the packer override and record why.",
+ "words": "box size selection packing algorithm carton 3d fit parcel",
+ "ready": [
+  {
+   "name": "3d-bin-container-packing",
+   "by": "skjolber",
+   "url": "https://github.com/skjolber/3d-bin-container-packing",
+   "code": "https://github.com/skjolber/3d-bin-container-packing",
+   "licence": "Apache-2.0",
+   "note": "Java. Fits 3D items into boxes."
+  }
+ ],
+ "image": "pictures/cartonisation.svg",
+ "links": [
+  "dimensional-weight",
+  "bin-packing",
+  "shipping-label"
+ ],
+ "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/wave-containerization",
+ "try": {
+  "off": "pictures/cartonisation-off.svg",
+  "on": "pictures/cartonisation-on.svg",
+  "see": "Same three items. On, they go in a box that fits, not a huge one."
+ },
+ "aka": [
+  "Cartonization",
+  "Containerization"
+ ],
+ "colour": "#f5a25d"
+}

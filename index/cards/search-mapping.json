@@ -1,0 +1,18 @@
+{
+ "id": "search-mapping",
+ "topic": "search-tools",
+ "name": "Index mapping",
+ "when": "later",
+ "say": "Tell it which field is text and which a date",
+ "what": "The description of each field and how to index it: searchable words, exact value, number, date, place. Let the engine guess and it may guess wrong, and fixing a type later means reindexing.",
+ "tell": "Write the field types down before loading data. Use a text type for words people search and an exact type for IDs, tags and sorting. Don’t let user-supplied keys create fields without limit (Elasticsearch calls that a mapping explosion).",
+ "words": "field types definition keyword text numeric date geo",
+ "image": "pictures/search-mapping.svg",
+ "links": [
+  "search-tokenizer",
+  "search-reindex",
+  "search-filter-index"
+ ],
+ "url": "https://www.elastic.co/docs/manage-data/data-store/mapping",
+ "colour": "#74a9f7"
+}

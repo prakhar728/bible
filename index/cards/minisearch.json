@@ -1,0 +1,29 @@
+{
+ "id": "minisearch",
+ "topic": "search-tools",
+ "name": "MiniSearch",
+ "when": "either",
+ "say": "Search a list right in the browser, offline",
+ "what": "A small JavaScript search engine held in memory, with prefix and near matches, field weights, suggestions, and items added or removed while running. All the data must fit on the visitor’s device.",
+ "tell": "Use it for data already sent to the client. Choose which fields to search and which to store, turn on prefix and a little fuzziness, and build the index in a web worker if it stalls the page. Never ship records the visitor may not see.",
+ "words": "client side full text search in memory autosuggest offline",
+ "image": "pictures/minisearch.svg",
+ "links": [
+  "web-worker",
+  "fuse-js",
+  "orama"
+ ],
+ "url": "https://lucaong.github.io/minisearch/classes/MiniSearch.MiniSearch.html",
+ "pick": "Pick this for app data that fits in the browser.",
+ "ready": [
+  {
+   "name": "MiniSearch",
+   "by": "Luca Ongaro",
+   "url": "https://lucaong.github.io/minisearch/demo/",
+   "code": "https://github.com/lucaong/minisearch",
+   "licence": "MIT",
+   "note": "Browser and Node. No dependencies."
+  }
+ ],
+ "colour": "#74a9f7"
+}

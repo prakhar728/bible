@@ -1,0 +1,18 @@
+{
+ "id": "near-implicit-account",
+ "topic": "near-deep",
+ "name": "Implicit account",
+ "when": "later",
+ "say": "An address that exists once money arrives",
+ "what": "A 64-character NEAR address worked out from a key. You can make one offline, but the account does not exist on chain until someone sends NEAR to it. One wrong character means somebody else, or nobody.",
+ "tell": "Accept 64-character hex account IDs as recipients. Before sending, check whether the account exists and, if not, warn that only the holder of the matching private key can ever use the funds. Show the start and end clearly and let users paste, not type. These addresses work only with Ed25519 keys: for money kept long, check current guidance.",
+ "words": "64 character address hex account not created yet funding public key",
+ "image": "pictures/near-implicit-account.svg",
+ "url": "https://docs.near.org/protocol/accounts-contracts/account-id",
+ "links": [
+  "named-account",
+  "near-account-model",
+  "post-quantum"
+ ],
+ "colour": "#56c7c0"
+}

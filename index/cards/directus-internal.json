@@ -1,0 +1,28 @@
+{
+ "id": "directus-internal",
+ "topic": "internal-tools",
+ "name": "Admin over your database",
+ "when": "either",
+ "say": "We have a database, give staff a screen",
+ "what": "A tool that reads your existing database and gives staff screens to browse and edit it, without building them. Whatever it can write, a wrong click can break, and it skips the rules in your app’s code.",
+ "tell": "Connect with a database account limited to the tables and actions staff need. Hide sensitive columns, set roles, test on a copy first, and route changes with business rules through your API instead. Check the tool’s licence: Directus, for one, is not open source.",
+ "words": "database gui crud panel existing database instant admin edit rows without code",
+ "image": "pictures/directus-internal.svg",
+ "links": [
+  "admin-panel",
+  "least-privilege"
+ ],
+ "pick": "Pick this if the database already exists and is tidy.",
+ "url": "https://directus.com/docs/getting-started/overview",
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "directus",
+    "nocodb",
+    "appsmith"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

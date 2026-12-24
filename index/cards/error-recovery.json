@@ -1,0 +1,22 @@
+{
+ "id": "error-recovery",
+ "topic": "compilers",
+ "name": "Error recovery",
+ "when": "later",
+ "say": "Show all my mistakes, not just the first",
+ "what": "After a mistake the parser skips to a safe spot and carries on, so it can report more problems and still give the editor a tree. Done badly, one typo causes a flood of false errors.",
+ "tell": "On an error, record it, skip tokens until a clear boundary (end of line, semicolon, closing bracket, next declaration) and continue with an error node in the tree. Suppress further messages until you are back in step. Never run a tree with errors.",
+ "words": "panic mode synchronise continue after mistake many errors resilient tolerant",
+ "image": "pictures/error-recovery.svg",
+ "url": "https://craftinginterpreters.com/parsing-expressions.html#syntax-errors",
+ "links": [
+  "helpful-compiler-error",
+  "language-server"
+ ],
+ "try": {
+  "off": "pictures/error-recovery-off.svg",
+  "on": "pictures/error-recovery-on.svg",
+  "see": "Three mistakes in one file. Off, it stops at the first. On, all three show."
+ },
+ "colour": "#a793f5"
+}

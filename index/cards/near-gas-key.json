@@ -1,0 +1,18 @@
+{
+ "id": "near-gas-key",
+ "topic": "near-deep",
+ "name": "Gas key",
+ "when": "later",
+ "say": "Send loads of transactions at once",
+ "what": "A NEAR key with its own prepaid gas and many separate counters, so a bot or relayer can have lots of transactions in flight without them tripping over each other. Deleting it burns any gas money left inside.",
+ "tell": "Use a gas key for relayers, bots and other high-volume senders: fund only what you need, give each parallel worker its own nonce lane (up to 1,024), limit it to function calls where possible, and withdraw the balance before deleting it.",
+ "words": "nonce lanes parallel bot nep-611 high throughput prepaid",
+ "image": "pictures/near-gas-key.svg",
+ "url": "https://docs.near.org/protocol/accounts-contracts/gas-keys",
+ "links": [
+  "meta-transaction-near",
+  "near-access-keys",
+  "server-wallet"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "shared-ar",
+ "topic": "xr-kits",
+ "name": "Shared AR",
+ "when": "later",
+ "say": "We both see the same thing on the table",
+ "what": "Several devices agree on where a real spot is, so everyone sees the object in the same place from their own side. They must recognise the same surroundings, and often upload data about them.",
+ "tell": "First give every device one shared anchor (ARCore Cloud Anchors, ARKit collaborative session, Meta Shared Spatial Anchors), then sync only positions relative to it. Say what room data is uploaded and get consent.",
+ "words": "multiplayer ar cloud anchors collaborative session same spot friends together",
+ "image": "pictures/shared-ar.svg",
+ "url": "https://developers.google.com/ar/develop/cloud-anchors",
+ "links": [
+  "spatial-anchor",
+  "game-state-sync"
+ ],
+ "try": {
+  "off": "pictures/shared-ar-off.svg",
+  "on": "pictures/shared-ar-on.svg",
+  "see": "Two phones, one table. On, both put the block in the same real place."
+ },
+ "next": [
+  {
+   "ask": "How will devices find the same spot?",
+   "of": [
+    "spatial-anchor",
+    "image-target",
+    "geospatial-ar"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

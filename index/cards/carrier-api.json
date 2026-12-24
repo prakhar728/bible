@@ -1,0 +1,30 @@
+{
+ "id": "carrier-api",
+ "topic": "delivery-logistics",
+ "name": "Carrier API",
+ "when": "later",
+ "say": "Book the parcel company from my own app",
+ "what": "A parcel company’s programming interface for prices, labels, pickups and tracking. It goes straight to the source, but every carrier works differently and each one is its own project.",
+ "tell": "Keep carrier calls behind one interface of your own. Use the test environment, save every request and reply, make label buying safe to retry, and handle the carrier being down without blocking checkout.",
+ "words": "courier integration shipping company book prices from code",
+ "pick": "Pick this if you ship with one carrier and will stay.",
+ "image": "pictures/carrier-api.svg",
+ "links": [
+  "shipping-label",
+  "idem",
+  "parcel-tracking-webhook"
+ ],
+ "url": "https://developers.usps.com/",
+ "next": [
+  {
+   "ask": "What must you hand the carrier?",
+   "of": [
+    "shipping-label",
+    "shipping-manifest",
+    "customs-form"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

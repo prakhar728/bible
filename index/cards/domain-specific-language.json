@@ -1,0 +1,62 @@
+{
+ "id": "domain-specific-language",
+ "topic": "compilers",
+ "name": "Domain-specific language",
+ "when": "later",
+ "say": "Let people write rules in their own words",
+ "what": "A small language made for one job, such as page styles or database questions. Easier to write than general code, but you now own its errors, docs and editor help.",
+ "tell": "First ask if a settings file (JSON, YAML or TOML) or a library in the host language is enough. If people really need their own syntax, keep it tiny, write a few example programs before any code, decide what it must never do, and give every error a line and column.",
+ "words": "dsl little language mini custom syntax own scripting rules invent",
+ "image": "pictures/domain-specific-language.svg",
+ "url": "https://martinfowler.com/bliki/DomainSpecificLanguage.html",
+ "links": [
+  "grammar",
+  "yaml",
+  "abstract-syntax-tree"
+ ],
+ "aka": [
+  "DSL"
+ ],
+ "next": [
+  {
+   "ask": "What must people be able to write?",
+   "of": [
+    "config-file",
+    "expression-language",
+    "template-language"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you read it?",
+   "of": [
+    "recursive-descent",
+    "parser-generator",
+    "peg-parser",
+    "chevrotain",
+    "langium"
+   ]
+  },
+  {
+   "ask": "How will it run?",
+   "of": [
+    "tree-walking-interpreter",
+    "transpiler",
+    "virtual-machine-language",
+    "wasm-target",
+    "llvm"
+   ]
+  },
+  {
+   "ask": "What help do writers get?",
+   "of": [
+    "helpful-compiler-error",
+    "syntax-highlighting",
+    "language-server",
+    "language-repl"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

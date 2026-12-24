@@ -1,0 +1,29 @@
+{
+ "id": "lucene",
+ "topic": "search-tools",
+ "name": "Lucene",
+ "when": "either",
+ "say": "What the big search engines are built on",
+ "what": "Apache’s Java library for indexing and ranking text and vectors. Solr, Elasticsearch and OpenSearch are built on it. Using it directly means writing the server, sharding and backups yourself.",
+ "tell": "Use the library only to build search inside a Java application. For a service others call, take a server built on it. Match analyzers at index and query time, and plan to reindex across major upgrades.",
+ "words": "apache library indexing engine core segments analyzer",
+ "image": "pictures/lucene.svg",
+ "links": [
+  "solr",
+  "elasticsearch",
+  "tantivy"
+ ],
+ "url": "https://lucene.apache.org/core/",
+ "pick": "Pick this to embed search in a Java application.",
+ "ready": [
+  {
+   "name": "Apache Lucene",
+   "by": "Apache",
+   "url": "https://lucene.apache.org/core/",
+   "code": "https://github.com/apache/lucene",
+   "licence": "Apache-2.0",
+   "note": "Java library, not a server."
+  }
+ ],
+ "colour": "#74a9f7"
+}

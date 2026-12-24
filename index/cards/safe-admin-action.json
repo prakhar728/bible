@@ -1,0 +1,37 @@
+{
+ "id": "safe-admin-action",
+ "topic": "internal-tools",
+ "name": "Safe admin action",
+ "when": "now",
+ "say": "Stop me deleting the wrong thing",
+ "what": "A risky staff button, like delete or refund, first says exactly what will happen and, for the worst ones, makes you type the name. Ask this often and people stop reading, so save it for real damage.",
+ "tell": "For destructive admin actions, name the item and the effect, label buttons with the action (“Delete shop”, not “Yes”), and make the rarest, worst ones require typing the name. Prefer undo or soft delete where possible, check permission on the server and log it.",
+ "words": "are you sure confirm dialog type name to delete dangerous button destructive mistake guard",
+ "image": "pictures/safe-admin-action.svg",
+ "try": {
+  "off": "pictures/safe-admin-action-off.svg",
+  "on": "pictures/safe-admin-action-on.svg",
+  "see": "Off, one click and the shop is gone. On, it asks you to type the name first."
+ },
+ "links": [
+  "confirmation-dialog",
+  "undo-not-confirm",
+  "audit-log"
+ ],
+ "url": "https://www.nngroup.com/articles/confirmation-dialog/",
+ "next": [
+  {
+   "ask": "How else can you protect it?",
+   "of": [
+    "soft-delete",
+    "four-eyes",
+    "step-up-auth",
+    "dry-run",
+    "audit-log",
+    "backup"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

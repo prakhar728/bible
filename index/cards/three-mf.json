@@ -1,0 +1,37 @@
+{
+ "id": "three-mf",
+ "topic": "cad-printing",
+ "name": "3MF",
+ "when": "now",
+ "say": "One file that keeps units, colours, setup",
+ "what": "A newer 3D printing file, really a zip package. Unlike STL it records units, and can carry colours, materials and print settings. Slicers don’t all read each other’s settings.",
+ "tell": "Export 3MF when both programs take it, STL otherwise. Keep it millimetre-based and check settings after opening someone else’s file. Open files only from sources you trust, with an up-to-date slicer.",
+ "words": "3d manufacturing format package file colour multi material replacement",
+ "image": "pictures/three-mf.svg",
+ "url": "https://en.wikipedia.org/wiki/3D_Manufacturing_Format",
+ "links": [
+  "stl-file",
+  "step-file"
+ ],
+ "aka": [
+  "3D Manufacturing Format"
+ ],
+ "pick": "Pick this to print: units and colours travel with the shape.",
+ "try": {
+  "off": "pictures/three-mf-off.svg",
+  "on": "pictures/three-mf-on.svg",
+  "see": "Drawn in inches: 3MF keeps size and colour; STL can arrive 25 times too small."
+ },
+ "next": [
+  {
+   "ask": "Which slicer opens it?",
+   "of": [
+    "orcaslicer",
+    "prusaslicer",
+    "cura",
+    "bambu-studio"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

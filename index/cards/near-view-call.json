@@ -1,0 +1,18 @@
+{
+ "id": "near-view-call",
+ "topic": "near-deep",
+ "name": "View call",
+ "when": "now",
+ "say": "Just read it, without paying or signing",
+ "what": "A method that only reads a NEAR contract’s data. It is free and needs no account or wallet, so a page can show information before anyone signs in. It cannot change anything.",
+ "tell": "Make read methods take &self so they are view methods, and call them over RPC without a signer. Page long lists with a start index and a limit so they stay within the view gas limit. Never treat a view result as permission to act: check again in the changing method.",
+ "words": "read only method free query rpc &self get without wallet",
+ "image": "pictures/near-view-call.svg",
+ "url": "https://docs.near.org/smart-contracts/anatomy/functions",
+ "links": [
+  "near-api-js",
+  "near-gas",
+  "near-collections"
+ ],
+ "colour": "#56c7c0"
+}

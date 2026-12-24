@@ -1,0 +1,33 @@
+{
+ "id": "virtual-machine-language",
+ "topic": "compilers",
+ "name": "Virtual machine",
+ "when": "later",
+ "say": "Run my language faster than walking a tree",
+ "what": "You compile to compact instructions for a pretend processor, then a tight loop runs them. Usually much quicker than walking a tree, but you now maintain a compiler and a runtime.",
+ "tell": "Compile the tree to bytecode, start with a stack machine and keep a line number for each instruction. Write a disassembler first. Check stack depth and jump targets, and never run bytecode from strangers unchecked.",
+ "words": "vm interpreter register opcodes instructions dispatch compact",
+ "image": "pictures/virtual-machine-language.svg",
+ "url": "https://craftinginterpreters.com/a-virtual-machine.html",
+ "links": [
+  "bytecode",
+  "just-in-time",
+  "tree-walking-interpreter"
+ ],
+ "aka": [
+  "Bytecode interpreter",
+  "Process virtual machine"
+ ],
+ "pick": "When a tree walker is measurably too slow.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "golden-test-language",
+    "fuzz-testing",
+    "property-based-testing"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

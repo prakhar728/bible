@@ -1,0 +1,35 @@
+{
+ "id": "just-in-time",
+ "topic": "compilers",
+ "name": "Just-in-time compiling",
+ "when": "later",
+ "say": "Speed up the parts that run again and again",
+ "what": "Turns busy code into real machine code while the program is running. Loops get far faster, but it adds warm-up, memory and a risky part: writing code and then executing it.",
+ "tell": "Interpret first, count how often functions and loops run, and compile only the hot ones using an existing backend. Keep the interpreter as a fallback and test both give identical results. Check whether your target platform allows run-time code at all.",
+ "words": "jit hot code warm up compile while running native speed v8 hotspot",
+ "image": "pictures/just-in-time.svg",
+ "url": "https://en.wikipedia.org/wiki/Just-in-time_compilation",
+ "links": [
+  "virtual-machine-language",
+  "compiled-vs-interpreted"
+ ],
+ "try": {
+  "off": "pictures/just-in-time-off.svg",
+  "on": "pictures/just-in-time-on.svg",
+  "see": "The same loop. On, after a few laps it is compiled and the dot races round."
+ },
+ "aka": [
+  "JIT",
+  "Dynamic translation"
+ ],
+ "next": [
+  {
+   "ask": "What will make the machine code?",
+   "of": [
+    "cranelift",
+    "llvm"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

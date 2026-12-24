@@ -1,0 +1,18 @@
+{
+ "id": "near-events",
+ "topic": "near-deep",
+ "name": "NEAR events",
+ "when": "later",
+ "say": "Shout out what just happened, in a set shape",
+ "what": "A contract writes a structured log line that says what happened, such as a mint or a transfer, so wallets and indexers can follow along. It is only a note in the log: other contracts are not notified.",
+ "tell": "Emit NEP-297 events (a line starting EVENT_JSON:) with near-sdk’s event macro, and use the standard names for token transfers, mints and burns. Keep them small: each call has log limits. Readers must check which contract wrote the line and that it succeeded.",
+ "words": "nep-297 event_json log emit notify mint transfer",
+ "image": "pictures/near-events.svg",
+ "url": "https://docs.near.org/smart-contracts/anatomy/events",
+ "links": [
+  "events-logs",
+  "near-indexer",
+  "nep-standard"
+ ],
+ "colour": "#56c7c0"
+}

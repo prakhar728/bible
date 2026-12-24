@@ -1,0 +1,23 @@
+{
+ "id": "type-checker-build",
+ "topic": "compilers",
+ "name": "Type checker",
+ "when": "later",
+ "say": "Reject mistakes before the program runs",
+ "what": "The pass in a compiler that works out the kind of every value and refuses impossible mixes, such as adding text to a number. It can't catch wrong logic, and strict rules can reject good code.",
+ "tell": "After name resolution, walk the tree and give every expression a type. On a mismatch, report both types and where each came from, then use an error type so one mistake doesn't cause ten. Write the typing rules down and test what must be rejected.",
+ "words": "static types semantic analysis mismatch check compile time build my own",
+ "image": "pictures/type-checker-build.svg",
+ "url": "https://en.wikipedia.org/wiki/Type_system",
+ "links": [
+  "type-inference",
+  "static-vs-dynamic",
+  "symbol-table"
+ ],
+ "try": {
+  "off": "pictures/type-checker-build-off.svg",
+  "on": "pictures/type-checker-build-on.svg",
+  "see": "A wrong value heads for the program. Off, it crashes it. On, it is stopped."
+ },
+ "colour": "#a793f5"
+}

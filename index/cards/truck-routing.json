@@ -1,0 +1,41 @@
+{
+ "id": "truck-routing",
+ "topic": "delivery-logistics",
+ "name": "Truck routing",
+ "when": "later",
+ "say": "Don’t send my lorry under a low bridge",
+ "what": "Route planning that knows the vehicle’s height, width and weight, and avoids roads it can’t use. It is only as good as the map: missing limits still happen, so drivers must watch the signs.",
+ "tell": "Store height, width, length, weight, axle load and hazardous load for each vehicle and send them with every route request (Valhalla: truck costing). Never fall back to car directions. Tell drivers that road signs win.",
+ "words": "lorry hgv height weight limit low clearance heavy goods navigation",
+ "ready": [
+  {
+   "name": "Valhalla",
+   "by": "Valhalla community",
+   "url": "https://valhalla.github.io/valhalla/api/route/api-reference/",
+   "code": "https://github.com/valhalla/valhalla",
+   "licence": "MIT",
+   "note": "Truck costing on OpenStreetMap roads."
+  },
+  {
+   "name": "GraphHopper",
+   "by": "GraphHopper",
+   "url": "https://github.com/graphhopper/graphhopper",
+   "code": "https://github.com/graphhopper/graphhopper",
+   "licence": "Apache-2.0",
+   "note": "Java. Has a truck profile."
+  }
+ ],
+ "image": "pictures/truck-routing.svg",
+ "links": [
+  "valhalla",
+  "routing",
+  "openstreetmap"
+ ],
+ "url": "https://valhalla.github.io/valhalla/api/route/api-reference/",
+ "try": {
+  "off": "pictures/truck-routing-off.svg",
+  "on": "pictures/truck-routing-on.svg",
+  "see": "The same lorry and bridge. Off, it gets stuck. On, it takes the way round."
+ },
+ "colour": "#f5a25d"
+}

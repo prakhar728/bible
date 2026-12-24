@@ -1,0 +1,18 @@
+{
+ "id": "recursive-descent",
+ "topic": "compilers",
+ "name": "Recursive descent",
+ "when": "either",
+ "say": "Write the reader by hand, one rule at a time",
+ "what": "A parser written by hand: each grammar rule is a function, and rules call each other as the text nests. Easy to debug, but a rule that starts by calling itself loops forever.",
+ "tell": "Write one function per grammar rule, peeking at the next token to choose the path. Turn left-recursive rules into loops. Cap the nesting depth so hostile input can't overflow the stack. Use Pratt parsing for operator expressions.",
+ "words": "handwritten by hand top down functions calling themselves ll no library",
+ "image": "pictures/recursive-descent.svg",
+ "url": "https://craftinginterpreters.com/parsing-expressions.html",
+ "links": [
+  "pratt-parser",
+  "grammar"
+ ],
+ "pick": "The safe default: no library and the best control over errors.",
+ "colour": "#a793f5"
+}

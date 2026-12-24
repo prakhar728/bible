@@ -1,0 +1,68 @@
+{
+ "id": "cad",
+ "topic": "cad-printing",
+ "name": "CAD",
+ "when": "now",
+ "say": "I want to design my own part",
+ "what": "Computer-aided design: software where you draw a part with exact sizes, then send it to be made. The free beginner tools are easy to start; precise, editable parts take longer to learn.",
+ "tell": "Ask how the part will be made and whether it must be edited later before picking a program. Design in millimetres at real size, take sizes from the real object, and keep the original design file, not only the exported one.",
+ "words": "computer aided design draw model software mechanical engineering object",
+ "image": "pictures/cad.svg",
+ "url": "https://en.wikipedia.org/wiki/Computer-aided_design",
+ "links": [
+  "parametric-design",
+  "calipers"
+ ],
+ "ready": [
+  {
+   "name": "FreeCAD",
+   "by": "FreeCAD team",
+   "url": "https://www.freecad.org/",
+   "code": "https://github.com/FreeCAD/FreeCAD",
+   "licence": "LGPL-2.1",
+   "note": "Free desktop CAD for Windows, Mac, Linux"
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which design tool, or ready-made?",
+   "of": [
+    "tinkercad",
+    "freecad",
+    "fusion",
+    "onshape",
+    "code-cad",
+    "model-library"
+   ]
+  },
+  {
+   "ask": "How do you get the fit right?",
+   "of": [
+    "calipers",
+    "print-tolerance"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will it be made?",
+   "of": [
+    "3d-printing",
+    "online-part-service",
+    "cnc-milling",
+    "laser-cutting",
+    "sheet-metal-bend",
+    "injection-moulding"
+   ]
+  },
+  {
+   "ask": "Printing it? Which plastic?",
+   "of": [
+    "pla-vs-petg",
+    "asa-filament",
+    "flexible-filament"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "near-upgrade",
+ "topic": "near-deep",
+ "name": "Upgrading a NEAR contract",
+ "when": "later",
+ "say": "Change the code but keep everyone’s data",
+ "what": "On NEAR you can deploy new code over old code on the same account, and the saved data stays. The catch: if the new code expects data in a different shape, every call fails until you migrate it.",
+ "tell": "Decide who may upgrade: a full access key, a method protected by a multisig or delay, or nobody. If stored structs change, ship a private migrate method marked #[init(ignore_state)] in the same deploy. Rehearse on a copy of real data, and keep the old build to roll back.",
+ "words": "upgrade redeploy state migrate cannot deserialize the contract state",
+ "image": "pictures/near-upgrade.svg",
+ "url": "https://docs.near.org/smart-contracts/release/upgrade",
+ "links": [
+  "upgradeable-contract",
+  "near-locked-account",
+  "source-verification"
+ ],
+ "colour": "#56c7c0",
+ "pick": "Pick this if you’ll need to fix bugs or add features."
+}

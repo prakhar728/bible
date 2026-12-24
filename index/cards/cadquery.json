@@ -1,0 +1,46 @@
+{
+ "id": "cadquery",
+ "topic": "cad-printing",
+ "name": "CadQuery",
+ "when": "either",
+ "say": "Pick a face in code and drill holes in it",
+ "what": "A Python library for parametric solid parts, where each step chains onto the last: make a box, select the top face, cut a hole. Selecting the right face takes some getting used to.",
+ "tell": "Select faces and edges by direction or property, not by a numbered position that changes. Keep sizes in variables and export STEP. CQ-editor gives a live preview.",
+ "words": "script chain selectors occt server generate parts workplane",
+ "image": "pictures/cadquery.svg",
+ "url": "https://cadquery.readthedocs.io/en/latest/intro.html",
+ "links": [
+  "code-cad",
+  "build123d"
+ ],
+ "pick": "Pick this for an established Python library with many examples.",
+ "ready": [
+  {
+   "name": "CadQuery",
+   "by": "CadQuery team",
+   "url": "https://cadquery.readthedocs.io/en/latest/",
+   "code": "https://github.com/CadQuery/cadquery",
+   "licence": "Apache-2.0",
+   "note": "Python. Exports STEP, STL and 3MF."
+  },
+  {
+   "name": "CQ-editor",
+   "by": "CadQuery team",
+   "url": "https://github.com/CadQuery/CQ-editor",
+   "code": "https://github.com/CadQuery/CQ-editor",
+   "licence": "Apache-2.0",
+   "note": "Editor with a live 3D view"
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which file do you send to print?",
+   "of": [
+    "three-mf",
+    "stl-file",
+    "step-file"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

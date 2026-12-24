@@ -1,0 +1,28 @@
+{
+ "id": "failed-delivery",
+ "topic": "delivery-logistics",
+ "name": "Failed delivery",
+ "when": "later",
+ "say": "Nobody was home. What now?",
+ "what": "A drop that didn’t happen: no one in, wrong address, no access or refused. Each one costs another trip or a return, so plan the next step before it occurs.",
+ "tell": "Record a reason from a short list with time and a photo if useful, tell the customer at once, offer a new time, a neighbour or a pickup point, and set how many tries before it goes back.",
+ "words": "missed parcel not at home redelivery attempt return to sender",
+ "image": "pictures/failed-delivery.svg",
+ "links": [
+  "address-autocomplete",
+  "delivery-window",
+  "return-authorisation"
+ ],
+ "url": "https://help.nzcouriers.co.nz/missed-delivery-card",
+ "next": [
+  {
+   "ask": "How do you avoid it next time?",
+   "of": [
+    "delivery-window",
+    "parcel-locker"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

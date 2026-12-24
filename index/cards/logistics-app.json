@@ -1,0 +1,62 @@
+{
+ "id": "logistics-app",
+ "topic": "delivery-logistics",
+ "name": "Logistics app",
+ "when": "now",
+ "say": "Run my own deliveries from start to finish",
+ "what": "Software that takes orders, plans who delivers what in which order, follows the drivers and records that each parcel arrived. Start with the few parts you really need; the whole chain is a lot to build.",
+ "tell": "Model an order, a stop, a driver and a vehicle, and give each delivery a small set of statuses with a time for each change. Build planning, the driver’s screen and proof of arrival first. Get travel times from a routing service, not from straight lines. Rules on driver data and working hours differ by country.",
+ "words": "delivery software courier management transport fleet dispatch system own drivers orders",
+ "ready": [
+  {
+   "name": "Fleetbase",
+   "by": "Fleetbase",
+   "url": "https://fleetbase.io/",
+   "code": "https://github.com/fleetbase/fleetbase",
+   "licence": "AGPL-3.0",
+   "note": "AGPL. Self-host; some paid extensions."
+  }
+ ],
+ "image": "pictures/logistics-app.svg",
+ "links": [
+  "warehouse-management",
+  "driver-safety",
+  "cold-chain"
+ ],
+ "url": "https://fleetbase.io/",
+ "next": [
+  {
+   "ask": "Who will carry the parcels?",
+   "of": [
+    "driver-app",
+    "multi-carrier",
+    "carrier-api",
+    "on-demand-courier"
+   ]
+  },
+  {
+   "ask": "Who gets which job?",
+   "of": [
+    "dispatch-board",
+    "auto-assignment"
+   ]
+  },
+  {
+   "ask": "What will order the stops?",
+   "of": [
+    "vroom",
+    "or-tools",
+    "pyvrp",
+    "timefold"
+   ]
+  },
+  {
+   "ask": "How will you prove it arrived?",
+   "of": [
+    "proof-of-delivery",
+    "delivery-code"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

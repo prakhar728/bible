@@ -1,0 +1,70 @@
+{
+ "id": "warehouse-management",
+ "topic": "delivery-logistics",
+ "name": "Warehouse system",
+ "when": "later",
+ "say": "Know where everything is and what to do next",
+ "what": "Software that records goods coming in and going out, where each item sits, and hands out picking and packing tasks. It only stays true if every move is scanned.",
+ "tell": "Give every location and item a barcode, record each move as a scan, and keep the history. Start with receiving, put-away, picking, packing and counting; add automation later.",
+ "words": "wms stock software distribution centre scanning receiving storage picking",
+ "ready": [
+  {
+   "name": "OpenBoxes",
+   "by": "OpenBoxes community",
+   "url": "https://openboxes.com/features/",
+   "code": "https://github.com/openboxes/openboxes",
+   "licence": "EPL-1.0",
+   "note": "Stock across sites. Born in health supply."
+  },
+  {
+   "name": "GreaterWMS",
+   "by": "GreaterWMS",
+   "url": "https://github.com/GreaterWMS/GreaterWMS",
+   "code": "https://github.com/GreaterWMS/GreaterWMS",
+   "licence": "Apache-2.0",
+   "note": "Self-hosted. 3.0 rebuilt on Bomiot plugins."
+  }
+ ],
+ "image": "pictures/warehouse-management.svg",
+ "links": [
+  "bin-location",
+  "barcode-scanner",
+  "stocktake"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Warehouse_management_system",
+ "next": [
+  {
+   "ask": "How will people pick orders?",
+   "of": [
+    "batch-picking",
+    "zone-picking",
+    "wave-picking"
+   ]
+  },
+  {
+   "ask": "What cuts the walking?",
+   "of": [
+    "slotting",
+    "pick-path"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you stop wrong parcels?",
+   "of": [
+    "pack-check",
+    "pick-to-light"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What happens at the loading doors?",
+   "of": [
+    "dock-scheduling",
+    "cross-docking"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

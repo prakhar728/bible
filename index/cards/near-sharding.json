@@ -1,0 +1,18 @@
+{
+ "id": "near-sharding",
+ "topic": "near-deep",
+ "name": "NEAR sharding",
+ "when": "later",
+ "say": "The chain splits itself to handle more",
+ "what": "NEAR spreads accounts across shards that work side by side, and since 2026 can split a shard that has grown too big by itself. The catch for builders: contracts talk by messages that arrive later, even if they happen to share a shard.",
+ "tell": "Do not design around which shard an account is on: the layout can change. Assume every cross-contract call is asynchronous, keep one contract from being the single busy spot, and split data per user or per item where you can.",
+ "words": "nightshade dynamic resharding shards parallel scaling throughput",
+ "image": "pictures/near-sharding.svg",
+ "url": "https://docs.near.org/protocol/network/architecture",
+ "links": [
+  "sharding-chain",
+  "cross-contract-call-near",
+  "near-factory"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "arcore",
+ "topic": "xr-kits",
+ "name": "ARCore",
+ "when": "either",
+ "say": "AR inside my own Android app",
+ "what": "Google’s toolkit that tracks the phone, finds surfaces and estimates the light, so virtual things sit in the room. It only works on supported phones, so not every Android phone will do.",
+ "tell": "Check ARCore availability before showing AR, and give a plain 3D view otherwise. Disclose Google Play Services for AR to users as Google’s privacy rules require, and test on a cheap supported phone as well as a good one.",
+ "words": "google ar android camera tracking native google play services for ar",
+ "image": "pictures/arcore.svg",
+ "url": "https://developers.google.com/ar/develop",
+ "pick": "Pick this for AR in a native Android app.",
+ "links": [
+  "scene-viewer",
+  "ar-coaching",
+  "ar-foundation"
+ ],
+ "next": [
+  {
+   "ask": "What should it do in the room?",
+   "of": [
+    "ar-hit-test",
+    "plane-detection",
+    "image-target",
+    "ar-occlusion",
+    "light-estimation",
+    "shared-ar",
+    "geospatial-ar"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

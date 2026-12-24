@@ -1,0 +1,34 @@
+{
+ "id": "bulk-edit",
+ "topic": "internal-tools",
+ "name": "Bulk edit",
+ "when": "later",
+ "say": "Change the same thing on 200 rows at once",
+ "what": "Pick many records and set a field on all of them in one go, such as a new price or owner. It saves hours, and one wrong value is now wrong everywhere.",
+ "tell": "Let staff select rows or a filtered set, choose the field and new value, then show how many records will change with a before-and-after sample. Run it as one logged job, report any rows that failed, and keep the old values so it can be reversed.",
+ "words": "mass update multi edit many records at once change all batch update prices",
+ "image": "pictures/bulk-edit.svg",
+ "try": {
+  "off": "pictures/bulk-edit-off.svg",
+  "on": "pictures/bulk-edit-on.svg",
+  "see": "Off, the prices change one by one. On, one move changes them all."
+ },
+ "links": [
+  "bulk-actions",
+  "data-import-cleanup"
+ ],
+ "url": "https://docs.djangoproject.com/en/stable/ref/contrib/admin/actions/",
+ "next": [
+  {
+   "ask": "How do you avoid a disaster?",
+   "of": [
+    "dry-run",
+    "version-history",
+    "undo-not-confirm",
+    "audit-log"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

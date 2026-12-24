@@ -1,0 +1,49 @@
+{
+ "id": "algolia",
+ "topic": "search-tools",
+ "name": "Algolia",
+ "when": "either",
+ "say": "Rent search that is fast and already running",
+ "what": "A hosted search service: you send it your records and it answers searches, with ready-made screen pieces. Nothing to run, but it isn’t open source and you pay as records and searches grow.",
+ "tell": "Send only the fields you search or show. Keep the admin key on the server and give browsers a search-only key, or a secured key that carries each user’s filters. Update the index whenever your data changes, and read current pricing first.",
+ "words": "hosted search as a service instantsearch api managed site search",
+ "image": "pictures/algolia.svg",
+ "links": [
+  "search-as-you-type",
+  "meilisearch",
+  "docsearch"
+ ],
+ "url": "https://www.algolia.com/doc/guides/get-started",
+ "pick": "Pick this to have good search soon and run no server.",
+ "ready": [
+  {
+   "name": "InstantSearch",
+   "by": "Algolia",
+   "url": "https://www.algolia.com/doc/guides/building-search-ui/what-is-instantsearch/js/",
+   "code": "https://github.com/algolia/instantsearch",
+   "licence": "MIT",
+   "note": "Search box, filters and results for Algolia."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you improve the results?",
+   "of": [
+    "pinned-results",
+    "synonyms",
+    "field-boost",
+    "fuzzy-search"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will changes reach it?",
+   "of": [
+    "transactional-outbox",
+    "job-queue"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

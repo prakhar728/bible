@@ -1,0 +1,37 @@
+{
+ "id": "klipper",
+ "topic": "cad-printing",
+ "name": "Klipper",
+ "when": "either",
+ "say": "Let a small computer run my printer",
+ "what": "Printer firmware that does the heavy maths on a computer such as a Raspberry Pi and leaves the timing to the printer’s board. Fast and very adjustable, but you set it up yourself.",
+ "tell": "Check the docs have a config for your exact board, back up the original firmware if you can, follow the config checks before the first move, and stay beside the printer while testing.",
+ "words": "firmware faster printing voron pressure advance config host",
+ "image": "pictures/klipper.svg",
+ "url": "https://www.klipper3d.org/Features.html",
+ "links": [
+  "raspberry-pi",
+  "input-shaping"
+ ],
+ "pick": "Pick this for speed and tinkering, with a spare small computer.",
+ "ready": [
+  {
+   "name": "Klipper",
+   "by": "Klipper project",
+   "url": "https://www.klipper3d.org/",
+   "code": "https://github.com/Klipper3d/klipper",
+   "licence": "GPL-3.0",
+   "note": "Firmware for many boards. GPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which web screen?",
+   "of": [
+    "mainsail",
+    "octoprint"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

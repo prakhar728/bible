@@ -1,0 +1,51 @@
+{
+ "id": "cura",
+ "topic": "cad-printing",
+ "name": "Cura",
+ "when": "either",
+ "say": "A slicer with a setting for everything",
+ "what": "UltiMaker’s free, open-source slicer, with profiles for many printers and hundreds of settings. The simple view hides most of them, so it can be gentle or deep.",
+ "tell": "Use a recent version: releases before 5.14.1 could run code from a booby-trapped project file. Choose your printer profile, stay with recommended settings at first, and check the layer view.",
+ "words": "ultimaker slicing software profiles plugins settings layer view",
+ "image": "pictures/cura.svg",
+ "url": "https://github.com/Ultimaker/Cura",
+ "links": [
+  "slicer",
+  "prusaslicer"
+ ],
+ "aka": [
+  "UltiMaker Cura"
+ ],
+ "pick": "Pick this if your printer’s guide already provides a Cura profile.",
+ "ready": [
+  {
+   "name": "Cura",
+   "by": "UltiMaker",
+   "url": "https://github.com/Ultimaker/Cura",
+   "code": "https://github.com/Ultimaker/Cura",
+   "licence": "LGPL-3.0",
+   "note": "Windows, Mac, Linux"
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you watch the print?",
+   "of": [
+    "octoprint",
+    "mainsail"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "overhang",
+    "first-layer",
+    "stringing",
+    "elephant-foot"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

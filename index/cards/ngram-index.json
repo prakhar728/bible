@@ -1,0 +1,23 @@
+{
+ "id": "ngram-index",
+ "topic": "search-tools",
+ "name": "N-gram indexing",
+ "when": "later",
+ "say": "Find it from a piece in the middle of a word",
+ "what": "Indexes short overlapping slices of each word, so “board” can find “keyboard”. It works without spaces or word rules, but the index grows a lot and matches get noisier.",
+ "tell": "Use it only on short fields that need part-word matching, such as names and codes. Start with slices of 3 letters. For matching only from the start of a word, use edge n-grams or prefix search, which is smaller.",
+ "words": "trigram substring partial match contains edge ngram infix middle of word",
+ "image": "pictures/ngram-index.svg",
+ "links": [
+  "search-tokenizer",
+  "cjk-search",
+  "autocomplete-index"
+ ],
+ "url": "https://www.elastic.co/docs/reference/text-analysis/analysis-ngram-tokenizer",
+ "try": {
+  "off": "pictures/ngram-index-off.svg",
+  "on": "pictures/ngram-index-on.svg",
+  "see": "Search for part of a word. Only the cut-up version can find \"board\" inside it."
+ },
+ "colour": "#74a9f7"
+}

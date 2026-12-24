@@ -1,0 +1,18 @@
+{
+ "id": "near-sign-message",
+ "topic": "near-deep",
+ "name": "NEAR message signing",
+ "when": "later",
+ "say": "Prove it’s me without paying anything",
+ "what": "The user’s wallet signs a short message meant for your app, off the chain and free, so your server knows they control that account. The standard is NEP-413. It proves identity, not permission to move money.",
+ "tell": "On the server, create a fresh random nonce, set your app as recipient, and verify the signature, the recipient, the nonce (once only, with an expiry) and that the key is a full access key on that account. Then start a normal session.",
+ "words": "nep-413 signmessage sign in off chain authentication wallet proof",
+ "image": "pictures/near-sign-message.svg",
+ "url": "https://github.com/near/NEPs/blob/master/neps/nep-0413.md",
+ "links": [
+  "sign-in-with-ethereum",
+  "near-connect",
+  "post-quantum"
+ ],
+ "colour": "#56c7c0"
+}

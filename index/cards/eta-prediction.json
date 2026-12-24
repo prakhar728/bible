@@ -1,0 +1,24 @@
+{
+ "id": "eta-prediction",
+ "topic": "delivery-logistics",
+ "name": "Arrival estimate",
+ "when": "now",
+ "say": "Tell the customer when the driver gets here",
+ "what": "A guess at arrival time from the route, traffic, the stops still ahead and how long each takes. It will sometimes be wrong, so show a range and update it.",
+ "tell": "Add travel time for the remaining legs to the time spent at each earlier stop. Show a window rather than a minute, refresh it as the driver moves, and correct your guesses against real arrivals. Once the driver is on the way, start with about a 30-minute window.",
+ "words": "eta estimated time of arrival when will it arrive prediction window",
+ "image": "pictures/eta-prediction.svg",
+ "links": [
+  "delivery-window",
+  "live-location-tracking",
+  "distance-matrix"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Estimated_time_of_arrival",
+ "try": {
+  "off": "pictures/eta-prediction-off.svg",
+  "on": "pictures/eta-prediction-on.svg",
+  "see": "Off, the customer can only guess. On, they get a time range."
+ },
+ "pick": "Pick this so people know when without watching a map.",
+ "colour": "#f5a25d"
+}

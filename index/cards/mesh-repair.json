@@ -1,0 +1,27 @@
+{
+ "id": "mesh-repair",
+ "topic": "cad-printing",
+ "name": "Watertight mesh",
+ "when": "later",
+ "say": "My model has holes and won’t slice right",
+ "what": "To print a shape, its surface must be closed, with no gaps or stray faces inside. Repair tools patch small faults, but may guess wrong on badly broken models.",
+ "tell": "Check the model is manifold (watertight) before slicing. Fix it in the design program if you have the source; otherwise use a repair tool, then compare the result with the original.",
+ "words": "manifold non-manifold broken stl gaps fix repair corrupted normals",
+ "image": "pictures/mesh-repair.svg",
+ "url": "https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135",
+ "links": [
+  "stl-file",
+  "mesh"
+ ],
+ "ready": [
+  {
+   "name": "MeshLab",
+   "by": "ISTI-CNR",
+   "url": "https://www.meshlab.net/",
+   "code": "https://github.com/cnr-isti-vclab/meshlab",
+   "licence": "GPL-3.0",
+   "note": "Cleans and heals meshes. GPL."
+  }
+ ],
+ "colour": "#f5a25d"
+}

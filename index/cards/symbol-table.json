@@ -1,0 +1,17 @@
+{
+ "id": "symbol-table",
+ "topic": "compilers",
+ "name": "Symbol table",
+ "when": "now",
+ "say": "Remember what every name refers to",
+ "what": "A lookup list from each name to what it is: its type, where it was declared, where it lives. Nested blocks need their own layers, or one x gets mistaken for another.",
+ "tell": "Keep a stack of scopes, each a map from name to details including the declaration's position. Look up from the innermost outwards. Report unknown names, duplicates and use before declaration, and reuse the table for editor features.",
+ "words": "variables names lookup declared undefined environment binding resolve",
+ "image": "pictures/symbol-table.svg",
+ "url": "https://en.wikipedia.org/wiki/Symbol_table",
+ "links": [
+  "type-checker-build",
+  "language-server"
+ ],
+ "colour": "#a793f5"
+}

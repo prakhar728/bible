@@ -1,0 +1,36 @@
+{
+ "id": "golden-test-language",
+ "topic": "compilers",
+ "name": "Example-file tests",
+ "when": "now",
+ "say": "Check old programs still give the same output",
+ "what": "A folder of small programs, each with its expected output or error saved beside it. Any change in behaviour shows up as a difference. Blindly accepting new output defeats it.",
+ "tell": "Keep one example per feature and per error message as a source file plus expected output file. One command runs them all and shows the difference; a separate flag updates them. Read every change to an expected file in review.",
+ "words": "golden file expected output folder of examples compiler regression approve",
+ "image": "pictures/golden-test-language.svg",
+ "url": "https://ro-che.info/articles/2017-12-04-golden-tests",
+ "links": [
+  "snapshot-test",
+  "golden-answers"
+ ],
+ "try": {
+  "off": "pictures/golden-test-language-off.svg",
+  "on": "pictures/golden-test-language-on.svg",
+  "see": "One change breaks one example. Off, nobody notices. On, that file turns red."
+ },
+ "aka": [
+  "Golden tests"
+ ],
+ "pick": "Start here: each example and error message saved as a file.",
+ "next": [
+  {
+   "ask": "What else would catch bugs?",
+   "of": [
+    "fuzz-testing",
+    "property-based-testing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}
