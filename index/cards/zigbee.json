@@ -1,0 +1,33 @@
+{
+ "id": "zigbee",
+ "topic": "hardware",
+ "name": "Zigbee",
+ "when": "either",
+ "say": "My far bulb can’t reach the hub",
+ "what": "A low-power wireless network for smart home devices. Mains-powered ones pass messages along, so the network reaches further than one radio. It needs a coordinator (a hub or USB stick), and busy Wi-Fi can interfere.",
+ "tell": "Use one Zigbee coordinator, add mains-powered devices between it and far ones so they can relay, and choose a channel away from busy Wi-Fi. Don’t expect battery devices to relay. Check that each device is supported by the hub before buying.",
+ "words": "wireless smart home hub coordinator bulbs repeater 802.15.4",
+ "image": "pictures/zigbee.svg",
+ "try": {
+  "off": "pictures/zigbee-off.svg",
+  "on": "pictures/zigbee-on.svg",
+  "see": "Off, the hub’s signal stops short. On, plugs pass it along to the bulb."
+ },
+ "links": [
+  "matter",
+  "mqtt",
+  "home-assistant"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Zigbee",
+ "colour": "#78cc8f",
+ "ready": [
+  {
+   "name": "Zigbee2MQTT",
+   "by": "Koen Kanters",
+   "url": "https://www.zigbee2mqtt.io",
+   "code": "https://github.com/Koenkk/zigbee2mqtt",
+   "licence": "GPL-3.0",
+   "note": "Use Zigbee devices without the maker’s hub."
+  }
+ ]
+}

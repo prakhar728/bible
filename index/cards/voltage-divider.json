@@ -1,0 +1,23 @@
+{
+ "id": "voltage-divider",
+ "topic": "hardware",
+ "name": "Voltage divider",
+ "when": "later",
+ "say": "My 5 volt sensor might fry this 3 volt pin",
+ "what": "Two resistors in a row that give out a fixed fraction of the voltage put in. Handy for shrinking a sensor’s signal to a safe level. It is for signals only: it can’t power anything.",
+ "tell": "To bring a slow 5 V signal down for a 3.3 V input, put 1k from the signal to the pin and 2k from the pin to ground, and connect the grounds. Don’t use a divider as a power supply. For fast or two-way signals use a level shifter.",
+ "words": "level shifting reduce voltage two resistors 5v to 3.3v potential divider analog sensor",
+ "image": "pictures/voltage-divider.svg",
+ "try": {
+  "off": "pictures/voltage-divider-off.svg",
+  "on": "pictures/voltage-divider-on.svg",
+  "see": "The chip allows 3.3 V. Off, 5 V hits it. On, two resistors share it out."
+ },
+ "links": [
+  "gpio",
+  "esp32",
+  "pull-up-resistor"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Voltage_divider",
+ "colour": "#78cc8f"
+}

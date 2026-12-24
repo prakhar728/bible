@@ -1,0 +1,28 @@
+{
+ "id": "stepper-motor",
+ "topic": "hardware",
+ "name": "Stepper motor",
+ "when": "either",
+ "say": "A motor that moves in exact little steps",
+ "what": "A motor that turns one fixed step at a time, so code can count its way to a position. It usually can’t tell if it slipped and missed steps. It needs a driver board, and motor and driver can get hot.",
+ "tell": "Drive the stepper through a driver board with its own power supply, never from GPIO pins. Set the driver’s current limit for the motor, ramp speed up and down, and home against a limit switch at start. Never unplug the motor while powered.",
+ "words": "precise rotation 3d printer cnc nema step driver a4988 28byj positioning",
+ "image": "pictures/stepper-motor.svg",
+ "links": [
+  "servo-motor",
+  "gpio",
+  "arduino"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Stepper_motor",
+ "colour": "#78cc8f",
+ "ready": [
+  {
+   "name": "FastAccelStepper",
+   "by": "Jochen Kiemes",
+   "url": "https://github.com/gin66/FastAccelStepper",
+   "code": "https://github.com/gin66/FastAccelStepper",
+   "licence": "MIT",
+   "note": "Arduino, ESP32, Pico. Fast, with ramps."
+  }
+ ]
+}

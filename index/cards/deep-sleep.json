@@ -1,0 +1,23 @@
+{
+ "id": "deep-sleep",
+ "topic": "hardware",
+ "name": "Deep sleep",
+ "when": "later",
+ "say": "Make the battery last months, not days",
+ "what": "The chip switches most of itself off and wakes on a timer or a signal. Battery devices live or die by this. Wi-Fi drops, and most memory is lost, so the program largely starts again.",
+ "tell": "Wake, do the job, save anything needed, then deep sleep until a timer or pin wakes it. Measure the current of the whole board, since regulators and LEDs keep drawing. Use a protected cell and the right charger: damaged or misused lithium batteries can catch fire.",
+ "words": "battery life low power saving sleep mode wake up timer drains fast",
+ "image": "pictures/deep-sleep.svg",
+ "try": {
+  "off": "pictures/deep-sleep-off.svg",
+  "on": "pictures/deep-sleep-on.svg",
+  "see": "Same battery. Off, always awake, it empties fast. On, it naps and lasts."
+ },
+ "links": [
+  "esp32",
+  "e-ink-display",
+  "motion-sensor"
+ ],
+ "url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/sleep_modes.html",
+ "colour": "#78cc8f"
+}

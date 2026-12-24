@@ -1,0 +1,33 @@
+{
+ "id": "button-debouncing",
+ "topic": "hardware",
+ "name": "Button debouncing",
+ "when": "now",
+ "say": "One press of my button counts many times",
+ "what": "A button’s metal contacts bounce for a few milliseconds, so a fast chip sees several presses. Debouncing waits until the signal settles. Wait too long and quick taps get missed.",
+ "tell": "Debounce physical buttons and switches: accept a new state only after it has stayed the same for a short time (Arduino’s example uses 50 milliseconds). Do it with timestamps, not delay(), so the rest of the program keeps running.",
+ "words": "bouncing contacts double press switch bounce multiple clicks flicker",
+ "image": "pictures/button-debouncing.svg",
+ "try": {
+  "off": "pictures/button-debouncing-off.svg",
+  "on": "pictures/button-debouncing-on.svg",
+  "see": "One press. Off, the bounces count as four. On, it counts once."
+ },
+ "links": [
+  "pull-up-resistor",
+  "debounce",
+  "gpio"
+ ],
+ "url": "https://docs.arduino.cc/built-in-examples/digital/Debounce/",
+ "colour": "#78cc8f",
+ "ready": [
+  {
+   "name": "Bounce2",
+   "by": "Thomas Ouellet Fredericks",
+   "url": "https://github.com/thomasfredericks/Bounce2",
+   "code": "https://github.com/thomasfredericks/Bounce2",
+   "licence": "MIT",
+   "note": "Arduino library for clean button reads."
+  }
+ ]
+}

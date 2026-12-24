@@ -1,0 +1,23 @@
+{
+ "id": "pull-up-resistor",
+ "topic": "hardware",
+ "name": "Pull-up resistor",
+ "when": "now",
+ "say": "My button reads random presses by itself",
+ "what": "A resistor that gently holds an input pin high while nothing else drives it. Without one the pin “floats” and reads noise. With it, pressing the button pulls the pin low, so pressed reads as 0.",
+ "tell": "Never leave an input floating. Use the chip’s built-in pull-up where it has one (Arduino: pinMode(pin, INPUT_PULLUP)), wire the button from the pin to ground and treat LOW as pressed. Otherwise add an external resistor (start with about 10k).",
+ "words": "floating pin noise ghost input_pullup pull down button reads randomly",
+ "image": "pictures/pull-up-resistor.svg",
+ "try": {
+  "off": "pictures/pull-up-resistor-off.svg",
+  "on": "pictures/pull-up-resistor-on.svg",
+  "see": "Watch the number. Off, it jumps around. On, it changes only when pressed."
+ },
+ "links": [
+  "button-debouncing",
+  "gpio",
+  "i2c"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Pull-up_resistor",
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "gpio",
+ "topic": "hardware",
+ "name": "GPIO",
+ "when": "now",
+ "say": "The pins I plug buttons and lights into",
+ "what": "General-purpose input/output pins: your code can set each one to read a signal or to send one. They carry only a little current, and too high a voltage can destroy the board.",
+ "tell": "List each GPIO pin, whether it is an input or output, and what connects to it, using the board’s own pin numbers. Check the board’s voltage limit. Give LEDs a resistor, and drive motors, relays and strips through a driver, never straight from a pin.",
+ "words": "pins header inputs outputs general purpose input output wiring digital pin",
+ "image": "pictures/gpio.svg",
+ "links": [
+  "pull-up-resistor",
+  "relay",
+  "pwm"
+ ],
+ "url": "https://en.wikipedia.org/wiki/General-purpose_input/output",
+ "colour": "#78cc8f",
+ "ready": [
+  {
+   "name": "gpiozero",
+   "by": "Ben Nuttall and Dave Jones",
+   "url": "https://gpiozero.readthedocs.io",
+   "code": "https://github.com/gpiozero/gpiozero",
+   "licence": "BSD-3-Clause",
+   "note": "Python, for Raspberry Pi. Very readable."
+  }
+ ]
+}

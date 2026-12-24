@@ -1,0 +1,26 @@
+{
+ "id": "motion-sensor",
+ "topic": "hardware",
+ "name": "Motion sensor",
+ "when": "now",
+ "say": "Turn the light on when someone walks in",
+ "what": "Usually a passive infrared (PIR) sensor, which notices warm things moving across its view. Someone sitting very still can seem to have left, and heaters or pets can set it off.",
+ "tell": "When motion is detected turn the light on, and restart an off timer on every new movement (start with about 5 minutes, longer where people sit still). Let a manual switch override it, and don’t rely on a PIR alone for safety or security. For mains lights, use a certified smart bulb or switch, or an electrician.",
+ "words": "pir passive infrared occupancy automatic light movement detector security",
+ "image": "pictures/motion-sensor.svg",
+ "try": {
+  "off": "pictures/motion-sensor-off.svg",
+  "on": "pictures/motion-sensor-on.svg",
+  "see": "They walk in. Off, the room stays dark. On, the sensor sees them and lights up."
+ },
+ "links": [
+  "home-assistant",
+  "relay",
+  "deep-sleep"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Passive_infrared_sensor",
+ "colour": "#78cc8f",
+ "aka": [
+  "PIR sensor"
+ ]
+}

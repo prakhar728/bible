@@ -1,0 +1,22 @@
+{
+ "id": "i2c",
+ "topic": "hardware",
+ "name": "I2C",
+ "when": "later",
+ "say": "Hook several sensors up with two wires",
+ "what": "A way for chips on one board to talk over two shared wires, one for data and one for the clock. Each device has an address, so two with the same address clash. It is meant for short distances.",
+ "tell": "Put all I2C devices on the same SDA and SCL lines with a common ground and matching voltage. Make sure there are pull-up resistors (many breakout boards include them). Scan for addresses first, and resolve any clash. Keep the wires short.",
+ "words": "iic two wire bus sda scl sensors oled display address serial",
+ "image": "pictures/i2c.svg",
+ "links": [
+  "gpio",
+  "pull-up-resistor",
+  "esp32"
+ ],
+ "url": "https://en.wikipedia.org/wiki/I%C2%B2C",
+ "colour": "#78cc8f",
+ "aka": [
+  "IIC",
+  "Inter-Integrated Circuit"
+ ]
+}

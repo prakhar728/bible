@@ -1,0 +1,44 @@
+{
+ "id": "addressable-led-strip",
+ "topic": "hardware",
+ "name": "Addressable LED strip",
+ "when": "either",
+ "say": "Lights where each dot gets its own colour",
+ "what": "A strip where every LED has a tiny chip, so one data wire can colour each one separately. Long strips draw a lot of current: thin wires or a weak supply can overheat and start a fire.",
+ "tell": "Budget up to 60 mA per LED (5 V RGB, such as WS2812B) at full white; size the supply and wires to match, limit brightness and add a fuse. Fit a 500–1000 µF capacitor across power, a 300–500 ohm resistor in the data line, a common ground and, for 3.3 V boards, a level shifter. Use a certified ready-made mains power supply.",
+ "words": "neopixel ws2812 ws2812b rgb rainbow individually addressable pixels sk6812 argb",
+ "image": "pictures/addressable-led-strip.svg",
+ "try": {
+  "off": "pictures/addressable-led-strip-off.svg",
+  "on": "pictures/addressable-led-strip-on.svg",
+  "see": "Off, an ordinary strip: all one colour. On, every dot has its own."
+ },
+ "links": [
+  "pwm",
+  "esp32",
+  "smart-plug"
+ ],
+ "url": "https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices",
+ "colour": "#78cc8f",
+ "aka": [
+  "NeoPixel"
+ ],
+ "ready": [
+  {
+   "name": "WLED",
+   "by": "Aircoookie and community",
+   "url": "https://kno.wled.ge",
+   "code": "https://github.com/wled/WLED",
+   "licence": "EUPL-1.2",
+   "note": "ESP32 firmware with effects and an app."
+  },
+  {
+   "name": "FastLED",
+   "by": "FastLED team",
+   "url": "https://github.com/FastLED/FastLED",
+   "code": "https://github.com/FastLED/FastLED",
+   "licence": "MIT",
+   "note": "Code your own effects on many boards."
+  }
+ ]
+}

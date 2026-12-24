@@ -1,0 +1,23 @@
+{
+ "id": "pwm",
+ "topic": "hardware",
+ "name": "PWM",
+ "when": "now",
+ "say": "Dim a light instead of just on or off",
+ "what": "Pulse-width modulation switches a pin on and off very fast. Changing how much of the time it is on changes the average power, so lights dim and motors slow. The pin itself is still only fully on or off.",
+ "tell": "Use a PWM-capable pin to set brightness or motor speed (Arduino: analogWrite with 0 to 255). Pick a frequency high enough that nobody sees flicker or hears whine. Drive anything bigger than a small LED through a transistor or motor driver.",
+ "words": "dimming brightness motor speed duty cycle analogwrite pulse width fade led",
+ "image": "pictures/pwm.svg",
+ "try": {
+  "off": "pictures/pwm-off.svg",
+  "on": "pictures/pwm-on.svg",
+  "see": "Off, the light is only full or dark. On, it can sit anywhere in between."
+ },
+ "links": [
+  "servo-motor",
+  "gpio",
+  "addressable-led-strip"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Pulse-width_modulation",
+ "colour": "#78cc8f"
+}

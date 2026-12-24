@@ -1,0 +1,18 @@
+{
+ "id": "mqtt",
+ "topic": "hardware",
+ "name": "MQTT",
+ "when": "later",
+ "say": "Let my sensors send readings to my phone",
+ "what": "A lightweight messaging system for small devices. They publish messages to named topics on a middleman called a broker, which passes them to whoever subscribed. Without passwords and encryption, others can listen in.",
+ "tell": "Run a broker and give topics a clear pattern such as home/kitchen/temperature. Require a username and password, use TLS beyond a trusted network, keep the latest state as a retained message, set a last-will message to show a device is offline and never expose the broker openly.",
+ "words": "publish subscribe broker topics iot messaging telemetry mosquitto",
+ "image": "pictures/mqtt.svg",
+ "links": [
+  "home-assistant",
+  "esp32",
+  "zigbee"
+ ],
+ "url": "https://mqtt.org/",
+ "colour": "#78cc8f"
+}

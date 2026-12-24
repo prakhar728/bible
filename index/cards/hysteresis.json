@@ -1,0 +1,23 @@
+{
+ "id": "hysteresis",
+ "topic": "hardware",
+ "name": "Hysteresis",
+ "when": "now",
+ "say": "Stop my heater clicking on and off nonstop",
+ "what": "Switching on at one level and off at a different one, so tiny wobbles around the target don’t flip the switch over and over. A wider gap means fewer clicks but bigger swings in temperature.",
+ "tell": "Never switch a heater, fan or pump on a single threshold. Turn on below one value and off above a higher one (start with about 1 °C apart), and add a minimum on and off time. For heating, keep an independent cut-off in case the sensor or code fails. Switch mains only with a certified product or an electrician.",
+ "words": "thermostat flapping rapid switching two thresholds chatter on off gap",
+ "image": "pictures/hysteresis.svg",
+ "try": {
+  "off": "pictures/hysteresis-off.svg",
+  "on": "pictures/hysteresis-on.svg",
+  "see": "Same wobbly temperature. Off, the heater flaps. On, it switches twice."
+ },
+ "links": [
+  "relay",
+  "motion-sensor",
+  "button-debouncing"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Hysteresis",
+ "colour": "#78cc8f"
+}

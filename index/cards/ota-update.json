@@ -1,0 +1,32 @@
+{
+ "id": "ota-update",
+ "topic": "hardware",
+ "name": "Over-the-air update",
+ "when": "later",
+ "say": "Update the gadget without plugging it in",
+ "what": "Sending new software to a device over its wireless link, with no cable. A bad update or a power cut can leave it dead, and an unprotected one lets strangers install their own code.",
+ "tell": "Keep the old version until the new one has started properly, and roll back if it hasn’t. Require a password or signed images over an encrypted link, show the running version, and keep a way to reflash by cable (ESP32: two OTA app partitions with rollback).",
+ "words": "ota wireless firmware update flashing remote upload wifi new version",
+ "image": "pictures/ota-update.svg",
+ "links": [
+  "esp32",
+  "rollback",
+  "watchdog"
+ ],
+ "url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/ota.html",
+ "colour": "#78cc8f",
+ "aka": [
+  "OTA update",
+  "FOTA"
+ ],
+ "ready": [
+  {
+   "name": "ElegantOTA",
+   "by": "Ayush Sharma",
+   "url": "https://github.com/ayushsharma82/ElegantOTA",
+   "code": "https://github.com/ayushsharma82/ElegantOTA",
+   "licence": "AGPL-3.0",
+   "note": "AGPL. Web upload, no HTTPS itself. Pro paid."
+  }
+ ]
+}
