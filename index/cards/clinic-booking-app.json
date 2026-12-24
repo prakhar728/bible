@@ -1,0 +1,66 @@
+{
+ "id": "clinic-booking-app",
+ "topic": "industry-apps",
+ "name": "Clinic booking",
+ "when": "either",
+ "say": "Let patients book a doctor’s appointment",
+ "what": "Patients pick a clinician and time; the clinic gets a diary that isn’t double-filled. Even the reason for a visit is health data, and urgent cases must not wait in an online queue.",
+ "tell": "Collect the least you can, encrypt it, limit which staff see it and log access. Say clearly what to do in an emergency before the form. Don’t put the visit reason in texts or emails. Health-data law differs by country (HIPAA in the US, GDPR in the EU and UK): have a professional check before launch.",
+ "words": "doctor dentist physio patient appointment surgery practice health visit",
+ "image": "pictures/clinic-booking-app.svg",
+ "try": {
+  "off": "pictures/clinic-booking-app-off.svg",
+  "on": "pictures/clinic-booking-app-on.svg",
+  "see": "Off, everyone comes at nine and waits. On, each has their own time."
+ },
+ "ready": [
+  {
+   "name": "OpenEMR",
+   "by": "OpenEMR community",
+   "url": "https://www.open-emr.org/",
+   "code": "https://github.com/openemr/openemr",
+   "licence": "GPL-3.0",
+   "note": "Full medical records with scheduling. GPL."
+  }
+ ],
+ "links": [
+  "telehealth-visit",
+  "patient-portal",
+  "appointment-triage"
+ ],
+ "pick": "Pick this for health visits. It is regulated: check your country.",
+ "url": "https://en.wikipedia.org/wiki/Medical_practice_management_software",
+ "next": [
+  {
+   "ask": "How will patients get a time?",
+   "of": [
+    "availability-calendar",
+    "booking-request",
+    "recurring-appointment"
+   ]
+  },
+  {
+   "ask": "How will you remind them?",
+   "of": [
+    "sms-alert",
+    "push-notification",
+    "calendar-invite"
+   ]
+  },
+  {
+   "ask": "Which privacy law applies?",
+   "of": [
+    "special-category-data",
+    "hipaa"
+   ]
+  },
+  {
+   "ask": "Who on the team sees what?",
+   "of": [
+    "roles-and-permissions",
+    "row-level-security"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

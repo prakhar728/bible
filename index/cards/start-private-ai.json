@@ -1,0 +1,74 @@
+{
+ "id": "start-private-ai",
+ "topic": "start-here",
+ "name": "A private AI app",
+ "when": "either",
+ "say": "AI that doesn't leak what I type",
+ "what": "A model that works without handing your words to strangers. It can run on your own device or server, or in sealed hardware you can check. Each trades strength, cost or trust.",
+ "tell": "Build an AI feature where the text stays private. Say who must not see it. Prefer running the model on the device or our own server; otherwise use a provider whose data terms we have read, or sealed hardware that can be verified. Keep prompts out of logs.",
+ "words": "local llm offline confidential on device no training self host secret",
+ "image": "pictures/start-private-ai.svg",
+ "links": [
+  "start-ai-app",
+  "start-privacy-product",
+  "start-local-ai"
+ ],
+ "pick": "Pick this if what people type is sensitive.",
+ "next": [
+  {
+   "ask": "Where will the model run?",
+   "of": [
+    "on-device-model",
+    "local-models",
+    "browser-inference",
+    "self-hosted-model",
+    "private-inference",
+    "tee-inference",
+    "private-cloud-compute",
+    "air-gapped-ai"
+   ]
+  },
+  {
+   "ask": "What runs it?",
+   "of": [
+    "ollama",
+    "llama-cpp",
+    "vllm",
+    "webllm",
+    "transformers-js",
+    "apple-foundation-models",
+    "litert-lm",
+    "mlx",
+    "tinfoil",
+    "privatemode"
+   ]
+  },
+  {
+   "ask": "What else must stay private?",
+   "of": [
+    "private-rag",
+    "private-chat-memory",
+    "pii-redaction",
+    "anonymous-ai-access",
+    "federated-learning",
+    "permission-aware-rag"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "prompt-logging",
+    "zero-data-retention",
+    "no-training-optout",
+    "embedding-inversion",
+    "remote-attestation",
+    "gpu-memory-need",
+    "model-licence",
+    "training-data-extraction"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

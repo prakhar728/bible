@@ -1,0 +1,24 @@
+{
+ "id": "self-check-prompt",
+ "topic": "prompt-craft",
+ "name": "Ask it to check",
+ "when": "either",
+ "say": "Make it double-check before answering",
+ "what": "Adding a line that asks the model to test its answer against named criteria before finishing. It can catch slips in sums and code. Some newer models already check, and extra asking just adds time and cost.",
+ "tell": "End the request with: before you finish, check the answer against these points, then list them. For code, have it run the tests. Compare with and without the line on your model, and drop it if results don't change.",
+ "words": "verify double check proofread review its own work mistakes wrong sums reflect",
+ "image": "pictures/self-check-prompt.svg",
+ "links": [
+  "chain-of-thought",
+  "evaluator-optimizer",
+  "retry-with-feedback"
+ ],
+ "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+ "pick": "Pick this for sums, code and anything with a clear test.",
+ "try": {
+  "off": "pictures/self-check-prompt-off.svg",
+  "on": "pictures/self-check-prompt-on.svg",
+  "see": "The same sum. On, it looks again and fixes the slip before handing it over."
+ },
+ "colour": "#a793f5"
+}

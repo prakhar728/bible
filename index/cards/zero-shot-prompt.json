@@ -1,0 +1,30 @@
+{
+ "id": "zero-shot-prompt",
+ "topic": "prompt-craft",
+ "name": "Zero-shot prompting",
+ "when": "either",
+ "say": "Just ask it, without showing examples",
+ "what": "Asking with instructions only and no worked examples. It's quick and doesn't push the model towards copying. Official advice differs on when to add examples, so try both on your own task.",
+ "tell": "Start with clear instructions and no examples. Run it on several real inputs. If the format or judgement is off, add a few varied examples that match the instructions exactly, then compare the two.",
+ "words": "no examples cold plain ask direct first try",
+ "image": "pictures/zero-shot-prompt.svg",
+ "links": [
+  "few-shot",
+  "clear-instructions",
+  "prompt-testing"
+ ],
+ "url": "https://developers.openai.com/api/docs/guides/reasoning-best-practices",
+ "pick": "Try this first; add examples if the output misses.",
+ "next": [
+  {
+   "ask": "Not good enough? What next?",
+   "of": [
+    "few-shot",
+    "clear-instructions",
+    "prompt-chaining",
+    "fine-tuning"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,75 @@
+{
+ "id": "event-ticketing-app",
+ "topic": "industry-apps",
+ "name": "Event tickets",
+ "when": "either",
+ "say": "Sell tickets and check them at the door",
+ "what": "People buy a ticket, get a code and are scanned in once. The rush when sales open, copied screenshots, bots and refunds for a cancelled show are where it goes wrong.",
+ "tell": "Hold seats for a few minutes during payment, then release them. Give each ticket a unique unguessable code and accept it once. Offline door scanners can’t see each other’s scans until they sync, so give each door its own tickets or accept that risk. Set refund and transfer rules before selling; consumer law differs by country.",
+ "words": "tickets concert conference gig admission box office sell entry eventbrite alternative",
+ "image": "pictures/event-ticketing-app.svg",
+ "try": {
+  "off": "pictures/event-ticketing-app-off.svg",
+  "on": "pictures/event-ticketing-app-on.svg",
+  "see": "A copied ticket. Off, it gets in twice. On, the second scan is refused."
+ },
+ "ready": [
+  {
+   "name": "Hi.Events",
+   "by": "Hi.Events",
+   "url": "https://hi.events/",
+   "code": "https://github.com/HiEventsDev/Hi.Events",
+   "licence": "AGPL-3.0",
+   "note": "AGPL plus footer credit. Some parts paid."
+  },
+  {
+   "name": "pretix",
+   "by": "pretix team",
+   "url": "https://pretix.eu/",
+   "code": "https://github.com/pretix/pretix",
+   "licence": "AGPL-3.0",
+   "note": "AGPL plus terms: keep the pretix credit."
+  }
+ ],
+ "links": [
+  "inventory-reservation",
+  "qr-check-in",
+  "bot-abuse"
+ ],
+ "pick": "Pick this if places are limited and checked at a door.",
+ "next": [
+  {
+   "ask": "Who on the team sees what?",
+   "of": [
+    "roles-and-permissions",
+    "row-level-security"
+   ]
+  },
+  {
+   "ask": "How do you survive the rush?",
+   "of": [
+    "waiting-room",
+    "queue-load-leveling",
+    "autoscaling"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you check them in?",
+   "of": [
+    "qr-check-in",
+    "wallet-pass"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "bot-abuse",
+    "card-testing-attack",
+    "chargeback"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

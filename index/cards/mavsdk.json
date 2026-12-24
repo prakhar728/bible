@@ -1,0 +1,37 @@
+{
+ "id": "mavsdk",
+ "topic": "wearable-drone",
+ "name": "MAVSDK",
+ "when": "either",
+ "say": "Fly the drone from my own code",
+ "what": "A library for programs that command drones speaking MAVLink: read telemetry, run missions and move. Available in C++, Python and other languages. Your code can make it fly, so bugs have real effects.",
+ "tell": "Use MAVSDK for your language to connect, wait for a healthy position and then command. Handle lost connections and refused commands. Run every script in a simulator first, and keep a pilot able to take over.",
+ "words": "drone programming api library offboard control script",
+ "image": "pictures/mavsdk.svg",
+ "url": "https://mavsdk.mavlink.io/main/en/",
+ "links": [
+  "mavlink",
+  "drone-simulator",
+  "companion-computer"
+ ],
+ "pick": "Easier to learn than ROS when you only need to command it.",
+ "ready": [
+  {
+   "name": "MAVSDK-Python",
+   "by": "MAVSDK team",
+   "url": "https://mavsdk.mavlink.io/main/en/",
+   "code": "https://github.com/mavlink/MAVSDK-Python",
+   "licence": "BSD-3-Clause",
+   "note": "Python wrapper. Good for first scripts."
+  },
+  {
+   "name": "MAVSDK",
+   "by": "MAVSDK team",
+   "url": "https://mavsdk.mavlink.io/main/en/",
+   "code": "https://github.com/mavlink/MAVSDK",
+   "licence": "BSD-3-Clause",
+   "note": "C++ core, also for onboard use."
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,73 @@
+{
+ "id": "start-health-app",
+ "topic": "start-here",
+ "name": "A health or fitness app",
+ "when": "either",
+ "say": "Track workouts, sleep or symptoms",
+ "what": "It records something about a body. That data is sensitive, and in many countries an app that diagnoses or advises treatment is regulated like a medical device.",
+ "tell": "Build a health or fitness app. First decide: does it only record and show, or does it advise? Collect the least data possible, lock it down, and let people export and delete it. Don't give medical advice. Rules differ by country: have a professional check.",
+ "words": "fitness workout wellness medical tracker steps diet period patient",
+ "image": "pictures/start-health-app.svg",
+ "links": [
+  "start-phone-app",
+  "health-app"
+ ],
+ "pick": "Pick this if it holds facts about someone's body.",
+ "next": [
+  {
+   "ask": "What kind of app?",
+   "of": [
+    "health-app",
+    "self-tracking",
+    "workout-plan",
+    "habit-tracker",
+    "food-diary",
+    "symptom-log",
+    "medication-reminder",
+    "cycle-tracking",
+    "telehealth-visit",
+    "patient-portal",
+    "clinical-trial-app"
+   ]
+  },
+  {
+   "ask": "Where do the numbers come from?",
+   "of": [
+    "health-data-sync",
+    "healthkit",
+    "health-connect",
+    "wearable-api",
+    "step-count",
+    "continuous-glucose",
+    "fhir",
+    "smart-on-fhir"
+   ]
+  },
+  {
+   "ask": "Which rules might apply?",
+   "of": [
+    "wellness-vs-medical",
+    "medical-device-software",
+    "hipaa",
+    "special-category-data",
+    "gdpr",
+    "clinical-disclaimer"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "encryption-at-rest",
+    "health-data-export",
+    "account-deletion",
+    "informed-consent",
+    "emergency-escalation",
+    "health-accessibility",
+    "privacy-policy",
+    "privacy-label"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,60 @@
+{
+ "id": "restaurant-app",
+ "topic": "industry-apps",
+ "name": "Restaurant app",
+ "when": "either",
+ "say": "Let people order food from my place",
+ "what": "Customers see your menu, order and often pay; the order lands with your staff. The hard part is the busy hour: sold-out dishes, honest waiting times and changes after ordering.",
+ "tell": "Build one flow first: menu, basket, pick-up or delivery time, payment, then a ticket for the kitchen. Let staff mark a dish sold out or pause ordering in one tap. Show allergens before ordering; the law on this differs by country.",
+ "words": "food ordering takeaway cafe bistro diner eatery online orders pizza shop",
+ "image": "pictures/restaurant-app.svg",
+ "ready": [
+  {
+   "name": "TastyIgniter",
+   "by": "TastyIgniter",
+   "url": "https://tastyigniter.com/",
+   "code": "https://github.com/tastyigniter/TastyIgniter",
+   "licence": "MIT",
+   "note": "PHP. Orders and tables. Keep it updated."
+  }
+ ],
+ "links": [
+  "menu-qr",
+  "allergen-labelling",
+  "table-booking-app"
+ ],
+ "pick": "Pick this if food orders are the main thing you sell.",
+ "url": "https://en.wikipedia.org/wiki/Online_food_ordering",
+ "next": [
+  {
+   "ask": "How will people get the food?",
+   "of": [
+    "click-and-collect",
+    "local-delivery"
+   ]
+  },
+  {
+   "ask": "How does the kitchen see orders?",
+   "of": [
+    "kitchen-display",
+    "order-management"
+   ]
+  },
+  {
+   "ask": "How will they pay?",
+   "of": [
+    "payment-provider",
+    "payment-link",
+    "card-present"
+   ]
+  },
+  {
+   "ask": "Who on the team sees what?",
+   "of": [
+    "roles-and-permissions",
+    "row-level-security"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

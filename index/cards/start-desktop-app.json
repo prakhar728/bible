@@ -1,0 +1,78 @@
+{
+ "id": "start-desktop-app",
+ "topic": "start-here",
+ "name": "A desktop app",
+ "when": "either",
+ "say": "A real program on my computer",
+ "what": "A program you install on Windows, Mac or Linux. It can reach files and run in the background. The catch: you must package, sign and update it on every system you support.",
+ "tell": "Build a desktop app. Ask which operating systems it must run on and what it needs that a web page cannot do. Choose a toolkit to match, and plan installing, code signing and updates from the first release.",
+ "words": "mac app windows program linux software native application exe",
+ "image": "pictures/start-desktop-app.svg",
+ "links": [
+  "start-web-app",
+  "start-command-tool"
+ ],
+ "pick": "Pick this if it needs your files or runs all day.",
+ "next": [
+  {
+   "ask": "How will you build it?",
+   "of": [
+    "desktop-framework",
+    "tauri",
+    "electron",
+    "swiftui",
+    "winui",
+    "flutter-desktop",
+    "compose-desktop",
+    "avalonia",
+    "wails",
+    "qt",
+    "progressive-web-app"
+   ]
+  },
+  {
+   "ask": "Where does it sit on screen?",
+   "of": [
+    "menu-bar-app",
+    "raycast-extension",
+    "desktop-widget",
+    "frameless-window",
+    "multi-window",
+    "global-hotkey",
+    "always-on-top"
+   ]
+  },
+  {
+   "ask": "How will people get it?",
+   "of": [
+    "installer",
+    "store-vs-direct",
+    "homebrew-cask",
+    "winget",
+    "msix",
+    "microsoft-store",
+    "flatpak",
+    "appimage",
+    "portable-app"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "code-signing",
+    "notarization",
+    "windows-code-signing",
+    "smartscreen",
+    "auto-update",
+    "app-data-folder",
+    "file-association",
+    "launch-at-login",
+    "window-state",
+    "single-instance",
+    "licence-key"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

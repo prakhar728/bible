@@ -1,0 +1,41 @@
+{
+ "id": "legal-intake-app",
+ "topic": "industry-apps",
+ "name": "Client intake",
+ "when": "either",
+ "say": "Collect a new client’s details and facts",
+ "what": "A guided form gathers who they are and what happened before the first meeting. A law firm must check for conflicts of interest, and the form must not look like legal advice.",
+ "tell": "Ask names of all parties early and run a conflict check before details. State that sending the form doesn’t make them a client and isn’t advice. Show urgent deadlines to a person the same day; never calculate them for the user. A lawyer approves the questions and wording.",
+ "words": "law firm solicitor lawyer new enquiry onboarding questionnaire conflict check case",
+ "image": "pictures/legal-intake-app.svg",
+ "links": [
+  "accountant-portal",
+  "multi-step-form",
+  "e-signature"
+ ],
+ "pick": "Pick this if first enquiries arrive half-complete by phone or email.",
+ "next": [
+  {
+   "ask": "How are the questions asked?",
+   "of": [
+    "multi-step-form",
+    "contact-form"
+   ]
+  },
+  {
+   "ask": "Where do enquiries go?",
+   "of": [
+    "crm",
+    "support-ticket"
+   ]
+  },
+  {
+   "ask": "Who on the team sees what?",
+   "of": [
+    "roles-and-permissions",
+    "row-level-security"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

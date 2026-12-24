@@ -1,0 +1,61 @@
+{
+ "id": "charity-app",
+ "topic": "industry-apps",
+ "name": "Charity app",
+ "when": "either",
+ "say": "Take donations and thank people",
+ "what": "Keeps donors, gifts, campaigns and receipts, so supporters give again. Money given for one purpose may have to be spent on it, and fundraising and tax-relief rules differ by country.",
+ "tell": "Offer one-off and monthly gifts with a few suggested sums and a free choice; never pre-tick monthly. Record what each gift was for and the donor’s permission to be contacted. Send a receipt at once. Use a payment provider so card numbers never touch you; an accountant checks tax relief.",
+ "words": "nonprofit ngo fundraising donors supporters campaigns giving gift aid",
+ "image": "pictures/charity-app.svg",
+ "ready": [
+  {
+   "name": "CiviCRM",
+   "by": "CiviCRM community",
+   "url": "https://civicrm.org/",
+   "code": "https://github.com/civicrm/civicrm-core",
+   "licence": "AGPL-3.0",
+   "note": "Donors, gifts and campaigns. AGPL."
+  }
+ ],
+ "links": [
+  "donation-button",
+  "crm",
+  "consent-record"
+ ],
+ "pick": "Pick this if you must remember donors, not just take money.",
+ "next": [
+  {
+   "ask": "How will people give?",
+   "of": [
+    "donation-button",
+    "payment-link",
+    "subscription",
+    "qr-payment"
+   ]
+  },
+  {
+   "ask": "How do you keep in touch?",
+   "of": [
+    "digest-email",
+    "newsletter-signup"
+   ]
+  },
+  {
+   "ask": "Who on the team sees what?",
+   "of": [
+    "roles-and-permissions",
+    "row-level-security"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "card-testing-attack",
+    "chargeback"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

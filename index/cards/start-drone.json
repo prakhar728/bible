@@ -1,0 +1,67 @@
+{
+ "id": "start-drone",
+ "topic": "start-here",
+ "name": "A drone",
+ "when": "either",
+ "say": "I want to build a drone",
+ "what": "A flying robot built from a frame, motors, a flight controller, a radio and a battery. Crashes are normal while learning, spinning propellers cut, and flying rules differ by country.",
+ "tell": "Check your local flying rules first. Practise in a simulator, then fit and test everything with the propellers off. Set what happens when the radio signal is lost before the first flight.",
+ "words": "quadcopter fpv uav multirotor flying camera propeller build",
+ "image": "pictures/start-drone.svg",
+ "links": [
+  "start-robot",
+  "start-gadget",
+  "drone-build"
+ ],
+ "pick": "Pick this if it has to fly.",
+ "next": [
+  {
+   "ask": "What should it do?",
+   "of": [
+    "drone-build",
+    "fpv-video",
+    "waypoint-mission",
+    "return-to-home",
+    "mavsdk",
+    "companion-computer",
+    "drone-simulator"
+   ]
+  },
+  {
+   "ask": "Which flight firmware?",
+   "of": [
+    "betaflight",
+    "ardupilot",
+    "px4"
+   ]
+  },
+  {
+   "ask": "Which parts need choosing?",
+   "of": [
+    "drone-frame",
+    "motor-propeller-match",
+    "drone-esc",
+    "drone-flight-controller",
+    "rc-link",
+    "lipo-battery",
+    "gps-module",
+    "optical-flow-sensor"
+   ]
+  },
+  {
+   "ask": "How do you keep it safe?",
+   "of": [
+    "drone-rules",
+    "drone-preflight",
+    "drone-failsafe",
+    "propeller-guard",
+    "lipo-safety",
+    "drone-remote-id",
+    "geofence-drone",
+    "flight-log"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

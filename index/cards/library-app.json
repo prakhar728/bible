@@ -1,0 +1,53 @@
+{
+ "id": "library-app",
+ "topic": "industry-apps",
+ "name": "Library app",
+ "when": "either",
+ "say": "Lend things out and know who has them",
+ "what": "A catalogue, loans, due dates, holds and returns, whether for books, toys or tools. What someone borrowed is private, so don’t keep that history longer than you need.",
+ "tell": "Give every copy its own barcode, separate from the title. Scan to lend and return, remind before the due date and queue holds fairly. By default forget who borrowed an item once it is back and settled. Public libraries usually want an established system such as Koha.",
+ "words": "catalogue borrow lend loans returns overdue books lending library",
+ "image": "pictures/library-app.svg",
+ "url": "https://en.wikipedia.org/wiki/Integrated_library_system",
+ "links": [
+  "checkout-system",
+  "hold-queue",
+  "car-rental-app"
+ ],
+ "pick": "Pick this when the same items go out and come back, usually free.",
+ "ready": [
+  {
+   "name": "Koha",
+   "by": "Koha community",
+   "url": "https://koha-community.org/",
+   "code": "https://github.com/Koha-Community/Koha",
+   "licence": "GPL-3.0",
+   "note": "For real libraries. Self-host. GPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How are copies scanned?",
+   "of": [
+    "barcode-scanner",
+    "qr-code"
+   ]
+  },
+  {
+   "ask": "How will you chase returns?",
+   "of": [
+    "reminder",
+    "digest-email",
+    "sms-alert"
+   ]
+  },
+  {
+   "ask": "Who on the team sees what?",
+   "of": [
+    "roles-and-permissions",
+    "row-level-security"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

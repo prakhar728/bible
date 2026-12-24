@@ -1,0 +1,44 @@
+{
+ "id": "accountant-portal",
+ "topic": "industry-apps",
+ "name": "Client portal",
+ "when": "either",
+ "say": "Clients send me documents and see progress",
+ "what": "A private login where clients of an accountant, adviser or agency upload files, sign, answer questions and see what’s still missing. It replaces sensitive attachments sent by email.",
+ "tell": "Each client sees only their own area; require two-step sign-in for staff and clients. Show a checklist of what is missing with due dates, and remind automatically. Scan uploads, encrypt storage, log every view and download. How long records must be kept depends on country and profession.",
+ "words": "accountant bookkeeper tax documents secure documents clients adviser agency",
+ "image": "pictures/accountant-portal.svg",
+ "url": "https://en.wikipedia.org/wiki/Client_portal",
+ "links": [
+  "file-upload-scanning",
+  "audit-log",
+  "legal-intake-app"
+ ],
+ "pick": "Pick this if you keep chasing clients for paperwork.",
+ "next": [
+  {
+   "ask": "How do files come in?",
+   "of": [
+    "file-upload",
+    "presigned-url",
+    "document-scanner"
+   ]
+  },
+  {
+   "ask": "How are things signed?",
+   "of": [
+    "e-signature",
+    "pades-signature",
+    "qualified-signature"
+   ]
+  },
+  {
+   "ask": "Who on the team sees what?",
+   "of": [
+    "roles-and-permissions",
+    "row-level-security"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

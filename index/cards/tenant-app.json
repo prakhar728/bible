@@ -1,0 +1,42 @@
+{
+ "id": "tenant-app",
+ "topic": "industry-apps",
+ "name": "Tenant app",
+ "when": "either",
+ "say": "Tenants report a leak and track the fix",
+ "what": "One place for renters and landlord: repair requests with photos, rent records, documents and notices. It only helps if someone answers, and it doesn’t replace a legal notice unless the law allows.",
+ "tell": "Start with repairs: photo, room, urgency, then states the tenant can see (received, booked, done). Each tenant sees only their own home. Keep a dated history that neither side can quietly edit. Deposits, notices and access visits follow local law (in England, for example, most private tenants’ deposits must go into an approved protection scheme); show an emergency phone number.",
+ "words": "renter landlord repairs maintenance request rent property management lettings",
+ "image": "pictures/tenant-app.svg",
+ "links": [
+  "property-listing-app",
+  "support-ticket",
+  "e-signature"
+ ],
+ "pick": "Pick this if repairs and rent questions fill your inbox.",
+ "next": [
+  {
+   "ask": "How is a repair followed up?",
+   "of": [
+    "support-ticket",
+    "order-state"
+   ]
+  },
+  {
+   "ask": "How will they pay rent?",
+   "of": [
+    "payment-link",
+    "upi-autopay",
+    "ach-debit"
+   ]
+  },
+  {
+   "ask": "Who sees what?",
+   "of": [
+    "roles-and-permissions",
+    "row-level-security"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

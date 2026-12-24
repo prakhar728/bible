@@ -1,0 +1,39 @@
+{
+ "id": "drone-esc",
+ "topic": "wearable-drone",
+ "name": "Speed controller (ESC)",
+ "when": "either",
+ "say": "The part that tells each motor how fast",
+ "what": "An electronic board that turns the flight controller's commands into power for a brushless motor. A quadcopter needs four channels, often on one board. Too small a current rating can burn out.",
+ "tell": "Match the ESC to the battery's cell count and give its current rating headroom over the motor's peak draw: too high is fine, too low is not. Solder carefully, check for shorts, and test motor direction with propellers removed.",
+ "words": "electronic speed control 4in1 board amps burnt",
+ "image": "pictures/drone-esc.svg",
+ "aka": [
+  "Electronic speed controller"
+ ],
+ "url": "https://oscarliang.com/esc/",
+ "links": [
+  "brushless-motor",
+  "motor-propeller-match",
+  "drone-flight-controller"
+ ],
+ "ready": [
+  {
+   "name": "AM32",
+   "by": "AM32 team",
+   "url": "https://am32.ca",
+   "code": "https://github.com/am32-firmware/AM32",
+   "licence": "GPL-3.0",
+   "note": "ESC firmware for supported 32-bit boards."
+  },
+  {
+   "name": "Bluejay",
+   "by": "bird-sanctuary",
+   "url": "https://github.com/bird-sanctuary/bluejay",
+   "code": "https://github.com/bird-sanctuary/bluejay",
+   "licence": "GPL-3.0",
+   "note": "Firmware for BLHeli_S-type ESCs."
+  }
+ ],
+ "colour": "#f5a25d"
+}

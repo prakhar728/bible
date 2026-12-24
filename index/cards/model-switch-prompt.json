@@ -1,0 +1,29 @@
+{
+ "id": "model-switch-prompt",
+ "topic": "prompt-craft",
+ "name": "Retesting on a new model",
+ "when": "later",
+ "say": "My prompt broke after the model changed",
+ "what": "The same words can behave differently on another model, or a newer version of it. Tricks that helped an old one may now make things worse, so a model change is a change to your app.",
+ "tell": "Fix the model version where the provider allows it. Before switching, run your test examples on both and compare. Read the new model's prompting guide, and remove workarounds you added for the old one.",
+ "words": "upgrade migrate new version behaves differently worked yesterday update pin version",
+ "image": "pictures/model-switch-prompt.svg",
+ "links": [
+  "regression-eval",
+  "prompt-versioning",
+  "prompt-testing"
+ ],
+ "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+ "next": [
+  {
+   "ask": "How do you check the switch?",
+   "of": [
+    "regression-eval",
+    "shadow-testing",
+    "canary-release",
+    "ab-test"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

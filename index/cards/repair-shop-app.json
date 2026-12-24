@@ -1,0 +1,51 @@
+{
+ "id": "repair-shop-app",
+ "topic": "industry-apps",
+ "name": "Repair shop",
+ "when": "either",
+ "say": "Track each item someone left to be fixed",
+ "what": "Each job gets a tag, photos of its condition, a quote, a status and a pick-up message. The risks are work done before approval and devices full of the owner’s private data.",
+ "tell": "Book in with photos of existing damage and a ticket number. Require a yes to the quote before work, and again if the price rises. Show status by link. Don’t store unlock codes in plain text; delete them when the job closes. How long unclaimed items are kept is often set by law.",
+ "words": "workshop phone repair bike garage mechanic job ticket booking in estimate",
+ "image": "pictures/repair-shop-app.svg",
+ "links": [
+  "order-tracking",
+  "sales-quote",
+  "field-service-app"
+ ],
+ "pick": "Pick this if things are left with you and collected later.",
+ "next": [
+  {
+   "ask": "How do they approve the price?",
+   "of": [
+    "sales-quote",
+    "e-signature"
+   ]
+  },
+  {
+   "ask": "Where is my thing up to?",
+   "of": [
+    "order-tracking",
+    "sms-alert",
+    "whatsapp-business"
+   ]
+  },
+  {
+   "ask": "Spare parts in stock?",
+   "of": [
+    "reorder-point",
+    "stocktake",
+    "barcode-scanner"
+   ]
+  },
+  {
+   "ask": "How will they pay?",
+   "of": [
+    "card-present",
+    "payment-link",
+    "invoice"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

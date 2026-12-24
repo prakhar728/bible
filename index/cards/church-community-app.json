@@ -1,0 +1,60 @@
+{
+ "id": "church-community-app",
+ "topic": "industry-apps",
+ "name": "Community group app",
+ "when": "either",
+ "say": "Keep my club or congregation in touch",
+ "what": "News, events, a member list, volunteer rotas and giving for a church, mosque, society or neighbourhood group. A member list can reveal belief, which privacy law treats with extra care.",
+ "tell": "Start with announcements and an events calendar, then rotas. Let each person choose what others see of them; never publish a child’s details. Restrict giving records to the treasurer. Religious belief is special category data under the GDPR: check what applies where you are.",
+ "words": "church mosque temple congregation parish society neighbourhood members volunteers giving",
+ "image": "pictures/church-community-app.svg",
+ "ready": [
+  {
+   "name": "ChurchCRM",
+   "by": "ChurchCRM team",
+   "url": "https://churchcrm.io/",
+   "code": "https://github.com/ChurchCRM/CRM",
+   "licence": "MIT",
+   "note": "Families, events, giving. Keep it updated."
+  }
+ ],
+ "url": "https://en.wikipedia.org/wiki/Church_software",
+ "links": [
+  "sports-club-app",
+  "sign-up-sheet",
+  "special-category-data"
+ ],
+ "pick": "Pick this if a volunteer-run group lives in one big chat today.",
+ "next": [
+  {
+   "ask": "How do you reach everyone?",
+   "of": [
+    "push-notification",
+    "digest-email",
+    "whatsapp-business"
+   ]
+  },
+  {
+   "ask": "Who does what, when?",
+   "of": [
+    "sign-up-sheet",
+    "rota"
+   ]
+  },
+  {
+   "ask": "Can members give money?",
+   "of": [
+    "donation-button",
+    "subscription"
+   ]
+  },
+  {
+   "ask": "Who on the team sees what?",
+   "of": [
+    "roles-and-permissions",
+    "row-level-security"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

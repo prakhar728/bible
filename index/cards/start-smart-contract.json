@@ -1,0 +1,86 @@
+{
+ "id": "start-smart-contract",
+ "topic": "start-here",
+ "name": "A smart contract",
+ "when": "either",
+ "say": "Write my own smart contract",
+ "what": "A small program on a blockchain that holds money or records and follows its rules on its own. Anyone can read it and try to break it, and a mistake is often impossible to undo.",
+ "tell": "Start from a well-used library instead of writing money handling yourself. Write tests for what must never happen, run it on a test network first, and get an independent review before it holds real money.",
+ "words": "program deploy code web3 dapp onchain token vault",
+ "image": "pictures/start-smart-contract.svg",
+ "links": [
+  "start-crypto-app",
+  "start-token",
+  "smart-contract"
+ ],
+ "pick": "Pick this if the code on the chain is the part you want to write.",
+ "next": [
+  {
+   "ask": "Which chain?",
+   "of": [
+    "ethereum",
+    "base",
+    "solana",
+    "arbitrum",
+    "polygon",
+    "sui",
+    "aptos",
+    "near",
+    "ton",
+    "starknet",
+    "bitcoin"
+   ]
+  },
+  {
+   "ask": "What kind of contract?",
+   "of": [
+    "crypto-token",
+    "nft",
+    "escrow-contract",
+    "crowdfunding-contract",
+    "vesting-contract",
+    "staking-contract",
+    "payment-splitter",
+    "auction-contract",
+    "prediction-market",
+    "payment-stream",
+    "registry-contract",
+    "lottery-vrf"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "remix",
+    "foundry",
+    "hardhat",
+    "anchor",
+    "litesvm",
+    "testnet",
+    "fuzz-testing-contracts",
+    "invariant-testing",
+    "fork-testing",
+    "smart-contract-audit"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "reentrancy",
+    "missing-signer-check",
+    "oracle-manipulation",
+    "front-running",
+    "rounding-error-contract",
+    "flash-loan-attack",
+    "denial-of-service-contract",
+    "unchecked-call",
+    "signature-replay",
+    "key-compromise",
+    "integer-overflow-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

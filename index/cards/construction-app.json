@@ -1,0 +1,56 @@
+{
+ "id": "construction-app",
+ "topic": "industry-apps",
+ "name": "Building site app",
+ "when": "either",
+ "say": "Pin site photos and problems to the plan",
+ "what": "Crews record what happened each day: photos, snags, drawings, deliveries and who was on site. Signal is often poor and hands are dirty, so it must be quick and work offline.",
+ "tell": "Let someone drop a pin on a drawing, take a photo and assign it in under a minute, offline. Stamp time and author, keep drawing versions and show which is current. Safety records and how long to keep them are set by law in many countries: ask the site’s safety lead.",
+ "words": "contractor builder snag list punch list daily log site diary drawings defects",
+ "image": "pictures/construction-app.svg",
+ "try": {
+  "off": "pictures/construction-app-off.svg",
+  "on": "pictures/construction-app-on.svg",
+  "see": "Off, photos sit in a heap. On, each is pinned where it was taken."
+ },
+ "links": [
+  "field-service-app",
+  "offline-mode",
+  "approval-workflow"
+ ],
+ "pick": "Pick this if the question is “where was that, and who fixes it?”.",
+ "url": "https://en.wikipedia.org/wiki/Punch_list",
+ "next": [
+  {
+   "ask": "With no signal on site?",
+   "of": [
+    "offline-mode",
+    "offline-queue"
+   ]
+  },
+  {
+   "ask": "Who was on site?",
+   "of": [
+    "time-clock",
+    "timesheet",
+    "qr-check-in"
+   ]
+  },
+  {
+   "ask": "How is the price agreed?",
+   "of": [
+    "sales-quote",
+    "price-book"
+   ]
+  },
+  {
+   "ask": "Who signs it off?",
+   "of": [
+    "signature-pad",
+    "e-signature",
+    "approval-workflow"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

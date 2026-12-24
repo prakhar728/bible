@@ -1,0 +1,51 @@
+{
+ "id": "field-service-app",
+ "topic": "industry-apps",
+ "name": "Field service app",
+ "when": "either",
+ "say": "Send my technicians to jobs and get proof",
+ "what": "The office books a visit, the worker sees address and job on a phone, records what was done and gets a signature. Travel time and missing parts upset neat schedules.",
+ "tell": "Model jobs with a customer, address, time window, status and needed parts. The worker’s screen works offline: start, notes, photos, parts used, signature, done. Send the customer an arrival window, not a minute. Track location only during shifts and tell staff.",
+ "words": "technician plumber electrician engineer visits work orders dispatch trades jobs",
+ "image": "pictures/field-service-app.svg",
+ "url": "https://en.wikipedia.org/wiki/Field_service_management",
+ "links": [
+  "repair-shop-app",
+  "cleaning-business-app",
+  "dispatch-board"
+ ],
+ "pick": "Pick this if your people go to the customer to fix or fit things.",
+ "next": [
+  {
+   "ask": "How do you plan the day?",
+   "of": [
+    "dispatch-board",
+    "route-optimisation",
+    "rota"
+   ]
+  },
+  {
+   "ask": "How do you quote and bill?",
+   "of": [
+    "sales-quote",
+    "invoice",
+    "price-book"
+   ]
+  },
+  {
+   "ask": "With no signal?",
+   "of": [
+    "offline-mode",
+    "offline-queue"
+   ]
+  },
+  {
+   "ask": "How does the customer sign?",
+   "of": [
+    "signature-pad",
+    "e-signature"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

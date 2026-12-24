@@ -1,0 +1,49 @@
+{
+ "id": "gym-app",
+ "topic": "industry-apps",
+ "name": "Gym app",
+ "when": "either",
+ "say": "Sign up members and book classes",
+ "what": "It runs memberships: monthly payments, class places, a waiting list and a code or card at the door. The sore points are failed payments and people who find leaving hard.",
+ "tell": "Keep three things apart: the membership (paid monthly), the class booking (limited places) and the door check. Stop entry politely when payment fails after retries. Make cancelling as easy as joining; subscription rules differ by country. Ask for health details only if you truly need them.",
+ "words": "fitness studio yoga pilates crossfit classes membership club check in",
+ "image": "pictures/gym-app.svg",
+ "links": [
+  "subscription",
+  "qr-check-in",
+  "cancel-flow"
+ ],
+ "pick": "Pick this if people pay monthly and book places in classes.",
+ "next": [
+  {
+   "ask": "How will members pay?",
+   "of": [
+    "subscription",
+    "upi-autopay",
+    "ach-debit"
+   ]
+  },
+  {
+   "ask": "How do they check in?",
+   "of": [
+    "qr-check-in",
+    "wallet-pass"
+   ]
+  },
+  {
+   "ask": "When a class is full?",
+   "of": [
+    "hold-queue",
+    "overbooking"
+   ]
+  },
+  {
+   "ask": "Who on the team sees what?",
+   "of": [
+    "roles-and-permissions",
+    "row-level-security"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

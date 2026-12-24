@@ -1,0 +1,23 @@
+{
+ "id": "drone-failsafe",
+ "topic": "wearable-drone",
+ "name": "Drone failsafe",
+ "when": "now",
+ "say": "What if the signal drops mid-flight?",
+ "what": "A rule set in advance for trouble: lost radio, lost data link, low battery or leaving a fence. The drone then holds, lands or comes home by itself. A wrong setting can send it somewhere worse.",
+ "tell": "Set an action for lost radio, low battery and fence breach. Choose a return height above nearby obstacles. Bench-test each with propellers removed by switching the transmitter off, then rehearse in a simulator. Know that a motor kill switch makes a flying drone fall.",
+ "words": "signal lost rc loss low battery auto land fly away safety",
+ "image": "pictures/drone-failsafe.svg",
+ "try": {
+  "off": "pictures/drone-failsafe-off.svg",
+  "on": "pictures/drone-failsafe-on.svg",
+  "see": "The radio link drops. With a failsafe set, the drone flies home and lands."
+ },
+ "url": "https://docs.px4.io/main/en/config/safety",
+ "links": [
+  "return-to-home",
+  "geofence-drone",
+  "rc-link"
+ ],
+ "colour": "#f5a25d"
+}

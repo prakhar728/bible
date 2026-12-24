@@ -1,0 +1,72 @@
+{
+ "id": "start-robot",
+ "topic": "start-here",
+ "name": "A robot",
+ "when": "either",
+ "say": "I want to build a robot",
+ "what": "Sensors, a computer and motors in a loop. Practise in a simulator first, and expect the real floor to behave differently. A moving machine can hurt, so plan how to stop it.",
+ "tell": "Plan a robot. Ask what it must do and where. Start with a simulator or a small kit, get one sensor and one motor working in a loop, and fit a way to stop it that does not rely on the software.",
+ "words": "robotics rover arm drone motors autonomous ros machine",
+ "image": "pictures/start-robot.svg",
+ "links": [
+  "start-gadget",
+  "robot",
+  "start-drone"
+ ],
+ "pick": "Pick this if it moves in the real world.",
+ "next": [
+  {
+   "ask": "What kind of robot?",
+   "of": [
+    "differential-drive",
+    "robot-arm",
+    "line-follower",
+    "start-drone",
+    "mecanum-wheel",
+    "swarm",
+    "lerobot"
+   ]
+  },
+  {
+   "ask": "What is the software?",
+   "of": [
+    "ros-2",
+    "ardupilot",
+    "px4",
+    "betaflight",
+    "micropython",
+    "arduino",
+    "moveit",
+    "nav2"
+   ]
+  },
+  {
+   "ask": "Where will you test it?",
+   "of": [
+    "gazebo",
+    "mujoco",
+    "webots",
+    "isaac-sim",
+    "sim-to-real",
+    "teleoperation"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "emergency-stop",
+    "drone-rules",
+    "geofence-drone",
+    "motor-driver",
+    "pid-controller",
+    "odometry",
+    "sensor-fusion",
+    "lidar",
+    "lipo-battery",
+    "end-stop"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

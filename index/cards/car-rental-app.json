@@ -1,0 +1,51 @@
+{
+ "id": "car-rental-app",
+ "topic": "industry-apps",
+ "name": "Rental app",
+ "when": "either",
+ "say": "Rent out my cars, bikes or cameras by day",
+ "what": "Customers pick dates, pay, collect and return; one item can’t be out twice. Disputes are about damage, lateness and deposits. Vehicles bring licence and insurance rules.",
+ "tell": "Block dates per physical unit, with a gap for cleaning and checks. At handover and return record timestamped photos, fuel or charge and a signature. State the deposit, late fee and damage terms before payment. Check licence, age and insurance rules locally before renting vehicles.",
+ "words": "hire equipment vehicle bike scooter camera daily rate damage handover",
+ "image": "pictures/car-rental-app.svg",
+ "links": [
+  "rental-booking-shop",
+  "rental-marketplace",
+  "deposit"
+ ],
+ "pick": "Pick this to run your own hire business, not a marketplace.",
+ "url": "https://en.wikipedia.org/wiki/Rental_management_software",
+ "next": [
+  {
+   "ask": "Which days are free?",
+   "of": [
+    "availability-calendar",
+    "booking-request"
+   ]
+  },
+  {
+   "ask": "Money up front?",
+   "of": [
+    "deposit",
+    "payment-provider"
+   ]
+  },
+  {
+   "ask": "Who signs at handover, and how?",
+   "of": [
+    "signature-pad",
+    "e-signature"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "double-booking",
+    "chargeback",
+    "no-show"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "prefill",
+ "topic": "prompt-craft",
+ "name": "Prefill",
+ "when": "later",
+ "say": "Start the answer off for it",
+ "what": "You write the first words of the reply and the model carries on. It was a trick for forcing a format. An old habit now: many newer models, including current Claude ones, reject it with an error.",
+ "tell": "Check your model's docs first. Where prefill is refused, ask plainly for the format (“answer with no preamble”) or use structured output for JSON. Where it works, keep the opening short.",
+ "words": "prefilled response start the reply first words assistant turn force format completion old trick",
+ "image": "pictures/prefill.svg",
+ "links": [
+  "structured-output",
+  "output-format-prompt",
+  "stop-sequence"
+ ],
+ "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#migrating-away-from-prefilled-responses",
+ "next": [
+  {
+   "ask": "What to use instead?",
+   "of": [
+    "structured-output",
+    "output-format-prompt"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

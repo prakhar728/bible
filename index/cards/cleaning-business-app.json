@@ -1,0 +1,50 @@
+{
+ "id": "cleaning-business-app",
+ "topic": "industry-apps",
+ "name": "Cleaning jobs",
+ "when": "either",
+ "say": "Plan which cleaner goes where this week",
+ "what": "Repeat visits, the right person, a room-by-room checklist and billing. Keys, door codes and empty homes make it a trust business, so guard that information closely.",
+ "tell": "Make visits repeat (weekly, fortnightly) with one-off changes allowed. Give cleaners the address and entry notes only for their own jobs, and hide door codes after the visit. Add a checklist per home, an optional photo, and a monthly bill or card charge.",
+ "words": "maid housekeeping cleaner rounds window cleaning domestic visits house keys",
+ "image": "pictures/cleaning-business-app.svg",
+ "links": [
+  "field-service-app",
+  "recurring-appointment",
+  "rota"
+ ],
+ "pick": "Pick this if the same homes or offices repeat on a pattern.",
+ "next": [
+  {
+   "ask": "How are visits booked?",
+   "of": [
+    "recurring-appointment",
+    "booking-request",
+    "availability-calendar"
+   ]
+  },
+  {
+   "ask": "How will clients pay?",
+   "of": [
+    "invoice",
+    "payment-link",
+    "off-session-charge"
+   ]
+  },
+  {
+   "ask": "Who covers which day?",
+   "of": [
+    "rota",
+    "shift-swap"
+   ]
+  },
+  {
+   "ask": "Proof the work was done?",
+   "of": [
+    "qr-check-in",
+    "time-clock"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

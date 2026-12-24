@@ -1,0 +1,37 @@
+{
+ "id": "long-document-prompt",
+ "topic": "prompt-craft",
+ "name": "Long document prompt",
+ "when": "either",
+ "say": "Here is a huge file, now answer this",
+ "what": "With very long input, order matters, and guides differ. Claude and Gemini docs put the documents first and your question last; OpenAI's GPT-4.1 guide prefers instructions both before and after. Test on your model.",
+ "tell": "Put each file in its own labelled block with its source. Start with the long material first and the question and rules after it (GPT-4.1: instructions at both ends). Then test with facts hidden at the start, middle and end.",
+ "words": "big pdf long file paste book transcript order question at the end lost in the middle",
+ "image": "pictures/long-document-prompt.svg",
+ "links": [
+  "quote-first",
+  "long-context-vs-rag",
+  "delimiters-prompt"
+ ],
+ "url": "https://aistudio.google.com/docs/long-context",
+ "pick": "Pick this when it all fits and you want the whole thing read.",
+ "next": [
+  {
+   "ask": "Too big or too costly to paste?",
+   "of": [
+    "rag",
+    "prompt-caching"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "hallucination",
+    "indirect-prompt-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

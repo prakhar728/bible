@@ -1,0 +1,45 @@
+{
+ "id": "farm-app",
+ "topic": "industry-apps",
+ "name": "Farm app",
+ "when": "either",
+ "say": "Record what I did in each field",
+ "what": "A diary of fields, crops, animals, sprays, medicines and harvests. Much of it may be legally required, and it is typed outdoors with poor signal and muddy hands.",
+ "tell": "Organise around places and animals, then log actions against them with date, amount and person. Work fully offline and sync later. Big buttons, few fields, photos. Export the records an inspector asks for; spray, medicine and livestock record rules differ by country.",
+ "words": "agriculture crops livestock cattle harvest spray records smallholding tractor",
+ "image": "pictures/farm-app.svg",
+ "ready": [
+  {
+   "name": "farmOS",
+   "by": "farmOS community",
+   "url": "https://farmOS.org",
+   "code": "https://github.com/farmOS/farmOS",
+   "licence": "GPL-2.0",
+   "note": "Web farm records. Self-host. GPL."
+  }
+ ],
+ "links": [
+  "offline-mode",
+  "planting-calendar",
+  "construction-app"
+ ],
+ "pick": "Pick this to keep records of land, crops or animals.",
+ "next": [
+  {
+   "ask": "With no signal in the field?",
+   "of": [
+    "offline-mode",
+    "sync-engine"
+   ]
+  },
+  {
+   "ask": "How do you mark the fields?",
+   "of": [
+    "map-marker",
+    "geolocation",
+    "geofence"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

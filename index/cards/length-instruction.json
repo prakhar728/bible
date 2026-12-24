@@ -1,0 +1,24 @@
+{
+ "id": "length-instruction",
+ "topic": "prompt-craft",
+ "name": "Asking for a length",
+ "when": "now",
+ "say": "Stop rambling, keep it short",
+ "what": "Saying how long the answer should be, in sentences, bullets or paragraphs. Models differ a lot in how chatty they are. A token cap only cuts the reply off; it doesn't make it brief.",
+ "tell": "Give a concrete size, such as 3 sentences or 5 bullets, and say what to leave out, such as no introduction and no summary. For an app, put it in the system prompt and check long and short questions.",
+ "words": "too long wordy verbose concise brief shorter word count waffle",
+ "image": "pictures/length-instruction.svg",
+ "links": [
+  "output-format-prompt",
+  "max-output-tokens",
+  "human-tone"
+ ],
+ "url": "https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api",
+ "pick": "Pick this when answers run long.",
+ "try": {
+  "off": "pictures/length-instruction-off.svg",
+  "on": "pictures/length-instruction-on.svg",
+  "see": "The same question. On, the request also says how long, and it stops there."
+ },
+ "colour": "#a793f5"
+}

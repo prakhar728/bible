@@ -1,0 +1,46 @@
+{
+ "id": "festival-app",
+ "topic": "industry-apps",
+ "name": "Festival app",
+ "when": "either",
+ "say": "Who’s playing where, even with no signal",
+ "what": "Line-up, stage map, my picks and alerts for one crowded weekend. Mobile signal often collapses in crowds, so everything important must already be on the phone.",
+ "tell": "Download the timetable and map on first open and keep working offline. Let people star acts and get a reminder before each, set on the phone itself. Show clashes. Push set-time changes, with the same news on screens and signs for those who miss it. Keep first aid and exits one tap away.",
+ "words": "music festival lineup timetable stages set times conference guide crowd",
+ "image": "pictures/festival-app.svg",
+ "try": {
+  "off": "pictures/festival-app-off.svg",
+  "on": "pictures/festival-app-on.svg",
+  "see": "No signal in the crowd. Off, the page never loads. On, it is all there."
+ },
+ "links": [
+  "offline-mode",
+  "event-ticketing-app",
+  "push-notification"
+ ],
+ "pick": "Pick this for a big crowd over a few days and many stages.",
+ "next": [
+  {
+   "ask": "With no signal?",
+   "of": [
+    "offline-mode",
+    "offline-maps"
+   ]
+  },
+  {
+   "ask": "Reminders for their picks?",
+   "of": [
+    "scheduled-notification",
+    "push-notification"
+   ]
+  },
+  {
+   "ask": "Getting in at the gate?",
+   "of": [
+    "event-ticketing-app",
+    "wallet-pass"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

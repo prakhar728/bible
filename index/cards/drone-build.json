@@ -1,0 +1,58 @@
+{
+ "id": "drone-build",
+ "topic": "wearable-drone",
+ "name": "Drone build",
+ "when": "either",
+ "say": "I want to build my own drone",
+ "what": "Putting together a frame, motors, speed controllers, a flight controller, a radio and a battery into something that flies. It takes soldering, setup and patience, and a mistake can break it or hurt someone.",
+ "tell": "Pick the frame and prop size first, then motors, speed controllers and a battery that suit them. Choose firmware your flight board supports. Keep propellers off until motors, radio and failsafe are checked. Check your country's drone rules before the first flight.",
+ "words": "quadcopter diy kit assemble fpv quad parts list homemade uav",
+ "image": "pictures/drone-build.svg",
+ "url": "https://docs.px4.io/main/en/assembly/",
+ "links": [
+  "drone-frame",
+  "rc-link",
+  "drone-rules"
+ ],
+ "next": [
+  {
+   "ask": "What do the rules ask of you?",
+   "of": [
+    "drone-rules",
+    "drone-remote-id"
+   ]
+  },
+  {
+   "ask": "Which parts do you need?",
+   "of": [
+    "drone-frame",
+    "motor-propeller-match",
+    "drone-esc",
+    "lipo-battery",
+    "drone-flight-controller",
+    "rc-link"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which flight firmware?",
+   "of": [
+    "ardupilot",
+    "betaflight",
+    "px4"
+   ]
+  },
+  {
+   "ask": "How do you keep it safe?",
+   "of": [
+    "drone-preflight",
+    "drone-failsafe",
+    "lipo-safety",
+    "propeller-guard",
+    "drone-simulator",
+    "flight-mode"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

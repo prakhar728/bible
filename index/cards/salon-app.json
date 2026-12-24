@@ -1,0 +1,65 @@
+{
+ "id": "salon-app",
+ "topic": "industry-apps",
+ "name": "Salon app",
+ "when": "either",
+ "say": "Let clients book their hairdresser online",
+ "what": "Clients choose a service, a person and a time. Each service has its own length, and colour has waiting gaps that can hold another client, so a plain calendar isn’t enough.",
+ "tell": "Model services with a length, a price and who can do them. Let the client pick a named person or “anyone”. Offer only gaps long enough, allow processing time inside a service, and keep a short history per client. Patch-test notes are health data: restrict who sees them.",
+ "words": "hairdresser barber nails beauty spa booking stylist appointments treatments",
+ "image": "pictures/salon-app.svg",
+ "ready": [
+  {
+   "name": "Easy!Appointments",
+   "by": "Alex Tselegidis",
+   "url": "https://easyappointments.org/",
+   "code": "https://github.com/alextselegidis/easyappointments",
+   "licence": "GPL-3.0",
+   "note": "Booking and calendar sync. Use 1.6.1+. GPL."
+  }
+ ],
+ "url": "https://en.wikipedia.org/wiki/Appointment_scheduling_software",
+ "links": [
+  "no-show",
+  "rescheduling",
+  "calendar-sync"
+ ],
+ "pick": "Pick this if each service takes a different length of time.",
+ "next": [
+  {
+   "ask": "How will clients get a time?",
+   "of": [
+    "availability-calendar",
+    "booking-request",
+    "recurring-appointment",
+    "walk-in-queue"
+   ]
+  },
+  {
+   "ask": "How do you cut no-shows?",
+   "of": [
+    "reminder",
+    "deposit",
+    "cancellation-policy"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will they pay?",
+   "of": [
+    "card-present",
+    "tap-to-pay",
+    "payment-link"
+   ]
+  },
+  {
+   "ask": "What brings them back?",
+   "of": [
+    "loyalty-card",
+    "gift-card"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

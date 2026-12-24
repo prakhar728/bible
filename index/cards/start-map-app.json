@@ -1,0 +1,73 @@
+{
+ "id": "start-map-app",
+ "topic": "start-here",
+ "name": "A map app",
+ "when": "either",
+ "say": "Show things on a map",
+ "what": "Pins, routes and “near me”. A map library draws; separate services turn addresses into points and work out routes. Each has its own limits, costs and credit rules.",
+ "tell": "Build a map feature. Ask what goes on the map and whether people need search or routes. Use an existing map library, show the required data credit, check the tile and search service's usage rules, and ask for location only when needed.",
+ "words": "maps location pins gps routes directions tracking geography",
+ "image": "pictures/start-map-app.svg",
+ "links": [
+  "start-phone-app",
+  "geolocation"
+ ],
+ "pick": "Pick this if where things are is the point.",
+ "next": [
+  {
+   "ask": "What draws the map?",
+   "of": [
+    "maplibre",
+    "leaflet",
+    "openlayers",
+    "embedded-map",
+    "deck-gl",
+    "cesium",
+    "satellite-view",
+    "3d-globe",
+    "map-tiles",
+    "pmtiles",
+    "openstreetmap"
+   ]
+  },
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "map-marker",
+    "marker-clustering",
+    "geojson",
+    "heatmap-layer",
+    "choropleth-map",
+    "live-location-tracking",
+    "geofence",
+    "isochrone"
+   ]
+  },
+  {
+   "ask": "What must it work out?",
+   "of": [
+    "geocoding",
+    "reverse-geocoding",
+    "routing",
+    "osrm",
+    "valhalla",
+    "postgis",
+    "spatial-index",
+    "offline-maps",
+    "map-matching"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "map-attribution",
+    "location-fuzzing",
+    "permission-prompt",
+    "gnss-accuracy",
+    "personal-data"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

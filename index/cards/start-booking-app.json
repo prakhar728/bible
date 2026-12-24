@@ -1,0 +1,77 @@
+{
+ "id": "start-booking-app",
+ "topic": "start-here",
+ "name": "A booking app",
+ "when": "either",
+ "say": "Let people pick a time and book",
+ "what": "People reserve a slot, a table, a seat or a room. The hard part is never selling the same one twice, across time zones, cancellations and people who don't show up.",
+ "tell": "Build a booking system. Ask what is booked, how long it lasts and who can cancel. Make the database refuse double bookings. Store times with their time zone, send a confirmation and a reminder, and allow rescheduling.",
+ "words": "appointments reservations schedule calendar table salon rooms tickets",
+ "image": "pictures/start-booking-app.svg",
+ "links": [
+  "start-web-app",
+  "time-slot"
+ ],
+ "pick": "Pick this if what you sell is time or a place.",
+ "next": [
+  {
+   "ask": "What is being booked?",
+   "of": [
+    "time-slot",
+    "salon-app",
+    "table-booking-app",
+    "clinic-booking-app",
+    "gym-app",
+    "tutor-app",
+    "guesthouse-app",
+    "event-ticketing-app",
+    "seat-map",
+    "car-rental-app",
+    "walk-in-queue",
+    "rsvp"
+   ]
+  },
+  {
+   "ask": "What if they cancel or vanish?",
+   "of": [
+    "cancellation-policy",
+    "deposit",
+    "rescheduling",
+    "no-show",
+    "reminder",
+    "refund",
+    "authorization-hold"
+   ]
+  },
+  {
+   "ask": "How should the calendar work?",
+   "of": [
+    "availability-calendar",
+    "calendar-sync",
+    "booking-request",
+    "recurring-appointment",
+    "time-zone",
+    "calendar-invite",
+    "buffer-time",
+    "lead-time",
+    "daily-capacity",
+    "blackout-dates"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "overbooking",
+    "idem",
+    "unique-constraint",
+    "sms-alert",
+    "transactional-email",
+    "qr-check-in",
+    "payment-link",
+    "privacy-policy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

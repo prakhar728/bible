@@ -1,0 +1,62 @@
+{
+ "id": "table-booking-app",
+ "topic": "industry-apps",
+ "name": "Table booking",
+ "when": "either",
+ "say": "Let people reserve a table online",
+ "what": "Guests pick a day, time and party size and get a table without phoning. Behind it the app must know how long each sitting lasts and which tables can join, or two parties get the same seats.",
+ "tell": "Store tables with sizes, and a sitting length per party size (start with about 90 minutes for two, then use your own figures). Offer only times with a free table, block the slot in the database as you book it, and send a confirmation with a link to cancel.",
+ "words": "reserve a table dining reservations restaurant covers group size",
+ "image": "pictures/table-booking-app.svg",
+ "try": {
+  "off": "pictures/table-booking-app-off.svg",
+  "on": "pictures/table-booking-app-on.svg",
+  "see": "Two parties want 7:30. Off, both head for one table. On, each gets its own."
+ },
+ "ready": [
+  {
+   "name": "TastyIgniter",
+   "by": "TastyIgniter",
+   "url": "https://tastyigniter.com/",
+   "code": "https://github.com/tastyigniter/TastyIgniter",
+   "licence": "MIT",
+   "note": "PHP. Orders and tables. Keep it updated."
+  }
+ ],
+ "links": [
+  "restaurant-app",
+  "no-show",
+  "walk-in-queue"
+ ],
+ "pick": "Pick this if people come to sit down and you run out of tables.",
+ "url": "https://en.wikipedia.org/wiki/Table_reservation",
+ "next": [
+  {
+   "ask": "How will guests get a table?",
+   "of": [
+    "availability-calendar",
+    "booking-request",
+    "seat-map"
+   ]
+  },
+  {
+   "ask": "How do you cut no-shows?",
+   "of": [
+    "reminder",
+    "deposit",
+    "cancellation-policy"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "double-booking",
+    "no-show",
+    "overbooking"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

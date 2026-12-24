@@ -1,0 +1,54 @@
+{
+ "id": "laundry-app",
+ "topic": "industry-apps",
+ "name": "Laundry app",
+ "when": "either",
+ "say": "Pick up my washing and bring it back",
+ "what": "Customers book a collection, items are counted and tagged, and they follow progress until delivery. Lost or damaged clothes are the main complaint, so record what arrived.",
+ "tell": "Book a pick-up and return window. At intake count items, tag each bag or garment with a code and photograph stains or damage. Scan at every step. Price by weight or item, charge after weighing with prior consent, and state your lost-item policy.",
+ "words": "drycleaner wash fold collection ironing garment tags pickup delivery",
+ "image": "pictures/laundry-app.svg",
+ "try": {
+  "off": "pictures/laundry-app-off.svg",
+  "on": "pictures/laundry-app-on.svg",
+  "see": "Off, shirts come back to the wrong people. On, tags send each one home."
+ },
+ "links": [
+  "order-tracking",
+  "delivery-window",
+  "repair-shop-app"
+ ],
+ "pick": "Pick this if you collect, process and return people’s things.",
+ "next": [
+  {
+   "ask": "When do you collect?",
+   "of": [
+    "delivery-window",
+    "availability-calendar",
+    "recurring-appointment"
+   ]
+  },
+  {
+   "ask": "Where do you go?",
+   "of": [
+    "delivery-zone",
+    "route-optimisation"
+   ]
+  },
+  {
+   "ask": "How do they follow it?",
+   "of": [
+    "order-tracking",
+    "push-notification"
+   ]
+  },
+  {
+   "ask": "Charging after weighing?",
+   "of": [
+    "off-session-charge",
+    "payment-link"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

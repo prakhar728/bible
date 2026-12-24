@@ -1,0 +1,60 @@
+{
+ "id": "school-app",
+ "topic": "industry-apps",
+ "name": "School app",
+ "when": "either",
+ "say": "Tell parents about homework and absences",
+ "what": "Links school and home: messages, attendance, timetables, results and permission slips. Pupils’ records are protected by law, and a wrong guardian link can show a child to the wrong adult.",
+ "tell": "Verify every parent–child link by the school, never self-service alone. Roles for staff, parent and pupil; separated parents may need different access. Log who viewed records. Send only what matters to phones. FERPA (US), GDPR and others differ: involve the school’s data lead.",
+ "words": "parents teachers pupils attendance timetable homework report cards permission slips",
+ "image": "pictures/school-app.svg",
+ "ready": [
+  {
+   "name": "Gibbon",
+   "by": "Gibbon community",
+   "url": "https://gibbonedu.org/",
+   "code": "https://github.com/GibbonEdu/core",
+   "licence": "GPL-3.0",
+   "note": "Attendance, timetables, markbook. GPL."
+  }
+ ],
+ "url": "https://en.wikipedia.org/wiki/Student_information_system",
+ "links": [
+  "nursery-app",
+  "parent-view",
+  "ferpa"
+ ],
+ "pick": "Pick this to connect a school with families. Teaching is separate.",
+ "next": [
+  {
+   "ask": "What will parents see?",
+   "of": [
+    "parent-view",
+    "gradebook"
+   ]
+  },
+  {
+   "ask": "How do you reach them?",
+   "of": [
+    "push-notification",
+    "sms-alert",
+    "digest-email"
+   ]
+  },
+  {
+   "ask": "Which pupil-data rules?",
+   "of": [
+    "ferpa",
+    "child-data"
+   ]
+  },
+  {
+   "ask": "Who on the team sees what?",
+   "of": [
+    "roles-and-permissions",
+    "row-level-security"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

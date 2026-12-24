@@ -1,0 +1,34 @@
+{
+ "id": "output-format-prompt",
+ "topic": "prompt-craft",
+ "name": "Asking for a format",
+ "when": "now",
+ "say": "Give it to me as a table, not an essay",
+ "what": "Saying what shape the answer should take: a table, short paragraphs, plain text. Models usually follow, but not every time, so code that reads the answer needs a stricter tool.",
+ "tell": "Name the shape and its parts, such as: a table with the columns name, price and why. Say it as what to do rather than what to avoid, and add a tiny sample if the shape is unusual. If code reads it, use structured output.",
+ "words": "table bullet points layout plain text columns list style of answer",
+ "image": "pictures/output-format-prompt.svg",
+ "links": [
+  "structured-output",
+  "length-instruction",
+  "few-shot"
+ ],
+ "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+ "pick": "Pick this when a person will read it.",
+ "try": {
+  "off": "pictures/output-format-prompt-off.svg",
+  "on": "pictures/output-format-prompt-on.svg",
+  "see": "The same facts. On, they arrive sorted into rows and columns."
+ },
+ "next": [
+  {
+   "ask": "Code reads it? How do you keep shape?",
+   "of": [
+    "structured-output",
+    "structured-output-validation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

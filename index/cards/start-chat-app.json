@@ -1,0 +1,73 @@
+{
+ "id": "start-chat-app",
+ "topic": "start-here",
+ "name": "A messaging app",
+ "when": "either",
+ "say": "Send messages that arrive instantly",
+ "what": "Messages that show up at once, in order, even after a lost signal. Those parts are solved by services you can use. Private messaging that even you can't read is a much bigger job.",
+ "tell": "Build messaging. Ask: a chat inside an existing app, or a chat app of its own, and must the server be unable to read it? For end-to-end encryption use an audited protocol and library; never invent one.",
+ "words": "chat instant messenger dm group chat realtime whatsapp like inbox",
+ "image": "pictures/start-chat-app.svg",
+ "links": [
+  "start-social-app",
+  "private-messenger"
+ ],
+ "pick": "Pick this if talking is the main thing.",
+ "next": [
+  {
+   "ask": "What kind of chat?",
+   "of": [
+    "chat-room",
+    "direct-message",
+    "private-messenger",
+    "realtime-app",
+    "live-chat",
+    "peer-to-peer-messaging",
+    "telegram-bot"
+   ]
+  },
+  {
+   "ask": "What carries messages live?",
+   "of": [
+    "ws",
+    "pusher",
+    "ably",
+    "supabase-realtime",
+    "socket-io",
+    "server-sent-events",
+    "matrix-protocol",
+    "xmtp",
+    "liveblocks",
+    "durable-object"
+   ]
+  },
+  {
+   "ask": "Who can read them?",
+   "of": [
+    "end-to-end-encryption",
+    "signal-protocol",
+    "mls",
+    "group-encryption",
+    "encryption-in-transit",
+    "metadata-messaging"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "auto-reconnect",
+    "offline-queue",
+    "message-ordering",
+    "typing-indicator",
+    "read-receipts",
+    "push-notification",
+    "report-and-block",
+    "disappearing-messages",
+    "encrypted-backup",
+    "push-notification-privacy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

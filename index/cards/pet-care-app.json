@@ -1,0 +1,50 @@
+{
+ "id": "pet-care-app",
+ "topic": "industry-apps",
+ "name": "Pet care app",
+ "when": "either",
+ "say": "Book dog walks and send owners updates",
+ "what": "Walkers, sitters, groomers and kennels keep pet notes, visit times and keys, and reassure owners with photos. Vet records and medicines are a stricter job.",
+ "tell": "Keep a profile per pet: feeding, medicines, temperament, vet and emergency contact. Record start and end of each visit, with a photo note. Share a walk route only during the walk. Boarding may need a licence and proof of vaccination: check local rules.",
+ "words": "dog walker pet sitter groomer kennel cattery boarding vet puppy",
+ "image": "pictures/pet-care-app.svg",
+ "links": [
+  "salon-app",
+  "route-recording",
+  "recurring-appointment"
+ ],
+ "pick": "Pick this if you look after animals while owners are away.",
+ "next": [
+  {
+   "ask": "How are visits booked?",
+   "of": [
+    "availability-calendar",
+    "booking-request",
+    "recurring-appointment"
+   ]
+  },
+  {
+   "ask": "Showing the walk?",
+   "of": [
+    "route-recording",
+    "live-location-tracking"
+   ]
+  },
+  {
+   "ask": "How will owners pay?",
+   "of": [
+    "payment-link",
+    "invoice",
+    "card-present"
+   ]
+  },
+  {
+   "ask": "Who on the team sees what?",
+   "of": [
+    "roles-and-permissions",
+    "row-level-security"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

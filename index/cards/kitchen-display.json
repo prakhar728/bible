@@ -1,0 +1,51 @@
+{
+ "id": "kitchen-display",
+ "topic": "industry-apps",
+ "name": "Kitchen display",
+ "aka": [
+  "KDS"
+ ],
+ "when": "either",
+ "say": "Show orders on a screen in the kitchen",
+ "what": "A screen replaces paper slips: orders appear in order, show how long they have waited and are cleared when done. It must cope with heat, grease and a network that drops.",
+ "tell": "Show one column per order, oldest first, with items, changes in bold and a running timer that changes colour when late. Big touch targets to mark items and whole orders done, plus undo. Keep the last orders on screen offline and make a sound for new ones.",
+ "words": "kds bump screen ticket rail chef orders pass line cooks",
+ "image": "pictures/kitchen-display.svg",
+ "try": {
+  "off": "pictures/kitchen-display-off.svg",
+  "on": "pictures/kitchen-display-on.svg",
+  "see": "Off, slips pile up in no order. On, the oldest order is first and timed."
+ },
+ "url": "https://docs.oracle.com/en/industries/food-beverage/simphony/19.3/kdscu/c_kds_basics.htm",
+ "links": [
+  "order-management",
+  "order-state",
+  "restaurant-app"
+ ],
+ "pick": "Pick this when slips get lost or the kitchen shouts for orders.",
+ "next": [
+  {
+   "ask": "Where do the orders come from?",
+   "of": [
+    "restaurant-app",
+    "point-of-sale",
+    "menu-qr"
+   ]
+  },
+  {
+   "ask": "How do new orders arrive?",
+   "of": [
+    "realtime-database",
+    "server-sent-events"
+   ]
+  },
+  {
+   "ask": "What if the Wi-Fi drops?",
+   "of": [
+    "offline-mode",
+    "offline-queue"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

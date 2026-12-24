@@ -1,0 +1,71 @@
+{
+ "id": "start-browser-extension",
+ "topic": "start-here",
+ "name": "A browser extension",
+ "when": "either",
+ "say": "Add a button to the browser",
+ "what": "A small add-on that changes pages or adds tools inside the browser. It can see a lot, so ask for little access. Each browser's store reviews it before people can install it.",
+ "tell": "Build a browser extension with Manifest V3. Do one clear thing, request the fewest permissions, ship all code inside the package, and test in each browser you list it in.",
+ "words": "chrome firefox toolbar webextension browser button",
+ "image": "pictures/start-browser-extension.svg",
+ "links": [
+  "start-web-app",
+  "extension-manifest"
+ ],
+ "pick": "Pick this if it works on sites you don't own.",
+ "url": "https://developer.chrome.com/docs/extensions/get-started",
+ "next": [
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "wxt",
+    "plasmo",
+    "crxjs",
+    "extension-manifest",
+    "userscript",
+    "bookmarklet",
+    "web-ext"
+   ]
+  },
+  {
+   "ask": "Where does it show up?",
+   "of": [
+    "extension-popup",
+    "page-injection",
+    "side-panel",
+    "context-menu-extension",
+    "options-page",
+    "omnibox",
+    "tab-manager",
+    "page-clipper",
+    "extension-background"
+   ]
+  },
+  {
+   "ask": "Where will people get it?",
+   "of": [
+    "chrome-web-store",
+    "firefox-addon",
+    "edge-add-ons",
+    "safari-extension"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "extension-permission",
+    "host-permission",
+    "optional-permissions",
+    "single-purpose",
+    "remote-code-ban",
+    "extension-storage",
+    "extension-testing",
+    "extension-update",
+    "extension-hijack",
+    "extension-store-review"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

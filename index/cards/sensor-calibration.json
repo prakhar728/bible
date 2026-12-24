@@ -1,0 +1,23 @@
+{
+ "id": "sensor-calibration",
+ "topic": "wearable-drone",
+ "name": "Sensor calibration",
+ "when": "now",
+ "say": "Why does it read 2 when it should be 0?",
+ "what": "Comparing a sensor with a known value and correcting the difference. Zero offsets and scale drift from chip to chip and over time, so two identical sensors can disagree.",
+ "tell": "Read the sensor at one or more known points (zero, a known weight, level, a reference thermometer), store the offset and scale, and apply them in code. Redo it after moving a compass near metal or changing the hardware.",
+ "words": "calibrate offset wrong reading drift compass accuracy tare",
+ "image": "pictures/sensor-calibration.svg",
+ "try": {
+  "off": "pictures/sensor-calibration-off.svg",
+  "on": "pictures/sensor-calibration-on.svg",
+  "see": "An empty scale. Calibrated, it reads zero and then the true weight."
+ },
+ "url": "https://en.wikipedia.org/wiki/Calibration",
+ "links": [
+  "load-cell",
+  "imu",
+  "temperature-sensor"
+ ],
+ "colour": "#f5a25d"
+}

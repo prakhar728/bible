@@ -1,0 +1,56 @@
+{
+ "id": "guesthouse-app",
+ "topic": "industry-apps",
+ "name": "Guesthouse system",
+ "aka": [
+  "Property management system"
+ ],
+ "when": "either",
+ "say": "Manage my rooms, guests and nights",
+ "what": "Shows which room is taken on which night, handles check-in, cleaning and the bill. If you also list on booking sites, their calendars must stay in step or you sell a room twice.",
+ "tell": "Model rooms and nights, not time slots; check-out day is free for the next arrival. Track each room as dirty, cleaning or ready. Connect booking sites through a channel manager or calendar feeds and know the delay. Guest ID registration and local room taxes differ by country.",
+ "words": "hotel bed and breakfast hostel rooms nights check-in property management pms",
+ "image": "pictures/guesthouse-app.svg",
+ "url": "https://en.wikipedia.org/wiki/Property_management_system",
+ "links": [
+  "calendar-sync",
+  "double-booking",
+  "cancellation-policy"
+ ],
+ "pick": "Pick this if you sell rooms by the night.",
+ "next": [
+  {
+   "ask": "Which nights are free?",
+   "of": [
+    "availability-calendar",
+    "calendar-sync"
+   ]
+  },
+  {
+   "ask": "Money up front?",
+   "of": [
+    "deposit",
+    "payment-provider"
+   ]
+  },
+  {
+   "ask": "How do you cover no-shows?",
+   "of": [
+    "cancellation-policy",
+    "deposit",
+    "overbooking"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "double-booking",
+    "no-show",
+    "chargeback"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

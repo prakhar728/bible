@@ -1,0 +1,52 @@
+{
+ "id": "tutor-app",
+ "topic": "industry-apps",
+ "name": "Tutor app",
+ "when": "either",
+ "say": "Manage my private lessons and payments",
+ "what": "For one tutor or a small agency: lesson times, what was covered, homework and who has paid. Many pupils are children, so messages and video calls need a parent’s view.",
+ "tell": "Model pupil, payer (often a parent) and lesson. Sell single lessons or a pack and show how many remain. Set the notice needed to cancel. With under-18s, copy parents into messages and follow local safeguarding and background-check rules; get consent before recording.",
+ "words": "private teacher lessons coaching music teacher homework lesson packs",
+ "image": "pictures/tutor-app.svg",
+ "links": [
+  "learning-app",
+  "recurring-appointment",
+  "parent-view"
+ ],
+ "pick": "Pick this to run lessons with people, not to teach by software.",
+ "next": [
+  {
+   "ask": "How are lessons booked?",
+   "of": [
+    "recurring-appointment",
+    "booking-request",
+    "availability-calendar"
+   ]
+  },
+  {
+   "ask": "Where do you teach online?",
+   "of": [
+    "live-class",
+    "collaborative-whiteboard"
+   ]
+  },
+  {
+   "ask": "How will they pay?",
+   "of": [
+    "payment-link",
+    "subscription",
+    "upi"
+   ]
+  },
+  {
+   "ask": "How do you cut no-shows?",
+   "of": [
+    "reminder",
+    "deposit",
+    "cancellation-policy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

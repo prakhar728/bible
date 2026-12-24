@@ -1,0 +1,27 @@
+{
+ "id": "waypoint-mission",
+ "topic": "wearable-drone",
+ "name": "Waypoint mission",
+ "when": "either",
+ "say": "Fly this route on its own",
+ "what": "A list of points and actions you draw on a map, upload, and let the autopilot fly: take off, visit each one, take photos, land. It follows the list even into obstacles it cannot sense.",
+ "tell": "Plan on a map in your ground station, set heights above obstacles, and end with a landing or return. Check the flight is allowed, including out of sight rules. Rehearse in a simulator, and keep a switch that hands control back to you.",
+ "words": "autonomous route gps points survey auto flight plan",
+ "image": "pictures/waypoint-mission.svg",
+ "url": "https://docs.px4.io/main/en/flying/missions",
+ "links": [
+  "photogrammetry",
+  "geofence-drone",
+  "drone-simulator"
+ ],
+ "next": [
+  {
+   "ask": "Which app will plan it?",
+   "of": [
+    "qgroundcontrol",
+    "mission-planner"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

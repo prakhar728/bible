@@ -1,0 +1,75 @@
+{
+ "id": "start-video-app",
+ "topic": "start-here",
+ "name": "A video app",
+ "when": "either",
+ "say": "People upload and watch videos",
+ "what": "Video is heavy. One upload has to become several sizes and be sent from servers near each viewer. A video service does this for a fee; doing it yourself costs time and bandwidth.",
+ "tell": "Build video upload and playback. Ask: recorded or live, and who may watch. Prefer a video service or an existing player over hand-made streaming. Add captions, and estimate storage and delivery costs before launch.",
+ "words": "streaming upload watch youtube like player live clips media",
+ "image": "pictures/start-video-app.svg",
+ "links": [
+  "start-social-app",
+  "video-player"
+ ],
+ "pick": "Pick this if the main thing is watching or making video.",
+ "next": [
+  {
+   "ask": "What happens with video?",
+   "of": [
+    "video-pipeline",
+    "live-streaming",
+    "video-player",
+    "screen-recording",
+    "video-trimming",
+    "timeline-editor",
+    "video-in-browser",
+    "webrtc",
+    "remotion"
+   ]
+  },
+  {
+   "ask": "Who does the heavy lifting?",
+   "of": [
+    "mux",
+    "cloudflare-stream",
+    "bunny-stream",
+    "mediamtx",
+    "owncast",
+    "peertube",
+    "object-storage",
+    "transcoding"
+   ]
+  },
+  {
+   "ask": "How will it play smoothly?",
+   "of": [
+    "adaptive-streaming",
+    "cdn",
+    "video-js",
+    "shaka-player",
+    "hls-js",
+    "low-latency-hls",
+    "video-codec",
+    "poster-frame"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "captions",
+    "video-storage-cost",
+    "egress-fee",
+    "resumable-upload",
+    "signed-video-url",
+    "drm",
+    "dmca-takedown",
+    "automated-moderation",
+    "autoplay-blocking",
+    "video-analytics"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

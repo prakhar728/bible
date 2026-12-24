@@ -1,0 +1,44 @@
+{
+ "id": "market-stall-app",
+ "topic": "industry-apps",
+ "name": "Market stall app",
+ "when": "either",
+ "say": "Take card and cash at my stall",
+ "what": "A phone-sized till: a few big buttons for your items, cash or card, and a tally at closing. Signal and battery fail at markets, and offline card payments can be declined later.",
+ "tell": "Put your best sellers as large buttons with prices; two taps to a sale. Record cash and card offline and sync later. If your card provider allows offline card payments, set a limit: you may carry the loss if one is declined. End the day with a cash count against the total.",
+ "words": "stall vendor pop-up food truck craft fair till cash contactless seller",
+ "image": "pictures/market-stall-app.svg",
+ "links": [
+  "point-of-sale",
+  "tap-to-pay",
+  "offline-mode"
+ ],
+ "pick": "Pick this if you sell in person from a table, van or cart.",
+ "next": [
+  {
+   "ask": "How will they pay?",
+   "of": [
+    "tap-to-pay",
+    "card-present",
+    "qr-payment",
+    "upi"
+   ]
+  },
+  {
+   "ask": "With no signal?",
+   "of": [
+    "offline-mode",
+    "offline-queue"
+   ]
+  },
+  {
+   "ask": "Keeping count of stock?",
+   "of": [
+    "stocktake",
+    "low-stock-badge",
+    "reorder-point"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

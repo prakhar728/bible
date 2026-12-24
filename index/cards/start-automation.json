@@ -1,0 +1,73 @@
+{
+ "id": "start-automation",
+ "topic": "start-here",
+ "name": "A job that runs itself",
+ "when": "either",
+ "say": "Do this boring job for me every day",
+ "what": "A trigger and some steps: when a file arrives, or at nine each day, do this. Easy to start. The danger is quietly failing for weeks, or doing the same thing twice.",
+ "tell": "Automate one repeated task. Write the steps down and do them by hand once. Use a no-code tool if it covers them. Make it safe to run twice, add a dry run, and send an alert when it fails or stops running.",
+ "words": "script bot cron schedule workflow repeat task automatically",
+ "image": "pictures/start-automation.svg",
+ "links": [
+  "start-ai-worker",
+  "automation-trigger"
+ ],
+ "pick": "Pick this if nobody needs to watch it work.",
+ "next": [
+  {
+   "ask": "What sets it off?",
+   "of": [
+    "automation-trigger",
+    "cron-job",
+    "webhook",
+    "file-watcher",
+    "polling"
+   ]
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "n8n",
+    "zapier",
+    "make-com",
+    "ifttt",
+    "activepieces",
+    "windmill",
+    "apple-shortcuts",
+    "apps-script",
+    "power-automate",
+    "shell-script",
+    "tasker"
+   ]
+  },
+  {
+   "ask": "What does it work on?",
+   "of": [
+    "web-scraping",
+    "email-parsing",
+    "pdf-generation",
+    "spreadsheet-database",
+    "headless-browser",
+    "rpa",
+    "desktop-automation",
+    "telegram-bot"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "dry-run",
+    "idem",
+    "retry-with-backoff",
+    "heartbeat-monitor",
+    "automation-error-path",
+    "automation-loop",
+    "secrets-manager",
+    "automation-run-log",
+    "approval-workflow"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

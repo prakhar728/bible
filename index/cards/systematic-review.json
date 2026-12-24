@@ -1,0 +1,47 @@
+{
+ "id": "systematic-review",
+ "topic": "research-tools",
+ "name": "Systematic review",
+ "when": "either",
+ "say": "Gather every study on one question, fairly",
+ "what": "A review that follows a written method to find, pick and judge all the studies on a question, so the author can’t just choose favourites. It takes a team months, and weak studies stay weak.",
+ "tell": "Write and register a protocol first: question, sources, what counts, how quality is judged. Search several databases, have two people screen independently where possible, record why studies were left out and report it with PRISMA.",
+ "words": "synthesis review protocol screening cochrane all the studies scoping",
+ "image": "pictures/systematic-review.svg",
+ "url": "https://en.wikipedia.org/wiki/Systematic_review",
+ "links": [
+  "meta-analysis",
+  "preregistration",
+  "literature-search"
+ ],
+ "pick": "Pick this when a decision needs all the evidence, not a sample.",
+ "ready": [
+  {
+   "name": "ASReview",
+   "by": "Utrecht University",
+   "url": "https://asreview.nl/",
+   "code": "https://github.com/asreview/asreview",
+   "licence": "Apache-2.0",
+   "note": "Learns what to screen next. You decide."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where will you search?",
+   "of": [
+    "openalex",
+    "pubmed-api",
+    "semantic-scholar"
+   ]
+  },
+  {
+   "ask": "How will you find missed studies?",
+   "of": [
+    "citation-chaining",
+    "literature-search"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

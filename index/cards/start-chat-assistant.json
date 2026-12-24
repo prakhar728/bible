@@ -1,0 +1,75 @@
+{
+ "id": "start-chat-assistant",
+ "topic": "start-here",
+ "name": "An AI that answers",
+ "when": "either",
+ "say": "A chatbot that knows our stuff",
+ "what": "A chat where a model answers from your own pages and files. It finds the right passages first, then writes the answer. When it finds nothing it should say so, not guess.",
+ "tell": "Build an assistant that answers from our own content. Find the relevant passages, answer only from them, show the sources, and say “I don't know” when they don't cover it. Test with real questions people ask.",
+ "words": "support bot ask my docs knowledge q&a helpdesk assistant talk to files",
+ "image": "pictures/start-chat-assistant.svg",
+ "links": [
+  "start-ai-worker",
+  "rag",
+  "grounded-answer"
+ ],
+ "pick": "Pick this if people ask and it only answers.",
+ "next": [
+  {
+   "ask": "Where will people ask it?",
+   "of": [
+    "chat-interface",
+    "embedded-widget",
+    "slack-app",
+    "discord-bot",
+    "telegram-bot",
+    "whatsapp-business",
+    "teams-app",
+    "voice-agent"
+   ]
+  },
+  {
+   "ask": "How will it find the answer?",
+   "of": [
+    "rag",
+    "long-context-vs-rag",
+    "hybrid-search",
+    "agentic-rag",
+    "web-search-tool",
+    "text-to-sql",
+    "graph-rag"
+   ]
+  },
+  {
+   "ask": "Where is the knowledge kept?",
+   "of": [
+    "pgvector",
+    "vector-db",
+    "qdrant",
+    "weaviate",
+    "milvus",
+    "lancedb",
+    "document-parsing",
+    "chunking"
+   ]
+  },
+  {
+   "ask": "What do people forget?",
+   "of": [
+    "grounded-answer",
+    "citations",
+    "answer-refusal",
+    "retrieval-eval",
+    "permission-aware-rag",
+    "human-handoff",
+    "index-freshness",
+    "prompt-injection",
+    "pii-redaction",
+    "conversation-memory",
+    "ai-disclosure"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

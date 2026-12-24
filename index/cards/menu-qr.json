@@ -1,0 +1,34 @@
+{
+ "id": "menu-qr",
+ "topic": "industry-apps",
+ "name": "QR menu",
+ "when": "either",
+ "say": "Scan the table to see the menu",
+ "what": "A code on the table opens your menu on the guest’s phone, so prices and sold-out dishes change at once. Not everyone has a phone or wants one, and a stranger can stick a fake code over yours.",
+ "tell": "Point the code at a fast web page, never a PDF or an app download. Large text, allergens on each dish, sold-out items greyed out. Keep a printed menu for anyone who asks, print your web address under the code and check the stickers regularly.",
+ "words": "contactless menu digital menu table code scan to order phone menu",
+ "image": "pictures/menu-qr.svg",
+ "try": {
+  "off": "pictures/menu-qr-off.svg",
+  "on": "pictures/menu-qr-on.svg",
+  "see": "The soup has run out. Off, the menu still offers it. On, it greys out."
+ },
+ "links": [
+  "qr-code",
+  "qr-scam",
+  "allergen-labelling"
+ ],
+ "pick": "Pick this if your prices or dishes change often.",
+ "next": [
+  {
+   "ask": "Paying from the table?",
+   "of": [
+    "payment-link",
+    "qr-payment",
+    "card-present"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}
