@@ -1,0 +1,24 @@
+{
+ "id": "push-fcm",
+ "topic": "mobile-kits",
+ "name": "Firebase Cloud Messaging",
+ "when": "either",
+ "say": "Send notifications to every kind of phone",
+ "what": "Google’s free-to-use relay for messages to Android, iPhone and web. For iPhones it still passes them on through Apple’s service, so you must set that up too.",
+ "tell": "Use Firebase Cloud Messaging: register each app, store the registration token on your server and refresh it when it changes, send from the server only. Upload an APNs key for iPhones. Keep payloads within 4096 bytes and delete dead tokens.",
+ "words": "fcm google android alerts server registration token",
+ "image": "pictures/push-fcm.svg",
+ "url": "https://firebase.google.com/docs/cloud-messaging",
+ "pick": "The usual way for Android, and one API for both phones.",
+ "links": [
+  "push-notification",
+  "push-apns",
+  "firebase"
+ ],
+ "try": {
+  "off": "pictures/push-fcm-off.svg",
+  "on": "pictures/push-fcm-on.svg",
+  "see": "On, one send reaches all three. Off, your server must speak to each service."
+ },
+ "colour": "#ee8db6"
+}

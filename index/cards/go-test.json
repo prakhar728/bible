@@ -1,0 +1,29 @@
+{
+ "id": "go-test",
+ "topic": "web-testing-tools",
+ "name": "go test",
+ "when": "now",
+ "say": "Test my Go code, no extra tools",
+ "what": "Testing is built into Go: put functions named TestXxx in files ending _test.go and run go test. It has no assert helpers: you write the if and report the failure.",
+ "tell": "Go: keep tests beside the code, use table-driven cases with t.Run, and run go test ./... in CI. Add -race to catch data races. It also does fuzz tests with FuzzXxx functions.",
+ "words": "golang testing package _test.go table driven built in",
+ "image": "pictures/go-test.svg",
+ "url": "https://go.dev/doc/tutorial/add-a-test",
+ "pick": "The default for Go: already installed.",
+ "links": [
+  "unit-test",
+  "fuzz-testing",
+  "test-coverage"
+ ],
+ "next": [
+  {
+   "ask": "Add which helper?",
+   "of": [
+    "testify",
+    "testcontainers"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

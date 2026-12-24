@@ -1,0 +1,54 @@
+{
+ "id": "react-pattern",
+ "topic": "ai-agents-deep",
+ "name": "ReAct pattern",
+ "when": "either",
+ "say": "Make it think out loud between actions",
+ "what": "The model writes a short thought, takes one action, reads what came back and thinks again (ReAct means reason and act). It's the idea behind many agent loops, not the React web library.",
+ "tell": "Let the model reason before each tool call and after each result: what it knows, what is missing, what to do next. Use the model's built-in tool calling and reasoning rather than parsing Thought and Action out of plain text, and cap the number of steps.",
+ "words": "reason act thought action observation reasoning paper",
+ "image": "pictures/react-pattern.svg",
+ "url": "https://arxiv.org/abs/2210.03629",
+ "links": [
+  "agent-loop",
+  "chain-of-thought",
+  "tool-calling"
+ ],
+ "pick": "Pick this when each result changes what to do next.",
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "python-language",
+    "typescript"
+   ]
+  },
+  {
+   "ask": "Build it with which agent kit?",
+   "of": [
+    "langgraph",
+    "pydantic-ai",
+    "llamaindex",
+    "openai-agents-sdk",
+    "vercel-ai-sdk"
+   ]
+  },
+  {
+   "ask": "How do you keep it in bounds?",
+   "of": [
+    "agent-stop-condition",
+    "human-approval",
+    "tool-permission",
+    "agent-sandbox"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "agent-eval",
+    "regression-eval"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

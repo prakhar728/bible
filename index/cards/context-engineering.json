@@ -1,0 +1,30 @@
+{
+ "id": "context-engineering",
+ "topic": "ai-agents-deep",
+ "name": "Context engineering",
+ "when": "now",
+ "say": "It gets confused when I paste everything",
+ "what": "Choosing what goes into the model's window at each step: instructions, tools, history, documents. More isn't better. As the window fills, the model gets worse at recalling what's in it.",
+ "tell": "Give each call only what it needs. Keep instructions and tool lists short and clear, fetch files and data when they're needed instead of up front, clear old tool output, and save lasting notes outside the window.",
+ "words": "context rot too much information prompt stuffing what to include window management",
+ "image": "pictures/context-engineering.svg",
+ "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+ "links": [
+  "context-window",
+  "context-compaction",
+  "rag"
+ ],
+ "next": [
+  {
+   "ask": "How do you keep it small?",
+   "of": [
+    "context-compaction",
+    "scratchpad",
+    "subagent",
+    "rag",
+    "agent-memory"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "buildpacks",
+ "topic": "containers-ops",
+ "name": "Buildpacks",
+ "when": "either",
+ "say": "Make a container without writing a Dockerfile",
+ "what": "Tools that look at your code, work out the language and build a container image for you. Less to write and maintain, but less control, and an unusual setup may not be recognised.",
+ "tell": "Build the image with Cloud Native Buildpacks: `pack build <name> --builder <builder>`. Choose a builder from a source you trust, commit your dependency lockfile so detection and versions are clear, and rebuild regularly to pick up patched base images.",
+ "words": "cloud native buildpacks cnb pack auto build from source no docker file heroku paketo",
+ "image": "pictures/buildpacks.svg",
+ "url": "https://buildpacks.io/docs/for-app-developers/concepts/buildpack/",
+ "links": [
+  "dockerfile",
+  "nixpacks"
+ ],
+ "pick": "Pick this for a common language and no Dockerfile to look after.",
+ "ready": [
+  {
+   "name": "pack",
+   "by": "Cloud Native Buildpacks",
+   "url": "https://buildpacks.io/docs/for-platform-operators/how-to/integrate-ci/pack/",
+   "code": "https://github.com/buildpacks/pack",
+   "licence": "Apache-2.0",
+   "note": "The command-line builder."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you run it?",
+   "of": [
+    "cloud-run",
+    "docker-compose",
+    "ecs-fargate",
+    "deployment-k8s"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

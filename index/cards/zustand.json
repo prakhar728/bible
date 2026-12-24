@@ -1,0 +1,28 @@
+{
+ "id": "zustand",
+ "topic": "frontend-frameworks",
+ "name": "Zustand",
+ "when": "either",
+ "say": "A shared store without all the ceremony",
+ "what": "A small store for React: you make a hook holding values and the functions that change them, with no wrapper around the app. It gives few rules, so a big team must agree its own.",
+ "tell": "Create small stores by topic with create(). Read with a selector, such as useStore(s => s.count), so components redraw only for what they use. Change state inside store actions. With server rendering, make a store per request and provide it through context.",
+ "words": "store small global library selector no provider pmndrs",
+ "image": "pictures/zustand.svg",
+ "url": "https://zustand.docs.pmnd.rs/learn/getting-started/introduction",
+ "ready": [
+  {
+   "name": "Zustand",
+   "by": "Poimandres",
+   "url": "https://zustand-demo.pmnd.rs/",
+   "code": "https://github.com/pmndrs/zustand",
+   "licence": "MIT",
+   "note": "Small store for React."
+  }
+ ],
+ "links": [
+  "redux-toolkit",
+  "jotai"
+ ],
+ "pick": "Pick this first for shared client data in React.",
+ "colour": "#74a9f7"
+}

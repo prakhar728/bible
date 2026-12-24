@@ -1,0 +1,27 @@
+{
+ "id": "sst",
+ "topic": "containers-ops",
+ "name": "SST",
+ "when": "later",
+ "say": "Put my full app on AWS from one config file",
+ "what": "One TypeScript config describes an app’s backend and hosting, and deploys it to your own cloud account. Upkeep has nearly stopped: merges dried up in mid-2026, and users asking whether it is still maintained got no answer.",
+ "tell": "Don’t start a new project on SST: use AWS CDK or Pulumi. For an app already on SST, pin your version, check the repository’s releases and its open “Is SST still being maintained?” issue (#7029), and plan a way off.",
+ "words": "serverless fullstack framework sst.config lambda cloudflare anomaly ion",
+ "image": "pictures/sst.svg",
+ "url": "https://sst.dev/docs/",
+ "links": [
+  "aws-cdk",
+  "pulumi"
+ ],
+ "pick": "Pick this only to look after an app already built on SST.",
+ "next": [
+  {
+   "ask": "Where will it deploy?",
+   "of": [
+    "aws",
+    "cloudflare-workers"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

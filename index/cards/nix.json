@@ -1,0 +1,29 @@
+{
+ "id": "nix",
+ "topic": "containers-ops",
+ "name": "Nix",
+ "when": "later",
+ "say": "Exactly the same tools on every computer",
+ "what": "A package manager that builds software from exact, declared inputs, so versions don’t clash and setups can be recreated on Linux or macOS. Powerful, but its own language takes real effort to learn.",
+ "tell": "Describe the project’s tools in a Nix file, commit it with a pinned nixpkgs revision, and enter it with the Nix shell commands. Flakes are widely used but still marked experimental. Keep secrets out of the Nix store, which other users can read.",
+ "words": "nixos nixpkgs flake reproducible environment declarative shell same versions",
+ "image": "pictures/nix.svg",
+ "url": "https://nix.dev/",
+ "links": [
+  "dev-container",
+  "reproducible-build",
+  "immutable-infrastructure"
+ ],
+ "pick": "Pick this for truly repeatable tools, if you can invest in learning.",
+ "ready": [
+  {
+   "name": "Nix",
+   "by": "NixOS Foundation and community",
+   "url": "https://nixos.org",
+   "code": "https://github.com/NixOS/nix",
+   "licence": "LGPL-2.1",
+   "note": "Linux and macOS. Steep start."
+  }
+ ],
+ "colour": "#56c7c0"
+}

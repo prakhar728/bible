@@ -1,0 +1,31 @@
+{
+ "id": "synthetic-monitoring",
+ "topic": "observability",
+ "name": "Synthetic check",
+ "aka": [
+  "Synthetic monitoring"
+ ],
+ "when": "later",
+ "say": "Let a robot test my checkout all day",
+ "what": "A script pretends to be a visitor on a schedule and reports failures or slowness, even when nobody is around. It only tests the paths you scripted, from the places it runs.",
+ "tell": "Script the few journeys that matter, such as sign-in and checkout, run them on a schedule from outside your network, use test accounts and test payments, and alert after repeated failures.",
+ "words": "synthetic monitoring robot user scripted test production probe journey fake visitor",
+ "image": "pictures/synthetic-monitoring.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Glossary/Synthetic_monitoring",
+ "ready": [
+  {
+   "name": "Blackbox exporter",
+   "by": "Prometheus team",
+   "url": "https://github.com/prometheus/blackbox_exporter",
+   "code": "https://github.com/prometheus/blackbox_exporter",
+   "licence": "Apache-2.0",
+   "note": "Probes HTTP, DNS, TCP. No clicking."
+  }
+ ],
+ "links": [
+  "uptime-monitoring",
+  "real-user-monitoring",
+  "load-testing"
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,62 @@
+{
+ "id": "image-registry",
+ "topic": "containers-ops",
+ "name": "Image registry",
+ "when": "either",
+ "say": "Where do I keep my built app images?",
+ "what": "A store for container images. You push a finished image to it and servers pull it from there. A tag like “latest” can later point to a different image, so servers may not run what you think.",
+ "tell": "Push images to a registry and deploy by a version tag or, safest, by digest (name@sha256:…), not “latest”. Keep private images in a private repository, give servers pull-only credentials, scan images and remove old ones. If you host the registry yourself, change every default password before anyone can reach it.",
+ "words": "docker hub push pull store ghcr ecr harbor quay where images live",
+ "image": "pictures/image-registry.svg",
+ "url": "https://distribution.github.io/distribution/",
+ "links": [
+  "dockerfile",
+  "dependency-pinning"
+ ],
+ "ready": [
+  {
+   "name": "Harbor",
+   "by": "Harbor project (CNCF)",
+   "url": "https://goharbor.io",
+   "code": "https://github.com/goharbor/harbor",
+   "licence": "Apache-2.0",
+   "note": "Full registry you host, with access control."
+  },
+  {
+   "name": "Distribution",
+   "by": "CNCF Distribution",
+   "url": "https://distribution.github.io/distribution/",
+   "code": "https://github.com/distribution/distribution",
+   "licence": "Apache-2.0",
+   "note": "Small plain registry you host."
+  },
+  {
+   "name": "zot",
+   "by": "zot project",
+   "url": "https://zotregistry.dev",
+   "code": "https://github.com/project-zot/zot",
+   "licence": "Apache-2.0",
+   "note": "Light OCI-only registry."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What will build the images?",
+   "of": [
+    "dockerfile",
+    "buildpacks",
+    "nixpacks"
+   ]
+  },
+  {
+   "ask": "How will you trust what’s inside?",
+   "of": [
+    "container-scanning",
+    "sigstore",
+    "sbom"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "gorm",
+ "topic": "orm-tools",
+ "name": "GORM",
+ "when": "either",
+ "say": "The Go library that saves my structs",
+ "what": "Go · PostgreSQL, MySQL, SQLite, SQL Server, TiDB, Oracle, GaussDB. Structs become tables and methods build the queries. AutoMigrate adds things but will not delete unused columns.",
+ "tell": "Use GORM. Check the Error of every call, load relations with Preload, pass values as ? arguments, and beyond early development use versioned migrations (GORM documents Atlas) instead of AutoMigrate.",
+ "words": "gorm golang go struct tags automigrate preload",
+ "image": "pictures/gorm.svg",
+ "url": "https://gorm.io/docs/",
+ "links": [
+  "orm",
+  "ent-go",
+  "sqlc"
+ ],
+ "pick": "Pick this for a familiar ORM feel in Go.",
+ "ready": [
+  {
+   "name": "GORM",
+   "by": "jinzhu",
+   "url": "https://gorm.io",
+   "code": "https://github.com/go-gorm/gorm",
+   "licence": "MIT",
+   "note": "The widely used ORM for Go."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you change tables?",
+   "of": [
+    "atlas-migrations",
+    "flyway"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "n-plus-1-query",
+    "sql-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

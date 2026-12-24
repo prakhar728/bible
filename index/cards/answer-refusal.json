@@ -1,0 +1,24 @@
+{
+ "id": "answer-refusal",
+ "topic": "rag-deep",
+ "name": "I don't know answer",
+ "when": "now",
+ "say": "Say you don't know instead of guessing",
+ "what": "When the documents do not cover the question, the app says so. This needs saying out loud in the instructions and testing: push it too hard and it refuses things it could have answered.",
+ "tell": "Give the model permission and fixed wording to say the answer is not in the documents, and offer a next step such as a person to ask. Put unanswerable questions in your test set, and also count wrong refusals.",
+ "words": "not found abstain admit uncertainty refuse no answer honest",
+ "image": "pictures/answer-refusal.svg",
+ "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+ "links": [
+  "grounded-answer",
+  "hallucination",
+  "evals"
+ ],
+ "try": {
+  "off": "pictures/answer-refusal-off.svg",
+  "on": "pictures/answer-refusal-on.svg",
+  "see": "The folder has nothing about it. Off, a number is made up. On, it says so."
+ },
+ "pick": "Add this so gaps in your files get said, not filled in.",
+ "colour": "#56c7c0"
+}

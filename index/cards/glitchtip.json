@@ -1,0 +1,39 @@
+{
+ "id": "glitchtip",
+ "topic": "observability",
+ "name": "GlitchTip",
+ "when": "either",
+ "say": "Catch crashes on my own server, free",
+ "what": "Open-source error tracking that accepts Sentry's SDKs, with uptime checks and logs too. Smaller than Sentry, with fewer features, and if you host it you also keep it running and backed up.",
+ "tell": "Deploy GlitchTip, create a project, point a Sentry SDK at its DSN, and upload source maps with its CLI. Set data retention and email alerts, and back up the database.",
+ "words": "self hosted error tracker compatible alternative open source crashes",
+ "image": "pictures/glitchtip.svg",
+ "url": "https://glitchtip.com/documentation/",
+ "ready": [
+  {
+   "name": "GlitchTip",
+   "by": "GlitchTip team",
+   "url": "https://glitchtip.com",
+   "code": "https://gitlab.com/glitchtip/glitchtip-backend",
+   "licence": "MIT",
+   "note": "Server code on GitLab."
+  }
+ ],
+ "links": [
+  "error-tracking",
+  "sentry",
+  "source-maps"
+ ],
+ "pick": "Pick this to self-host something small that speaks Sentry's SDKs.",
+ "next": [
+  {
+   "ask": "What else do you switch on?",
+   "of": [
+    "source-maps",
+    "release-tracking"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

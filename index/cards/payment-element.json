@@ -1,0 +1,32 @@
+{
+ "id": "payment-element",
+ "topic": "payment-providers",
+ "name": "Embedded payment form",
+ "when": "either",
+ "say": "Card boxes inside my own page",
+ "what": "A form made by the payment company that sits inside your page. It can look like your site, and card numbers go straight to the company, not to your server. You build more than with a hosted page.",
+ "tell": "Load it from the provider's own script (Stripe: Payment Element; Adyen: Drop-in; Mollie: Components; Razorpay: Checkout). Create the payment or order on the server, pass the browser only what it needs, handle bank checks, and confirm by webhook.",
+ "words": "elements drop-in components iframe custom checkout fields embed",
+ "image": "pictures/payment-element.svg",
+ "links": [
+  "hosted-checkout",
+  "payment-intent",
+  "pci-dss"
+ ],
+ "url": "https://docs.stripe.com/payments/payment-element",
+ "pick": "Pick this if buyers must stay on your page and it must match.",
+ "next": [
+  {
+   "ask": "Which payment company?",
+   "of": [
+    "stripe",
+    "adyen",
+    "razorpay",
+    "mollie",
+    "square",
+    "hyperswitch"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

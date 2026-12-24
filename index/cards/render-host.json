@@ -1,0 +1,39 @@
+{
+ "id": "render-host",
+ "topic": "cloud-hosts",
+ "name": "Render",
+ "when": "either",
+ "say": "Something simple that hosts my whole app",
+ "what": "A platform with separate kinds of service: web app, static site, background worker, scheduled job and databases. The free web service sleeps after 15 quiet minutes and takes about a minute to wake.",
+ "tell": "Pick the service type that matches each part. Don't rely on free instances for anything real: the free web service sleeps and the free Postgres database expires after 30 days. Use a paid disk or object storage for files.",
+ "words": "render com paas web service worker cron managed postgres",
+ "image": "pictures/render-host.svg",
+ "pick": "Pick this for a clear, Heroku-style home for web apps and workers.",
+ "links": [
+  "platform-as-a-service",
+  "railway",
+  "heroku"
+ ],
+ "url": "https://render.com/docs",
+ "next": [
+  {
+   "ask": "Where will your data live?",
+   "of": [
+    "serverless-database",
+    "relational-database",
+    "object-storage"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could catch you out?",
+   "of": [
+    "cold-start",
+    "ephemeral-filesystem",
+    "free-tier"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "prompt-chaining",
+ "topic": "ai-agents-deep",
+ "name": "Prompt chaining",
+ "when": "either",
+ "say": "Do it in steps, not one giant prompt",
+ "what": "Split a job into fixed steps, each using the last one's output, with code checks in between. Each call gets easier and more reliable, but you wait for every step in turn.",
+ "tell": "Break the task into a short chain of model calls, one job each. Pass only what the next step needs, check each output in code before going on, and stop or retry when a check fails.",
+ "words": "sequence pipeline multi step prompts break down gate outline then draft",
+ "image": "pictures/prompt-chaining.svg",
+ "url": "https://www.anthropic.com/research/building-effective-agents",
+ "links": [
+  "workflow-vs-agent",
+  "routing-agent",
+  "structured-output"
+ ],
+ "pick": "Pick this when the steps are the same every time.",
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "python-language",
+    "typescript"
+   ]
+  },
+  {
+   "ask": "Build it with which agent kit?",
+   "of": [
+    "langgraph",
+    "vercel-ai-sdk",
+    "openai-agents-sdk",
+    "mastra",
+    "pydantic-ai",
+    "google-adk",
+    "microsoft-agent-framework",
+    "crewai"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "agent-eval",
+    "regression-eval"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "testcontainers",
+ "topic": "web-testing-tools",
+ "name": "Testcontainers",
+ "when": "later",
+ "say": "Test against a real database, then bin it",
+ "what": "Starts real databases, queues and other services in Docker containers from your test code, then removes them. For Java, Go, .NET, Node.js, Python, Rust and more. Needs a container runtime, also in CI.",
+ "tell": "Use Testcontainers for integration tests: start the same database and version you run live, apply your migrations, and share one container per test run where possible. Never point tests at real user data.",
+ "words": "docker integration tests real postgres redis kafka throwaway containers",
+ "image": "pictures/testcontainers.svg",
+ "url": "https://testcontainers.com/getting-started/",
+ "pick": "Pick this when a fake database would hide real bugs.",
+ "links": [
+  "integration-test",
+  "mocking",
+  "migration"
+ ],
+ "ready": [
+  {
+   "name": "Testcontainers for Java",
+   "by": "Testcontainers",
+   "url": "https://java.testcontainers.org",
+   "code": "https://github.com/testcontainers/testcontainers-java",
+   "licence": "MIT",
+   "note": "Java. Other languages have their own."
+  }
+ ],
+ "try": {
+  "off": "pictures/testcontainers-off.svg",
+  "on": "pictures/testcontainers-on.svg",
+  "see": "A fake stands in for the database, or a real one starts just for the test."
+ },
+ "colour": "#f5a25d"
+}

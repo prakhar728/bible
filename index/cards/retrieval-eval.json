@@ -1,0 +1,36 @@
+{
+ "id": "retrieval-eval",
+ "topic": "rag-deep",
+ "name": "Retrieval evaluation",
+ "when": "now",
+ "say": "Is it even finding the right pages?",
+ "what": "Test the search on its own: real questions, each marked with the pages that should come back, then count what did. It separates search mistakes from writing mistakes. Someone has to label them.",
+ "tell": "Build a set of real questions with their correct source passages (start with about 50). Score recall and ranking at the number of results you really send, and rerun after every change to chunking, model or search.",
+ "words": "test search quality benchmark golden questions relevance measure ndcg mrr",
+ "image": "pictures/retrieval-eval.svg",
+ "url": "https://sbert.net/docs/package_reference/sentence_transformer/evaluation.html",
+ "links": [
+  "evals",
+  "recall-at-k",
+  "eval-dataset"
+ ],
+ "pick": "Start here: it shows if the right passages come back at all.",
+ "next": [
+  {
+   "ask": "What will you score it with?",
+   "of": [
+    "recall-at-k",
+    "ragas"
+   ]
+  },
+  {
+   "ask": "How will you check the answers?",
+   "of": [
+    "ragas",
+    "llm-as-judge",
+    "evals"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

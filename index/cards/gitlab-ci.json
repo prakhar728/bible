@@ -1,0 +1,45 @@
+{
+ "id": "gitlab-ci",
+ "topic": "containers-ops",
+ "name": "GitLab CI",
+ "when": "now",
+ "say": "Test and ship from my GitLab project",
+ "what": "GitLab’s built-in pipelines: a .gitlab-ci.yml file lists jobs grouped into stages, run by GitLab Runner machines. Jobs run your scripts with the variables you give them, so guard the secrets.",
+ "tell": "Add .gitlab-ci.yml at the project root with stages such as test, build and deploy. Cache dependencies, mark secrets as masked and protected variables, limit deploy jobs to protected branches, and pin included templates to a version.",
+ "words": "ci cd pipeline stages jobs runner gitlab-ci.yml",
+ "image": "pictures/gitlab-ci.svg",
+ "url": "https://docs.gitlab.com/ci/",
+ "links": [
+  "continuous-integration",
+  "continuous-deployment"
+ ],
+ "pick": "Pick this if your code is on GitLab.",
+ "next": [
+  {
+   "ask": "What should every change pass?",
+   "of": [
+    "static-analysis",
+    "secret-scanning",
+    "container-scanning"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you make it faster?",
+   "of": [
+    "build-cache",
+    "pipeline-matrix"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "supply-chain-attack",
+    "exposed-secrets"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

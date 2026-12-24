@@ -1,0 +1,28 @@
+{
+ "id": "ingress",
+ "topic": "containers-ops",
+ "name": "Ingress",
+ "when": "later",
+ "say": "Send web visitors to the right app inside",
+ "what": "Rules that send outside web requests to services by hostname or path. It does nothing without a controller. The Ingress API is frozen, and the popular ingress-nginx controller was retired in 2026.",
+ "tell": "Keep Ingress for existing setups; for new ones prefer Gateway API. Install a maintained Ingress controller first and do not use the retired community ingress-nginx. Set hosts, paths and a TLS secret, and check which annotations your controller supports.",
+ "words": "k8s hostname path rules controller tls external access ingress-nginx",
+ "image": "pictures/ingress.svg",
+ "url": "https://kubernetes.io/docs/concepts/services-networking/ingress/",
+ "links": [
+  "gateway-api",
+  "service-k8s",
+  "certificate-automation"
+ ],
+ "pick": "Pick this if your cluster or chart already uses it.",
+ "next": [
+  {
+   "ask": "Which controller will run it?",
+   "of": [
+    "traefik",
+    "nginx"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

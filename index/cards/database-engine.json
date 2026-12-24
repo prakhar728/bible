@@ -1,0 +1,43 @@
+{
+ "id": "database-engine",
+ "topic": "database-choice",
+ "name": "Database engine",
+ "when": "now",
+ "say": "Which database should I even use?",
+ "what": "The database program itself, such as PostgreSQL or MongoDB. Pick by the shape of your data and how you read it. Changing later means moving data and rewriting queries, so choose with care.",
+ "tell": "Before choosing, list the main things to store, how they relate, and the five most common reads and writes. If nothing points elsewhere, use a relational database. Use one database until a measured need calls for a second.",
+ "words": "choose pick which db dbms storage backend options compare best kind",
+ "image": "pictures/database-engine.svg",
+ "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html",
+ "links": [
+  "relational-database",
+  "read-write-ratio",
+  "managed-database"
+ ],
+ "next": [
+  {
+   "ask": "What shape is your data?",
+   "of": [
+    "relational-database",
+    "document-database",
+    "key-value-store",
+    "graph-database",
+    "time-series-database"
+   ]
+  },
+  {
+   "ask": "Which database for your main data?",
+   "of": [
+    "postgresql",
+    "sqlite",
+    "mysql",
+    "mongodb",
+    "mariadb",
+    "sql-server",
+    "firestore",
+    "dynamodb"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

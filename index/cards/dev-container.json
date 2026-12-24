@@ -1,0 +1,29 @@
+{
+ "id": "dev-container",
+ "topic": "containers-ops",
+ "name": "Dev container",
+ "when": "later",
+ "say": "New teammate, ready to code in minutes",
+ "what": "A devcontainer.json file describes a container with the project’s tools and editor settings, so supporting editors and cloud workspaces open the same setup for everyone. It needs a container engine, locally or remote.",
+ "tell": "Add .devcontainer/devcontainer.json with a pinned image or Dockerfile, the tools and extensions, forwarded ports and a post-create command. Keep personal tokens out of it. Read a stranger’s config before opening it, since it can run commands.",
+ "words": "devcontainer.json vs code codespaces onboarding development environment setup",
+ "image": "pictures/dev-container.svg",
+ "url": "https://containers.dev/",
+ "links": [
+  "docker-compose",
+  "dockerfile",
+  "nix"
+ ],
+ "pick": "Pick this if the team uses editors that support it.",
+ "ready": [
+  {
+   "name": "Dev Container CLI",
+   "by": "Dev Containers project",
+   "url": "https://containers.dev",
+   "code": "https://github.com/devcontainers/cli",
+   "licence": "MIT",
+   "note": "Build and run the config anywhere."
+  }
+ ],
+ "colour": "#56c7c0"
+}

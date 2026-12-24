@@ -1,0 +1,18 @@
+{
+ "id": "litellm",
+ "topic": "ai-models",
+ "name": "LiteLLM",
+ "when": "either",
+ "say": "Call every AI the same way",
+ "what": "An open-source Python library and self-hosted gateway that calls many providers in one format. It has had harmful releases and serious security holes, and a gateway holds all your provider keys.",
+ "tell": "Advisory GHSA-92x9-889m-jgmw, “Malicious code in litellm (PyPI)”, lists versions 1.82.7, 1.82.8 and 1.107.0. Pin a later, checked release with hashes. If a listed one was ever installed, replace every key that machine could read. Keep the proxy off the public internet.",
+ "words": "python proxy openai format many providers gateway library",
+ "image": "pictures/litellm.svg",
+ "url": "https://docs.litellm.ai/",
+ "pick": "Only if you will pin versions and follow its security notices.",
+ "links": [
+  "model-gateway",
+  "model-fallback"
+ ],
+ "colour": "#a793f5"
+}

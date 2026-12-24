@@ -1,0 +1,49 @@
+{
+ "id": "observability-pillars",
+ "topic": "observability",
+ "name": "Observability",
+ "when": "now",
+ "say": "I want to see inside my running app",
+ "what": "Making a live app report enough, through logs, numbers and traces, that you can work out why it misbehaves. Collecting everything costs money and buries you in noise.",
+ "tell": "Start small: error tracking, structured logs with a request ID, and request count, error count and response time for each service. Add traces when one request crosses several services. Write down the questions you want the data to answer.",
+ "words": "monitoring o11y telemetry insight debug production pillars why is it broken live app health",
+ "image": "pictures/observability-pillars.svg",
+ "try": {
+  "off": "pictures/observability-pillars-off.svg",
+  "on": "pictures/observability-pillars-on.svg",
+  "see": "Something inside has jammed. Off, a closed box. On, you see which part."
+ },
+ "url": "https://opentelemetry.io/docs/concepts/observability-primer/",
+ "links": [
+  "logging",
+  "opentelemetry",
+  "error-tracking"
+ ],
+ "next": [
+  {
+   "ask": "What do you set up first?",
+   "of": [
+    "error-tracking",
+    "structured-logging",
+    "metrics",
+    "distributed-tracing"
+   ]
+  },
+  {
+   "ask": "What should wake you?",
+   "of": [
+    "uptime-monitoring",
+    "alert-rule",
+    "heartbeat-monitor"
+   ]
+  },
+  {
+   "ask": "Where do you look at it all?",
+   "of": [
+    "grafana",
+    "signoz"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

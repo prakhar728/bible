@@ -1,0 +1,20 @@
+{
+ "id": "pairwise-comparison",
+ "topic": "ai-evals-ops",
+ "name": "Pairwise comparison",
+ "when": "either",
+ "say": "Which of these two answers is better?",
+ "what": "Show two answers to the same question side by side and pick the winner. Easier than giving a score, but it says which is better, not whether either is good enough.",
+ "tell": "Run old and new on the same inputs, show both without labels in random order, allow a tie, and count wins over many examples. Still check a pass/fail bar separately. With a model as judge, swap the order and run it again.",
+ "words": "side by side head to head a or b preference voting which is better compare two versions blind test",
+ "image": "pictures/pairwise-comparison.svg",
+ "links": [
+  "llm-as-judge",
+  "judge-bias",
+  "ab-test"
+ ],
+ "url": "https://arxiv.org/abs/2403.04132",
+ "pick": "Pick this to choose between two versions of a prompt or model.",
+ "seen": "Arena (was Chatbot Arena): vote between two hidden models.",
+ "colour": "#78cc8f"
+}

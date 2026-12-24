@@ -1,0 +1,22 @@
+{
+ "id": "nested-layout",
+ "topic": "frontend-frameworks",
+ "name": "Nested layout",
+ "when": "now",
+ "say": "Keep the menu still while the page changes",
+ "what": "Frames inside frames: a header stays put, a sidebar stays within a section, and only the inner part swaps with the address. The kept parts don’t reload or lose their scroll. Too many layers get confusing.",
+ "tell": "Put shared navigation in layout routes and pages inside them, so layouts stay mounted across navigation. Give each level its own loading and error state. Do not rely on a layout alone for permission checks: check where data is read.",
+ "words": "layouts outlet shared header persistent shell child pages",
+ "image": "pictures/nested-layout.svg",
+ "try": {
+  "off": "pictures/nested-layout-off.svg",
+  "on": "pictures/nested-layout-on.svg",
+  "see": "Scroll the side list, then switch page. Off, it jumps to the top. On, it stays."
+ },
+ "url": "https://reactrouter.com/start/framework/routing",
+ "links": [
+  "client-routing",
+  "sidebar"
+ ],
+ "colour": "#74a9f7"
+}

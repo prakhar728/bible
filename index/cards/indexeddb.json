@@ -1,0 +1,36 @@
+{
+ "id": "indexeddb",
+ "topic": "database-choice",
+ "name": "IndexedDB",
+ "when": "either",
+ "say": "Store lots of data inside the browser",
+ "what": "The database built into web browsers, for large amounts of structured data and files. It works offline but is fiddly to use directly, and the browser can clear it, so it isn’t the only safe copy.",
+ "tell": "Use a small wrapper library. Version the database and write an upgrade step for each change, handle a full quota and missing data, ask for persistent storage if it matters, and keep a server copy or an export.",
+ "words": "browser storage offline web pwa client side dexie idb large local",
+ "image": "pictures/indexeddb.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API",
+ "links": [
+  "local-storage",
+  "progressive-web-app",
+  "offline-mode"
+ ],
+ "ready": [
+  {
+   "name": "Dexie.js",
+   "by": "Dexie",
+   "url": "https://dexie.org/",
+   "code": "https://github.com/dexie/Dexie.js",
+   "licence": "Apache-2.0",
+   "note": "Friendlier API. Cloud sync is an add-on."
+  },
+  {
+   "name": "idb",
+   "by": "Jake Archibald",
+   "url": "https://github.com/jakearchibald/idb",
+   "code": "https://github.com/jakearchibald/idb",
+   "licence": "ISC",
+   "note": "Tiny wrapper that adds promises."
+  }
+ ],
+ "colour": "#56c7c0"
+}

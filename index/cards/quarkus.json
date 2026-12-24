@@ -1,0 +1,55 @@
+{
+ "id": "quarkus",
+ "topic": "backend-frameworks",
+ "name": "Quarkus",
+ "when": "either",
+ "say": "Java that starts fast and stays small",
+ "what": "A Java framework built for containers and serverless, with much of the setup done while building. It can compile to a native program that starts very quickly, though native builds are slow and some libraries need extra work.",
+ "tell": "Build with Quarkus and run it in normal Java mode first. Try a native build early if fast start or low memory matters, and test that build too. Check each library has a Quarkus extension; for jOOQ it comes from Quarkiverse.",
+ "words": "java native graalvm mandrel fast startup low memory microservice",
+ "image": "pictures/quarkus.svg",
+ "url": "https://quarkus.io/get-started/",
+ "pick": "Pick this for Java where start-up time and memory matter.",
+ "links": [
+  "cold-start",
+  "spring-boot",
+  "serverless-function"
+ ],
+ "ready": [
+  {
+   "name": "Quarkus",
+   "by": "Quarkus team",
+   "url": "https://quarkus.io",
+   "code": "https://github.com/quarkusio/quarkus",
+   "licence": "Apache-2.0",
+   "note": "Java for containers. Native builds."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Talk to the database with?",
+   "of": [
+    "hibernate",
+    "jooq",
+    "raw-sql"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "junit",
+    "testcontainers"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "cloud-run",
+    "aws-lambda",
+    "fly-io",
+    "railway"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

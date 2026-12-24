@@ -1,0 +1,55 @@
+{
+ "id": "llm-tracing",
+ "topic": "ai-evals-ops",
+ "name": "LLM tracing",
+ "when": "now",
+ "say": "Show me what happened inside that answer",
+ "what": "A record of each step behind a reply: the prompt sent, documents fetched, tools called, time and tokens. It is how you debug a bad answer. Traces often contain private text.",
+ "tell": "Record one trace per request with a span for each model call, search and tool call: input, output, model ID, prompt version, tokens, time and errors. Mask secrets and personal data before storing, limit who can read them, and delete them after a set time.",
+ "words": "logs for ai debug the chain see the prompt steps record calls observability for llm spans",
+ "image": "pictures/llm-tracing.svg",
+ "links": [
+  "span",
+  "error-analysis-ai",
+  "ai-cost-tracking"
+ ],
+ "url": "https://mlflow.org/docs/latest/genai/tracing/",
+ "ready": [
+  {
+   "name": "Langfuse",
+   "by": "Langfuse (ClickHouse)",
+   "url": "https://langfuse.com",
+   "code": "https://github.com/langfuse/langfuse",
+   "licence": "MIT",
+   "note": "Self-host. ee folders are not MIT."
+  },
+  {
+   "name": "MLflow",
+   "by": "MLflow project",
+   "url": "https://mlflow.org/docs/latest/genai/",
+   "code": "https://github.com/mlflow/mlflow",
+   "licence": "Apache-2.0",
+   "note": "Self-host. Traces, evals, prompts."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "langfuse",
+    "phoenix-arize",
+    "mlflow"
+   ]
+  },
+  {
+   "ask": "What do you keep an eye on?",
+   "of": [
+    "ai-cost-tracking",
+    "latency-first-token",
+    "online-eval"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

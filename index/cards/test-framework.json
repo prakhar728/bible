@@ -1,0 +1,71 @@
+{
+ "id": "test-framework",
+ "topic": "web-testing-tools",
+ "name": "Test framework",
+ "when": "now",
+ "say": "What do I write my tests with?",
+ "what": "The tool that finds your tests, runs them and reports what passed or failed. Each language has its own. Some are built in, others you add to the project.",
+ "tell": "Pick one test framework for the project’s language, preferring the one built in or already used by its web framework. Put a single test command in the project and run it on every change in CI.",
+ "words": "test runner automated testing harness suite choose tool setup",
+ "image": "pictures/test-framework.svg",
+ "url": "https://en.wikipedia.org/wiki/Test_automation",
+ "links": [
+  "test-pyramid",
+  "continuous-integration",
+  "test-driven-development"
+ ],
+ "next": [
+  {
+   "ask": "What do you want to test?",
+   "of": [
+    "unit-test",
+    "integration-test",
+    "end-to-end-test",
+    "load-testing",
+    "accessibility-audit",
+    "visual-regression-test",
+    "contract-testing-api"
+   ]
+  },
+  {
+   "ask": "Which language or toolkit?",
+   "of": [
+    "vitest",
+    "jest",
+    "pytest",
+    "go-test",
+    "junit",
+    "cargo-test",
+    "xunit-net",
+    "rspec",
+    "phpunit",
+    "swift-testing",
+    "flutter-test",
+    "exunit"
+   ]
+  },
+  {
+   "ask": "Which tool drives the app like a user?",
+   "of": [
+    "playwright",
+    "cypress",
+    "maestro-mobile",
+    "detox",
+    "espresso-android",
+    "xcuitest",
+    "selenium",
+    "webdriverio"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Run it on every change with?",
+   "of": [
+    "github-actions",
+    "gitlab-ci"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

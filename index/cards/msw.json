@@ -1,0 +1,34 @@
+{
+ "id": "msw",
+ "topic": "web-testing-tools",
+ "name": "Mock Service Worker",
+ "when": "either",
+ "say": "Fake the server in my JavaScript tests",
+ "what": "MSW catches your app’s network requests, in the browser or Node.js, and answers with replies you wrote. Your own code doesn’t change. A fake can drift away from the real API.",
+ "tell": "JavaScript: write request handlers once and share them between tests and development. In tests start setupServer from msw/node, reset handlers after each test, and fail on unhandled requests. Also test error and slow replies.",
+ "words": "msw api intercept fetch fake backend network",
+ "image": "pictures/msw.svg",
+ "url": "https://mswjs.io/docs/",
+ "pick": "The usual way to fake HTTP replies in JavaScript tests.",
+ "links": [
+  "mock-api",
+  "mocking",
+  "contract-testing-api"
+ ],
+ "ready": [
+  {
+   "name": "MSW",
+   "by": "MSW team",
+   "url": "https://mswjs.io",
+   "code": "https://github.com/mswjs/msw",
+   "licence": "MIT",
+   "note": "Browser and Node. REST, GraphQL, WebSocket."
+  }
+ ],
+ "try": {
+  "off": "pictures/msw-off.svg",
+  "on": "pictures/msw-on.svg",
+  "see": "The real server is down. With a stand-in reply, the test still runs."
+ },
+ "colour": "#f5a25d"
+}

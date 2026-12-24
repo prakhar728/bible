@@ -1,0 +1,27 @@
+{
+ "id": "maximal-marginal-relevance",
+ "topic": "rag-deep",
+ "name": "Maximal marginal relevance",
+ "when": "later",
+ "say": "Stop giving me five copies of one thing",
+ "what": "Picks results one at a time, favouring ones that match the question but differ from those already picked. It widens what the model sees, and set too high it lets weaker matches in.",
+ "tell": "When top results are near-duplicates, rerank a larger candidate set with MMR: score each by relevance minus its similarity to those already chosen. Start with a balance near 0.5 and tune on test questions. Remove exact duplicates first.",
+ "words": "diversity duplicate results mmr variety repeated passages",
+ "image": "pictures/maximal-marginal-relevance.svg",
+ "url": "https://qdrant.tech/documentation/search/search-relevance/",
+ "aka": [
+  "MMR"
+ ],
+ "links": [
+  "reranking",
+  "chunk-overlap",
+  "retrieval-eval"
+ ],
+ "try": {
+  "off": "pictures/maximal-marginal-relevance-off.svg",
+  "on": "pictures/maximal-marginal-relevance-on.svg",
+  "see": "Off, the top three are the same page again. On, three different useful pages."
+ },
+ "pick": "Pick this when the top results are near-copies of each other.",
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "stryker",
+ "topic": "web-testing-tools",
+ "name": "Mutation testing",
+ "when": "later",
+ "say": "Would my tests even notice a bug?",
+ "what": "A tool plants small bugs in your code, such as changing >= to >, and runs your tests. A bug nobody catches points to a weak test. It is slow, since tests run again and again.",
+ "tell": "Run it on your most important logic, not the whole project, and read the surviving mutants. JavaScript, C# and Scala: Stryker. Java: PIT. Python: mutmut. Don’t chase a 100% score.",
+ "words": "stryker pit pitest mutmut mutants test quality weak tests coverage",
+ "image": "pictures/stryker.svg",
+ "url": "https://stryker-mutator.io/docs/",
+ "links": [
+  "test-coverage",
+  "unit-test"
+ ],
+ "ready": [
+  {
+   "name": "StrykerJS",
+   "by": "Stryker team",
+   "url": "https://stryker-mutator.io",
+   "code": "https://github.com/stryker-mutator/stryker-js",
+   "licence": "Apache-2.0",
+   "note": "For JavaScript and TypeScript."
+  },
+  {
+   "name": "PIT",
+   "by": "Henry Coles",
+   "url": "https://pitest.org",
+   "code": "https://github.com/hcoles/pitest",
+   "licence": "Apache-2.0",
+   "note": "For Java and the JVM."
+  },
+  {
+   "name": "mutmut",
+   "by": "Anders Hovmöller",
+   "url": "https://mutmut.readthedocs.io",
+   "code": "https://github.com/boxed/mutmut",
+   "licence": "BSD-3-Clause",
+   "note": "For Python."
+  }
+ ],
+ "try": {
+  "off": "pictures/stryker-off.svg",
+  "on": "pictures/stryker-on.svg",
+  "see": "All tests pass. Plant a bug: only the case at exactly 18 notices it."
+ },
+ "pick": "Pick this to find tests that run code but check too little.",
+ "colour": "#f5a25d"
+}

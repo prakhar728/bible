@@ -1,0 +1,23 @@
+{
+ "id": "sampling-traces",
+ "topic": "observability",
+ "name": "Trace sampling",
+ "when": "later",
+ "say": "Keep only some traces to cut the bill",
+ "what": "Stores a chosen share of traces instead of all of them. Deciding at the start is simple but can miss failures; deciding at the end can keep errors and slow ones, but needs more machinery.",
+ "tell": "Start by keeping everything. When volume costs too much, sample the same way across services. Use tail sampling to keep errors and slow requests plus a small share of the rest. Count totals from metrics, not sampled traces.",
+ "words": "head tail sampling drop percentage reduce volume cost cheaper",
+ "image": "pictures/sampling-traces.svg",
+ "try": {
+  "off": "pictures/sampling-traces-off.svg",
+  "on": "pictures/sampling-traces-on.svg",
+  "see": "Same requests. Off, all are stored. On, a few are, and the failed one too."
+ },
+ "url": "https://opentelemetry.io/docs/concepts/sampling/",
+ "links": [
+  "distributed-tracing",
+  "otel-collector",
+  "metrics"
+ ],
+ "colour": "#f5a25d"
+}

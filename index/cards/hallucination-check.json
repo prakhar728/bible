@@ -1,0 +1,45 @@
+{
+ "id": "hallucination-check",
+ "topic": "ai-evals-ops",
+ "name": "Faithfulness check",
+ "when": "later",
+ "say": "Did it make that up or is it in my files?",
+ "what": "Compares each claim in an answer with the documents it was given and flags the unsupported ones. It cannot tell if the documents are right, and the checker makes mistakes too.",
+ "tell": "Split the answer into claims and check each against the retrieved passages, with a grounding model or a judge. Below your threshold, remove the claim, show a warning or say not found. Measure the checker against human labels first.",
+ "words": "groundedness fact check against sources made up detector unsupported claims verify answer",
+ "image": "pictures/hallucination-check.svg",
+ "links": [
+  "hallucination",
+  "citations",
+  "ragas"
+ ],
+ "url": "https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/",
+ "aka": [
+  "Groundedness check"
+ ],
+ "ready": [
+  {
+   "name": "LettuceDetect",
+   "by": "KR Labs",
+   "url": "https://krlabsorg.github.io/LettuceDetect",
+   "code": "https://github.com/KRLabsOrg/LettuceDetect",
+   "licence": "MIT",
+   "note": "Python. Marks the unsupported words."
+  }
+ ],
+ "try": {
+  "off": "pictures/hallucination-check-off.svg",
+  "on": "pictures/hallucination-check-on.svg",
+  "see": "One line is not in the file. On, it gets flagged."
+ },
+ "next": [
+  {
+   "ask": "Who does the checking?",
+   "of": [
+    "llm-as-judge",
+    "human-review-ai"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

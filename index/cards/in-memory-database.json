@@ -1,0 +1,41 @@
+{
+ "id": "in-memory-database",
+ "topic": "database-choice",
+ "name": "In-memory database",
+ "when": "either",
+ "say": "Keep it in RAM so it’s instant",
+ "what": "Holds its data in the computer’s memory, so it answers much faster than reading from disk. Memory is small and costly, and data can vanish on restart unless it is also saved.",
+ "tell": "Use memory for data you can rebuild or can afford to lose, such as caches and sessions. Set a memory limit and what to drop when full. If it must survive a restart, turn on persistence and test it.",
+ "words": "ram fast memory volatile speed low latency main memory store",
+ "image": "pictures/in-memory-database.svg",
+ "url": "https://en.wikipedia.org/wiki/In-memory_database",
+ "links": [
+  "cache",
+  "key-value-store"
+ ],
+ "ready": [
+  {
+   "name": "Valkey",
+   "by": "Valkey community",
+   "url": "https://valkey.io/",
+   "code": "https://github.com/valkey-io/valkey",
+   "licence": "BSD-3-Clause",
+   "note": "Server that works with Redis clients."
+  }
+ ],
+ "try": {
+  "off": "pictures/in-memory-database-off.svg",
+  "on": "pictures/in-memory-database-on.svg",
+  "see": "The same requests. Off fetches from disk. On answers from memory."
+ },
+ "next": [
+  {
+   "ask": "Which one?",
+   "of": [
+    "valkey",
+    "redis"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

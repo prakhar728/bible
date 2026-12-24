@@ -1,0 +1,33 @@
+{
+ "id": "pgbouncer",
+ "topic": "orm-tools",
+ "name": "PgBouncer",
+ "when": "later",
+ "say": "Thousands of visitors, few connections",
+ "what": "PostgreSQL only, any language. A small server between app and database that shares a few real connections among many clients. In transaction mode, LISTEN and session locks stop working.",
+ "tell": "Put PgBouncer in front of PostgreSQL in transaction mode, with a pool much smaller than the number of clients. Check for session features (SET, LISTEN, session advisory locks), and connect directly for anything that needs them.",
+ "words": "pg bouncer pooler proxy mode max_connections serverless",
+ "image": "pictures/pgbouncer.svg",
+ "url": "https://www.pgbouncer.org/features.html",
+ "links": [
+  "connection-pool",
+  "postgresql",
+  "listen-notify"
+ ],
+ "ready": [
+  {
+   "name": "PgBouncer",
+   "by": "PgBouncer authors",
+   "url": "https://www.pgbouncer.org/",
+   "code": "https://github.com/pgbouncer/pgbouncer",
+   "licence": "ISC",
+   "note": "PostgreSQL only."
+  }
+ ],
+ "try": {
+  "off": "pictures/pgbouncer-off.svg",
+  "on": "pictures/pgbouncer-on.svg",
+  "see": "Off, each client takes its own database seat and some are refused. On, they share two."
+ },
+ "colour": "#a793f5"
+}

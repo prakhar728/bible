@@ -1,0 +1,46 @@
+{
+ "id": "nodejs",
+ "topic": "language-choice",
+ "name": "Node.js",
+ "when": "now",
+ "say": "Run JavaScript on my server",
+ "what": "A program that runs JavaScript outside the browser, used for servers and build tools. Good at waiting on many requests at once. A long calculation on the main thread stalls them all.",
+ "tell": "Use a release marked LTS and state the version in the project. Install its security updates promptly. Never block the event loop: move heavy work to worker threads or a job queue. It can run simple TypeScript files but does not type-check them.",
+ "words": "node server backend npx v8 async runs scripts",
+ "image": "pictures/nodejs.svg",
+ "url": "https://nodejs.org/en/about",
+ "links": [
+  "javascript",
+  "runtime",
+  "bun"
+ ],
+ "pick": "The safe default: the most hosting and library support.",
+ "ready": [
+  {
+   "name": "Node.js",
+   "by": "OpenJS Foundation",
+   "url": "https://nodejs.org",
+   "code": "https://github.com/nodejs/node",
+   "licence": "MIT",
+   "note": "Has third-party parts under own terms."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you add packages?",
+   "of": [
+    "npm",
+    "pnpm"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "vitest",
+    "jest",
+    "node-test-runner"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

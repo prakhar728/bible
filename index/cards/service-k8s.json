@@ -1,0 +1,33 @@
+{
+ "id": "service-k8s",
+ "topic": "containers-ops",
+ "name": "Kubernetes Service",
+ "when": "later",
+ "say": "One address for copies that come and go",
+ "what": "Gives a group of pods one name and address, and shares requests among the ready ones. Pods can be replaced without callers noticing. The default kind is reachable only from inside the cluster.",
+ "tell": "Create a Service that selects the pods by label and call it by its DNS name, never by pod IP. Keep the default ClusterIP for internal traffic. Expose web traffic through a Gateway or Ingress; a LoadBalancer Service needs a provider that can supply one.",
+ "words": "clusterip nodeport loadbalancer selector endpoints stable ip k8s svc",
+ "image": "pictures/service-k8s.svg",
+ "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+ "links": [
+  "deployment-k8s",
+  "lb"
+ ],
+ "try": {
+  "off": "pictures/service-k8s-off.svg",
+  "on": "pictures/service-k8s-on.svg",
+  "see": "A copy is replaced. On, the caller still reaches one."
+ },
+ "next": [
+  {
+   "ask": "How will the internet reach it?",
+   "of": [
+    "gateway-api",
+    "ingress",
+    "cloudflare-tunnel"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

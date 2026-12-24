@@ -1,0 +1,29 @@
+{
+ "id": "modal-gpu",
+ "topic": "cloud-hosts",
+ "name": "Serverless GPU",
+ "when": "either",
+ "say": "Run my AI model without buying a GPU",
+ "what": "A service that starts a machine with a graphics processor (GPU) when a request comes, runs your model, then shuts it down. You skip idle cost, but loading a big model after a quiet spell takes a while.",
+ "tell": "Package the model and code as the service asks, keep model files cached close to the GPU, set a maximum number of workers and an idle timeout, and measure the first-request delay. Examples: Modal, Runpod Serverless, Cloud Run with GPUs.",
+ "words": "host ai model inference gpu on demand modal runpod llm serve",
+ "image": "pictures/modal-gpu.svg",
+ "pick": "Pick this for your own model with stop-and-start traffic.",
+ "links": [
+  "gpu-rental",
+  "cold-start",
+  "local-models"
+ ],
+ "url": "https://docs.cloud.google.com/run/docs/configuring/services/gpu",
+ "next": [
+  {
+   "ask": "What could catch you out?",
+   "of": [
+    "cold-start",
+    "vendor-lock-in"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "text-to-video",
+ "topic": "ai-media",
+ "name": "Text to video",
+ "when": "either",
+ "say": "Make a short clip from a sentence",
+ "what": "A model makes a moving clip from your description. Clips are short and slow to make, and hands, physics and text often go wrong, especially as they get longer.",
+ "tell": "Run it as a background job with progress and cancel. Generate short shots and join them, keep the prompt and seed, show the cost before starting, filter unsafe requests, don't show real people without their permission, and label the result as AI-made.",
+ "words": "ai video prompt to video sora veo clip movie footage generate",
+ "image": "pictures/text-to-video.svg",
+ "url": "https://en.wikipedia.org/wiki/Text-to-video_model",
+ "links": [
+  "generation-queue",
+  "ai-image-disclosure",
+  "storyboard"
+ ],
+ "ready": [
+  {
+   "name": "Wan2.2",
+   "by": "Wan team",
+   "url": "https://github.com/Wan-Video/Wan2.2",
+   "code": "https://github.com/Wan-Video/Wan2.2",
+   "licence": "Apache-2.0",
+   "note": "Video models. Needs a strong GPU."
+  },
+  {
+   "name": "LTX",
+   "by": "Lightricks",
+   "url": "https://github.com/Lightricks/LTX-2",
+   "code": "https://github.com/Lightricks/LTX-2",
+   "licence": "Apache-2.0",
+   "note": "With sound. Models have their own licence."
+  }
+ ],
+ "pick": "Pick this when you have only words to start from.",
+ "next": [
+  {
+   "ask": "Need more control over the shot?",
+   "of": [
+    "image-to-video",
+    "video-keyframes-ai"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "comfyui",
+    "diffusers"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,53 @@
+{
+ "id": "parallelisation-agent",
+ "topic": "ai-agents-deep",
+ "name": "Parallel calls",
+ "when": "either",
+ "say": "Ask several at once so it's faster",
+ "what": "Run several model calls side by side, then combine them: either different parts of one job, or the same question several times as a vote. It saves waiting, not money.",
+ "tell": "Split the work into parts that don't depend on each other and run them together, or run the same check several times and take a vote. Merge in code where you can, limit how many run at once to stay within rate limits, and decide what happens if one fails.",
+ "words": "parallelisation fan out concurrent sectioning voting speed up at the same time",
+ "image": "pictures/parallelisation-agent.svg",
+ "url": "https://www.anthropic.com/research/building-effective-agents",
+ "links": [
+  "parallel-tool-calls",
+  "orchestrator-workers",
+  "rate"
+ ],
+ "pick": "Pick this when the parts are known and don't depend on each other.",
+ "try": {
+  "off": "pictures/parallelisation-agent-off.svg",
+  "on": "pictures/parallelisation-agent-on.svg",
+  "see": "Both finish the same three jobs. Watch how long the clock runs."
+ },
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "python-language",
+    "typescript"
+   ]
+  },
+  {
+   "ask": "Build it with which agent kit?",
+   "of": [
+    "langgraph",
+    "vercel-ai-sdk",
+    "openai-agents-sdk",
+    "mastra",
+    "pydantic-ai",
+    "google-adk",
+    "microsoft-agent-framework",
+    "crewai"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "agent-eval",
+    "regression-eval"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

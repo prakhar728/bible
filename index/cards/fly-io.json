@@ -1,0 +1,38 @@
+{
+ "id": "fly-io",
+ "topic": "cloud-hosts",
+ "name": "Fly.io",
+ "when": "either",
+ "say": "Run my app in cities near my users",
+ "what": "Runs your container as small virtual machines in the regions you choose, and can stop them when idle. You manage more than on a simple platform, and a volume lives on one physical server without automatic copies.",
+ "tell": "Use flyctl with a Dockerfile. Put machines near your users and the database near the machines. For anything important run at least two machines, replicate data yourself or use a managed database, and keep your own backups.",
+ "words": "fly machines virtual regions containers global flyctl long connections",
+ "image": "pictures/fly-io.svg",
+ "pick": "Pick this for long connections or servers in several places.",
+ "links": [
+  "region-choice",
+  "scale-to-zero",
+  "persistent-volume"
+ ],
+ "url": "https://docs.fly.io/getting-started/essentials",
+ "next": [
+  {
+   "ask": "Where will your data live?",
+   "of": [
+    "serverless-database",
+    "relational-database",
+    "object-storage"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could catch you out?",
+   "of": [
+    "cold-start",
+    "ephemeral-filesystem"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

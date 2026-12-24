@@ -1,0 +1,43 @@
+{
+ "id": "mariadb",
+ "topic": "database-choice",
+ "name": "MariaDB",
+ "when": "either",
+ "say": "Like MySQL, but run by its community",
+ "what": "A relational database that began as a copy of MySQL, made by MySQL’s original founder, and is GPL-2.0. Much MySQL code works unchanged, but the two have drifted apart, so check before swapping.",
+ "tell": "Use a supported MariaDB release and test against MariaDB itself, not MySQL. Before moving from MySQL, read the official list of differences for your two versions, then rehearse the move and a restore on a copy.",
+ "words": "maria db drop in replacement sql relational community server monty open source",
+ "image": "pictures/mariadb.svg",
+ "url": "https://mariadb.org/en/",
+ "seen": "Wikipedia uses it.",
+ "pick": "Pick this for a MySQL-style database under community care.",
+ "links": [
+  "mysql",
+  "postgresql"
+ ],
+ "next": [
+  {
+   "ask": "Who runs it?",
+   "of": [
+    "managed-database",
+    "self-hosted-database"
+   ]
+  },
+  {
+   "ask": "Which tool will your code use?",
+   "of": [
+    "prisma",
+    "sqlalchemy",
+    "django-orm",
+    "typeorm",
+    "kysely",
+    "sqlx-rust",
+    "hibernate",
+    "eloquent",
+    "active-record",
+    "raw-sql"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

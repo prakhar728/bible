@@ -1,0 +1,34 @@
+{
+ "id": "explain-analyze",
+ "topic": "orm-tools",
+ "name": "Query plan",
+ "when": "later",
+ "say": "Why is this query so slow?",
+ "what": "EXPLAIN shows how the database means to run a query: which indexes, what order, how many rows. EXPLAIN ANALYZE really runs it and times each step, so a delete really deletes.",
+ "tell": "Run EXPLAIN (ANALYZE, BUFFERS) on the slow query with realistic data. Look for large scans and row estimates far from the actual. Wrap anything that writes in a transaction and roll it back.",
+ "words": "explain analyze execution plan sequential scan slow query optimiser cost",
+ "image": "pictures/explain-analyze.svg",
+ "url": "https://www.postgresql.org/docs/current/using-explain.html",
+ "links": [
+  "index",
+  "n-plus-1-query",
+  "composite-index"
+ ],
+ "aka": [
+  "Execution plan",
+  "EXPLAIN"
+ ],
+ "next": [
+  {
+   "ask": "What kind of index would help?",
+   "of": [
+    "index",
+    "composite-index",
+    "partial-index",
+    "covering-index"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

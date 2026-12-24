@@ -1,0 +1,36 @@
+{
+ "id": "typesense",
+ "topic": "database-choice",
+ "name": "Typesense",
+ "when": "either",
+ "say": "Results as I type, without a pricey service",
+ "what": "A GPL-3.0 search engine for quick, typo-tolerant search as you type. It keeps the search index in memory, which makes it fast and means the server needs enough RAM for your data.",
+ "tell": "Define the collection fields, index only what people search or filter, and size memory at about 2 to 3 times the searchable data. Give the browser a search-only key and keep your database as the source of truth.",
+ "words": "algolia alternative instant search typo tolerant open source ram typeahead",
+ "image": "pictures/typesense.svg",
+ "url": "https://typesense.org/docs/guide/system-requirements.html",
+ "pick": "Pick this when the search data fits comfortably in memory.",
+ "links": [
+  "search-as-you-type",
+  "meilisearch",
+  "fuzzy-search"
+ ],
+ "next": [
+  {
+   "ask": "Who runs it?",
+   "of": [
+    "managed-database",
+    "self-hosted-database"
+   ]
+  },
+  {
+   "ask": "How will changes reach it?",
+   "of": [
+    "transactional-outbox",
+    "job-queue"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

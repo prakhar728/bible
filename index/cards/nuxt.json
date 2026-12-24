@@ -1,0 +1,64 @@
+{
+ "id": "nuxt",
+ "topic": "frontend-frameworks",
+ "name": "Nuxt",
+ "when": "either",
+ "say": "Vue, with the pages and server included",
+ "what": "The full-stack framework for Vue: files become pages, common code imports itself, and pages render on the server by default. The automatic parts save typing but can hide where something comes from.",
+ "tell": "Use the current Nuxt major version with its standard folders. Fetch with useFetch or useAsyncData so data is not fetched twice, share simple state with useState, and set rendering per route with routeRules. Never keep request state in a module-level variable.",
+ "words": "nuxtjs fullstack auto imports universal rendering hybrid nitro",
+ "image": "pictures/nuxt.svg",
+ "url": "https://nuxt.com/docs/4.x/getting-started/introduction",
+ "ready": [
+  {
+   "name": "Nuxt",
+   "by": "Nuxt team",
+   "url": "https://nuxt.com",
+   "code": "https://github.com/nuxt/nuxt",
+   "licence": "MIT",
+   "note": "The full-stack Vue framework."
+  }
+ ],
+ "links": [
+  "vue",
+  "sveltekit",
+  "pinia"
+ ],
+ "pick": "Pick this if you chose Vue and want more than one screen.",
+ "next": [
+  {
+   "ask": "When should pages be built?",
+   "of": [
+    "server-side-rendering",
+    "static-site-generation",
+    "single-page-app",
+    "incremental-static"
+   ]
+  },
+  {
+   "ask": "Where will shared data live?",
+   "of": [
+    "pinia",
+    "url-state",
+    "server-state"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "vercel",
+    "netlify",
+    "cloudflare-workers"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "playwright",
+    "vitest",
+    "testing-library"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

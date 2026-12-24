@@ -1,0 +1,42 @@
+{
+ "id": "table-extraction",
+ "topic": "rag-deep",
+ "name": "Table extraction",
+ "when": "now",
+ "say": "Keep my tables as tables",
+ "what": "Finds tables in PDFs and scans and rebuilds rows and columns, so a number stays with its heading. Merged cells, tables with no borders and poor scans still go wrong.",
+ "tell": "Extract tables as rows and columns (Markdown, HTML or a data frame), keep headers with every piece of a split table, and check totals or a sample by eye. Docling: export_to_dataframe. Camelot: text-based PDFs, or its ml backend for scans.",
+ "words": "tables from pdf rows columns cells spreadsheet grid jumbled numbers",
+ "image": "pictures/table-extraction.svg",
+ "url": "https://docling-project.github.io/docling/_generated/examples/export_tables/",
+ "links": [
+  "document-parsing",
+  "pdf-text-extraction",
+  "ocr"
+ ],
+ "pick": "Add this when answers depend on numbers in tables.",
+ "ready": [
+  {
+   "name": "Camelot",
+   "by": "Camelot developers",
+   "url": "https://camelot-py.readthedocs.io/en/latest/",
+   "code": "https://github.com/camelot-dev/camelot",
+   "licence": "MIT",
+   "note": "Python. Tables from PDFs to data frames."
+  },
+  {
+   "name": "Docling",
+   "by": "Docling project",
+   "url": "https://docling-project.github.io/docling/_generated/examples/export_tables/",
+   "code": "https://github.com/docling-project/docling",
+   "licence": "MIT",
+   "note": "Python. Check each AI model’s own licence."
+  }
+ ],
+ "try": {
+  "off": "pictures/table-extraction-off.svg",
+  "on": "pictures/table-extraction-on.svg",
+  "see": "The same table. Off, it becomes a jumble of numbers. On, rows and columns survive."
+ },
+ "colour": "#56c7c0"
+}

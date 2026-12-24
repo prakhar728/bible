@@ -1,0 +1,18 @@
+{
+ "id": "prompt-template",
+ "topic": "ai-evals-ops",
+ "name": "Prompt template",
+ "when": "now",
+ "say": "Same prompt, different details each time",
+ "what": "A prompt with blanks, such as {{name}}, that your code fills in per request. The fixed part stays consistent. Text put into a blank can carry instructions the model may follow.",
+ "tell": "Keep the template separate from code logic, use named variables, and fail loudly if one is missing or empty. Wrap inserted user or document text in clear markers and tell the model it is data. Keep the fixed part first so it can be cached.",
+ "words": "variables placeholders fill in the blanks reusable prompt mustache curly braces",
+ "image": "pictures/prompt-template.svg",
+ "links": [
+  "prompt-versioning",
+  "system-prompt",
+  "prompt-injection"
+ ],
+ "url": "https://langfuse.com/docs/prompt-management/features/variables",
+ "colour": "#78cc8f"
+}

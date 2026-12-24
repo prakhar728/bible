@@ -1,0 +1,39 @@
+{
+ "id": "comfyui",
+ "topic": "ai-media",
+ "name": "ComfyUI",
+ "when": "either",
+ "say": "Wire up picture models like Lego, no code",
+ "what": "A free app where you connect boxes to build a workflow for images, video, sound or 3D. It runs on your own machine. Powerful, but the graphs get busy and add-on nodes are code from strangers.",
+ "tell": "Install ComfyUI, build the workflow as a graph and save it as JSON so it can be run again or called through its server. Keep it updated (old versions had security holes) and don't open it to the internet. Only add custom nodes and model files from sources you trust, and check each model's licence. Its optional API nodes are paid cloud services.",
+ "words": "node editor workflow stable diffusion gui local nodes graph flux wan no code",
+ "image": "pictures/comfyui.svg",
+ "url": "https://docs.comfy.org/",
+ "ready": [
+  {
+   "name": "ComfyUI",
+   "by": "Comfy Org",
+   "url": "https://docs.comfy.org/",
+   "code": "https://github.com/Comfy-Org/ComfyUI",
+   "licence": "GPL-3.0",
+   "note": "GPL. Node graph. Model licences vary."
+  }
+ ],
+ "links": [
+  "model-supply-chain",
+  "safetensors",
+  "local-models"
+ ],
+ "pick": "Pick this to experiment visually without writing code.",
+ "next": [
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "local-models",
+    "gpu-rental",
+    "modal-gpu"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

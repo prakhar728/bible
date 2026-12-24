@@ -1,0 +1,22 @@
+{
+ "id": "ecs-fargate",
+ "topic": "cloud-hosts",
+ "name": "ECS Fargate",
+ "aka": [
+  "AWS Fargate"
+ ],
+ "when": "either",
+ "say": "Run containers on Amazon with no servers",
+ "what": "Amazon's way to run containers without managing the machines underneath: ECS decides what should run, Fargate provides the computing. Less to patch than your own servers, but networking and permissions still take setting up.",
+ "tell": "Define the task with its image, processor, memory and permissions, run it as an ECS service behind a load balancer, send logs to CloudWatch, and describe it all as infrastructure code.",
+ "words": "elastic container service amazon docker tasks without servers",
+ "image": "pictures/ecs-fargate.svg",
+ "pick": "Pick this for always-on containers when you are already on AWS.",
+ "links": [
+  "container",
+  "aws",
+  "infrastructure-as-code"
+ ],
+ "url": "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate.html",
+ "colour": "#74a9f7"
+}

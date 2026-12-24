@@ -1,0 +1,39 @@
+{
+ "id": "prisma",
+ "topic": "orm-tools",
+ "name": "Prisma",
+ "when": "either",
+ "say": "Describe my tables once, get typed code",
+ "what": "TypeScript. You write a schema and get typed queries and migrations. Version 8 is stable for PostgreSQL only; MongoDB, MySQL, MariaDB and SQLite are early access, with no SQL Server or CockroachDB.",
+ "tell": "Use Prisma ORM for TypeScript. On PostgreSQL use version 8. For SQL Server, CockroachDB, Cloudflare D1, or production MySQL or SQLite, use version 7 and pin it. Commit every migration file, and log the SQL during development. Version 8 writes queries differently from 7, so read the docs for yours.",
+ "words": "prisma node file typed client studio postgres javascript",
+ "image": "pictures/prisma.svg",
+ "url": "https://www.prisma.io/docs/orm",
+ "links": [
+  "orm",
+  "migration",
+  "drizzle"
+ ],
+ "pick": "Pick this for TypeScript with a schema file and guided tooling.",
+ "ready": [
+  {
+   "name": "Prisma ORM",
+   "by": "Prisma",
+   "url": "https://www.prisma.io/docs/orm",
+   "code": "https://github.com/prisma/orm",
+   "licence": "Apache-2.0",
+   "note": "TypeScript. v8 is stable only on Postgres."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "n-plus-1-query",
+    "sql-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

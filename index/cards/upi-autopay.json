@@ -1,0 +1,36 @@
+{
+ "id": "upi-autopay",
+ "topic": "payment-providers",
+ "name": "UPI AutoPay",
+ "when": "either",
+ "say": "Charge their UPI every month by itself",
+ "what": "A UPI mandate: the buyer approves once in their app, then you can debit on schedule. They are told before each debit and can cancel. Larger amounts need their approval again.",
+ "tell": "Create the mandate with a clear amount and frequency. Indian rules need notice at least 24 hours before each debit, and above ₹15,000 (₹1 lakh for insurance, mutual funds and card bills) the buyer must approve again. Stripe caps each automatic charge at ₹15,000.",
+ "words": "mandate recurring subscription e-mandate auto debit india monthly",
+ "image": "pictures/upi-autopay.svg",
+ "links": [
+  "upi",
+  "subscription",
+  "dunning"
+ ],
+ "url": "https://docs.stripe.com/payments/upi",
+ "pick": "Pick this for monthly charges to buyers in India.",
+ "try": {
+  "off": "pictures/upi-autopay-off.svg",
+  "on": "pictures/upi-autopay-on.svg",
+  "see": "Three months. Off, they approve each one by hand. On, one yes covers them."
+ },
+ "next": [
+  {
+   "ask": "Which payment company?",
+   "of": [
+    "razorpay",
+    "stripe",
+    "polar-sh",
+    "paddle",
+    "adyen"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

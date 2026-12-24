@@ -1,0 +1,38 @@
+{
+ "id": "square",
+ "topic": "payment-providers",
+ "name": "Square",
+ "when": "either",
+ "say": "Take payments at my shop counter and online",
+ "what": "Card readers, point-of-sale software and online payment tools from one company. It processes payments only in a short list of countries, including the US, Canada, the UK, Japan, Australia, Ireland, France and Spain.",
+ "tell": "Check the seller's country first: outside Square's supported list only cash and external payments can be recorded. Keep one catalogue for the counter and online, send an idempotency key with every write, and use the Web Payments SDK for your own form.",
+ "words": "square reader pos small shop cafe register in person retail",
+ "image": "pictures/square.svg",
+ "links": [
+  "card-present",
+  "tap-to-pay",
+  "test-mode"
+ ],
+ "url": "https://developer.squareup.com/docs/international-development",
+ "pick": "Pick this if you sell in person in a supported country.",
+ "next": [
+  {
+   "ask": "How will you charge them?",
+   "of": [
+    "payment-link",
+    "payment-element",
+    "subscription"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "card-testing-attack",
+    "chargeback",
+    "settlement-delay"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

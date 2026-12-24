@@ -1,0 +1,41 @@
+{
+ "id": "session-replay",
+ "topic": "observability",
+ "name": "Session replay",
+ "when": "later",
+ "say": "Watch what they did just before it broke",
+ "what": "Records page changes and clicks so you can play back a visit like a video. Very revealing for bugs, and just as risky: it can capture private things unless they are masked.",
+ "tell": "Mask all text and inputs by default, block sensitive areas, never record passwords or card details, then watch a test recording to check. Sample sessions, limit who can watch and for how long, and update the tool. Consent rules differ by country.",
+ "words": "record screen playback video clicks rage click reproduce bug rrweb watch users",
+ "image": "pictures/session-replay.svg",
+ "try": {
+  "off": "pictures/session-replay-off.svg",
+  "on": "pictures/session-replay-on.svg",
+  "see": "Both caught the crash. On, you can replay the clicks, with text masked."
+ },
+ "url": "https://docs.sentry.io/product/session-replay/",
+ "ready": [
+  {
+   "name": "rrweb",
+   "by": "rrweb team",
+   "url": "https://rrweb.com",
+   "code": "https://github.com/rrweb-io/rrweb",
+   "licence": "MIT",
+   "note": "Library to record and replay web pages."
+  },
+  {
+   "name": "OpenReplay",
+   "by": "OpenReplay",
+   "url": "https://openreplay.com",
+   "code": "https://github.com/openreplay/openreplay",
+   "licence": "AGPL-3.0",
+   "note": "Self-host. AGPL; the ee/ folder is paid."
+  }
+ ],
+ "links": [
+  "error-tracking",
+  "data-anonymization",
+  "cookie-consent"
+ ],
+ "colour": "#f5a25d"
+}

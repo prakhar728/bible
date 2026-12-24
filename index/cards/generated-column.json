@@ -1,0 +1,26 @@
+{
+ "id": "generated-column",
+ "topic": "orm-tools",
+ "name": "Generated column",
+ "when": "later",
+ "say": "A column that works itself out",
+ "what": "A column the database calculates from other columns in the same row, so it can't drift. You can't write to it or use other rows. SQLite and PostgreSQL (computed-on-read from version 18) can store it or work it out when read.",
+ "tell": "Use a generated column for values derived from the same row, such as a total or a lower-case email. Choose STORED if you read or index it often, and set VIRTUAL or STORED explicitly: defaults differ.",
+ "words": "computed column calculated derived stored virtual auto total",
+ "image": "pictures/generated-column.svg",
+ "url": "https://www.postgresql.org/docs/current/ddl-generated-columns.html",
+ "links": [
+  "schema",
+  "database-trigger",
+  "jsonb"
+ ],
+ "aka": [
+  "Computed column"
+ ],
+ "try": {
+  "off": "pictures/generated-column-off.svg",
+  "on": "pictures/generated-column-on.svg",
+  "see": "The price changes. Off, the saved total goes stale. On, it follows."
+ },
+ "colour": "#a793f5"
+}

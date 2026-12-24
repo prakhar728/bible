@@ -1,0 +1,22 @@
+{
+ "id": "cascade-layers",
+ "topic": "ui-kits",
+ "name": "Cascade layers",
+ "when": "later",
+ "say": "Stop fighting over which style wins",
+ "what": "You group CSS into named layers and set their order; a later layer beats an earlier one however specific the selector. Styles left outside any layer still beat all layered ones.",
+ "tell": "Declare the order once, such as @layer reset, library, components, utilities; then put each stylesheet in its layer. Put third-party CSS in an early layer so your rules win without !important.",
+ "words": "@layer specificity !important override order wins css conflict",
+ "image": "pictures/cascade-layers.svg",
+ "try": {
+  "off": "pictures/cascade-layers-off.svg",
+  "on": "pictures/cascade-layers-on.svg",
+  "see": "Off, the kit’s style wins and you can’t recolour it. On, your layer wins."
+ },
+ "links": [
+  "css-modules",
+  "css-selector"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@layer",
+ "colour": "#ee8db6"
+}

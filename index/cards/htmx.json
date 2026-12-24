@@ -1,0 +1,47 @@
+{
+ "id": "htmx",
+ "topic": "frontend-frameworks",
+ "name": "htmx",
+ "when": "either",
+ "say": "Update part of the page without writing JS",
+ "what": "Extra HTML attributes that let any button or form ask the server for a piece of HTML and drop it into the page. Your server builds the pages, so it needs one, and very app-like screens get awkward.",
+ "tell": "Keep rendering on the server and return HTML fragments. Use hx-get or hx-post with hx-target and hx-swap, keep forms working without script, escape user content and keep CSRF protection. Versions 2 and 4 both exist: pick one on purpose and read its own docs.",
+ "words": "html over the wire hypermedia ajax attributes partial page swap no build",
+ "image": "pictures/htmx.svg",
+ "url": "https://htmx.org/docs/",
+ "links": [
+  "multi-page-app",
+  "alpine-js"
+ ],
+ "pick": "Pick this if your server already makes good HTML.",
+ "next": [
+  {
+   "ask": "What will the server run?",
+   "of": [
+    "rails",
+    "laravel",
+    "express",
+    "gin",
+    "aspnet-core",
+    "phoenix-elixir"
+   ]
+  },
+  {
+   "ask": "Need small touches in the browser?",
+   "of": [
+    "alpine-js",
+    "vanilla-js"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "render-host",
+    "railway",
+    "fly-io"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

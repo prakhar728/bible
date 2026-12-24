@@ -1,0 +1,24 @@
+{
+ "id": "multi-stage-build",
+ "topic": "containers-ops",
+ "name": "Multi-stage build",
+ "when": "later",
+ "say": "My app image is huge, shrink it",
+ "what": "The Dockerfile builds the app in one stage with all the tools, then copies only the finished result into a fresh, small stage. Compilers and leftovers stay behind. Debugging is harder when the small image has no shell.",
+ "tell": "Use a multi-stage Dockerfile: a named build stage that installs dependencies and compiles, then a small runtime stage that uses COPY --from to take only the built output and what it needs to run. Check the final image starts and can still make HTTPS calls.",
+ "words": "smaller image slim docker copy from builder stage size bloat",
+ "image": "pictures/multi-stage-build.svg",
+ "url": "https://docs.docker.com/build/building/multi-stage/",
+ "links": [
+  "dockerfile",
+  "hardened-image",
+  "build-cache"
+ ],
+ "try": {
+  "off": "pictures/multi-stage-build-off.svg",
+  "on": "pictures/multi-stage-build-on.svg",
+  "see": "The same chair is delivered. On, the workshop tools no longer ship with it."
+ },
+ "pick": "Pick this to shrink an image built from your own Dockerfile.",
+ "colour": "#56c7c0"
+}

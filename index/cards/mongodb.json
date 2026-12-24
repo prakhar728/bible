@@ -1,0 +1,42 @@
+{
+ "id": "mongodb",
+ "topic": "database-choice",
+ "name": "MongoDB",
+ "when": "either",
+ "say": "Just save my JSON as it is",
+ "what": "A document database: each record is a JSON-like object that can hold lists and objects inside. No fixed table is needed, so bad data slips in unless you add checks. Its SSPL licence is source-available, not open source.",
+ "tell": "Store together what you read together, and keep growing lists in their own collection. Add schema validation and an index for each frequent query. Use a transaction when two documents must change as one.",
+ "words": "mongo nosql bson atlas collections schemaless documents mern",
+ "image": "pictures/mongodb.svg",
+ "url": "https://www.mongodb.com/docs/manual/",
+ "aka": [
+  "Mongo"
+ ],
+ "pick": "Pick this if each record reads naturally as one nested object.",
+ "links": [
+  "document-database",
+  "firestore",
+  "acid"
+ ],
+ "next": [
+  {
+   "ask": "Who runs it?",
+   "of": [
+    "managed-database",
+    "self-hosted-database"
+   ]
+  },
+  {
+   "ask": "Which tool will your code use?",
+   "of": [
+    "mongoose",
+    "django-orm",
+    "mikro-orm",
+    "typeorm",
+    "eloquent",
+    "ef-core"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

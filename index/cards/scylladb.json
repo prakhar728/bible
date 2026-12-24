@@ -1,0 +1,27 @@
+{
+ "id": "scylladb",
+ "topic": "database-choice",
+ "name": "ScyllaDB",
+ "when": "later",
+ "say": "Cassandra, but squeeze more from each box",
+ "what": "A database written in C++ that speaks Cassandra’s query language and DynamoDB’s API. It splits work between processor cores. Now source-available, not open source, with a size-limited free tier.",
+ "tell": "Model tables around queries, as for Cassandra, and check partition sizes and hot keys. Read the current licence before production: the free tier limits total storage and processor count. Benchmark your own workload before switching.",
+ "words": "scylla compatible nosql seastar cql alternator fast wide column",
+ "image": "pictures/scylladb.svg",
+ "url": "https://www.scylladb.com/scylladb-software-license-agreement/",
+ "pick": "Pick this for Cassandra-style data needing more per machine.",
+ "links": [
+  "cassandra",
+  "dynamodb"
+ ],
+ "next": [
+  {
+   "ask": "Who runs it?",
+   "of": [
+    "managed-database",
+    "self-hosted-database"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

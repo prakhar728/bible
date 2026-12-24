@@ -1,0 +1,27 @@
+{
+ "id": "incremental-static",
+ "topic": "frontend-frameworks",
+ "name": "Incremental static regen",
+ "aka": [
+  "ISR",
+  "Incremental static regeneration"
+ ],
+ "when": "either",
+ "say": "Fast saved pages that refresh themselves",
+ "what": "Pages are prebuilt like a static site, then rebuilt in the background after a set time or when you ask. Visitors get speed and fairly fresh content. Some will see the old version once, and it needs a host that supports it.",
+ "tell": "Serve the stored page and regenerate it after a time limit or on a content change. Never cache personal pages this way. Next.js: export revalidate, or call revalidatePath after an edit. Elsewhere check what your framework and host support.",
+ "words": "isr revalidate rebuild on demand cached pages fresh static regeneration",
+ "image": "pictures/incremental-static.svg",
+ "try": {
+  "off": "pictures/incremental-static-off.svg",
+  "on": "pictures/incremental-static-on.svg",
+  "see": "The price changes. Off, the page keeps the old one. On, it rebuilds itself."
+ },
+ "url": "https://nextjs.org/docs/app/guides/incremental-static-regeneration",
+ "links": [
+  "static-site-generation",
+  "stale-while-revalidate"
+ ],
+ "pick": "Pick this for many pages that change now and then.",
+ "colour": "#74a9f7"
+}

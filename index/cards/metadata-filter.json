@@ -1,0 +1,24 @@
+{
+ "id": "metadata-filter",
+ "topic": "rag-deep",
+ "name": "Metadata filter",
+ "when": "now",
+ "say": "Only search this year's files, or this team's",
+ "what": "Each piece carries tags such as date, owner or product, and the search is limited to matching ones. It is only as good as the tags, and very tight filters can slow some indexes or return too little.",
+ "tell": "Store source, date, language and access tags with every chunk, and filter inside the database query, not after it. Set access filters on the server from the signed-in user, never from the model or the browser. Index the fields you filter on.",
+ "words": "filter by date tag owner tenant category facet restrict where clause",
+ "image": "pictures/metadata-filter.svg",
+ "url": "https://qdrant.tech/documentation/search/filtering/",
+ "links": [
+  "permission-aware-rag",
+  "faceted-filters",
+  "index-freshness"
+ ],
+ "try": {
+  "off": "pictures/metadata-filter-off.svg",
+  "on": "pictures/metadata-filter-on.svg",
+  "see": "Two files look alike. On, last year's is filtered out before the search."
+ },
+ "pick": "Add this when answers depend on date, owner, product or access.",
+ "colour": "#56c7c0"
+}

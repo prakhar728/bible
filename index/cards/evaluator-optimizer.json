@@ -1,0 +1,53 @@
+{
+ "id": "evaluator-optimizer",
+ "topic": "ai-agents-deep",
+ "name": "Evaluator loop",
+ "when": "later",
+ "say": "Have it mark its own work and redo it",
+ "what": "One model writes, another judges it against your rules and sends notes back, and round it goes until it passes. It only helps if the rules are clear. Every round costs more.",
+ "tell": "Generate, then have a separate call score the result against a written checklist and return specific feedback. Revise until it passes or after a set number of rounds (start with about three), and use a plain code check instead wherever one exists.",
+ "words": "evaluator optimizer critic reflection self review judge refine",
+ "image": "pictures/evaluator-optimizer.svg",
+ "url": "https://www.anthropic.com/research/building-effective-agents",
+ "links": [
+  "llm-as-judge",
+  "agent-eval",
+  "prompt-chaining"
+ ],
+ "pick": "Pick this when you can say clearly what good looks like.",
+ "try": {
+  "off": "pictures/evaluator-optimizer-off.svg",
+  "on": "pictures/evaluator-optimizer-on.svg",
+  "see": "Both write the same draft. Watch whether anyone sends it back."
+ },
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "python-language",
+    "typescript"
+   ]
+  },
+  {
+   "ask": "Build it with which agent kit?",
+   "of": [
+    "langgraph",
+    "vercel-ai-sdk",
+    "openai-agents-sdk",
+    "mastra",
+    "pydantic-ai",
+    "google-adk",
+    "microsoft-agent-framework",
+    "crewai"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "agent-eval",
+    "regression-eval"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "build-cache",
+ "topic": "containers-ops",
+ "name": "Build cache",
+ "when": "later",
+ "say": "Stop reinstalling everything on every build",
+ "what": "Results from earlier builds are kept and reused when their inputs have not changed. Much faster, but a stale cache can hide a missing step or keep an old package around.",
+ "tell": "Order Dockerfile steps from rarely to often changed: copy the lockfile and install, then copy the code. In CI, key dependency caches on a hash of the lockfile and never cache secrets. Now and then build with --no-cache --pull to get fresh patches.",
+ "words": "docker layer caching faster builds ci dependencies reuse slow pipeline",
+ "image": "pictures/build-cache.svg",
+ "url": "https://docs.docker.com/build/cache/",
+ "links": [
+  "dockerfile",
+  "cache-invalidation",
+  "github-actions"
+ ],
+ "try": {
+  "off": "pictures/build-cache-off.svg",
+  "on": "pictures/build-cache-on.svg",
+  "see": "One line of code changed. On, only the top layer is rebuilt."
+ },
+ "colour": "#56c7c0"
+}

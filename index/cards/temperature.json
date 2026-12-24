@@ -1,0 +1,23 @@
+{
+ "id": "temperature",
+ "topic": "ai-evals-ops",
+ "name": "Temperature",
+ "when": "either",
+ "say": "Make it less random, or more creative",
+ "what": "A dial for how adventurous the word choice is: low sticks to likely words, high takes more chances. Zero still does not promise the same answer. Many newer models no longer let you set it.",
+ "tell": "Check the model’s docs first: several current models reject or ignore it, so then steer with the prompt. Where allowed, use low values for extraction and classification and higher ones for brainstorming, and change temperature or top-p, not both.",
+ "words": "creativity randomness dial setting sampling boring repetitive wild answers",
+ "image": "pictures/temperature.svg",
+ "links": [
+  "top-p",
+  "non-determinism",
+  "llm-tokens"
+ ],
+ "url": "https://platform.claude.com/docs/en/about-claude/glossary",
+ "try": {
+  "off": "pictures/temperature-off.svg",
+  "on": "pictures/temperature-on.svg",
+  "see": "Five tries at one blank. Turned up, the words start to differ."
+ },
+ "colour": "#78cc8f"
+}

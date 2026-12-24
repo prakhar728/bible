@@ -1,0 +1,55 @@
+{
+ "id": "llamaindex",
+ "topic": "ai-agents-deep",
+ "name": "LlamaIndex",
+ "when": "either",
+ "say": "An agent that reads my pile of documents",
+ "what": "A Python framework for loading, indexing and searching your own data, with agents and workflows on top. The company now focuses mainly on its paid document-reading service, LlamaParse.",
+ "tell": "Use LlamaIndex: load and index the documents, expose search as a tool, and have answers cite their sources. Measure retrieval separately from the answer. Check which parts need the paid LlamaParse service.",
+ "words": "llama data framework documents query engine python",
+ "image": "pictures/llamaindex.svg",
+ "url": "https://developers.llamaindex.ai/python/framework/",
+ "links": [
+  "rag",
+  "agentic-rag",
+  "document-parsing"
+ ],
+ "pick": "Pick this when the job is mostly searching your own files.",
+ "ready": [
+  {
+   "name": "LlamaIndex",
+   "by": "LlamaIndex",
+   "url": "https://developers.llamaindex.ai/python/framework/",
+   "code": "https://github.com/run-llama/llama_index",
+   "licence": "MIT",
+   "note": "Python. Focus has moved to LlamaParse."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you keep it in bounds?",
+   "of": [
+    "agent-stop-condition",
+    "human-approval",
+    "tool-permission",
+    "agent-sandbox"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "agent-eval",
+    "retrieval-eval"
+   ]
+  },
+  {
+   "ask": "How will you see what it did?",
+   "of": [
+    "agent-trace",
+    "llm-tracing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

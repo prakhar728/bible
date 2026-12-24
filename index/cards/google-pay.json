@@ -1,0 +1,32 @@
+{
+ "id": "google-pay",
+ "topic": "payment-providers",
+ "name": "Google Pay",
+ "when": "either",
+ "say": "Pay with the card saved in their Google",
+ "what": "Pays with a card saved to a Google account, on Android or on the web, without retyping it. It still goes through your payment company, and support differs by country.",
+ "tell": "Show the official button only when the browser or phone says it can pay, with a card form as fallback. Stripe and Paddle don't offer this card wallet to buyers in India; there the Google Pay app is mostly used for UPI, so offer UPI instead.",
+ "words": "gpay googlepay android wallet chrome one tap",
+ "image": "pictures/google-pay.svg",
+ "links": [
+  "wallet-button",
+  "apple-pay"
+ ],
+ "url": "https://developers.google.com/pay/api/web/overview",
+ "pick": "Offer it alongside Apple Pay to cover Android and Chrome users.",
+ "next": [
+  {
+   "ask": "Which payment company?",
+   "of": [
+    "stripe",
+    "adyen",
+    "mollie",
+    "square",
+    "paddle",
+    "paypal",
+    "polar-sh"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "vector-quantisation",
+ "topic": "rag-deep",
+ "name": "Vector quantisation",
+ "when": "later",
+ "say": "My vectors take up too much memory",
+ "what": "Stores each number in fewer bits, from 32 down to 8 or even 1, so far more vectors fit in memory. Some accuracy is lost; re-checking the best hits against the full vectors wins much of it back.",
+ "tell": "Start with 8-bit (scalar) quantisation, which is 4x smaller. Try binary only if your embedding model suits it. Keep the originals on disk, rescore the top candidates with them, and measure recall before and after.",
+ "words": "compress scalar binary product int8 smaller memory",
+ "image": "pictures/vector-quantisation.svg",
+ "url": "https://qdrant.tech/documentation/manage-data/quantization/",
+ "aka": [
+  "Vector quantization"
+ ],
+ "links": [
+  "vector-dimensions",
+  "quantisation",
+  "hnsw"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "span",
+ "topic": "observability",
+ "name": "Span",
+ "when": "later",
+ "say": "Time this one step inside a request",
+ "what": "One timed step in a trace: a name, a start, an end and some details. Spans sit inside each other to show what called what. Too many tiny ones hide the picture and cost money.",
+ "tell": "Wrap each meaningful step (incoming request, database query, outside call) in a span with a short, general name such as GET /orders/{id}. Put IDs in attributes, not the name, record errors on the span, and always end it.",
+ "words": "step timing segment operation trace piece start end child parent",
+ "image": "pictures/span.svg",
+ "url": "https://opentelemetry.io/docs/concepts/signals/traces/",
+ "links": [
+  "distributed-tracing",
+  "flame-graph"
+ ],
+ "colour": "#f5a25d"
+}

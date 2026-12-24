@@ -1,0 +1,26 @@
+{
+ "id": "log-level",
+ "topic": "observability",
+ "name": "Log level",
+ "aka": [
+  "Severity level"
+ ],
+ "when": "now",
+ "say": "Hide the chatter, show me the problems",
+ "what": "A label on each log line saying how serious it is, such as debug, info, warn or error. You choose what to keep. Set it too high and the clue you needed was never written.",
+ "tell": "Give every line a level. Use info and above in production, make the level changeable without a new release, keep error for things someone should look at, and never log secrets at any level.",
+ "words": "severity debug info warning error fatal verbose noise filter quiet",
+ "image": "pictures/log-level.svg",
+ "try": {
+  "off": "pictures/log-level-off.svg",
+  "on": "pictures/log-level-on.svg",
+  "see": "The same lines arrive. On, only warnings and errors get through."
+ },
+ "url": "https://opentelemetry.io/docs/specs/otel/logs/data-model/",
+ "links": [
+  "structured-logging",
+  "logging",
+  "alert-fatigue"
+ ],
+ "colour": "#f5a25d"
+}

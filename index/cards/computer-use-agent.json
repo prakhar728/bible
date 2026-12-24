@@ -1,0 +1,46 @@
+{
+ "id": "computer-use-agent",
+ "topic": "ai-agents-deep",
+ "name": "Computer use",
+ "when": "either",
+ "say": "Let it use my computer like a person",
+ "what": "The model looks at screenshots and moves the mouse and types, so it can work apps that have no API. It is slower and makes more mistakes than code, and text on screen can try to trick it.",
+ "tell": "Run it in a separate virtual machine or container with as few rights as possible, keep passwords and private files out, limit which sites it can reach, and have a person confirm purchases, messages, deletions and agreeing to terms. Use an API instead wherever there is one.",
+ "words": "control mouse keyboard screenshots desktop gui operate apps click for me",
+ "image": "pictures/computer-use-agent.svg",
+ "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
+ "links": [
+  "browser-agent",
+  "rpa",
+  "agent-sandbox"
+ ],
+ "ready": [
+  {
+   "name": "Cua",
+   "by": "trycua",
+   "url": "https://cua.ai/docs",
+   "code": "https://github.com/trycua/cua",
+   "licence": "MIT",
+   "note": "Sandboxed desktops. Spaces app is FSL."
+  }
+ ],
+ "pick": "Pick this for desktop apps with no API.",
+ "next": [
+  {
+   "ask": "How do you keep it safe?",
+   "of": [
+    "agent-sandbox",
+    "human-approval"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "prompt-injection",
+    "excessive-agency"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

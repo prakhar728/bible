@@ -1,0 +1,31 @@
+{
+ "id": "workflow-vs-agent",
+ "topic": "ai-agents-deep",
+ "name": "Workflow vs agent",
+ "when": "now",
+ "say": "Does this even need to be an agent?",
+ "what": "In a workflow your code fixes the steps and the model fills them in. In an agent the model picks the steps itself. Agents handle open-ended jobs but cost more, take longer and are harder to predict.",
+ "tell": "Start with one well-written prompt and test it. If it falls short, use a workflow with fixed steps. Use an agent loop only when the steps can't be known in advance and mistakes can be checked or undone. Add a part only when it measurably helps.",
+ "words": "do i need one simple or autonomous fixed pipeline choice overkill",
+ "image": "pictures/workflow-vs-agent.svg",
+ "url": "https://www.anthropic.com/research/building-effective-agents",
+ "links": [
+  "ai-agent",
+  "agent-loop",
+  "prompt-chaining"
+ ],
+ "next": [
+  {
+   "ask": "Which shape fits the job?",
+   "of": [
+    "prompt-chaining",
+    "routing-agent",
+    "parallelisation-agent",
+    "orchestrator-workers",
+    "evaluator-optimizer",
+    "agent-loop"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

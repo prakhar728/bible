@@ -1,0 +1,36 @@
+{
+ "id": "nsfw-filter",
+ "topic": "ai-media",
+ "name": "Unsafe image filter",
+ "when": "now",
+ "say": "Stop it drawing things it shouldn’t",
+ "what": "A check that blocks sexual or violent requests and pictures from an image generator. It misses some and wrongly blocks others, so keep reporting and human review too.",
+ "tell": "Check the prompt before generating and the picture before showing it, on the server. Keep the model's safety checker on, block clear cases and log them. Illegal material, above all involving children, has reporting duties that differ by country.",
+ "words": "safety checker nsfw moderation generated content nudity guardrail",
+ "image": "pictures/nsfw-filter.svg",
+ "try": {
+  "off": "pictures/nsfw-filter-off.svg",
+  "on": "pictures/nsfw-filter-on.svg",
+  "see": "Off, a bad picture reaches the page. On, it's stopped at the gate."
+ },
+ "url": "https://huggingface.co/CompVis/stable-diffusion-safety-checker",
+ "aka": [
+  "Safety checker"
+ ],
+ "links": [
+  "automated-moderation",
+  "llama-guard",
+  "report-and-block"
+ ],
+ "ready": [
+  {
+   "name": "NSFWJS",
+   "by": "Infinite Red",
+   "url": "https://nsfwjs.com",
+   "code": "https://github.com/infinitered/nsfwjs",
+   "licence": "MIT",
+   "note": "Sexual content only. Can run in Node."
+  }
+ ],
+ "colour": "#f98b74"
+}

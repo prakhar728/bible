@@ -1,0 +1,36 @@
+{
+ "id": "flame-graph",
+ "topic": "observability",
+ "name": "Flame graph",
+ "when": "later",
+ "say": "A picture of which function eats the time",
+ "what": "Stacked bars built from profiler samples: each bar is a function, those above were called by it, and width is how often it was running. Left to right is not time.",
+ "tell": "Profile under realistic load and render a flame graph. Look for the widest bars at the top edge, fix the biggest, and profile again. Browsers often show a flame chart, where left to right is time.",
+ "words": "profiling samples hot path cpu wide bars icicle brendan gregg",
+ "image": "pictures/flame-graph.svg",
+ "url": "https://www.brendangregg.com/flamegraphs.html",
+ "ready": [
+  {
+   "name": "py-spy",
+   "by": "Ben Frederickson",
+   "url": "https://github.com/benfred/py-spy",
+   "code": "https://github.com/benfred/py-spy",
+   "licence": "MIT",
+   "note": "Python, without restarting the program."
+  },
+  {
+   "name": "async-profiler",
+   "by": "async-profiler team",
+   "url": "https://github.com/async-profiler/async-profiler",
+   "code": "https://github.com/async-profiler/async-profiler",
+   "licence": "Apache-2.0",
+   "note": "Java profiler with flame graph output."
+  }
+ ],
+ "links": [
+  "profiler",
+  "span",
+  "bottleneck"
+ ],
+ "colour": "#f5a25d"
+}

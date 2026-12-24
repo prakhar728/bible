@@ -35,5 +35,35 @@
   "infrastructure-as-code",
   "canary-release"
  ],
- "colour": "#74a9f7"
+ "colour": "#74a9f7",
+ "next": [
+  {
+   "ask": "Where will the cluster run?",
+   "of": [
+    "digitalocean",
+    "google-cloud",
+    "aws",
+    "azure",
+    "k3s",
+    "kind-cluster"
+   ]
+  },
+  {
+   "ask": "Which parts will you set up?",
+   "of": [
+    "deployment-k8s",
+    "service-k8s",
+    "gateway-api",
+    "configmap"
+   ]
+  },
+  {
+   "ask": "How will you reuse the settings?",
+   "of": [
+    "kustomize",
+    "helm"
+   ],
+   "maybe": true
+  }
+ ]
 }

@@ -1,0 +1,29 @@
+{
+ "id": "serverless-vs-server",
+ "topic": "cloud-hosts",
+ "name": "Serverless or server",
+ "when": "now",
+ "say": "Do I even need a server?",
+ "what": "Two ways to run code. Serverless: the host starts it when asked and you manage no machine. Server: a program stays running all the time. Serverless suits short, uneven work; a server suits long connections and steady load.",
+ "tell": "Choose per part, not for the whole app. Short requests with quiet gaps: serverless. Long-lived connections, in-memory state, long jobs or a chat bot that stays signed in: an always-on process. Mixing both is normal.",
+ "words": "serverless or vps functions vs containers architecture choice do i need backend",
+ "image": "pictures/serverless-vs-server.svg",
+ "links": [
+  "serverless-function",
+  "cold-start",
+  "always-on-process"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Serverless_computing",
+ "next": [
+  {
+   "ask": "Which way will you go?",
+   "of": [
+    "serverless-function",
+    "platform-as-a-service",
+    "always-on-process",
+    "virtual-private-server"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

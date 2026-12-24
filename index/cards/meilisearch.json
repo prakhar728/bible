@@ -1,0 +1,41 @@
+{
+ "id": "meilisearch",
+ "topic": "database-choice",
+ "name": "Meilisearch",
+ "when": "either",
+ "say": "Search that forgives my typos",
+ "what": "A small search engine for app and site search, with typo tolerance out of the box. The Community Edition is MIT; some features, such as sharding, need the Business Source Enterprise Edition.",
+ "tell": "Send documents from your database to Meilisearch and keep them updated. Set which fields are searchable and filterable. Never ship the master key to the browser: give it a search-only key.",
+ "words": "meili instant search typo tolerance site search box facets rust",
+ "image": "pictures/meilisearch.svg",
+ "url": "https://www.meilisearch.com/docs/getting_started/overview",
+ "pick": "Pick this for friendly app search, with data larger than memory.",
+ "links": [
+  "fuzzy-search",
+  "typesense",
+  "faceted-filters"
+ ],
+ "try": {
+  "off": "pictures/meilisearch-off.svg",
+  "on": "pictures/meilisearch-on.svg",
+  "see": "The same misspelt word. Off finds nothing. On finds the shoes."
+ },
+ "next": [
+  {
+   "ask": "Who runs it?",
+   "of": [
+    "managed-database",
+    "self-hosted-database"
+   ]
+  },
+  {
+   "ask": "How will changes reach it?",
+   "of": [
+    "transactional-outbox",
+    "job-queue"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

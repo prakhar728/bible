@@ -1,0 +1,26 @@
+{
+ "id": "seed-image",
+ "topic": "ai-media",
+ "name": "Seed",
+ "when": "either",
+ "say": "Get that exact picture again",
+ "what": "The starting number for the random noise a picture grows from. Same seed, settings and model give roughly the same picture; different graphics cards or software versions can still change it.",
+ "tell": "Save the seed with every result, along with the prompt, model, settings and size. Offer “use same seed” and “new seed”. Diffusers: pass a CPU torch.Generator with manual_seed for steadier results.",
+ "words": "random number reproduce same result again repeatable noise lock variation",
+ "image": "pictures/seed-image.svg",
+ "try": {
+  "off": "pictures/seed-image-off.svg",
+  "on": "pictures/seed-image-on.svg",
+  "see": "Three runs. With the seed fixed at 42, you get the same picture."
+ },
+ "url": "https://huggingface.co/docs/diffusers/using-diffusers/reusing_seeds",
+ "aka": [
+  "Random seed"
+ ],
+ "links": [
+  "diffusion-model",
+  "guidance-scale",
+  "inference-steps"
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "helm",
+ "topic": "containers-ops",
+ "name": "Helm",
+ "when": "later",
+ "say": "Install a whole app on my cluster at once",
+ "what": "A package manager for Kubernetes. A “chart” bundles all the YAML an app needs, with settings you can change, and Helm installs, upgrades and rolls it back as one release. Read what a stranger’s chart creates first.",
+ "tell": "Install third-party software from a chart, pinning the chart version and keeping your values file in Git. Preview with `helm template` before installing, upgrade with `helm upgrade --install`, and check the chart’s source and upgrade notes.",
+ "words": "chart k8s templates values install release hub packaged app",
+ "image": "pictures/helm.svg",
+ "url": "https://helm.sh/docs/intro/using_helm/",
+ "links": [
+  "kustomize",
+  "kubernetes"
+ ],
+ "pick": "Pick this to install ready-made software, or ship yours to others.",
+ "ready": [
+  {
+   "name": "Helm",
+   "by": "Helm project (CNCF)",
+   "url": "https://helm.sh",
+   "code": "https://github.com/helm/helm",
+   "licence": "Apache-2.0",
+   "note": "The tool itself."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What will apply it to the cluster?",
+   "of": [
+    "argo-cd",
+    "flux-cd",
+    "github-actions"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

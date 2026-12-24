@@ -1,0 +1,24 @@
+{
+ "id": "covering-index",
+ "topic": "orm-tools",
+ "name": "Covering index",
+ "when": "later",
+ "say": "Answer the query from the index alone",
+ "what": "An index that also carries the other columns a query asks for, so the table itself need not be read. It grows with every column, and PostgreSQL may still visit rows that changed recently.",
+ "tell": "For a hot read-only query, add the selected columns to the index (PostgreSQL and SQL Server: INCLUDE). Keep it narrow, then check the plan says Index Only Scan.",
+ "words": "only scan include columns heap fetch extra columns",
+ "image": "pictures/covering-index.svg",
+ "url": "https://www.postgresql.org/docs/current/indexes-index-only-scans.html",
+ "links": [
+  "index",
+  "composite-index",
+  "explain-analyze"
+ ],
+ "pick": "Pick this for a very frequent query reading few columns.",
+ "try": {
+  "off": "pictures/covering-index-off.svg",
+  "on": "pictures/covering-index-on.svg",
+  "see": "Off, each match means a second trip to the table. On, the index already has it."
+ },
+ "colour": "#a793f5"
+}

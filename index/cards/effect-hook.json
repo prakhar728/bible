@@ -1,0 +1,22 @@
+{
+ "id": "effect-hook",
+ "topic": "frontend-frameworks",
+ "name": "Effect",
+ "aka": [
+  "Side effect",
+  "useEffect"
+ ],
+ "when": "later",
+ "say": "Do this after the screen has appeared",
+ "what": "Code that runs after drawing, to connect with something outside the framework: a server connection, a timer, a map widget. It is often overused for things that can be calculated or done on click, which causes loops and flicker.",
+ "tell": "Use an effect only to synchronise with an outside system, and return a cleanup that undoes it. Do not use one to compute values or to respond to a click. React runs effects twice in development to expose missing cleanup: fix the cleanup.",
+ "words": "useeffect side effect runs twice infinitely lifecycle on mount cleanup subscribe",
+ "image": "pictures/effect-hook.svg",
+ "url": "https://react.dev/learn/synchronizing-with-effects",
+ "links": [
+  "derived-state",
+  "memory-leak",
+  "tanstack-query"
+ ],
+ "colour": "#74a9f7"
+}

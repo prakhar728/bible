@@ -1,0 +1,39 @@
+{
+ "id": "sqlx-rust",
+ "topic": "orm-tools",
+ "name": "SQLx",
+ "when": "either",
+ "say": "Check my Rust SQL before it runs",
+ "what": "Rust, async · PostgreSQL, MySQL, MariaDB, SQLite. You write plain SQL, and the query! macros check it against a real database while compiling. It is not an ORM. Its repository moved to transact-rs.",
+ "tell": "Use SQLx with the query! macros. Set DATABASE_URL for checked builds, or commit the .sqlx folder made by cargo sqlx prepare for offline ones. Bind every value as a parameter, and keep migrations in the repository.",
+ "words": "sqlx rust async query compile time checked axum actix",
+ "image": "pictures/sqlx-rust.svg",
+ "url": "https://github.com/transact-rs/sqlx",
+ "links": [
+  "type-safe-sql",
+  "raw-sql",
+  "seaorm"
+ ],
+ "pick": "Pick this in Rust if you want to write the SQL.",
+ "ready": [
+  {
+   "name": "SQLx",
+   "by": "transact-rs",
+   "url": "https://docs.rs/sqlx/latest/sqlx/",
+   "code": "https://github.com/transact-rs/sqlx",
+   "licence": "Apache-2.0",
+   "note": "Async Rust with checked SQL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "n-plus-1-query",
+    "sql-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "pip",
+ "topic": "language-choice",
+ "name": "pip",
+ "when": "now",
+ "say": "Install a Python library",
+ "what": "Python's standard package installer, usually fetching from the public index PyPI. Installing into the system Python can break other things, so use a virtual environment.",
+ "tell": "Create a virtual environment first, install with python -m pip, and pin exact versions in a requirements or lock file. Check the package name carefully before installing.",
+ "words": "package pypi install library requirements.txt wheel dependencies",
+ "image": "pictures/pip.svg",
+ "url": "https://pip.pypa.io/en/stable/",
+ "links": [
+  "virtual-environment",
+  "uv",
+  "package-manager"
+ ],
+ "pick": "Pick this for simple setups that want only the standard tool.",
+ "ready": [
+  {
+   "name": "pip",
+   "by": "Python Packaging Authority",
+   "url": "https://pip.pypa.io/en/stable/",
+   "code": "https://github.com/pypa/pip",
+   "licence": "MIT",
+   "note": "Usually already installed with Python."
+  }
+ ],
+ "colour": "#a793f5"
+}

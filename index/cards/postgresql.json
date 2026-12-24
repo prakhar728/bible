@@ -9,7 +9,7 @@
  "say": "The solid free database for a real app",
  "what": "A free, open-source relational database that runs as its own server, so many users and programs can share it. It does a lot. You must run it yourself or pay a host to.",
  "tell": "Use PostgreSQL. Keep the connection string in an environment variable, never in the code, connect through a pool, change tables with migrations, and set up automatic backups before real users arrive.",
- "words": "postgres psql server database sql open source backend supabase neon pg",
+ "words": "postgres psql server database sql open source backend pg",
  "image": "pictures/postgresql.svg",
  "url": "https://www.postgresql.org/about/",
  "ready": [
@@ -27,5 +27,35 @@
   "connection-pool",
   "sqlite"
  ],
- "colour": "#56c7c0"
+ "colour": "#56c7c0",
+ "pick": "Pick this if unsure: the safe default for a server database.",
+ "next": [
+  {
+   "ask": "Who runs it?",
+   "of": [
+    "managed-database",
+    "neon",
+    "supabase",
+    "planetscale",
+    "self-hosted-database"
+   ]
+  },
+  {
+   "ask": "Which tool will your code use?",
+   "of": [
+    "drizzle",
+    "prisma",
+    "sqlalchemy",
+    "django-orm",
+    "active-record",
+    "eloquent",
+    "ef-core",
+    "hibernate",
+    "gorm",
+    "kysely",
+    "sqlc",
+    "raw-sql"
+   ]
+  }
+ ]
 }

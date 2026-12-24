@@ -1,0 +1,39 @@
+{
+ "id": "diffusers",
+ "topic": "ai-media",
+ "name": "Diffusers",
+ "when": "either",
+ "say": "Run picture models from my Python code",
+ "what": "Hugging Face's Python library for running and training diffusion models for images, video and audio. You write code and manage the graphics card yourself.",
+ "tell": "Python: pip install diffusers (0.38 or newer, older ones had security holes), load a pipeline with from_pretrained, run it in a background worker and keep it loaded between requests. Prefer safetensors files and check every model's licence.",
+ "words": "hugging face python library stable diffusion pipeline flux code",
+ "image": "pictures/diffusers.svg",
+ "url": "https://huggingface.co/docs/diffusers/index",
+ "ready": [
+  {
+   "name": "Diffusers",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/docs/diffusers/index",
+   "code": "https://github.com/huggingface/diffusers",
+   "licence": "Apache-2.0",
+   "note": "Python. Check each model's licence."
+  }
+ ],
+ "links": [
+  "safetensors",
+  "hugging-face",
+  "gpu-rental"
+ ],
+ "pick": "Pick this to build generation into your own Python app.",
+ "next": [
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "local-models",
+    "gpu-rental",
+    "modal-gpu"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

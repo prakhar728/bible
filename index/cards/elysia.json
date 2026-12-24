@@ -1,0 +1,54 @@
+{
+ "id": "elysia",
+ "topic": "backend-frameworks",
+ "name": "Elysia",
+ "when": "either",
+ "say": "A quick server for Bun",
+ "what": "A TypeScript web framework designed around the Bun runtime, where the types of each route flow to your editor with little writing. It can run on Node through an adapter. It is younger and less used than Express.",
+ "tell": "Use Elysia on Bun. Declare body and query schemas on each route so they are checked at run time and typed in the editor. Test with app.handle(new Request(...)) in bun:test. Check each library you need works on Bun.",
+ "words": "bun fast typed api server elysiajs",
+ "image": "pictures/elysia.svg",
+ "url": "https://elysiajs.com/at-glance",
+ "pick": "Pick this if you have already chosen Bun.",
+ "links": [
+  "bun",
+  "hono",
+  "trpc"
+ ],
+ "ready": [
+  {
+   "name": "Elysia",
+   "by": "Elysia team",
+   "url": "https://elysiajs.com",
+   "code": "https://github.com/elysiajs/elysia",
+   "licence": "MIT",
+   "note": "Typed web framework made for Bun."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "bun-test",
+    "vitest"
+   ]
+  },
+  {
+   "ask": "Talk to the database with?",
+   "of": [
+    "drizzle",
+    "prisma"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "railway",
+    "fly-io",
+    "render-host",
+    "vercel"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

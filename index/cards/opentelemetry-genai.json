@@ -1,0 +1,41 @@
+{
+ "id": "opentelemetry-genai",
+ "topic": "ai-evals-ops",
+ "name": "GenAI telemetry",
+ "when": "later",
+ "say": "Send AI traces in a standard format",
+ "what": "OpenTelemetry’s shared names for AI data, such as model, token counts and tool calls, so different tools can read the same traces. It is still marked as in development, so names can change.",
+ "tell": "Instrument model and tool calls with an OpenTelemetry library that follows the GenAI semantic conventions, pin its version, and export over OTLP to your chosen backend. Leave message content off unless you need it, since it may hold private data.",
+ "words": "otel gen_ai semantic conventions standard attributes vendor neutral instrumentation otlp",
+ "image": "pictures/opentelemetry-genai.svg",
+ "links": [
+  "opentelemetry",
+  "llm-tracing",
+  "span"
+ ],
+ "url": "https://github.com/open-telemetry/semantic-conventions-genai",
+ "aka": [
+  "GenAI semantic conventions"
+ ],
+ "ready": [
+  {
+   "name": "OpenLLMetry",
+   "by": "Traceloop (ServiceNow)",
+   "url": "https://www.traceloop.com/openllmetry",
+   "code": "https://github.com/traceloop/openllmetry",
+   "licence": "Apache-2.0",
+   "note": "OpenTelemetry add-ons for AI libraries."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where do you send it?",
+   "of": [
+    "langfuse",
+    "phoenix-arize",
+    "mlflow"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

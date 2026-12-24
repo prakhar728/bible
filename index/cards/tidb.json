@@ -1,0 +1,37 @@
+{
+ "id": "tidb",
+ "topic": "database-choice",
+ "name": "TiDB",
+ "when": "later",
+ "say": "MySQL outgrew one machine. Now what?",
+ "what": "An Apache-2.0 distributed SQL database that speaks MySQL’s protocol and grows by adding machines. Some MySQL features, such as stored procedures and triggers, are missing.",
+ "tell": "Check the MySQL compatibility list against your schema and queries before moving. Avoid keys that only count upwards, which pile writes on one place. Rehearse the data move and compare results before switching traffic.",
+ "words": "compatible distributed sql htap scale out pingcap newsql sharded",
+ "image": "pictures/tidb.svg",
+ "url": "https://docs.pingcap.com/tidb/stable/mysql-compatibility/",
+ "pick": "Pick this when a MySQL app needs to spread out.",
+ "links": [
+  "mysql",
+  "sharding"
+ ],
+ "next": [
+  {
+   "ask": "Who runs it?",
+   "of": [
+    "managed-database",
+    "self-hosted-database"
+   ]
+  },
+  {
+   "ask": "Which tool will your code use?",
+   "of": [
+    "gorm",
+    "sqlalchemy",
+    "django-orm",
+    "hibernate",
+    "raw-sql"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

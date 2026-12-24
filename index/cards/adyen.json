@@ -1,0 +1,38 @@
+{
+ "id": "adyen",
+ "topic": "payment-providers",
+ "name": "Adyen",
+ "when": "either",
+ "say": "Payments for a big company in many countries",
+ "what": "One platform for online and in-shop payments with a long list of local methods. It is built with larger businesses in mind: expect an application and more setup than a small project needs.",
+ "tell": "Use Drop-in or Components for the form and keep API keys on the server. Treat the webhook, not the browser redirect, as the result. Some methods need a local company (for example UPI and Pix), so check each method's page before offering it.",
+ "words": "adyen enterprise omnichannel unified commerce large merchant global acquiring",
+ "image": "pictures/adyen.svg",
+ "links": [
+  "payment-orchestration",
+  "test-mode",
+  "card-present"
+ ],
+ "url": "https://docs.adyen.com/online-payments/",
+ "pick": "Pick this if you sell at scale, online and in shops, across countries.",
+ "next": [
+  {
+   "ask": "How will you charge them?",
+   "of": [
+    "payment-element",
+    "payment-link",
+    "subscription"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "card-testing-attack",
+    "chargeback",
+    "settlement-delay"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

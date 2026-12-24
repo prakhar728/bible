@@ -1,0 +1,45 @@
+{
+ "id": "lancedb",
+ "topic": "rag-deep",
+ "name": "LanceDB",
+ "when": "either",
+ "say": "Vector search that's just files in a folder",
+ "what": "An open-source library that runs inside your app, keeping text, pictures and embeddings in versioned tables on disk or object storage. No server to run. Scaling out is a paid product.",
+ "tell": "Use LanceDB embedded, pointing at a local folder or object storage. Build the full-text index before hybrid queries, and add a vector index only when exact search gets slow. Run table.optimize() regularly: it updates indexes and removes old table versions.",
+ "words": "embedded serverless lance format local disk multimodal table library",
+ "image": "pictures/lancedb.svg",
+ "url": "https://docs.lancedb.com/oss/v0-42-1/basics/lancedb-embedded",
+ "links": [
+  "vector-db",
+  "embeddings"
+ ],
+ "pick": "Pick this for an app that needs search with no server.",
+ "ready": [
+  {
+   "name": "LanceDB",
+   "by": "LanceDB",
+   "url": "https://docs.lancedb.com/oss/v0-42-1/quickstart",
+   "code": "https://github.com/lancedb/lancedb",
+   "licence": "Apache-2.0",
+   "note": "Python, TypeScript, Rust. No server."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How should it search?",
+   "of": [
+    "hybrid-search",
+    "semantic-search",
+    "bm25"
+   ]
+  },
+  {
+   "ask": "How will you check the search?",
+   "of": [
+    "retrieval-eval",
+    "ragas"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

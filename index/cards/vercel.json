@@ -1,0 +1,41 @@
+{
+ "id": "vercel",
+ "topic": "cloud-hosts",
+ "name": "Vercel",
+ "when": "either",
+ "say": "Push my Next.js site and it just goes live",
+ "what": "A host built around web front ends, made by the company behind Next.js. It serves your pages worldwide and runs server code as functions. The free Hobby plan is for personal, non-commercial use only, and functions have a time limit.",
+ "tell": "Connect the Git repository and let each pull request get a preview address. Set the function region next to your database. For a business or paid project use a paid plan: Vercel's terms limit Hobby to personal or non-commercial use.",
+ "words": "nextjs hosting frontend cloud zeit preview deploy site jamstack",
+ "image": "pictures/vercel.svg",
+ "pick": "Pick this for a Next.js app, or a front end with light server code.",
+ "links": [
+  "preview-deployment",
+  "netlify",
+  "cloudflare-workers"
+ ],
+ "url": "https://vercel.com/docs/frameworks",
+ "next": [
+  {
+   "ask": "Where will your data live?",
+   "of": [
+    "serverless-database",
+    "relational-database",
+    "object-storage"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could catch you out?",
+   "of": [
+    "function-timeout",
+    "ephemeral-filesystem",
+    "cold-start",
+    "free-tier",
+    "vendor-lock-in"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

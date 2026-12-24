@@ -1,0 +1,36 @@
+{
+ "id": "bun",
+ "topic": "language-choice",
+ "name": "Bun",
+ "when": "either",
+ "say": "One fast tool instead of five",
+ "what": "A JavaScript and TypeScript runtime that also installs packages, bundles and runs tests. It aims to replace Node.js and is quick. Some Node behaviour differs, so test dependencies. Anthropic bought it in 2025.",
+ "tell": "Check that every dependency and your host work under Bun. Commit bun.lock and use bun install --frozen-lockfile in CI. Its default allow list lets many popular packages run install scripts: set trustedDependencies yourself.",
+ "words": "bunjs fast all in one bundle installs quick toolkit",
+ "image": "pictures/bun.svg",
+ "url": "https://bun.com/docs",
+ "links": [
+  "nodejs",
+  "pnpm",
+  "javascript"
+ ],
+ "pick": "Pick this for speed and fewer tools, after checking compatibility.",
+ "next": [
+  {
+   "ask": "Which framework?",
+   "of": [
+    "elysia",
+    "hono",
+    "express"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "bun-test",
+    "playwright"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

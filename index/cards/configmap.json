@@ -1,0 +1,27 @@
+{
+ "id": "configmap",
+ "topic": "containers-ops",
+ "name": "ConfigMap",
+ "when": "later",
+ "say": "Change settings without rebuilding the image",
+ "what": "A Kubernetes object holding non-secret settings that pods read as variables or files. It does not hide anything, and apps reading it as environment variables only see changes after a restart.",
+ "tell": "Put non-secret settings in a ConfigMap and passwords elsewhere (Kubernetes Secrets are stored unencrypted by default, so turn on encryption and restrict access, or use a secrets manager). Restart or roll the pods after changing values read as variables.",
+ "words": "config map settings k8s not secret env vars key value non confidential",
+ "image": "pictures/configmap.svg",
+ "url": "https://kubernetes.io/docs/concepts/configuration/configmap/",
+ "links": [
+  "environment-variables",
+  "deployment-k8s"
+ ],
+ "next": [
+  {
+   "ask": "Where will passwords go?",
+   "of": [
+    "secrets-manager",
+    "sops"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

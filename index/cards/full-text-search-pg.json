@@ -1,0 +1,24 @@
+{
+ "id": "full-text-search-pg",
+ "topic": "orm-tools",
+ "name": "Built-in text search",
+ "when": "later",
+ "say": "Search my text without a search server",
+ "what": "PostgreSQL's own word search: it knows that “rats” matches “rat”, ranks results and can be indexed. No extra server to run, but weaker on typos than a dedicated search engine.",
+ "tell": "Keep a tsvector (a generated column works), index it with GIN, query with websearch_to_tsquery and rank with ts_rank. Set the right language configuration. SQLite has its own module, FTS5.",
+ "words": "postgres tsvector tsquery fts gin search box fts5",
+ "image": "pictures/full-text-search-pg.svg",
+ "url": "https://www.postgresql.org/docs/current/textsearch-intro.html",
+ "links": [
+  "full-text-search",
+  "inverted-index",
+  "generated-column"
+ ],
+ "pick": "Pick this before adding a separate search server.",
+ "try": {
+  "off": "pictures/full-text-search-pg-off.svg",
+  "on": "pictures/full-text-search-pg-on.svg",
+  "see": "Searching “run”. Off, only the exact word matches. On, “running” and “runs” do too."
+ },
+ "colour": "#a793f5"
+}

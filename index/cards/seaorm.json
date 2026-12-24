@@ -1,0 +1,39 @@
+{
+ "id": "seaorm",
+ "topic": "orm-tools",
+ "name": "SeaORM",
+ "when": "either",
+ "say": "An async ORM for Rust",
+ "what": "Rust, async · PostgreSQL, MySQL, MariaDB, SQLite (SQL Server is a commercial add-on). Built on SQLx, with entities, relations and migrations. Fewer mistakes are caught at build time than with Diesel.",
+ "tell": "Use SeaORM 2 with a runtime and database feature in Cargo.toml. Write migrations with its migration crate, generate or hand-write entities, and load related rows with joins or loaders, not one query per row.",
+ "words": "seaorm sea-orm rust async entity activemodel axum",
+ "image": "pictures/seaorm.svg",
+ "url": "https://www.sea-ql.org/SeaORM/docs/install-and-config/database-and-async-runtime/",
+ "links": [
+  "sqlx-rust",
+  "diesel",
+  "orm"
+ ],
+ "pick": "Pick this in async Rust if you want ORM conveniences.",
+ "ready": [
+  {
+   "name": "SeaORM",
+   "by": "SeaQL",
+   "url": "https://www.sea-ql.org/SeaORM/",
+   "code": "https://github.com/SeaQL/sea-orm",
+   "licence": "Apache-2.0",
+   "note": "Async Rust ORM on top of SQLx."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "n-plus-1-query",
+    "sql-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "hydration",
+ "topic": "frontend-frameworks",
+ "name": "Hydration",
+ "when": "later",
+ "say": "It looks ready but the button does nothing",
+ "what": "The server sends a finished-looking page, then JavaScript walks over it and attaches the behaviour. Until that finishes, clicks can be ignored. If server and browser draw different things, you get mismatch errors.",
+ "tell": "Make the first browser render identical to the server’s: no current time, random numbers or window checks during render; fill those in after mounting. Send less JavaScript, keep links and forms working without it, and fix every hydration warning.",
+ "words": "rehydration mismatch server html slow to respond dead buttons ssr error unclickable",
+ "image": "pictures/hydration.svg",
+ "try": {
+  "off": "pictures/hydration-off.svg",
+  "on": "pictures/hydration-on.svg",
+  "see": "Tap early. Off, there is no button yet. On, it is there but ignores you."
+ },
+ "url": "https://en.wikipedia.org/wiki/Hydration_(web_development)",
+ "links": [
+  "server-side-rendering",
+  "islands-architecture"
+ ],
+ "next": [
+  {
+   "ask": "How can you need less of it?",
+   "of": [
+    "islands-architecture",
+    "server-components",
+    "qwik"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

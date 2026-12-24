@@ -1,0 +1,34 @@
+{
+ "id": "global-state",
+ "topic": "frontend-frameworks",
+ "name": "Global state",
+ "when": "either",
+ "say": "Screens far apart need the same data",
+ "what": "Data kept in one shared place that any part of the app can read and change, such as a basket or theme. It saves passing values through many layers, but everything put there is harder to follow and reset.",
+ "tell": "Keep state local until two distant parts truly need it. Put only client-owned data in the store; leave server data to a data-fetching cache and filters to the URL. Change it through named actions, and on a server create one store per request.",
+ "words": "shared store app wide context prop drilling single source cart theme user",
+ "image": "pictures/global-state.svg",
+ "try": {
+  "off": "pictures/global-state-off.svg",
+  "on": "pictures/global-state-on.svg",
+  "see": "Add to the basket. Off, the header misses it. On, both read the same place."
+ },
+ "url": "https://vuejs.org/guide/scaling-up/state-management.html",
+ "links": [
+  "state-management",
+  "component-state",
+  "server-state"
+ ],
+ "next": [
+  {
+   "ask": "Which store?",
+   "of": [
+    "zustand",
+    "redux-toolkit",
+    "jotai",
+    "pinia"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

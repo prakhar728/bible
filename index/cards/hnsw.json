@@ -1,0 +1,31 @@
+{
+ "id": "hnsw",
+ "topic": "rag-deep",
+ "name": "HNSW",
+ "when": "later",
+ "say": "Why is search fast but sometimes misses?",
+ "what": "An index that links vectors into layers: long hops on top, short ones below, homing in on the query. It is fast and approximate, so it can skip a true match, and it lives best in memory.",
+ "tell": "Use HNSW as the default vector index. Raise the search breadth (often called ef_search) when recall is too low, at the cost of speed. Measure recall against an exact search on a sample.",
+ "words": "approximate nearest neighbour ann graph layers ef search m parameter",
+ "image": "pictures/hnsw.svg",
+ "url": "https://arxiv.org/abs/1603.09320",
+ "aka": [
+  "Hierarchical Navigable Small World"
+ ],
+ "links": [
+  "faiss",
+  "vector-db",
+  "graph-traversal"
+ ],
+ "ready": [
+  {
+   "name": "hnswlib",
+   "by": "nmslib",
+   "url": "https://github.com/nmslib/hnswlib",
+   "code": "https://github.com/nmslib/hnswlib",
+   "licence": "Apache-2.0",
+   "note": "Small C++ and Python HNSW library."
+  }
+ ],
+ "colour": "#56c7c0"
+}

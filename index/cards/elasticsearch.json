@@ -1,0 +1,39 @@
+{
+ "id": "elasticsearch",
+ "topic": "database-choice",
+ "name": "Elasticsearch",
+ "when": "later",
+ "say": "Search through mountains of text and logs",
+ "what": "A distributed search engine for large amounts of text, logs and vectors. Powerful and hungry to run. It offers AGPL, SSPL or Elastic License terms. Keep your real records elsewhere and treat it as a search copy.",
+ "tell": "Keep the source of truth in your main database and be able to rebuild the search index from it. Define field mappings before loading data, send changes through a queue, never expose it to the internet, and watch memory and disk.",
+ "words": "elastic full text log search kibana lucene elk cluster relevance",
+ "image": "pictures/elasticsearch.svg",
+ "url": "https://www.elastic.co/pricing/faq/licensing",
+ "aka": [
+  "Elastic"
+ ],
+ "pick": "Pick this for heavy search and the Elastic tools around it.",
+ "links": [
+  "full-text-search",
+  "opensearch",
+  "inverted-index"
+ ],
+ "next": [
+  {
+   "ask": "Who runs it?",
+   "of": [
+    "managed-database",
+    "self-hosted-database"
+   ]
+  },
+  {
+   "ask": "How will changes reach it?",
+   "of": [
+    "transactional-outbox",
+    "job-queue"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

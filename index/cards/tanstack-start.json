@@ -1,0 +1,64 @@
+{
+ "id": "tanstack-start",
+ "topic": "frontend-frameworks",
+ "name": "TanStack Start",
+ "when": "either",
+ "say": "A full app where typos in links get caught",
+ "what": "A full-stack framework built on TanStack Router, with server rendering and server functions. Links, addresses and server calls are type-checked. It is much younger than Next.js, and its server components are still experimental.",
+ "tell": "Check the signed-in user inside every server function. Install the latest release: older ones had a critical flaw, fixed in react-start 1.168.60 and solid-start 1.168.57. If a machine installed TanStack Start on 11 May 2026, treat it as hacked and replace its keys and passwords from a clean one.",
+ "words": "fullstack rsc alternative typesafe server functions ssr typed links",
+ "image": "pictures/tanstack-start.svg",
+ "url": "https://tanstack.com/start/latest/docs/framework/react/overview",
+ "ready": [
+  {
+   "name": "TanStack Start",
+   "by": "TanStack",
+   "url": "https://tanstack.com/start",
+   "code": "https://github.com/TanStack/router",
+   "licence": "MIT",
+   "note": "For React and Solid, with Vite or Rsbuild."
+  }
+ ],
+ "links": [
+  "tanstack-router",
+  "tanstack-query",
+  "nextjs"
+ ],
+ "pick": "Pick this if you write TypeScript and want routes checked for you.",
+ "next": [
+  {
+   "ask": "When should pages be built?",
+   "of": [
+    "server-side-rendering",
+    "single-page-app",
+    "static-site-generation",
+    "incremental-static"
+   ]
+  },
+  {
+   "ask": "Where will shared data live?",
+   "of": [
+    "server-state",
+    "url-state",
+    "global-state"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "vercel",
+    "netlify",
+    "cloudflare-workers"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "playwright",
+    "vitest",
+    "testing-library"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

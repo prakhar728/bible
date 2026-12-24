@@ -1,0 +1,39 @@
+{
+ "id": "django-orm",
+ "topic": "orm-tools",
+ "name": "Django ORM",
+ "when": "either",
+ "say": "Django's own way to save and find things",
+ "what": "Python · PostgreSQL, MariaDB, MySQL, Oracle, SQLite (MongoDB through MongoDB's add-on). Built into Django with migrations included. Outside Django it is awkward to use.",
+ "tell": "Use Django's models and QuerySets. Run makemigrations, read the file and commit it, then migrate. Use select_related for single related rows and prefetch_related for lists. Pass parameters to any raw SQL.",
+ "words": "models queryset manage.py makemigrations python admin",
+ "image": "pictures/django-orm.svg",
+ "url": "https://docs.djangoproject.com/en/stable/topics/db/models/",
+ "links": [
+  "django",
+  "migration",
+  "n-plus-1-query"
+ ],
+ "pick": "Pick this if you use Django. It comes with it.",
+ "ready": [
+  {
+   "name": "Django",
+   "by": "Django Software Foundation",
+   "url": "https://www.djangoproject.com/",
+   "code": "https://github.com/django/django",
+   "licence": "BSD-3-Clause",
+   "note": "The ORM ships inside Django."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "n-plus-1-query",
+    "sql-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

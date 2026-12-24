@@ -1,0 +1,58 @@
+{
+ "id": "dockerfile",
+ "topic": "containers-ops",
+ "name": "Dockerfile",
+ "when": "now",
+ "say": "Write down how to build my app’s box",
+ "what": "A text file of steps that Docker follows to build your app into an image: start from a base, copy files, install, say what to run. Copy a password in and it stays in the image for anyone who has it.",
+ "tell": "Write a Dockerfile: start from a small official base image with a fixed version, copy the dependency list and install before copying the rest of the code, switch to a non-root USER, and set CMD. Add a .dockerignore. Never put keys or passwords in the image.",
+ "words": "docker build image recipe instructions containerfile layers from run cmd",
+ "image": "pictures/dockerfile.svg",
+ "url": "https://docs.docker.com/build/concepts/dockerfile/",
+ "links": [
+  "container",
+  "multi-stage-build",
+  "build-cache"
+ ],
+ "pick": "Pick this to control exactly what goes into the image. The usual way.",
+ "next": [
+  {
+   "ask": "How will you run it?",
+   "of": [
+    "docker-compose",
+    "cloud-run",
+    "railway",
+    "render-host",
+    "fly-io",
+    "ecs-fargate",
+    "deployment-k8s"
+   ]
+  },
+  {
+   "ask": "How will you shrink and harden it?",
+   "of": [
+    "multi-stage-build",
+    "hardened-image",
+    "rootless-container"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you check the image?",
+   "of": [
+    "container-scanning",
+    "sbom"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "exposed-secrets",
+    "supply-chain-attack"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

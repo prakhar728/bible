@@ -1,0 +1,39 @@
+{
+ "id": "kustomize",
+ "topic": "containers-ops",
+ "name": "Kustomize",
+ "when": "later",
+ "say": "Same setup, small changes for test and live",
+ "what": "Keeps one plain set of Kubernetes YAML and layers small patches on top for each environment, with no templates. It is built into kubectl. Deep stacks of patches get hard to follow.",
+ "tell": "Put the shared YAML in a base folder and each environment’s patches in its own overlay, each with a kustomization.yaml. Preview with `kubectl kustomize <dir>` and apply with `kubectl apply -k <dir>`. Keep overlays small.",
+ "words": "overlay patch kubectl -k per environment staging production no templates",
+ "image": "pictures/kustomize.svg",
+ "url": "https://kubernetes.io/docs/tasks/manage-kubernetes-objects/kustomization/",
+ "links": [
+  "helm",
+  "staging-environment"
+ ],
+ "pick": "Pick this to tweak your own YAML per environment without templates.",
+ "ready": [
+  {
+   "name": "Kustomize",
+   "by": "Kubernetes SIG CLI",
+   "url": "https://kustomize.io",
+   "code": "https://github.com/kubernetes-sigs/kustomize",
+   "licence": "Apache-2.0",
+   "note": "Also built into kubectl."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What will apply it to the cluster?",
+   "of": [
+    "argo-cd",
+    "flux-cd",
+    "github-actions"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

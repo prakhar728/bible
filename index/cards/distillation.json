@@ -1,0 +1,31 @@
+{
+ "id": "distillation",
+ "topic": "ai-models",
+ "name": "Distillation",
+ "when": "later",
+ "say": "Teach a small model to copy a big one",
+ "what": "A small \"student\" model is trained on the outputs of a bigger \"teacher\", keeping much of its skill at lower running cost. It also copies mistakes, and some licences and terms forbid using outputs this way.",
+ "tell": "Check that the teacher's licence or terms allow training on its outputs. Collect examples that look like real use, filter wrong ones, train the student, and compare both on examples held back from training.",
+ "words": "teacher student knowledge distillation shrink model copy big model",
+ "image": "pictures/distillation.svg",
+ "aka": [
+  "Knowledge distillation"
+ ],
+ "url": "https://arxiv.org/abs/1503.02531",
+ "links": [
+  "fine-tuning",
+  "small-model",
+  "model-licence"
+ ],
+ "ready": [
+  {
+   "name": "DistillKit",
+   "by": "Arcee AI",
+   "url": "https://github.com/arcee-ai/DistillKit",
+   "code": "https://github.com/arcee-ai/DistillKit",
+   "licence": "Apache-2.0",
+   "note": "Toolkit for distilling language models."
+  }
+ ],
+ "colour": "#a793f5"
+}

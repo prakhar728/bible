@@ -1,0 +1,31 @@
+{
+ "id": "rate-limit-tier",
+ "topic": "ai-models",
+ "name": "Rate limit tier",
+ "when": "now",
+ "say": "Why am I getting \"too many requests\"?",
+ "what": "Providers cap how many requests and tokens you may send per minute. The cap often depends on your account's level, which rises with use and spending. Bursts can hit it even when the average is fine.",
+ "tell": "Read the limits shown for your own account. On a 429, wait as the retry-after header says, else back off with growing random delays. Queue work, cap how many calls run at once and request a higher tier before launch.",
+ "words": "usage tier 429 quota per minute rpm tpm throttled",
+ "image": "pictures/rate-limit-tier.svg",
+ "aka": [
+  "Usage tier"
+ ],
+ "url": "https://platform.claude.com/docs/en/api/rate-limits",
+ "links": [
+  "rate",
+  "model-gateway"
+ ],
+ "next": [
+  {
+   "ask": "What if you hit it?",
+   "of": [
+    "retry-with-backoff",
+    "batch-inference",
+    "model-fallback"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

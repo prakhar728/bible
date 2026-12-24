@@ -1,0 +1,29 @@
+{
+ "id": "online-eval",
+ "topic": "ai-evals-ops",
+ "name": "Online evaluation",
+ "when": "later",
+ "say": "Is it still good now real people use it?",
+ "what": "Scoring a sample of live requests after launch, not just a fixed test set. It finds questions you never thought of. There is usually no right answer to compare with, and graders cost money.",
+ "tell": "Sample live traces and score them after the reply is sent, so users do not wait: code checks on all of them, a model judge on a sample. Alert on drops, read the low scorers, and add them to your eval set. Follow your privacy promises when storing them.",
+ "words": "production monitoring live scoring quality in production monitor answers after launch sampling",
+ "image": "pictures/online-eval.svg",
+ "links": [
+  "llm-tracing",
+  "model-drift",
+  "eval-dataset"
+ ],
+ "url": "https://langfuse.com/docs/evaluation/core-concepts",
+ "next": [
+  {
+   "ask": "How do you score live answers?",
+   "of": [
+    "user-feedback-ai",
+    "code-grader",
+    "llm-as-judge",
+    "human-review-ai"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

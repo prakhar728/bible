@@ -1,0 +1,63 @@
+{
+ "id": "spring-boot",
+ "topic": "backend-frameworks",
+ "name": "Spring Boot",
+ "when": "either",
+ "say": "The usual Java server, ready to run",
+ "what": "The common way to build Java services: it sets up the Spring libraries with sensible defaults and packs a web server inside, so the app runs as one file. There is much to learn under the surface.",
+ "tell": "Start a Spring Boot project with only the starters you need. Keep controller, service and data access apart, validate request bodies, keep passwords in outside configuration, and expose health checks without exposing other internals.",
+ "words": "java enterprise jar web service kotlin actuator starters",
+ "image": "pictures/spring-boot.svg",
+ "url": "https://docs.spring.io/spring-boot/index.html",
+ "pick": "The safe default for a Java service or a company that uses Java.",
+ "links": [
+  "health-check",
+  "dependency-injection",
+  "quarkus"
+ ],
+ "ready": [
+  {
+   "name": "Spring Boot",
+   "by": "Spring team",
+   "url": "https://spring.io/projects/spring-boot",
+   "code": "https://github.com/spring-projects/spring-boot",
+   "licence": "Apache-2.0",
+   "note": "Java. Web server included."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Talk to the database with?",
+   "of": [
+    "hibernate",
+    "jooq",
+    "raw-sql"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "junit",
+    "testcontainers"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "cloud-run",
+    "aws",
+    "azure",
+    "railway",
+    "fly-io"
+   ]
+  },
+  {
+   "ask": "Slow work to do later?",
+   "of": [
+    "temporal"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

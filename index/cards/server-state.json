@@ -1,0 +1,18 @@
+{
+ "id": "server-state",
+ "topic": "frontend-frameworks",
+ "name": "Server state",
+ "when": "either",
+ "say": "My screen shows old data from the server",
+ "what": "Data that lives on the server and only visits your app: it can change behind your back. It needs loading, errors, caching and refreshing, which a plain store does not do for you.",
+ "tell": "Treat fetched data as a cache, not your own state. Use the framework’s loaders or a data library; after a change, refetch or update the affected entry. Show loading, error and stale states, and avoid copying responses into a global store.",
+ "words": "remote data fetching refetch loading error async api staleness",
+ "image": "pictures/server-state.svg",
+ "url": "https://tanstack.com/query/latest/docs/framework/react/overview",
+ "links": [
+  "tanstack-query",
+  "stale-while-revalidate",
+  "global-state"
+ ],
+ "colour": "#74a9f7"
+}

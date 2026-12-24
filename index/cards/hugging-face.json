@@ -1,0 +1,38 @@
+{
+ "id": "hugging-face",
+ "topic": "ai-models",
+ "name": "Hugging Face Hub",
+ "when": "now",
+ "say": "Where do people get these models?",
+ "what": "A website that hosts models, datasets and demo apps, each in its own versioned repository. Anyone can upload, so quality, licences and safety vary, and some file types can run code when loaded.",
+ "tell": "Download from the official publisher's account, read the model card and licence, prefer safetensors or GGUF, pin a revision (commit hash) and keep access tokens out of your code.",
+ "words": "huggingface download models datasets spaces hf hub",
+ "image": "pictures/hugging-face.svg",
+ "url": "https://huggingface.co/docs/hub/index",
+ "links": [
+  "open-weight-model",
+  "transformers"
+ ],
+ "ready": [
+  {
+   "name": "huggingface_hub",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/docs/hub/index",
+   "code": "https://github.com/huggingface/huggingface_hub",
+   "licence": "Apache-2.0",
+   "note": "Python and command line downloads."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What to check first?",
+   "of": [
+    "model-licence",
+    "model-card",
+    "model-supply-chain"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

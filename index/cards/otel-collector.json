@@ -1,0 +1,28 @@
+{
+ "id": "otel-collector",
+ "topic": "observability",
+ "name": "OpenTelemetry Collector",
+ "when": "later",
+ "say": "One middleman that forwards all my app data",
+ "what": "A separate program that receives logs, metrics and traces, tidies or filters them, and sends them on. Apps hand data off quickly. It is one more thing to run and watch.",
+ "tell": "Run an OpenTelemetry Collector beside your services. Receive OTLP, batch and retry, remove secrets and personal data there, and export to your store. Don't expose its receiver to the public internet without authentication.",
+ "words": "otelcol agent pipeline receiver exporter processor forward filter gateway",
+ "image": "pictures/otel-collector.svg",
+ "url": "https://opentelemetry.io/docs/collector/",
+ "ready": [
+  {
+   "name": "OpenTelemetry Collector",
+   "by": "OpenTelemetry",
+   "url": "https://opentelemetry.io/docs/collector/",
+   "code": "https://github.com/open-telemetry/opentelemetry-collector",
+   "licence": "Apache-2.0",
+   "note": "Vendor-neutral. Also a contrib build."
+  }
+ ],
+ "links": [
+  "opentelemetry",
+  "log-aggregation",
+  "sampling-traces"
+ ],
+ "colour": "#f5a25d"
+}

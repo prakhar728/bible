@@ -1,0 +1,32 @@
+{
+ "id": "background-generation",
+ "topic": "ai-media",
+ "name": "Product background",
+ "when": "either",
+ "say": "Put my product on a nice beach",
+ "what": "Cuts your product out and generates a new scene behind it. Much cheaper than a photo shoot, but shadows, scale and the product's edges can look wrong, and it mustn't mislead buyers.",
+ "tell": "Cut the product out, keep its original pixels, and generate only the background with inpainting. Add a matching contact shadow. Don't change the product itself, and don't show features or sizes it doesn't have.",
+ "words": "product photo studio shot ecommerce scene replace background ai photography listing",
+ "image": "pictures/background-generation.svg",
+ "try": {
+  "off": "pictures/background-generation-off.svg",
+  "on": "pictures/background-generation-on.svg",
+  "see": "The same bottle. On, a beach is generated behind it."
+ },
+ "url": "https://huggingface.co/docs/diffusers/advanced_inference/outpaint",
+ "links": [
+  "inpainting",
+  "chroma-key",
+  "stock-photos"
+ ],
+ "next": [
+  {
+   "ask": "How do you cut the product out?",
+   "of": [
+    "background-removal",
+    "segment-anything"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

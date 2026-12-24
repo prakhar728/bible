@@ -1,0 +1,26 @@
+{
+ "id": "derived-state",
+ "topic": "frontend-frameworks",
+ "name": "Derived state",
+ "aka": [
+  "Computed values"
+ ],
+ "when": "now",
+ "say": "The total is wrong after I remove an item",
+ "what": "A value you can work out from other data, such as a total or a filtered list, should be calculated, not stored as well. A stored copy drifts out of step when you forget to update it.",
+ "tell": "Calculate totals, counts and filtered lists from the source data while rendering; do not keep them in separate state or sync them with an effect. Cache only when measured slow: useMemo in React, computed in Vue and Angular, $derived in Svelte, createMemo in Solid.",
+ "words": "computed values out of sync stale total memo calculate do not store twice",
+ "image": "pictures/derived-state.svg",
+ "try": {
+  "off": "pictures/derived-state-off.svg",
+  "on": "pictures/derived-state-on.svg",
+  "see": "Remove an item. Off, the total keeps the old sum. On, it follows at once."
+ },
+ "url": "https://react.dev/learn/choosing-the-state-structure",
+ "links": [
+  "component-state",
+  "effect-hook",
+  "memoization"
+ ],
+ "colour": "#74a9f7"
+}

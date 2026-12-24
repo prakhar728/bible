@@ -1,0 +1,63 @@
+{
+ "id": "django-ninja",
+ "topic": "backend-frameworks",
+ "name": "Django Ninja",
+ "when": "either",
+ "say": "Add a quick API to my Django site",
+ "what": "Adds an API to a Django project where you write ordinary Python type hints, and it checks the data and makes a docs page. It borrows FastAPI's style but keeps Django's database layer and accounts.",
+ "tell": "Add Django Ninja to the existing Django project. Describe inputs and outputs with Schema classes, put authentication on every route that needs it, and never return a whole model without listing the fields that may leave.",
+ "words": "api swagger python rest endpoints typed validation openapi",
+ "image": "pictures/django-ninja.svg",
+ "url": "https://django-ninja.dev/",
+ "pick": "Pick this for a small typed API on top of Django.",
+ "links": [
+  "django",
+  "django-rest-framework",
+  "django-orm"
+ ],
+ "ready": [
+  {
+   "name": "Django Ninja",
+   "by": "Vitaliy Kucheryaviy",
+   "url": "https://django-ninja.dev",
+   "code": "https://github.com/vitalik/django-ninja",
+   "licence": "MIT",
+   "note": "Typed APIs for Django."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Talk to the database with?",
+   "of": [
+    "django-orm",
+    "raw-sql"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "pytest",
+    "hypothesis"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "railway",
+    "render-host",
+    "fly-io",
+    "cloud-run"
+   ]
+  },
+  {
+   "ask": "Slow work to do later?",
+   "of": [
+    "celery",
+    "temporal",
+    "inngest"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

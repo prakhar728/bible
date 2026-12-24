@@ -1,0 +1,32 @@
+{
+ "id": "non-determinism",
+ "topic": "ai-evals-ops",
+ "name": "Same question, new answer",
+ "when": "now",
+ "say": "Why does it answer differently every time?",
+ "what": "The same input can give different replies, from random word picking and from how servers run the maths. Even temperature zero may not repeat. A test that passed once can fail next time.",
+ "tell": "Do not compare whole replies word for word. Check facts and structure, run important cases several times and track the pass rate, pin the model version, and save the actual output you acted on.",
+ "words": "random different every run flaky not reproducible seed unpredictable inconsistent answers",
+ "image": "pictures/non-determinism.svg",
+ "links": [
+  "temperature",
+  "flaky-test",
+  "regression-eval"
+ ],
+ "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/",
+ "aka": [
+  "Nondeterminism"
+ ],
+ "next": [
+  {
+   "ask": "How do you test it anyway?",
+   "of": [
+    "code-grader",
+    "llm-as-judge",
+    "eval-dataset"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

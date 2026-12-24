@@ -1,0 +1,48 @@
+{
+ "id": "planning-agent",
+ "topic": "ai-agents-deep",
+ "name": "Plan first",
+ "when": "either",
+ "say": "Make it show me the plan first",
+ "what": "Before acting, the model writes the steps it means to take, then works through them. You can spot a wrong turn early. A plan goes stale when reality differs, so it must be able to change.",
+ "tell": "For any task with several steps, first produce a numbered plan with a done-when check for each step and show it before changing anything. Update the plan as results come in, and ask again if the goal or the risk changes.",
+ "words": "plan and execute planner todo list before doing steps outline",
+ "image": "pictures/planning-agent.svg",
+ "url": "https://www.langchain.com/blog/planning-agents",
+ "links": [
+  "plan-mode",
+  "react-pattern",
+  "scratchpad"
+ ],
+ "pick": "Pick this for long jobs where a wrong start is expensive.",
+ "aka": [
+  "Plan-and-execute"
+ ],
+ "next": [
+  {
+   "ask": "Where should it keep the plan?",
+   "of": [
+    "scratchpad",
+    "agent-checkpoint"
+   ]
+  },
+  {
+   "ask": "Who says yes to the plan?",
+   "of": [
+    "human-approval",
+    "plan-mode"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you keep it in bounds?",
+   "of": [
+    "agent-stop-condition",
+    "human-approval",
+    "tool-permission",
+    "agent-sandbox"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

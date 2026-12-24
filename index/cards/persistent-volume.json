@@ -1,0 +1,23 @@
+{
+ "id": "persistent-volume",
+ "topic": "cloud-hosts",
+ "name": "Persistent volume",
+ "when": "either",
+ "say": "Keep my files when the app restarts",
+ "what": "A disk attached to your app that survives restarts and new versions. It is usually tied to one place, can limit you to one copy of the app, and is not a backup by itself.",
+ "tell": "Mount it at a set folder and write only lasting files there. Check whether your host copies it, whether it blocks zero-downtime updates or extra instances, and back it up somewhere else. For user uploads consider object storage.",
+ "words": "disk mount storage survive redeploy saved uploads volume",
+ "image": "pictures/persistent-volume.svg",
+ "try": {
+  "off": "pictures/persistent-volume-off.svg",
+  "on": "pictures/persistent-volume-on.svg",
+  "see": "The app restarts. Off, the saved photos vanish. On, they stay on the disk."
+ },
+ "links": [
+  "object-storage",
+  "ephemeral-filesystem",
+  "backup"
+ ],
+ "url": "https://render.com/docs/disks",
+ "colour": "#74a9f7"
+}

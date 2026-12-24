@@ -1,0 +1,30 @@
+{
+ "id": "cloud-run",
+ "topic": "cloud-hosts",
+ "name": "Cloud Run",
+ "when": "either",
+ "say": "Run my container, charge nothing when idle",
+ "what": "Google's service for running containers without managing servers. It adds copies as requests arrive and can drop to none when quiet. Web requests time out (5 minutes by default, 60 at most) and local files don't last.",
+ "tell": "Build a container that listens on the port given in PORT. Use a service for web requests, a job for tasks that run and finish, and a worker pool for always-on background work. Set a maximum number of instances.",
+ "words": "google serverless containers gcp autoscale http service jobs",
+ "image": "pictures/cloud-run.svg",
+ "pick": "Pick this if you have a container and uneven traffic.",
+ "links": [
+  "container",
+  "scale-to-zero",
+  "google-cloud"
+ ],
+ "url": "https://docs.cloud.google.com/run/docs/overview/what-is-cloud-run",
+ "next": [
+  {
+   "ask": "What could catch you out?",
+   "of": [
+    "cold-start",
+    "function-timeout",
+    "ephemeral-filesystem"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

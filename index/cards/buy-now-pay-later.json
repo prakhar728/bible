@@ -1,0 +1,33 @@
+{
+ "id": "buy-now-pay-later",
+ "topic": "payment-providers",
+ "name": "Buy now, pay later",
+ "when": "either",
+ "say": "Let them pay for it in a few parts",
+ "what": "A lender such as Klarna or Affirm pays you in full now and collects instalments from the buyer. Availability depends on country, amount and what you sell, and it is credit, so lending rules apply.",
+ "tell": "Turn it on through your provider for eligible countries and amounts only. Show the terms the lender supplies, send refunds back through the provider so instalments are adjusted, and don't write your own credit claims. Check local advertising rules.",
+ "words": "bnpl instalments installments klarna affirm afterpay clearpay pay in 4 split",
+ "image": "pictures/buy-now-pay-later.svg",
+ "links": [
+  "chargeback",
+  "refund"
+ ],
+ "url": "https://docs.stripe.com/payments/buy-now-pay-later",
+ "aka": [
+  "BNPL"
+ ],
+ "pick": "Pick this for pricier things buyers would rather split.",
+ "next": [
+  {
+   "ask": "Which payment company?",
+   "of": [
+    "stripe",
+    "adyen",
+    "mollie",
+    "paypal",
+    "square"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

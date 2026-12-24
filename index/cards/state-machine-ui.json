@@ -1,0 +1,25 @@
+{
+ "id": "state-machine-ui",
+ "topic": "frontend-frameworks",
+ "name": "State machine",
+ "aka": [
+  "Statechart"
+ ],
+ "when": "either",
+ "say": "Stop the spinner and error showing at once",
+ "what": "List the states a screen can be in, such as idle, sending, done or failed, and the only moves between them. Impossible mixes can’t happen. For a simple switch it is more work than it is worth.",
+ "tell": "Replace several true or false flags with one status value and a table of allowed events for each state. Ignore events a state does not list, such as a second submit while sending. Use a library only once states nest or run in parallel.",
+ "words": "statechart impossible states flags loading error success double submit transitions",
+ "image": "pictures/state-machine-ui.svg",
+ "try": {
+  "off": "pictures/state-machine-ui-off.svg",
+  "on": "pictures/state-machine-ui-on.svg",
+  "see": "Press Send twice. Off, spinner and error pile up. On, one state at a time."
+ },
+ "url": "https://stately.ai/docs/state-machines-and-statecharts",
+ "links": [
+  "xstate",
+  "finite-state-machine"
+ ],
+ "colour": "#74a9f7"
+}

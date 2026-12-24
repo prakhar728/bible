@@ -1,0 +1,33 @@
+{
+ "id": "colbert",
+ "topic": "rag-deep",
+ "name": "Late interaction",
+ "when": "later",
+ "say": "Match each word of my question, not the gist",
+ "what": "Keeps a small vector for every word instead of one for the whole passage, then pairs each question word with its best match. It is often sharper on details, but the index grows a lot.",
+ "tell": "Consider a late-interaction (multi-vector) model such as ColBERT when single-vector search misses details. Score with MaxSim, or use it only to rerank the top results to save space. Sentence Transformers: MultiVectorEncoder.",
+ "words": "colbert multi vector token level maxsim word by word matching retrieval model",
+ "image": "pictures/colbert.svg",
+ "url": "https://arxiv.org/abs/2004.12832",
+ "aka": [
+  "ColBERT",
+  "Multi-vector retrieval"
+ ],
+ "links": [
+  "embeddings",
+  "reranking",
+  "multimodal-rag"
+ ],
+ "pick": "Pick this when fine detail matters and you can afford a bigger index.",
+ "ready": [
+  {
+   "name": "PyLate",
+   "by": "LightOn",
+   "url": "https://lightonai.github.io/pylate/",
+   "code": "https://github.com/lightonai/pylate",
+   "licence": "MIT",
+   "note": "Python. Train and search ColBERT models."
+  }
+ ],
+ "colour": "#56c7c0"
+}

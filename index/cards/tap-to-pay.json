@@ -1,0 +1,29 @@
+{
+ "id": "tap-to-pay",
+ "topic": "payment-providers",
+ "name": "Tap to Pay on phone",
+ "when": "either",
+ "say": "Take a card tap on my own phone",
+ "what": "An app turns a compatible iPhone or Android phone into a contactless card reader, with no extra hardware. It works only in supported countries, on newer phones, through a supported provider.",
+ "tell": "Check the provider's device and country list, then use its Tap to Pay SDK or ready-made app; don't read cards with NFC yourself. Show where on the phone to tap, handle PIN entry, and keep another way to pay for cards that fail.",
+ "words": "softpos phone as contactless market stall no reader",
+ "image": "pictures/tap-to-pay.svg",
+ "links": [
+  "card-present",
+  "qr-payment"
+ ],
+ "url": "https://docs.stripe.com/terminal/payments/setup-reader/tap-to-pay",
+ "pick": "Pick this for stalls, visits and deliveries without extra hardware.",
+ "next": [
+  {
+   "ask": "Which payment company?",
+   "of": [
+    "square",
+    "stripe",
+    "adyen",
+    "mollie"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

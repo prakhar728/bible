@@ -1,0 +1,46 @@
+{
+ "id": "self-hosted-runner",
+ "topic": "containers-ops",
+ "name": "Self-hosted runner",
+ "when": "later",
+ "say": "Run the pipeline on my own machine",
+ "what": "You install the pipeline agent on your own computer or server and jobs run there: your hardware, your network. You must patch it, and code in a job can linger on it. Risky for public repositories.",
+ "tell": "Use a self-hosted runner only for private, trusted work. Run it as a low-privilege user on a separate machine, ideally wiped after every job, keep it patched, and limit which repositories can use it. GitHub advises almost never using one on a public repository.",
+ "words": "own build machine agent gitlab runner actions runner on premises hardware arc",
+ "image": "pictures/self-hosted-runner.svg",
+ "url": "https://docs.github.com/en/actions/concepts/runners/self-hosted-runners",
+ "links": [
+  "github-actions",
+  "gitlab-ci",
+  "home-server"
+ ],
+ "ready": [
+  {
+   "name": "Actions Runner",
+   "by": "GitHub",
+   "url": "https://docs.github.com/en/actions/concepts/runners/self-hosted-runners",
+   "code": "https://github.com/actions/runner",
+   "licence": "MIT",
+   "note": "The agent for GitHub Actions."
+  },
+  {
+   "name": "Actions Runner Controller",
+   "by": "GitHub",
+   "url": "https://docs.github.com/en/actions/concepts/runners/actions-runner-controller",
+   "code": "https://github.com/actions/actions-runner-controller",
+   "licence": "Apache-2.0",
+   "note": "Auto-scaled runners on Kubernetes."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "supply-chain-attack",
+    "exposed-secrets"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

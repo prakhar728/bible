@@ -1,0 +1,26 @@
+{
+ "id": "islands-architecture",
+ "topic": "frontend-frameworks",
+ "name": "Islands",
+ "aka": [
+  "Islands architecture"
+ ],
+ "when": "either",
+ "say": "Only wake up the bits that move",
+ "what": "The page is plain HTML, with a few separate interactive patches that load their own JavaScript. Reading is fast because most of the page needs none. Sharing data between patches takes more care.",
+ "tell": "Render the page as static HTML and hydrate only the interactive parts, each on its own. Load below-the-fold ones when they come into view. Astro: add client:load, client:idle or client:visible to a component; without one it ships no script.",
+ "words": "partial archipelago interactive widgets mostly static selective",
+ "image": "pictures/islands-architecture.svg",
+ "try": {
+  "off": "pictures/islands-architecture-off.svg",
+  "on": "pictures/islands-architecture-on.svg",
+  "see": "Watch what loads. Off, the whole page takes script. On, only the moving bits do."
+ },
+ "url": "https://docs.astro.build/en/concepts/islands/",
+ "links": [
+  "astro",
+  "hydration"
+ ],
+ "pick": "Pick this when most of the page is for reading.",
+ "colour": "#74a9f7"
+}

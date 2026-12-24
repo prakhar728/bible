@@ -1,0 +1,23 @@
+{
+ "id": "kv-cache",
+ "topic": "ai-models",
+ "name": "KV cache",
+ "when": "later",
+ "say": "Why long chats eat more memory",
+ "what": "While writing, a model saves its working notes for every earlier token so it need not redo them. This makes replies much faster, and it takes more memory the longer the text and the more users.",
+ "tell": "Leave memory for the cache when sizing a server, not only for the weights. Limit the maximum context and the number of concurrent requests to what fits, and leave caching on for generation.",
+ "words": "key value attention memory long context slow vram grows",
+ "image": "pictures/kv-cache.svg",
+ "try": {
+  "off": "pictures/kv-cache-off.svg",
+  "on": "pictures/kv-cache-on.svg",
+  "see": "Off, it rereads every word each step. On, it only reads the new one."
+ },
+ "url": "https://huggingface.co/docs/transformers/cache_explanation",
+ "links": [
+  "gpu-memory-need",
+  "context-window",
+  "prompt-caching"
+ ],
+ "colour": "#a793f5"
+}

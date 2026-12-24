@@ -1,0 +1,23 @@
+{
+ "id": "app-size",
+ "topic": "mobile-kits",
+ "name": "App size",
+ "when": "later",
+ "say": "My app is too big to download",
+ "what": "How much people must download and store. Pictures, video and bundled libraries usually weigh most. Big apps take longer to install, and Above 200 MB, Google Play tells people on mobile data that the app is large.",
+ "tell": "Measure the size the store reports, not the debug build. Ship an Android App Bundle and turn on R8 shrinking; use asset catalogs on iOS; compress images; remove unused libraries; download rare large content when needed.",
+ "words": "download size megabytes too large bundle shrink r8 assets install",
+ "image": "pictures/app-size.svg",
+ "url": "https://developer.android.com/topic/performance/reduce-apk-size",
+ "links": [
+  "lazy-loading",
+  "min-os-version",
+  "over-the-air-js"
+ ],
+ "try": {
+  "off": "pictures/app-size-off.svg",
+  "on": "pictures/app-size-on.svg",
+  "see": "Same download speed. On, the slimmer app is ready long before."
+ },
+ "colour": "#ee8db6"
+}

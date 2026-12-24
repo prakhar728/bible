@@ -1,0 +1,29 @@
+{
+ "id": "caddy",
+ "topic": "containers-ops",
+ "name": "Caddy",
+ "when": "either",
+ "say": "Give my site HTTPS without any fuss",
+ "what": "A web server and reverse proxy that gets and renews HTTPS certificates by itself. The domain must point at the server and the usual web ports must be reachable, or issuing fails.",
+ "tell": "In a Caddyfile, name your domain and add `reverse_proxy localhost:3000` or a file_server. Point DNS at the server, open ports 80 and 443, and keep Caddy’s data directory on persistent storage so certificates are not requested again and again.",
+ "words": "automatic https web server caddyfile lets encrypt tls padlock certificate renew",
+ "image": "pictures/caddy.svg",
+ "url": "https://caddyserver.com/docs/automatic-https",
+ "links": [
+  "reverse-proxy",
+  "https-certificate",
+  "nginx"
+ ],
+ "pick": "Pick this for the easiest HTTPS on your own server. A good default.",
+ "ready": [
+  {
+   "name": "Caddy",
+   "by": "Matt Holt and contributors",
+   "url": "https://caddyserver.com",
+   "code": "https://github.com/caddyserver/caddy",
+   "licence": "Apache-2.0",
+   "note": "One binary, HTTPS built in."
+  }
+ ],
+ "colour": "#56c7c0"
+}

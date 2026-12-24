@@ -1,0 +1,40 @@
+{
+ "id": "ansible",
+ "topic": "containers-ops",
+ "name": "Ansible",
+ "when": "later",
+ "say": "Set up ten servers the same way at once",
+ "what": "Connects to existing machines, usually over SSH, and follows a “playbook” to install and configure them, with no agent to install. Well-written steps are safe to re-run; raw shell commands may not be.",
+ "tell": "Write a playbook using built-in modules rather than raw shell commands, keep the host list and playbooks in Git, and preview with `--check --diff` before running. Encrypt secrets with Ansible Vault. Run it twice: the second run should change nothing.",
+ "words": "playbook agentless configure many servers automate red hat provision machines idempotent",
+ "image": "pictures/ansible.svg",
+ "url": "https://docs.ansible.com/projects/ansible/latest/getting_started/introduction.html",
+ "links": [
+  "virtual-private-server",
+  "server-hardening",
+  "infrastructure-as-code"
+ ],
+ "pick": "Pick this to configure machines that already exist.",
+ "ready": [
+  {
+   "name": "Ansible",
+   "by": "Red Hat and community",
+   "url": "https://docs.ansible.com",
+   "code": "https://github.com/ansible/ansible",
+   "licence": "GPL-3.0",
+   "note": "Agentless, over SSH. GPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What will create the machines?",
+   "of": [
+    "opentofu",
+    "terraform",
+    "pulumi"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

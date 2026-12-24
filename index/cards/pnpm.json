@@ -1,0 +1,34 @@
+{
+ "id": "pnpm",
+ "topic": "language-choice",
+ "name": "pnpm",
+ "when": "either",
+ "say": "Stop filling my disk with copies",
+ "what": "A package manager for JavaScript that keeps one copy of each package version on disk and links it into projects. Fast and stricter than npm, so code relying on undeclared packages can break.",
+ "tell": "Commit pnpm-lock.yaml and use pnpm install --frozen-lockfile in CI. Keep the default delay on brand-new releases and allow build scripts only for packages you trust.",
+ "words": "node fast disk space workspace install lockfile links",
+ "image": "pictures/pnpm.svg",
+ "url": "https://pnpm.io/motivation",
+ "links": [
+  "npm",
+  "monorepo",
+  "package-manager"
+ ],
+ "pick": "Pick this for many projects or a monorepo.",
+ "ready": [
+  {
+   "name": "pnpm",
+   "by": "pnpm team",
+   "url": "https://pnpm.io",
+   "code": "https://github.com/pnpm/pnpm",
+   "licence": "MIT",
+   "note": "Delays day-old releases by default."
+  }
+ ],
+ "try": {
+  "off": "pictures/pnpm-off.svg",
+  "on": "pictures/pnpm-on.svg",
+  "see": "Three projects use one library. On, it is stored once and linked."
+ },
+ "colour": "#a793f5"
+}

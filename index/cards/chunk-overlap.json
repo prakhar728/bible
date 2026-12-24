@@ -1,0 +1,23 @@
+{
+ "id": "chunk-overlap",
+ "topic": "rag-deep",
+ "name": "Chunk overlap",
+ "when": "now",
+ "say": "Stop it cutting sentences in half",
+ "what": "Each piece repeats the last bit of the one before, so an idea that falls on a cut still appears whole somewhere. It stores some text twice and can return near-identical pieces.",
+ "tell": "When cutting by size, repeat some text between neighbouring chunks and prefer to cut at sentence or paragraph ends. Start with about 512 tokens per chunk and 10 to 25% overlap, then tune with test questions.",
+ "words": "repeat text between pieces boundary split chunk size cut off",
+ "image": "pictures/chunk-overlap.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents",
+ "links": [
+  "chunking",
+  "semantic-chunking",
+  "maximal-marginal-relevance"
+ ],
+ "try": {
+  "off": "pictures/chunk-overlap-off.svg",
+  "on": "pictures/chunk-overlap-on.svg",
+  "see": "The pink sentence sits on the cut. On, both pieces share it, so it stays whole."
+ },
+ "colour": "#56c7c0"
+}

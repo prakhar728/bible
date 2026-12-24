@@ -1,0 +1,28 @@
+{
+ "id": "ach-debit",
+ "topic": "payment-providers",
+ "name": "ACH debit",
+ "when": "either",
+ "say": "Pull the money from their US bank account",
+ "what": "A payment pulled from a US bank account over the ACH network, popular for large or recurring bills. It takes days and can bounce, for example when the account is short of money.",
+ "tell": "Get the payer's authorisation and verify the account before debiting. Keep the order pending until the provider says it succeeded (allow several business days), and be ready to reverse access if it is returned or disputed later. US accounts only.",
+ "words": "ach direct debit bank account number echeck us nacha",
+ "image": "pictures/ach-debit.svg",
+ "links": [
+  "subscription",
+  "settlement-delay"
+ ],
+ "url": "https://docs.stripe.com/payments/ach-direct-debit",
+ "pick": "Pick this for big or repeat US payments that can wait days.",
+ "next": [
+  {
+   "ask": "Which payment company?",
+   "of": [
+    "stripe",
+    "adyen",
+    "square"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

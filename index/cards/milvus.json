@@ -1,0 +1,35 @@
+{
+ "id": "milvus",
+ "topic": "rag-deep",
+ "name": "Milvus",
+ "when": "either",
+ "say": "Vector search for a really huge collection",
+ "what": "An open-source vector database built to spread across many machines, with a light local version for trying out. The full cluster has several moving parts to look after.",
+ "tell": "Start with Milvus Lite or standalone and move to a cluster only when needed. Turn on authentication. Pin the Python SDK: PyMilvus 3.0.6 and 3.1.0rc122 held malicious code, so use 3.0.7+ (Milvus 3.0) or a current 2.6 release. If you installed either, remove it, rebuild and follow the security notice.",
+ "words": "distributed cluster scale billions zilliz big vector store",
+ "image": "pictures/milvus.svg",
+ "url": "https://milvus.io/docs/overview.md",
+ "links": [
+  "vector-db",
+  "embeddings"
+ ],
+ "pick": "Pick this when one machine will not be enough.",
+ "next": [
+  {
+   "ask": "How should it search?",
+   "of": [
+    "hybrid-search",
+    "semantic-search",
+    "bm25"
+   ]
+  },
+  {
+   "ask": "How will you check the search?",
+   "of": [
+    "retrieval-eval",
+    "ragas"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

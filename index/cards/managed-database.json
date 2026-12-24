@@ -1,0 +1,42 @@
+{
+ "id": "managed-database",
+ "topic": "database-choice",
+ "name": "Managed database",
+ "when": "now",
+ "say": "Let someone else look after the database",
+ "what": "A host runs the database for you: setup, updates, backups and often failover. It costs more than a bare server, and your tables, queries and data are still your job.",
+ "tell": "Use a managed database unless someone will truly own running one. Turn on automatic backups, restore one as a test, restrict who can connect, require encrypted connections and set a billing alert. Note how to export your data.",
+ "words": "hosted database service dbaas rds cloud sql atlas maintenance backups done",
+ "image": "pictures/managed-database.svg",
+ "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html",
+ "pick": "Pick this unless someone wants the job of running it.",
+ "links": [
+  "self-hosted-database",
+  "vendor-lock-in"
+ ],
+ "next": [
+  {
+   "ask": "Which hosted database?",
+   "of": [
+    "neon",
+    "supabase",
+    "planetscale",
+    "cloudflare-d1",
+    "libsql-turso",
+    "firestore",
+    "dynamodb"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What still needs doing?",
+   "of": [
+    "backup",
+    "restore-test",
+    "connection-pool"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

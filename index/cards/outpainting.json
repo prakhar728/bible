@@ -1,0 +1,34 @@
+{
+ "id": "outpainting",
+ "topic": "ai-media",
+ "name": "Outpainting",
+ "when": "either",
+ "say": "Show what’s past the edges of my photo",
+ "what": "The model paints new surroundings beyond the frame, keeping your picture in the middle. What it adds is invented, not what was really there, and the join can show.",
+ "tell": "Put the picture on a larger canvas, mask only the new area and generate it with an inpainting model. Blur the mask edge so the join blends. Keep the original and say the added parts are generated.",
+ "words": "extend image uncrop expand borders make wider change shape generative fill zoom out",
+ "image": "pictures/outpainting.svg",
+ "try": {
+  "off": "pictures/outpainting-off.svg",
+  "on": "pictures/outpainting-on.svg",
+  "see": "The same small photo. On, the hills and sky carry on past its frame."
+ },
+ "url": "https://huggingface.co/docs/diffusers/advanced_inference/outpaint",
+ "links": [
+  "inpainting",
+  "aspect-ratio",
+  "image-upscaling"
+ ],
+ "ready": [
+  {
+   "name": "InvokeAI",
+   "by": "Invoke community",
+   "url": "https://invoke.ai/",
+   "code": "https://github.com/invoke-ai/InvokeAI",
+   "licence": "Apache-2.0",
+   "note": "Canvas app. Models have own licences."
+  }
+ ],
+ "pick": "Pick this to make a picture bigger than it was.",
+ "colour": "#f98b74"
+}

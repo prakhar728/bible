@@ -1,0 +1,36 @@
+{
+ "id": "migration-tool",
+ "topic": "orm-tools",
+ "name": "Migration tool",
+ "when": "now",
+ "say": "Something to run my database changes in order",
+ "what": "A program that applies numbered change files once each and records which have run, so every database matches. It runs what you wrote: a destructive change stays destructive.",
+ "tell": "Use one migration tool, the one your framework ships if it has one. Commit every change file, never edit one that has run, and run them as a deploy step, not from each app copy at start-up.",
+ "words": "migrations runner versioned scripts liquibase goose database changes",
+ "image": "pictures/migration-tool.svg",
+ "url": "https://martinfowler.com/articles/evodb.html",
+ "links": [
+  "migration",
+  "schema",
+  "zero-downtime-migration"
+ ],
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "flyway",
+    "atlas-migrations",
+    "alembic"
+   ]
+  },
+  {
+   "ask": "Changing a live app: which method?",
+   "of": [
+    "expand-contract",
+    "zero-downtime-migration"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

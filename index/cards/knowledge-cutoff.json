@@ -1,0 +1,30 @@
+{
+ "id": "knowledge-cutoff",
+ "topic": "ai-models",
+ "name": "Knowledge cutoff",
+ "when": "now",
+ "say": "Why does it not know about last week?",
+ "what": "The date after which a model saw no training data. It cannot know later events unless you give them to it, and it may state old facts as if current. Knowledge near the cutoff can be thin.",
+ "tell": "Put today's date in the system prompt. For anything recent or changing, search or look it up and pass the text to the model, and ask it to say when it cannot confirm something.",
+ "words": "trained until date outdated old information does not know today",
+ "image": "pictures/knowledge-cutoff.svg",
+ "aka": [
+  "Data cutoff"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Knowledge_cutoff",
+ "links": [
+  "hallucination",
+  "system-prompt"
+ ],
+ "next": [
+  {
+   "ask": "How to give it fresh facts?",
+   "of": [
+    "rag",
+    "web-search-tool"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

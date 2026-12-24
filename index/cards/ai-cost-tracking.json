@@ -1,0 +1,30 @@
+{
+ "id": "ai-cost-tracking",
+ "topic": "ai-evals-ops",
+ "name": "Cost per user",
+ "when": "now",
+ "say": "Which users are costing me the most?",
+ "what": "Record the tokens and money for every model call with who and what caused it. An average hides the few heavy users who drive the bill. Your numbers can differ from the provider’s invoice.",
+ "tell": "Save input, output and cached token counts from each response with user, feature and model. Price them from one table you keep current, chart cost per user and per feature, alert on jumps, and check totals against the invoice each month.",
+ "words": "token usage spend per customer ai bill breakdown unit economics meter usage",
+ "image": "pictures/ai-cost-tracking.svg",
+ "links": [
+  "ai-spend-limit",
+  "llm-tracing",
+  "llm-cost-estimate"
+ ],
+ "url": "https://langfuse.com/docs/observability/features/token-and-cost-tracking",
+ "next": [
+  {
+   "ask": "How do you cut the cost?",
+   "of": [
+    "prompt-caching",
+    "model-router",
+    "small-model",
+    "semantic-cache",
+    "max-output-tokens"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

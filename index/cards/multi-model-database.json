@@ -1,0 +1,26 @@
+{
+ "id": "multi-model-database",
+ "topic": "database-choice",
+ "name": "Multi-model database",
+ "when": "later",
+ "say": "One database for documents and links too",
+ "what": "One database that handles several shapes of data, such as tables, documents and graphs. Fewer systems to run, though each part may be weaker than a specialist. PostgreSQL with JSON columns often does enough.",
+ "tell": "First check whether your relational database already covers the extra shape, for instance with a JSON column or text search. Pick a multi-model database only if several shapes must change in one transaction, and test each on real queries.",
+ "words": "many data models all in one document graph relational vector combined",
+ "image": "pictures/multi-model-database.svg",
+ "url": "https://en.wikipedia.org/wiki/Multi-model_database",
+ "links": [
+  "jsonb",
+  "database-engine"
+ ],
+ "next": [
+  {
+   "ask": "Which one?",
+   "of": [
+    "surrealdb",
+    "postgresql"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

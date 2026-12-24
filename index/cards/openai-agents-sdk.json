@@ -1,0 +1,62 @@
+{
+ "id": "openai-agents-sdk",
+ "topic": "ai-agents-deep",
+ "name": "OpenAI Agents SDK",
+ "when": "either",
+ "say": "A simple kit with only a few moving parts",
+ "what": "OpenAI's small library for agents in Python or TypeScript: agents, tools, handoffs and input and output checks. Tracing is on by default and goes to OpenAI unless you turn it off.",
+ "tell": "Use the OpenAI Agents SDK: define agents with instructions and typed tools, use handoffs or agents-as-tools, and set max_turns. Decide about tracing before real data flows. Test with its scripted fake model.",
+ "words": "openai swarm successor handoffs python javascript agents library",
+ "image": "pictures/openai-agents-sdk.svg",
+ "url": "https://openai.github.io/openai-agents-python/",
+ "links": [
+  "agent-handoff",
+  "agent-trace",
+  "agent-loop"
+ ],
+ "pick": "Pick this for handoffs with little to learn.",
+ "ready": [
+  {
+   "name": "OpenAI Agents SDK",
+   "by": "OpenAI",
+   "url": "https://openai.github.io/openai-agents-python/",
+   "code": "https://github.com/openai/openai-agents-python",
+   "licence": "MIT",
+   "note": "Python. A JavaScript version also exists."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "python-language",
+    "typescript"
+   ]
+  },
+  {
+   "ask": "How do you keep it in bounds?",
+   "of": [
+    "agent-stop-condition",
+    "human-approval",
+    "tool-permission",
+    "agent-sandbox"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "mocking",
+    "agent-eval"
+   ]
+  },
+  {
+   "ask": "How will you see what it did?",
+   "of": [
+    "agent-trace",
+    "llm-tracing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

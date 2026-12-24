@@ -1,0 +1,38 @@
+{
+ "id": "agent-skills",
+ "topic": "ai-agents-deep",
+ "name": "Agent Skills format",
+ "when": "later",
+ "say": "Give any agent a how-to folder",
+ "what": "An open format: a folder with a SKILL.md file of instructions, plus optional scripts and files. An agent reads only the name and description until a task needs the rest. A stranger's skill can run harmful code.",
+ "tell": "Make a folder named for the task with SKILL.md at its root: a name and a description of when to use it at the top, then the steps. Move long reference material into separate files. Read every line and script of any skill you didn't write before using it.",
+ "words": "skill.md reusable instructions package open standard recipe",
+ "image": "pictures/agent-skills.svg",
+ "url": "https://agentskills.io/home",
+ "links": [
+  "agent-skill",
+  "mcp-server",
+  "skill-supply-chain"
+ ],
+ "ready": [
+  {
+   "name": "Agent Skills spec",
+   "by": "agentskills",
+   "url": "https://agentskills.io/specification",
+   "code": "https://github.com/agentskills/agentskills",
+   "licence": "Apache-2.0",
+   "note": "The format and docs. Docs are CC BY 4.0."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "skill-supply-chain",
+    "prompt-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

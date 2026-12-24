@@ -1,0 +1,69 @@
+{
+ "id": "headless-components",
+ "topic": "ui-kits",
+ "name": "Headless components",
+ "when": "either",
+ "say": "Menus that work, but I pick the looks",
+ "what": "Parts that bring the behaviour (keyboard, focus, screen reader support) and leave the styling to you. You get your own look, but you must design every state yourself.",
+ "tell": "For menus, dialogs, comboboxes and tabs that need a custom look, use an established headless library for your framework instead of building the behaviour by hand. Style every state (hover, focus, open, disabled) and test with a keyboard. Angular: Angular Aria.",
+ "words": "unstyled primitives accessible behaviour no styles custom look dropdown kit renderless",
+ "image": "pictures/headless-components.svg",
+ "pick": "Pick this if the design must look like your own.",
+ "try": {
+  "off": "pictures/headless-components-off.svg",
+  "on": "pictures/headless-components-on.svg",
+  "see": "Press the arrow key. Hand-made menus ignore it; a headless one moves the highlight."
+ },
+ "links": [
+  "component-library",
+  "shadcn-ui",
+  "keyboard-navigation"
+ ],
+ "url": "https://martinfowler.com/articles/headless-component.html",
+ "next": [
+  {
+   "ask": "Which one?",
+   "of": [
+    "base-ui",
+    "radix-ui",
+    "react-aria",
+    "headless-ui",
+    "ark-ui",
+    "reka-ui",
+    "bits-ui"
+   ]
+  },
+  {
+   "ask": "How will you style it?",
+   "of": [
+    "utility-css",
+    "css-modules",
+    "vanilla-extract",
+    "panda-css",
+    "sass"
+   ]
+  },
+  {
+   "ask": "Need tables, dates or charts too?",
+   "of": [
+    "table-library",
+    "date-picker",
+    "chart-library",
+    "rich-text-library",
+    "drag-drop-library"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which icons?",
+   "of": [
+    "lucide",
+    "heroicons",
+    "tabler",
+    "phos"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

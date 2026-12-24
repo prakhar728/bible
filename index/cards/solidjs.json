@@ -1,0 +1,60 @@
+{
+ "id": "solidjs",
+ "topic": "frontend-frameworks",
+ "name": "SolidJS",
+ "when": "either",
+ "say": "Change only the bit that changed, fast",
+ "what": "Looks like React but works differently: each component runs once, and signals update just the spots that use them. Solid 2 has routing and server rendering support built around it. Its community and ready parts are much smaller.",
+ "tell": "Use Solid 2 and its own docs: React habits mislead. Don't destructure props. Start with `npm create solid@latest` and Solid Router 2. SolidStart stays on Solid 1. TanStack Form 1.x needs Solid 1; TanStack Router and the testing library for Solid 2 were pre-releases in late 2026.",
+ "words": "solid js fine grained reactivity jsx solidstart no virtual fast",
+ "image": "pictures/solidjs.svg",
+ "url": "https://docs.solidjs.com",
+ "ready": [
+  {
+   "name": "Solid",
+   "by": "Solid team",
+   "url": "https://www.solidjs.com",
+   "code": "https://github.com/solidjs/solid",
+   "licence": "MIT",
+   "note": "Version 2 is stable. Server parts built in."
+  }
+ ],
+ "links": [
+  "signals",
+  "tanstack-router"
+ ],
+ "pick": "Pick this if you want React-like code with finer updates.",
+ "next": [
+  {
+   "ask": "When should pages be built?",
+   "of": [
+    "single-page-app",
+    "server-side-rendering"
+   ]
+  },
+  {
+   "ask": "How will you check what people type?",
+   "of": [
+    "zod",
+    "valibot"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "vitest",
+    "testing-library",
+    "playwright"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "netlify",
+    "cloudflare-workers",
+    "static-hosting"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

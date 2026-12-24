@@ -1,0 +1,47 @@
+{
+ "id": "jest",
+ "topic": "web-testing-tools",
+ "name": "Jest",
+ "when": "either",
+ "say": "Test my React Native or JavaScript code",
+ "what": "A widely used test runner for JavaScript, with assertions, mocks and snapshots included. React Native’s default template ships with it. Its support for native ES modules is still experimental.",
+ "tell": "JavaScript: add Jest with a test script in package.json. TypeScript needs a transform such as Babel or ts-jest. In React Native keep the preset the template gives. For a new Vite project, consider Vitest instead.",
+ "words": "javascript unit tests native mocks snapshots facebook runner expect",
+ "image": "pictures/jest.svg",
+ "url": "https://jestjs.io/docs/getting-started",
+ "pick": "Pick this if the project already uses it, or for React Native.",
+ "links": [
+  "vitest",
+  "snapshot-test",
+  "mocking"
+ ],
+ "ready": [
+  {
+   "name": "Jest",
+   "by": "Jest team",
+   "url": "https://jestjs.io",
+   "code": "https://github.com/jestjs/jest",
+   "licence": "MIT",
+   "note": "JavaScript. Mocks and snapshots included."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Add which helper?",
+   "of": [
+    "testing-library",
+    "msw"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which phone app test tool?",
+   "of": [
+    "detox",
+    "maestro-mobile"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

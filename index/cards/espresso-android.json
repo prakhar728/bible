@@ -1,0 +1,34 @@
+{
+ "id": "espresso-android",
+ "topic": "web-testing-tools",
+ "name": "Espresso",
+ "when": "later",
+ "say": "Tap through my Android app in Kotlin",
+ "what": "Android’s UI testing library, for Kotlin or Java. It waits for the app’s main work queue to settle before acting. Screens built with Jetpack Compose use Compose’s own testing APIs.",
+ "tell": "Android: write instrumented tests with onView(...).perform(...).check(...). Register idling resources for background work Espresso can’t see, and don’t use sleeps. Compose: use the Compose test rule.",
+ "words": "android ui test instrumented kotlin java onview compose",
+ "image": "pictures/espresso-android.svg",
+ "url": "https://developer.android.com/training/testing/espresso",
+ "pick": "Pick this for a native Android app.",
+ "links": [
+  "maestro-mobile",
+  "end-to-end-test",
+  "flaky-test"
+ ],
+ "ready": [
+  {
+   "name": "Android Test",
+   "by": "Google",
+   "url": "https://developer.android.com/training/testing/espresso",
+   "code": "https://github.com/android/android-test",
+   "licence": "Apache-2.0",
+   "note": "Holds Espresso. Kotlin and Java."
+  }
+ ],
+ "try": {
+  "off": "pictures/espresso-android-off.svg",
+  "on": "pictures/espresso-android-on.svg",
+  "see": "Espresso waits for work it knows about before tapping. Register other loading."
+ },
+ "colour": "#f5a25d"
+}

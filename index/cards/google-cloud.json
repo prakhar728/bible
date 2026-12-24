@@ -1,0 +1,29 @@
+{
+ "id": "google-cloud",
+ "topic": "cloud-hosts",
+ "name": "Google Cloud",
+ "when": "either",
+ "say": "Google's version of renting computers",
+ "what": "Google's large cloud: servers, containers, databases, storage and AI services. Cloud Run is an easy way in. Like the other big clouds it has many settings, and an ordinary budget only warns you.",
+ "tell": "Put the app in one project per environment, start with Cloud Run for web apps and APIs, grant each service account only the roles it needs, and create a budget with alerts. Keep the database in the same region as the app.",
+ "words": "gcp google cloud platform compute engine bigquery gemini hosting",
+ "image": "pictures/google-cloud.svg",
+ "pick": "Pick this for Cloud Run, or if your data already lives at Google.",
+ "links": [
+  "cloud-run",
+  "aws",
+  "azure"
+ ],
+ "url": "https://docs.cloud.google.com/docs/geography-and-regions",
+ "next": [
+  {
+   "ask": "How do you control the cost?",
+   "of": [
+    "billing-alert",
+    "reserved-capacity"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

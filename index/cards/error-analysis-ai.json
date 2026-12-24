@@ -1,0 +1,28 @@
+{
+ "id": "error-analysis-ai",
+ "topic": "ai-evals-ops",
+ "name": "Error analysis",
+ "when": "now",
+ "say": "Why does it keep getting things wrong?",
+ "what": "Read many real answers, write down what went wrong in each, then group the notes and count them. It shows which problems are common enough to fix first. It needs someone to do the reading.",
+ "tell": "Collect varied real conversations (about 100 is a good start). For each failure write a short free-form note, then group the notes into named failure types and count them. Fix the biggest, and add each type to the eval set.",
+ "words": "read the logs failure modes open coding categorise mistakes find patterns triage bad answers",
+ "image": "pictures/error-analysis-ai.svg",
+ "links": [
+  "llm-tracing",
+  "eval-dataset",
+  "human-review-ai"
+ ],
+ "url": "https://hamel.dev/blog/posts/evals-faq/",
+ "next": [
+  {
+   "ask": "Where do you read the answers?",
+   "of": [
+    "langfuse",
+    "phoenix-arize",
+    "mlflow"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

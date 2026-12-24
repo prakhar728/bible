@@ -1,0 +1,36 @@
+{
+ "id": "scale-to-zero",
+ "topic": "cloud-hosts",
+ "name": "Scale to zero",
+ "when": "either",
+ "say": "Cost me nothing while nobody is using it",
+ "what": "When there is no traffic the host stops every running copy of your app, then starts one when a request arrives. You stop paying for idle computing, though storage may still be billed, and the first visitor waits.",
+ "tell": "Use it for hobby projects, internal tools and uneven traffic. Keep state in a database or storage, not memory. Where the wait hurts, set a minimum of one instance. Check what is still charged while stopped.",
+ "words": "idle sleep auto stop pay per use spin down no traffic",
+ "image": "pictures/scale-to-zero.svg",
+ "try": {
+  "off": "pictures/scale-to-zero-off.svg",
+  "on": "pictures/scale-to-zero-on.svg",
+  "see": "A quiet night. Off, the machine runs on. On, it sleeps until someone knocks."
+ },
+ "links": [
+  "cold-start",
+  "autoscaling",
+  "serverless-function"
+ ],
+ "url": "https://docs.fly.io/launch/autostop-autostart/",
+ "next": [
+  {
+   "ask": "Which host can do this?",
+   "of": [
+    "cloud-run",
+    "aws-lambda",
+    "cloudflare-workers",
+    "fly-io",
+    "railway"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

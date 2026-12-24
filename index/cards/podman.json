@@ -1,0 +1,37 @@
+{
+ "id": "podman",
+ "topic": "containers-ops",
+ "name": "Podman",
+ "when": "either",
+ "say": "Like Docker, but nothing running as admin",
+ "what": "A container tool that needs no always-running background service, and can run containers as an ordinary user. Most Docker commands work the same, but some Docker-specific tools and Compose setups need checking.",
+ "tell": "Use Podman with OCI images and run it rootless. Commands mostly match Docker’s. `podman compose` hands the work to an external Compose tool, so install one. On Linux, use Quadlet files so systemd starts containers at boot.",
+ "words": "docker alternative daemonless no root red hat containerfile",
+ "image": "pictures/podman.svg",
+ "url": "https://docs.podman.io/en/latest/",
+ "links": [
+  "container",
+  "rootless-container"
+ ],
+ "pick": "Pick this to run containers without a root background service.",
+ "ready": [
+  {
+   "name": "Podman",
+   "by": "Podman team",
+   "url": "https://podman.io",
+   "code": "https://github.com/podman-container-tools/podman",
+   "licence": "Apache-2.0",
+   "note": "Linux; Mac and Windows through a VM."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you run them together?",
+   "of": [
+    "docker-compose",
+    "systemd"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

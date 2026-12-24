@@ -1,0 +1,45 @@
+{
+ "id": "flux-cd",
+ "topic": "containers-ops",
+ "name": "Flux",
+ "when": "later",
+ "say": "Quietly keep my cluster matching Git",
+ "what": "A set of GitOps controllers that run inside Kubernetes and keep it in step with Git or other sources. Works from the command line and YAML; a web dashboard is a separate add-on.",
+ "tell": "Bootstrap Flux into the cluster against your Git repository, then describe sources and what to apply as Kubernetes objects. Set up failure notifications, since there is no built-in web dashboard. Encrypt any secrets stored in Git, for example with SOPS.",
+ "words": "fluxcd toolkit controllers bootstrap reconcile k8s sync git auto apply",
+ "image": "pictures/flux-cd.svg",
+ "url": "https://fluxcd.io/flux/",
+ "links": [
+  "gitops",
+  "argo-cd"
+ ],
+ "pick": "Pick this for lightweight, YAML-only GitOps with no dashboard.",
+ "ready": [
+  {
+   "name": "Flux",
+   "by": "Flux project (CNCF)",
+   "url": "https://fluxcd.io",
+   "code": "https://github.com/fluxcd/flux2",
+   "licence": "Apache-2.0",
+   "note": "Kubernetes GitOps controllers."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you write the app files?",
+   "of": [
+    "kustomize",
+    "helm"
+   ]
+  },
+  {
+   "ask": "Where will passwords live?",
+   "of": [
+    "sops",
+    "secrets-manager"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

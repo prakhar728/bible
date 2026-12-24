@@ -1,0 +1,57 @@
+{
+ "id": "fiber-go",
+ "topic": "backend-frameworks",
+ "name": "Fiber",
+ "when": "either",
+ "say": "Express, but in Go",
+ "what": "A Go web framework that feels like Express. It is built on fasthttp and not Go's standard net/http, which is quick, but some tools expect the standard one and need an adapter.",
+ "tell": "Use Fiber version 3, which needs Go 1.26 or later. Do not keep values from the request context after the handler returns without copying them, since memory is reused. Check third-party middleware works with fasthttp.",
+ "words": "golang go fasthttp like fast api server",
+ "image": "pictures/fiber-go.svg",
+ "url": "https://docs.gofiber.io/",
+ "pick": "Pick this if Express habits matter more than standard-library fit.",
+ "links": [
+  "gin",
+  "echo-go",
+  "express"
+ ],
+ "ready": [
+  {
+   "name": "Fiber",
+   "by": "Fenny and contributors",
+   "url": "https://gofiber.io",
+   "code": "https://github.com/gofiber/fiber",
+   "licence": "MIT",
+   "note": "Go, Express-style, on fasthttp."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Talk to the database with?",
+   "of": [
+    "sqlc",
+    "gorm",
+    "ent-go",
+    "raw-sql"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "go-test",
+    "testify",
+    "testcontainers"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "cloud-run",
+    "fly-io",
+    "railway",
+    "render-host"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

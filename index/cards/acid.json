@@ -1,0 +1,23 @@
+{
+ "id": "acid",
+ "topic": "database-choice",
+ "name": "ACID",
+ "when": "now",
+ "say": "Never let a payment half-happen",
+ "what": "Four promises for database transactions: all or nothing, rules kept, no tripping over each other, and saved once confirmed. Settings and databases differ in how strictly they keep them.",
+ "tell": "Put changes that must succeed together in one transaction. Choose an isolation level on purpose and retry when the database rejects a clash. Don’t assume the guarantees across two databases or an outside API.",
+ "words": "atomicity consistency isolation durability reliable money",
+ "image": "pictures/acid.svg",
+ "url": "https://www.postgresql.org/docs/current/glossary.html",
+ "links": [
+  "transaction",
+  "cap-theorem",
+  "eventual-consistency"
+ ],
+ "try": {
+  "off": "pictures/acid-off.svg",
+  "on": "pictures/acid-on.svg",
+  "see": "Power cuts mid-transfer. Off, the money vanishes. On, it stays put."
+ },
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "eloquent",
+ "topic": "orm-tools",
+ "name": "Eloquent",
+ "when": "either",
+ "say": "The way Laravel saves things",
+ "what": "PHP, built into Laravel · MariaDB, MySQL, PostgreSQL, SQLite, SQL Server (MongoDB through MongoDB's package). Each model is a table. Loading relations inside a loop is the classic slowdown.",
+ "tell": "Use Laravel's Eloquent. List fillable fields on each model, load relations with with(), call Model::preventLazyLoading outside production, and change tables with Laravel migrations.",
+ "words": "eloquent laravel php model artisan fillable",
+ "image": "pictures/eloquent.svg",
+ "url": "https://laravel.com/docs/eloquent",
+ "links": [
+  "laravel",
+  "orm",
+  "n-plus-1-query"
+ ],
+ "pick": "Pick this if you use Laravel. It comes with it.",
+ "ready": [
+  {
+   "name": "Eloquent",
+   "by": "Laravel",
+   "url": "https://laravel.com/docs/eloquent",
+   "code": "https://github.com/laravel/framework",
+   "licence": "MIT",
+   "note": "PHP. Ships with Laravel."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "n-plus-1-query",
+    "sql-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

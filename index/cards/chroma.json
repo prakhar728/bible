@@ -1,0 +1,28 @@
+{
+ "id": "chroma",
+ "topic": "rag-deep",
+ "name": "Chroma",
+ "when": "either",
+ "say": "The quickest vector store to try in my code",
+ "what": "An open-source store that starts in a few lines of Python or JavaScript and can embed text for you. Handy for prototypes. Its ranked hybrid search API is, for now, only in the paid cloud.",
+ "tell": "Run it inside your app with the persistent client; the in-memory one loses data on exit. Fix the embedding model and add metadata. Do not open a Chroma server to the internet: releases up to 1.5.9 have unfixed holes, including running code without login (Python server).",
+ "words": "chromadb embedded python local vector store simple",
+ "image": "pictures/chroma.svg",
+ "url": "https://docs.trychroma.com/docs/overview/getting-started",
+ "links": [
+  "semantic-search",
+  "vector-db",
+  "metadata-filter"
+ ],
+ "pick": "Pick this for a first prototype.",
+ "next": [
+  {
+   "ask": "How will you check the search?",
+   "of": [
+    "retrieval-eval",
+    "ragas"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

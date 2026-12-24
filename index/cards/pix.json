@@ -1,0 +1,29 @@
+{
+ "id": "pix",
+ "topic": "payment-providers",
+ "name": "Pix",
+ "when": "either",
+ "say": "Instant bank payment in Brazil",
+ "what": "Brazil's instant payment system, built by its central bank, open day and night. The buyer scans a QR code or pastes a code in their banking app. A separate feature, Pix Automático, covers recurring charges.",
+ "tell": "Show the QR code and a copy-the-code button, with its expiry. Mark the order paid only on the provider's webhook. Check where your business must be: Stripe, for one, takes US businesses and, by invite, Brazilian ones. Refunds go through the provider.",
+ "words": "brazil brasil instant qr copia e cola real banco central",
+ "image": "pictures/pix.svg",
+ "links": [
+  "qr-payment",
+  "bank-transfer-instant"
+ ],
+ "url": "https://docs.stripe.com/payments/pix",
+ "pick": "Pick this if your customers are in Brazil.",
+ "next": [
+  {
+   "ask": "Which payment company?",
+   "of": [
+    "mercado-pago",
+    "stripe",
+    "adyen",
+    "paddle"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

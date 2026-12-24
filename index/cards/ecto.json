@@ -1,0 +1,39 @@
+{
+ "id": "ecto",
+ "topic": "orm-tools",
+ "name": "Ecto",
+ "when": "either",
+ "say": "How Elixir apps talk to the database",
+ "what": "Elixir, used by Phoenix · PostgreSQL, MySQL, SQL Server, SQLite, through adapters. Queries are written in Elixir and changesets check data before saving. It never loads relations behind your back.",
+ "tell": "Use Ecto with a Repo. Validate and cast input through changesets, preload relations you need, add database constraints and name them in the changeset, and make changes with mix ecto.gen.migration.",
+ "words": "ecto elixir phoenix repo changeset preload",
+ "image": "pictures/ecto.svg",
+ "url": "https://ecto.hexdocs.pm/Ecto.html",
+ "links": [
+  "phoenix-elixir",
+  "orm",
+  "migration"
+ ],
+ "pick": "Pick this for Elixir and Phoenix. The default there.",
+ "ready": [
+  {
+   "name": "Ecto",
+   "by": "Elixir Ecto team",
+   "url": "https://hexdocs.pm/ecto",
+   "code": "https://github.com/elixir-ecto/ecto",
+   "licence": "Apache-2.0",
+   "note": "Elixir. Add ecto_sql for SQL databases."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "n-plus-1-query",
+    "sql-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

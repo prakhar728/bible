@@ -1,0 +1,44 @@
+{
+ "id": "rich-text-library",
+ "topic": "ui-kits",
+ "name": "Editor library",
+ "when": "either",
+ "say": "Add a Google-Docs-style writing box",
+ "what": "A toolkit that handles the hard parts of typing formatted text: cursor, undo, paste, lists. You still build or choose the toolbar. Some have paid add-ons.",
+ "tell": "Use an established editor library, not raw contenteditable. Turn on only the formatting you need, save its structured format or clean HTML, and sanitise on the server before showing it.",
+ "words": "wysiwyg framework tiptap lexical quill prosemirror contenteditable",
+ "image": "pictures/rich-text-library.svg",
+ "links": [
+  "rich-text-editor",
+  "markdown-editor",
+  "xss"
+ ],
+ "ready": [
+  {
+   "name": "Tiptap",
+   "by": "Tiptap",
+   "url": "https://tiptap.dev",
+   "code": "https://github.com/ueberdosis/tiptap",
+   "licence": "MIT",
+   "note": "Headless, on ProseMirror. Some paid extras."
+  },
+  {
+   "name": "Lexical",
+   "by": "Meta",
+   "url": "https://lexical.dev",
+   "code": "https://github.com/meta/lexical",
+   "licence": "MIT",
+   "note": "Light core. React bindings."
+  },
+  {
+   "name": "Quill",
+   "by": "Slab",
+   "url": "https://quilljs.com",
+   "code": "https://github.com/slab/quill",
+   "licence": "BSD-3-Clause",
+   "note": "Toolbar included. Sanitise HTML export."
+  }
+ ],
+ "url": "https://tiptap.dev/docs/editor/getting-started/overview",
+ "colour": "#ee8db6"
+}

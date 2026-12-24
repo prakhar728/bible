@@ -1,0 +1,23 @@
+{
+ "id": "signals",
+ "topic": "frontend-frameworks",
+ "name": "Signals",
+ "when": "either",
+ "say": "Update only the exact spot that changed",
+ "what": "A value that knows who reads it. When it changes, only those spots update, without redrawing whole components. Many frameworks have their own version, and they don’t mix. A built-in JavaScript version is only an early proposal.",
+ "tell": "Use your framework’s signals: Angular signal and computed, Solid createSignal, @preact/signals, Svelte $state or Vue ref. Derive with computed values instead of copying, keep effects for outside systems, and read a signal where its value is shown so updates stay narrow.",
+ "words": "fine grained reactivity reactive value computed observable runes ref",
+ "image": "pictures/signals.svg",
+ "try": {
+  "off": "pictures/signals-off.svg",
+  "on": "pictures/signals-on.svg",
+  "see": "Change one number. Off, the whole card redraws. On, only that number does."
+ },
+ "url": "https://github.com/tc39/proposal-signals",
+ "links": [
+  "derived-state",
+  "solidjs",
+  "angular"
+ ],
+ "colour": "#74a9f7"
+}

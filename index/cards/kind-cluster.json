@@ -1,0 +1,28 @@
+{
+ "id": "kind-cluster",
+ "topic": "containers-ops",
+ "name": "kind",
+ "when": "later",
+ "say": "Try Kubernetes on my laptop",
+ "what": "Runs a throwaway Kubernetes cluster using containers as the machines, for learning, testing and CI. It is not for serving real users. Images built on your laptop must be loaded into it before it can use them.",
+ "tell": "Create a test cluster with `kind create cluster` (needs Docker, Podman or nerdctl), load local images with `kind load docker-image`, and delete it when done. Pin the kind and node image versions in CI so tests stay repeatable.",
+ "words": "kubernetes-in-docker local test cluster learning ci throwaway",
+ "image": "pictures/kind-cluster.svg",
+ "url": "https://kind.sigs.k8s.io/",
+ "links": [
+  "k3s",
+  "kubernetes"
+ ],
+ "pick": "Pick this to learn or test on your laptop, then throw it away.",
+ "ready": [
+  {
+   "name": "kind",
+   "by": "Kubernetes SIG Testing",
+   "url": "https://kind.sigs.k8s.io/",
+   "code": "https://github.com/kubernetes-sigs/kind",
+   "licence": "Apache-2.0",
+   "note": "Clusters inside containers."
+  }
+ ],
+ "colour": "#56c7c0"
+}

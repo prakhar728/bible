@@ -1,0 +1,51 @@
+{
+ "id": "lip-sync-ai",
+ "topic": "ai-media",
+ "name": "AI lip sync",
+ "when": "either",
+ "say": "Redo their mouth to match the new words",
+ "what": "A model repaints the mouth in an existing video so it matches new audio, often for dubbing. Teeth, beards and side views give it away. It can put words in a real person's mouth.",
+ "tell": "Only edit footage of people who have agreed to the new words. Take the video and the audio, repaint the mouth area, show it beside the original for review and label it as altered. Code and weight terms differ: LatentSync's weights are OpenRAIL++ (with use limits) and it relies on non-commercial InsightFace models; MuseTalk says to confirm business use with the HDTF dataset owner.",
+ "words": "mouth match audio video translation wav2lip redub deepfake lips",
+ "image": "pictures/lip-sync-ai.svg",
+ "try": {
+  "off": "pictures/lip-sync-ai-off.svg",
+  "on": "pictures/lip-sync-ai-on.svg",
+  "see": "Watch the loud and quiet parts. On, the mouth follows them; off, it doesn’t."
+ },
+ "url": "https://github.com/TMElyralab/MuseTalk",
+ "links": [
+  "dubbing",
+  "voice-consent",
+  "lip-sync"
+ ],
+ "ready": [
+  {
+   "name": "MuseTalk",
+   "by": "TMElyralab",
+   "url": "https://github.com/TMElyralab/MuseTalk",
+   "code": "https://github.com/TMElyralab/MuseTalk",
+   "licence": "MIT",
+   "note": "Business use of weights: ask HDTF."
+  },
+  {
+   "name": "LatentSync",
+   "by": "ByteDance",
+   "url": "https://github.com/bytedance/LatentSync",
+   "code": "https://github.com/bytedance/LatentSync",
+   "licence": "Apache-2.0",
+   "note": "Face models are non-commercial."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where does the new voice come from?",
+   "of": [
+    "text-to-speech",
+    "voice-cloning",
+    "speech-to-speech"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "hangfire",
+ "topic": "backend-frameworks",
+ "name": "Hangfire",
+ "when": "either",
+ "say": "Do it later, in my C# app",
+ "what": "Background and repeating jobs for .NET: you hand it a method call, it saves it in storage such as SQL Server or Redis and runs it, retrying failures. It is free under LGPL, with paid licences too.",
+ "tell": "Add Hangfire with persistent storage. Pass small arguments such as ids, write jobs that are safe to run again after an interruption, limit who can open the dashboard, and check the licence terms for your use.",
+ "words": "dotnet c sharp background jobs scheduler dashboard recurring sql server",
+ "image": "pictures/hangfire.svg",
+ "url": "https://docs.hangfire.io/en/latest/",
+ "pick": "The easy way to add background jobs to a .NET app.",
+ "links": [
+  "job-queue",
+  "aspnet-core",
+  "cron-job"
+ ],
+ "ready": [
+  {
+   "name": "Hangfire",
+   "by": "Hangfire OÜ",
+   "url": "https://www.hangfire.io",
+   "code": "https://github.com/HangfireIO/Hangfire",
+   "licence": "LGPL-3.0",
+   "note": ".NET. LGPL or paid licence."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "azure",
+    "fly-io",
+    "railway"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

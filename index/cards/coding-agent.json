@@ -1,0 +1,71 @@
+{
+ "id": "coding-agent",
+ "topic": "ai-agents-deep",
+ "name": "Coding agent",
+ "when": "either",
+ "say": "An AI that writes and runs the code itself",
+ "what": "An agent with tools to read your files, edit them, run commands and tests, and try again when they fail. It can be confidently wrong, invent packages or delete things, so keep changes reviewable.",
+ "tell": "Work in version control, on a branch or separate copy. Run it in a sandbox or with approval for commands, give it a way to check itself (tests, build), put project rules in its instruction file, and read the diff before merging.",
+ "words": "ai programmer vibe coding assistant autonomous developer writes code",
+ "image": "pictures/coding-agent.svg",
+ "url": "https://docs.openhands.dev/overview/introduction",
+ "links": [
+  "claude-md",
+  "git-worktree",
+  "ai-code-review"
+ ],
+ "ready": [
+  {
+   "name": "OpenCode",
+   "by": "Anomaly",
+   "url": "https://opencode.ai/docs/",
+   "code": "https://github.com/anomalyco/opencode",
+   "licence": "MIT",
+   "note": "Terminal or desktop. Many model makers."
+  },
+  {
+   "name": "Codex CLI",
+   "by": "OpenAI",
+   "url": "https://learn.chatgpt.com/docs/codex/cli",
+   "code": "https://github.com/openai/codex",
+   "licence": "Apache-2.0",
+   "note": "OpenAI's terminal agent. Models cost extra."
+  },
+  {
+   "name": "Cline",
+   "by": "Cline",
+   "url": "https://docs.cline.bot/",
+   "code": "https://github.com/cline/cline",
+   "licence": "Apache-2.0",
+   "note": "Inside your editor. Asks before acting."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you keep it safe?",
+   "of": [
+    "agent-sandbox",
+    "permission-rules",
+    "git-worktree"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "hallucinated-package",
+    "prompt-injection",
+    "secret-in-prompt"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you check its work?",
+   "of": [
+    "verification-check",
+    "unit-test",
+    "ai-generated-code-review"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

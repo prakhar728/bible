@@ -1,0 +1,47 @@
+{
+ "id": "gpu-rental",
+ "topic": "ai-models",
+ "name": "GPU rental",
+ "when": "either",
+ "say": "Rent a big graphics card by the hour",
+ "what": "You rent a machine with GPUs from a cloud and run models on it yourself. No hardware to buy, but it costs money while it runs even if idle, and setup, updates and security are yours.",
+ "tell": "Choose the GPU by memory need first. Script the setup so a machine can be recreated, set an automatic stop for idle time and a spending alert, delete unused disks, and never leave the model port open to everyone.",
+ "words": "cloud gpu rent h100 hourly gpu server pods compute",
+ "image": "pictures/gpu-rental.svg",
+ "url": "https://docs.runpod.io/pods/overview",
+ "pick": "Pick this for your own model with steady or bursty heavy use.",
+ "links": [
+  "gpu-memory-need",
+  "inference-provider",
+  "modal-gpu"
+ ],
+ "ready": [
+  {
+   "name": "SkyPilot",
+   "by": "SkyPilot team",
+   "url": "https://docs.skypilot.ai/en/latest/overview.html",
+   "code": "https://github.com/skypilot-org/skypilot",
+   "licence": "Apache-2.0",
+   "note": "Launches jobs on whichever cloud has GPUs."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which serving tool?",
+   "of": [
+    "vllm",
+    "sglang"
+   ]
+  },
+  {
+   "ask": "How to cut the cost?",
+   "of": [
+    "continuous-batching",
+    "quantisation",
+    "small-model"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

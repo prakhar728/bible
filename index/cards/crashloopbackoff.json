@@ -1,0 +1,18 @@
+{
+ "id": "crashloopbackoff",
+ "topic": "containers-ops",
+ "name": "CrashLoopBackOff",
+ "when": "later",
+ "say": "My app keeps restarting over and over",
+ "what": "A Kubernetes status meaning a container keeps failing and each restart is delayed longer. It is a symptom, not the cause: a bad setting, a missing service, too little memory or a bug can all do it.",
+ "tell": "Read `kubectl logs <pod> --previous` and `kubectl describe pod <pod>` for the exit code and reason. Check settings, secrets, the start command, memory limits and liveness probes. The delay doubles from 10 seconds up to 5 minutes.",
+ "words": "crash restarting failing error k8s back off oomkilled keeps dying",
+ "image": "pictures/crashloopbackoff.svg",
+ "url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/",
+ "links": [
+  "resource-limits",
+  "health-check",
+  "logging"
+ ],
+ "colour": "#56c7c0"
+}

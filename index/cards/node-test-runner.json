@@ -1,0 +1,29 @@
+{
+ "id": "node-test-runner",
+ "topic": "web-testing-tools",
+ "name": "Node test runner",
+ "when": "either",
+ "say": "Test my Node code with nothing to install",
+ "what": "Node.js has a test runner built in: write tests with node:test and run node --test. It has fewer extras than Vitest or Jest, and code coverage is still marked experimental.",
+ "tell": "Node.js: import test from node:test and assert from node:assert, then run node --test. Choose it for libraries and servers where adding no dependencies matters. It has mocking and snapshots built in.",
+ "words": "node:test built-in javascript backend no dependencies express fastify",
+ "image": "pictures/node-test-runner.svg",
+ "url": "https://nodejs.org/api/test.html",
+ "pick": "Pick this to add no test dependency to a Node project.",
+ "links": [
+  "vitest",
+  "msw",
+  "integration-test"
+ ],
+ "next": [
+  {
+   "ask": "Which browser test tool?",
+   "of": [
+    "playwright",
+    "cypress"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

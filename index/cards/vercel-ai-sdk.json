@@ -1,0 +1,55 @@
+{
+ "id": "vercel-ai-sdk",
+ "topic": "ai-agents-deep",
+ "name": "AI SDK",
+ "when": "either",
+ "say": "Add AI chat and agents to my web app",
+ "what": "Vercel's TypeScript toolkit: one way to call many model makers, stream replies into React, Vue or Svelte, and run tool loops. It works without Vercel hosting, but major versions change the code.",
+ "tell": "Use the AI SDK: typed tools with schemas, ToolLoopAgent for loops with an explicit stopWhen, and its UI helpers for streaming. Test with the mock models in ai/test, and follow the docs for the version you installed.",
+ "words": "vercel ai next streaming chat ui usechat",
+ "image": "pictures/vercel-ai-sdk.svg",
+ "url": "https://ai-sdk.dev/docs/introduction",
+ "links": [
+  "streaming",
+  "agent-ui-streaming",
+  "typescript"
+ ],
+ "pick": "Pick this for TypeScript web apps with a chat or agent screen.",
+ "ready": [
+  {
+   "name": "AI SDK",
+   "by": "Vercel",
+   "url": "https://ai-sdk.dev/docs/introduction",
+   "code": "https://github.com/vercel/ai",
+   "licence": "Apache-2.0",
+   "note": "TypeScript. Runs on any host."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you keep it in bounds?",
+   "of": [
+    "agent-stop-condition",
+    "human-approval",
+    "tool-permission",
+    "agent-sandbox"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "mocking",
+    "agent-eval"
+   ]
+  },
+  {
+   "ask": "How will you see what it did?",
+   "of": [
+    "agent-trace",
+    "llm-tracing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

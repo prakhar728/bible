@@ -1,0 +1,39 @@
+{
+ "id": "flyway",
+ "topic": "orm-tools",
+ "name": "Flyway",
+ "when": "either",
+ "say": "Run my numbered SQL files in order",
+ "what": "Runs on Java, for apps in any language · PostgreSQL, MySQL, SQL Server, Oracle, SQLite and many more. Files are plain SQL with a version in the name. Some features need a paid edition.",
+ "tell": "Use Flyway with files named like V2__add_email.sql in version control. Never edit an applied file; add a new one. Run migrate in the deploy pipeline and write the fix-forward script rather than counting on undo.",
+ "words": "flyway redgate java sql migrations versioned history boot",
+ "image": "pictures/flyway.svg",
+ "url": "https://documentation.red-gate.com/flyway/flyway-concepts/migrations",
+ "links": [
+  "migration",
+  "migration-tool",
+  "atlas-migrations"
+ ],
+ "pick": "Pick this for plain SQL files, especially around Java.",
+ "ready": [
+  {
+   "name": "Flyway",
+   "by": "Redgate",
+   "url": "https://documentation.red-gate.com/flyway",
+   "code": "https://github.com/flyway/flyway",
+   "licence": "Apache-2.0",
+   "note": "Plain SQL files. Runs on Java."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Changing a live app: which method?",
+   "of": [
+    "expand-contract",
+    "zero-downtime-migration"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

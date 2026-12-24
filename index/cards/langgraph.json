@@ -1,0 +1,62 @@
+{
+ "id": "langgraph",
+ "topic": "ai-agents-deep",
+ "name": "LangGraph",
+ "when": "either",
+ "say": "I want to draw the steps and control each one",
+ "what": "A low-level library where the agent is a graph of steps sharing saved state, with resume and pause-for-approval built in. You get fine control, and more to learn than with simpler kits.",
+ "tell": "Use LangGraph: define the state, add one node per step and edges for the order, use a database checkpointer, and interrupt before risky actions. Test single nodes and whole paths with pytest or your JavaScript test runner.",
+ "words": "langchain graph nodes edges state machine stateful orchestration",
+ "image": "pictures/langgraph.svg",
+ "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+ "links": [
+  "agent-checkpoint",
+  "durable-agent",
+  "workflow-vs-agent"
+ ],
+ "pick": "Pick this when you need exact control of branches and pauses.",
+ "ready": [
+  {
+   "name": "LangGraph",
+   "by": "LangChain",
+   "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+   "code": "https://github.com/langchain-ai/langgraph",
+   "licence": "MIT",
+   "note": "Python. JavaScript version too."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "python-language",
+    "typescript"
+   ]
+  },
+  {
+   "ask": "How do you keep it in bounds?",
+   "of": [
+    "agent-stop-condition",
+    "human-approval",
+    "tool-permission",
+    "agent-sandbox"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "unit-test",
+    "agent-eval"
+   ]
+  },
+  {
+   "ask": "How will you see what it did?",
+   "of": [
+    "agent-trace",
+    "llm-tracing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

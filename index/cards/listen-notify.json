@@ -1,0 +1,23 @@
+{
+ "id": "listen-notify",
+ "topic": "orm-tools",
+ "name": "LISTEN/NOTIFY",
+ "when": "later",
+ "say": "Have the database tap my app on the shoulder",
+ "what": "PostgreSQL only. One session listens on a channel and gets a message when a committed change notifies it. Messages aren't kept for anyone offline, and the payload must stay under 8,000 bytes.",
+ "tell": "Use NOTIFY to wake a listener, sending just an id, and keep the real data in a table so a reconnecting listener can catch up. Listen on a direct connection: it does not work through PgBouncer transaction mode.",
+ "words": "postgres pubsub notification push instead of channel pg_notify",
+ "image": "pictures/listen-notify.svg",
+ "url": "https://www.postgresql.org/docs/current/sql-notify.html",
+ "links": [
+  "job-queue",
+  "pgbouncer",
+  "database-trigger"
+ ],
+ "try": {
+  "off": "pictures/listen-notify-off.svg",
+  "on": "pictures/listen-notify-on.svg",
+  "see": "Off, the worker keeps asking “anything new?”. On, the database tells it."
+ },
+ "colour": "#a793f5"
+}

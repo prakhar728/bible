@@ -1,0 +1,46 @@
+{
+ "id": "dotnet-maui",
+ "topic": "mobile-kits",
+ "name": ".NET MAUI",
+ "when": "either",
+ "say": "Make phone apps with C#",
+ "what": "Microsoft’s toolkit for building Android, iPhone, Mac and Windows apps from one C# project. It is the successor to Xamarin. Each major version is supported for only a limited time, so plan upgrades.",
+ "tell": "Build with .NET MAUI in C# and XAML, sharing one project. Stay on a supported .NET version: Microsoft supports each for at least 6 months after its successor ships. iOS and Mac builds need a Mac. Check that needed libraries support MAUI, not only old Xamarin. Unit-test shared logic with xUnit.",
+ "words": "c# csharp xaml microsoft xamarin windows ios android dotnet",
+ "image": "pictures/dotnet-maui.svg",
+ "url": "https://learn.microsoft.com/en-us/dotnet/maui/what-is-maui",
+ "pick": "Pick it if your team already works in C# and .NET.",
+ "links": [
+  "xunit-net",
+  "csharp",
+  "cross-platform-framework"
+ ],
+ "ready": [
+  {
+   "name": ".NET MAUI",
+   "by": ".NET team",
+   "url": "https://dotnet.microsoft.com/en-us/apps/maui",
+   "code": "https://github.com/dotnet/maui",
+   "licence": "MIT",
+   "note": "C#. Phones plus Mac and Windows."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where does data live on the phone?",
+   "of": [
+    "sqlite",
+    "secure-storage-mobile"
+   ]
+  },
+  {
+   "ask": "How do notifications get there?",
+   "of": [
+    "push-fcm",
+    "push-apns"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

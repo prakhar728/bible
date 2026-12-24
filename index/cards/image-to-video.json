@@ -1,0 +1,46 @@
+{
+ "id": "image-to-video",
+ "topic": "ai-media",
+ "name": "Image to video",
+ "when": "either",
+ "say": "Bring my still photo to life",
+ "what": "A model takes one picture as the first frame and makes it move. You keep the look, but it guesses the motion and what is hidden, so faces and details can warp.",
+ "tell": "Take a picture and a short description of the motion, keep the input as the first frame, and offer a few tries with different seeds. Refuse photos of people who haven't agreed to be animated and label the clip as AI-made.",
+ "words": "animate photo make picture move living photo i2v still to clip motion",
+ "image": "pictures/image-to-video.svg",
+ "url": "https://huggingface.co/tasks/image-to-video",
+ "links": [
+  "likeness-rights",
+  "ken-burns",
+  "ai-image-disclosure"
+ ],
+ "ready": [
+  {
+   "name": "Wan2.2",
+   "by": "Wan team",
+   "url": "https://github.com/Wan-Video/Wan2.2",
+   "code": "https://github.com/Wan-Video/Wan2.2",
+   "licence": "Apache-2.0",
+   "note": "Video models. Needs a strong GPU."
+  }
+ ],
+ "pick": "Pick this when you already have the look you want.",
+ "next": [
+  {
+   "ask": "How do you steer the movement?",
+   "of": [
+    "video-keyframes-ai",
+    "motion-transfer"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "comfyui",
+    "diffusers"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "alert-rule",
+ "topic": "observability",
+ "name": "Alert rule",
+ "when": "now",
+ "say": "Tell me when a number crosses a line",
+ "what": "A saved condition checked again and again that notifies you when true, usually only after it has stayed true for a while. Alerts on every wobble soon get ignored.",
+ "tell": "Alert on symptoms users feel. Require the condition to hold for a few minutes, say who receives it and how urgent it is, link a runbook, and test that the message really arrives. Prometheus: the for clause.",
+ "words": "threshold notify trigger condition warning alarm when above page me",
+ "image": "pictures/alert-rule.svg",
+ "try": {
+  "off": "pictures/alert-rule-off.svg",
+  "on": "pictures/alert-rule-on.svg",
+  "see": "The number stays high. On, after a short wait, the bell rings."
+ },
+ "url": "https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/",
+ "ready": [
+  {
+   "name": "Alertmanager",
+   "by": "Prometheus team",
+   "url": "https://prometheus.io/docs/alerting/latest/alertmanager/",
+   "code": "https://github.com/prometheus/alertmanager",
+   "licence": "Apache-2.0",
+   "note": "Groups, routes and silences alerts."
+  }
+ ],
+ "links": [
+  "alert-fatigue",
+  "burn-rate-alert",
+  "on-call"
+ ],
+ "pick": "Pick this for clear limits: disk nearly full, queue growing.",
+ "next": [
+  {
+   "ask": "What must be ready before it rings?",
+   "of": [
+    "on-call",
+    "escalation-policy",
+    "runbook"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

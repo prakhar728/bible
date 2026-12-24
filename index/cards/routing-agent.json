@@ -1,0 +1,48 @@
+{
+ "id": "routing-agent",
+ "topic": "ai-agents-deep",
+ "name": "Routing workflow",
+ "when": "either",
+ "say": "Send each question to the right helper",
+ "what": "A first, small step sorts what came in and sends it to the prompt, tools or model built for that kind. It keeps each path simple. A wrong sort sends the whole answer down the wrong path.",
+ "tell": "Classify each request into a short list of routes, returned as structured output, with a fallback route for anything unsure. Give each route its own prompt and tools. Send easy ones to a cheaper model and test the sorting separately.",
+ "words": "classify triage dispatcher intent sort which model",
+ "image": "pictures/routing-agent.svg",
+ "url": "https://www.anthropic.com/research/building-effective-agents",
+ "links": [
+  "prompt-chaining",
+  "agent-handoff",
+  "classification"
+ ],
+ "pick": "Pick this when requests fall into clear kinds.",
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "python-language",
+    "typescript"
+   ]
+  },
+  {
+   "ask": "Build it with which agent kit?",
+   "of": [
+    "langgraph",
+    "vercel-ai-sdk",
+    "openai-agents-sdk",
+    "mastra",
+    "pydantic-ai",
+    "google-adk",
+    "microsoft-agent-framework",
+    "crewai"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "agent-eval",
+    "regression-eval"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

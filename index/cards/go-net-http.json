@@ -1,0 +1,60 @@
+{
+ "id": "go-net-http",
+ "topic": "backend-frameworks",
+ "name": "Go standard library",
+ "aka": [
+  "net/http"
+ ],
+ "when": "either",
+ "say": "Go server with nothing extra installed",
+ "what": "Go ships with a solid web server in its net/http package. Since Go 1.22 it can match methods and path parts such as /items/{id}. Grouping, data checks and other comforts you write or add yourself.",
+ "tell": "Use only net/http: register patterns like \"GET /items/{id}\" on a ServeMux, read parts with r.PathValue, wrap handlers in small middleware functions, and set read and write timeouts on the http.Server.",
+ "words": "golang go servemux no framework builtin stdlib vanilla",
+ "image": "pictures/go-net-http.svg",
+ "url": "https://go.dev/blog/routing-enhancements",
+ "pick": "The sensible default in Go: add a framework when it hurts.",
+ "links": [
+  "gin",
+  "echo-go",
+  "middleware"
+ ],
+ "ready": [
+  {
+   "name": "Go",
+   "by": "Go team",
+   "url": "https://go.dev",
+   "code": "https://github.com/golang/go",
+   "licence": "BSD-3-Clause",
+   "note": "Web server in the standard library."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Talk to the database with?",
+   "of": [
+    "sqlc",
+    "gorm",
+    "ent-go",
+    "raw-sql"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "go-test",
+    "testify",
+    "testcontainers"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "cloud-run",
+    "fly-io",
+    "railway",
+    "render-host"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

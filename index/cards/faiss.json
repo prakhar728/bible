@@ -1,0 +1,29 @@
+{
+ "id": "faiss",
+ "topic": "rag-deep",
+ "name": "FAISS",
+ "when": "either",
+ "say": "Find nearest vectors super fast, in code",
+ "what": "Meta's library for searching huge sets of vectors in memory, on CPU or GPU. It is not a database: you keep the text, tags, updates and saving yourself.",
+ "tell": "Use FAISS when you want an index inside your own program. Start with a flat (exact) index, then try HNSW or IVF when too slow and measure recall against the exact one. Keep a map from vector ids to your records, and only load index files you trust.",
+ "words": "similarity search library facebook meta gpu ivf nearest neighbour",
+ "image": "pictures/faiss.svg",
+ "url": "https://faiss.ai/",
+ "links": [
+  "hnsw",
+  "vector-db",
+  "vector-quantisation"
+ ],
+ "pick": "Pick this for research or a fixed set you search in code.",
+ "ready": [
+  {
+   "name": "Faiss",
+   "by": "Meta",
+   "url": "https://faiss.ai/",
+   "code": "https://github.com/facebookresearch/faiss",
+   "licence": "MIT",
+   "note": "C++ and Python, CPU or GPU."
+  }
+ ],
+ "colour": "#56c7c0"
+}

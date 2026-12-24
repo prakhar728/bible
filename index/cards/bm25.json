@@ -1,0 +1,33 @@
+{
+ "id": "bm25",
+ "topic": "rag-deep",
+ "name": "BM25",
+ "when": "either",
+ "say": "Good old keyword search that ranks well",
+ "what": "A classic formula that scores pages by the words they share with the question. Rare words count more, and repeating a word helps less and less. It does not know synonyms.",
+ "tell": "Use BM25 for exact words, names and codes. Start with your search engine's defaults (k1 around 1.2 to 2, b around 0.75), match the tokenizer to the language, and add vector search if people use different words from the documents.",
+ "words": "keyword ranking sparse term frequency idf okapi lexical word match score",
+ "image": "pictures/bm25.svg",
+ "url": "https://en.wikipedia.org/wiki/Okapi_BM25",
+ "aka": [
+  "Okapi BM25",
+  "Best matching 25"
+ ],
+ "links": [
+  "full-text-search",
+  "inverted-index",
+  "hybrid-search"
+ ],
+ "pick": "Pick this for codes and names, or as the baseline to beat.",
+ "ready": [
+  {
+   "name": "bm25s",
+   "by": "Xing Han Lù",
+   "url": "https://bm25s.github.io",
+   "code": "https://github.com/xhluca/bm25s",
+   "licence": "MIT",
+   "note": "Python. Fast BM25 in memory."
+  }
+ ],
+ "colour": "#56c7c0"
+}

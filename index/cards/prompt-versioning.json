@@ -1,0 +1,29 @@
+{
+ "id": "prompt-versioning",
+ "topic": "ai-evals-ops",
+ "name": "Prompt versioning",
+ "when": "now",
+ "say": "Which wording did we have last week?",
+ "what": "Keep every change to a prompt as a numbered version you can compare and go back to. Note the model and settings too, because the same words behave differently on another model.",
+ "tell": "Put prompts in their own files under version control, or in a prompt registry. Record with each version the model ID and settings, and log which version produced each answer. Never edit a live prompt in place.",
+ "words": "prompt history undo old prompt changes to instructions git for prompts track edits",
+ "image": "pictures/prompt-versioning.svg",
+ "links": [
+  "prompt-registry",
+  "prompt-template",
+  "llm-tracing"
+ ],
+ "url": "https://langfuse.com/docs/prompt-management/features/prompt-version-control",
+ "next": [
+  {
+   "ask": "How do you check a new version?",
+   "of": [
+    "regression-eval",
+    "shadow-testing",
+    "ab-test",
+    "canary-release"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

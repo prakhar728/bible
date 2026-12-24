@@ -1,0 +1,33 @@
+{
+ "id": "gitops",
+ "topic": "containers-ops",
+ "name": "GitOps",
+ "when": "later",
+ "say": "Whatever is in Git is what’s running",
+ "what": "The wanted setup lives in Git, and an agent keeps pulling it and making the real system match. A change is a commit, and undoing is a revert. It does not roll back your data, and secrets need separate handling.",
+ "tell": "Keep the deployment files in a Git repository, let an agent in the cluster pull and apply them continuously, and make changes through reviewed commits, not by hand. Keep plain secrets out of Git. Decide whether manual changes are reverted automatically.",
+ "words": "git source of truth reconcile pull based declarative delivery sync cluster",
+ "image": "pictures/gitops.svg",
+ "url": "https://opengitops.dev/",
+ "links": [
+  "infrastructure-as-code",
+  "configuration-drift",
+  "continuous-deployment"
+ ],
+ "try": {
+  "off": "pictures/gitops-off.svg",
+  "on": "pictures/gitops-on.svg",
+  "see": "Someone changes things by hand. On, they snap back to what Git says."
+ },
+ "pick": "Pick this to have Git applied for you, again and again.",
+ "next": [
+  {
+   "ask": "Which tool will do the syncing?",
+   "of": [
+    "argo-cd",
+    "flux-cd"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

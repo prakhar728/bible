@@ -1,0 +1,23 @@
+{
+ "id": "resource-limits",
+ "topic": "containers-ops",
+ "name": "Resource limits",
+ "when": "later",
+ "say": "Stop one app eating all the memory",
+ "what": "You tell Kubernetes what each container needs (request) and the most it may use (limit). Over the memory limit it can be killed; at the CPU limit it is slowed. Guess badly and apps crash or crawl.",
+ "tell": "Set CPU and memory requests on every container from measured use, and a memory limit with some headroom. Add a CPU limit only when you mean to throttle. Watch for OOMKilled restarts and throttling, then adjust.",
+ "words": "cpu memory oom killed throttling quota k8s noisy neighbour ram",
+ "image": "pictures/resource-limits.svg",
+ "url": "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/",
+ "links": [
+  "deployment-k8s",
+  "horizontal-autoscaler",
+  "crashloopbackoff"
+ ],
+ "try": {
+  "off": "pictures/resource-limits-off.svg",
+  "on": "pictures/resource-limits-on.svg",
+  "see": "One app grows greedy. On, it hits its wall and the others keep their room."
+ },
+ "colour": "#56c7c0"
+}

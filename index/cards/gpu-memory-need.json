@@ -1,0 +1,31 @@
+{
+ "id": "gpu-memory-need",
+ "topic": "ai-models",
+ "name": "GPU memory need",
+ "when": "now",
+ "say": "Will this model fit on my card?",
+ "what": "The memory a model needs: its weights, plus working space that grows with longer conversations and more users. If it does not fit, it fails to load or becomes very slow.",
+ "tell": "Weights take about parameters × bytes each: 2 at 16-bit, 1 at 8-bit, half at 4-bit. Add about 20% overhead (EleutherAI's rule of thumb), then room for the KV cache, and test at your real context length.",
+ "words": "vram how much memory fit gpu out of memory requirements calculator",
+ "image": "pictures/gpu-memory-need.svg",
+ "aka": [
+  "VRAM requirement"
+ ],
+ "url": "https://blog.eleuther.ai/transformer-math/",
+ "links": [
+  "model-size",
+  "kv-cache"
+ ],
+ "next": [
+  {
+   "ask": "How to make it fit?",
+   "of": [
+    "quantisation",
+    "small-model",
+    "gpu-rental"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

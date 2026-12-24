@@ -1,0 +1,45 @@
+{
+ "id": "heartbeat-monitor",
+ "topic": "observability",
+ "name": "Cron heartbeat",
+ "aka": [
+  "Dead man's switch"
+ ],
+ "when": "now",
+ "say": "Tell me if my nightly job didn’t run",
+ "what": "The job calls a web address when it finishes, and an outside service alerts you if the call doesn't arrive on time. It catches silence, but not a job that ran and did the wrong thing.",
+ "tell": "After each successful run, have the job ping a monitor that knows its schedule; allow a grace period longer than a normal run, and also ping on failure if supported. Run the monitor somewhere else.",
+ "words": "dead man switch cron monitoring did it run ping check in",
+ "image": "pictures/heartbeat-monitor.svg",
+ "try": {
+  "off": "pictures/heartbeat-monitor-off.svg",
+  "on": "pictures/heartbeat-monitor-on.svg",
+  "see": "Tonight's run never happens. On, the missing check-in raises a bell."
+ },
+ "url": "https://healthchecks.io/docs/monitoring_cron_jobs/",
+ "ready": [
+  {
+   "name": "Healthchecks",
+   "by": "Healthchecks.io",
+   "url": "https://healthchecks.io",
+   "code": "https://github.com/healthchecks/healthchecks",
+   "licence": "BSD-3-Clause",
+   "note": "Hosted or self-hosted ping monitor."
+  },
+  {
+   "name": "Uptime Kuma",
+   "by": "Louis Lam",
+   "url": "https://uptime.kuma.pet",
+   "code": "https://github.com/louislam/uptime-kuma",
+   "licence": "MIT",
+   "note": "Use its Push monitor type."
+  }
+ ],
+ "links": [
+  "cron-job",
+  "uptime-monitoring",
+  "alert-rule"
+ ],
+ "pick": "Pick this for jobs that should run but might silently not.",
+ "colour": "#f5a25d"
+}

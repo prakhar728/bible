@@ -1,0 +1,40 @@
+{
+ "id": "stripe",
+ "topic": "payment-providers",
+ "name": "Stripe",
+ "when": "either",
+ "say": "The payment company developers talk about",
+ "what": "A payment company with detailed developer tools for cards, many local methods, subscriptions and payouts. It isn't open to businesses in every country: India, for one, is listed as a preview.",
+ "tell": "Check stripe.com/global for your business's country first. Start with Stripe Checkout (hosted) or the Payment Element, create payments on the server, and fulfil orders only from verified webhooks. Test in a sandbox. For tax handled for you, see Managed Payments.",
+ "words": "stripe checkout api developer payments billing connect online payments",
+ "image": "pictures/stripe.svg",
+ "links": [
+  "payment-webhook",
+  "payment-intent",
+  "test-mode"
+ ],
+ "url": "https://docs.stripe.com/payments",
+ "pick": "Pick this if it serves your country and you want the widest tools.",
+ "next": [
+  {
+   "ask": "How will you charge them?",
+   "of": [
+    "hosted-checkout",
+    "payment-element",
+    "payment-link",
+    "subscription",
+    "off-session-charge"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "card-testing-attack",
+    "chargeback",
+    "settlement-delay"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

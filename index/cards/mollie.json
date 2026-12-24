@@ -1,0 +1,39 @@
+{
+ "id": "mollie",
+ "topic": "payment-providers",
+ "name": "Mollie",
+ "when": "either",
+ "say": "Take payments from shoppers in Europe",
+ "what": "A payment company focused on Europe, with cards and local methods such as iDEAL, Bancontact and SEPA Direct Debit, plus payment links, subscriptions and card terminals.",
+ "tell": "Create a payment on the server and send the buyer to Mollie's checkout, or embed card fields with Mollie Components. When the webhook arrives, fetch the payment to read its real status. For repeat charges, take a first payment that creates a mandate.",
+ "words": "mollie europe netherlands bancontact sepa dutch payment service",
+ "image": "pictures/mollie.svg",
+ "links": [
+  "ideal-wero",
+  "sepa-debit",
+  "test-mode"
+ ],
+ "url": "https://docs.mollie.com/docs/payment-methods",
+ "pick": "Pick this if you sell mostly to Europeans and want local methods.",
+ "next": [
+  {
+   "ask": "How will you charge them?",
+   "of": [
+    "hosted-checkout",
+    "payment-link",
+    "payment-element",
+    "subscription"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "card-testing-attack",
+    "chargeback",
+    "settlement-delay"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

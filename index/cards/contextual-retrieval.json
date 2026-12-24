@@ -1,0 +1,24 @@
+{
+ "id": "contextual-retrieval",
+ "topic": "rag-deep",
+ "name": "Contextual retrieval",
+ "when": "later",
+ "say": "A piece forgets which document it's from",
+ "what": "Before indexing, a model writes a line or two saying where each piece belongs, and that goes in with it. “Sales rose 3%” now says whose. It costs a model call per piece.",
+ "tell": "Before embedding and keyword indexing, ask a model for one or two sentences that place each chunk in its document (name, date, section), and put them in front of the chunk. Cache the whole document in the prompt to cut cost. Rerank the results.",
+ "words": "add context to chunks lost meaning situate passage anthropic prefix which company",
+ "image": "pictures/contextual-retrieval.svg",
+ "url": "https://www.anthropic.com/research/contextual-retrieval",
+ "links": [
+  "chunking",
+  "bm25",
+  "prompt-caching"
+ ],
+ "pick": "Pick this when pieces make no sense on their own.",
+ "try": {
+  "off": "pictures/contextual-retrieval-off.svg",
+  "on": "pictures/contextual-retrieval-on.svg",
+  "see": "Both slips say the same words. On, a tag says whose they are, so the right one is found."
+ },
+ "colour": "#56c7c0"
+}

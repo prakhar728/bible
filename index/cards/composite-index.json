@@ -1,0 +1,27 @@
+{
+ "id": "composite-index",
+ "topic": "orm-tools",
+ "name": "Composite index",
+ "when": "later",
+ "say": "One index for searching by two things",
+ "what": "One index over several columns, sorted by the first, then the next. Great when you filter by the leading column; much less help when you search only by a later one.",
+ "tell": "Create an index on the columns a frequent query filters together: equality columns first, then the range or sort column. Two or three columns are usually enough. Confirm with EXPLAIN.",
+ "words": "multicolumn compound column order leftmost prefix two columns",
+ "image": "pictures/composite-index.svg",
+ "url": "https://www.postgresql.org/docs/current/indexes-multicolumn.html",
+ "links": [
+  "index",
+  "covering-index",
+  "partial-index"
+ ],
+ "pick": "Pick this when queries filter or sort on the same columns.",
+ "aka": [
+  "Multicolumn index"
+ ],
+ "try": {
+  "off": "pictures/composite-index-off.svg",
+  "on": "pictures/composite-index-on.svg",
+  "see": "Finding Ana's June order. Off, it checks each of Ana's. On, it jumps straight there."
+ },
+ "colour": "#a793f5"
+}

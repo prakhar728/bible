@@ -1,0 +1,32 @@
+{
+ "id": "tool-design",
+ "topic": "ai-agents-deep",
+ "name": "Tool design",
+ "when": "now",
+ "say": "It keeps using my functions wrong",
+ "what": "Agents only know a tool from its name, description and inputs. Vague or overlapping tools get misused. A few clear ones that each do a whole job beat a copy of every endpoint in your API.",
+ "tell": "Name each tool for what it does, describe in a few sentences when to use it and when not, and type every input. Merge steps that always go together, return only the useful fields, make errors say how to fix the call, and test with real tasks.",
+ "words": "calling description parameters wrong tool api for agents",
+ "image": "pictures/tool-design.svg",
+ "url": "https://www.anthropic.com/research/writing-tools-for-agents",
+ "links": [
+  "tool-calling",
+  "mcp-server",
+  "structured-output"
+ ],
+ "try": {
+  "off": "pictures/tool-design-off.svg",
+  "on": "pictures/tool-design-on.svg",
+  "see": "The same request. Watch which button the robot reaches for."
+ },
+ "next": [
+  {
+   "ask": "How do you test them?",
+   "of": [
+    "agent-eval",
+    "agent-trace"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

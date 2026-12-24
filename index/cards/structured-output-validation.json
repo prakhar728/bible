@@ -1,0 +1,43 @@
+{
+ "id": "structured-output-validation",
+ "topic": "ai-evals-ops",
+ "name": "Output validation",
+ "when": "now",
+ "say": "Check the AI’s answer before using it",
+ "what": "Your code checks the reply before acting on it: right fields, right types, sensible values, ids that exist. Even a forced JSON shape can hold wrong or impossible values.",
+ "tell": "Treat model output like user input. Parse it against a schema, then check ranges, allowed values, that referenced records exist and that this user may act on them. Escape it before showing it as HTML, and never run it as code or a query unchecked.",
+ "words": "validate check parse response zod guard bad values type check verify reply",
+ "image": "pictures/structured-output-validation.svg",
+ "links": [
+  "structured-output",
+  "input-validation",
+  "guardrails"
+ ],
+ "url": "https://pydantic.dev/docs/validation/latest/get-started/",
+ "ready": [
+  {
+   "name": "Pydantic",
+   "by": "Pydantic team",
+   "url": "https://pydantic.dev/docs/validation/latest/get-started/",
+   "code": "https://github.com/pydantic/pydantic",
+   "licence": "MIT",
+   "note": "Python. Schemas from type hints."
+  }
+ ],
+ "try": {
+  "off": "pictures/structured-output-validation-off.svg",
+  "on": "pictures/structured-output-validation-on.svg",
+  "see": "A booking for 30 February. On, it is stopped at the gate."
+ },
+ "next": [
+  {
+   "ask": "And if it fails the check?",
+   "of": [
+    "retry-with-feedback",
+    "human-review-ai",
+    "fallback"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,63 @@
+{
+ "id": "aspnet-core",
+ "topic": "backend-frameworks",
+ "name": "ASP.NET Core",
+ "when": "either",
+ "say": "Build my server in C#",
+ "what": "Microsoft's open-source web framework for .NET, running on Windows, Mac and Linux. Short “minimal APIs” are the recommended way to start; controllers are there for bigger designs. The amount of it can overwhelm.",
+ "tell": "Use ASP.NET Core with minimal APIs, grouped by feature. Validate input, require authorisation by default and open routes on purpose, return errors as problem details, and keep secrets out of appsettings files in the repository.",
+ "words": "c sharp dotnet net microsoft minimal api web server kestrel",
+ "image": "pictures/aspnet-core.svg",
+ "url": "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/apis",
+ "pick": "The standard choice if you write C#.",
+ "links": [
+  "api-error-format",
+  "dependency-injection",
+  "azure"
+ ],
+ "ready": [
+  {
+   "name": "ASP.NET Core",
+   "by": "Microsoft and .NET team",
+   "url": "https://asp.net",
+   "code": "https://github.com/dotnet/aspnetcore",
+   "licence": "MIT",
+   "note": "C#. Runs on Windows, Mac and Linux."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Talk to the database with?",
+   "of": [
+    "ef-core",
+    "raw-sql",
+    "dapper"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "xunit-net",
+    "testcontainers"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "azure",
+    "cloud-run",
+    "fly-io",
+    "railway"
+   ]
+  },
+  {
+   "ask": "Slow work to do later?",
+   "of": [
+    "hangfire",
+    "temporal"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

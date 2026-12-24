@@ -1,0 +1,31 @@
+{
+ "id": "llm-cost-estimate",
+ "topic": "ai-models",
+ "name": "Cost per task",
+ "when": "now",
+ "say": "What will one of these actually cost me?",
+ "what": "The full price of finishing one job: input and output tokens, hidden thinking, repeated calls, tools and retries. A cheaper model per token can cost more per task if it needs more tries.",
+ "tell": "Run real examples and add up the usage the API returns for every call in a task, including retries. Multiply by current prices from the provider's page, then by expected tasks a month, and set a budget alert.",
+ "words": "price bill how much token cost budget estimate api spend",
+ "image": "pictures/llm-cost-estimate.svg",
+ "url": "https://ai.google.dev/gemini-api/docs/pricing",
+ "links": [
+  "ai-spend-limit",
+  "ai-cost-tracking",
+  "llm-tokens"
+ ],
+ "next": [
+  {
+   "ask": "How to cut it?",
+   "of": [
+    "prompt-caching",
+    "batch-inference",
+    "small-model",
+    "model-router",
+    "semantic-cache"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

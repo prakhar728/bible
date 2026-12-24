@@ -1,0 +1,46 @@
+{
+ "id": "ent-go",
+ "topic": "orm-tools",
+ "name": "ent",
+ "when": "either",
+ "say": "Describe my Go data as a graph",
+ "what": "Go · PostgreSQL, MySQL, MariaDB, SQLite (CockroachDB and TiDB in preview). You write the schema in Go and it generates typed code that follows links between records. The generated code is large.",
+ "tell": "Use ent: define schemas and edges in Go, run go generate, and never edit generated files. Load related records with the With… methods, and use versioned migrations in production.",
+ "words": "ent entgo golang graph edges code generation facebook",
+ "image": "pictures/ent-go.svg",
+ "url": "https://entgo.io/docs/eager-load/",
+ "links": [
+  "gorm",
+  "sqlc",
+  "orm"
+ ],
+ "pick": "Pick this in Go when records link to each other a lot.",
+ "ready": [
+  {
+   "name": "ent",
+   "by": "ent authors",
+   "url": "https://entgo.io",
+   "code": "https://github.com/ent/ent",
+   "licence": "Apache-2.0",
+   "note": "Go. Code generated from a Go schema."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you change tables?",
+   "of": [
+    "atlas-migrations",
+    "flyway"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "n-plus-1-query",
+    "sql-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

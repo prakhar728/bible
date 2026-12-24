@@ -1,0 +1,23 @@
+{
+ "id": "multi-region",
+ "topic": "cloud-hosts",
+ "name": "Multi-region",
+ "when": "later",
+ "say": "Stay up even if a whole area goes down",
+ "what": "Running your app in two or more regions, to be closer to users or to survive a regional failure. The hard part is keeping the data right in both places, and it adds a lot of cost and work.",
+ "tell": "Start with one region plus backups stored elsewhere. Go multi-region only for a stated need. Decide first how data is copied, which region accepts writes and how failover happens, then practise the failover.",
+ "words": "multiple regions survive outage active active global copies second location",
+ "image": "pictures/multi-region.svg",
+ "try": {
+  "off": "pictures/multi-region-off.svg",
+  "on": "pictures/multi-region-on.svg",
+  "see": "A region fails. Off, everyone is stuck. On, visitors move to the other one."
+ },
+ "links": [
+  "region-choice",
+  "backup",
+  "lb"
+ ],
+ "url": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html",
+ "colour": "#74a9f7"
+}

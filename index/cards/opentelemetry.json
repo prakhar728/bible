@@ -1,0 +1,43 @@
+{
+ "id": "opentelemetry",
+ "topic": "observability",
+ "name": "OpenTelemetry",
+ "aka": [
+  "OTel"
+ ],
+ "when": "either",
+ "say": "Send my app’s data anywhere, no lock-in",
+ "what": "An open standard and toolkit for producing logs, metrics and traces, so you can change tools without rewriting your code. It doesn't store or draw anything, and some languages are less finished than others.",
+ "tell": "Instrument with the OpenTelemetry SDK for your language and export over OTLP. Set a service name. Check the official status table: not every signal is stable in every language.",
+ "words": "otel otlp standard vendor neutral instrumentation telemetry export lock in",
+ "image": "pictures/opentelemetry.svg",
+ "url": "https://opentelemetry.io/docs/what-is-opentelemetry/",
+ "ready": [
+  {
+   "name": "OpenTelemetry JS",
+   "by": "OpenTelemetry",
+   "url": "https://opentelemetry.io/docs/languages/js/",
+   "code": "https://github.com/open-telemetry/opentelemetry-js",
+   "licence": "Apache-2.0",
+   "note": "Node.js; browser support is experimental."
+  }
+ ],
+ "links": [
+  "otel-collector",
+  "auto-instrumentation",
+  "distributed-tracing"
+ ],
+ "next": [
+  {
+   "ask": "Where should it send data?",
+   "of": [
+    "signoz",
+    "tempo-tracing",
+    "jaeger",
+    "prometheus",
+    "loki"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

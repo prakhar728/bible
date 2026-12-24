@@ -1,0 +1,37 @@
+{
+ "id": "vite",
+ "topic": "frontend-frameworks",
+ "name": "Vite",
+ "when": "now",
+ "say": "See my change the moment I save",
+ "what": "A build tool: it runs your project locally, updating the page as you save, and packs it into small files to publish. Many frameworks use it underneath. It strips types without checking them.",
+ "tell": "Start a new front-end project with `npm create vite@latest` and pick your framework’s template, unless a meta-framework sets it up for you. Run the type checker separately in CI. Only variables prefixed VITE_ reach the browser, so never give a secret that prefix. Keep Vite updated, and don’t open its dev server to the network.",
+ "words": "veet build tool dev server hot reload hmr rolldown create app cra replacement",
+ "image": "pictures/vite.svg",
+ "url": "https://vite.dev/guide/",
+ "ready": [
+  {
+   "name": "Vite",
+   "by": "Vite team",
+   "url": "https://vite.dev",
+   "code": "https://github.com/vitejs/vite",
+   "licence": "MIT",
+   "note": "Dev server and build, many frameworks."
+  }
+ ],
+ "links": [
+  "code-splitting",
+  "tree-shaking"
+ ],
+ "next": [
+  {
+   "ask": "What will you test with?",
+   "of": [
+    "vitest",
+    "playwright"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

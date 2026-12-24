@@ -1,0 +1,53 @@
+{
+ "id": "closed-model",
+ "topic": "ai-models",
+ "name": "Closed model",
+ "when": "either",
+ "say": "Just give me an API, I will not host it",
+ "what": "A model whose weights stay with its maker. You send requests to their service or a cloud that carries it. There is nothing to install, but you cannot inspect or keep the model, and it can be retired.",
+ "tell": "Call the model from your server with the provider's official library. Keep the key secret, set a spending limit, handle 429 and server errors with waits and retries, and note the model ID you tested with.",
+ "words": "proprietary hosted api only paid model not downloadable black box",
+ "image": "pictures/closed-model.svg",
+ "aka": [
+  "Proprietary model"
+ ],
+ "pick": "The usual way to start: nothing to run or maintain.",
+ "links": [
+  "open-weight-model",
+  "model-provider"
+ ],
+ "url": "https://arxiv.org/abs/2302.04844",
+ "next": [
+  {
+   "ask": "How will you reach it?",
+   "of": [
+    "sdk",
+    "model-as-a-service",
+    "model-gateway"
+   ]
+  },
+  {
+   "ask": "How do you control cost?",
+   "of": [
+    "llm-cost-estimate",
+    "ai-spend-limit"
+   ]
+  },
+  {
+   "ask": "How do you check quality?",
+   "of": [
+    "eval-dataset",
+    "regression-eval"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "model-deprecation",
+    "rate-limit-tier"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

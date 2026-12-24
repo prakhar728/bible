@@ -1,0 +1,38 @@
+{
+ "id": "agent-eval",
+ "topic": "ai-agents-deep",
+ "name": "Agent evaluation",
+ "when": "now",
+ "say": "Did it actually get the job done?",
+ "what": "Give the agent a set of test tasks and grade what really changed (was the booking made?), plus the path it took. Runs differ, so try each task more than once.",
+ "tell": "Collect 20 to 50 real tasks, including past failures. Reset the environment for each, run several trials, grade the outcome with code where possible and a calibrated judge elsewhere, read the transcripts, and rerun on every change to prompts, tools or model.",
+ "words": "test my agent success rate benchmark trajectory grading tool call accuracy",
+ "image": "pictures/agent-eval.svg",
+ "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+ "links": [
+  "evals",
+  "eval-dataset",
+  "agent-trace"
+ ],
+ "next": [
+  {
+   "ask": "Which eval tool?",
+   "of": [
+    "deepeval",
+    "inspect-ai",
+    "langfuse",
+    "phoenix-arize",
+    "mlflow"
+   ]
+  },
+  {
+   "ask": "How is each run graded?",
+   "of": [
+    "llm-as-judge",
+    "golden-answers",
+    "rubric-scoring"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

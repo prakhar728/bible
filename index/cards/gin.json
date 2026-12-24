@@ -1,0 +1,70 @@
+{
+ "id": "gin",
+ "topic": "backend-frameworks",
+ "name": "Gin",
+ "when": "either",
+ "say": "A popular, quick way to make a Go API",
+ "what": "A much-used web framework for Go with routing, route groups, JSON reading and checking, and recovery from crashes in a request. It adds its own context type on top of the standard library.",
+ "tell": "Use Gin: group routes, bind bodies into structs with ShouldBindJSON and handle the error, keep recovery on, run in release mode, call SetTrustedProxies (by default it trusts every proxy) and serve through an http.Server with timeouts.",
+ "words": "golang go api server binding rest endpoints",
+ "image": "pictures/gin.svg",
+ "url": "https://gin-gonic.com/en/docs/",
+ "try": {
+  "off": "pictures/gin-off.svg",
+  "on": "pictures/gin-on.svg",
+  "see": "One request crashes. Off, it gets no reply. On, it gets a proper error back."
+ },
+ "pick": "Pick this for the Go framework with the most followers.",
+ "links": [
+  "go-net-http",
+  "echo-go",
+  "middleware"
+ ],
+ "ready": [
+  {
+   "name": "Gin",
+   "by": "Gin team",
+   "url": "https://gin-gonic.com",
+   "code": "https://github.com/gin-gonic/gin",
+   "licence": "MIT",
+   "note": "Go web framework."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Talk to the database with?",
+   "of": [
+    "sqlc",
+    "gorm",
+    "ent-go",
+    "raw-sql"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "go-test",
+    "testify",
+    "testcontainers"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "cloud-run",
+    "fly-io",
+    "railway",
+    "render-host"
+   ]
+  },
+  {
+   "ask": "Slow work to do later?",
+   "of": [
+    "temporal",
+    "inngest"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

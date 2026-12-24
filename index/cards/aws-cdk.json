@@ -1,0 +1,39 @@
+{
+ "id": "aws-cdk",
+ "topic": "containers-ops",
+ "name": "AWS CDK",
+ "when": "later",
+ "say": "Build my AWS setup with real code",
+ "what": "Amazon’s kit for describing AWS resources in TypeScript, Python and other languages. It turns the code into CloudFormation, which does the deploying. It is for AWS, and error messages can surface from that lower layer.",
+ "tell": "Bootstrap the account and region once with `cdk bootstrap`, run `cdk diff` before `cdk deploy`, and review new IAM permissions it reports. Set removal policies on databases and buckets on purpose so deleting a stack cannot surprise you.",
+ "words": "cloud development kit cloudformation constructs amazon iac cdk deploy synth",
+ "image": "pictures/aws-cdk.svg",
+ "url": "https://docs.aws.amazon.com/cdk/v2/guide/home.html",
+ "links": [
+  "aws",
+  "pulumi",
+  "billing-alert"
+ ],
+ "pick": "Pick this if you are only on AWS and want to write code.",
+ "ready": [
+  {
+   "name": "AWS CDK",
+   "by": "Amazon Web Services",
+   "url": "https://aws.amazon.com/cdk/",
+   "code": "https://github.com/aws/aws-cdk",
+   "licence": "Apache-2.0",
+   "note": "Deploys through CloudFormation."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "configuration-drift",
+    "public-bucket"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

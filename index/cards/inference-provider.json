@@ -1,0 +1,35 @@
+{
+ "id": "inference-provider",
+ "topic": "ai-models",
+ "name": "Inference provider",
+ "when": "either",
+ "say": "Someone else runs the open model for me",
+ "what": "A company that hosts models, often open-weight ones, and sells access by API. You skip buying and running hardware. The same model can differ between hosts in speed, price, limits and precision.",
+ "tell": "Before choosing, check which exact weights and quantisation they serve, data retention, region and rate limits. Run your test examples on that host, not on another copy of the model.",
+ "words": "hosted open models api host llm serverless inference",
+ "image": "pictures/inference-provider.svg",
+ "url": "https://huggingface.co/docs/inference-providers/index",
+ "pick": "Pick this to use open models without running a GPU.",
+ "links": [
+  "gpu-rental",
+  "model-as-a-service",
+  "zero-data-retention"
+ ],
+ "next": [
+  {
+   "ask": "How do you control cost?",
+   "of": [
+    "llm-cost-estimate",
+    "ai-spend-limit"
+   ]
+  },
+  {
+   "ask": "How do you check quality?",
+   "of": [
+    "eval-dataset",
+    "regression-eval"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

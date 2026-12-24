@@ -1,0 +1,63 @@
+{
+ "id": "sveltekit",
+ "topic": "frontend-frameworks",
+ "name": "SvelteKit",
+ "when": "either",
+ "say": "Svelte, with the pages and server included",
+ "what": "The official framework for Svelte: folders become pages, and each page can be built ahead, rendered on the server or run only in the browser. Version 3 changed how projects are set up, so older guides may not match.",
+ "tell": "Create the app with `npx sv create` and use SvelteKit 3 with Svelte 5 runes. Load data in load functions, save with form actions, and set prerender, ssr or csr per page. Keep secrets in server-only files. Remote functions are still experimental.",
+ "words": "svelte-kit fullstack file based form actions adapters ssr",
+ "image": "pictures/sveltekit.svg",
+ "url": "https://svelte.dev/docs/kit/introduction",
+ "ready": [
+  {
+   "name": "SvelteKit",
+   "by": "Svelte contributors",
+   "url": "https://svelte.dev/docs/kit",
+   "code": "https://github.com/sveltejs/kit",
+   "licence": "MIT",
+   "note": "Official app framework for Svelte."
+  }
+ ],
+ "links": [
+  "svelte",
+  "client-routing",
+  "nuxt"
+ ],
+ "pick": "Pick this if you chose Svelte. It is the default there.",
+ "next": [
+  {
+   "ask": "When should pages be built?",
+   "of": [
+    "server-side-rendering",
+    "static-site-generation",
+    "single-page-app",
+    "incremental-static"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "vercel",
+    "netlify",
+    "cloudflare-workers"
+   ]
+  },
+  {
+   "ask": "How will you check what people type?",
+   "of": [
+    "zod",
+    "valibot"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "playwright",
+    "vitest",
+    "testing-library"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

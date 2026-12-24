@@ -1,0 +1,39 @@
+{
+ "id": "doctrine-orm",
+ "topic": "orm-tools",
+ "name": "Doctrine ORM",
+ "when": "either",
+ "say": "The ORM Symfony apps use",
+ "what": "PHP, usual with Symfony · PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, Db2. Plain PHP objects are saved when you flush. Migrations come from a companion package.",
+ "tell": "Use Doctrine ORM with Symfony's ORM pack. Call flush() once per unit of work, not inside loops, join-fetch the relations a page needs, and create changes with make:migration, reading the file before migrating.",
+ "words": "doctrine php symfony entity manager flush dql",
+ "image": "pictures/doctrine-orm.svg",
+ "url": "https://symfony.com/doc/current/doctrine.html",
+ "links": [
+  "symfony",
+  "orm",
+  "eloquent"
+ ],
+ "pick": "Pick this for Symfony or framework-free PHP with rich objects.",
+ "ready": [
+  {
+   "name": "Doctrine ORM",
+   "by": "Doctrine project",
+   "url": "https://www.doctrine-project.org/projects/orm.html",
+   "code": "https://github.com/doctrine/orm",
+   "licence": "MIT",
+   "note": "PHP. Used with Symfony."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "n-plus-1-query",
+    "sql-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "init-container",
+ "topic": "containers-ops",
+ "name": "Init container",
+ "when": "later",
+ "say": "Do a setup step before my app starts",
+ "what": "A small container in the pod that runs to the end before the app starts, for example to wait for something or fetch files. If it keeps failing, the app never starts.",
+ "tell": "Add an initContainers entry for one-off preparation the app image should not carry. Make it safe to run again, since it can be repeated, and give it a timeout. For a helper that must keep running, use a sidecar instead.",
+ "words": "initcontainers before startup wait for setup prepare first run once",
+ "image": "pictures/init-container.svg",
+ "url": "https://kubernetes.io/docs/concepts/workloads/pods/init-containers/",
+ "links": [
+  "pod",
+  "sidecar"
+ ],
+ "try": {
+  "off": "pictures/init-container-off.svg",
+  "on": "pictures/init-container-on.svg",
+  "see": "The actor walks on. On, the chair is always there first."
+ },
+ "colour": "#56c7c0"
+}

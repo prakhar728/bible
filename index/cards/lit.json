@@ -1,0 +1,38 @@
+{
+ "id": "lit",
+ "topic": "frontend-frameworks",
+ "name": "Lit",
+ "when": "either",
+ "say": "Make my own HTML tag that works anywhere",
+ "what": "A small library for writing web components: you get reactive properties, scoped styles and HTML templates. The result is a normal tag usable with or without a framework. It is not an app framework.",
+ "tell": "Extend LitElement, declare reactive properties, and render with the html tagged template. Give each element a name with a hyphen, send changes out as events, and expose styling through CSS custom properties and parts. Test it inside the frameworks that will host it.",
+ "words": "custom elements lit-element lit-html shadow reusable tag widget",
+ "image": "pictures/lit.svg",
+ "url": "https://lit.dev/docs/",
+ "ready": [
+  {
+   "name": "Lit",
+   "by": "Google and community",
+   "url": "https://lit.dev",
+   "code": "https://github.com/lit/lit",
+   "licence": "BSD-3-Clause",
+   "note": "Makes standard web components."
+  }
+ ],
+ "links": [
+  "web-components",
+  "component-library"
+ ],
+ "pick": "Pick this for widgets that must work in any framework.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "playwright",
+    "vitest"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "paddle",
+ "topic": "payment-providers",
+ "name": "Paddle",
+ "when": "either",
+ "say": "Sell my software and let them handle tax",
+ "what": "A merchant of record for software and digital products: Paddle is the seller to the buyer, so it takes on sales tax and runs checkout and subscriptions, then pays you. It may refuse some kinds of product.",
+ "tell": "Check Paddle's acceptable-use and supported-country pages before building. Open its checkout for a price you set up in Paddle, grant access from verified webhooks, and send buyers to the customer portal to change or cancel.",
+ "words": "paddle saas vat digital product reseller tax handled",
+ "image": "pictures/paddle.svg",
+ "links": [
+  "merchant-of-record",
+  "test-mode",
+  "customer-portal"
+ ],
+ "url": "https://developer.paddle.com/concepts/overview",
+ "pick": "Pick this if you sell SaaS or downloads and want tax handled.",
+ "next": [
+  {
+   "ask": "How will you charge them?",
+   "of": [
+    "hosted-checkout",
+    "subscription"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "chargeback",
+    "settlement-delay"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

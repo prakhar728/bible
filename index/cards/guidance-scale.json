@@ -1,0 +1,26 @@
+{
+ "id": "guidance-scale",
+ "topic": "ai-media",
+ "name": "Guidance scale",
+ "when": "either",
+ "say": "It keeps ignoring half of what I typed",
+ "what": "A dial for how closely the picture follows your words. Low drifts and improvises; high obeys more but can look harsh and oversaturated. Some fast models have it built in or work differently.",
+ "tell": "Expose it as “How strictly to follow the words” with a safe default taken from the model's page (Stable Diffusion in Diffusers defaults to 7.5). Don't copy one model's value to another.",
+ "words": "cfg scale classifier free guidance prompt adherence follow prompt strictness creativity oversaturated",
+ "image": "pictures/guidance-scale.svg",
+ "try": {
+  "off": "pictures/guidance-scale-off.svg",
+  "on": "pictures/guidance-scale-on.svg",
+  "see": "You asked for moon, mountain and star. Turned up, they all appear."
+ },
+ "url": "https://huggingface.co/docs/diffusers/api/pipelines/stable_diffusion/text2img",
+ "aka": [
+  "Classifier-free guidance"
+ ],
+ "links": [
+  "negative-prompt",
+  "inference-steps",
+  "seed-image"
+ ],
+ "colour": "#f98b74"
+}

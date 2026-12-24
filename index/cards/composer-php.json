@@ -1,0 +1,28 @@
+{
+ "id": "composer-php",
+ "topic": "language-choice",
+ "name": "Composer",
+ "when": "now",
+ "say": "Add libraries to my PHP site",
+ "what": "PHP's dependency tool: you list what you need and it downloads matching versions into the project. It manages per-project libraries, not the server's software.",
+ "tell": "Commit composer.json and composer.lock but not the vendor folder. Run composer install on the server, not update, and run composer audit to check for known problems. Keep Composer itself up to date.",
+ "words": "packagist libraries vendor autoload dependencies install lock",
+ "image": "pictures/composer-php.svg",
+ "url": "https://getcomposer.org/doc/01-basic-usage.md",
+ "links": [
+  "php",
+  "package-manager",
+  "dependency"
+ ],
+ "ready": [
+  {
+   "name": "Composer",
+   "by": "Composer team",
+   "url": "https://getcomposer.org/",
+   "code": "https://github.com/composer/composer",
+   "licence": "MIT",
+   "note": "The standard for PHP."
+  }
+ ],
+ "colour": "#a793f5"
+}

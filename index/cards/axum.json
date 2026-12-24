@@ -1,0 +1,55 @@
+{
+ "id": "axum",
+ "topic": "backend-frameworks",
+ "name": "Axum",
+ "when": "either",
+ "say": "A web server in Rust that plays nicely",
+ "what": "A Rust web framework from the Tokio project. Handlers are plain async functions whose arguments say what they need, and it reuses the Tower family of middleware. Rust itself is the steep part.",
+ "tell": "Use Axum on Tokio: typed extractors, shared state with State, and tower-http layers for timeouts, tracing and body limits. Do not unwrap in handlers. Plain Diesel blocks: use diesel-async or spawn_blocking.",
+ "words": "rust tokio tower hyper api server extractors",
+ "image": "pictures/axum.svg",
+ "url": "https://docs.rs/axum/latest/axum/",
+ "pick": "The common default for a new Rust API.",
+ "links": [
+  "actix-web",
+  "middleware"
+ ],
+ "ready": [
+  {
+   "name": "Axum",
+   "by": "Tokio team",
+   "url": "https://docs.rs/axum",
+   "code": "https://github.com/tokio-rs/axum",
+   "licence": "MIT",
+   "note": "Rust. Works with Tower middleware."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Talk to the database with?",
+   "of": [
+    "sqlx-rust",
+    "seaorm",
+    "diesel"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "cargo-test",
+    "proptest",
+    "testcontainers"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "fly-io",
+    "railway",
+    "render-host",
+    "cloud-run"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "capacitor",
+ "topic": "mobile-kits",
+ "name": "Capacitor",
+ "when": "either",
+ "say": "Turn my website into a phone app",
+ "what": "Wraps a web app in a real iPhone and Android shell and lets your web code use phone features through plugins. It is still a web page inside, so heavy animation can feel less smooth.",
+ "tell": "Add Capacitor to the existing web project, build the site, then `npx cap add ios`, `npx cap add android` and `npx cap sync`. Make it feel like an app: Apple rejects apps that are just a repackaged website. Test the web code in a browser and the wrapped app on phones. Check the version’s requirements (Capacitor 9: Node 24+, iOS 16+, Xcode 27+).",
+ "words": "web app wrapper hybrid ionic cordova webview html css store",
+ "image": "pictures/capacitor.svg",
+ "url": "https://capacitorjs.com/docs/getting-started",
+ "pick": "Pick it when you already have a good web app.",
+ "links": [
+  "progressive-web-app",
+  "cross-platform-framework",
+  "fastlane"
+ ],
+ "ready": [
+  {
+   "name": "Capacitor",
+   "by": "Ionic team",
+   "url": "https://capacitorjs.com",
+   "code": "https://github.com/ionic-team/capacitor",
+   "licence": "MIT",
+   "note": "Wraps any web app. Plugins for the phone."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where does data live on the phone?",
+   "of": [
+    "sqlite",
+    "secure-storage-mobile"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "maestro-mobile",
+    "vitest",
+    "playwright"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

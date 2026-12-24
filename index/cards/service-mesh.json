@@ -1,0 +1,44 @@
+{
+ "id": "service-mesh",
+ "topic": "containers-ops",
+ "name": "Service mesh",
+ "when": "later",
+ "say": "Encrypt and watch calls between services",
+ "what": "A layer that handles calls between services: it can encrypt them, retry, limit who talks to whom and measure it all, without code changes. It adds moving parts that few small systems need.",
+ "tell": "Add a mesh only when many services need mutual TLS, access rules or per-call metrics that simpler tools don’t give. Start with one namespace, measure the added latency and memory, and plan upgrades. Linkerd’s open source releases are “edge” builds; stable builds come from vendors.",
+ "words": "istio linkerd cilium mtls east west proxy traffic between apps",
+ "image": "pictures/service-mesh.svg",
+ "url": "https://istio.io/latest/about/service-mesh/",
+ "links": [
+  "sidecar",
+  "mutual-tls",
+  "network-policy"
+ ],
+ "ready": [
+  {
+   "name": "Istio",
+   "by": "Istio project (CNCF)",
+   "url": "https://istio.io",
+   "code": "https://github.com/istio/istio",
+   "licence": "Apache-2.0",
+   "note": "Most features; sidecar or ambient mode."
+  },
+  {
+   "name": "Linkerd",
+   "by": "Linkerd project (CNCF)",
+   "url": "https://linkerd.io",
+   "code": "https://github.com/linkerd/linkerd2",
+   "licence": "Apache-2.0",
+   "note": "Lighter. Open releases are edge builds."
+  },
+  {
+   "name": "Cilium",
+   "by": "Cilium project (CNCF)",
+   "url": "https://cilium.io",
+   "code": "https://github.com/cilium/cilium",
+   "licence": "Apache-2.0",
+   "note": "eBPF networking with mesh features."
+  }
+ ],
+ "colour": "#56c7c0"
+}

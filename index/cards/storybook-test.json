@@ -1,0 +1,38 @@
+{
+ "id": "storybook-test",
+ "topic": "web-testing-tools",
+ "name": "Component test",
+ "when": "later",
+ "say": "Test one button or form on its own",
+ "what": "Renders a single piece of the screen by itself, clicks and types into it, and checks what happens. Quicker to set up than a whole journey, but it won’t show the pieces failing together.",
+ "tell": "Render the component with fixed props and fake data, and test its states: normal, loading, empty, error, disabled. Storybook: add the Vitest addon and write play functions; it needs a Vite-based framework. Use Storybook 10.6.2 or newer. Playwright: use its mount fixture; the old experimental-ct packages are gone.",
+ "words": "storybook isolated ui widget test stories play",
+ "image": "pictures/storybook-test.svg",
+ "url": "https://storybook.js.org/docs/writing-tests",
+ "links": [
+  "component",
+  "unit-test",
+  "visual-regression-test"
+ ],
+ "ready": [
+  {
+   "name": "Storybook",
+   "by": "Storybook team",
+   "url": "https://storybook.js.org",
+   "code": "https://github.com/storybookjs/storybook",
+   "licence": "MIT",
+   "note": "React, Vue and more. Sends telemetry."
+  }
+ ],
+ "next": [
+  {
+   "ask": "With which tool?",
+   "of": [
+    "testing-library",
+    "playwright",
+    "cypress"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "libsql-turso",
+ "topic": "database-choice",
+ "name": "libSQL",
+ "when": "either",
+ "say": "SQLite, but reachable over the network",
+ "what": "Turso’s MIT fork of SQLite, adding server access and local copies that follow a remote database. Turso now recommends its rewrite, Turso Database, for new projects. Supabase announced in October 2026 that it is buying Turso.",
+ "tell": "Use libSQL where you want proven SQLite with remote access or local read copies. Before starting, read Turso’s current advice on libSQL versus Turso Database. Keep access tokens on the server. Prisma: documented for version 7.",
+ "words": "turso edge replicas remote cloud per user database",
+ "image": "pictures/libsql-turso.svg",
+ "url": "https://docs.turso.tech/libsql",
+ "aka": [
+  "Turso"
+ ],
+ "pick": "Pick this for many small SQLite databases reached remotely.",
+ "links": [
+  "sqlite",
+  "cloudflare-d1",
+  "embedded-database"
+ ],
+ "next": [
+  {
+   "ask": "Who runs it?",
+   "of": [
+    "managed-database",
+    "self-hosted-database"
+   ]
+  },
+  {
+   "ask": "Which tool will your code use?",
+   "of": [
+    "drizzle",
+    "prisma",
+    "kysely",
+    "raw-sql"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

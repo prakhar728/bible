@@ -1,0 +1,47 @@
+{
+ "id": "tanstack-router",
+ "topic": "frontend-frameworks",
+ "name": "TanStack Router",
+ "when": "either",
+ "say": "Stop me linking to pages that don’t exist",
+ "what": "A router for React or Solid that knows every route, so a wrong link or missing parameter fails the type check. It also checks and loads what is in the address. The types add setup and can look daunting at first.",
+ "tell": "Use file-based routes, validate search parameters and run the type check in CI. Install the latest release. If a computer or CI job installed these packages on 11 May 2026, some carried malware: treat it as hacked and, from a clean machine, replace every key, token and password on it.",
+ "words": "typed routes search params loaders safety navigation spa",
+ "image": "pictures/tanstack-router.svg",
+ "url": "https://tanstack.com/router/latest/docs/overview",
+ "ready": [
+  {
+   "name": "TanStack Router",
+   "by": "TanStack",
+   "url": "https://tanstack.com/router",
+   "code": "https://github.com/TanStack/router",
+   "licence": "MIT",
+   "note": "For React and Solid. Typed routes."
+  }
+ ],
+ "links": [
+  "tanstack-start",
+  "url-state",
+  "react-router"
+ ],
+ "pick": "Pick this for a typed single-page app with rich addresses.",
+ "next": [
+  {
+   "ask": "Where will shared data live?",
+   "of": [
+    "url-state",
+    "server-state",
+    "global-state"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "playwright",
+    "vitest",
+    "testing-library"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "on-call",
+ "topic": "observability",
+ "name": "On-call rota",
+ "aka": [
+  "On-call rotation"
+ ],
+ "when": "later",
+ "say": "Whose turn is it to get woken up?",
+ "what": "A schedule saying who answers alarms, day and night, with a backup if they don't. It wears people out when the alarms are noisy or the team is too small.",
+ "tell": "Set a rotation with a primary and a backup, escalation when a page isn't acknowledged, a handover note and a runbook per alert. Review noisy pages. Pay, rest and working-time rules differ by country.",
+ "words": "oncall pager duty rotation schedule escalation incident night shift woken up",
+ "image": "pictures/on-call.svg",
+ "url": "https://sre.google/sre-book/being-on-call/",
+ "ready": [
+  {
+   "name": "GoAlert",
+   "by": "Target",
+   "url": "https://goalert.me",
+   "code": "https://github.com/target/goalert",
+   "licence": "Apache-2.0",
+   "note": "Rotas, escalation, SMS and voice."
+  }
+ ],
+ "links": [
+  "escalation-policy",
+  "runbook",
+  "alert-fatigue"
+ ],
+ "colour": "#f5a25d"
+}

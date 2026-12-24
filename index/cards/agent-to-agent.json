@@ -1,0 +1,47 @@
+{
+ "id": "agent-to-agent",
+ "topic": "ai-agents-deep",
+ "name": "Agent2Agent (A2A)",
+ "when": "later",
+ "say": "Let my bot talk to another company's bot",
+ "what": "An open protocol for agents built by different people to find each other and pass tasks, without showing their insides. MCP connects an agent to tools; A2A connects it to other agents. Only needed across boundaries.",
+ "tell": "If both agents are yours in one codebase, just call them. Across teams or companies, publish an agent card describing what yours can do, use an official A2A SDK, require authentication, limit what a caller may ask for and treat replies as untrusted.",
+ "words": "a2a protocol interoperability between agents agent linux foundation remote agent",
+ "image": "pictures/agent-to-agent.svg",
+ "url": "https://a2a-protocol.org/latest/",
+ "links": [
+  "mcp",
+  "multi-agent",
+  "agent-identity"
+ ],
+ "ready": [
+  {
+   "name": "A2A",
+   "by": "Linux Foundation",
+   "url": "https://a2a-protocol.org/latest/",
+   "code": "https://github.com/a2aproject/A2A",
+   "licence": "Apache-2.0",
+   "note": "The spec; SDKs for several languages."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Build it with which agent kit?",
+   "of": [
+    "google-adk",
+    "microsoft-agent-framework",
+    "openai-agents-sdk",
+    "mastra"
+   ]
+  },
+  {
+   "ask": "How do they prove who they are?",
+   "of": [
+    "agent-identity",
+    "mutual-tls",
+    "oidc"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

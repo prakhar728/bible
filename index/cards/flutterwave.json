@@ -1,0 +1,37 @@
+{
+ "id": "flutterwave",
+ "topic": "payment-providers",
+ "name": "Flutterwave",
+ "when": "either",
+ "say": "Take money in Nigeria, Kenya or Ghana",
+ "what": "A payment company focused on Africa, taking cards, bank transfers and mobile money such as M-Pesa. Which ways work depends on the country, so check its coverage page.",
+ "tell": "Check your business's country and the coverage page first. Start with its hosted Checkout, verify the webhook's secret hash or signature and then the transaction itself before delivering, and build with test-mode keys.",
+ "words": "africa nigeria ghana kenya uganda rwanda mobile money naira gateway",
+ "image": "pictures/flutterwave.svg",
+ "links": [
+  "m-pesa",
+  "test-mode",
+  "payment-webhook"
+ ],
+ "url": "https://developer.flutterwave.com/docs/getting-started",
+ "pick": "Pick this if your buyers are in Africa and use mobile money.",
+ "next": [
+  {
+   "ask": "How will you charge them?",
+   "of": [
+    "hosted-checkout",
+    "subscription"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "card-testing-attack",
+    "chargeback",
+    "settlement-delay"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "gateway-api",
+ "topic": "containers-ops",
+ "name": "Gateway API",
+ "when": "later",
+ "say": "The new front door for my cluster",
+ "what": "Kubernetes’ newer way to let web traffic in and route it to services, and the one the project now recommends over Ingress. It is an add-on: the cluster also needs a controller that implements it.",
+ "tell": "For new clusters use Gateway API: install a controller that implements it, then define a Gateway (the listener) and HTTPRoute objects (the rules). Check the controller’s conformance for any extra features you rely on, and set up TLS on the Gateway.",
+ "words": "httproute gatewayclass successor traffic into k8s north south listener",
+ "image": "pictures/gateway-api.svg",
+ "url": "https://kubernetes.io/docs/concepts/services-networking/gateway/",
+ "links": [
+  "ingress",
+  "service-k8s",
+  "certificate-automation"
+ ],
+ "pick": "Pick this for a new setup: Kubernetes recommends it over Ingress.",
+ "next": [
+  {
+   "ask": "Which controller will run it?",
+   "of": [
+    "traefik",
+    "nginx"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

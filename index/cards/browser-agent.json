@@ -1,0 +1,70 @@
+{
+ "id": "browser-agent",
+ "topic": "ai-agents-deep",
+ "name": "Browser agent",
+ "when": "either",
+ "say": "Let it click around websites for me",
+ "what": "An agent that drives a real web browser: it reads the page, clicks, types and follows links. Handy when a site has no API. Pages change, sites may forbid bots, and page text can carry hidden instructions.",
+ "tell": "Prefer an official API or a plain script when one exists. Otherwise drive the browser with page structure (accessibility tree) before screenshots, give it its own profile with no saved logins it doesn't need, check the site's terms, and confirm before buying or sending.",
+ "words": "web browse click websites fill forms headless chrome playwright agent",
+ "image": "pictures/browser-agent.svg",
+ "url": "https://playwright.dev/docs/getting-started-mcp",
+ "links": [
+  "computer-use-agent",
+  "headless-browser",
+  "web-scraping"
+ ],
+ "ready": [
+  {
+   "name": "Browser Use",
+   "by": "Browser Use",
+   "url": "https://docs.browser-use.com/",
+   "code": "https://github.com/browser-use/browser-use",
+   "licence": "MIT",
+   "note": "Python. Sends telemetry unless turned off."
+  },
+  {
+   "name": "Stagehand",
+   "by": "Browserbase",
+   "url": "https://docs.stagehand.dev/",
+   "code": "https://github.com/browserbase/stagehand",
+   "licence": "MIT",
+   "note": "Mix plain code with AI clicks."
+  },
+  {
+   "name": "Playwright MCP",
+   "by": "Microsoft",
+   "url": "https://playwright.dev/docs/getting-started-mcp",
+   "code": "https://github.com/microsoft/playwright-mcp",
+   "licence": "Apache-2.0",
+   "note": "Gives any MCP client a browser."
+  }
+ ],
+ "pick": "Pick this when the job lives inside websites.",
+ "next": [
+  {
+   "ask": "How do you keep it safe?",
+   "of": [
+    "agent-sandbox",
+    "human-approval",
+    "credential-broker"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "indirect-prompt-injection",
+    "data-exfiltration-agent"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "agent-eval",
+    "agent-trace"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

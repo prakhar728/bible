@@ -1,0 +1,46 @@
+{
+ "id": "mysql",
+ "topic": "database-choice",
+ "name": "MySQL",
+ "when": "either",
+ "say": "The database lots of web hosts already have",
+ "what": "A long-running, very widely used relational database, owned by Oracle. The free Community edition is GPL-2.0; paid editions add more. Pick it when your host, framework or team already speaks it.",
+ "tell": "Use a currently supported MySQL release with InnoDB tables and the utf8mb4 character set. Connect through a pool, change tables with migrations, keep the password in an environment variable and test that a backup restores.",
+ "words": "mysqld sql relational lamp hosting server open source",
+ "image": "pictures/mysql.svg",
+ "url": "https://en.wikipedia.org/wiki/MySQL",
+ "pick": "Pick this if your host or existing app already uses it.",
+ "links": [
+  "mariadb",
+  "postgresql",
+  "relational-database"
+ ],
+ "next": [
+  {
+   "ask": "Who runs it?",
+   "of": [
+    "managed-database",
+    "planetscale",
+    "self-hosted-database"
+   ]
+  },
+  {
+   "ask": "Which tool will your code use?",
+   "of": [
+    "prisma",
+    "drizzle",
+    "sqlalchemy",
+    "django-orm",
+    "gorm",
+    "sqlc",
+    "sqlx-rust",
+    "hibernate",
+    "active-record",
+    "eloquent",
+    "ef-core",
+    "raw-sql"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

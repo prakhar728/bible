@@ -1,0 +1,41 @@
+{
+ "id": "secure-storage-mobile",
+ "topic": "mobile-kits",
+ "name": "Secure storage",
+ "when": "now",
+ "say": "Keep the login token safe on the phone",
+ "what": "The phone’s locked box for small secrets: Keychain on iPhone, Keystore-backed encryption on Android. It protects data at rest, but can’t save you on a phone that is already taken over, or hide keys shipped inside the app.",
+ "tell": "Put tokens and keys in secure storage (iOS Keychain; Android Keystore; Expo: expo-secure-store; MAUI: SecureStorage), never in plain settings files. Never ship a server’s secret key in the app. iPhone Keychain items can outlive an uninstall, so clear them on first launch.",
+ "words": "keychain keystore token password encrypted secrets credentials vault",
+ "image": "pictures/secure-storage-mobile.svg",
+ "url": "https://developer.apple.com/documentation/security/keychain-services",
+ "links": [
+  "encryption-at-rest",
+  "biometric-unlock",
+  "api-key"
+ ],
+ "ready": [
+  {
+   "name": "react-native-keychain",
+   "by": "Joel Arvidsson",
+   "url": "https://github.com/oblador/react-native-keychain",
+   "code": "https://github.com/oblador/react-native-keychain",
+   "licence": "MIT",
+   "note": "React Native, Keychain and Keystore."
+  },
+  {
+   "name": "flutter_secure_storage",
+   "by": "Julian Steenbakker",
+   "url": "https://pub.dev/packages/flutter_secure_storage",
+   "code": "https://github.com/juliansteenbakker/flutter_secure_storage",
+   "licence": "BSD-3-Clause",
+   "note": "For Flutter."
+  }
+ ],
+ "try": {
+  "off": "pictures/secure-storage-mobile-off.svg",
+  "on": "pictures/secure-storage-mobile-on.svg",
+  "see": "The same stolen file. Off, the token reads plainly. On, it’s locked away."
+ },
+ "colour": "#ee8db6"
+}

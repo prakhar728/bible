@@ -1,0 +1,39 @@
+{
+ "id": "active-record",
+ "topic": "orm-tools",
+ "name": "Active Record",
+ "when": "either",
+ "say": "The way Rails saves things",
+ "what": "Ruby, built into Rails · PostgreSQL, MySQL, MariaDB, SQLite. Each class is a table and each object a row, with migrations included. Easy to load far too much. The name is also a general pattern.",
+ "tell": "Use Rails Active Record. Make changes with migrations, load relations with includes, turn on strict_loading to catch N+1, back every uniqueness rule with a unique index, and use hashes or ? placeholders in where.",
+ "words": "activerecord rails ruby models migrations has_many includes",
+ "image": "pictures/active-record.svg",
+ "url": "https://guides.rubyonrails.org/active_record_basics.html",
+ "links": [
+  "rails",
+  "orm",
+  "n-plus-1-query"
+ ],
+ "pick": "Pick this if you use Rails. It comes with it.",
+ "ready": [
+  {
+   "name": "Active Record",
+   "by": "Rails team",
+   "url": "https://guides.rubyonrails.org/active_record_basics.html",
+   "code": "https://github.com/rails/rails",
+   "licence": "MIT",
+   "note": "Ruby. Ships with Rails."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "n-plus-1-query",
+    "sql-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

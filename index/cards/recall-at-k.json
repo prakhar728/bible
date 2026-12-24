@@ -1,0 +1,22 @@
+{
+ "id": "recall-at-k",
+ "topic": "rag-deep",
+ "name": "Recall at k",
+ "when": "later",
+ "say": "Did the right page make the top few?",
+ "what": "Of all the passages that should have been found, the share that appear in the first k results. A high number says nothing about order, or about how much junk came along.",
+ "tell": "Set k to the number of passages you actually give the model, and report recall@k averaged over your test questions. Track precision or a ranking score such as MRR or NDCG beside it.",
+ "words": "metric top k hit rate precision score measure search results found",
+ "image": "pictures/recall-at-k.svg",
+ "url": "https://en.wikipedia.org/wiki/Evaluation_measures_(information_retrieval)",
+ "aka": [
+  "Recall@k"
+ ],
+ "links": [
+  "retrieval-eval",
+  "reranking",
+  "ragas"
+ ],
+ "pick": "Pick this first: a missing passage cannot be fixed later.",
+ "colour": "#56c7c0"
+}

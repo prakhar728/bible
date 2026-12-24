@@ -1,0 +1,40 @@
+{
+ "id": "go-lang",
+ "topic": "language-choice",
+ "name": "Go",
+ "when": "either",
+ "say": "Simple and fast, for servers",
+ "what": "A small compiled language from Google with types, automatic memory cleanup and cheap concurrency. It builds into a single program that is easy to deploy. It is deliberately plain, with fewer clever features.",
+ "tell": "Use Go modules, run gofmt and go vet, and handle every returned error. Pass a context with a deadline to network calls. Start with the standard library before adding a dependency.",
+ "words": "golang google backend microservice compiled cli cloud language",
+ "image": "pictures/go-lang.svg",
+ "url": "https://go.dev/doc/faq",
+ "aka": [
+  "Golang"
+ ],
+ "links": [
+  "goroutine",
+  "gofmt",
+  "concurrency-model"
+ ],
+ "pick": "Pick this for small, fast servers and tools that are easy to ship.",
+ "next": [
+  {
+   "ask": "Which framework?",
+   "of": [
+    "go-net-http",
+    "gin",
+    "echo-go",
+    "fiber-go"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "go-test",
+    "testify"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

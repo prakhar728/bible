@@ -1,0 +1,44 @@
+{
+ "id": "quantisation",
+ "topic": "ai-models",
+ "name": "Quantisation",
+ "when": "either",
+ "say": "Shrink the model so it fits my machine",
+ "what": "Stores a model's numbers with fewer bits, such as 8 or 4 instead of 16. It needs much less memory and can run faster, but answers can get worse, more so the harder you squeeze.",
+ "tell": "Start with a ready-made 8-bit or 4-bit version from a publisher you trust. Run your own test examples against it and the full-precision model, and step up in bits if quality drops.",
+ "words": "quantization compress smaller 4-bit 8-bit q4 int8 fit on laptop less vram",
+ "image": "pictures/quantisation.svg",
+ "aka": [
+  "Quantization"
+ ],
+ "try": {
+  "off": "pictures/quantisation-off.svg",
+  "on": "pictures/quantisation-on.svg",
+  "see": "On, the file is far smaller and the picture it keeps is a bit coarser."
+ },
+ "url": "https://huggingface.co/docs/optimum/en/concept_guides/quantization",
+ "links": [
+  "gpu-memory-need",
+  "model-size"
+ ],
+ "ready": [
+  {
+   "name": "LLM Compressor",
+   "by": "vLLM project",
+   "url": "https://docs.vllm.ai/projects/llm-compressor/en/latest/",
+   "code": "https://github.com/vllm-project/llm-compressor",
+   "licence": "Apache-2.0",
+   "note": "Makes compressed models for vLLM."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which format or tool?",
+   "of": [
+    "gguf",
+    "mlx"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

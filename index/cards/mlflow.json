@@ -1,0 +1,27 @@
+{
+ "id": "mlflow",
+ "topic": "ai-evals-ops",
+ "name": "MLflow",
+ "when": "either",
+ "say": "Keep track of every experiment and model",
+ "what": "An open-source platform, long used to log machine learning experiments, that now also does LLM tracing, evals and prompt versions. Broad, so there is more to learn.",
+ "tell": "Run an MLflow server, turn on autologging for your model library, register prompts, and run evaluations against a saved dataset so runs can be compared. It collects usage data: MLFLOW_DISABLE_TELEMETRY=true stops it. Keep it updated, and never expose the server without sign-in.",
+ "words": "experiment tracking model tracking databricks open source llmops runs metrics",
+ "image": "pictures/mlflow.svg",
+ "links": [
+  "llm-tracing"
+ ],
+ "url": "https://mlflow.org/docs/latest/genai/",
+ "pick": "Pick this if you already use it or also train your own models.",
+ "ready": [
+  {
+   "name": "MLflow",
+   "by": "MLflow project",
+   "url": "https://mlflow.org/docs/latest/genai/",
+   "code": "https://github.com/mlflow/mlflow",
+   "licence": "Apache-2.0",
+   "note": "Self-host. Traces, evals, prompts."
+  }
+ ],
+ "colour": "#78cc8f"
+}

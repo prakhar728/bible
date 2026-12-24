@@ -1,0 +1,40 @@
+{
+ "id": "k3s",
+ "topic": "containers-ops",
+ "name": "K3s",
+ "when": "later",
+ "say": "Kubernetes on one small machine",
+ "what": "A full Kubernetes packed into a single small program, made for small servers, home labs and edge devices. One machine is easy to start but has no spare if it dies, and you still have to update and back it up.",
+ "tell": "Install K3s from its official docs on a Linux server, pin the version channel, and back up its datastore (SQLite by default; use etcd or an external database for several control-plane servers). It ships with Traefik for incoming traffic.",
+ "words": "lightweight k8s homelab edge single node arm rancher small server cluster",
+ "image": "pictures/k3s.svg",
+ "url": "https://docs.k3s.io/",
+ "links": [
+  "kubernetes",
+  "kind-cluster",
+  "home-server"
+ ],
+ "pick": "Pick this to run real Kubernetes yourself on a small server.",
+ "ready": [
+  {
+   "name": "K3s",
+   "by": "K3s project (CNCF)",
+   "url": "https://k3s.io",
+   "code": "https://github.com/k3s-io/k3s",
+   "licence": "Apache-2.0",
+   "note": "One binary, under 100 MB."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you ship changes to it?",
+   "of": [
+    "argo-cd",
+    "flux-cd",
+    "github-actions"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

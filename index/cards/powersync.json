@@ -1,0 +1,45 @@
+{
+ "id": "powersync",
+ "topic": "database-choice",
+ "name": "PowerSync",
+ "when": "later",
+ "say": "My phone app must work offline, then catch up",
+ "what": "Keeps a SQLite database inside the app in step with Postgres, MongoDB, MySQL and others. The app keeps working offline and uploads queued changes through your own backend, which must accept them.",
+ "tell": "Define which rows each user syncs, write an upload handler on your server that validates every change and is safe to repeat, and show unsent changes. Test long offline spells, two devices editing and a fresh install. Its MySQL and SQL Server support is in beta.",
+ "words": "offline first mobile sync flutter native queued writes local database",
+ "image": "pictures/powersync.svg",
+ "url": "https://docs.powersync.com/intro/powersync-philosophy",
+ "pick": "Pick this when people must write while offline.",
+ "links": [
+  "sync-engine",
+  "offline-mode",
+  "sqlite"
+ ],
+ "ready": [
+  {
+   "name": "PowerSync Service",
+   "by": "PowerSync",
+   "url": "https://docs.powersync.com/intro/self-hosting",
+   "code": "https://github.com/powersync-ja/powersync-service",
+   "licence": "Apache-2.0",
+   "note": "Self-host with Docker."
+  }
+ ],
+ "try": {
+  "off": "pictures/powersync-off.svg",
+  "on": "pictures/powersync-on.svg",
+  "see": "A note saved with no signal. Off, it is lost. On, it waits, then uploads."
+ },
+ "next": [
+  {
+   "ask": "Which database is behind it?",
+   "of": [
+    "postgresql",
+    "mongodb",
+    "mysql",
+    "sql-server"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

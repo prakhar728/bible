@@ -1,0 +1,57 @@
+{
+ "id": "multi-agent",
+ "topic": "ai-agents-deep",
+ "name": "Multi-agent system",
+ "when": "later",
+ "say": "A whole team of AIs working together",
+ "what": "Several agents, each with its own instructions, tools and memory, share one job. Good for wide work that splits up cleanly. They use far more tokens and can duplicate or contradict each other.",
+ "tell": "Start with one agent. Split only when tasks are independent, need different tools or would overflow one context. Give each agent a clear goal, limits and an output format, and trace every message between them.",
+ "words": "agents team swarm collaboration several bots roles supervisor crew",
+ "image": "pictures/multi-agent.svg",
+ "url": "https://www.anthropic.com/research/multi-agent-research-system",
+ "links": [
+  "subagent",
+  "agent-to-agent",
+  "orchestrator-workers"
+ ],
+ "seen": "Anthropic's research system used about 15 times a chat's tokens.",
+ "next": [
+  {
+   "ask": "How do they share the work?",
+   "of": [
+    "orchestrator-workers",
+    "agent-handoff"
+   ]
+  },
+  {
+   "ask": "Build it with which agent kit?",
+   "of": [
+    "openai-agents-sdk",
+    "langgraph",
+    "google-adk",
+    "crewai",
+    "microsoft-agent-framework",
+    "pydantic-ai",
+    "mastra",
+    "claude-agent-sdk"
+   ]
+  },
+  {
+   "ask": "How do you see who did what?",
+   "of": [
+    "agent-trace",
+    "llm-tracing"
+   ]
+  },
+  {
+   "ask": "How do you keep it in bounds?",
+   "of": [
+    "agent-stop-condition",
+    "human-approval",
+    "tool-permission",
+    "agent-sandbox"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

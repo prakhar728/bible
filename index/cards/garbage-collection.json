@@ -1,0 +1,25 @@
+{
+ "id": "garbage-collection",
+ "topic": "language-choice",
+ "name": "Garbage collection",
+ "when": "either",
+ "say": "Clean up memory for me",
+ "what": "The language finds data your program can no longer reach and frees its memory. It prevents many bugs, but cleanup uses some time and does not free things you still hold by accident.",
+ "tell": "Let the collector work, and drop references you no longer need: clear timers, listeners and unbounded caches. Tune collector settings only after measuring pauses or memory use.",
+ "words": "memory management automatic free leak gc pauses heap cleanup",
+ "image": "pictures/garbage-collection.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Memory_management",
+ "aka": [
+  "GC"
+ ],
+ "links": [
+  "memory-leak",
+  "ownership-borrowing"
+ ],
+ "try": {
+  "off": "pictures/garbage-collection-off.svg",
+  "on": "pictures/garbage-collection-on.svg",
+  "see": "Watch the unused blocks. On, they are swept away. Off, they pile up."
+ },
+ "colour": "#a793f5"
+}

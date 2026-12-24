@@ -1,0 +1,37 @@
+{
+ "id": "always-on-process",
+ "topic": "cloud-hosts",
+ "name": "Always-on process",
+ "when": "either",
+ "say": "My bot has to stay awake all the time",
+ "what": "A program that keeps running instead of waking for each request: a chat bot, a queue worker, a game server. It can hold connections and memory, but you pay while it idles and must restart it if it crashes.",
+ "tell": "Run it as a worker or persistent service, not a request function. Have the host restart it on failure, save anything important to a database, shut down cleanly when told, and add a check that alerts you if it stops.",
+ "words": "background worker daemon long running bot hosting stay connected game 24/7",
+ "image": "pictures/always-on-process.svg",
+ "try": {
+  "off": "pictures/always-on-process-off.svg",
+  "on": "pictures/always-on-process-on.svg",
+  "see": "A chat message arrives at night. Off, the bot sleeps. On, it answers."
+ },
+ "pick": "For bots, game servers and anything that must stay connected.",
+ "links": [
+  "serverless-vs-server",
+  "job-queue",
+  "uptime-monitoring"
+ ],
+ "url": "https://render.com/docs/service-types",
+ "next": [
+  {
+   "ask": "Which host keeps it running?",
+   "of": [
+    "railway",
+    "render-host",
+    "fly-io",
+    "heroku",
+    "digitalocean",
+    "hetzner"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

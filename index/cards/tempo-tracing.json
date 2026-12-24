@@ -1,0 +1,32 @@
+{
+ "id": "tempo-tracing",
+ "topic": "observability",
+ "name": "Tempo",
+ "aka": [
+  "Grafana Tempo"
+ ],
+ "when": "either",
+ "say": "Somewhere cheap to keep lots of traces",
+ "what": "Grafana's store for traces. It keeps them in object storage and is read through Grafana. It is a backend only: your app still has to create and send the traces.",
+ "tell": "Send OpenTelemetry traces to Tempo, ideally through a collector, store them in object storage, set how long to keep them, and add Tempo as a Grafana data source. Link traces to logs by trace ID.",
+ "words": "tempo trace storage backend object store s3 traceql",
+ "image": "pictures/tempo-tracing.svg",
+ "url": "https://grafana.com/docs/tempo/latest/introduction/",
+ "ready": [
+  {
+   "name": "Grafana Tempo",
+   "by": "Grafana Labs",
+   "url": "https://grafana.com/oss/tempo/",
+   "code": "https://github.com/grafana/tempo",
+   "licence": "AGPL-3.0",
+   "note": "Trace store for Grafana. AGPL."
+  }
+ ],
+ "links": [
+  "distributed-tracing",
+  "grafana",
+  "sampling-traces"
+ ],
+ "pick": "Pick this if you already use Grafana and have many traces.",
+ "colour": "#f5a25d"
+}

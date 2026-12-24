@@ -1,0 +1,55 @@
+{
+ "id": "mastra",
+ "topic": "ai-agents-deep",
+ "name": "Mastra",
+ "when": "either",
+ "say": "An agent framework for my TypeScript app",
+ "what": "A TypeScript framework with agents, workflows, memory and scorers in one place. Most of it is Apache-licensed, but folders named ee need a paid licence in production.",
+ "tell": "Use Mastra: define agents and tools with schemas, use workflows for fixed steps, add scorers and run them in CI. Check that nothing you ship relies on the enterprise (ee) folders unless you have a licence.",
+ "words": "javascript agent framework workflows memory node",
+ "image": "pictures/mastra.svg",
+ "url": "https://mastra.ai/docs",
+ "links": [
+  "typescript",
+  "vercel-ai-sdk",
+  "agent-eval"
+ ],
+ "pick": "Pick this for TypeScript with workflows and memory included.",
+ "ready": [
+  {
+   "name": "Mastra",
+   "by": "Mastra",
+   "url": "https://mastra.ai/docs",
+   "code": "https://github.com/mastra-ai/mastra",
+   "licence": "Apache-2.0",
+   "note": "TypeScript. ee/ folders are not free."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you keep it in bounds?",
+   "of": [
+    "agent-stop-condition",
+    "human-approval",
+    "tool-permission",
+    "agent-sandbox"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "agent-eval",
+    "unit-test"
+   ]
+  },
+  {
+   "ask": "How will you see what it did?",
+   "of": [
+    "agent-trace",
+    "llm-tracing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

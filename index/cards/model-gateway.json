@@ -1,0 +1,38 @@
+{
+ "id": "model-gateway",
+ "topic": "ai-models",
+ "name": "AI gateway",
+ "when": "later",
+ "say": "One front door for all my AI calls",
+ "what": "A service between your app and model providers. It can give one API for many models, and keep keys, spending limits, logs and retries in one place. It is one more thing that sees your prompts and can fail.",
+ "tell": "Send every model call through the gateway with a separate key per app and a budget per key. Turn prompt logging off or limit it if the text is private, and watch the gateway's own uptime.",
+ "words": "llm proxy unified api one api many models central keys spend limits",
+ "image": "pictures/model-gateway.svg",
+ "aka": [
+  "LLM gateway"
+ ],
+ "try": {
+  "off": "pictures/model-gateway-off.svg",
+  "on": "pictures/model-gateway-on.svg",
+  "see": "Off, the app holds a tangle of keys. On, one line goes through one door."
+ },
+ "url": "https://developers.cloudflare.com/ai-gateway/",
+ "links": [
+  "model-fallback",
+  "model-router",
+  "litellm"
+ ],
+ "next": [
+  {
+   "ask": "What should the gateway handle?",
+   "of": [
+    "model-fallback",
+    "model-router",
+    "semantic-cache",
+    "ai-spend-limit"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

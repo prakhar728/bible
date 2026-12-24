@@ -1,0 +1,26 @@
+{
+ "id": "api-error-format",
+ "topic": "backend-frameworks",
+ "name": "Error format",
+ "aka": [
+  "Problem Details"
+ ],
+ "when": "now",
+ "say": "Make every error look the same",
+ "what": "One agreed shape for the error replies of an API, so apps can handle them in one place. A web standard, Problem Details, gives fields such as type, title, status and detail. Never put stack traces in them.",
+ "tell": "Return every API error with the right status code in one shape, preferably RFC 9457 (application/problem+json): type, title, status, detail, plus a list of field errors if useful. Log the details; do not send internals.",
+ "words": "problem details rfc 9457 7807 errors consistent response shape",
+ "image": "pictures/api-error-format.svg",
+ "url": "https://www.rfc-editor.org/rfc/rfc9457.html",
+ "try": {
+  "off": "pictures/api-error-format-off.svg",
+  "on": "pictures/api-error-format-on.svg",
+  "see": "Three things go wrong. Off, three shapes of reply. On, one shape every time."
+ },
+ "links": [
+  "status-codes",
+  "rest-api",
+  "error-message"
+ ],
+ "colour": "#78cc8f"
+}

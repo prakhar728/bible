@@ -1,0 +1,65 @@
+{
+ "id": "nestjs",
+ "topic": "backend-frameworks",
+ "name": "NestJS",
+ "when": "either",
+ "say": "A tidy structure for a big TypeScript app",
+ "what": "A Node.js framework that gives an app a fixed shape: modules, controllers, services and built-in dependency injection. Big teams like that. For a few routes it is a lot of files and ideas to learn.",
+ "tell": "Organise the app into one module per feature, keep controllers thin and put the rules in services. Use pipes to check input. New projects use Vitest for tests. It runs on Express by default and can use Fastify instead.",
+ "words": "nest node enterprise modules decorators controllers services structured backend",
+ "image": "pictures/nestjs.svg",
+ "url": "https://docs.nestjs.com/first-steps",
+ "pick": "Pick this when many people will work in one large Node codebase.",
+ "links": [
+  "dependency-injection",
+  "layered-architecture",
+  "express"
+ ],
+ "ready": [
+  {
+   "name": "NestJS",
+   "by": "Kamil Mysliwiec and team",
+   "url": "https://nestjs.com",
+   "code": "https://github.com/nestjs/nest",
+   "licence": "MIT",
+   "note": "Structured TypeScript backend."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Talk to the database with?",
+   "of": [
+    "prisma",
+    "typeorm",
+    "drizzle",
+    "mikro-orm"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "vitest",
+    "jest"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "railway",
+    "render-host",
+    "fly-io",
+    "vercel"
+   ]
+  },
+  {
+   "ask": "Slow work to do later?",
+   "of": [
+    "bullmq",
+    "inngest",
+    "temporal"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

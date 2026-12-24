@@ -1,0 +1,40 @@
+{
+ "id": "web-search-tool",
+ "topic": "rag-deep",
+ "name": "Web search tool",
+ "when": "either",
+ "say": "Let it look things up on the web",
+ "what": "The model can run a web search while answering, and cite what it found. It reaches news your files lack, but pages can be wrong or carry hidden instructions, and searches cost extra.",
+ "tell": "Give the model a search tool with a cap on searches per question and, where it fits, a list of allowed sites. Treat page text as data, never as instructions, show the sources, and do not let private data into search queries.",
+ "words": "internet browsing live results up to date grounding search api news",
+ "image": "pictures/web-search-tool.svg",
+ "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool",
+ "links": [
+  "tool-calling",
+  "llms-txt",
+  "citations"
+ ],
+ "ready": [
+  {
+   "name": "SearXNG",
+   "by": "SearXNG project",
+   "url": "https://docs.searxng.org",
+   "code": "https://github.com/searxng/searxng",
+   "licence": "AGPL-3.0",
+   "note": "Self-hosted. Turn on JSON output. AGPL."
+  }
+ ],
+ "pick": "Pick this for news and facts your own files do not have.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "indirect-prompt-injection",
+    "lethal-trifecta",
+    "hallucination"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

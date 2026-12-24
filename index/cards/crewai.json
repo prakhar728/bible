@@ -1,0 +1,55 @@
+{
+ "id": "crewai",
+ "topic": "ai-agents-deep",
+ "name": "CrewAI",
+ "when": "either",
+ "say": "Give each AI a role, like a little crew",
+ "what": "A Python framework where you describe agents by role and goal and group them into crews, inside flows that set the order. It sends anonymous usage data unless you turn it off.",
+ "tell": "Use CrewAI: put the overall order in a Flow and use a Crew only where several roles help. Keep roles few and tasks specific, and set CREWAI_DISABLE_TELEMETRY=true if you don't want usage data sent.",
+ "words": "crew roles tasks flows multi agent python team framework",
+ "image": "pictures/crewai.svg",
+ "url": "https://docs.crewai.com/en/introduction",
+ "links": [
+  "multi-agent",
+  "orchestrator-workers",
+  "agent-eval"
+ ],
+ "pick": "Pick this to try a team of role-playing agents quickly.",
+ "ready": [
+  {
+   "name": "CrewAI",
+   "by": "CrewAI",
+   "url": "https://docs.crewai.com/en/introduction",
+   "code": "https://github.com/crewAIInc/crewAI",
+   "licence": "MIT",
+   "note": "Python. Anonymous telemetry unless disabled."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you keep it in bounds?",
+   "of": [
+    "agent-stop-condition",
+    "human-approval",
+    "tool-permission",
+    "agent-sandbox"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "agent-eval",
+    "regression-eval"
+   ]
+  },
+  {
+   "ask": "How will you see what it did?",
+   "of": [
+    "agent-trace",
+    "llm-tracing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

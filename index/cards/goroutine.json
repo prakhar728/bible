@@ -1,0 +1,23 @@
+{
+ "id": "goroutine",
+ "topic": "language-choice",
+ "name": "Goroutine",
+ "when": "either",
+ "say": "Start thousands of tasks cheaply",
+ "what": "Go's lightweight task: write go before a function call and it runs alongside the rest. Very cheap to start. One that waits for ever leaks, and sharing data without care causes races.",
+ "tell": "Give every goroutine a way to finish: a context to cancel it, and something that waits for it. Pass results over channels or guard shared data with a mutex, limit fan-out, and test with -race.",
+ "words": "golang concurrency channel lightweight thread parallel tasks",
+ "image": "pictures/goroutine.svg",
+ "url": "https://go.dev/doc/effective_go#goroutines",
+ "links": [
+  "go-lang",
+  "concurrency-model",
+  "mutex"
+ ],
+ "try": {
+  "off": "pictures/goroutine-off.svg",
+  "on": "pictures/goroutine-on.svg",
+  "see": "On, each request gets its own runner. Off, they queue behind one."
+ },
+ "colour": "#a793f5"
+}

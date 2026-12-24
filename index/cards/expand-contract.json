@@ -1,0 +1,22 @@
+{
+ "id": "expand-contract",
+ "topic": "orm-tools",
+ "name": "Expand and contract",
+ "when": "later",
+ "say": "Add the new one before removing the old",
+ "what": "Change in three steps: add the new column beside the old, move data and code over, then remove the old one. Nothing breaks midway, but it takes several releases and the last step is easy to forget.",
+ "tell": "Expand: add the new column or table and write to both. Migrate: backfill in batches and switch reads. Contract: once no running code uses the old one, remove it in a later release.",
+ "words": "parallel change rename column safely two phase dual write",
+ "image": "pictures/expand-contract.svg",
+ "url": "https://martinfowler.com/bliki/ParallelChange.html",
+ "links": [
+  "zero-downtime-migration",
+  "migration",
+  "feature-flag"
+ ],
+ "pick": "Pick this to rename or reshape something that is in use.",
+ "aka": [
+  "Parallel change"
+ ],
+ "colour": "#a793f5"
+}

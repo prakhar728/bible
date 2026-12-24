@@ -1,0 +1,27 @@
+{
+ "id": "partial-index",
+ "topic": "orm-tools",
+ "name": "Partial index",
+ "when": "later",
+ "say": "Index only the rows I ever search",
+ "what": "An index that holds only rows matching a condition, such as unfinished orders. Smaller and cheaper to keep, but used only when the query's condition matches. PostgreSQL, SQLite, SQL Server.",
+ "tell": "Add a WHERE clause to the index for the small set you query often (WHERE status = 'open'), and repeat that condition in the query. A unique partial index can enforce “one active per user”. SQL Server calls it a filtered index.",
+ "words": "filtered where clause subset unfinished active rows",
+ "image": "pictures/partial-index.svg",
+ "url": "https://www.postgresql.org/docs/current/indexes-partial.html",
+ "links": [
+  "index",
+  "composite-index",
+  "soft-delete"
+ ],
+ "pick": "Pick this when you only ever search a small slice of rows.",
+ "aka": [
+  "Filtered index"
+ ],
+ "try": {
+  "off": "pictures/partial-index-off.svg",
+  "on": "pictures/partial-index-on.svg",
+  "see": "Only open orders matter. Off, the index holds all. On, just the few open ones."
+ },
+ "colour": "#a793f5"
+}

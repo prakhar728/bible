@@ -1,0 +1,29 @@
+{
+ "id": "deepeval",
+ "topic": "ai-evals-ops",
+ "name": "DeepEval",
+ "when": "either",
+ "say": "Unit tests for my AI in Python",
+ "what": "A Python library that runs AI tests much like pytest, with ready-made graders for things such as relevance and faithfulness. Many graders call a model, so they cost money and can vary.",
+ "tell": "Write test cases with the input, actual output and expected output or context, pick a few metrics that match your failures, and run deepeval test run in CI. Check metric scores against human labels. It sends basic usage data: DEEPEVAL_TELEMETRY_OPT_OUT=1 stops it.",
+ "words": "python eval library testing for llm metrics g-eval test framework confident ai",
+ "image": "pictures/deepeval.svg",
+ "links": [
+  "regression-eval",
+  "promptfoo-redteam",
+  "ragas"
+ ],
+ "url": "https://deepeval.com/docs/getting-started",
+ "pick": "Pick this if your app is Python and you like pytest.",
+ "ready": [
+  {
+   "name": "DeepEval",
+   "by": "Confident AI",
+   "url": "https://deepeval.com/docs/getting-started",
+   "code": "https://github.com/confident-ai/deepeval",
+   "licence": "Apache-2.0",
+   "note": "Python. Runs like pytest."
+  }
+ ],
+ "colour": "#78cc8f"
+}

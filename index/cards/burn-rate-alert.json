@@ -1,0 +1,29 @@
+{
+ "id": "burn-rate-alert",
+ "topic": "observability",
+ "name": "Burn rate alert",
+ "when": "later",
+ "say": "Wake me only if failures are really bad",
+ "what": "Alerts on how fast the error budget is being used up, so a big outage pages at once and a slow leak becomes a ticket. With very little traffic it can misfire.",
+ "tell": "Alert on burn rate over a long and a short window together. Google's suggested start for a 99.9% SLO over 30 days: page at 14.4 times over 1 hour or 6 times over 6 hours, ticket at 1 time over 3 days.",
+ "words": "alerting budget burning fast multiwindow page less noisy",
+ "image": "pictures/burn-rate-alert.svg",
+ "url": "https://sre.google/workbook/alerting-on-slos/",
+ "links": [
+  "error-budget",
+  "alert-rule",
+  "on-call"
+ ],
+ "pick": "Pick this once you have an SLO: fewer, more meaningful pages.",
+ "next": [
+  {
+   "ask": "What must be ready before it rings?",
+   "of": [
+    "on-call",
+    "escalation-policy",
+    "runbook"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

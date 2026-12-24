@@ -1,0 +1,22 @@
+{
+ "id": "dynamodb",
+ "topic": "database-choice",
+ "name": "DynamoDB",
+ "when": "either",
+ "say": "Amazon’s database I never have to run",
+ "what": "AWS’s fully managed key-value and document database. It stays quick as it grows if your keys fit your queries. Reads may be slightly stale unless you ask otherwise, and it only runs on AWS.",
+ "tell": "List every access pattern before creating tables, then choose partition and sort keys for them. Avoid full-table scans. Ask for strongly consistent reads where stale data would hurt (indexes can’t give them), and set budget alerts.",
+ "words": "aws amazon dynamo nosql serverless lambda partition key managed",
+ "image": "pictures/dynamodb.svg",
+ "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html",
+ "aka": [
+  "Amazon DynamoDB"
+ ],
+ "pick": "Pick this if you are on AWS and know your queries up front.",
+ "links": [
+  "key-value-store",
+  "serverless-database",
+  "vendor-lock-in"
+ ],
+ "colour": "#56c7c0"
+}

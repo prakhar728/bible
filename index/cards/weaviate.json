@@ -1,0 +1,45 @@
+{
+ "id": "weaviate",
+ "topic": "rag-deep",
+ "name": "Weaviate",
+ "when": "either",
+ "say": "A database with hybrid search built in",
+ "what": "An open-source vector database that stores your objects with their embeddings and mixes word and meaning search in one call. Some features need a paid licence, and usage data is sent by default.",
+ "tell": "Use its hybrid query and tune the balance between word and vector results. Turn on authentication. Set DISABLE_TELEMETRY=true if usage data must not leave. Check that a feature is not in the enterprise-only part before relying on it.",
+ "words": "objects modules hybrid server open source vector store",
+ "image": "pictures/weaviate.svg",
+ "url": "https://docs.weaviate.io/weaviate",
+ "links": [
+  "vector-db",
+  "embeddings"
+ ],
+ "pick": "Pick this if you want hybrid search as one ready call.",
+ "ready": [
+  {
+   "name": "Weaviate",
+   "by": "Weaviate",
+   "url": "https://docs.weaviate.io/weaviate",
+   "code": "https://github.com/weaviate/weaviate",
+   "licence": "BSD-3-Clause",
+   "note": "wl/ folder is paid. Telemetry is on."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How should it search?",
+   "of": [
+    "hybrid-search",
+    "semantic-search",
+    "bm25"
+   ]
+  },
+  {
+   "ask": "How will you check the search?",
+   "of": [
+    "retrieval-eval",
+    "ragas"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

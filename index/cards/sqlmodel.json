@@ -1,0 +1,39 @@
+{
+ "id": "sqlmodel",
+ "topic": "orm-tools",
+ "name": "SQLModel",
+ "when": "either",
+ "say": "One Python class for the table and the API",
+ "what": "Python · whatever SQLAlchemy supports, such as PostgreSQL, MySQL and SQLite. Made by FastAPI's author on top of SQLAlchemy and Pydantic. For harder queries you still need SQLAlchemy.",
+ "tell": "Use SQLModel with FastAPI. Keep separate models for input, output and the table so private fields never leak, open one session per request, and use Alembic for migrations instead of creating tables at start-up.",
+ "words": "sqlmodel python tiangolo models response combine table",
+ "image": "pictures/sqlmodel.svg",
+ "url": "https://sqlmodel.tiangolo.com/",
+ "links": [
+  "sqlalchemy",
+  "alembic",
+  "fastapi"
+ ],
+ "pick": "Pick this for a small or medium FastAPI app.",
+ "ready": [
+  {
+   "name": "SQLModel",
+   "by": "Sebastián Ramírez",
+   "url": "https://sqlmodel.tiangolo.com/",
+   "code": "https://github.com/fastapi/sqlmodel",
+   "licence": "MIT",
+   "note": "Python. SQLAlchemy plus Pydantic."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "n-plus-1-query",
+    "sql-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

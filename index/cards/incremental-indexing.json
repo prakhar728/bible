@@ -1,0 +1,18 @@
+{
+ "id": "incremental-indexing",
+ "topic": "rag-deep",
+ "name": "Incremental indexing",
+ "when": "later",
+ "say": "Only redo the files that changed",
+ "what": "Remembers a fingerprint of each file, so unchanged ones are skipped, edited ones replaced and removed ones deleted. It saves time and money, but a new embedding model still means redoing all.",
+ "tell": "Give each document a stable id and a content hash. On each run add new ones, replace all chunks of changed ones and delete chunks of removed ones. Rebuild everything when the parser, chunking or embedding model changes. LlamaIndex: IngestionPipeline with a docstore.",
+ "words": "delta sync hash changed only reindex update pipeline deduplicate",
+ "image": "pictures/incremental-indexing.svg",
+ "url": "https://developers.llamaindex.ai/python/examples/ingestion/document_management_pipeline/",
+ "links": [
+  "index-freshness",
+  "hash-function",
+  "embeddings"
+ ],
+ "colour": "#56c7c0"
+}

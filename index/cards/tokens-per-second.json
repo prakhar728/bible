@@ -1,0 +1,38 @@
+{
+ "id": "tokens-per-second",
+ "topic": "ai-models",
+ "name": "Tokens per second",
+ "when": "later",
+ "say": "How fast the answer pours out",
+ "what": "The speed at which a model produces text once it has started. Speed for one user and total speed for all users are different numbers: serving more people at once can raise the total while each one slows.",
+ "tell": "Say which number you mean: per user or whole server. Benchmark with your real prompt and answer lengths and the number of users you expect, and record time to first token alongside.",
+ "words": "tps speed throughput fast generation words per second inference speed",
+ "image": "pictures/tokens-per-second.svg",
+ "url": "https://docs.nvidia.com/nim/benchmarking/llm/latest/metrics.html",
+ "links": [
+  "latency-first-token",
+  "latency-throughput"
+ ],
+ "ready": [
+  {
+   "name": "AIPerf",
+   "by": "NVIDIA Dynamo",
+   "url": "https://github.com/ai-dynamo/aiperf",
+   "code": "https://github.com/ai-dynamo/aiperf",
+   "licence": "Apache-2.0",
+   "note": "Load tests a model server and reports speed."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How to speed it up?",
+   "of": [
+    "continuous-batching",
+    "speculative-decoding",
+    "quantisation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "kamal",
+ "topic": "cloud-hosts",
+ "name": "Kamal",
+ "when": "either",
+ "say": "Ship my containers to my own servers",
+ "what": "An open-source command-line tool from 37signals that deploys containers to your own servers over SSH and switches to the new version without downtime. It deploys; it doesn't manage the servers for you.",
+ "tell": "Write a Dockerfile, list servers in config/deploy.yml, keep secrets out of the file, and give the app the health address kamal-proxy checks (/up by default). Use version 2.13.0 or newer: older ones start a proxy with a serious security hole. With several servers put a load balancer in front.",
+ "words": "37signals deploy tool docker zero downtime rails mrsk",
+ "image": "pictures/kamal.svg",
+ "try": {
+  "off": "pictures/kamal-off.svg",
+  "on": "pictures/kamal-on.svg",
+  "see": "Updating the app. Off, visitors hit a gap. On, the new one takes over first."
+ },
+ "pick": "Pick this to deploy by config file, with no dashboard to run.",
+ "ready": [
+  {
+   "name": "Kamal",
+   "by": "37signals",
+   "url": "https://kamal-deploy.org",
+   "code": "https://github.com/basecamp/kamal",
+   "licence": "MIT",
+   "note": "Any language in a container. Use 2.13.0+."
+  }
+ ],
+ "links": [
+  "container",
+  "blue-green-deployment",
+  "health-check"
+ ],
+ "url": "https://kamal-deploy.org/docs/installation/",
+ "next": [
+  {
+   "ask": "Which server does it run on?",
+   "of": [
+    "hetzner",
+    "digitalocean",
+    "virtual-private-server",
+    "home-server"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

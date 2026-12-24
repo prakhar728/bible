@@ -1,0 +1,23 @@
+{
+ "id": "stop-sequence",
+ "topic": "ai-evals-ops",
+ "name": "Stop sequence",
+ "when": "either",
+ "say": "Stop writing when you reach this",
+ "what": "A piece of text you choose; when the model produces it, the reply ends there. Handy for one-item answers. If that text appears by accident the reply is cut early, and some models do not support it.",
+ "tell": "Pick a marker that will not occur in normal content, pass it as a stop sequence, and read the stop reason to know whether it or the length cap ended the reply. For structured data use structured output instead.",
+ "words": "end marker cut off here halt token stop word stop generating delimiter",
+ "image": "pictures/stop-sequence.svg",
+ "links": [
+  "max-output-tokens",
+  "structured-output",
+  "prompt-template"
+ ],
+ "url": "https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons",
+ "try": {
+  "off": "pictures/stop-sequence-off.svg",
+  "on": "pictures/stop-sequence-on.svg",
+  "see": "You wanted one name. On, writing ends at the marker."
+ },
+ "colour": "#78cc8f"
+}

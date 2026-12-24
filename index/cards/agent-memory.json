@@ -1,0 +1,58 @@
+{
+ "id": "agent-memory",
+ "topic": "ai-agents-deep",
+ "name": "Agent memory",
+ "when": "later",
+ "say": "Remember me next week too",
+ "what": "Models forget everything between calls. Memory means your app saves facts or past events and puts the useful ones back into the prompt later. Saved mistakes and planted instructions come back too.",
+ "tell": "Keep short-term memory (this conversation) apart from long-term memory (across sessions). Store small, dated facts per user, fetch only the relevant ones, let people see, correct and delete them, and never save secrets or instructions found in web pages or files.",
+ "words": "long term remember user facts persistent recall across sessions forgets me",
+ "image": "pictures/agent-memory.svg",
+ "url": "https://docs.langchain.com/oss/python/concepts/memory",
+ "links": [
+  "conversation-memory",
+  "scratchpad",
+  "memory-poisoning"
+ ],
+ "ready": [
+  {
+   "name": "Mem0",
+   "by": "Mem0",
+   "url": "https://docs.mem0.ai/open-source/overview",
+   "code": "https://github.com/mem0ai/mem0",
+   "licence": "Apache-2.0",
+   "note": "Self-host, Python or Node. Paid cloud too."
+  },
+  {
+   "name": "Graphiti",
+   "by": "Zep",
+   "url": "https://help.getzep.com/graphiti/getting-started/overview",
+   "code": "https://github.com/getzep/graphiti",
+   "licence": "Apache-2.0",
+   "note": "Facts over time. Sends usage stats; opt out."
+  }
+ ],
+ "try": {
+  "off": "pictures/agent-memory-off.svg",
+  "on": "pictures/agent-memory-on.svg",
+  "see": "They told it their name yesterday. Watch the reply today."
+ },
+ "next": [
+  {
+   "ask": "How does it find the right memory?",
+   "of": [
+    "rag",
+    "vector-db"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "memory-poisoning",
+    "prompt-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

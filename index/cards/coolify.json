@@ -1,0 +1,40 @@
+{
+ "id": "coolify",
+ "topic": "cloud-hosts",
+ "name": "Coolify",
+ "when": "either",
+ "say": "My own Vercel on my own server",
+ "what": "Free, open-source software that gives a dashboard for deploying apps and databases on servers you control. You still own the server chores: updates, firewall, backups, and keeping Coolify itself patched.",
+ "tell": "Install it on a fresh server, keep it updated (it has had serious security fixes), turn on multi-factor sign-in, don't share it with people you don't trust, and send database backups somewhere off that server.",
+ "words": "self hosted paas dashboard open source alternative docker one click",
+ "image": "pictures/coolify.svg",
+ "pick": "Pick this if you want a friendly dashboard on your own server.",
+ "ready": [
+  {
+   "name": "Coolify",
+   "by": "coolLabs",
+   "url": "https://coolify.io/docs/core/what-is-coolify",
+   "code": "https://github.com/coollabsio/coolify",
+   "licence": "Apache-2.0",
+   "note": "Web dashboard. Keep it up to date."
+  }
+ ],
+ "links": [
+  "virtual-private-server",
+  "dokku",
+  "caprover"
+ ],
+ "url": "https://coolify.io/docs/core/what-is-coolify",
+ "next": [
+  {
+   "ask": "Which server does it run on?",
+   "of": [
+    "hetzner",
+    "digitalocean",
+    "virtual-private-server",
+    "home-server"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

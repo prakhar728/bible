@@ -1,0 +1,46 @@
+{
+ "id": "hibernate",
+ "topic": "orm-tools",
+ "name": "Hibernate",
+ "when": "either",
+ "say": "Java objects in, database rows out",
+ "what": "Java (and Kotlin) · PostgreSQL, MySQL, MariaDB, Oracle, SQL Server, Db2, H2 and more. The long-standing ORM for Jakarta Persistence (JPA). Lazy loading can fire surprise queries.",
+ "tell": "Use Hibernate, usually through JPA or Spring Data. Keep relations lazy by default and fetch what a screen needs in one query (join fetch), log SQL during development, and change tables with Flyway, not automatic schema update.",
+ "words": "hibernate jpa jakarta persistence data java entity lazy quarkus",
+ "image": "pictures/hibernate.svg",
+ "url": "https://en.wikipedia.org/wiki/Hibernate_(framework)",
+ "links": [
+  "orm",
+  "jooq",
+  "n-plus-1-query"
+ ],
+ "pick": "Pick this for Java with Spring or Jakarta. The usual default.",
+ "ready": [
+  {
+   "name": "Hibernate ORM",
+   "by": "Hibernate team",
+   "url": "https://github.com/hibernate/hibernate-orm",
+   "code": "https://github.com/hibernate/hibernate-orm",
+   "licence": "Apache-2.0",
+   "note": "The long-standing ORM for Java."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you change tables?",
+   "of": [
+    "flyway",
+    "atlas-migrations"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "n-plus-1-query",
+    "sql-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

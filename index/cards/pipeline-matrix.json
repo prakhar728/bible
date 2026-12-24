@@ -1,0 +1,20 @@
+{
+ "id": "pipeline-matrix",
+ "topic": "containers-ops",
+ "name": "Build matrix",
+ "when": "later",
+ "say": "Test on every version and system at once",
+ "what": "One job definition is multiplied into a run for each combination, such as three language versions on two systems. The number grows fast, and so can the bill and the wait.",
+ "tell": "Define a matrix of only the versions and systems you support, turn off fail-fast when you want every result, and cap parallel jobs if needed. GitHub Actions allows at most 256 jobs per workflow run; GitLab uses parallel:matrix.",
+ "words": "strategy combinations versions operating systems parallel jobs ci test all",
+ "image": "pictures/pipeline-matrix.svg",
+ "url": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations",
+ "links": [
+  "github-actions",
+  "gitlab-ci"
+ ],
+ "aka": [
+  "Matrix strategy"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "function-timeout",
+ "topic": "cloud-hosts",
+ "name": "Function time limit",
+ "when": "later",
+ "say": "My long task gets cut off halfway",
+ "what": "Hosted functions and web requests have a longest allowed running time. Past it the host stops waiting or kills the run, so big imports, video work or slow AI calls fail. Limits differ by host and plan.",
+ "tell": "Look up your host's limit. Answer the request at once, hand long work to a background job or queue, and report progress. Make the job safe to run twice. Raise the limit only when the task fits comfortably inside it.",
+ "words": "timeout 504 gateway killed long running request execution limit cut off",
+ "image": "pictures/function-timeout.svg",
+ "links": [
+  "job-queue",
+  "serverless-function",
+  "cloud-run"
+ ],
+ "url": "https://vercel.com/docs/functions/limitations",
+ "next": [
+  {
+   "ask": "Where can long work run?",
+   "of": [
+    "job-queue",
+    "always-on-process",
+    "cloud-run"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,55 @@
+{
+ "id": "self-hosted-database",
+ "topic": "database-choice",
+ "name": "Self-hosted database",
+ "when": "either",
+ "say": "Run the database on my own server",
+ "what": "You install and run the database yourself. You get control and a flat bill, and also every duty: updates, backups, security, disk space and being woken when it stops.",
+ "tell": "Keep the database off the public internet, use strong passwords and encrypted connections, install updates, and watch disk space. Back up to a different machine automatically and practise a full restore before real users arrive.",
+ "words": "own server vps install yourself docker on premises control cheaper dba",
+ "image": "pictures/self-hosted-database.svg",
+ "url": "https://www.postgresql.org/docs/current/backup.html",
+ "pick": "Pick this if you need control and can look after it.",
+ "links": [
+  "managed-database",
+  "3-2-1-backup-rule"
+ ],
+ "ready": [
+  {
+   "name": "CloudNativePG",
+   "by": "CloudNativePG",
+   "url": "https://cloudnative-pg.io/",
+   "code": "https://github.com/cloudnative-pg/cloudnative-pg",
+   "licence": "Apache-2.0",
+   "note": "Runs PostgreSQL on Kubernetes."
+  },
+  {
+   "name": "Autobase",
+   "by": "Autobase",
+   "url": "https://autobase.tech/",
+   "code": "https://github.com/autobase-tech/autobase",
+   "licence": "MIT",
+   "note": "Postgres setup. Web console not open."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "virtual-private-server",
+    "home-server"
+   ]
+  },
+  {
+   "ask": "What must you set up too?",
+   "of": [
+    "backup",
+    "restore-test",
+    "repl",
+    "connection-pool"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

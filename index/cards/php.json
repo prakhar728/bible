@@ -1,0 +1,34 @@
+{
+ "id": "php",
+ "topic": "language-choice",
+ "name": "PHP",
+ "when": "either",
+ "say": "The one WordPress is built with",
+ "what": "A scripting language made for web pages: the server runs it and sends back the result. Cheap hosting is everywhere. Old habits and old tutorials can lead to insecure code.",
+ "tell": "Use a supported PHP version and Composer. Use prepared statements for every database query, escape output in templates, and keep configuration and secrets outside the public web folder.",
+ "words": "web server hosting backend scripting hypertext language lamp",
+ "image": "pictures/php.svg",
+ "url": "https://www.php.net/manual/en/introduction.php",
+ "links": [
+  "composer-php",
+  "sql-injection"
+ ],
+ "pick": "Pick this for content sites and cheap, ordinary web hosting.",
+ "next": [
+  {
+   "ask": "Which framework?",
+   "of": [
+    "laravel",
+    "symfony"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "pest-php",
+    "phpunit"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

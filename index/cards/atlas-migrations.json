@@ -1,0 +1,39 @@
+{
+ "id": "atlas-migrations",
+ "topic": "orm-tools",
+ "name": "Atlas",
+ "when": "either",
+ "say": "Work out the migration from the schema I want",
+ "what": "Any language · free open-source build: PostgreSQL, MySQL, MariaDB, SQLite. You describe the tables you want and it plans the steps. Linting, rollback, views, triggers and SQL Server need the paid Pro plan.",
+ "tell": "Use Atlas: keep the wanted schema in SQL, HCL or your ORM's models, generate versioned files with atlas migrate diff, and read them before apply. The default installer isn't the open-source build (add --community for that), and Pro is paid after a 30-day trial.",
+ "words": "atlas ariga declarative as code diff plan terraform for databases",
+ "image": "pictures/atlas-migrations.svg",
+ "url": "https://atlasgo.io/community-edition",
+ "links": [
+  "migration-tool",
+  "flyway",
+  "migration"
+ ],
+ "pick": "Pick this to generate migrations from a desired schema.",
+ "ready": [
+  {
+   "name": "Atlas",
+   "by": "Ariga",
+   "url": "https://atlasgo.io",
+   "code": "https://github.com/ariga/atlas",
+   "licence": "Apache-2.0",
+   "note": "Repo builds the smaller open-source edition."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Changing a live app: which method?",
+   "of": [
+    "expand-contract",
+    "zero-downtime-migration"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

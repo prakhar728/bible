@@ -1,0 +1,31 @@
+{
+ "id": "client-routing",
+ "topic": "frontend-frameworks",
+ "name": "Client-side routing",
+ "when": "either",
+ "say": "Change the address without reloading",
+ "what": "JavaScript catches link clicks, swaps the screen and updates the address using the browser’s history. It is quick and keeps your place, but refreshing a deep link fails unless the host is set up for it.",
+ "tell": "Use your framework’s router, not your own. Render real links with href, update the title, move focus and announce the new screen, restore scroll on Back, show a not-found page and make the host return the app for any path.",
+ "words": "history api pushstate back button navigation without refresh spa routes 404 on reload",
+ "image": "pictures/client-routing.svg",
+ "try": {
+  "off": "pictures/client-routing-off.svg",
+  "on": "pictures/client-routing-on.svg",
+  "see": "Press Back after moving. Off, the address never changed. On, it steps back a screen."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/History_API",
+ "links": [
+  "single-page-app",
+  "nested-layout"
+ ],
+ "next": [
+  {
+   "ask": "Which router, if it’s React?",
+   "of": [
+    "react-router",
+    "tanstack-router"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

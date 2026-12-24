@@ -1,0 +1,35 @@
+{
+ "id": "pgvector",
+ "topic": "rag-deep",
+ "name": "pgvector",
+ "when": "either",
+ "say": "Search by meaning inside my Postgres",
+ "what": "A free add-on that lets PostgreSQL store embeddings next to your normal data and find the closest ones. One database to run, though very large sets need care with memory and indexes.",
+ "tell": "Add the vector extension (1.0, or at least 0.8.7 for security fixes), store embeddings in a vector column and add an HNSW index matching your distance. vector indexes up to 2,000 dimensions, halfvec up to 4,000. With filters, check recall and use iterative index scans.",
+ "words": "postgres extension sql vectors database column",
+ "image": "pictures/pgvector.svg",
+ "url": "https://github.com/pgvector/pgvector",
+ "links": [
+  "postgresql",
+  "hnsw",
+  "vector-db"
+ ],
+ "pick": "The safe default if you already use Postgres.",
+ "next": [
+  {
+   "ask": "How should it search?",
+   "of": [
+    "hybrid-search",
+    "semantic-search"
+   ]
+  },
+  {
+   "ask": "How will you check the search?",
+   "of": [
+    "retrieval-eval",
+    "ragas"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

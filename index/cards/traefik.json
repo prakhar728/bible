@@ -1,0 +1,29 @@
+{
+ "id": "traefik",
+ "topic": "containers-ops",
+ "name": "Traefik",
+ "when": "either",
+ "say": "Route to new containers without editing files",
+ "what": "A reverse proxy that watches Docker or Kubernetes and sets up routes as containers appear, with automatic certificates. Giving it access to the Docker socket is powerful and risky.",
+ "tell": "Run Traefik with the Docker or Kubernetes provider and declare routes with labels or route objects. Do not expose services by default, protect the dashboard, limit access to the Docker socket, and persist the certificate storage.",
+ "words": "edge proxy docker auto discovery lets encrypt routes dynamic config",
+ "image": "pictures/traefik.svg",
+ "url": "https://doc.traefik.io/traefik/",
+ "links": [
+  "reverse-proxy",
+  "lb",
+  "caddy"
+ ],
+ "pick": "Pick this when containers come and go and routes should follow.",
+ "ready": [
+  {
+   "name": "Traefik",
+   "by": "Traefik Labs",
+   "url": "https://traefik.io",
+   "code": "https://github.com/traefik/traefik",
+   "licence": "MIT",
+   "note": "Docker and Kubernetes aware."
+  }
+ ],
+ "colour": "#56c7c0"
+}

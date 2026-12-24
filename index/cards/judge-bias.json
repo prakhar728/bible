@@ -1,0 +1,23 @@
+{
+ "id": "judge-bias",
+ "topic": "ai-evals-ops",
+ "name": "Judge bias",
+ "when": "later",
+ "say": "The AI marker keeps picking favourites",
+ "what": "Model graders can prefer the answer shown first, the longer one, or text written by their own model. Scores then move for reasons that have nothing to do with quality.",
+ "tell": "Run each comparison twice with the order swapped and treat disagreement as a tie. Hide which model wrote what, grade with a different model from the one being tested, penalise padding in the instructions, and compare verdicts with human labels.",
+ "words": "position bias verbosity self preference favouritism unfair grading longer answer wins order effect",
+ "image": "pictures/judge-bias.svg",
+ "links": [
+  "llm-as-judge",
+  "pairwise-comparison",
+  "human-review-ai"
+ ],
+ "url": "https://arxiv.org/abs/2306.05685",
+ "try": {
+  "off": "pictures/judge-bias-off.svg",
+  "on": "pictures/judge-bias-on.svg",
+  "see": "Same two answers, then swapped. On, the winner stays the winner."
+ },
+ "colour": "#78cc8f"
+}

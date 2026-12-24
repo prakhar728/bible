@@ -1,0 +1,29 @@
+{
+ "id": "bun-test",
+ "topic": "web-testing-tools",
+ "name": "Bun test",
+ "when": "either",
+ "say": "Test my Bun or Elysia code, built in",
+ "what": "Bun ships with its own test runner for JavaScript and TypeScript, started with bun test. It works much like Jest, but not every Jest feature is there.",
+ "tell": "Bun: write *.test.ts files importing from bun:test and run bun test. For Elysia, call app.handle(new Request('http://localhost/path')) and check the response, with no server running. Check any Jest feature you rely on exists.",
+ "words": "bun:test jest-compatible javascript runner built-in fast watch",
+ "image": "pictures/bun-test.svg",
+ "url": "https://bun.com/docs/test",
+ "pick": "Pick this if the project already runs on Bun.",
+ "links": [
+  "elysia",
+  "bun",
+  "testing-library"
+ ],
+ "next": [
+  {
+   "ask": "Which browser test tool?",
+   "of": [
+    "playwright",
+    "cypress"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "exposed-orm",
+ "topic": "orm-tools",
+ "name": "Exposed",
+ "when": "either",
+ "say": "Kotlin's own way to talk to the database",
+ "what": "Kotlin, often with Ktor · PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, H2. From JetBrains, with a SQL-like style and a lighter object style. The async R2DBC driver is still maturing.",
+ "tell": "Use JetBrains Exposed with its DSL for queries. Run database work inside a transaction block, use a connection pool, and create migration scripts with its migration tools or Flyway instead of creating tables at start-up.",
+ "words": "exposed kotlin jetbrains ktor dsl sql library",
+ "image": "pictures/exposed-orm.svg",
+ "url": "https://www.jetbrains.com/help/exposed/tutorial-get-started-with-exposed.html",
+ "links": [
+  "query-builder",
+  "jooq",
+  "ktor"
+ ],
+ "pick": "Pick this for Kotlin and Ktor.",
+ "ready": [
+  {
+   "name": "Exposed",
+   "by": "JetBrains",
+   "url": "https://www.jetbrains.com/help/exposed/get-started-with-exposed.html",
+   "code": "https://github.com/JetBrains/Exposed",
+   "licence": "Apache-2.0",
+   "note": "Kotlin SQL library from JetBrains."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you change tables?",
+   "of": [
+    "flyway",
+    "atlas-migrations"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "n-plus-1-query",
+    "sql-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

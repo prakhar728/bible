@@ -1,0 +1,30 @@
+{
+ "id": "planetscale",
+ "topic": "database-choice",
+ "name": "PlanetScale",
+ "when": "either",
+ "say": "A hosted database built to grow huge",
+ "what": "A hosting company for Postgres and for MySQL through Vitess, a system that splits data over many servers. It has branching. There is no free plan: you add a card before creating a database.",
+ "tell": "Decide first between Postgres and Vitess (MySQL); they behave differently. Start with the smallest size that fits, use a high-availability plan for real users, and test restores. Shard only when measurements call for it.",
+ "words": "vitess hosted postgres metal neki scaling branching managed",
+ "image": "pictures/planetscale.svg",
+ "url": "https://planetscale.com/docs",
+ "pick": "Pick this when you expect serious traffic and will pay for it.",
+ "links": [
+  "database-branching",
+  "sharding",
+  "mysql"
+ ],
+ "next": [
+  {
+   "ask": "Which tool will your code use?",
+   "of": [
+    "drizzle",
+    "prisma",
+    "kysely",
+    "raw-sql"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

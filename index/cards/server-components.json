@@ -1,0 +1,36 @@
+{
+ "id": "server-components",
+ "topic": "frontend-frameworks",
+ "name": "Server Components",
+ "aka": [
+  "React Server Components",
+  "RSC"
+ ],
+ "when": "either",
+ "say": "Do the heavy stuff where nobody sees it",
+ "what": "React components that run only on the server, at build time or per request, so their code and secrets never reach the browser. They cannot hold state or handle clicks, and support differs between frameworks.",
+ "tell": "Fetch data in server components and pass plain values down; put clicks and state in components marked \"use client\". Treat everything passed to the browser as public, check permissions in every server function, and keep React patched: 2025 brought critical flaws.",
+ "words": "rsc use client zero bundle async fetch secrets",
+ "image": "pictures/server-components.svg",
+ "try": {
+  "off": "pictures/server-components-off.svg",
+  "on": "pictures/server-components-on.svg",
+  "see": "Off, the big library travels to the phone. On, only the finished result does."
+ },
+ "url": "https://react.dev/reference/rsc/server-components",
+ "links": [
+  "server-side-rendering",
+  "hydration"
+ ],
+ "next": [
+  {
+   "ask": "Which framework supports them?",
+   "of": [
+    "nextjs",
+    "react-router",
+    "tanstack-start"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

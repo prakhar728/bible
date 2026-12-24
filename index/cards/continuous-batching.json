@@ -1,0 +1,23 @@
+{
+ "id": "continuous-batching",
+ "topic": "ai-models",
+ "name": "Continuous batching",
+ "when": "later",
+ "say": "Let new users jump into free seats",
+ "what": "The server runs many requests together, and as soon as one finishes, a waiting one takes its place. The hardware stays busy. Without it, short requests wait for the longest one in the group.",
+ "tell": "Use a serving tool that batches this way (vLLM and SGLang do) instead of writing your own loop. Load test with mixed short and long requests and cap concurrent requests to fit memory.",
+ "words": "dynamic batching iteration level scheduling serving throughput",
+ "image": "pictures/continuous-batching.svg",
+ "try": {
+  "off": "pictures/continuous-batching-off.svg",
+  "on": "pictures/continuous-batching-on.svg",
+  "see": "On, a finished row is refilled at once instead of sitting empty."
+ },
+ "url": "https://huggingface.co/docs/transformers/main/en/continuous_batching",
+ "links": [
+  "tokens-per-second",
+  "vllm",
+  "sglang"
+ ],
+ "colour": "#a793f5"
+}

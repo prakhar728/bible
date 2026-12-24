@@ -1,0 +1,58 @@
+{
+ "id": "durable-agent",
+ "topic": "ai-agents-deep",
+ "name": "Durable agent",
+ "when": "later",
+ "say": "If the server restarts, don't start over",
+ "what": "Each finished step is saved, so after a crash, deploy or long wait the run carries on where it was. A step can still run twice, so anything that pays or sends needs protection against repeats.",
+ "tell": "Run the agent on a durable execution engine or a checkpointer backed by a database. Make each model and tool call its own saved step, give side effects an idempotency key, set retry limits, and test by killing the process mid-run.",
+ "words": "durable execution resume crash recovery long running survive deploy workflow engine",
+ "image": "pictures/durable-agent.svg",
+ "url": "https://pydantic.dev/docs/ai/capabilities/durable_execution/overview/",
+ "links": [
+  "agent-checkpoint",
+  "idem"
+ ],
+ "ready": [
+  {
+   "name": "Temporal",
+   "by": "Temporal",
+   "url": "https://docs.temporal.io/temporal",
+   "code": "https://github.com/temporalio/temporal",
+   "licence": "MIT",
+   "note": "Server plus code kits in many languages."
+  },
+  {
+   "name": "DBOS Transact",
+   "by": "DBOS",
+   "url": "https://docs.dbos.dev/",
+   "code": "https://github.com/dbos-inc/dbos-transact-py",
+   "licence": "MIT",
+   "note": "Python library that saves steps in Postgres."
+  }
+ ],
+ "try": {
+  "off": "pictures/durable-agent-off.svg",
+  "on": "pictures/durable-agent-on.svg",
+  "see": "The server blinks off halfway. Watch where each one starts again."
+ },
+ "next": [
+  {
+   "ask": "What keeps the run alive?",
+   "of": [
+    "temporal",
+    "langgraph",
+    "inngest"
+   ]
+  },
+  {
+   "ask": "How do you stop repeat payments?",
+   "of": [
+    "idem",
+    "saga"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "yugabytedb",
+ "topic": "database-choice",
+ "name": "YugabyteDB",
+ "when": "later",
+ "say": "Postgres that spreads over many machines",
+ "what": "A distributed SQL database that reuses PostgreSQL’s query layer and keeps copies across machines. The core database is Apache-2.0. Writes must cross the network, so a single small Postgres is often quicker.",
+ "tell": "Start with 3 nodes and 3 copies. Use the Postgres-style interface, choose keys that spread writes, and keep rows that change together near each other. Check that the Postgres extensions you need are supported, and load-test.",
+ "words": "yugabyte distributed sql postgres compatible ysql scale out multi region",
+ "image": "pictures/yugabytedb.svg",
+ "url": "https://docs.yugabyte.com/stable/faq/general/",
+ "pick": "Pick this for spread-out Postgres with an Apache core.",
+ "links": [
+  "cockroachdb",
+  "sharding",
+  "postgresql"
+ ],
+ "next": [
+  {
+   "ask": "Who runs it?",
+   "of": [
+    "managed-database",
+    "self-hosted-database"
+   ]
+  },
+  {
+   "ask": "Which tool will your code use?",
+   "of": [
+    "prisma",
+    "sqlalchemy",
+    "django-orm",
+    "gorm",
+    "hibernate",
+    "active-record",
+    "typeorm",
+    "ef-core",
+    "raw-sql"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

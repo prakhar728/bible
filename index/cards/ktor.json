@@ -1,0 +1,54 @@
+{
+ "id": "ktor",
+ "topic": "backend-frameworks",
+ "name": "Ktor",
+ "when": "either",
+ "say": "I know Kotlin, let me write the server",
+ "what": "A framework from JetBrains for servers and clients in Kotlin, built to wait on many things at once. You add features as plugins, which keeps it light but leaves more choices to you.",
+ "tell": "Build with Ktor. Install only the plugins you need (routing, JSON, sign-in, status pages), run blocking database calls such as JDBC on Dispatchers.IO, and test routes with testApplication. Ktor's own database guide uses Exposed.",
+ "words": "kotlin server coroutines jetbrains android backend async",
+ "image": "pictures/ktor.svg",
+ "url": "https://ktor.io/docs/welcome.html",
+ "pick": "Pick this for a light server when the team writes Kotlin.",
+ "links": [
+  "spring-boot",
+  "dependency-injection"
+ ],
+ "ready": [
+  {
+   "name": "Ktor",
+   "by": "JetBrains",
+   "url": "https://ktor.io",
+   "code": "https://github.com/ktorio/ktor",
+   "licence": "Apache-2.0",
+   "note": "Kotlin servers and clients."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Talk to the database with?",
+   "of": [
+    "exposed-orm",
+    "jooq",
+    "hibernate",
+    "raw-sql"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "junit",
+    "testcontainers"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "cloud-run",
+    "railway",
+    "fly-io"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

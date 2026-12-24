@@ -1,0 +1,49 @@
+{
+ "id": "gaussian-splatting",
+ "topic": "ai-media",
+ "name": "Gaussian splatting",
+ "when": "either",
+ "say": "Walk around a place I filmed on my phone",
+ "what": "Builds a 3D scene from many photos or video frames as millions of soft coloured blobs you can fly through. It looks very real, but it isn't a clean mesh and files can be large.",
+ "tell": "Film slowly all the way round with plenty of overlap, work out the camera positions, train, then trim stray blobs. Check the code licence: the original Inria code is for research only, while gsplat and Brush are Apache-2.0. Blur faces and plates first.",
+ "words": "3dgs splat scan room capture nerf radiance field photogrammetry 3d scene video",
+ "image": "pictures/gaussian-splatting.svg",
+ "url": "https://en.wikipedia.org/wiki/Gaussian_splatting",
+ "aka": [
+  "3D Gaussian splatting",
+  "3DGS"
+ ],
+ "ready": [
+  {
+   "name": "gsplat",
+   "by": "nerfstudio",
+   "url": "https://github.com/nerfstudio-project/gsplat",
+   "code": "https://github.com/nerfstudio-project/gsplat",
+   "licence": "Apache-2.0",
+   "note": "Python library. Needs an NVIDIA GPU."
+  },
+  {
+   "name": "Brush",
+   "by": "Arthur Brussee",
+   "url": "https://github.com/ArthurBrussee/brush",
+   "code": "https://github.com/ArthurBrussee/brush",
+   "licence": "Apache-2.0",
+   "note": "Trains on Mac, PC and in a browser."
+  },
+  {
+   "name": "SuperSplat",
+   "by": "PlayCanvas",
+   "url": "https://superspl.at/editor",
+   "code": "https://github.com/playcanvas/supersplat",
+   "licence": "MIT",
+   "note": "Edit and share splats in a browser."
+  }
+ ],
+ "links": [
+  "image-to-3d",
+  "360-video",
+  "face-blur"
+ ],
+ "pick": "Pick this to capture a real place from many views.",
+ "colour": "#f98b74"
+}

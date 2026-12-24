@@ -1,0 +1,46 @@
+{
+ "id": "cockroachdb",
+ "topic": "database-choice",
+ "name": "CockroachDB",
+ "when": "later",
+ "say": "SQL that survives a whole server dying",
+ "what": "A SQL database that keeps copies on several machines and speaks PostgreSQL’s protocol. Not every Postgres feature works. It is source-available: free self-hosting has revenue and telemetry conditions.",
+ "tell": "Run at least 3 nodes for failure tolerance, use primary keys that don’t increase in order, and retry transactions that fail with a serialization error. Test your Postgres features on it, and read the licence terms before launch. Prisma 8 has no CockroachDB library yet: stay on version 7.",
+ "words": "cockroach distributed sql newsql postgres compatible multi region resilient",
+ "image": "pictures/cockroachdb.svg",
+ "url": "https://docs.cockroachlabs.com/docs/stable/postgresql-compatibility",
+ "pick": "Pick this when the app must stay up through a lost machine.",
+ "links": [
+  "yugabytedb",
+  "cap-theorem",
+  "multi-region"
+ ],
+ "try": {
+  "off": "pictures/cockroachdb-off.svg",
+  "on": "pictures/cockroachdb-on.svg",
+  "see": "One server dies. Off, the app stops. On, the other copies carry on."
+ },
+ "next": [
+  {
+   "ask": "Who runs it?",
+   "of": [
+    "managed-database",
+    "self-hosted-database"
+   ]
+  },
+  {
+   "ask": "Which tool will your code use?",
+   "of": [
+    "sqlalchemy",
+    "prisma",
+    "django-orm",
+    "gorm",
+    "hibernate",
+    "active-record",
+    "typeorm",
+    "raw-sql"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

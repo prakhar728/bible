@@ -1,0 +1,39 @@
+{
+ "id": "celery",
+ "topic": "backend-frameworks",
+ "name": "Celery",
+ "when": "either",
+ "say": "Run slow Python jobs in the background",
+ "what": "The long-standing task queue for Python: your app sends a task through a broker such as Redis or RabbitMQ and separate workers run it. It is powerful, with many settings, and does not support Windows.",
+ "tell": "Use Celery with a Redis or RabbitMQ broker. Pass ids, not whole objects, make tasks safe to run twice, set time limits and a retry limit, and run a single beat process if you need a timetable.",
+ "words": "python task worker broker rabbitmq redis background scheduled beat",
+ "image": "pictures/celery.svg",
+ "url": "https://docs.celeryq.dev/en/stable/getting-started/introduction.html",
+ "pick": "The established choice for background work in Python.",
+ "links": [
+  "job-queue",
+  "cron-job",
+  "idem"
+ ],
+ "ready": [
+  {
+   "name": "Celery",
+   "by": "Celery team",
+   "url": "https://docs.celeryq.dev",
+   "code": "https://github.com/celery/celery",
+   "licence": "BSD-3-Clause",
+   "note": "Python task queue."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "railway",
+    "render-host",
+    "fly-io"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

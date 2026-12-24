@@ -1,0 +1,51 @@
+{
+ "id": "structured-logging",
+ "topic": "observability",
+ "name": "Structured logging",
+ "when": "now",
+ "say": "Make my logs searchable, not a wall of text",
+ "what": "Each log line is written as named fields, often JSON, so you can filter by user, request or error. Field names that differ between services spoil the search.",
+ "tell": "Log one JSON object per line with time, level, message, service and request ID, using the same field names everywhere. Put changing values in fields, not inside the message. Never log passwords or tokens.",
+ "words": "logs fields key value search filter parse machine readable",
+ "image": "pictures/structured-logging.svg",
+ "try": {
+  "off": "pictures/structured-logging-off.svg",
+  "on": "pictures/structured-logging-on.svg",
+  "see": "Both search for one user. Off, a wall of text. On, their lines light up."
+ },
+ "url": "https://opentelemetry.io/docs/concepts/signals/logs/",
+ "ready": [
+  {
+   "name": "Pino",
+   "by": "Pino team",
+   "url": "https://getpino.io",
+   "code": "https://github.com/pinojs/pino",
+   "licence": "MIT",
+   "note": "JSON logs for Node.js."
+  },
+  {
+   "name": "zap",
+   "by": "Uber",
+   "url": "https://pkg.go.dev/go.uber.org/zap",
+   "code": "https://github.com/uber-go/zap",
+   "licence": "MIT",
+   "note": "Fast structured logs for Go."
+  }
+ ],
+ "links": [
+  "logging",
+  "correlation-id",
+  "log-level"
+ ],
+ "pick": "Pick this first: it is cheap and every log tool understands it.",
+ "next": [
+  {
+   "ask": "Where do the lines go?",
+   "of": [
+    "loki",
+    "signoz"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

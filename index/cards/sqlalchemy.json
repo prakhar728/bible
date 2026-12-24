@@ -1,0 +1,46 @@
+{
+ "id": "sqlalchemy",
+ "topic": "orm-tools",
+ "name": "SQLAlchemy",
+ "when": "either",
+ "say": "Python database code that can grow big",
+ "what": "Python · PostgreSQL, MySQL, MariaDB, SQLite, Oracle, SQL Server, with more through add-ons. An ORM on top of a full query toolkit, so you can drop lower when needed. There is a lot to learn.",
+ "tell": "Use SQLAlchemy 2.0 style. Open one Session per request and close it, choose how relations load (selectinload for lists) so loops don't fire extra queries, and manage table changes with Alembic.",
+ "words": "sqlalchemy python core session declarative models",
+ "image": "pictures/sqlalchemy.svg",
+ "url": "https://docs.sqlalchemy.org/en/20/intro.html",
+ "links": [
+  "orm",
+  "sqlmodel",
+  "alembic"
+ ],
+ "pick": "Pick this for Python outside Django. The safe default.",
+ "ready": [
+  {
+   "name": "SQLAlchemy",
+   "by": "SQLAlchemy",
+   "url": "https://www.sqlalchemy.org/",
+   "code": "https://github.com/sqlalchemy/sqlalchemy",
+   "licence": "MIT",
+   "note": "The long-standing choice for Python."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you change tables?",
+   "of": [
+    "alembic",
+    "atlas-migrations"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "n-plus-1-query",
+    "sql-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

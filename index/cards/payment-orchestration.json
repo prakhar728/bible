@@ -1,0 +1,33 @@
+{
+ "id": "payment-orchestration",
+ "topic": "payment-providers",
+ "name": "Payment orchestration",
+ "when": "later",
+ "say": "Use two payment companies and switch between",
+ "what": "A layer that connects several payment providers behind one integration and routes each payment by rules, with a backup if one fails. It adds another system that can break, so small shops rarely need it.",
+ "tell": "Start with one provider. Add orchestration when outages, countries or acceptance rates make a second one worth it: route by country, currency and method, retry elsewhere only after a clear failure (never an unknown one), and reconcile every provider.",
+ "words": "multiple psp gateway smart processor multiprocessor",
+ "image": "pictures/payment-orchestration.svg",
+ "links": [
+  "hyperswitch",
+  "fallback",
+  "reconciliation"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Payment_orchestration",
+ "ready": [
+  {
+   "name": "Hyperswitch",
+   "by": "Juspay",
+   "url": "https://docs.hyperswitch.io",
+   "code": "https://github.com/juspay/hyperswitch",
+   "licence": "Apache-2.0",
+   "note": "Open-source routing across processors."
+  }
+ ],
+ "try": {
+  "off": "pictures/payment-orchestration-off.svg",
+  "on": "pictures/payment-orchestration-on.svg",
+  "see": "One company goes down. Off, the sale fails. On, it takes the other road."
+ },
+ "colour": "#78cc8f"
+}

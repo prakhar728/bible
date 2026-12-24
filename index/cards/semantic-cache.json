@@ -1,0 +1,33 @@
+{
+ "id": "semantic-cache",
+ "topic": "ai-evals-ops",
+ "name": "Semantic cache",
+ "when": "later",
+ "say": "Reuse answers to questions asked before",
+ "what": "Saves answers and returns one when a new question means nearly the same thing, skipping the model call. A too-loose match gives a confident answer to the wrong question.",
+ "tell": "Embed each question, and reuse a saved answer only above a strict similarity bar you tested on look-alike questions that need different answers. Separate the cache by user and permissions, expire entries, and clear it when sources, prompt or model change.",
+ "words": "save api calls reuse similar answers match by meaning cheaper faster repeated questions",
+ "image": "pictures/semantic-cache.svg",
+ "links": [
+  "cache",
+  "prompt-caching",
+  "embeddings"
+ ],
+ "url": "https://docs.redisvl.com/en/latest/user_guide/03_llmcache.html",
+ "ready": [
+  {
+   "name": "RedisVL",
+   "by": "Redis",
+   "url": "https://docs.redisvl.com/en/latest/user_guide/03_llmcache.html",
+   "code": "https://github.com/redis/redis-vl-python",
+   "licence": "MIT",
+   "note": "Python SemanticCache. Needs Redis."
+  }
+ ],
+ "try": {
+  "off": "pictures/semantic-cache-off.svg",
+  "on": "pictures/semantic-cache-on.svg",
+  "see": "A question asked before. On, the saved answer returns without the model."
+ },
+ "colour": "#78cc8f"
+}

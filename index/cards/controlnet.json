@@ -1,0 +1,49 @@
+{
+ "id": "controlnet",
+ "topic": "ai-media",
+ "name": "ControlNet",
+ "when": "either",
+ "say": "Same pose as this, but a new person",
+ "what": "An add-on that makes a picture follow a guide: a stick-figure pose, an edge drawing or a depth map. Words still set the look. Each kind of guide needs a ControlNet made for your base model.",
+ "tell": "Take a guide picture, turn it into the control image (edges, depth or pose) and pass it to a ControlNet that matches the base model. Offer a control strength slider and check the licence of the base model and the ControlNet.",
+ "words": "pose control openpose canny edge depth map composition layout guide stick figure copy pose",
+ "image": "pictures/controlnet.svg",
+ "try": {
+  "off": "pictures/controlnet-off.svg",
+  "on": "pictures/controlnet-on.svg",
+  "see": "The same pose guide. On, the person takes that pose. Off, they just stand."
+ },
+ "url": "https://huggingface.co/docs/diffusers/using-diffusers/controlnet",
+ "links": [
+  "image-to-image",
+  "pose-estimation"
+ ],
+ "ready": [
+  {
+   "name": "ComfyUI",
+   "by": "Comfy Org",
+   "url": "https://docs.comfy.org/",
+   "code": "https://github.com/Comfy-Org/ComfyUI",
+   "licence": "GPL-3.0",
+   "note": "GPL. Node graph. Model licences vary."
+  },
+  {
+   "name": "Diffusers",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/docs/diffusers/index",
+   "code": "https://github.com/huggingface/diffusers",
+   "licence": "Apache-2.0",
+   "note": "Python. Check each model's licence."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "comfyui",
+    "diffusers"
+   ]
+  }
+ ],
+ "colour": "#f98b74"
+}

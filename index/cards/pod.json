@@ -1,0 +1,18 @@
+{
+ "id": "pod",
+ "topic": "containers-ops",
+ "name": "Pod",
+ "when": "later",
+ "say": "Two programs that must live side by side",
+ "what": "The smallest thing Kubernetes runs: one container, or a few tightly joined ones sharing a network address and storage. Pods are disposable: a replacement is a new pod, and files kept only inside the old one are gone.",
+ "tell": "Run one main container per pod; add another only if it must share the pod’s network or files. Don’t create bare pods for long-running apps: use a controller such as a Deployment so they are replaced. Keep data outside the pod.",
+ "words": "k8s unit container group shared network ephemeral kubectl",
+ "image": "pictures/pod.svg",
+ "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+ "links": [
+  "deployment-k8s",
+  "sidecar",
+  "init-container"
+ ],
+ "colour": "#56c7c0"
+}

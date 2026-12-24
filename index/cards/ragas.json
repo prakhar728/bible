@@ -1,0 +1,29 @@
+{
+ "id": "ragas",
+ "topic": "rag-deep",
+ "name": "Ragas",
+ "when": "either",
+ "say": "Score my document answers automatically",
+ "what": "A free Python library that grades both halves: whether the right passages came back and whether the answer sticks to them. Many scores are judged by another model, so they cost money and can be wrong.",
+ "tell": "Use Ragas metrics such as context recall, context precision and faithfulness on a fixed question set. Spot-check the judge's scores by hand, keep the judge model fixed between runs, and compare trends, not single numbers. It sends usage data unless RAGAS_DO_NOT_TRACK=true.",
+ "words": "evaluation library faithfulness relevancy llm judge scores test",
+ "image": "pictures/ragas.svg",
+ "url": "https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/",
+ "links": [
+  "retrieval-eval",
+  "llm-as-judge",
+  "evals"
+ ],
+ "pick": "Pick this for ready-made scores made for document question answering.",
+ "ready": [
+  {
+   "name": "Ragas",
+   "by": "Vibrant Labs",
+   "url": "https://docs.ragas.io/",
+   "code": "https://github.com/vibrantlabsai/ragas",
+   "licence": "Apache-2.0",
+   "note": "Python. Needs a model to judge most scores."
+  }
+ ],
+ "colour": "#56c7c0"
+}

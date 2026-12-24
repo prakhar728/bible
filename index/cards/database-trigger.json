@@ -1,0 +1,23 @@
+{
+ "id": "database-trigger",
+ "topic": "orm-tools",
+ "name": "Trigger",
+ "when": "later",
+ "say": "Do this whenever a row changes",
+ "what": "A rule in the database that runs a function on insert, update or delete, whoever made the change. Handy for audit logs, but it is hidden from the app code and can surprise or slow you.",
+ "tell": "Use triggers for things that must happen on every write, such as audit rows or updated_at. Keep them short, avoid chains of triggers, define them in migrations, and remember a failing trigger undoes the whole change.",
+ "words": "database trigger on insert update delete updated_at automatic",
+ "image": "pictures/database-trigger.svg",
+ "url": "https://www.postgresql.org/docs/current/trigger-definition.html",
+ "links": [
+  "stored-procedure",
+  "transaction",
+  "audit-log"
+ ],
+ "try": {
+  "off": "pictures/database-trigger-off.svg",
+  "on": "pictures/database-trigger-on.svg",
+  "see": "A price is edited by hand. Off, nothing records it. On, the database writes a log line."
+ },
+ "colour": "#a793f5"
+}

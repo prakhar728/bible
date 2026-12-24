@@ -1,0 +1,40 @@
+{
+ "id": "netlify",
+ "topic": "cloud-hosts",
+ "name": "Netlify",
+ "when": "either",
+ "say": "Put my site online straight from Git",
+ "what": "A host for websites: it builds from your repository, serves the pages worldwide, gives previews and runs small server functions. Plans come with monthly credits, and sites can be paused when they run out.",
+ "tell": "Connect the repository, set the build command and publish folder, and check the deploy preview before merging. Keep normal functions short (60 seconds at most) and use background functions for longer work. Watch credit use.",
+ "words": "jamstack static site host deploy previews forms frontend drag and drop publish",
+ "image": "pictures/netlify.svg",
+ "pick": "Pick this for a mostly static site that needs previews and forms.",
+ "links": [
+  "preview-deployment",
+  "vercel",
+  "static-hosting"
+ ],
+ "url": "https://docs.netlify.com/deploy/deploy-overview/",
+ "next": [
+  {
+   "ask": "Where will your data live?",
+   "of": [
+    "serverless-database",
+    "relational-database",
+    "object-storage"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could catch you out?",
+   "of": [
+    "function-timeout",
+    "ephemeral-filesystem",
+    "free-tier",
+    "vendor-lock-in"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

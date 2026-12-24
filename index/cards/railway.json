@@ -1,0 +1,39 @@
+{
+ "id": "railway",
+ "topic": "cloud-hosts",
+ "name": "Railway",
+ "when": "either",
+ "say": "Run my app and database in one place, easily",
+ "what": "A platform where your services and databases sit together in one project, deployed from a repository or a container image. You pay for what they use. On the free plan, quiet services go to sleep.",
+ "tell": "Create one service for each part (web, worker, database), connect them with reference variables over the private network, attach a volume to anything that stores files, and set up backups. Set a usage limit or alert.",
+ "words": "railway app paas deploy database bot hosting projects canvas",
+ "image": "pictures/railway.svg",
+ "pick": "Pick this to get a web app, worker and database up quickly.",
+ "links": [
+  "platform-as-a-service",
+  "render-host",
+  "persistent-volume"
+ ],
+ "url": "https://docs.railway.com/platform",
+ "next": [
+  {
+   "ask": "Where will your data live?",
+   "of": [
+    "serverless-database",
+    "relational-database",
+    "object-storage"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could catch you out?",
+   "of": [
+    "cold-start",
+    "ephemeral-filesystem",
+    "free-tier"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "single-page-app",
+ "topic": "frontend-frameworks",
+ "name": "Single-page app",
+ "when": "either",
+ "say": "No white flash when you click around",
+ "what": "One page loads once, then JavaScript redraws the screen as you move about. It feels like an app. The first load can be slow, search engines may see little, and you must handle the back button and addresses yourself.",
+ "tell": "Use a router so every screen has its own address and Back works. Configure the host to serve the app’s HTML for unknown paths. Split code by route, show loading and error states, move focus on each screen change and update the page title.",
+ "words": "spa client side app no reload feels like an app dynamic rewriting",
+ "image": "pictures/single-page-app.svg",
+ "try": {
+  "off": "pictures/single-page-app-off.svg",
+  "on": "pictures/single-page-app-on.svg",
+  "see": "Click a tab. Off, the whole page goes white and returns. On, only the middle changes."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Glossary/SPA",
+ "links": [
+  "client-routing",
+  "multi-page-app"
+ ],
+ "pick": "Pick this for tools people stay in, such as dashboards.",
+ "next": [
+  {
+   "ask": "Build it with what?",
+   "of": [
+    "react",
+    "vue",
+    "svelte",
+    "angular",
+    "solidjs"
+   ]
+  },
+  {
+   "ask": "Which router, if it’s React?",
+   "of": [
+    "react-router",
+    "tanstack-router"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "static-hosting",
+    "netlify",
+    "vercel"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

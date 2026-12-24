@@ -1,0 +1,33 @@
+{
+ "id": "card-present",
+ "topic": "payment-providers",
+ "name": "Card reader",
+ "when": "either",
+ "say": "A little machine to take cards in my shop",
+ "what": "A terminal that reads a card or phone by tap, chip or swipe when the buyer is standing there. It links to your app or till through the payment company, and each reader works only with its own provider.",
+ "tell": "Use the provider's certified reader and SDK, never a card typed into your own screen. Start the payment from your server or till with the amount, show clear success or failure, and decide what staff do when the network drops.",
+ "words": "payment pos machine and pin swipe contactless dongle",
+ "image": "pictures/card-present.svg",
+ "links": [
+  "tap-to-pay",
+  "pci-dss"
+ ],
+ "url": "https://docs.stripe.com/terminal",
+ "aka": [
+  "Payment terminal"
+ ],
+ "pick": "Pick this for a counter taking cards all day.",
+ "next": [
+  {
+   "ask": "Which payment company?",
+   "of": [
+    "square",
+    "stripe",
+    "adyen",
+    "mollie",
+    "razorpay"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

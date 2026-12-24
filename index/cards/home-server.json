@@ -1,0 +1,39 @@
+{
+ "id": "home-server",
+ "topic": "cloud-hosts",
+ "name": "Home server",
+ "when": "either",
+ "say": "Host it on an old computer at home",
+ "what": "A computer in your home that stays on and serves your apps or files. No rent and the data stays with you, but power cuts, your internet line, noise, updates and security are all your problem.",
+ "tell": "Use a machine that can stay on, install a server system, turn on automatic updates and backups kept outside the house. Prefer a private network or tunnel to opening router ports, and check your internet provider allows hosting.",
+ "words": "old laptop pi homelab self hosting at home nas",
+ "image": "pictures/home-server.svg",
+ "pick": "Pick this to learn, or for things only your household uses.",
+ "links": [
+  "virtual-private-server",
+  "mesh-vpn",
+  "cloudflare-tunnel"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Home_server",
+ "next": [
+  {
+   "ask": "How will you reach it?",
+   "of": [
+    "mesh-vpn",
+    "cloudflare-tunnel",
+    "port-forwarding",
+    "dynamic-dns"
+   ]
+  },
+  {
+   "ask": "What puts your apps on it?",
+   "of": [
+    "coolify",
+    "dokku",
+    "kamal"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

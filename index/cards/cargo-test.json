@@ -1,0 +1,29 @@
+{
+ "id": "cargo-test",
+ "topic": "web-testing-tools",
+ "name": "cargo test",
+ "when": "now",
+ "say": "Test my Rust code, built in",
+ "what": "Rust’s build tool runs tests itself: mark a function #[test] and run cargo test. It also runs the examples in your doc comments. Tests run in parallel, so shared files or ports can clash.",
+ "tell": "Rust: put unit tests in a #[cfg(test)] module next to the code and integration tests in the tests/ folder. Use assert_eq!, return Result where it reads better, and run cargo test in CI.",
+ "words": "rust testing #[test] doc tests crate built in",
+ "image": "pictures/cargo-test.svg",
+ "url": "https://doc.rust-lang.org/book/ch11-01-writing-tests.html",
+ "pick": "The default for Rust: comes with Cargo.",
+ "links": [
+  "unit-test",
+  "integration-test"
+ ],
+ "next": [
+  {
+   "ask": "Add which helper?",
+   "of": [
+    "proptest",
+    "insta-rust",
+    "testcontainers"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

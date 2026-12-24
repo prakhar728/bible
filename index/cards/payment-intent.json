@@ -1,0 +1,23 @@
+{
+ "id": "payment-intent",
+ "topic": "payment-providers",
+ "name": "Payment intent",
+ "when": "now",
+ "say": "Don't charge them twice if they click again",
+ "what": "One record on the payment company's side for one thing being bought. It moves through states such as needs approval, processing and succeeded, so retries and bank checks stay attached to the same payment.",
+ "tell": "Create one intent per order on the server, store its id on the order, and reuse it if the buyer retries. Send an idempotency key when creating it, pass the browser only its client secret, and act on its final status from a webhook. Stripe calls it PaymentIntent.",
+ "words": "paymentintent payment order object status lifecycle client secret double charge",
+ "image": "pictures/payment-intent.svg",
+ "links": [
+  "idem",
+  "payment-webhook",
+  "three-d-secure"
+ ],
+ "url": "https://docs.stripe.com/payments/payment-intents",
+ "try": {
+  "off": "pictures/payment-intent-off.svg",
+  "on": "pictures/payment-intent-on.svg",
+  "see": "They press Pay twice. Off, two charges. On, one payment, charged once."
+ },
+ "colour": "#78cc8f"
+}

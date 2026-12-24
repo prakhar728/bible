@@ -1,0 +1,18 @@
+{
+ "id": "vector-dimensions",
+ "topic": "rag-deep",
+ "name": "Vector dimensions",
+ "when": "later",
+ "say": "How long should each list of numbers be?",
+ "what": "The count of numbers in each embedding. More can hold more detail but takes more storage and time. Some models are trained so you can cut the list short and lose little.",
+ "tell": "Use the size your embedding model produces, and check your database's index limit. Shorten only if the model supports it (Matryoshka embeddings), re-normalise if it says to, and compare recall before and after. One index holds one size from one model.",
+ "words": "embedding size length 768 1536 matryoshka truncate storage cost",
+ "image": "pictures/vector-dimensions.svg",
+ "url": "https://sbert.net/examples/sentence_transformer/training/matryoshka/README.html",
+ "links": [
+  "embeddings",
+  "vector-quantisation",
+  "embedding-model"
+ ],
+ "colour": "#56c7c0"
+}

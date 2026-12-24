@@ -1,0 +1,39 @@
+{
+ "id": "drizzle",
+ "topic": "orm-tools",
+ "name": "Drizzle",
+ "when": "either",
+ "say": "TypeScript queries that look like SQL",
+ "what": "TypeScript · PostgreSQL, MySQL, SQLite (SQL Server and CockroachDB in the 1.0 pre-release). Tables are written in TypeScript and queries read like SQL. Small, but you need to know some SQL.",
+ "tell": "Use Drizzle ORM with the schema in TypeScript. Generate SQL migration files with drizzle-kit and commit them; keep drizzle-kit push for throwaway databases. Check which version you install: 1.0 was still a release candidate in December 2026.",
+ "words": "drizzle sql-like serverless edge drizzle-kit javascript lightweight",
+ "image": "pictures/drizzle.svg",
+ "url": "https://orm.drizzle.team/docs/overview",
+ "links": [
+  "orm",
+  "kysely",
+  "prisma"
+ ],
+ "pick": "Pick this if you know SQL and want it typed, with little magic.",
+ "ready": [
+  {
+   "name": "Drizzle ORM",
+   "by": "Drizzle Team",
+   "url": "https://orm.drizzle.team/docs/overview",
+   "code": "https://github.com/drizzle-team/drizzle-orm",
+   "licence": "Apache-2.0",
+   "note": "TypeScript, close to plain SQL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "n-plus-1-query",
+    "sql-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "sync-engine",
+ "topic": "database-choice",
+ "name": "Sync engine",
+ "when": "later",
+ "say": "Keep every screen’s copy up to date",
+ "what": "Keeps a local copy of data on each device and sends changes both ways or one way, so screens update without reloading. You must still decide who may see what and how clashing edits end.",
+ "tell": "Sync only the rows each user is allowed to see, check every write on the server, and decide the rule for two edits to the same thing. Show what is waiting to upload, and test with the network cut.",
+ "words": "realtime client copy live updates local first offline sync layer",
+ "image": "pictures/sync-engine.svg",
+ "url": "https://docs.powersync.com/intro/powersync-philosophy",
+ "links": [
+  "local-first",
+  "offline-queue"
+ ],
+ "try": {
+  "off": "pictures/sync-engine-off.svg",
+  "on": "pictures/sync-engine-on.svg",
+  "see": "One device adds an item. Off, the other stays stale. On, it appears."
+ },
+ "next": [
+  {
+   "ask": "Which one?",
+   "of": [
+    "powersync",
+    "electric-sql",
+    "convex",
+    "firestore"
+   ]
+  },
+  {
+   "ask": "What about clashing edits?",
+   "of": [
+    "conflict-resolution",
+    "crdt"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

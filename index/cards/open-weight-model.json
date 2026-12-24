@@ -1,0 +1,47 @@
+{
+ "id": "open-weight-model",
+ "topic": "ai-models",
+ "name": "Open-weight model",
+ "when": "either",
+ "say": "A model I can download and run myself",
+ "what": "The trained numbers are published, so you can run or fine-tune the model on machines you choose. It is not the same as open source: training data and code are often missing, and the licence may limit use.",
+ "tell": "Choose an open-weight model only after reading its licence and model card. Download from the publisher's own account, prefer safetensors or GGUF files over ones that can run code, and record the exact revision you use.",
+ "words": "open source llm download weights free model self host llama qwen mistral",
+ "image": "pictures/open-weight-model.svg",
+ "url": "https://opensource.org/ai/open-weights",
+ "pick": "Pick this to control where it runs or to change the model.",
+ "links": [
+  "hugging-face",
+  "closed-model"
+ ],
+ "next": [
+  {
+   "ask": "Whose computer runs it?",
+   "of": [
+    "inference-provider",
+    "model-as-a-service",
+    "local-models",
+    "self-hosted-model",
+    "gpu-rental",
+    "on-device-model",
+    "browser-inference"
+   ]
+  },
+  {
+   "ask": "How do you check quality?",
+   "of": [
+    "eval-dataset",
+    "regression-eval"
+   ]
+  },
+  {
+   "ask": "Can you use it for this?",
+   "of": [
+    "model-licence",
+    "model-card"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "cardinality",
+ "topic": "observability",
+ "name": "High cardinality",
+ "aka": [
+  "Cardinality explosion"
+ ],
+ "when": "later",
+ "say": "Why did my monitoring bill explode?",
+ "what": "Too many different values in a metric label, such as user IDs. Every new combination becomes its own series to store, so memory and cost can grow enormously.",
+ "tell": "Label metrics only with values from a small fixed set: method, route pattern, status. Put user IDs, emails and full URLs in logs or traces instead. Watch the number of series and review new labels.",
+ "words": "label explosion too many series cost memory unbounded tags user id slow",
+ "image": "pictures/cardinality.svg",
+ "url": "https://prometheus.io/docs/practices/naming/",
+ "links": [
+  "metrics",
+  "prometheus",
+  "loki"
+ ],
+ "colour": "#f5a25d"
+}

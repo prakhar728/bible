@@ -1,0 +1,38 @@
+{
+ "id": "heroku",
+ "topic": "cloud-hosts",
+ "name": "Heroku",
+ "when": "either",
+ "say": "The git push and it's live one",
+ "what": "The long-running platform where you push code and it runs in containers called dynos. Salesforce still maintains it, but has limited new Enterprise contracts. Files written by a dyno disappear, and web requests are cut off after 30 seconds.",
+ "tell": "Declare processes in a Procfile, store settings as config vars, keep data in a database add-on and files in object storage, and move work longer than 30 seconds to a worker. Read Heroku's status update before starting a new long-term project.",
+ "words": "dynos procfile buildpacks salesforce classic paas addons",
+ "image": "pictures/heroku.svg",
+ "pick": "Pick this if your team already knows it or runs apps on it.",
+ "links": [
+  "platform-as-a-service",
+  "render-host",
+  "job-queue"
+ ],
+ "url": "https://www.heroku.com/blog/an-update-on-heroku/",
+ "next": [
+  {
+   "ask": "Where will your data live?",
+   "of": [
+    "serverless-database",
+    "relational-database",
+    "object-storage"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could catch you out?",
+   "of": [
+    "ephemeral-filesystem",
+    "vendor-lock-in"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

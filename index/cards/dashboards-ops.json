@@ -1,0 +1,45 @@
+{
+ "id": "dashboards-ops",
+ "topic": "observability",
+ "name": "Service dashboard",
+ "when": "later",
+ "say": "One screen that shows if everything is OK",
+ "what": "A page of live graphs about one service, ordered so trouble shows at a glance. Crammed or never-pruned dashboards get ignored, and a dashboard nobody is looking at warns nobody.",
+ "tell": "One dashboard per service: put user-facing rate, errors and latency first, resources below, with units, time range and release markers. Delete unused panels, and keep alerts separate from looking.",
+ "words": "monitoring screen wallboard graphs status at a glance ops tv overview",
+ "image": "pictures/dashboards-ops.svg",
+ "url": "https://grafana.com/docs/grafana/latest/visualizations/dashboards/build-dashboards/best-practices/",
+ "ready": [
+  {
+   "name": "Perses",
+   "by": "Perses project",
+   "url": "https://perses.dev",
+   "code": "https://github.com/perses/perses",
+   "licence": "Apache-2.0",
+   "note": "Dashboards as code. A newer CNCF project."
+  }
+ ],
+ "links": [
+  "alert-rule",
+  "release-tracking",
+  "status-page"
+ ],
+ "next": [
+  {
+   "ask": "What goes on it?",
+   "of": [
+    "golden-signals",
+    "red-method",
+    "use-method"
+   ]
+  },
+  {
+   "ask": "What draws it?",
+   "of": [
+    "grafana",
+    "signoz"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

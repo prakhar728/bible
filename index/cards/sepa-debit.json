@@ -1,0 +1,28 @@
+{
+ "id": "sepa-debit",
+ "topic": "payment-providers",
+ "name": "SEPA Direct Debit",
+ "when": "either",
+ "say": "Take it from their euro bank account",
+ "what": "You pull money from a euro bank account after the payer signs a mandate. Good for subscriptions, but slow to confirm, and the payer can take it back for eight weeks without giving a reason.",
+ "tell": "Show the mandate text and store the acceptance. Treat the payment as pending for days, not paid. Payers can dispute without reason for 8 weeks, and as unauthorised for up to 13 months. Follow your provider's notice rules before each debit.",
+ "words": "sepa sdd iban mandate euro recurring bank debit europe",
+ "image": "pictures/sepa-debit.svg",
+ "links": [
+  "subscription",
+  "chargeback"
+ ],
+ "url": "https://docs.stripe.com/payments/sepa-debit",
+ "pick": "Pick this for repeat euro payments where a few days' wait is fine.",
+ "next": [
+  {
+   "ask": "Which payment company?",
+   "of": [
+    "mollie",
+    "stripe",
+    "adyen"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

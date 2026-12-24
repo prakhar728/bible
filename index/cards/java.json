@@ -1,0 +1,36 @@
+{
+ "id": "java",
+ "topic": "language-choice",
+ "name": "Java",
+ "when": "either",
+ "say": "The big one companies run on",
+ "what": "A typed language that runs on the Java Virtual Machine, so the same build works on many systems. Huge libraries and long-term support. It can feel wordy, and apps may start slowly and use more memory.",
+ "tell": "Target a long-term support Java release. Build with Gradle or Maven using the wrapper script. Prefer immutable records for plain data, and consider virtual threads for code that mostly waits.",
+ "words": "jvm openjdk enterprise backend android object oriented language virtual machine",
+ "image": "pictures/java.svg",
+ "url": "https://en.wikipedia.org/wiki/Java_(programming_language)",
+ "links": [
+  "maven-gradle",
+  "garbage-collection",
+  "kotlin"
+ ],
+ "pick": "Pick this for large, long-lived systems or a team that knows Java.",
+ "next": [
+  {
+   "ask": "Which framework?",
+   "of": [
+    "spring-boot",
+    "quarkus"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "junit",
+    "mockito",
+    "testcontainers"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

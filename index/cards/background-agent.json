@@ -1,0 +1,45 @@
+{
+ "id": "background-agent",
+ "topic": "ai-agents-deep",
+ "name": "Background agent",
+ "when": "later",
+ "say": "Work on it while I'm away",
+ "what": "The run happens on a server, not in your open window, and tells you when it's done or needs you. Good for long jobs. You won't see a wrong turn as it happens, so limits and review matter.",
+ "tell": "Start the run as a background job with an id. Save progress, expose status and cancel, notify when it finishes, fails or needs approval, set time and cost limits, and have it leave a reviewable result rather than change live things.",
+ "words": "async agent runs later overnight long task notify me cloud agent",
+ "image": "pictures/background-agent.svg",
+ "url": "https://developers.openai.com/api/docs/guides/background",
+ "links": [
+  "job-queue",
+  "background-task",
+  "durable-agent"
+ ],
+ "next": [
+  {
+   "ask": "What runs it in the background?",
+   "of": [
+    "job-queue",
+    "durable-agent",
+    "scheduled-task"
+   ]
+  },
+  {
+   "ask": "How does it tell you it is done?",
+   "of": [
+    "webhook",
+    "server-sent-events",
+    "push-notification"
+   ]
+  },
+  {
+   "ask": "How do you keep it in bounds?",
+   "of": [
+    "agent-stop-condition",
+    "human-approval",
+    "tool-permission",
+    "agent-sandbox"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

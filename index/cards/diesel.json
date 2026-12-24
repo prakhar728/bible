@@ -1,0 +1,39 @@
+{
+ "id": "diesel",
+ "topic": "orm-tools",
+ "name": "Diesel",
+ "when": "either",
+ "say": "Rust queries the compiler can check",
+ "what": "Rust · PostgreSQL, MySQL, MariaDB, SQLite. An ORM and query builder where many mistakes stop the build. Its errors can be long, and async use needs the separate diesel-async crate.",
+ "tell": "Use Diesel. Manage tables with diesel migration (up.sql and down.sql), keep the generated schema.rs committed, and in an async server use diesel-async or run queries on a blocking thread.",
+ "words": "diesel rust schema.rs dsl compile errors typed crate postgres",
+ "image": "pictures/diesel.svg",
+ "url": "https://diesel.rs/guides/getting-started",
+ "links": [
+  "seaorm",
+  "sqlx-rust",
+  "orm"
+ ],
+ "pick": "Pick this in Rust for the strictest compile-time checks.",
+ "ready": [
+  {
+   "name": "Diesel",
+   "by": "Diesel team",
+   "url": "https://diesel.rs",
+   "code": "https://github.com/diesel-rs/diesel",
+   "licence": "Apache-2.0",
+   "note": "Rust ORM and query builder."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "n-plus-1-query",
+    "sql-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

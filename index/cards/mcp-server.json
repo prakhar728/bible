@@ -1,0 +1,69 @@
+{
+ "id": "mcp-server",
+ "topic": "ai-agents-deep",
+ "name": "MCP server",
+ "when": "later",
+ "say": "Make my app something AI can plug into",
+ "what": "A small program that offers your app's tools and data to AI apps through the Model Context Protocol. It runs on the user's machine or on the web. Whoever connects it lets a model act through it.",
+ "tell": "Offer a few task-shaped tools (plus resources for read-only data). Use stdio for a local server and Streamable HTTP with sign-in for a remote one; in a stdio server never print to standard output. Check every input, give least access, and try it in MCP Inspector.",
+ "words": "connector expose tools integrate with chat assistants",
+ "image": "pictures/mcp-server.svg",
+ "url": "https://modelcontextprotocol.io/docs/2026-07-28/learn/server-concepts",
+ "links": [
+  "mcp",
+  "tool-design",
+  "mcp-client"
+ ],
+ "ready": [
+  {
+   "name": "MCP Python SDK",
+   "by": "Model Context Protocol",
+   "url": "https://py.sdk.modelcontextprotocol.io/",
+   "code": "https://github.com/modelcontextprotocol/python-sdk",
+   "licence": "MIT",
+   "note": "Official kit for servers and clients."
+  },
+  {
+   "name": "FastMCP",
+   "by": "Prefect",
+   "url": "https://gofastmcp.com",
+   "code": "https://github.com/PrefectHQ/fastmcp",
+   "licence": "Apache-2.0",
+   "note": "Python. A server in a few lines."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "typescript",
+    "python-language"
+   ]
+  },
+  {
+   "ask": "How do people sign in to it?",
+   "of": [
+    "oauth-pkce",
+    "scoped-api-key"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "mcp-security",
+    "tool-poisoning",
+    "indirect-prompt-injection"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "integration-test",
+    "agent-eval"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

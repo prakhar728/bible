@@ -1,0 +1,26 @@
+{
+ "id": "correlation-id",
+ "topic": "observability",
+ "name": "Correlation ID",
+ "aka": [
+  "Request ID"
+ ],
+ "when": "now",
+ "say": "Find every log line from the same request",
+ "what": "A unique tag given to a request when it arrives and written on everything it causes, so you can gather its whole story. It only works if every service copies it onward.",
+ "tell": "Create a random ID for each incoming request, or accept a valid one, store it in request context, add it to every log line, send it on in a header to other services and queued jobs, and return it in error responses.",
+ "words": "request id trace id tag follow group same request x-request-id thread",
+ "image": "pictures/correlation-id.svg",
+ "try": {
+  "off": "pictures/correlation-id-off.svg",
+  "on": "pictures/correlation-id-on.svg",
+  "see": "Three requests are mixed together. On, one tag picks out all of yours."
+ },
+ "url": "https://microsoft.github.io/code-with-engineering-playbook/observability/correlation-id/",
+ "links": [
+  "structured-logging",
+  "distributed-tracing",
+  "log-aggregation"
+ ],
+ "colour": "#f5a25d"
+}

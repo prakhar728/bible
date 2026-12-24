@@ -1,0 +1,62 @@
+{
+ "id": "claude-agent-sdk",
+ "topic": "ai-agents-deep",
+ "name": "Claude Agent SDK",
+ "when": "either",
+ "say": "Claude Code, but inside my own app",
+ "what": "A library that runs the agent behind Claude Code from your Python or TypeScript code, with file, command and editing tools built in. It works with Claude models only, and use falls under Anthropic's terms.",
+ "tell": "Use the Claude Agent SDK with an API key, not a claude.ai login. Allow only the tools the task needs, set permission rules and hooks, run it in a sandbox or container, and cap turns and spending.",
+ "words": "anthropic claude code headless library build agent files commands",
+ "image": "pictures/claude-agent-sdk.svg",
+ "url": "https://code.claude.com/docs/en/agent-sdk/overview",
+ "links": [
+  "coding-agent",
+  "claude-hook",
+  "permission-rules"
+ ],
+ "pick": "Pick this for Claude agents that work with files and commands.",
+ "ready": [
+  {
+   "name": "Claude Agent SDK",
+   "by": "Anthropic",
+   "url": "https://code.claude.com/docs/en/agent-sdk/overview",
+   "code": "https://github.com/anthropics/claude-agent-sdk-python",
+   "licence": "MIT",
+   "note": "Python. Use is under Anthropic's terms."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "python-language",
+    "typescript"
+   ]
+  },
+  {
+   "ask": "How do you keep it in bounds?",
+   "of": [
+    "agent-stop-condition",
+    "human-approval",
+    "tool-permission",
+    "agent-sandbox"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "agent-eval",
+    "regression-eval"
+   ]
+  },
+  {
+   "ask": "How will you see what it did?",
+   "of": [
+    "agent-trace",
+    "llm-tracing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "serverless-database",
+ "topic": "database-choice",
+ "name": "Serverless database",
+ "when": "either",
+ "say": "Don’t make me pick a server size",
+ "what": "A hosted database that adds and removes capacity by itself and bills by use. Servers still exist. Quiet apps can cost little, but waking up adds delay and a busy loop can run up a bill.",
+ "tell": "Choose one for uneven or small traffic. Set a spending limit or alert, use pooled or HTTP connections from short-lived functions, index frequent queries so you don’t pay for scans, and measure the delay after a quiet spell.",
+ "words": "pay per use scale to zero on demand no servers hosted",
+ "image": "pictures/serverless-database.svg",
+ "url": "https://neon.com/docs/introduction/scale-to-zero",
+ "pick": "Pick this if traffic is patchy and you want no sizing.",
+ "links": [
+  "scale-to-zero",
+  "billing-alert",
+  "connection-pool"
+ ],
+ "try": {
+  "off": "pictures/serverless-database-off.svg",
+  "on": "pictures/serverless-database-on.svg",
+  "see": "Same visitors. Off, a fixed server bills all the time. On, capacity follows them."
+ },
+ "next": [
+  {
+   "ask": "Which one?",
+   "of": [
+    "neon",
+    "cloudflare-d1",
+    "libsql-turso",
+    "dynamodb",
+    "firestore"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

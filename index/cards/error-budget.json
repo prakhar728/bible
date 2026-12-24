@@ -1,0 +1,36 @@
+{
+ "id": "error-budget",
+ "topic": "observability",
+ "name": "Error budget",
+ "when": "later",
+ "say": "How much can break before we slow down?",
+ "what": "The failure your target still allows. At 99.9%, one request in a thousand may fail. While budget remains you keep releasing; when it is spent, reliability work comes first. It only works if everyone agrees.",
+ "tell": "Calculate the budget as 100% minus the SLO over its window, show how much remains, and agree in advance what happens when it runs out, such as pausing risky releases.",
+ "words": "allowed downtime failures left spend reliability versus features freeze releases",
+ "image": "pictures/error-budget.svg",
+ "url": "https://sre.google/sre-book/embracing-risk/",
+ "ready": [
+  {
+   "name": "Sloth",
+   "by": "Xabier Larrakoetxea",
+   "url": "https://sloth.dev",
+   "code": "https://github.com/slok/sloth",
+   "licence": "Apache-2.0",
+   "note": "Writes SLO rules for Prometheus."
+  },
+  {
+   "name": "Pyrra",
+   "by": "Pyrra authors",
+   "url": "https://pyrra.dev",
+   "code": "https://github.com/pyrra-dev/pyrra",
+   "licence": "Apache-2.0",
+   "note": "SLOs and budgets with a web page."
+  }
+ ],
+ "links": [
+  "sli-slo",
+  "burn-rate-alert",
+  "rollback"
+ ],
+ "colour": "#f5a25d"
+}

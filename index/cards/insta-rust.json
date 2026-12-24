@@ -1,0 +1,33 @@
+{
+ "id": "insta-rust",
+ "topic": "web-testing-tools",
+ "name": "insta",
+ "when": "later",
+ "say": "Tell me when my Rust output changes",
+ "what": "Snapshot testing for Rust: it saves what your code produced and fails when that changes, so you review the difference. Approving changes without reading them makes it useless.",
+ "tell": "Rust: run cargo add --dev insta --features yaml, assert with insta::assert_yaml_snapshot! or assert_snapshot!, review with cargo insta review, and commit the snapshot files. Hide dates and random ids with redactions.",
+ "words": "rust testing approval golden files cargo insta review",
+ "image": "pictures/insta-rust.svg",
+ "url": "https://insta.rs/docs/quickstart/",
+ "pick": "Pick this when output is too big to write by hand.",
+ "links": [
+  "snapshot-test",
+  "cargo-test"
+ ],
+ "ready": [
+  {
+   "name": "insta",
+   "by": "Armin Ronacher",
+   "url": "https://insta.rs",
+   "code": "https://github.com/mitsuhiko/insta",
+   "licence": "Apache-2.0",
+   "note": "Rust. With a review command."
+  }
+ ],
+ "try": {
+  "off": "pictures/insta-rust-off.svg",
+  "on": "pictures/insta-rust-on.svg",
+  "see": "A value in the output changed. The saved copy catches it."
+ },
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "terraform",
+ "topic": "containers-ops",
+ "name": "Terraform",
+ "when": "later",
+ "say": "Write my cloud setup down and apply it",
+ "what": "You describe cloud resources in its own config language; it shows a plan, then creates or changes them. An apply can delete things, so read the plan. Its licence has been Business Source, not open source, since version 1.6.",
+ "tell": "Write the resources in .tf files under version control, pin provider versions and commit the lock file. Run `terraform plan`, read every delete or replace, then apply. Keep state in a remote backend with locking and restricted access.",
+ "words": "hcl infrastructure provisioning plan apply providers hashicorp ibm tf",
+ "image": "pictures/terraform.svg",
+ "url": "https://developer.hashicorp.com/terraform/intro",
+ "links": [
+  "opentofu",
+  "terraform-state",
+  "infrastructure-as-code"
+ ],
+ "pick": "Pick this for the most widely used tool, if its licence suits you.",
+ "next": [
+  {
+   "ask": "Which cloud will it build in?",
+   "of": [
+    "aws",
+    "google-cloud",
+    "azure",
+    "digitalocean",
+    "hetzner"
+   ]
+  },
+  {
+   "ask": "What will check the files first?",
+   "of": [
+    "iac-scanning",
+    "policy-as-code"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "configuration-drift",
+    "public-bucket",
+    "exposed-secrets"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

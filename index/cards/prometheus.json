@@ -1,0 +1,38 @@
+{
+ "id": "prometheus",
+ "topic": "observability",
+ "name": "Prometheus",
+ "when": "either",
+ "say": "Free tool that collects and stores my numbers",
+ "what": "Open-source monitoring that regularly visits your services to read their numbers, stores them over time and lets you query them. It isn't for exact billing, and long-term storage needs extra planning.",
+ "tell": "Expose a /metrics endpoint with a client library and have Prometheus scrape it. Label only with short fixed lists of values. Decide how long to keep data, and keep the endpoint private.",
+ "words": "scrape pull promql time series monitoring server exporter cncf",
+ "image": "pictures/prometheus.svg",
+ "url": "https://prometheus.io/docs/introduction/overview/",
+ "ready": [
+  {
+   "name": "Prometheus",
+   "by": "Prometheus team",
+   "url": "https://prometheus.io",
+   "code": "https://github.com/prometheus/prometheus",
+   "licence": "Apache-2.0",
+   "note": "Collects, stores and queries metrics."
+  }
+ ],
+ "links": [
+  "metrics",
+  "cardinality",
+  "grafana"
+ ],
+ "pick": "Pick this for the usual open-source way to keep metrics.",
+ "next": [
+  {
+   "ask": "How should it warn you?",
+   "of": [
+    "alert-rule",
+    "burn-rate-alert"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

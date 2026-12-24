@@ -1,0 +1,42 @@
+{
+ "id": "read-write-ratio",
+ "topic": "database-choice",
+ "name": "Read-heavy or write-heavy",
+ "when": "later",
+ "say": "Do people mostly look, or mostly save?",
+ "what": "How your traffic splits between reading data and changing it. Read-heavy apps gain from caches, indexes and copies. Write-heavy ones feel every extra index, and copies don’t share the writing.",
+ "tell": "Measure or estimate reads and writes per second at the busiest time before choosing. For heavy reads, add indexes, then a cache, then read copies. For heavy writes, batch them, drop unused indexes and split data only when one server can’t cope.",
+ "words": "read write mix workload traffic pattern ratio scaling ycsb",
+ "image": "pictures/read-write-ratio.svg",
+ "url": "https://github.com/brianfrankcooper/YCSB/wiki/Core-Workloads",
+ "aka": [
+  "Read/write mix"
+ ],
+ "links": [
+  "oltp-vs-olap",
+  "database-engine"
+ ],
+ "next": [
+  {
+   "ask": "Mostly reads: what helps?",
+   "of": [
+    "composite-index",
+    "cache",
+    "read-replica",
+    "materialized-view"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Mostly writes: what helps?",
+   "of": [
+    "queue-load-leveling",
+    "sharding",
+    "cassandra",
+    "scylladb"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

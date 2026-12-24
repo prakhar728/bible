@@ -1,0 +1,45 @@
+{
+ "id": "eval-dataset",
+ "topic": "ai-evals-ops",
+ "name": "Eval dataset",
+ "when": "now",
+ "say": "A list of test questions for my AI",
+ "what": "The fixed set of example inputs you run your AI on, each with what counts as a good answer. Comparing runs shows if a change helped. It only tells you about cases that are in it.",
+ "tell": "Keep the examples in a versioned file or dataset tool. Build them from real user questions, edge cases and every failure you find, and note for each what a good answer must do. Keep some aside that you never tune on. Remove personal data first.",
+ "words": "test set test cases examples benchmark of my own collection questions quality check",
+ "image": "pictures/eval-dataset.svg",
+ "links": [
+  "evals",
+  "golden-answers",
+  "error-analysis-ai"
+ ],
+ "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+ "next": [
+  {
+   "ask": "How is each answer marked?",
+   "of": [
+    "code-grader",
+    "llm-as-judge",
+    "human-review-ai"
+   ]
+  },
+  {
+   "ask": "Which tool runs them?",
+   "of": [
+    "deepeval",
+    "langfuse",
+    "mlflow",
+    "inspect-ai"
+   ]
+  },
+  {
+   "ask": "How do you watch it once live?",
+   "of": [
+    "llm-tracing",
+    "online-eval",
+    "user-feedback-ai"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "ideal-wero",
+ "topic": "payment-providers",
+ "name": "iDEAL",
+ "when": "either",
+ "say": "Let Dutch buyers pay from their bank",
+ "what": "The Netherlands' usual way to pay online, straight from a bank app. It is turning into Wero, a European service: the Dutch payments association says the move finishes by the end of 2027.",
+ "tell": "For Dutch buyers, turn on iDEAL and label it as your provider does now (iDEAL | Wero). Don't hard-code bank lists or logos. For repeat charges, check support: Paddle and Polar take it for one-time payments only, while Stripe can set up a SEPA Direct Debit from it.",
+ "words": "netherlands dutch wero bank redirect holland nederland",
+ "image": "pictures/ideal-wero.svg",
+ "links": [
+  "sepa-debit",
+  "open-banking-pay"
+ ],
+ "url": "https://docs.stripe.com/payments/ideal",
+ "aka": [
+  "iDEAL | Wero",
+  "Wero"
+ ],
+ "pick": "Pick this if your customers are in the Netherlands.",
+ "next": [
+  {
+   "ask": "Which payment company?",
+   "of": [
+    "mollie",
+    "adyen",
+    "stripe",
+    "paypal",
+    "paddle",
+    "polar-sh"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "server-actions",
+ "topic": "backend-frameworks",
+ "name": "Server Actions",
+ "aka": [
+  "Server Functions"
+ ],
+ "when": "either",
+ "say": "The button should just save it, no API",
+ "what": "A React feature, used by Next.js, where a form or button calls a function that runs on the server. You write no API yourself. It is still a public door: anyone can send that request directly.",
+ "tell": "Use a Server Action for saves from your own screens: mark it \"use server\". Inside every one, check who is signed in and whether they may do this, and validate the arguments as untrusted input.",
+ "words": "use server form submit nextjs mutation save no api server functions",
+ "image": "pictures/server-actions.svg",
+ "url": "https://nextjs.org/docs/app/getting-started/mutating-data",
+ "seen": "React called all of these Server Actions until September 2024.",
+ "pick": "Pick this for saves made only by your own React screens.",
+ "links": [
+  "route-handler",
+  "server-components",
+  "trpc"
+ ],
+ "next": [
+  {
+   "ask": "Talk to the database with?",
+   "of": [
+    "drizzle",
+    "prisma",
+    "kysely"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "playwright",
+    "cypress"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

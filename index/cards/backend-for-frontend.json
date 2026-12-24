@@ -1,0 +1,37 @@
+{
+ "id": "backend-for-frontend",
+ "topic": "backend-frameworks",
+ "name": "Backend for frontend",
+ "aka": [
+  "BFF"
+ ],
+ "when": "later",
+ "say": "The phone app needs different data",
+ "what": "A small server built for one kind of screen: it gathers what that screen needs from other services and sends it in the right shape. Each one is another thing to run and keep up to date.",
+ "tell": "Where web and mobile need clearly different data, give each its own thin backend that only collects and reshapes. Keep business rules in the services behind it. With one screen and one backend, do not add this layer.",
+ "words": "bff mobile web separate api per client aggregate reshape proxy",
+ "image": "pictures/backend-for-frontend.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/backends-for-frontends",
+ "try": {
+  "off": "pictures/backend-for-frontend-off.svg",
+  "on": "pictures/backend-for-frontend-on.svg",
+  "see": "A small phone asks. Off, it gets everything. On, it gets just its share."
+ },
+ "links": [
+  "gate",
+  "graphql",
+  "microservices"
+ ],
+ "next": [
+  {
+   "ask": "Build it with?",
+   "of": [
+    "route-handler",
+    "hono",
+    "nestjs",
+    "express"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "jooq",
+ "topic": "orm-tools",
+ "name": "jOOQ",
+ "when": "either",
+ "say": "Write SQL as Java the compiler checks",
+ "what": "Java (Kotlin, Scala) · free for PostgreSQL, MySQL, MariaDB, SQLite, H2 and others; Oracle, SQL Server, Db2 and CockroachDB need a paid licence. Classes are generated from your real tables.",
+ "tell": "Use jOOQ: change the schema with a migration tool first, then generate code from that schema in the build. Write queries with the generated classes and keep values as bind variables. The free edition targets only recent database versions, so check yours.",
+ "words": "jooq java sql builder type code generation database first kotlin",
+ "image": "pictures/jooq.svg",
+ "url": "https://www.jooq.org/",
+ "links": [
+  "type-safe-sql",
+  "query-builder",
+  "hibernate"
+ ],
+ "pick": "Pick this on the JVM when SQL matters more than objects.",
+ "ready": [
+  {
+   "name": "jOOQ",
+   "by": "Data Geekery",
+   "url": "https://www.jooq.org/",
+   "code": "https://github.com/jOOQ/jOOQ",
+   "licence": "Apache-2.0",
+   "note": "Open Source Edition; paid for some DBs."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you change tables?",
+   "of": [
+    "flyway",
+    "atlas-migrations"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

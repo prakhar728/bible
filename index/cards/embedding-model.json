@@ -1,0 +1,47 @@
+{
+ "id": "embedding-model",
+ "topic": "ai-models",
+ "name": "Embedding model",
+ "when": "either",
+ "say": "A model that finds things by meaning",
+ "what": "It turns text (sometimes images) into a list of numbers, so that similar meanings land close together. It powers search and recommendations. It does not chat, and changing models means indexing everything again.",
+ "tell": "Use one embedding model for both the stored documents and the queries. Save the model name and vector size beside the index, re-embed everything when you change models, and test retrieval with real questions.",
+ "words": "vectors search similar text encoder meaning matching sentence transformers",
+ "image": "pictures/embedding-model.svg",
+ "url": "https://developers.openai.com/api/docs/guides/embeddings",
+ "pick": "Pick this to search or group text, not to write it.",
+ "links": [
+  "embeddings",
+  "rag"
+ ],
+ "ready": [
+  {
+   "name": "Sentence Transformers",
+   "by": "Hugging Face",
+   "url": "https://sbert.net/",
+   "code": "https://github.com/huggingface/sentence-transformers",
+   "licence": "Apache-2.0",
+   "note": "Python. Run open embedding models."
+  },
+  {
+   "name": "MTEB",
+   "by": "MTEB team",
+   "url": "https://huggingface.co/blog/mteb",
+   "code": "https://github.com/embeddings-benchmark/mteb",
+   "licence": "Apache-2.0",
+   "note": "Compare embedding models on tasks."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where do you keep the vectors?",
+   "of": [
+    "pgvector",
+    "qdrant",
+    "chroma",
+    "lancedb"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

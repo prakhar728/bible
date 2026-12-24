@@ -1,0 +1,26 @@
+{
+ "id": "ownership-borrowing",
+ "topic": "language-choice",
+ "name": "Ownership",
+ "when": "either",
+ "say": "Who is allowed to change this data?",
+ "what": "Rust's rule: each value has one owner, and others may borrow it, either many readers or one writer at a time. It prevents memory bugs without a garbage collector, but the compiler will often refuse your first try.",
+ "tell": "Borrow with & when a function only needs to look, use &mut for a single writer, and move ownership when the receiver should keep it. Reach for clone or Rc only on purpose.",
+ "words": "borrow checker move lifetime references memory owner",
+ "image": "pictures/ownership-borrowing.svg",
+ "url": "https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html",
+ "aka": [
+  "Borrowing"
+ ],
+ "links": [
+  "rust-lang",
+  "garbage-collection",
+  "mutex"
+ ],
+ "try": {
+  "off": "pictures/ownership-borrowing-off.svg",
+  "on": "pictures/ownership-borrowing-on.svg",
+  "see": "The same handover. On, the old owner is locked out. Off, it reaches for data that is gone."
+ },
+ "colour": "#a793f5"
+}

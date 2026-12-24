@@ -1,0 +1,37 @@
+{
+ "id": "retry-with-feedback",
+ "topic": "ai-evals-ops",
+ "name": "Retry with the error",
+ "when": "later",
+ "say": "If it gets it wrong, tell it and try again",
+ "what": "When a check fails, send the model its answer and the error message and ask for a fix. It often works for format slips. It costs another call and will not supply facts it never had.",
+ "tell": "On a failed check, ask again with the specific error. Stop after a small number of tries (start with about 2), then fall back or ask a person. Log every retry: a high rate means the prompt or schema needs fixing. Never repeat an action that already happened.",
+ "words": "self correction repair reask ask again fix your mistake validation retry second attempt",
+ "image": "pictures/retry-with-feedback.svg",
+ "links": [
+  "structured-output-validation",
+  "retry-with-backoff",
+  "agent-stop-condition"
+ ],
+ "url": "https://python.useinstructor.com/concepts/retrying/",
+ "aka": [
+  "Reasking"
+ ],
+ "pick": "Pick this when the error message tells the model what to fix.",
+ "ready": [
+  {
+   "name": "Instructor",
+   "by": "567 Labs",
+   "url": "https://python.useinstructor.com/",
+   "code": "https://github.com/567-labs/instructor",
+   "licence": "MIT",
+   "note": "Python. Validates, then retries."
+  }
+ ],
+ "try": {
+  "off": "pictures/retry-with-feedback-off.svg",
+  "on": "pictures/retry-with-feedback-on.svg",
+  "see": "The answer fails the check. On, the error goes back and it is fixed."
+ },
+ "colour": "#78cc8f"
+}

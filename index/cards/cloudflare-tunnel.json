@@ -1,0 +1,33 @@
+{
+ "id": "cloudflare-tunnel",
+ "topic": "cloud-hosts",
+ "name": "Cloudflare Tunnel",
+ "when": "either",
+ "say": "Reach my home app without opening the router",
+ "what": "A small program on your machine dials out to Cloudflare, which then passes visitors down that connection. No public address or open ports needed. Your traffic goes through Cloudflare, and a lasting web name needs a domain there.",
+ "tell": "Run cloudflared as a service and map a hostname to the local port. Put sign-in in front of anything private. Use Quick Tunnels only for testing: their address changes each time.",
+ "words": "cloudflared expose home app safely behind cgnat argo trycloudflare",
+ "image": "pictures/cloudflare-tunnel.svg",
+ "try": {
+  "off": "pictures/cloudflare-tunnel-off.svg",
+  "on": "pictures/cloudflare-tunnel-on.svg",
+  "see": "A visitor calls. Off, the router blocks them. On, they come down the tunnel."
+ },
+ "ready": [
+  {
+   "name": "cloudflared",
+   "by": "Cloudflare",
+   "url": "https://developers.cloudflare.com/tunnel/",
+   "code": "https://github.com/cloudflare/cloudflared",
+   "licence": "Apache-2.0",
+   "note": "Client only. Needs Cloudflare's service."
+  }
+ ],
+ "links": [
+  "localhost-tunnel",
+  "home-server",
+  "port-forwarding"
+ ],
+ "url": "https://developers.cloudflare.com/tunnel/",
+ "colour": "#74a9f7"
+}

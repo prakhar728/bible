@@ -1,0 +1,43 @@
+{
+ "id": "database-branching",
+ "topic": "database-choice",
+ "name": "Database branching",
+ "when": "later",
+ "say": "A copy of the database to try things on",
+ "what": "Makes a separate copy, or just the structure, of a database for a feature or test, so experiments can’t touch the live one. Some services copy the data and others start empty.",
+ "tell": "Create a branch per change or preview, run migrations there first, and delete it afterwards. Check whether your service copies real data; if it does, mask personal details. A branch is not a backup.",
+ "words": "preview database test copy dev environment staging data pr",
+ "image": "pictures/database-branching.svg",
+ "url": "https://neon.com/docs/introduction/branching",
+ "links": [
+  "migration",
+  "seed-data"
+ ],
+ "ready": [
+  {
+   "name": "Dolt",
+   "by": "DoltHub",
+   "url": "https://www.dolthub.com/",
+   "code": "https://github.com/dolthub/dolt",
+   "licence": "Apache-2.0",
+   "note": "MySQL-style database you can branch."
+  }
+ ],
+ "try": {
+  "off": "pictures/database-branching-off.svg",
+  "on": "pictures/database-branching-on.svg",
+  "see": "A risky change. Off, the live data breaks. On, only the copy does."
+ },
+ "next": [
+  {
+   "ask": "Which service will branch it?",
+   "of": [
+    "neon",
+    "supabase",
+    "planetscale",
+    "libsql-turso"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

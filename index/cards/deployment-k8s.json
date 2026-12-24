@@ -1,0 +1,62 @@
+{
+ "id": "deployment-k8s",
+ "topic": "containers-ops",
+ "name": "Kubernetes Deployment",
+ "when": "later",
+ "say": "Keep three copies of my app alive",
+ "what": "You state which image to run and how many copies, and Kubernetes keeps it that way, replacing copies that die. Meant for apps that keep no data inside. Most first projects don’t need Kubernetes at all.",
+ "tell": "Write a Deployment with a fixed image version, the number of replicas, a readiness probe, and resource requests. Store state outside the pods. Watch a release with `kubectl rollout status` and undo a bad one with `kubectl rollout undo`.",
+ "words": "replicas replicaset k8s workload self healing desired state rollout manifest",
+ "image": "pictures/deployment-k8s.svg",
+ "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+ "links": [
+  "pod",
+  "service-k8s",
+  "kubernetes"
+ ],
+ "try": {
+  "off": "pictures/deployment-k8s-off.svg",
+  "on": "pictures/deployment-k8s-on.svg",
+  "see": "One copy dies. On, a new one takes its place."
+ },
+ "pick": "Pick this only if you truly need a Kubernetes cluster.",
+ "next": [
+  {
+   "ask": "Where will the cluster run?",
+   "of": [
+    "digitalocean",
+    "google-cloud",
+    "aws",
+    "azure",
+    "k3s",
+    "kind-cluster"
+   ]
+  },
+  {
+   "ask": "How will you release a new version?",
+   "of": [
+    "rolling-update",
+    "blue-green-deployment",
+    "canary-release"
+   ]
+  },
+  {
+   "ask": "How will you reuse the settings?",
+   "of": [
+    "kustomize",
+    "helm"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What keeps it healthy?",
+   "of": [
+    "health-check",
+    "resource-limits",
+    "horizontal-autoscaler"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

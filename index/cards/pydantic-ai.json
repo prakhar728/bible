@@ -1,0 +1,55 @@
+{
+ "id": "pydantic-ai",
+ "topic": "ai-agents-deep",
+ "name": "Pydantic AI",
+ "when": "either",
+ "say": "Python agents that return data I can trust",
+ "what": "A Python agent kit from the Pydantic team: typed tools, typed answers that are validated, and many model makers. Validated means the right shape, not that the facts are right.",
+ "tell": "Use Pydantic AI: give the agent an output type and typed tools, pass database and user details as dependencies, and set usage limits. In tests use TestModel or FunctionModel and block real model requests. Its official add-on, pydantic-ai-harness, has review loops and sandboxes.",
+ "words": "python typed structured output validation agent framework type safe",
+ "image": "pictures/pydantic-ai.svg",
+ "url": "https://pydantic.dev/docs/ai/overview/",
+ "links": [
+  "pydantic",
+  "structured-output",
+  "type-hints"
+ ],
+ "pick": "Pick this for Python if you like types and easy tests.",
+ "ready": [
+  {
+   "name": "Pydantic AI",
+   "by": "Pydantic",
+   "url": "https://pydantic.dev/docs/ai/overview/",
+   "code": "https://github.com/pydantic/pydantic-ai",
+   "licence": "MIT",
+   "note": "Python. Works with many model makers."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you keep it in bounds?",
+   "of": [
+    "agent-stop-condition",
+    "human-approval",
+    "tool-permission",
+    "agent-sandbox"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "mocking",
+    "agent-eval"
+   ]
+  },
+  {
+   "ask": "How will you see what it did?",
+   "of": [
+    "agent-trace",
+    "llm-tracing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

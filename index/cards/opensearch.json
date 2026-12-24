@@ -1,0 +1,35 @@
+{
+ "id": "opensearch",
+ "topic": "database-choice",
+ "name": "OpenSearch",
+ "when": "later",
+ "say": "Like Elasticsearch, on an Apache licence",
+ "what": "A search and analytics engine forked from Elasticsearch in 2021, under Apache 2.0, with its own dashboards. The two have since grown apart, so clients and features don’t always match.",
+ "tell": "Use OpenSearch’s own client libraries and docs, not Elasticsearch ones. Keep the main records elsewhere, define mappings first, lock down access, and rehearse rebuilding the index from your database.",
+ "words": "aws search logs dashboards lucene apache analytics",
+ "image": "pictures/opensearch.svg",
+ "url": "https://opensearch.org/faq/",
+ "pick": "Pick this for that kind of search under Apache 2.0.",
+ "links": [
+  "elasticsearch",
+  "full-text-search"
+ ],
+ "next": [
+  {
+   "ask": "Who runs it?",
+   "of": [
+    "managed-database",
+    "self-hosted-database"
+   ]
+  },
+  {
+   "ask": "How will changes reach it?",
+   "of": [
+    "transactional-outbox",
+    "job-queue"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

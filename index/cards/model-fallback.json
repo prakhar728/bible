@@ -1,0 +1,23 @@
+{
+ "id": "model-fallback",
+ "topic": "ai-models",
+ "name": "Model fallback",
+ "when": "later",
+ "say": "If one AI is down, try another",
+ "what": "When a model call fails or is refused for being too busy, the app tries a backup model or provider. Users still get an answer, but the backup may behave differently, so prompts need testing on both.",
+ "tell": "Retry a failed call a small number of times with growing waits (start with about 2), then switch to a tested backup. Set a timeout, log every switch, and do not fall back on errors caused by a bad request.",
+ "words": "second model retry another provider outage overloaded",
+ "image": "pictures/model-fallback.svg",
+ "try": {
+  "off": "pictures/model-fallback-off.svg",
+  "on": "pictures/model-fallback-on.svg",
+  "see": "The first model goes down. On, the request switches to the backup."
+ },
+ "url": "https://developers.cloudflare.com/ai-gateway/configuration/fallbacks/",
+ "links": [
+  "model-gateway",
+  "rate-limit-tier",
+  "rate"
+ ],
+ "colour": "#a793f5"
+}

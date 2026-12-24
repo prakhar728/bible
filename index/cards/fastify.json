@@ -1,0 +1,73 @@
+{
+ "id": "fastify",
+ "topic": "backend-frameworks",
+ "name": "Fastify",
+ "when": "either",
+ "say": "A Node server that checks what comes in",
+ "what": "A Node.js web framework where each route can declare the shape of its data, so bad requests are refused and replies are built to match. Writing those shapes is extra work, and they must be your own code, never users'.",
+ "tell": "Build the server with Fastify and give every route a JSON Schema for body, query and replies. Never build a schema from user input. Split features into plugins, and test routes with fastify.inject() without opening a port.",
+ "words": "node nodejs js fast api check incoming data server",
+ "image": "pictures/fastify.svg",
+ "url": "https://fastify.dev/docs/latest/Reference/Validation-and-Serialization/",
+ "try": {
+  "off": "pictures/fastify-off.svg",
+  "on": "pictures/fastify-on.svg",
+  "see": "A wrong-shaped request arrives. Off, it gets in. On, the schema turns it away."
+ },
+ "pick": "Pick this for a Node API with built-in checks and logging.",
+ "links": [
+  "express",
+  "input-validation",
+  "openapi"
+ ],
+ "ready": [
+  {
+   "name": "Fastify",
+   "by": "Fastify team",
+   "url": "https://www.fastify.dev",
+   "code": "https://github.com/fastify/fastify",
+   "licence": "MIT",
+   "note": "Node. Schema checks and logging built in."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Talk to the database with?",
+   "of": [
+    "prisma",
+    "drizzle",
+    "kysely",
+    "mongoose",
+    "typeorm",
+    "sequelize"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "node-test-runner",
+    "vitest",
+    "jest"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "railway",
+    "render-host",
+    "fly-io",
+    "vercel"
+   ]
+  },
+  {
+   "ask": "Slow work to do later?",
+   "of": [
+    "bullmq",
+    "inngest",
+    "temporal"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

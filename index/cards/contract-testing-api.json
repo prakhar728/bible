@@ -1,0 +1,24 @@
+{
+ "id": "contract-testing-api",
+ "topic": "web-testing-tools",
+ "name": "Contract test",
+ "when": "later",
+ "say": "Stop one service breaking another",
+ "what": "Checks that what an app expects from an API still matches what the API sends, testing each side on its own. It checks the shape of the messages, not that the whole feature works.",
+ "tell": "Record what each consumer uses (fields, types, status codes) as a contract, and check the provider against it in its CI before release. Include only what is really used, so harmless additions don’t fail.",
+ "words": "consumer driven contracts api compatibility breaking change",
+ "image": "pictures/contract-testing-api.svg",
+ "url": "https://martinfowler.com/bliki/ContractTest.html",
+ "links": [
+  "pact",
+  "integration-test",
+  "openapi"
+ ],
+ "try": {
+  "off": "pictures/contract-testing-api-off.svg",
+  "on": "pictures/contract-testing-api-on.svg",
+  "see": "The API changes a field. A contract check stops it before users see it."
+ },
+ "pick": "Pick this if other code or teams depend on your API.",
+ "colour": "#f5a25d"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "configuration-drift",
+ "topic": "containers-ops",
+ "name": "Configuration drift",
+ "when": "later",
+ "say": "Someone changed the server by hand",
+ "what": "The real system slowly stops matching what is written down: a quick fix here, a setting clicked there. The next automated run may undo the fix, or a rebuilt server may behave differently.",
+ "tell": "Make changes through files in version control, limit who can change things by hand, and run a scheduled check such as `terraform plan` or `tofu plan` that alerts on differences. When you find drift, decide: copy it into the files, or revert it.",
+ "words": "drift out of sync manual changes snowflake server mismatch clickops",
+ "image": "pictures/configuration-drift.svg",
+ "url": "https://developer.hashicorp.com/terraform/tutorials/state/resource-drift",
+ "links": [
+  "infrastructure-as-code",
+  "terraform-state"
+ ],
+ "next": [
+  {
+   "ask": "How will you stop it?",
+   "of": [
+    "gitops",
+    "immutable-infrastructure",
+    "opentofu",
+    "terraform",
+    "ansible"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

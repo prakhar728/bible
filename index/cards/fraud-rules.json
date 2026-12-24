@@ -1,0 +1,23 @@
+{
+ "id": "fraud-rules",
+ "topic": "payment-providers",
+ "name": "Fraud rules",
+ "when": "later",
+ "say": "Block the dodgy-looking payments",
+ "what": "Conditions that block, allow or send a payment for review, such as a high risk score or too many tries. Too strict and you turn away real buyers; too loose and you pay for chargebacks.",
+ "tell": "Start with the provider's built-in risk checks. Add a few narrow rules from fraud you have actually seen, test them against past payments, review the queue daily, and measure blocked good buyers as well as fraud. Avoid blocking whole countries without legal advice.",
+ "words": "radar risk score list review rules screening",
+ "image": "pictures/fraud-rules.svg",
+ "links": [
+  "card-testing-attack",
+  "three-d-secure",
+  "chargeback"
+ ],
+ "url": "https://docs.stripe.com/radar/rules",
+ "try": {
+  "off": "pictures/fraud-rules-off.svg",
+  "on": "pictures/fraud-rules-on.svg",
+  "see": "One bad payment in a line. Off, it goes through. On, it is pulled aside."
+ },
+ "colour": "#78cc8f"
+}

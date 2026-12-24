@@ -1,0 +1,60 @@
+{
+ "id": "hybrid-search",
+ "topic": "rag-deep",
+ "name": "Hybrid search",
+ "when": "now",
+ "say": "Match the meaning and the exact words",
+ "what": "Runs a search by meaning and a search by words together, then merges the two lists. It catches both “how do I get money back” and an error code like E42. Two searches to tune.",
+ "tell": "Run keyword search (BM25 or full-text) and vector search for each question, then merge the lists with reciprocal rank fusion. Compare it with each search alone on your own test questions.",
+ "words": "keyword plus vector combined dense sparse exact match codes names meaning both",
+ "image": "pictures/hybrid-search.svg",
+ "url": "https://docs.weaviate.io/weaviate/search/hybrid",
+ "links": [
+  "semantic-search",
+  "bm25",
+  "reciprocal-rank-fusion"
+ ],
+ "pick": "The safe default when questions mix plain words with names or codes.",
+ "try": {
+  "off": "pictures/hybrid-search-off.svg",
+  "on": "pictures/hybrid-search-on.svg",
+  "see": "Someone asks for code E42. On, word search joins in and the E42 page comes first."
+ },
+ "next": [
+  {
+   "ask": "How will you merge the two lists?",
+   "of": [
+    "reciprocal-rank-fusion",
+    "reranking"
+   ]
+  },
+  {
+   "ask": "How will you improve weak results?",
+   "of": [
+    "reranking",
+    "query-rewriting",
+    "contextual-retrieval",
+    "parent-document",
+    "metadata-filter",
+    "maximal-marginal-relevance"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you check the search?",
+   "of": [
+    "retrieval-eval",
+    "ragas"
+   ]
+  },
+  {
+   "ask": "How will you keep answers honest?",
+   "of": [
+    "grounded-answer",
+    "answer-refusal",
+    "citations"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

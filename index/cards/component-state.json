@@ -1,0 +1,32 @@
+{
+ "id": "component-state",
+ "topic": "frontend-frameworks",
+ "name": "Component state",
+ "aka": [
+  "Local state"
+ ],
+ "when": "now",
+ "say": "Remember that this box is open",
+ "what": "Memory that belongs to one piece of the screen: what is typed, which tab is chosen. Changing it redraws that piece. It vanishes when the piece is removed or the page reloads.",
+ "tell": "Keep state in the lowest component that needs it; lift it to the closest shared parent when two need it. Update it through the framework’s setter, never by changing the object in place. Save anything that must survive a reload elsewhere.",
+ "words": "local state usestate ref remember toggle open closed rerender",
+ "image": "pictures/component-state.svg",
+ "url": "https://react.dev/learn/state-a-components-memory",
+ "links": [
+  "props",
+  "derived-state",
+  "props-and-state"
+ ],
+ "next": [
+  {
+   "ask": "Needed further away? Keep it where?",
+   "of": [
+    "url-state",
+    "global-state",
+    "server-state"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

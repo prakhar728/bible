@@ -1,0 +1,31 @@
+{
+ "id": "segment-anything",
+ "topic": "ai-media",
+ "name": "Segment Anything",
+ "when": "either",
+ "say": "Click a thing and it’s cut out",
+ "what": "Meta's model that outlines whatever you point at, in photos and video. SAM 3 also takes a short phrase such as “red cup”. It needs a graphics card to feel quick, and the outline isn't always clean.",
+ "tell": "Python: use SAM 2 (Apache-2.0) with clicks or boxes as prompts, or SAM 3 for text prompts, which has its own SAM License and needs access to be requested for the weights. Show the mask and let the user add or remove points.",
+ "words": "sam meta click to select cutout auto mask tracking video object",
+ "image": "pictures/segment-anything.svg",
+ "url": "https://github.com/facebookresearch/sam2",
+ "aka": [
+  "SAM"
+ ],
+ "ready": [
+  {
+   "name": "SAM 2",
+   "by": "Meta",
+   "url": "https://github.com/facebookresearch/sam2",
+   "code": "https://github.com/facebookresearch/sam2",
+   "licence": "Apache-2.0",
+   "note": "Click or box. Images and video."
+  }
+ ],
+ "links": [
+  "segmentation-mask",
+  "background-removal"
+ ],
+ "pick": "Pick this to cut out things it was never trained on.",
+ "colour": "#f98b74"
+}

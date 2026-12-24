@@ -1,0 +1,21 @@
+{
+ "id": "chain-of-thought",
+ "topic": "ai-evals-ops",
+ "name": "Chain of thought",
+ "when": "either",
+ "say": "Make it work through it step by step",
+ "what": "The model writes out reasoning steps before the answer, which can help with sums and logic. Many models now do this on their own, and the written steps are not proof of how it got there.",
+ "tell": "For models without built-in reasoning, ask for the steps and then the answer in a marked place your code can read. For reasoning models, skip the instruction and raise the reasoning effort setting if answers are shallow. Compare on your examples.",
+ "words": "think step by step show your working reasoning steps cot explain before answering",
+ "image": "pictures/chain-of-thought.svg",
+ "links": [
+  "reasoning-model",
+  "extended-thinking",
+  "reasoning-effort"
+ ],
+ "url": "https://arxiv.org/abs/2201.11903",
+ "aka": [
+  "Chain-of-thought prompting"
+ ],
+ "colour": "#78cc8f"
+}

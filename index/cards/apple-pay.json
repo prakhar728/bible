@@ -1,0 +1,38 @@
+{
+ "id": "apple-pay",
+ "topic": "payment-providers",
+ "name": "Apple Pay",
+ "when": "either",
+ "say": "Pay with a double-click on their iPhone",
+ "what": "Pays with a card kept on an Apple device, confirmed with a face, finger or passcode, so nothing is typed. It is a way to use a card, so you still need a payment company.",
+ "tell": "Show the button only when the device can pay, above the card form. On your own domain, register it with your provider; hosted pages usually need no setup. For buyers in India, Stripe and Paddle don't show it, and Razorpay offers it for international customers.",
+ "words": "applepay iphone face id one tap wallet safari contactless",
+ "image": "pictures/apple-pay.svg",
+ "links": [
+  "wallet-button",
+  "google-pay"
+ ],
+ "url": "https://docs.stripe.com/apple-pay",
+ "pick": "Offer it whenever your provider allows: many iPhone owners use it.",
+ "try": {
+  "off": "pictures/apple-pay-off.svg",
+  "on": "pictures/apple-pay-on.svg",
+  "see": "Off, they type every card number. On, one touch and it is paid."
+ },
+ "next": [
+  {
+   "ask": "Which payment company?",
+   "of": [
+    "stripe",
+    "adyen",
+    "mollie",
+    "square",
+    "paddle",
+    "paypal",
+    "polar-sh",
+    "razorpay"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

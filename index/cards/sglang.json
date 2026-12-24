@@ -1,0 +1,29 @@
+{
+ "id": "sglang",
+ "topic": "ai-models",
+ "name": "SGLang",
+ "when": "either",
+ "say": "A fast server for many users at once",
+ "what": "An open-source framework that serves language and multimodal models. It reuses work when requests begin with the same text. It needs suitable hardware and takes more setup than a desktop app.",
+ "tell": "Use SGLang 1.0.0 or newer to serve many users (older releases have known holes). Check that your model and hardware are on its supported list, keep shared instructions at the start of prompts so they can be reused, and put authentication in front, with its internal ports closed to outsiders.",
+ "words": "serving engine inference server radixattention prefix caching self host",
+ "image": "pictures/sglang.svg",
+ "url": "https://docs.sglang.io/",
+ "pick": "Pick this when many requests share long beginnings.",
+ "links": [
+  "vllm",
+  "continuous-batching",
+  "prompt-caching"
+ ],
+ "ready": [
+  {
+   "name": "SGLang",
+   "by": "SGLang project",
+   "url": "https://docs.sglang.io/",
+   "code": "https://github.com/sgl-project/sglang",
+   "licence": "Apache-2.0",
+   "note": "Serving for language and multimodal models."
+  }
+ ],
+ "colour": "#a793f5"
+}

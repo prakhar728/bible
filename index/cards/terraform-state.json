@@ -1,0 +1,27 @@
+{
+ "id": "terraform-state",
+ "topic": "containers-ops",
+ "name": "State file",
+ "when": "later",
+ "say": "How does the tool remember what it built?",
+ "what": "A record Terraform and OpenTofu keep of which real resource matches which line of your files. Lose it and the tool forgets what it owns. It can hold passwords in plain text.",
+ "tell": "Never commit state to Git. Keep it in a remote backend with locking, encryption, versioned backups and tight access. Do not edit it by hand; use the tool’s state and import commands. Treat plan files as sensitive too.",
+ "words": "tfstate backend locking remote record mapping what it created",
+ "image": "pictures/terraform-state.svg",
+ "url": "https://developer.hashicorp.com/terraform/language/state",
+ "links": [
+  "terraform",
+  "opentofu"
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "configuration-drift",
+    "exposed-secrets"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

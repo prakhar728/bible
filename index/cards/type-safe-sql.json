@@ -1,0 +1,38 @@
+{
+ "id": "type-safe-sql",
+ "topic": "orm-tools",
+ "name": "Type-safe query",
+ "when": "later",
+ "say": "Catch a wrong column before it ships",
+ "what": "The build knows your tables, so a misspelt column or wrong type fails while you code, not in front of users. It only knows the schema it was given; if the live database differs, it still breaks.",
+ "tell": "Use typed queries generated from or checked against the real schema. Regenerate types after every migration and fail CI when they are stale. Still validate outside input: types do not check values at run time.",
+ "words": "typed sql compile time check types codegen",
+ "image": "pictures/type-safe-sql.svg",
+ "url": "https://docs.sqlc.dev/en/latest/tutorials/getting-started-postgresql.html",
+ "links": [
+  "raw-sql",
+  "query-builder",
+  "type-checking"
+ ],
+ "pick": "Pick this to have the build check your queries.",
+ "try": {
+  "off": "pictures/type-safe-sql-off.svg",
+  "on": "pictures/type-safe-sql-on.svg",
+  "see": "A column name is misspelt. Off, users hit the error. On, the build stops it."
+ },
+ "next": [
+  {
+   "ask": "Which tool, for your language?",
+   "of": [
+    "kysely",
+    "sqlc",
+    "sqlx-rust",
+    "jooq",
+    "drizzle",
+    "prisma",
+    "diesel"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

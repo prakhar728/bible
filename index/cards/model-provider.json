@@ -1,0 +1,56 @@
+{
+ "id": "model-provider",
+ "topic": "ai-models",
+ "name": "Model provider",
+ "when": "now",
+ "say": "Whose AI should my app use?",
+ "what": "A company that runs AI models and lets your app call them over the internet. You pay for what you use. Your text goes to their servers, and their models, limits and terms can change.",
+ "tell": "Pick one provider to start. Keep the model name and API key in settings on the server, never in browser code, and put every model call behind one function so switching later is a small change. Read the provider's terms on data use and retention.",
+ "words": "ai company api llm vendor openai anthropic google which ai service",
+ "image": "pictures/model-provider.svg",
+ "url": "https://ai-sdk.dev/docs/foundations/providers-and-models",
+ "links": [
+  "model-gateway",
+  "inference-provider",
+  "model-as-a-service"
+ ],
+ "next": [
+  {
+   "ask": "What must it do beyond plain text?",
+   "of": [
+    "multimodal-model",
+    "reasoning-model",
+    "code-model",
+    "embedding-model",
+    "image-generation",
+    "text-to-speech",
+    "voice-agent"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Open or closed model?",
+   "of": [
+    "closed-model",
+    "open-weight-model"
+   ]
+  },
+  {
+   "ask": "How big a model?",
+   "of": [
+    "small-model",
+    "frontier-model"
+   ]
+  },
+  {
+   "ask": "How will you compare them?",
+   "of": [
+    "eval-dataset",
+    "benchmark-model",
+    "arena-ranking"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "cloudflare-workers",
+ "topic": "cloud-hosts",
+ "name": "Cloudflare Workers",
+ "when": "either",
+ "say": "Run my site close to everyone on earth",
+ "what": "Your code and files run across Cloudflare's worldwide network, not on one server. It starts quickly and static files are free to serve, but it is not an ordinary server: memory and processing time are limited and some Node.js libraries won't work.",
+ "tell": "Use Wrangler: serve the front end with static assets and put server code in the Worker. Test with wrangler dev, check that each library runs on Workers, and keep data in a database or storage service, never in the Worker's memory.",
+ "words": "wrangler edge hosting isolates global serverless javascript static assets",
+ "image": "pictures/cloudflare-workers.svg",
+ "pick": "Pick this for global, light requests and static sites with an API.",
+ "links": [
+  "edge-function",
+  "cloudflare-pages",
+  "serverless-function"
+ ],
+ "url": "https://developers.cloudflare.com/workers/",
+ "next": [
+  {
+   "ask": "Where will your data live?",
+   "of": [
+    "serverless-database",
+    "relational-database",
+    "object-storage"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could catch you out?",
+   "of": [
+    "free-tier",
+    "ephemeral-filesystem",
+    "vendor-lock-in"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

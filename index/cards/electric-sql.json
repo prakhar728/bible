@@ -1,0 +1,29 @@
+{
+ "id": "electric-sql",
+ "topic": "database-choice",
+ "name": "ElectricSQL",
+ "when": "later",
+ "say": "Stream parts of Postgres into my app",
+ "what": "An Apache-2.0 engine that sends chosen slices of a Postgres database to apps and keeps them current. It syncs reads only: writes go through your own API. Its makers joined Databricks and Electric Cloud is winding down.",
+ "tell": "Plan to host Electric yourself. Turn on logical replication in Postgres, define small “shapes” of rows per user, check access in a server proxy before serving them, and send writes through your own API.",
+ "words": "electric postgres sync shapes read path pglite live local first",
+ "image": "pictures/electric-sql.svg",
+ "url": "https://electric.ax/docs/sync",
+ "pick": "Pick this for read sync from Postgres with your own write API.",
+ "links": [
+  "sync-engine",
+  "postgresql",
+  "powersync"
+ ],
+ "ready": [
+  {
+   "name": "Electric",
+   "by": "Electric, now at Neon",
+   "url": "https://electric.ax/sync/postgres-sync",
+   "code": "https://github.com/neondatabase/electric",
+   "licence": "Apache-2.0",
+   "note": "Self-hosted read sync for Postgres."
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "image-to-image",
+ "topic": "ai-media",
+ "name": "Image to image",
+ "when": "either",
+ "say": "Turn my sketch into a proper picture",
+ "what": "You give the model a picture as well as words, and it redraws it. A strength setting decides how far it may stray: too high and your picture is ignored, too low and little changes.",
+ "tell": "Let the user upload a picture and describe the result. Expose strength (Diffusers calls it strength), start with about 0.6, and show the original beside each result. Only accept pictures the user has the right to use.",
+ "words": "img2img sketch to art redraw photo variation turn drawing into restyle starting picture",
+ "image": "pictures/image-to-image.svg",
+ "url": "https://huggingface.co/docs/diffusers/using-diffusers/img2img",
+ "links": [
+  "image-generation",
+  "inpainting",
+  "controlnet"
+ ],
+ "ready": [
+  {
+   "name": "InvokeAI",
+   "by": "Invoke community",
+   "url": "https://invoke.ai/",
+   "code": "https://github.com/invoke-ai/InvokeAI",
+   "licence": "Apache-2.0",
+   "note": "Canvas app. Models have own licences."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "comfyui",
+    "diffusers"
+   ]
+  },
+  {
+   "ask": "Change only part of the picture?",
+   "of": [
+    "inpainting",
+    "outpainting"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

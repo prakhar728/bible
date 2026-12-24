@@ -1,0 +1,63 @@
+{
+ "id": "microsoft-agent-framework",
+ "topic": "ai-agents-deep",
+ "name": "Microsoft Agent Framework",
+ "when": "either",
+ "say": "Build agents in .NET or C#",
+ "what": "Microsoft's open-source kit for agents and graph workflows in .NET and Python, and in Go from a separate repository. It is the successor to both AutoGen and Semantic Kernel.",
+ "tell": "Use Microsoft Agent Framework for new agents in place of AutoGen or Semantic Kernel. Use graph workflows for fixed order, keep session state, add OpenTelemetry tracing, and follow the migration guide for old code.",
+ "words": "autogen semantic kernel csharp dotnet azure agents successor",
+ "image": "pictures/microsoft-agent-framework.svg",
+ "url": "https://learn.microsoft.com/en-us/agent-framework/overview/",
+ "links": [
+  "multi-agent",
+  "csharp",
+  "agent-checkpoint"
+ ],
+ "pick": "Pick this for C# and .NET teams.",
+ "ready": [
+  {
+   "name": "Agent Framework",
+   "by": "Microsoft",
+   "url": "https://learn.microsoft.com/en-us/agent-framework/overview/",
+   "code": "https://github.com/microsoft/agent-framework",
+   "licence": "MIT",
+   "note": ".NET, Python. Avoid PyPI 1.26.1, 1.26.2."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "csharp",
+    "python-language",
+    "go-lang"
+   ]
+  },
+  {
+   "ask": "How do you keep it in bounds?",
+   "of": [
+    "agent-stop-condition",
+    "human-approval",
+    "tool-permission",
+    "agent-sandbox"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "agent-eval",
+    "unit-test"
+   ]
+  },
+  {
+   "ask": "How will you see what it did?",
+   "of": [
+    "agent-trace",
+    "llm-tracing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

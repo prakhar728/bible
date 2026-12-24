@@ -1,0 +1,24 @@
+{
+ "id": "rolling-update",
+ "topic": "containers-ops",
+ "name": "Rolling update",
+ "when": "later",
+ "say": "Update without taking the site down",
+ "what": "Copies are swapped to the new version a few at a time, while the rest keep serving. Old and new run side by side for a while, so they must both work with the same database and API.",
+ "tell": "Use a RollingUpdate strategy with a readiness probe, so traffic only reaches new pods that can handle it. Kubernetes defaults maxSurge and maxUnavailable to 25%. Make database changes backward compatible, and know how to undo (`kubectl rollout undo`).",
+ "words": "zero downtime gradual replace deploy maxsurge maxunavailable rollout strategy",
+ "image": "pictures/rolling-update.svg",
+ "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/update/update-intro/",
+ "links": [
+  "deployment-k8s",
+  "expand-contract",
+  "rollback"
+ ],
+ "pick": "Pick this by default: it is what a Deployment already does.",
+ "try": {
+  "off": "pictures/rolling-update-off.svg",
+  "on": "pictures/rolling-update-on.svg",
+  "see": "The walker crosses during repairs. On, planks change one at a time."
+ },
+ "colour": "#56c7c0"
+}

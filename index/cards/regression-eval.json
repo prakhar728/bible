@@ -1,0 +1,49 @@
+{
+ "id": "regression-eval",
+ "topic": "ai-evals-ops",
+ "name": "Prompt regression test",
+ "when": "now",
+ "say": "Check my new prompt did not break things",
+ "what": "Run the same examples through the old and new prompt or model and compare, before shipping. It catches answers that got worse, but only for cases you have. Each run costs model calls.",
+ "tell": "Run the eval set automatically on every change to a prompt, model or setting. Compare with the last accepted run, show which examples flipped, and block the change if must-pass cases fail. Run shaky cases several times and judge the pass rate.",
+ "words": "ci for prompts before after comparison did it get worse model upgrade check prompt testing gate",
+ "image": "pictures/regression-eval.svg",
+ "links": [
+  "eval-dataset",
+  "regression-test",
+  "non-determinism"
+ ],
+ "url": "https://www.promptfoo.dev/docs/integrations/ci-cd/",
+ "aka": [
+  "Prompt regression testing"
+ ],
+ "ready": [
+  {
+   "name": "Promptfoo",
+   "by": "Promptfoo (OpenAI)",
+   "url": "https://www.promptfoo.dev/docs/intro/",
+   "code": "https://github.com/promptfoo/promptfoo",
+   "licence": "MIT",
+   "note": "CLI, config files. Now part of OpenAI."
+  },
+  {
+   "name": "DeepEval",
+   "by": "Confident AI",
+   "url": "https://deepeval.com/docs/getting-started",
+   "code": "https://github.com/confident-ai/deepeval",
+   "licence": "Apache-2.0",
+   "note": "Python. Runs like pytest."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which tool runs it?",
+   "of": [
+    "deepeval",
+    "langfuse",
+    "mlflow"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

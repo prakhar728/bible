@@ -1,0 +1,35 @@
+{
+ "id": "grounded-answer",
+ "topic": "rag-deep",
+ "name": "Grounded answer",
+ "when": "now",
+ "say": "Only say things my documents back up",
+ "what": "The model is told to answer from the passages it was given, not from what it remembers, and to tie claims to them. This lowers invented facts but does not remove them.",
+ "tell": "Tell the model to use only the supplied passages, quote the supporting lines first for long documents, and attach a source to each claim. Check that the quoted words really appear in the source before showing them.",
+ "words": "grounding faithful source backed no making things up anchored evidence quotes proof",
+ "image": "pictures/grounded-answer.svg",
+ "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+ "links": [
+  "citations",
+  "hallucination",
+  "answer-refusal"
+ ],
+ "try": {
+  "off": "pictures/grounded-answer-off.svg",
+  "on": "pictures/grounded-answer-on.svg",
+  "see": "Claims are balloons. On, each is tied to a line in your files. The loose one is gone."
+ },
+ "pick": "Start here: answer only from your passages, with sources.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "hallucination",
+    "indirect-prompt-injection",
+    "rag-poisoning"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

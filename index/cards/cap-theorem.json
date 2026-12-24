@@ -1,0 +1,21 @@
+{
+ "id": "cap-theorem",
+ "topic": "database-choice",
+ "name": "CAP theorem",
+ "when": "later",
+ "say": "Servers lose touch. What gives?",
+ "what": "When the network splits a system that keeps copies in several places, each request must give up either an up-to-date answer or any answer at all. It says nothing about speed when all is well.",
+ "tell": "For each feature, decide what happens when copies can’t reach each other: refuse (bank balance, stock) or answer with possibly old data (likes, catalogue). Test by cutting the network, not by trusting a database’s label.",
+ "words": "network partition consistency availability distributed trade off brewer",
+ "image": "pictures/cap-theorem.svg",
+ "url": "https://en.wikipedia.org/wiki/CAP_theorem",
+ "aka": [
+  "Brewer’s theorem"
+ ],
+ "links": [
+  "eventual-consistency",
+  "quorum",
+  "repl"
+ ],
+ "colour": "#56c7c0"
+}

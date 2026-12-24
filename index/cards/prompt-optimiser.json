@@ -1,0 +1,39 @@
+{
+ "id": "prompt-optimiser",
+ "topic": "ai-evals-ops",
+ "name": "Prompt optimiser",
+ "when": "later",
+ "say": "Let the computer improve my prompt",
+ "what": "A program that rewrites a prompt again and again, keeping the versions that score better on your examples. It only improves what your score measures and can overfit, and it uses many model calls.",
+ "tell": "First have an eval set and a metric you trust. Split the data, optimise on one part and judge on a part it never saw. Set a budget for calls, read the winning prompt before shipping, and repeat after changing model.",
+ "words": "automatic prompt engineering auto tune prompt improve instructions gepa mipro rewrite prompt",
+ "image": "pictures/prompt-optimiser.svg",
+ "links": [
+  "eval-dataset",
+  "prompt-versioning"
+ ],
+ "url": "https://mlflow.org/docs/latest/genai/prompt-registry/optimize-prompts/",
+ "aka": [
+  "Prompt optimization"
+ ],
+ "ready": [
+  {
+   "name": "GEPA",
+   "by": "GEPA team",
+   "url": "https://gepa-ai.github.io/gepa/",
+   "code": "https://github.com/gepa-ai/gepa",
+   "licence": "MIT",
+   "note": "Python. Rewrites prompts from failures."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "dspy",
+    "mlflow"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

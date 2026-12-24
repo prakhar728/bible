@@ -1,0 +1,47 @@
+{
+ "id": "vitest",
+ "topic": "web-testing-tools",
+ "name": "Vitest",
+ "when": "either",
+ "say": "Test my JavaScript in a Vite project",
+ "what": "A test runner for JavaScript and TypeScript that reuses your Vite setup and re-runs tests as you save. By default tests run in Node, not a real browser.",
+ "tell": "JavaScript/TypeScript: add Vitest, name files *.test.ts, and put a test script in package.json. Use vitest run in CI so it doesn’t watch. For components add jsdom or happy-dom, or use browser mode for a real browser. Keep it updated: old versions had critical security holes.",
+ "words": "vite unit tests frontend runner watch mode",
+ "image": "pictures/vitest.svg",
+ "url": "https://vitest.dev/guide/",
+ "pick": "Pick this for a new JavaScript project, above all one using Vite.",
+ "links": [
+  "jest",
+  "unit-test",
+  "node-test-runner"
+ ],
+ "ready": [
+  {
+   "name": "Vitest",
+   "by": "Vitest team",
+   "url": "https://vitest.dev",
+   "code": "https://github.com/vitest-dev/vitest",
+   "licence": "MIT",
+   "note": "JavaScript and TypeScript. Uses Vite."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Add which helper?",
+   "of": [
+    "testing-library",
+    "msw"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which browser test tool?",
+   "of": [
+    "playwright",
+    "cypress"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

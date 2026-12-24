@@ -1,0 +1,34 @@
+{
+ "id": "agent-checkpoint",
+ "topic": "ai-agents-deep",
+ "name": "Agent checkpoint",
+ "when": "later",
+ "say": "Save its place so I can go back",
+ "what": "A saved snapshot of the run's state after a step. From it you can resume, pause for a person's yes, or retry from an earlier point. It doesn't undo emails already sent or money already moved.",
+ "tell": "Save state after every step under a run or thread id, in a database rather than in memory (LangGraph: a database checkpointer, not InMemorySaver). Store what's needed to resume, delete old snapshots, and treat them as sensitive since they hold the conversation.",
+ "words": "save state resume rewind time travel undo point persistence",
+ "image": "pictures/agent-checkpoint.svg",
+ "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+ "links": [
+  "durable-agent",
+  "checkpointing",
+  "human-approval"
+ ],
+ "try": {
+  "off": "pictures/agent-checkpoint-off.svg",
+  "on": "pictures/agent-checkpoint-on.svg",
+  "see": "The last step goes wrong. Watch how far back it has to go."
+ },
+ "next": [
+  {
+   "ask": "What saves the checkpoints?",
+   "of": [
+    "langgraph",
+    "mastra",
+    "microsoft-agent-framework",
+    "pydantic-ai"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

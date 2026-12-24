@@ -1,0 +1,26 @@
+{
+ "id": "model-snapshot",
+ "topic": "ai-models",
+ "name": "Pinned model version",
+ "when": "now",
+ "say": "Stop the model changing under me",
+ "what": "Asking for one exact model version instead of a nickname that can move to a newer one. Your tested behaviour holds better. Answers can still vary from run to run, and pinned versions get retired too.",
+ "tell": "In production use the exact ID your provider documents as a pinned version or snapshot, not an alias. Change it only after your test examples pass on the new one.",
+ "words": "alias latest dated version pin model id",
+ "image": "pictures/model-snapshot.svg",
+ "aka": [
+  "Model snapshot"
+ ],
+ "try": {
+  "off": "pictures/model-snapshot-off.svg",
+  "on": "pictures/model-snapshot-on.svg",
+  "see": "A new release arrives. Pinned, your app keeps the model you tested."
+ },
+ "url": "https://platform.claude.com/docs/en/about-claude/models/model-ids-and-versions",
+ "links": [
+  "model-deprecation",
+  "regression-eval",
+  "non-determinism"
+ ],
+ "colour": "#a793f5"
+}

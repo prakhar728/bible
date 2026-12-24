@@ -1,0 +1,40 @@
+{
+ "id": "raw-sql",
+ "topic": "orm-tools",
+ "name": "Plain SQL",
+ "when": "either",
+ "say": "Just let me write the SQL myself",
+ "what": "Sending SQL from your code with the database's own driver, no layer in between. You see exactly what runs. You map rows yourself, and gluing user input into the text is dangerous.",
+ "tell": "Write SQL with the official driver for your language. Always pass values as parameters ($1 or ?), never by joining strings. Keep queries in one place, and change tables through numbered migration files.",
+ "words": "sql by hand no driver raw query parameterized prepared statement",
+ "image": "pictures/raw-sql.svg",
+ "url": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+ "links": [
+  "sql-injection",
+  "query-builder",
+  "orm"
+ ],
+ "pick": "Pick this for few queries, or when every detail matters.",
+ "aka": [
+  "Raw SQL"
+ ],
+ "next": [
+  {
+   "ask": "Want it checked before it runs?",
+   "of": [
+    "type-safe-sql",
+    "sqlc",
+    "sqlx-rust"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you change tables?",
+   "of": [
+    "flyway",
+    "atlas-migrations"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

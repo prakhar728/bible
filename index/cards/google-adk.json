@@ -1,0 +1,65 @@
+{
+ "id": "google-adk",
+ "topic": "ai-agents-deep",
+ "name": "Google ADK",
+ "when": "either",
+ "say": "Agents in Java or Go, not only Python",
+ "what": "Google's open-source agent kit for Python, TypeScript, Go, Java and Kotlin, with workflows, multi-agent teams and its own evaluation tools. It fits Google Cloud best but isn't limited to it.",
+ "tell": "Use ADK: define agents and typed tools, use workflow agents for fixed order, and keep test cases to run with adk eval (Python), checking both the final answer and the steps taken.",
+ "words": "google adk gemini vertex java go kotlin agent framework",
+ "image": "pictures/google-adk.svg",
+ "url": "https://adk.dev/",
+ "links": [
+  "multi-agent",
+  "agent-eval",
+  "agent-to-agent"
+ ],
+ "pick": "Pick this for Java, Go or Kotlin, or if you use Google Cloud.",
+ "ready": [
+  {
+   "name": "ADK",
+   "by": "Google",
+   "url": "https://adk.dev/",
+   "code": "https://github.com/google/adk-python",
+   "licence": "Apache-2.0",
+   "note": "The Python version; others exist."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "python-language",
+    "typescript",
+    "java",
+    "go-lang",
+    "kotlin"
+   ]
+  },
+  {
+   "ask": "How do you keep it in bounds?",
+   "of": [
+    "agent-stop-condition",
+    "human-approval",
+    "tool-permission",
+    "agent-sandbox"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "agent-eval",
+    "regression-eval"
+   ]
+  },
+  {
+   "ask": "How will you see what it did?",
+   "of": [
+    "agent-trace",
+    "llm-tracing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

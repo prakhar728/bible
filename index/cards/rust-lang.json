@@ -1,0 +1,44 @@
+{
+ "id": "rust-lang",
+ "topic": "language-choice",
+ "name": "Rust",
+ "when": "either",
+ "say": "Fast as it gets, without the crashes",
+ "what": "A compiled language that checks memory safety before the program runs, with no garbage collector. Very fast and dependable. The catch: its rules take real effort to learn.",
+ "tell": "Use Cargo, commit Cargo.lock for apps, and run clippy and tests in CI. Return Result instead of calling unwrap in real code paths, and keep unsafe blocks small, rare and explained.",
+ "words": "systems programming memory performance borrow checker crab compiled rustlang",
+ "image": "pictures/rust-lang.svg",
+ "url": "https://doc.rust-lang.org/book/ch00-00-introduction.html",
+ "links": [
+  "ownership-borrowing",
+  "compiled-vs-interpreted",
+  "webassembly"
+ ],
+ "pick": "When speed and safety matter and you have time to learn.",
+ "next": [
+  {
+   "ask": "Which framework?",
+   "of": [
+    "axum",
+    "actix-web"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "cargo-test",
+    "proptest",
+    "insta-rust"
+   ]
+  },
+  {
+   "ask": "Which everyday tools?",
+   "of": [
+    "cargo",
+    "clippy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

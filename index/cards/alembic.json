@@ -1,0 +1,39 @@
+{
+ "id": "alembic",
+ "topic": "orm-tools",
+ "name": "Alembic",
+ "when": "either",
+ "say": "Version my Python database changes",
+ "what": "The migration tool for SQLAlchemy (Python), on the databases SQLAlchemy supports. It can draft a change script from your models, but it sees a renamed column as one removed and one added.",
+ "tell": "Use Alembic. Create revisions with --autogenerate, then read and fix each one by hand, especially renames. Commit them, run alembic upgrade head during deployment, and test the script on a copy of real data.",
+ "words": "alembic revision autogenerate upgrade head python",
+ "image": "pictures/alembic.svg",
+ "url": "https://alembic.sqlalchemy.org/en/latest/autogenerate.html",
+ "links": [
+  "sqlalchemy",
+  "migration",
+  "sqlmodel"
+ ],
+ "pick": "Pick this if your Python app uses SQLAlchemy.",
+ "ready": [
+  {
+   "name": "Alembic",
+   "by": "SQLAlchemy",
+   "url": "https://alembic.sqlalchemy.org/en/latest/",
+   "code": "https://github.com/sqlalchemy/alembic",
+   "licence": "MIT",
+   "note": "For Python with SQLAlchemy."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Changing a live app: which method?",
+   "of": [
+    "expand-contract",
+    "zero-downtime-migration"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

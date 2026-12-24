@@ -1,0 +1,46 @@
+{
+ "id": "multi-page-app",
+ "topic": "frontend-frameworks",
+ "name": "Multi-page app",
+ "when": "either",
+ "say": "Each click just loads a normal page",
+ "what": "The classic web: every address is its own page from the server. Simple, quick to show and easy for search engines. Anything that must survive a page change, like music playing or a half-filled box, needs extra work.",
+ "tell": "Serve a real HTML document for each address. Use ordinary links and forms so it works before any script, cache shared files, and add JavaScript only where something must move. Keep state that must survive in the URL, a cookie or the server.",
+ "words": "mpa traditional website server pages full reload classic html links",
+ "image": "pictures/multi-page-app.svg",
+ "url": "https://docs.astro.build/en/concepts/why-astro/",
+ "links": [
+  "single-page-app",
+  "islands-architecture"
+ ],
+ "pick": "Pick this for content, shops and simple forms. A safe default.",
+ "next": [
+  {
+   "ask": "What builds the pages?",
+   "of": [
+    "astro",
+    "wordpress",
+    "rails",
+    "laravel"
+   ]
+  },
+  {
+   "ask": "Add lively bits with?",
+   "of": [
+    "htmx",
+    "alpine-js",
+    "vanilla-js",
+    "web-components"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "static-hosting",
+    "platform-as-a-service"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "long-context-vs-rag",
+ "topic": "rag-deep",
+ "name": "Long context vs RAG",
+ "when": "either",
+ "say": "Can I just paste all my documents in?",
+ "what": "If everything fits in the model's context window, you can send it all and skip search. It is simple, but each question pays for every page, and details in very long input can be missed.",
+ "tell": "Count the tokens first. If the whole set is small and rarely changes, put it all in the prompt with prompt caching (Anthropic suggests this under about 200,000 tokens for Claude). Otherwise retrieve. Test both on real questions.",
+ "words": "whole document in prompt stuffing no needed big context just paste",
+ "image": "pictures/long-context-vs-rag.svg",
+ "url": "https://www.anthropic.com/research/contextual-retrieval",
+ "links": [
+  "context-window",
+  "prompt-caching",
+  "rag"
+ ],
+ "colour": "#56c7c0"
+}

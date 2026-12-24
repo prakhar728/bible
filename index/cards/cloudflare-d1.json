@@ -1,0 +1,33 @@
+{
+ "id": "cloudflare-d1",
+ "topic": "database-choice",
+ "name": "Cloudflare D1",
+ "when": "either",
+ "say": "A little database next to my Worker",
+ "what": "Cloudflare’s hosted database with SQLite’s flavour of SQL, used from Workers. Built for many small databases: one is capped at 10 GB on the paid plan and 500 MB free. It ties you to Cloudflare.",
+ "tell": "Reach D1 from a Worker with prepared statements, never by pasting input into SQL. Add indexes for common filters, change tables with migrations and plan for the size cap. To use read replicas, use the Sessions API. Prisma: documented for version 7.",
+ "words": "d1 workers edge serverless wrangler cloudflare database",
+ "image": "pictures/cloudflare-d1.svg",
+ "url": "https://developers.cloudflare.com/d1/",
+ "aka": [
+  "D1"
+ ],
+ "pick": "Pick this if the app already runs on Cloudflare Workers.",
+ "links": [
+  "cloudflare-workers",
+  "sqlite",
+  "libsql-turso"
+ ],
+ "next": [
+  {
+   "ask": "Which tool will your code use?",
+   "of": [
+    "drizzle",
+    "prisma",
+    "kysely",
+    "raw-sql"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

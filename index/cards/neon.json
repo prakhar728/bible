@@ -1,0 +1,31 @@
+{
+ "id": "neon",
+ "topic": "database-choice",
+ "name": "Neon",
+ "when": "either",
+ "say": "Postgres that naps when nobody’s using it",
+ "what": "Hosted Postgres, owned by Databricks, that can branch like code and pause when idle. It pauses after 5 minutes, so the next query takes a moment longer. The docs now call the database Lakebase Postgres.",
+ "tell": "Use the pooled connection string for serverless code, and make each preview its own branch. Allow for a short wake-up after idling, or turn scale-to-zero off on a paid plan for steady response. Check current plan limits.",
+ "words": "lakebase databricks serverless postgres hosted branching scale to zero free",
+ "image": "pictures/neon.svg",
+ "url": "https://neon.com/docs/introduction/scale-to-zero",
+ "pick": "Pick this for hosted Postgres with branches and idle pausing.",
+ "links": [
+  "supabase",
+  "database-branching",
+  "serverless-database"
+ ],
+ "next": [
+  {
+   "ask": "Which tool will your code use?",
+   "of": [
+    "drizzle",
+    "prisma",
+    "sqlalchemy",
+    "kysely",
+    "raw-sql"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,68 @@
+{
+ "id": "express",
+ "topic": "backend-frameworks",
+ "name": "Express",
+ "when": "either",
+ "say": "A plain, simple server in JavaScript",
+ "what": "A small, long-used web framework for Node.js: you say which function answers which address. It has no database, login or folder layout of its own, so you choose and wire those yourself.",
+ "tell": "Use Express 5 for the server. Group routes with express.Router, check every request body yourself with a schema, and add one error-handling middleware at the end. Async handlers that throw are passed to it automatically in version 5.",
+ "words": "node nodejs js web server routes api minimal javascript backend",
+ "image": "pictures/express.svg",
+ "url": "https://expressjs.com/en/guide/error-handling/",
+ "pick": "The safe, familiar default for a small Node server.",
+ "links": [
+  "middleware",
+  "input-validation",
+  "fastify"
+ ],
+ "ready": [
+  {
+   "name": "Express",
+   "by": "Express team",
+   "url": "https://expressjs.com",
+   "code": "https://github.com/expressjs/express",
+   "licence": "MIT",
+   "note": "Minimal Node web framework."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Talk to the database with?",
+   "of": [
+    "prisma",
+    "drizzle",
+    "mongoose",
+    "kysely",
+    "typeorm",
+    "sequelize"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "vitest",
+    "jest",
+    "node-test-runner"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "railway",
+    "render-host",
+    "fly-io",
+    "vercel"
+   ]
+  },
+  {
+   "ask": "Slow work to do later?",
+   "of": [
+    "bullmq",
+    "inngest",
+    "temporal"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

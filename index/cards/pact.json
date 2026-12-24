@@ -1,0 +1,29 @@
+{
+ "id": "pact",
+ "topic": "web-testing-tools",
+ "name": "Pact",
+ "when": "later",
+ "say": "Check app and API agree before release",
+ "what": "A contract testing tool: the consumer’s tests write down the requests and replies it needs, and the provider replays them. Libraries exist for JavaScript, Java, Python, Go, .NET and more. Both teams must take part.",
+ "tell": "Pact: write consumer tests against the Pact mock server, share the contract file through a broker or CI, and verify it in the provider’s build. Match types rather than exact values. Best where you control both sides.",
+ "words": "consumer provider driven broker verify integration agreement mock",
+ "image": "pictures/pact.svg",
+ "url": "https://docs.pact.io/",
+ "pick": "Pick this when separate teams own the app and the API.",
+ "links": [
+  "contract-testing-api",
+  "microservices",
+  "openapi"
+ ],
+ "ready": [
+  {
+   "name": "Pact JS",
+   "by": "Pact Foundation",
+   "url": "https://docs.pact.io/implementation_guides/javascript/readme",
+   "code": "https://github.com/pact-foundation/pact-js",
+   "licence": "MIT",
+   "note": "JS. Counts installs; PACT_DO_NOT_TRACK=1."
+  }
+ ],
+ "colour": "#f5a25d"
+}

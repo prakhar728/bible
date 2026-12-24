@@ -1,0 +1,33 @@
+{
+ "id": "speculative-decoding",
+ "topic": "ai-models",
+ "name": "Speculative decoding",
+ "when": "later",
+ "say": "A small helper guesses the next words",
+ "what": "A quick, cheap drafter proposes several tokens and the big model checks them together, keeping the good ones. Answers can come faster, with the same kind of output, but it can hurt when the server is very busy.",
+ "tell": "Turn it on in your serving tool only after measuring. Compare speed with and without it at your real number of users, watch how many drafted tokens are accepted, and switch it off if it does not help.",
+ "words": "draft model assisted generation faster inference lookahead eagle",
+ "image": "pictures/speculative-decoding.svg",
+ "try": {
+  "off": "pictures/speculative-decoding-off.svg",
+  "on": "pictures/speculative-decoding-on.svg",
+  "see": "On, a helper drafts words and the big model approves them in bunches."
+ },
+ "url": "https://docs.vllm.ai/en/latest/features/speculative_decoding/",
+ "links": [
+  "tokens-per-second",
+  "vllm",
+  "small-model"
+ ],
+ "ready": [
+  {
+   "name": "Speculators",
+   "by": "vLLM project",
+   "url": "https://github.com/vllm-project/speculators",
+   "code": "https://github.com/vllm-project/speculators",
+   "licence": "Apache-2.0",
+   "note": "Trains draft models for vLLM."
+  }
+ ],
+ "colour": "#a793f5"
+}

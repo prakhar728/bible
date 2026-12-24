@@ -1,0 +1,58 @@
+{
+ "id": "opentofu",
+ "topic": "containers-ops",
+ "name": "OpenTofu",
+ "when": "later",
+ "say": "Terraform, but with an open source licence",
+ "what": "An open source fork of Terraform under the Linux Foundation, using the same style of files and plan-then-apply steps. The two have been drifting apart, so check features and providers before switching.",
+ "tell": "Use `tofu init`, `tofu plan` and `tofu apply` on version-controlled .tf files. Pin provider versions, keep state remote and locked, and turn on state encryption (keep the key safe: without it the state is unreadable). Test a migration from Terraform on a copy.",
+ "words": "open source iac tofu hcl infrastructure provisioning mpl linux foundation",
+ "image": "pictures/opentofu.svg",
+ "url": "https://opentofu.org/docs/intro/",
+ "links": [
+  "terraform",
+  "terraform-state",
+  "infrastructure-as-code"
+ ],
+ "pick": "Pick this for Terraform-style files under an open source licence.",
+ "ready": [
+  {
+   "name": "OpenTofu",
+   "by": "OpenTofu project",
+   "url": "https://opentofu.org",
+   "code": "https://github.com/opentofu/opentofu",
+   "licence": "MPL-2.0",
+   "note": "Fork of Terraform. Encrypts state."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which cloud will it build in?",
+   "of": [
+    "aws",
+    "google-cloud",
+    "azure",
+    "digitalocean",
+    "hetzner"
+   ]
+  },
+  {
+   "ask": "What will check the files first?",
+   "of": [
+    "iac-scanning",
+    "policy-as-code"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "configuration-drift",
+    "public-bucket",
+    "exposed-secrets"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

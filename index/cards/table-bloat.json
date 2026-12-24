@@ -1,0 +1,27 @@
+{
+ "id": "table-bloat",
+ "topic": "orm-tools",
+ "name": "Vacuum",
+ "when": "later",
+ "say": "My database keeps growing after deleting",
+ "what": "PostgreSQL keeps old row versions after updates and deletes. Vacuum marks that space for reuse, usually by itself; if it falls behind, tables swell with dead rows. It rarely shrinks the file.",
+ "tell": "Leave autovacuum on. Watch dead row counts, end long-running transactions, and tune it per table for heavy updates. VACUUM FULL gives space back but locks the table: keep it for emergencies.",
+ "words": "autovacuum dead tuples bloat disk space postgres mvcc",
+ "image": "pictures/table-bloat.svg",
+ "url": "https://www.postgresql.org/docs/current/routine-vacuuming.html",
+ "links": [
+  "postgresql",
+  "transaction",
+  "soft-delete"
+ ],
+ "aka": [
+  "VACUUM",
+  "Autovacuum"
+ ],
+ "try": {
+  "off": "pictures/table-bloat-off.svg",
+  "on": "pictures/table-bloat-on.svg",
+  "see": "Rows are updated again and again. Off, dead ones pile up. On, the space is reused."
+ },
+ "colour": "#a793f5"
+}

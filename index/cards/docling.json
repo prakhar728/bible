@@ -1,0 +1,49 @@
+{
+ "id": "docling",
+ "topic": "rag-deep",
+ "name": "Docling",
+ "when": "either",
+ "say": "Turn any office file into clean text",
+ "what": "A free library that reads PDF, Word, slides, spreadsheets, web pages and scans into one tidy format, and can run on your own machine. Its AI models add weight and have their own licences.",
+ "tell": "Use Docling to convert files to Markdown or its JSON format (DocumentConverter, then export_to_markdown). Keep tables and headings, and cut with its HybridChunker. Check the licence of every model you switch on. Test on your worst files first, and keep it updated.",
+ "words": "pdf converter parser library python word powerpoint ingestion layout ibm",
+ "image": "pictures/docling.svg",
+ "url": "https://docling-project.github.io/docling/",
+ "links": [
+  "document-parsing",
+  "table-extraction",
+  "ocr"
+ ],
+ "pick": "A good first choice for mixed file types that must stay local.",
+ "ready": [
+  {
+   "name": "Docling",
+   "by": "Docling project",
+   "url": "https://docling-project.github.io/docling/",
+   "code": "https://github.com/docling-project/docling",
+   "licence": "MIT",
+   "note": "Python. Check each AI model’s own licence."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you cut them up?",
+   "of": [
+    "chunking",
+    "semantic-chunking"
+   ]
+  },
+  {
+   "ask": "Where will you store them?",
+   "of": [
+    "pgvector",
+    "chroma",
+    "qdrant",
+    "lancedb",
+    "weaviate",
+    "milvus"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

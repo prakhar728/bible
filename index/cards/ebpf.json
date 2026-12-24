@@ -1,0 +1,36 @@
+{
+ "id": "ebpf",
+ "topic": "observability",
+ "name": "eBPF",
+ "when": "later",
+ "say": "Watch my servers without touching the apps",
+ "what": "Lets small, checked programs run inside the Linux kernel to observe network calls and performance, without changing your apps. It needs high privileges, a recent enough kernel, and sees less of your business logic.",
+ "tell": "Use an existing eBPF tool instead of writing programs. Check the target kernel and privileges first, limit who can load programs, and measure overhead. Add app instrumentation for business details.",
+ "words": "kernel probes linux zero code network tracing bpf no restart",
+ "image": "pictures/ebpf.svg",
+ "url": "https://ebpf.io/what-is-ebpf/",
+ "ready": [
+  {
+   "name": "OBI",
+   "by": "OpenTelemetry",
+   "url": "https://opentelemetry.io/docs/zero-code/obi/",
+   "code": "https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation",
+   "licence": "Apache-2.0",
+   "note": "App traces and metrics. Check its limits."
+  },
+  {
+   "name": "bpftrace",
+   "by": "bpftrace team",
+   "url": "https://bpftrace.org",
+   "code": "https://github.com/bpftrace/bpftrace",
+   "licence": "Apache-2.0",
+   "note": "One-line questions to a Linux kernel."
+  }
+ ],
+ "links": [
+  "auto-instrumentation",
+  "falco",
+  "distributed-tracing"
+ ],
+ "colour": "#f5a25d"
+}

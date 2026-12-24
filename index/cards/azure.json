@@ -1,0 +1,32 @@
+{
+ "id": "azure",
+ "topic": "cloud-hosts",
+ "name": "Microsoft Azure",
+ "aka": [
+  "Azure"
+ ],
+ "when": "either",
+ "say": "The Microsoft cloud my work uses",
+ "what": "Microsoft's cloud, with hosting for websites (App Service, Static Web Apps), functions, containers, databases and sign-in for company accounts. Many overlapping services make choosing confusing.",
+ "tell": "For a web app or API start with App Service; for a front end with a small API, Static Web Apps; for new event-driven functions, the Flex Consumption plan. Group resources per project so they can be deleted together, and set a budget alert.",
+ "words": "microsoft cloud app service functions entra dotnet enterprise",
+ "image": "pictures/azure.svg",
+ "pick": "Pick this for .NET shops and companies already on Microsoft.",
+ "links": [
+  "aws",
+  "google-cloud",
+  "billing-alert"
+ ],
+ "url": "https://learn.microsoft.com/en-us/azure/app-service/overview",
+ "next": [
+  {
+   "ask": "How do you control the cost?",
+   "of": [
+    "billing-alert",
+    "reserved-capacity"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

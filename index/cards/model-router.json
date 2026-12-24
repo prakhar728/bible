@@ -1,0 +1,26 @@
+{
+ "id": "model-router",
+ "topic": "ai-models",
+ "name": "Model router",
+ "when": "later",
+ "say": "Easy questions to the cheap one",
+ "what": "A step that looks at each request and picks which model should handle it: simple ones to a small model, hard ones to a strong one. It can cut cost, but a wrong pick gives a worse answer.",
+ "tell": "Start with plain rules by task type before training a router. Log which model each request went to, check quality per route on test examples, and keep a way to retry on the stronger model.",
+ "words": "pick model automatically cheap vs strong cascade",
+ "image": "pictures/model-router.svg",
+ "aka": [
+  "LLM routing"
+ ],
+ "try": {
+  "off": "pictures/model-router-off.svg",
+  "on": "pictures/model-router-on.svg",
+  "see": "Same requests. On, the easy ones go to the small cheap model."
+ },
+ "url": "https://arxiv.org/abs/2406.18665",
+ "links": [
+  "small-model",
+  "model-gateway",
+  "llm-cost-estimate"
+ ],
+ "colour": "#a793f5"
+}

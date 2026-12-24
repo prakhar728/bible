@@ -1,0 +1,24 @@
+{
+ "id": "query-rewriting",
+ "topic": "rag-deep",
+ "name": "Query rewriting",
+ "when": "later",
+ "say": "Fix my messy question before searching",
+ "what": "A model turns what the person typed into one or more clearer searches: typos fixed, “it” replaced by the thing meant. It adds a wait, and can lose an exact code or change the intent.",
+ "tell": "Before searching, have a small model turn the latest message and the chat history into one or a few standalone search queries. Keep the original query in the search too, and copy codes, names and numbers unchanged.",
+ "words": "rephrase question expansion multi query follow up typos standalone reformulate",
+ "image": "pictures/query-rewriting.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/search/semantic-how-to-query-rewrite",
+ "links": [
+  "hyde",
+  "semantic-search",
+  "conversation-memory"
+ ],
+ "pick": "Pick this when people ask short follow-ups like “and for that?”.",
+ "try": {
+  "off": "pictures/query-rewriting-off.svg",
+  "on": "pictures/query-rewriting-on.svg",
+  "see": "The same vague question. On, it is rewritten first, so the search finds the page."
+ },
+ "colour": "#56c7c0"
+}

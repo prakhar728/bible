@@ -1,0 +1,42 @@
+{
+ "id": "sql-server",
+ "topic": "database-choice",
+ "name": "SQL Server",
+ "when": "either",
+ "say": "The Microsoft database my office uses",
+ "what": "Microsoft’s relational database, for Windows and Linux. It is closed source and paid for serious use, with a free but limited Express edition. Developer editions are for building and testing, not live apps.",
+ "tell": "Use SQL Server when the organisation already runs it or the app is built around .NET and Azure. Check which edition and licence production needs before building; never run a Developer edition live. Use migrations and least-privilege logins. Prisma: stay on version 7.",
+ "words": "mssql ms sql microsoft azure dotnet express tsql enterprise windows",
+ "image": "pictures/sql-server.svg",
+ "url": "https://learn.microsoft.com/en-us/sql/sql-server/what-is-sql-server",
+ "pick": "Pick this if your company already runs on Microsoft.",
+ "links": [
+  "relational-database",
+  "postgresql"
+ ],
+ "next": [
+  {
+   "ask": "Who runs it?",
+   "of": [
+    "managed-database",
+    "self-hosted-database"
+   ]
+  },
+  {
+   "ask": "Which tool will your code use?",
+   "of": [
+    "ef-core",
+    "sqlalchemy",
+    "django-orm",
+    "hibernate",
+    "gorm",
+    "typeorm",
+    "prisma",
+    "kysely",
+    "eloquent",
+    "raw-sql"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

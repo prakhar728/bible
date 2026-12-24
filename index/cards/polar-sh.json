@@ -1,0 +1,47 @@
+{
+ "id": "polar-sh",
+ "topic": "payment-providers",
+ "name": "Polar",
+ "when": "either",
+ "say": "Charge for my app without doing tax myself",
+ "what": "A merchant of record for developers selling software: one-off products, subscriptions and usage billing, with sales tax handled. Its code is open source; you normally use the hosted service.",
+ "tell": "Create products, use a checkout link or session, and grant or remove access from webhooks. Test in its separate sandbox. It can pay out to sellers in India even though Stripe is invite-only there. UPI shows only for prices in rupees. You still owe income tax where you live.",
+ "words": "polar.sh developer open source saas license keys usage billing",
+ "image": "pictures/polar-sh.svg",
+ "links": [
+  "merchant-of-record",
+  "test-mode",
+  "usage-based-billing"
+ ],
+ "url": "https://polar.sh/docs/merchant-of-record/introduction",
+ "pick": "Pick this if you're a developer selling software or access.",
+ "ready": [
+  {
+   "name": "Polar",
+   "by": "Polar Software",
+   "url": "https://polar.sh/docs/introduction",
+   "code": "https://github.com/polarsource/polar",
+   "licence": "Apache-2.0",
+   "note": "The platform behind the hosted service."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you charge them?",
+   "of": [
+    "hosted-checkout",
+    "payment-link",
+    "subscription"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "chargeback",
+    "settlement-delay"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

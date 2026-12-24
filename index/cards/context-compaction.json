@@ -1,0 +1,23 @@
+{
+ "id": "context-compaction",
+ "topic": "ai-agents-deep",
+ "name": "Context compaction",
+ "when": "later",
+ "say": "The chat got too long and it broke",
+ "what": "When the history nears the limit, the old part is swapped for a summary so work can carry on. The summary drops details, sometimes the one you needed.",
+ "tell": "Before the window fills, summarise older turns: keep the goal, decisions, open problems, key facts and file names, and keep recent turns word for word. Clear bulky old tool results first. Store anything that must be exact outside the chat.",
+ "words": "summarise history too long token limit context overflow trim",
+ "image": "pictures/context-compaction.svg",
+ "url": "https://platform.claude.com/docs/en/build-with-claude/compaction",
+ "links": [
+  "compaction",
+  "context-window",
+  "scratchpad"
+ ],
+ "try": {
+  "off": "pictures/context-compaction-off.svg",
+  "on": "pictures/context-compaction-on.svg",
+  "see": "The same long chat fills the window. Watch what happens at the top."
+ },
+ "colour": "#ee8db6"
+}

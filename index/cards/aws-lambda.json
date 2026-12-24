@@ -1,0 +1,31 @@
+{
+ "id": "aws-lambda",
+ "topic": "cloud-hosts",
+ "name": "AWS Lambda",
+ "when": "either",
+ "say": "Amazon runs my function only when needed",
+ "what": "Amazon's functions service: you upload a function, something triggers it, and you pay for the time it runs. An ordinary run is cut off at 30 minutes at most, and the first run after a quiet spell is slower.",
+ "tell": "Keep each function small with one job. Set the timeout on purpose (the default is 3 seconds), store nothing important on local disk, make repeated runs harmless, and give each function its own minimal permissions.",
+ "words": "lambda serverless trigger faas amazon on demand run",
+ "image": "pictures/aws-lambda.svg",
+ "pick": "Pick this for short jobs set off by events inside AWS.",
+ "links": [
+  "serverless-function",
+  "aws",
+  "job-queue"
+ ],
+ "url": "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html",
+ "next": [
+  {
+   "ask": "What could catch you out?",
+   "of": [
+    "cold-start",
+    "ephemeral-filesystem",
+    "function-timeout",
+    "vendor-lock-in"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

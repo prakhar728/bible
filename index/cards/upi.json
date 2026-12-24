@@ -1,0 +1,31 @@
+{
+ "id": "upi",
+ "topic": "payment-providers",
+ "name": "UPI",
+ "when": "either",
+ "say": "Pay by scanning with any Indian bank app",
+ "what": "India's instant bank-to-bank payment system, run by NPCI. Buyers approve in an app on their phone, by tapping through from yours or scanning a QR code. You need a provider that supports it, and it is in rupees.",
+ "tell": "Offer UPI first to buyers in India. On phones open the UPI app (intent); on a computer show a QR code. Don't build a type-your-UPI-ID box: that Collect flow was mostly retired in 2026. Indian businesses often start with Razorpay (Stripe is preview there; Adyen needs a local company).",
+ "words": "unified payments interface india gpay phonepe paytm vpa rupee npci",
+ "image": "pictures/upi.svg",
+ "links": [
+  "qr-payment",
+  "upi-autopay",
+  "payment-webhook"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Unified_Payments_Interface",
+ "pick": "Pick this if your customers are in India.",
+ "next": [
+  {
+   "ask": "Which payment company?",
+   "of": [
+    "razorpay",
+    "stripe",
+    "adyen",
+    "paddle",
+    "polar-sh"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "release-tracking",
+ "topic": "observability",
+ "name": "Release marker",
+ "aka": [
+  "Deployment marker"
+ ],
+ "when": "later",
+ "say": "Did the last update cause this?",
+ "what": "A mark on your graphs and error reports showing which version went out when, so a jump lines up with a deploy. Lining up is a strong clue, not proof.",
+ "tell": "On every deploy, send the version and time to your monitoring and error tracker, tag errors, logs and traces with that version, and draw markers on dashboards. Keep rollback easy.",
+ "words": "deploy version tag regression which release broke it marker on graph",
+ "image": "pictures/release-tracking.svg",
+ "try": {
+  "off": "pictures/release-tracking-off.svg",
+  "on": "pictures/release-tracking-on.svg",
+  "see": "Errors jump. On, a flag shows a new version went out right then."
+ },
+ "url": "https://docs.sentry.io/product/releases/",
+ "links": [
+  "rollback",
+  "canary-release",
+  "error-tracking"
+ ],
+ "colour": "#f5a25d"
+}

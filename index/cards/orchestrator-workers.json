@@ -1,0 +1,57 @@
+{
+ "id": "orchestrator-workers",
+ "topic": "ai-agents-deep",
+ "name": "Orchestrator and workers",
+ "when": "either",
+ "say": "One boss AI that hands out the pieces",
+ "what": "A lead model reads the task, decides what the pieces are, sends each to a worker model and joins the answers. Unlike parallel calls, the pieces aren't fixed in advance. Token use climbs fast.",
+ "tell": "Let a lead call write the list of subtasks. Give each worker a clear goal, the output format you want and only the context it needs. Cap how many workers can start, then have the lead check and combine their results.",
+ "words": "supervisor manager lead agent delegate coordinator boss worker",
+ "image": "pictures/orchestrator-workers.svg",
+ "url": "https://www.anthropic.com/research/building-effective-agents",
+ "links": [
+  "multi-agent",
+  "subagent",
+  "parallelisation-agent"
+ ],
+ "pick": "Pick this when you can't tell the subtasks ahead of time.",
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "python-language",
+    "typescript"
+   ]
+  },
+  {
+   "ask": "Build it with which agent kit?",
+   "of": [
+    "langgraph",
+    "vercel-ai-sdk",
+    "openai-agents-sdk",
+    "mastra",
+    "pydantic-ai",
+    "google-adk",
+    "microsoft-agent-framework",
+    "crewai"
+   ]
+  },
+  {
+   "ask": "How do you keep it in bounds?",
+   "of": [
+    "agent-stop-condition",
+    "human-approval",
+    "tool-permission",
+    "agent-sandbox"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "agent-eval",
+    "regression-eval"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

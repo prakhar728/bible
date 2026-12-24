@@ -1,0 +1,36 @@
+{
+ "id": "metrics",
+ "topic": "observability",
+ "name": "Metrics",
+ "when": "now",
+ "say": "Count things and watch the numbers over time",
+ "what": "Numbers recorded again and again, such as requests per second or memory used. Cheap to keep and good for alarms, but they say that something changed, not which request or why.",
+ "tell": "Record counters for events, gauges for current values and histograms for durations. Name them consistently with the unit, and label only with values from a short fixed list, never user IDs or full URLs.",
+ "words": "counters gauges time series numbers measurements statistics telemetry monitoring graph",
+ "image": "pictures/metrics.svg",
+ "url": "https://opentelemetry.io/docs/concepts/signals/metrics/",
+ "links": [
+  "cardinality",
+  "time-series-database",
+  "distributed-tracing"
+ ],
+ "pick": "Pick this to spot trouble early and raise alarms cheaply.",
+ "next": [
+  {
+   "ask": "What do you measure?",
+   "of": [
+    "golden-signals",
+    "red-method",
+    "use-method"
+   ]
+  },
+  {
+   "ask": "Where do the numbers go?",
+   "of": [
+    "prometheus",
+    "signoz"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

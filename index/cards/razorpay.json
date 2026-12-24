@@ -1,0 +1,40 @@
+{
+ "id": "razorpay",
+ "topic": "payment-providers",
+ "name": "Razorpay",
+ "when": "either",
+ "say": "Take payments from buyers in India",
+ "what": "A payment company best known for India, with UPI, cards, netbanking, payment links, subscriptions and shop terminals. Real money needs identity checks. It also serves Singapore, Malaysia and the US, with different features in each.",
+ "tell": "Create an order on the server, open Checkout, then verify the payment signature and webhooks (they can repeat) before delivering. Build in Test Mode first (UPI: success@razorpay). For UPI use intent or QR; type-your-UPI-ID (Collect) was retired for most on 28 February 2026.",
+ "words": "razorpay india netbanking rupee inr indian payment gateway",
+ "image": "pictures/razorpay.svg",
+ "links": [
+  "upi",
+  "test-mode",
+  "payment-webhook"
+ ],
+ "url": "https://razorpay.com/docs/payments/",
+ "pick": "Pick this if your business and most buyers are in India.",
+ "next": [
+  {
+   "ask": "How will you charge them?",
+   "of": [
+    "payment-element",
+    "payment-link",
+    "subscription",
+    "upi-autopay",
+    "qr-payment"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "card-testing-attack",
+    "chargeback",
+    "settlement-delay"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

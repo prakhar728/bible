@@ -1,0 +1,71 @@
+{
+ "id": "agent-loop",
+ "topic": "ai-agents-deep",
+ "name": "Agent loop",
+ "when": "now",
+ "say": "Make it try, check, and try again",
+ "what": "Your code asks the model, runs whatever tool it asks for, hands back the result and asks again until it answers without a tool. Each round resends the history, so long loops get slow and costly.",
+ "tell": "Write the loop yourself or take a kit's: while the reply asks for tools, run them, add every result (errors too) to the history and call the model again. Set a maximum number of turns and a spending cap, log each turn, and ask a person before anything hard to undo.",
+ "words": "agentic cycle while autonomous tool use retry observe act keep going",
+ "image": "pictures/agent-loop.svg",
+ "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works",
+ "links": [
+  "tool-calling",
+  "ai-agent",
+  "agentic-loop"
+ ],
+ "pick": "Pick this when you can't know the steps in advance.",
+ "ready": [
+  {
+   "name": "smolagents",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/docs/smolagents",
+   "code": "https://github.com/huggingface/smolagents",
+   "licence": "Apache-2.0",
+   "note": "Small Python loop. Sandbox the code it runs."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Build it with which agent kit?",
+   "of": [
+    "pydantic-ai",
+    "openai-agents-sdk",
+    "vercel-ai-sdk",
+    "claude-agent-sdk",
+    "langgraph",
+    "mastra",
+    "google-adk",
+    "crewai",
+    "llamaindex",
+    "microsoft-agent-framework"
+   ]
+  },
+  {
+   "ask": "How do you keep it in bounds?",
+   "of": [
+    "agent-stop-condition",
+    "human-approval",
+    "tool-permission",
+    "agent-sandbox"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "prompt-injection",
+    "excessive-agency",
+    "denial-of-wallet"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "agent-eval",
+    "agent-trace"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

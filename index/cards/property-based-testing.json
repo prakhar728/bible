@@ -1,0 +1,41 @@
+{
+ "id": "property-based-testing",
+ "topic": "web-testing-tools",
+ "name": "Property-based testing",
+ "when": "later",
+ "say": "Try hundreds of inputs I’d never think of",
+ "what": "You state a rule that must always hold, such as “sorting twice changes nothing”, and the tool invents many inputs to break it, then shrinks any failure to a small one. Choosing the rule is the hard part.",
+ "tell": "Pick functions with a clear rule: encode then decode returns the original, totals never go negative, output is always sorted. Keep the failing input as a normal example test. JavaScript: fast-check.",
+ "words": "random inputs generative testing quickcheck invariants edge cases fast-check",
+ "image": "pictures/property-based-testing.svg",
+ "url": "https://fast-check.dev/docs/introduction/what-is-property-based-testing/",
+ "links": [
+  "fuzz-testing",
+  "unit-test"
+ ],
+ "ready": [
+  {
+   "name": "fast-check",
+   "by": "Nicolas Dubien",
+   "url": "https://fast-check.dev",
+   "code": "https://github.com/dubzzz/fast-check",
+   "licence": "MIT",
+   "note": "For JavaScript and TypeScript."
+  }
+ ],
+ "try": {
+  "off": "pictures/property-based-testing-off.svg",
+  "on": "pictures/property-based-testing-on.svg",
+  "see": "Three hand-picked numbers pass. Many invented ones find that 0 breaks the rule."
+ },
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "hypothesis",
+    "proptest"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

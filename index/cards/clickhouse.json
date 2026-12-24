@@ -1,0 +1,41 @@
+{
+ "id": "clickhouse",
+ "topic": "database-choice",
+ "name": "ClickHouse",
+ "when": "later",
+ "say": "Add up billions of rows in a blink",
+ "what": "A database for analytics that stores each column together, so big sums and counts are very quick. It is not for an app’s everyday saving and editing of single rows: duplicates and updates behave differently.",
+ "tell": "Keep your app’s records in a transactional database and copy events into ClickHouse for reports. Insert in batches, choose the sorting key to match common filters, and don’t count on a primary key to reject duplicates.",
+ "words": "olap analytics columnar dashboards events logs warehouse fast reports",
+ "image": "pictures/clickhouse.svg",
+ "url": "https://clickhouse.com/docs/get-started/about/intro",
+ "pick": "Pick this for dashboards over very large piles of events.",
+ "links": [
+  "columnar-storage",
+  "oltp-vs-olap",
+  "duckdb"
+ ],
+ "try": {
+  "off": "pictures/clickhouse-off.svg",
+  "on": "pictures/clickhouse-on.svg",
+  "see": "One question: total price. Off reads every cell. On reads one column."
+ },
+ "next": [
+  {
+   "ask": "Who runs it?",
+   "of": [
+    "managed-database",
+    "self-hosted-database"
+   ]
+  },
+  {
+   "ask": "Which tool will your code use?",
+   "of": [
+    "raw-sql",
+    "sqlalchemy",
+    "kysely"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

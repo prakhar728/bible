@@ -1,0 +1,32 @@
+{
+ "id": "gofmt",
+ "topic": "language-choice",
+ "name": "gofmt",
+ "when": "now",
+ "say": "Stop arguing about Go code style",
+ "what": "The formatter that ships with Go. It rewrites code into the one standard layout, with no style choices to make. It changes layout, not behaviour, and finds no bugs.",
+ "tell": "Format on save with gofmt (or goimports to manage imports too), fail CI if gofmt -l lists any file, and run go vet for likely mistakes.",
+ "words": "golang formatter fmt standard style indentation layout",
+ "image": "pictures/gofmt.svg",
+ "url": "https://go.dev/blog/gofmt",
+ "links": [
+  "go-lang",
+  "code-formatter"
+ ],
+ "ready": [
+  {
+   "name": "gofmt",
+   "by": "Go team",
+   "url": "https://pkg.go.dev/cmd/gofmt",
+   "code": "https://github.com/golang/go",
+   "licence": "BSD-3-Clause",
+   "note": "Comes with Go."
+  }
+ ],
+ "try": {
+  "off": "pictures/gofmt-off.svg",
+  "on": "pictures/gofmt-on.svg",
+  "see": "Two people's styles. On, both come out looking the same."
+ },
+ "colour": "#a793f5"
+}

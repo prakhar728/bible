@@ -1,0 +1,40 @@
+{
+ "id": "dokku",
+ "topic": "cloud-hosts",
+ "name": "Dokku",
+ "when": "either",
+ "say": "A tiny Heroku I run on one machine",
+ "what": "Open-source software that turns one Linux server into a platform: you git push, it builds a container and serves it. Run from the command line. One server means one point of failure.",
+ "tell": "Install on a fresh Ubuntu or Debian server with at least 1 GB of memory (add swap), deploy with git push, add databases through plugins, and keep Dokku and the server updated. Back up the data elsewhere.",
+ "words": "self hosted paas git push single server buildpacks command line",
+ "image": "pictures/dokku.svg",
+ "pick": "Pick this for one server, the command line and git push.",
+ "ready": [
+  {
+   "name": "Dokku",
+   "by": "Dokku project",
+   "url": "https://dokku.com",
+   "code": "https://github.com/dokku/dokku",
+   "licence": "MIT",
+   "note": "Command line, one server. Keep it updated."
+  }
+ ],
+ "links": [
+  "coolify",
+  "caprover",
+  "heroku"
+ ],
+ "url": "https://dokku.com/docs/getting-started/installation/",
+ "next": [
+  {
+   "ask": "Which server does it run on?",
+   "of": [
+    "hetzner",
+    "digitalocean",
+    "virtual-private-server",
+    "home-server"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

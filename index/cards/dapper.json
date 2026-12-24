@@ -1,0 +1,36 @@
+{
+ "id": "dapper",
+ "topic": "orm-tools",
+ "name": "Dapper",
+ "when": "either",
+ "say": "My SQL in, C# objects out",
+ "what": "C# and .NET · any database with an ADO.NET driver, such as SQL Server, PostgreSQL, MySQL or SQLite. A micro-ORM: you write the SQL and it fills your objects. It doesn't track changes or run migrations. Free under Apache 2.0.",
+ "tell": "Use Dapper on top of the official .NET driver. Pass values as parameter objects (WHERE id = @id), never by joining strings, open and dispose connections per unit of work, and manage table changes with a separate migration tool.",
+ "words": "dapper c# csharp dotnet .net ado.net lightweight mapper sql to objects",
+ "image": "pictures/dapper.svg",
+ "url": "https://github.com/DapperLib/Dapper",
+ "links": [
+  "ef-core",
+  "raw-sql",
+  "orm"
+ ],
+ "pick": "Pick this in .NET if you want to write the SQL.",
+ "next": [
+  {
+   "ask": "How will you change tables?",
+   "of": [
+    "flyway",
+    "atlas-migrations"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "sql-injection",
+    "n-plus-1-query"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

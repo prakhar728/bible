@@ -1,0 +1,29 @@
+{
+ "id": "loki",
+ "topic": "observability",
+ "name": "Loki",
+ "when": "either",
+ "say": "Keep lots of logs without a huge bill",
+ "what": "A log store that indexes only a few labels, not every word, which keeps it cheap. Searching the text means reading through the matching logs, and labels with many different values make it slow.",
+ "tell": "Send logs to Loki with a few steady labels such as service and environment. Keep user and request IDs inside the log line or structured metadata, not in labels. Set retention: by default nothing is deleted.",
+ "words": "log store logql cheap search server logs",
+ "image": "pictures/loki.svg",
+ "url": "https://grafana.com/docs/loki/latest/get-started/overview/",
+ "ready": [
+  {
+   "name": "Grafana Loki",
+   "by": "Grafana Labs",
+   "url": "https://grafana.com/oss/loki/",
+   "code": "https://github.com/grafana/loki",
+   "licence": "AGPL-3.0",
+   "note": "Pairs with Grafana. AGPL."
+  }
+ ],
+ "links": [
+  "log-aggregation",
+  "cardinality",
+  "log-retention"
+ ],
+ "pick": "Pick this if you already use Grafana and want cheaper log storage.",
+ "colour": "#f5a25d"
+}

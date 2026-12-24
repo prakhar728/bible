@@ -1,0 +1,38 @@
+{
+ "id": "nixpacks",
+ "topic": "containers-ops",
+ "name": "Railpack",
+ "when": "either",
+ "say": "Just look at my code and build it",
+ "what": "A builder from Railway that reads your code and makes a container image with little or no setup. It replaces Nixpacks, which is now in maintenance mode. Check that your language and framework are supported.",
+ "tell": "Build with `railpack build .` (it needs a BuildKit instance) and adjust with environment variables or a config file. For a new project use Railpack, not Nixpacks. If it guesses the build or start command wrong, set it, or write a Dockerfile.",
+ "words": "nixpacks zero config builder auto detect image from repo",
+ "image": "pictures/nixpacks.svg",
+ "url": "https://railpack.com",
+ "links": [
+  "buildpacks",
+  "dockerfile"
+ ],
+ "pick": "Pick this for zero-setup builds, especially if you use Railway.",
+ "ready": [
+  {
+   "name": "Railpack",
+   "by": "Railway",
+   "url": "https://railpack.com",
+   "code": "https://github.com/railwayapp/railpack",
+   "licence": "MIT",
+   "note": "Successor to Nixpacks. Uses BuildKit."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you run it?",
+   "of": [
+    "railway",
+    "docker-compose",
+    "cloud-run"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

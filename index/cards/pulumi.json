@@ -1,0 +1,58 @@
+{
+ "id": "pulumi",
+ "topic": "containers-ops",
+ "name": "Pulumi",
+ "when": "later",
+ "say": "Set up the cloud in TypeScript or Python",
+ "what": "Infrastructure as code written in ordinary programming languages, so you get loops, functions and tests. That freedom can also make setups hard to read. By default it keeps state in Pulumi’s hosted service.",
+ "tell": "Write the resources in your team’s language, run `pulumi preview` and read it before `pulumi up`. Decide where state lives first (Pulumi Cloud, or your own bucket with `pulumi login`), and store secrets with `pulumi config set --secret`.",
+ "words": "iac python golang code preview up provisioning programming language",
+ "image": "pictures/pulumi.svg",
+ "url": "https://www.pulumi.com/docs/iac/concepts/",
+ "links": [
+  "terraform",
+  "aws-cdk",
+  "infrastructure-as-code"
+ ],
+ "pick": "Pick this to write cloud setup in a language you already know.",
+ "ready": [
+  {
+   "name": "Pulumi",
+   "by": "Pulumi",
+   "url": "https://www.pulumi.com",
+   "code": "https://github.com/pulumi/pulumi",
+   "licence": "Apache-2.0",
+   "note": "TS, Python, Go and more. Cloud state default."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which cloud will it build in?",
+   "of": [
+    "aws",
+    "google-cloud",
+    "azure",
+    "digitalocean",
+    "hetzner"
+   ]
+  },
+  {
+   "ask": "What will check the code first?",
+   "of": [
+    "iac-scanning",
+    "policy-as-code"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "configuration-drift",
+    "public-bucket",
+    "exposed-secrets"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

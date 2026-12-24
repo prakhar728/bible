@@ -1,0 +1,37 @@
+{
+ "id": "horizontal-autoscaler",
+ "topic": "containers-ops",
+ "name": "Pod autoscaler",
+ "when": "later",
+ "say": "Add more copies when it gets busy",
+ "what": "Kubernetes watches a measure such as CPU use and raises or lowers the number of pods. It needs a metrics source and resource requests, and new pods take time to start.",
+ "tell": "Create a HorizontalPodAutoscaler with a minimum, a maximum and a target. Install Metrics Server (or another metrics source) and set resource requests first. Scale-down waits 300 seconds by default to stop flapping. Check the database can take more copies.",
+ "words": "hpa scale out replicas traffic spike metrics server keda elastic",
+ "image": "pictures/horizontal-autoscaler.svg",
+ "url": "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/",
+ "links": [
+  "autoscaling",
+  "resource-limits",
+  "deployment-k8s"
+ ],
+ "ready": [
+  {
+   "name": "KEDA",
+   "by": "KEDA project (CNCF)",
+   "url": "https://keda.sh",
+   "code": "https://github.com/kedacore/keda",
+   "licence": "Apache-2.0",
+   "note": "Scale on queues and events, to zero."
+  }
+ ],
+ "aka": [
+  "HPA",
+  "HorizontalPodAutoscaler"
+ ],
+ "try": {
+  "off": "pictures/horizontal-autoscaler-off.svg",
+  "on": "pictures/horizontal-autoscaler-on.svg",
+  "see": "A queue builds up. On, more counters open and it clears."
+ },
+ "colour": "#56c7c0"
+}

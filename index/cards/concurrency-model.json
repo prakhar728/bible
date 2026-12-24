@@ -1,0 +1,23 @@
+{
+ "id": "concurrency-model",
+ "topic": "language-choice",
+ "name": "Concurrency model",
+ "when": "either",
+ "say": "Do many things at the same time",
+ "what": "How a language lets work overlap: event loops, threads, tiny lightweight tasks or separate processes. It shapes how you wait on the network and use many cores. Shared data can still cause bugs.",
+ "tell": "First decide whether the work mostly waits or mostly calculates. Use async or lightweight tasks for waiting and parallel threads or processes for calculating, and always limit how many run at once.",
+ "words": "async threads parallel actors coroutines multitasking simultaneous",
+ "image": "pictures/concurrency-model.svg",
+ "url": "https://en.wikipedia.org/wiki/Concurrency_(computer_science)",
+ "links": [
+  "asynchronous-code",
+  "goroutine",
+  "multiprocessing"
+ ],
+ "try": {
+  "off": "pictures/concurrency-model-off.svg",
+  "on": "pictures/concurrency-model-on.svg",
+  "see": "Same three jobs. On, their waiting overlaps and all finish sooner."
+ },
+ "colour": "#a793f5"
+}

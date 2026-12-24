@@ -1,0 +1,23 @@
+{
+ "id": "advisory-lock",
+ "topic": "orm-tools",
+ "name": "Advisory lock",
+ "when": "later",
+ "say": "Only one worker may do this at a time",
+ "what": "A named lock that PostgreSQL holds but never enforces: it works only if all your code asks for it. A session lock stays until released, even after a rollback.",
+ "tell": "Take pg_try_advisory_xact_lock(key) at the start of the job and skip if it returns false; it frees itself at commit or rollback. Use one agreed key per task. Avoid session locks behind a transaction pooler.",
+ "words": "pg_advisory_lock mutex cron once only distributed lock named lock",
+ "image": "pictures/advisory-lock.svg",
+ "url": "https://www.postgresql.org/docs/current/explicit-locking.html",
+ "links": [
+  "deadlock",
+  "job-queue",
+  "optimistic-locking"
+ ],
+ "try": {
+  "off": "pictures/advisory-lock-off.svg",
+  "on": "pictures/advisory-lock-on.svg",
+  "see": "Two copies start the nightly job. Off, both send. On, one takes the key."
+ },
+ "colour": "#a793f5"
+}

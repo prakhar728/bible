@@ -1,0 +1,24 @@
+{
+ "id": "parent-document",
+ "topic": "rag-deep",
+ "name": "Parent document retrieval",
+ "when": "later",
+ "say": "Find the line, but give it the whole part",
+ "what": "Searches small pieces, which match precisely, then hands the model the bigger section each one came from. The answer gets the surrounding sense, at the price of a fuller prompt.",
+ "tell": "Index small child chunks, each with the id of its parent section. Search the children, then send the parents to the model, without repeats and within a size limit. LangChain: ParentDocumentRetriever. LlamaIndex: AutoMergingRetriever.",
+ "words": "small to big auto merging child chunk surrounding text whole section sentence window",
+ "image": "pictures/parent-document.svg",
+ "url": "https://reference.langchain.com/python/langchain-classic/retrievers/parent_document_retriever/ParentDocumentRetriever",
+ "links": [
+  "chunking",
+  "chunk-overlap",
+  "context-window"
+ ],
+ "pick": "Pick this when the right line is found but lacks its surroundings.",
+ "try": {
+  "off": "pictures/parent-document-off.svg",
+  "on": "pictures/parent-document-on.svg",
+  "see": "The search hits one line. On, the whole section around it goes to the model."
+ },
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,58 @@
+{
+ "id": "mcp-client",
+ "topic": "ai-agents-deep",
+ "name": "MCP client",
+ "when": "later",
+ "say": "Let my app use other people's AI plugins",
+ "what": "The part inside an AI app that connects to one MCP server, lists its tools and calls them for the model. The app keeps one client per server. A server's descriptions and results can't be blindly trusted.",
+ "tell": "Use an official SDK or your agent kit's MCP support. Connect only servers you trust, show users what each tool will do, ask before risky calls, keep each server's credentials apart and treat what comes back as data, not orders. Don't build on the deprecated roots, sampling or logging.",
+ "words": "consumer connect servers use third party tools host",
+ "image": "pictures/mcp-client.svg",
+ "url": "https://modelcontextprotocol.io/docs/2026-07-28/learn/client-concepts",
+ "links": [
+  "mcp",
+  "mcp-server",
+  "tool-calling"
+ ],
+ "ready": [
+  {
+   "name": "MCP Python SDK",
+   "by": "Model Context Protocol",
+   "url": "https://py.sdk.modelcontextprotocol.io/",
+   "code": "https://github.com/modelcontextprotocol/python-sdk",
+   "licence": "MIT",
+   "note": "Official kit for servers and clients."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Build it with which agent kit?",
+   "of": [
+    "claude-agent-sdk",
+    "openai-agents-sdk",
+    "vercel-ai-sdk",
+    "pydantic-ai",
+    "langgraph",
+    "mastra",
+    "google-adk"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "tool-poisoning",
+    "mcp-security",
+    "lethal-trifecta"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "tool-permission",
+    "human-approval"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

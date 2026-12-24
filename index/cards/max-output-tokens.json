@@ -1,0 +1,26 @@
+{
+ "id": "max-output-tokens",
+ "topic": "ai-evals-ops",
+ "name": "Max output tokens",
+ "when": "now",
+ "say": "Put a limit on how long it can reply",
+ "what": "A hard cap on the length of one reply. It guards your bill against runaway answers, but it cuts mid-sentence rather than making the model brief. On some models hidden thinking counts too.",
+ "tell": "Set a cap on every call that fits the longest good answer, with room for thinking where it counts. Check the stop reason; if the cap was hit, do not use half-finished data. To get shorter answers, also ask for them in the prompt.",
+ "words": "max_tokens length limit reply too long truncated cut off mid sentence cap response",
+ "image": "pictures/max-output-tokens.svg",
+ "links": [
+  "stop-sequence",
+  "ai-spend-limit",
+  "context-window"
+ ],
+ "url": "https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons",
+ "aka": [
+  "max_tokens"
+ ],
+ "try": {
+  "off": "pictures/max-output-tokens-off.svg",
+  "on": "pictures/max-output-tokens-on.svg",
+  "see": "A reply that would run on. On, it is cut at the cap, mid-thought."
+ },
+ "colour": "#78cc8f"
+}

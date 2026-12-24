@@ -1,0 +1,46 @@
+{
+ "id": "model-as-a-service",
+ "topic": "ai-models",
+ "name": "Model as a service",
+ "when": "either",
+ "say": "Use AI through my cloud account",
+ "what": "A cloud platform hosts models from several makers and sells access by API, under your existing cloud account and bill. Not every model or feature is there, and regions, limits and data terms can differ from the maker’s own API.",
+ "tell": "If your app already runs on a cloud, check its model catalogue. Confirm the exact model, region and features you need, who sells and supports it, and its data terms. Set a budget alert and run your test examples on this route too.",
+ "words": "bedrock vertex ai azure cloud platform managed models aws google microsoft",
+ "aka": [
+  "MaaS"
+ ],
+ "image": "pictures/model-as-a-service.svg",
+ "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html",
+ "pick": "Pick this to keep billing and access inside your own cloud.",
+ "links": [
+  "model-provider",
+  "model-gateway",
+  "inference-provider"
+ ],
+ "next": [
+  {
+   "ask": "How do you control cost?",
+   "of": [
+    "llm-cost-estimate",
+    "ai-spend-limit"
+   ]
+  },
+  {
+   "ask": "How do you check quality?",
+   "of": [
+    "eval-dataset",
+    "regression-eval"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "model-deprecation",
+    "rate-limit-tier"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

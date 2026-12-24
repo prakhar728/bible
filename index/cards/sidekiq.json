@@ -1,0 +1,30 @@
+{
+ "id": "sidekiq",
+ "topic": "backend-frameworks",
+ "name": "Sidekiq",
+ "when": "either",
+ "say": "Make Ruby do slow stuff afterwards",
+ "what": "A widely used background job system for Ruby. Jobs wait in Redis (or Valkey) and threads work through them, with retries and a web screen. The free core is LGPL; some features are in paid editions.",
+ "tell": "Use Sidekiq with Redis or Valkey. Pass small simple arguments such as ids, make jobs idempotent since retries rerun them, protect the web screen with a login, and run Sidekiq as its own process.",
+ "words": "ruby background worker redis jobs rails later retry",
+ "image": "pictures/sidekiq.svg",
+ "url": "https://github.com/sidekiq/sidekiq/wiki/Best-Practices",
+ "pick": "Pick this for busy Ruby apps that already run Redis.",
+ "links": [
+  "job-queue",
+  "rails",
+  "idem"
+ ],
+ "next": [
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "render-host",
+    "fly-io",
+    "railway",
+    "kamal"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

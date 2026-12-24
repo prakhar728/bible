@@ -1,0 +1,39 @@
+{
+ "id": "digitalocean",
+ "topic": "cloud-hosts",
+ "name": "DigitalOcean",
+ "when": "either",
+ "say": "Rent a simple cloud server without the maze",
+ "what": "A smaller cloud company: rent virtual machines (Droplets), or let its App Platform run your code. Simpler than the biggest clouds, with fewer services. App Platform apps can't keep files on their own disk.",
+ "tell": "Use App Platform if you don't want to look after a server, or a Droplet if you do. On a Droplet set up updates, a firewall, SSH keys and backups. Set spend alerts.",
+ "words": "droplet vps cloud app platform managed database simple cloud",
+ "image": "pictures/digitalocean.svg",
+ "pick": "Pick this for plain servers plus a few managed services.",
+ "links": [
+  "virtual-private-server",
+  "hetzner",
+  "platform-as-a-service"
+ ],
+ "url": "https://docs.digitalocean.com/products/droplets/",
+ "next": [
+  {
+   "ask": "What puts your app on it?",
+   "of": [
+    "coolify",
+    "kamal",
+    "dokku",
+    "caprover"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could catch you out?",
+   "of": [
+    "ephemeral-filesystem",
+    "vendor-lock-in"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

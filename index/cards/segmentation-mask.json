@@ -1,0 +1,37 @@
+{
+ "id": "segmentation-mask",
+ "topic": "ai-media",
+ "name": "Segmentation",
+ "when": "either",
+ "say": "Find the exact outline of each thing",
+ "what": "Labels every pixel of a picture, so you know precisely which parts are a person, a car or a tree. Edges around hair, glass and overlaps are the hard part.",
+ "tell": "Decide whether you need one mask per kind of thing (semantic) or per object (instance). Return the masks at the picture's full size, show them as a see-through overlay and let the user fix mistakes.",
+ "words": "mask pixel cutout outline semantic instance select object matte",
+ "image": "pictures/segmentation-mask.svg",
+ "url": "https://en.wikipedia.org/wiki/Image_segmentation",
+ "aka": [
+  "Image segmentation"
+ ],
+ "links": [
+  "object-detection",
+  "alpha-channel"
+ ],
+ "next": [
+  {
+   "ask": "What tool makes the mask?",
+   "of": [
+    "segment-anything"
+   ]
+  },
+  {
+   "ask": "What will you do with the mask?",
+   "of": [
+    "inpainting",
+    "background-removal",
+    "background-generation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f98b74"
+}

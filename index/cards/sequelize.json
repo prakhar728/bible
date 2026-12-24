@@ -1,0 +1,39 @@
+{
+ "id": "sequelize",
+ "topic": "orm-tools",
+ "name": "Sequelize",
+ "when": "either",
+ "say": "The old favourite ORM for Node apps",
+ "what": "JavaScript and TypeScript · PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, Db2, Snowflake. A long-used ORM. Version 7 was still alpha in December 2026, and the project was asking for new maintainers.",
+ "tell": "Keep Sequelize where a project already uses it; for new work compare newer ORMs first. Stay on version 6 and keep it patched, use migrations rather than sync({ alter: true }) on real data, and pass values as replacements or bind parameters.",
+ "words": "sequelize node javascript models findAll express mysql postgres",
+ "image": "pictures/sequelize.svg",
+ "url": "https://sequelize.org/docs/v6/getting-started/",
+ "links": [
+  "typeorm",
+  "prisma",
+  "orm"
+ ],
+ "pick": "Pick this mainly if the codebase already uses it.",
+ "ready": [
+  {
+   "name": "Sequelize",
+   "by": "Sequelize team",
+   "url": "https://sequelize.org",
+   "code": "https://github.com/sequelize/sequelize",
+   "licence": "MIT",
+   "note": "Node.js. Use version 6; 7 is alpha."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "n-plus-1-query",
+    "sql-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "agent-handoff",
+ "topic": "ai-agents-deep",
+ "name": "Handoff",
+ "when": "either",
+ "say": "Pass the chat to the billing bot",
+ "what": "One agent gives the whole conversation to a specialist, which then answers the user itself. It is different from asking a helper and reporting back. The next agent may see more history than you meant.",
+ "tell": "Give each specialist its own instructions and tools, and let the first agent hand off with a named tool call that says why. Decide what history goes across, leave out what the next agent shouldn't see, and allow a way back or on to a person.",
+ "words": "handover transfer delegate specialist triage route conversation between agents",
+ "image": "pictures/agent-handoff.svg",
+ "url": "https://openai.github.io/openai-agents-python/handoffs/",
+ "links": [
+  "routing-agent",
+  "multi-agent",
+  "human-handoff"
+ ],
+ "pick": "Pick this when the specialist should talk to the user directly.",
+ "next": [
+  {
+   "ask": "Build it with which agent kit?",
+   "of": [
+    "openai-agents-sdk",
+    "google-adk",
+    "microsoft-agent-framework",
+    "langgraph"
+   ]
+  },
+  {
+   "ask": "How do you test it?",
+   "of": [
+    "agent-eval",
+    "regression-eval"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

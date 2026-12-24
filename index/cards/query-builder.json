@@ -1,0 +1,31 @@
+{
+ "id": "query-builder",
+ "topic": "orm-tools",
+ "name": "Query builder",
+ "when": "either",
+ "say": "Build a query piece by piece in code",
+ "what": "Code that assembles SQL from method calls, handy when filters change with what the user picked. It handles values safely, but raw pieces you paste in are still your job.",
+ "tell": "Build dynamic queries with a query builder instead of joining strings. Pass values as parameters, allow only a fixed list of column names for sorting, and look at the SQL it produces.",
+ "words": "sql builder fluent chain where orderby knex dynamic filters",
+ "image": "pictures/query-builder.svg",
+ "url": "https://knexjs.org/guide/query-builder.html",
+ "links": [
+  "raw-sql",
+  "orm",
+  "sql-injection"
+ ],
+ "next": [
+  {
+   "ask": "Which one, for your language?",
+   "of": [
+    "kysely",
+    "drizzle",
+    "jooq",
+    "exposed-orm",
+    "sqlalchemy",
+    "diesel"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

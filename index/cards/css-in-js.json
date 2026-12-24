@@ -1,0 +1,46 @@
+{
+ "id": "css-in-js",
+ "topic": "ui-kits",
+ "name": "CSS-in-JS",
+ "when": "either",
+ "say": "Write the styles inside my components",
+ "what": "Styles written in JavaScript next to the component. Many libraries build them while the page runs, which costs speed and can need extra setup with React Server Components.",
+ "tell": "Before adopting a CSS-in-JS library, check how it works with your framework’s server rendering. For new projects consider one that writes plain CSS at build time. Keep existing libraries unless they cause a real problem.",
+ "words": "styled components emotion styled jsx javascript styles",
+ "image": "pictures/css-in-js.svg",
+ "pick": "Pick this if styles must follow component data closely.",
+ "links": [
+  "css-modules",
+  "theming"
+ ],
+ "ready": [
+  {
+   "name": "styled-components",
+   "by": "styled-components team",
+   "url": "https://styled-components.com",
+   "code": "https://github.com/styled-components/styled-components",
+   "licence": "MIT",
+   "note": "React. Mostly one maintainer."
+  },
+  {
+   "name": "Emotion",
+   "by": "Emotion team",
+   "url": "https://emotion.sh/docs/introduction",
+   "code": "https://github.com/emotion-js/emotion",
+   "licence": "MIT",
+   "note": "React or plain JS. Runtime styles."
+  }
+ ],
+ "url": "https://nextjs.org/docs/app/guides/css-in-js",
+ "next": [
+  {
+   "ask": "Which one writes plain CSS instead?",
+   "of": [
+    "vanilla-extract",
+    "panda-css"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

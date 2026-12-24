@@ -1,0 +1,29 @@
+{
+ "id": "jaeger",
+ "topic": "observability",
+ "name": "Jaeger",
+ "when": "either",
+ "say": "A free viewer for where requests spend time",
+ "what": "Open-source tracing tool that receives, stores and shows traces, with a view of which services call which. It handles traces only, so logs and metrics need other tools.",
+ "tell": "Run Jaeger version 2, send it OpenTelemetry traces over OTLP, and choose a storage backend that keeps data after a restart before using it in production.",
+ "words": "tracing ui waterfall service map dependencies uber cncf",
+ "image": "pictures/jaeger.svg",
+ "url": "https://www.jaegertracing.io/",
+ "ready": [
+  {
+   "name": "Jaeger",
+   "by": "Jaeger project",
+   "url": "https://www.jaegertracing.io",
+   "code": "https://github.com/jaegertracing/jaeger",
+   "licence": "Apache-2.0",
+   "note": "Built on the OpenTelemetry Collector."
+  }
+ ],
+ "links": [
+  "distributed-tracing",
+  "span",
+  "opentelemetry"
+ ],
+ "pick": "Pick this for a standalone, Apache-licensed trace viewer.",
+ "colour": "#f5a25d"
+}

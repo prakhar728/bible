@@ -1,0 +1,39 @@
+{
+ "id": "aws",
+ "topic": "cloud-hosts",
+ "name": "AWS",
+ "aka": [
+  "Amazon Web Services"
+ ],
+ "when": "either",
+ "say": "The big Amazon one that companies use",
+ "what": "Amazon Web Services: a very large set of rented computing services in regions around the world. Almost anything can be built on it, but choosing and securing the parts takes learning, and a mistake can be costly.",
+ "tell": "Start from the smallest managed service that fits, not from raw machines. Protect the root account with a passkey or other multi-factor sign-in, give each person and program only the access it needs, and set a budget alert on day one.",
+ "words": "amazon web services cloud ec2 s3 iam enterprise",
+ "image": "pictures/aws.svg",
+ "pick": "Pick this for huge range, or if your company already uses it.",
+ "links": [
+  "google-cloud",
+  "azure",
+  "region-choice"
+ ],
+ "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/what-is-cloud-computing.html",
+ "next": [
+  {
+   "ask": "How will your code run?",
+   "of": [
+    "aws-lambda",
+    "ecs-fargate"
+   ]
+  },
+  {
+   "ask": "How do you control the cost?",
+   "of": [
+    "billing-alert",
+    "reserved-capacity"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

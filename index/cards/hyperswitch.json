@@ -1,0 +1,27 @@
+{
+ "id": "hyperswitch",
+ "topic": "payment-providers",
+ "name": "Hyperswitch",
+ "when": "later",
+ "say": "An open-source switchboard for payments",
+ "what": "Open-source software from Juspay that sits between your app and several payment companies, choosing where each payment goes. You still need accounts with those companies, and self-hosting it is real work.",
+ "tell": "Add it only when you use, or will soon use, more than one processor. Connect each in its dashboard, set routing and fallback rules, and keep your own order record. If self-hosting, work out your card-data (PCI DSS) duties first.",
+ "words": "juspay open source orchestrator multiple processors rust",
+ "image": "pictures/hyperswitch.svg",
+ "links": [
+  "payment-orchestration",
+  "pci-dss"
+ ],
+ "url": "https://docs.hyperswitch.io",
+ "ready": [
+  {
+   "name": "Hyperswitch",
+   "by": "Juspay",
+   "url": "https://docs.hyperswitch.io",
+   "code": "https://github.com/juspay/hyperswitch",
+   "licence": "Apache-2.0",
+   "note": "Rust server. Run it yourself or hosted."
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "open-banking-pay",
+ "topic": "payment-providers",
+ "name": "Pay by bank",
+ "when": "either",
+ "say": "Pay straight from my bank, no card",
+ "what": "The buyer picks their bank, approves in the bank's app, and the money moves by bank transfer. It uses open banking, so no card details are typed. Coverage is by country and bank.",
+ "tell": "Offer it beside cards where your provider covers your buyers' banks (Stripe: buyers in Finland, Ireland and the UK). Keep the order pending until the webhook says paid, and plan your own refund path: card chargeback protection does not apply.",
+ "words": "open banking payment initiation account to account a2a bank app",
+ "image": "pictures/open-banking-pay.svg",
+ "links": [
+  "bank-transfer-instant",
+  "bank-feed",
+  "ideal-wero"
+ ],
+ "url": "https://docs.stripe.com/payments/pay-by-bank",
+ "aka": [
+  "Open banking payments"
+ ],
+ "pick": "Pick this to skip card details where banks support it.",
+ "next": [
+  {
+   "ask": "Which payment company?",
+   "of": [
+    "stripe",
+    "mollie"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

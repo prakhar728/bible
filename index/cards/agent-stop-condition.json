@@ -1,0 +1,23 @@
+{
+ "id": "agent-stop-condition",
+ "topic": "ai-agents-deep",
+ "name": "Stop condition",
+ "when": "now",
+ "say": "Stop it before it runs forever",
+ "what": "The rules that end a run: a final answer, too many turns, too much money or time, or a repeated failure. Without them a stuck agent can loop and keep billing you.",
+ "tell": "Set several limits: turns, total tokens or cost, wall-clock time and repeated identical calls. When one trips, stop cleanly, say which, and return what was done so far. Check your kit's default (OpenAI Agents SDK: 10 turns; AI SDK ToolLoopAgent: 20 steps).",
+ "words": "max turns step limit infinite runaway budget cap timeout kill switch",
+ "image": "pictures/agent-stop-condition.svg",
+ "url": "https://ai-sdk.dev/docs/agents/loop-control",
+ "links": [
+  "agent-loop",
+  "denial-of-wallet",
+  "ai-spend-limit"
+ ],
+ "try": {
+  "off": "pictures/agent-stop-condition-off.svg",
+  "on": "pictures/agent-stop-condition-on.svg",
+  "see": "The task can’t be done. Watch the meter."
+ },
+ "colour": "#ee8db6"
+}

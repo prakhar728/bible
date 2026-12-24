@@ -1,0 +1,48 @@
+{
+ "id": "platform-as-a-service",
+ "topic": "cloud-hosts",
+ "name": "Platform as a service",
+ "aka": [
+  "PaaS"
+ ],
+ "when": "either",
+ "say": "Just run my code, I don't want to manage it",
+ "what": "You hand over your code or container and the service builds it, runs it, gives it a web address and restarts it. You give up some control, and it usually costs more than a bare machine of the same size.",
+ "tell": "Deploy from the Git repository. Listen on the port the platform provides, keep settings in environment variables, and keep files and data outside the app's own disk. Note each platform-specific setting so moving later is easier.",
+ "words": "paas managed app platform git push deploy no devops build and run for me",
+ "image": "pictures/platform-as-a-service.svg",
+ "try": {
+  "off": "pictures/platform-as-a-service-off.svg",
+  "on": "pictures/platform-as-a-service-on.svg",
+  "see": "Same app. Off, you carry every chore. On, the platform carries them."
+ },
+ "pick": "The safe default for a website or API with server code.",
+ "links": [
+  "serverless-function",
+  "virtual-private-server",
+  "continuous-deployment"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Platform_as_a_service",
+ "next": [
+  {
+   "ask": "Which platform?",
+   "of": [
+    "render-host",
+    "railway",
+    "fly-io",
+    "heroku",
+    "digitalocean"
+   ]
+  },
+  {
+   "ask": "What could catch you out?",
+   "of": [
+    "ephemeral-filesystem",
+    "free-tier",
+    "vendor-lock-in"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "agent-ui-streaming",
+ "topic": "ai-agents-deep",
+ "name": "Agent progress view",
+ "when": "now",
+ "say": "Show what it's doing, not just a spinner",
+ "what": "Send each step to the screen as it happens: searching, reading, writing, waiting for your yes. People trust it more and can stop it early. Don't dump raw internals or secrets on them.",
+ "tell": "Stream events from the server: run started, each tool call and result in plain words, partial text, approval needed, done or failed. Show a stop button, keep finished steps visible, and let a reload catch up from saved state.",
+ "words": "progress steps live status tool call ui thinking indicator ag-ui",
+ "image": "pictures/agent-ui-streaming.svg",
+ "url": "https://docs.ag-ui.com/introduction",
+ "links": [
+  "streaming",
+  "server-sent-events",
+  "human-approval"
+ ],
+ "ready": [
+  {
+   "name": "assistant-ui",
+   "by": "assistant-ui",
+   "url": "https://www.assistant-ui.com/docs",
+   "code": "https://github.com/assistant-ui/assistant-ui",
+   "licence": "MIT",
+   "note": "React chat pieces that show tool calls."
+  },
+  {
+   "name": "AG-UI",
+   "by": "AG-UI",
+   "url": "https://docs.ag-ui.com/introduction",
+   "code": "https://github.com/ag-ui-protocol/ag-ui",
+   "licence": "MIT",
+   "note": "Open event format between agent and screen."
+  }
+ ],
+ "try": {
+  "off": "pictures/agent-ui-streaming-off.svg",
+  "on": "pictures/agent-ui-streaming-on.svg",
+  "see": "The same slow job. Watch what the person gets to see."
+ },
+ "next": [
+  {
+   "ask": "How do updates reach the screen?",
+   "of": [
+    "server-sent-events",
+    "ws",
+    "long-polling"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "parallel-tool-calls",
+ "topic": "ai-agents-deep",
+ "name": "Parallel tool calls",
+ "when": "later",
+ "say": "Why does it look things up one by one?",
+ "what": "The model can ask for several tools in one reply, and your code can run them together. Fine for lookups that don't depend on each other. Risky for steps that change things or must go in order.",
+ "tell": "When a reply holds several tool calls, run the independent read-only ones together and the ones with side effects one by one. Send back one result for every call, matched by its id, all in the next message, including failures.",
+ "words": "concurrent calls simultaneous multiple tools at once slow agent faster",
+ "image": "pictures/parallel-tool-calls.svg",
+ "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use",
+ "links": [
+  "parallelisation-agent",
+  "tool-calling",
+  "race"
+ ],
+ "try": {
+  "off": "pictures/parallel-tool-calls-off.svg",
+  "on": "pictures/parallel-tool-calls-on.svg",
+  "see": "Three lookups, same answers. Watch how soon they are all back."
+ },
+ "colour": "#ee8db6"
+}

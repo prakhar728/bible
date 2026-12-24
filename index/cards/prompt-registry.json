@@ -1,0 +1,31 @@
+{
+ "id": "prompt-registry",
+ "topic": "ai-evals-ops",
+ "name": "Prompt registry",
+ "when": "later",
+ "say": "Change the wording without a new release",
+ "what": "A shared store for prompts that the app fetches by name, so people can edit and roll back without shipping code. It is one more thing that can be down, and edits skip your normal code review.",
+ "tell": "Store prompts by name with fixed versions and a label such as production. Cache them in the app and keep a built-in fallback. Limit who can move the label, and run your tests before moving it.",
+ "words": "prompt store prompt library prompt management cms for prompts edit prompts in a dashboard",
+ "image": "pictures/prompt-registry.svg",
+ "links": [
+  "prompt-versioning",
+  "regression-eval",
+  "feature-flag"
+ ],
+ "url": "https://mlflow.org/docs/latest/genai/prompt-registry/",
+ "aka": [
+  "Prompt management"
+ ],
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "langfuse",
+    "mlflow",
+    "phoenix-arize"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

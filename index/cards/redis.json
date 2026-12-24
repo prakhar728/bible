@@ -1,0 +1,28 @@
+{
+ "id": "redis",
+ "topic": "database-choice",
+ "name": "Redis",
+ "when": "either",
+ "say": "Super quick lookups, kept in memory",
+ "what": "A store that keeps data in memory, for caches, sessions, counters and leaderboards. It can save to disk, but recent writes can be lost depending on settings. Since version 8, AGPL is one of three licence choices.",
+ "tell": "Use Redis beside your main database, not instead of it. Give cached keys an expiry, set a memory limit and an eviction rule, and require a password on a private network. If losing data matters, turn on append-only file persistence.",
+ "words": "session store rate limit pubsub ttl fast ram key value",
+ "image": "pictures/redis.svg",
+ "url": "https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/",
+ "pick": "Pick this if you want Redis’s own features or hosted service.",
+ "links": [
+  "valkey",
+  "cache",
+  "in-memory-database"
+ ],
+ "next": [
+  {
+   "ask": "Who runs it?",
+   "of": [
+    "managed-database",
+    "self-hosted-database"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

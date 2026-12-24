@@ -1,0 +1,57 @@
+{
+ "id": "echo-go",
+ "topic": "backend-frameworks",
+ "name": "Echo",
+ "when": "either",
+ "say": "A Go server with the extras handy",
+ "what": "A small Go web framework on the standard library, with fast routing, data binding and ready middleware. Version 5 is current and differs from 4, so old examples may not work.",
+ "tell": "Use Echo version 5 (github.com/labstack/echo/v5), not version 4, which no longer gets new features. Bind and validate every request, add recover, logging and body-limit middleware, and set server timeouts.",
+ "words": "golang go api labstack server rest endpoints",
+ "image": "pictures/echo-go.svg",
+ "url": "https://echo.labstack.com",
+ "pick": "Pick this if you like its handlers that return errors.",
+ "links": [
+  "gin",
+  "go-net-http",
+  "middleware"
+ ],
+ "ready": [
+  {
+   "name": "Echo",
+   "by": "LabStack",
+   "url": "https://echo.labstack.com",
+   "code": "https://github.com/labstack/echo",
+   "licence": "MIT",
+   "note": "Go. Paid add-on is separate."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Talk to the database with?",
+   "of": [
+    "sqlc",
+    "gorm",
+    "ent-go",
+    "raw-sql"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "go-test",
+    "testify",
+    "testcontainers"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "cloud-run",
+    "fly-io",
+    "railway",
+    "render-host"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

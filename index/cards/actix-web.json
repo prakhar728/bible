@@ -1,0 +1,55 @@
+{
+ "id": "actix-web",
+ "topic": "backend-frameworks",
+ "name": "Actix Web",
+ "when": "either",
+ "say": "A really fast Rust server",
+ "what": "A mature, fast Rust web framework with its own HTTP server, typed request data and middleware. It has its own middleware system, so pieces written for Tower do not drop in.",
+ "tell": "Use Actix Web: typed extractors, shared state in web::Data, the Logger middleware and body size limits. Never block a worker thread: run slow or blocking calls, including plain Diesel queries, inside web::block.",
+ "words": "rust actix high performance api server workers",
+ "image": "pictures/actix-web.svg",
+ "url": "https://actix.rs/docs/whatis/",
+ "pick": "Pick this if you want a long-proven Rust server.",
+ "links": [
+  "axum",
+  "middleware"
+ ],
+ "ready": [
+  {
+   "name": "Actix Web",
+   "by": "Actix team",
+   "url": "https://actix.rs",
+   "code": "https://github.com/actix/actix-web",
+   "licence": "Apache-2.0",
+   "note": "Rust. Also offered under MIT."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Talk to the database with?",
+   "of": [
+    "sqlx-rust",
+    "seaorm",
+    "diesel"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "cargo-test",
+    "proptest",
+    "testcontainers"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "fly-io",
+    "railway",
+    "render-host",
+    "cloud-run"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "sentry",
+ "topic": "observability",
+ "name": "Sentry",
+ "when": "either",
+ "say": "A ready-made service that collects my crashes",
+ "what": "An error tracker with code lines, grouping and the user's last steps, plus tracing and replays. The server is source-available rather than open source, and error reports can carry personal data.",
+ "tell": "Add the Sentry SDK to each app, set release and environment, upload source maps, scrub personal data before sending, sample traces and replays, and alert on new issues. Check the current plan limits and licence.",
+ "words": "crash reports exceptions hosted error tool traces issues",
+ "image": "pictures/sentry.svg",
+ "url": "https://docs.sentry.io/",
+ "links": [
+  "error-tracking",
+  "glitchtip",
+  "source-maps"
+ ],
+ "pick": "Pick this for the fullest hosted tool with many language SDKs.",
+ "next": [
+  {
+   "ask": "What else do you switch on?",
+   "of": [
+    "source-maps",
+    "release-tracking",
+    "session-replay"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#f5a25d"
+}

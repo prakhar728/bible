@@ -1,0 +1,37 @@
+{
+ "id": "image-to-3d",
+ "topic": "ai-media",
+ "name": "Image to 3D",
+ "when": "either",
+ "say": "Turn one picture into a 3D model",
+ "what": "A model guesses a full 3D object from a picture. The back is invented, and the mesh often needs cleaning before it works in a game or a 3D printer.",
+ "tell": "Take one clear picture of a single object, remove its background, generate, and let the user turn the model round before downloading GLB or OBJ. Check triangle count, holes and the model's licence (some exclude certain countries).",
+ "words": "photo to 3d model generate object asset single image reconstruction glb",
+ "image": "pictures/image-to-3d.svg",
+ "url": "https://huggingface.co/tasks/image-to-3d",
+ "ready": [
+  {
+   "name": "TRELLIS.2",
+   "by": "Microsoft",
+   "url": "https://github.com/microsoft/TRELLIS.2",
+   "code": "https://github.com/microsoft/TRELLIS.2",
+   "licence": "MIT",
+   "note": "Textured models. Some parts differ."
+  },
+  {
+   "name": "TripoSR",
+   "by": "Tripo AI, Stability AI",
+   "url": "https://github.com/VAST-AI-Research/TripoSR",
+   "code": "https://github.com/VAST-AI-Research/TripoSR",
+   "licence": "MIT",
+   "note": "Fast, smaller GPU."
+  }
+ ],
+ "links": [
+  "gaussian-splatting",
+  "background-removal",
+  "3d-printing"
+ ],
+ "pick": "Pick this for one object when you have a single picture.",
+ "colour": "#f98b74"
+}

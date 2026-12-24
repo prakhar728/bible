@@ -1,0 +1,29 @@
+{
+ "id": "nginx",
+ "topic": "containers-ops",
+ "name": "nginx",
+ "when": "either",
+ "say": "Put a web server in front of my app",
+ "what": "A very widely used web server and reverse proxy: it serves files and passes other requests to your app. Flexible, but its config is exacting and automatic HTTPS takes extra setup.",
+ "tell": "Serve static files directly and proxy_pass the rest to the app, forwarding the Host and client address headers. Test with `nginx -t` before reloading. Get certificates with an ACME client or the nginx ACME module. On Kubernetes use F5’s NGINX Gateway Fabric or NGINX Ingress Controller, not the retired community ingress-nginx.",
+ "words": "web server static files proxy_pass engine x nginx.conf",
+ "image": "pictures/nginx.svg",
+ "url": "https://nginx.org/en/docs/beginners_guide.html",
+ "links": [
+  "reverse-proxy",
+  "caddy",
+  "certificate-automation"
+ ],
+ "pick": "Pick this for fine control and the most examples to copy from.",
+ "ready": [
+  {
+   "name": "nginx",
+   "by": "nginx team (F5)",
+   "url": "https://nginx.org",
+   "code": "https://github.com/nginx/nginx",
+   "licence": "BSD-2-Clause",
+   "note": "The open source server."
+  }
+ ],
+ "colour": "#56c7c0"
+}

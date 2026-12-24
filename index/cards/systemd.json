@@ -1,0 +1,44 @@
+{
+ "id": "systemd",
+ "topic": "containers-ops",
+ "name": "systemd",
+ "when": "either",
+ "say": "Start my app again after crashes and reboots",
+ "what": "The service manager on most Linux servers. A short unit file makes it start your app at boot, restart it if it crashes and collect its logs. It only looks after that one machine.",
+ "tell": "Write a .service unit with ExecStart, a non-root User, Restart=on-failure and WantedBy=multi-user.target, then `systemctl enable --now` it. Read logs with `journalctl -u <name>`. Keep secrets out of the unit file.",
+ "words": "linux service daemon unit file systemctl journalctl boot restart autostart",
+ "image": "pictures/systemd.svg",
+ "url": "https://systemd.io/",
+ "links": [
+  "virtual-private-server",
+  "server-hardening",
+  "cron-job"
+ ],
+ "pick": "Pick this for one app on one Linux server, no containers needed.",
+ "ready": [
+  {
+   "name": "systemd",
+   "by": "systemd project",
+   "url": "https://systemd.io",
+   "code": "https://github.com/systemd/systemd",
+   "licence": "GPL-2.0",
+   "note": "Already on most Linux distros. GPL/LGPL."
+  }
+ ],
+ "try": {
+  "off": "pictures/systemd-off.svg",
+  "on": "pictures/systemd-on.svg",
+  "see": "The app gets knocked over. On, it gets straight back up."
+ },
+ "next": [
+  {
+   "ask": "What goes in front of it?",
+   "of": [
+    "caddy",
+    "nginx"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "code-grader",
+ "topic": "ai-evals-ops",
+ "name": "Code check",
+ "when": "now",
+ "say": "Just check it with ordinary code",
+ "what": "A test written as plain code: is it valid JSON, does it contain the order number, is it short enough. Cheap, fast and gives the same verdict every time, but it cannot judge tone or sense.",
+ "tell": "Use code wherever a clear rule can decide: exact value, required text, pattern, valid schema, length, or running the produced code. Give each check a pass example and a fail example. Keep model graders for what a rule cannot judge.",
+ "words": "assertion rule based regex exact match deterministic automatic grading programmatic check",
+ "image": "pictures/code-grader.svg",
+ "links": [
+  "llm-as-judge",
+  "eval-dataset",
+  "structured-output-validation"
+ ],
+ "url": "https://www.promptfoo.dev/docs/configuration/expected-outputs/deterministic/",
+ "aka": [
+  "Code-based eval",
+  "Deterministic assertion"
+ ],
+ "pick": "Pick this first: whenever a clear rule can decide pass or fail.",
+ "ready": [
+  {
+   "name": "Promptfoo",
+   "by": "Promptfoo (OpenAI)",
+   "url": "https://www.promptfoo.dev/docs/intro/",
+   "code": "https://github.com/promptfoo/promptfoo",
+   "licence": "MIT",
+   "note": "CLI, config files. Now part of OpenAI."
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "test-pyramid",
+ "topic": "web-testing-tools",
+ "name": "Test pyramid",
+ "when": "now",
+ "say": "How many tests of each kind?",
+ "what": "A rule of thumb: lots of small fast tests, fewer that join parts together, and only a few that drive the whole app. It is a guide, not a quota; some apps need more in the middle.",
+ "tell": "Cover logic with many unit tests, the joins (database, API) with some integration tests, and only the journeys that must never break with end-to-end tests. When a high-level test finds a bug, add a lower one.",
+ "words": "testing strategy unit integration e2e ratio what to test trophy",
+ "image": "pictures/test-pyramid.svg",
+ "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+ "links": [
+  "unit-test",
+  "integration-test",
+  "end-to-end-test"
+ ],
+ "next": [
+  {
+   "ask": "Unit tests in which language?",
+   "of": [
+    "vitest",
+    "jest",
+    "pytest",
+    "go-test",
+    "junit",
+    "cargo-test",
+    "xunit-net",
+    "rspec",
+    "phpunit",
+    "swift-testing",
+    "flutter-test",
+    "exunit"
+   ]
+  },
+  {
+   "ask": "Drive the whole app with?",
+   "of": [
+    "playwright",
+    "cypress",
+    "maestro-mobile",
+    "detox",
+    "xcuitest",
+    "espresso-android",
+    "selenium"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

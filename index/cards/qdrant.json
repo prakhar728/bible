@@ -1,0 +1,46 @@
+{
+ "id": "qdrant",
+ "topic": "rag-deep",
+ "name": "Qdrant",
+ "when": "either",
+ "say": "A search server for vectors, with filters",
+ "what": "An open-source vector database with filtering, word search and several vectors per item. It is one more service to run, and a self-hosted one has no login until you set it up.",
+ "tell": "Run Qdrant 1.20 or later with an API key and TLS, and keep its cluster port private. Index filtered fields before loading data. Use hybrid queries to mix dense and BM25 results. Usage statistics are sent unless you set telemetry_disabled: true.",
+ "words": "rust payload filtering server collections similarity",
+ "image": "pictures/qdrant.svg",
+ "url": "https://qdrant.tech/documentation/",
+ "links": [
+  "vector-db",
+  "embeddings"
+ ],
+ "pick": "Pick this for heavy filtering in a dedicated search server.",
+ "ready": [
+  {
+   "name": "Qdrant",
+   "by": "Qdrant",
+   "url": "https://qdrant.tech/documentation/",
+   "code": "https://github.com/qdrant/qdrant",
+   "licence": "Apache-2.0",
+   "note": "Server in Rust. Set an API key yourself."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How should it search?",
+   "of": [
+    "hybrid-search",
+    "semantic-search",
+    "bm25",
+    "colbert"
+   ]
+  },
+  {
+   "ask": "How will you check the search?",
+   "of": [
+    "retrieval-eval",
+    "ragas"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

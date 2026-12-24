@@ -1,0 +1,27 @@
+{
+ "id": "operator-k8s",
+ "topic": "containers-ops",
+ "name": "Operator",
+ "when": "later",
+ "say": "Teach the cluster to look after my database",
+ "what": "An add-on that knows how to run one kind of software: you ask for “a database” and it creates it, then handles backups or upgrades. It often needs broad permissions, and a poor one can damage what it manages.",
+ "tell": "For stateful software, look for a well-maintained operator from the software’s own project before hand-writing YAML. Read which permissions it asks for, pin its version and test upgrades and restores. Write your own only when you must, with Kubebuilder.",
+ "words": "custom resource definition crd controller automate stateful software kubebuilder",
+ "image": "pictures/operator-k8s.svg",
+ "url": "https://kubernetes.io/docs/concepts/extend-kubernetes/operator/",
+ "links": [
+  "kubernetes",
+  "helm"
+ ],
+ "ready": [
+  {
+   "name": "Kubebuilder",
+   "by": "Kubernetes SIG API Machinery",
+   "url": "https://book.kubebuilder.io",
+   "code": "https://github.com/kubernetes-sigs/kubebuilder",
+   "licence": "Apache-2.0",
+   "note": "Build operators in Go."
+  }
+ ],
+ "colour": "#56c7c0"
+}

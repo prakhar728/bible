@@ -1,0 +1,33 @@
+{
+ "id": "text-to-sql",
+ "topic": "rag-deep",
+ "name": "Text to SQL",
+ "when": "either",
+ "say": "Ask my database questions in plain English",
+ "what": "A model writes the database query from your question and the table layout. It can produce a query that runs and is still wrong, and one with too much access can read or destroy data.",
+ "tell": "Send the schema with column notes and a few example queries. Run generated SQL with a read-only database user limited to the allowed tables and rows, with a time and row limit. Show the query and let the person check it.",
+ "words": "natural language query chat with database nl2sql ask data analytics question",
+ "image": "pictures/text-to-sql.svg",
+ "url": "https://docs.langchain.com/oss/python/langchain/sql-agent",
+ "aka": [
+  "NL2SQL"
+ ],
+ "links": [
+  "sql-injection",
+  "human-approval",
+  "relational-database"
+ ],
+ "pick": "Pick this when answers live in database rows, not documents.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "hallucination",
+    "indirect-prompt-injection",
+    "excessive-agency"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

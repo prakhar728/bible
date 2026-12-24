@@ -1,0 +1,18 @@
+{
+ "id": "index-freshness",
+ "topic": "rag-deep",
+ "name": "Index freshness",
+ "when": "now",
+ "say": "Why is it still quoting the old price?",
+ "what": "Search looks at a copy of your files. Until that copy is updated, edits are invisible and deleted pages can still be quoted. Fresher means more work, so decide how old is too old.",
+ "tell": "Decide the longest delay that is acceptable per source, update on change or on a schedule, remove deleted and no-longer-permitted content promptly, store a last-updated date with each chunk, and alert when a sync fails.",
+ "words": "stale outdated sync refresh old answers deleted files update reindex",
+ "image": "pictures/index-freshness.svg",
+ "url": "https://learn.microsoft.com/en-us/azure/search/search-howto-schedule-indexers",
+ "links": [
+  "incremental-indexing",
+  "change-data-capture",
+  "cache-invalidation"
+ ],
+ "colour": "#56c7c0"
+}

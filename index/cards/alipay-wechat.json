@@ -1,0 +1,28 @@
+{
+ "id": "alipay-wechat",
+ "topic": "payment-providers",
+ "name": "Alipay and WeChat Pay",
+ "when": "either",
+ "say": "Let shoppers from China pay their way",
+ "what": "The two phone wallets people in China use most. Online the buyer scans a QR code or is sent to the app. Providers limit which businesses, currencies and products may use them.",
+ "tell": "Offer both to Chinese buyers through your provider: show a QR code on desktop and hand off to the app on phones. Check each wallet's eligibility and website review. WeChat Pay through Stripe can't charge again later, so don't use it for subscriptions.",
+ "words": "alipay wechat weixin china chinese wallet qr tourists",
+ "image": "pictures/alipay-wechat.svg",
+ "links": [
+  "qr-payment",
+  "bank-transfer-instant"
+ ],
+ "url": "https://docs.stripe.com/payments/alipay",
+ "pick": "Pick this if you sell to shoppers or tourists from China.",
+ "next": [
+  {
+   "ask": "Which payment company?",
+   "of": [
+    "stripe",
+    "adyen",
+    "paddle"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "agentic-rag",
+ "topic": "rag-deep",
+ "name": "Agentic RAG",
+ "when": "later",
+ "say": "Let it search again if the first try fails",
+ "what": "The model decides whether to search, reads what comes back, and searches again or elsewhere until it has enough. It copes with harder questions, but is slower, costs more and can wander.",
+ "tell": "Give the model search as a tool. Let it judge the results, rewrite the query and try again, with a hard limit on rounds (start with about 3) and a clear “not found” ending. Log every search it makes.",
+ "words": "agent retrieval multi step search tool decide retry research",
+ "image": "pictures/agentic-rag.svg",
+ "url": "https://docs.langchain.com/oss/python/langgraph/agentic-rag",
+ "links": [
+  "ai-agent",
+  "agentic-loop",
+  "tool-calling"
+ ],
+ "next": [
+  {
+   "ask": "What can it search?",
+   "of": [
+    "hybrid-search",
+    "web-search-tool",
+    "text-to-sql"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "indirect-prompt-injection",
+    "rag-poisoning",
+    "denial-of-wallet"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "sidecar",
+ "topic": "containers-ops",
+ "name": "Sidecar",
+ "when": "later",
+ "say": "A little helper running next to my app",
+ "what": "A second container in the same pod that runs alongside the app, sharing its network and files: to ship logs, proxy traffic or sync data. Every copy of the app then carries the extra memory and CPU.",
+ "tell": "Put a supporting task in a sidecar when it must sit next to the app. In Kubernetes declare it under initContainers with restartPolicy: Always, so it starts first and stays up. Give it its own resource requests and limits.",
+ "words": "helper container next to app proxy log shipper agent companion",
+ "image": "pictures/sidecar.svg",
+ "url": "https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/",
+ "links": [
+  "pod",
+  "init-container",
+  "service-mesh"
+ ],
+ "colour": "#56c7c0"
+}

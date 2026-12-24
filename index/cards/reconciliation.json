@@ -1,0 +1,23 @@
+{
+ "id": "reconciliation",
+ "topic": "payment-providers",
+ "name": "Payout reconciliation",
+ "when": "later",
+ "say": "Why doesn't my bank match my sales?",
+ "what": "Matching each lump sum in your bank to the orders inside it. Fees, refunds and disputes are taken out first, so the deposit rarely equals the day's sales. Skipping it hides missing money.",
+ "tell": "For every payout, fetch its transaction list and match each line to an order by the provider's id. Record fees, refunds and disputes separately, flag anything unmatched, and confirm the total equals the bank deposit. Automate it before volume grows.",
+ "words": "payment reconciliation report match deposits orders fees missing money",
+ "image": "pictures/reconciliation.svg",
+ "links": [
+  "bank-reconciliation",
+  "payout",
+  "cash-application"
+ ],
+ "url": "https://docs.stripe.com/reports/payout-reconciliation",
+ "try": {
+  "off": "pictures/reconciliation-off.svg",
+  "on": "pictures/reconciliation-on.svg",
+  "see": "One deposit, three sales. Off, a mystery number. On, every part is named."
+ },
+ "colour": "#78cc8f"
+}

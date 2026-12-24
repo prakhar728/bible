@@ -1,0 +1,59 @@
+{
+ "id": "llm-as-judge",
+ "topic": "ai-evals-ops",
+ "name": "LLM as judge",
+ "when": "either",
+ "say": "Let another AI mark the answers",
+ "what": "A second model reads each answer and grades it against your instructions. It can judge tone or helpfulness at scale, but it has its own leanings and can be wrong, so check it against people.",
+ "tell": "Write one narrow pass/fail question per failure you care about, with examples of each, and ask for a short reason before the verdict. Before trusting it, have a person label real answers (100 to 200 per failure type is a solid target) and compare. Pin the judge model.",
+ "words": "ai grader model graded evaluation auto evaluator llm judge scoring with ai grade answers",
+ "image": "pictures/llm-as-judge.svg",
+ "links": [
+  "code-grader",
+  "rubric-scoring",
+  "judge-bias"
+ ],
+ "url": "https://arxiv.org/abs/2306.05685",
+ "aka": [
+  "LLM-as-a-Judge",
+  "Model-graded eval"
+ ],
+ "pick": "Pick this when no rule can decide, such as tone or helpfulness.",
+ "ready": [
+  {
+   "name": "DeepEval",
+   "by": "Confident AI",
+   "url": "https://deepeval.com/docs/getting-started",
+   "code": "https://github.com/confident-ai/deepeval",
+   "licence": "Apache-2.0",
+   "note": "Python. Runs like pytest."
+  },
+  {
+   "name": "Promptfoo",
+   "by": "Promptfoo (OpenAI)",
+   "url": "https://www.promptfoo.dev/docs/intro/",
+   "code": "https://github.com/promptfoo/promptfoo",
+   "licence": "MIT",
+   "note": "CLI, config files. Now part of OpenAI."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How does it mark?",
+   "of": [
+    "rubric-scoring",
+    "pairwise-comparison"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "judge-bias",
+    "non-determinism",
+    "hallucination"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

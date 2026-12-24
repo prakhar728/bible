@@ -1,0 +1,50 @@
+{
+ "id": "log-aggregation",
+ "topic": "observability",
+ "name": "Log aggregation",
+ "aka": [
+  "Centralised logging"
+ ],
+ "when": "later",
+ "say": "Put all my servers’ logs in one place",
+ "what": "Ships logs from every machine and container to one searchable store, so you don't log in to each. It also means one place holding sensitive text, and a bill that grows with volume.",
+ "tell": "Write logs to standard output and let a shipper forward them to one store. Label them with service and environment, restrict who can read them, buffer while the store is unreachable, and set retention.",
+ "words": "central logs ship collect forward shipper one place many servers",
+ "image": "pictures/log-aggregation.svg",
+ "url": "https://en.wikipedia.org/wiki/Log_management",
+ "ready": [
+  {
+   "name": "Vector",
+   "by": "Datadog",
+   "url": "https://vector.dev",
+   "code": "https://github.com/vectordotdev/vector",
+   "licence": "MPL-2.0",
+   "note": "Collects, reshapes and forwards."
+  },
+  {
+   "name": "Fluent Bit",
+   "by": "Fluent project",
+   "url": "https://fluentbit.io",
+   "code": "https://github.com/fluent/fluent-bit",
+   "licence": "Apache-2.0",
+   "note": "Small, fast log forwarder."
+  }
+ ],
+ "links": [
+  "structured-logging",
+  "log-retention",
+  "correlation-id"
+ ],
+ "next": [
+  {
+   "ask": "Which log store?",
+   "of": [
+    "loki",
+    "signoz",
+    "opensearch",
+    "elasticsearch"
+   ]
+  }
+ ],
+ "colour": "#f5a25d"
+}

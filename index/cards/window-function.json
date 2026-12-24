@@ -1,0 +1,18 @@
+{
+ "id": "window-function",
+ "topic": "orm-tools",
+ "name": "Window function",
+ "when": "later",
+ "say": "Rank rows or keep a running total",
+ "what": "A calculation across related rows that keeps every row, unlike GROUP BY which squashes them. Good for rankings, running totals and “previous value”. You can't filter on the result directly.",
+ "tell": "Use OVER (PARTITION BY … ORDER BY …) for rank, running sum, lag and top-N per group. To filter on the result, wrap the query in a CTE or subquery. State the window frame when ties matter.",
+ "words": "over partition by rank row_number lag lead top n per group",
+ "image": "pictures/window-function.svg",
+ "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+ "links": [
+  "common-table-expression",
+  "join",
+  "materialized-view"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "argo-cd",
+ "topic": "containers-ops",
+ "name": "Argo CD",
+ "when": "later",
+ "say": "Show me on screen what’s out of step with Git",
+ "what": "A GitOps tool for Kubernetes with a web dashboard: it compares Git with the cluster, shows the differences and syncs them. The dashboard can change production, so lock down who can log in.",
+ "tell": "Install Argo CD, define an Application pointing at a Git path, and start with manual sync; turn on automated sync, self-heal and pruning once you trust it. Use single sign-on with least-privilege roles and keep it updated.",
+ "words": "argoproj sync dashboard application ui continuous delivery out of sync cluster web screen",
+ "image": "pictures/argo-cd.svg",
+ "url": "https://argo-cd.readthedocs.io/en/stable/",
+ "links": [
+  "gitops",
+  "flux-cd",
+  "secrets-manager"
+ ],
+ "pick": "Pick this if the team wants a web screen to see and sync apps.",
+ "ready": [
+  {
+   "name": "Argo CD",
+   "by": "Argo project (CNCF)",
+   "url": "https://argo-cd.readthedocs.io",
+   "code": "https://github.com/argoproj/argo-cd",
+   "licence": "Apache-2.0",
+   "note": "Kubernetes, with a web UI."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you write the app files?",
+   "of": [
+    "kustomize",
+    "helm"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

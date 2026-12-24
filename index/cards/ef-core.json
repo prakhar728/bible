@@ -1,0 +1,39 @@
+{
+ "id": "ef-core",
+ "topic": "orm-tools",
+ "name": "Entity Framework Core",
+ "when": "either",
+ "say": "The .NET way to talk to a database",
+ "what": "C# and .NET · SQL Server, PostgreSQL, SQLite, MySQL, MariaDB, Azure Cosmos DB and more, each through a provider package. Microsoft's ORM. A casual query can pull back more than you meant.",
+ "tell": "Use EF Core with the provider for your database. Select only needed columns, use AsNoTracking for reads, use Include for relations, and deploy migrations as a reviewed SQL script or a migration bundle.",
+ "words": "ef core entity framework dotnet c# linq dbcontext asp.net",
+ "image": "pictures/ef-core.svg",
+ "url": "https://learn.microsoft.com/en-us/ef/core/",
+ "links": [
+  "aspnet-core",
+  "dapper",
+  "orm"
+ ],
+ "pick": "Pick this for .NET. The usual default.",
+ "ready": [
+  {
+   "name": "EF Core",
+   "by": "Microsoft",
+   "url": "https://learn.microsoft.com/en-us/ef/core/",
+   "code": "https://github.com/dotnet/efcore",
+   "licence": "MIT",
+   "note": ".NET ORM with provider packages."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "n-plus-1-query",
+    "sql-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

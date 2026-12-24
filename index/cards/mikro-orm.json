@@ -1,0 +1,39 @@
+{
+ "id": "mikro-orm",
+ "topic": "orm-tools",
+ "name": "MikroORM",
+ "when": "either",
+ "say": "Change objects, then save everything at once",
+ "what": "TypeScript · PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, MongoDB and more. It tracks the objects you loaded and writes all changes together. That tracking takes learning.",
+ "tell": "Use MikroORM. Give each request its own entity manager (fork it or use RequestContext), call flush() once when the work is done, and create migrations with its migrator. Read each generated migration before running it.",
+ "words": "mikroorm unit of work identity map data mapper node nestjs flush",
+ "image": "pictures/mikro-orm.svg",
+ "url": "https://mikro-orm.io/docs/quick-start",
+ "links": [
+  "orm",
+  "typeorm",
+  "hibernate"
+ ],
+ "pick": "Pick this for rich domain objects in TypeScript.",
+ "ready": [
+  {
+   "name": "MikroORM",
+   "by": "Martin Adámek",
+   "url": "https://mikro-orm.io",
+   "code": "https://github.com/mikro-orm/mikro-orm",
+   "licence": "MIT",
+   "note": "TypeScript, unit of work style."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "n-plus-1-query",
+    "sql-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "typeorm",
+ "topic": "orm-tools",
+ "name": "TypeORM",
+ "when": "either",
+ "say": "Turn my TypeScript classes into tables",
+ "what": "TypeScript and JavaScript · PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, CockroachDB, MongoDB and more. Classes with decorators become tables. Its auto-sync setting can lose data.",
+ "tell": "Use TypeORM with entity classes. Set synchronize to false anywhere with real data, and change tables with generated migrations that you read first. Load relations on purpose, and log queries during development.",
+ "words": "typeorm decorators entity nestjs data mapper javascript",
+ "image": "pictures/typeorm.svg",
+ "url": "https://typeorm.io/docs/getting-started/",
+ "links": [
+  "orm",
+  "sequelize",
+  "mikro-orm"
+ ],
+ "pick": "Pick this if a NestJS or older codebase already uses classes.",
+ "ready": [
+  {
+   "name": "TypeORM",
+   "by": "TypeORM team",
+   "url": "https://typeorm.io",
+   "code": "https://github.com/typeorm/typeorm",
+   "licence": "MIT",
+   "note": "TypeScript, with many databases."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "n-plus-1-query",
+    "sql-injection"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

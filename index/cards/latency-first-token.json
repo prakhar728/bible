@@ -1,0 +1,31 @@
+{
+ "id": "latency-first-token",
+ "topic": "ai-models",
+ "name": "Time to first token",
+ "when": "later",
+ "say": "How long before it starts typing?",
+ "what": "The wait from sending a request until the first piece of the answer arrives. It includes queueing, reading the prompt and the network. Long prompts and long thinking make it longer.",
+ "tell": "Measure it from the user's side and track the slow cases, not only the average. Stream the reply, show that work has started, and trim or cache long prompts.",
+ "words": "ttft slow to start response time lag first word waiting",
+ "image": "pictures/latency-first-token.svg",
+ "aka": [
+  "TTFT"
+ ],
+ "url": "https://docs.nvidia.com/nim/benchmarking/llm/latest/metrics.html",
+ "links": [
+  "tokens-per-second",
+  "tail-latency"
+ ],
+ "next": [
+  {
+   "ask": "How to make it quicker?",
+   "of": [
+    "streaming",
+    "prompt-caching",
+    "small-model"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

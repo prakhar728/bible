@@ -1,0 +1,66 @@
+{
+ "id": "hono",
+ "topic": "backend-frameworks",
+ "name": "Hono",
+ "when": "either",
+ "say": "One small server that runs anywhere",
+ "what": "A very small web framework built on web standards, so the same code can run on Node, Bun, Deno, Cloudflare Workers, AWS Lambda and more. Libraries that need one particular runtime still tie you to it.",
+ "tell": "Write the server with Hono using standard Request and Response objects. Keep anything specific to one host (storage, environment settings) in one place, so moving stays easy. Test on the runtime you will deploy to.",
+ "words": "edge workers portable tiny api cloudflare bun deno server",
+ "image": "pictures/hono.svg",
+ "url": "https://hono.dev/docs",
+ "pick": "Pick this for edge or serverless hosts, or to stay movable.",
+ "links": [
+  "edge-function",
+  "serverless-function",
+  "express"
+ ],
+ "ready": [
+  {
+   "name": "Hono",
+   "by": "Yusuke Wada and team",
+   "url": "https://hono.dev",
+   "code": "https://github.com/honojs/hono",
+   "licence": "MIT",
+   "note": "Tiny, runs on many runtimes."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Talk to the database with?",
+   "of": [
+    "drizzle",
+    "prisma",
+    "kysely"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "vitest",
+    "jest",
+    "node-test-runner"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "cloudflare-workers",
+    "vercel",
+    "aws-lambda",
+    "fly-io",
+    "railway"
+   ]
+  },
+  {
+   "ask": "Slow work to do later?",
+   "of": [
+    "inngest",
+    "bullmq",
+    "temporal"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

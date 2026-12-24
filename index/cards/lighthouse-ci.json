@@ -1,0 +1,29 @@
+{
+ "id": "lighthouse-ci",
+ "topic": "web-testing-tools",
+ "name": "Lighthouse CI",
+ "when": "later",
+ "say": "Fail the build if my website gets slower",
+ "what": "Runs Google’s Lighthouse page audit on every change and compares speed, accessibility and SEO scores with the limits you set. Lab scores vary run to run and aren’t real visitors.",
+ "tell": "Websites: add @lhci/cli in CI, run each page several times, and assert budgets on the metrics and sizes you care about, starting just below today’s results. Check real-user data separately.",
+ "words": "lhci web vitals score ci audit google",
+ "image": "pictures/lighthouse-ci.svg",
+ "url": "https://github.com/GoogleChrome/lighthouse-ci",
+ "pick": "Pick this to guard page speed automatically.",
+ "links": [
+  "performance-budget",
+  "core-web-vitals",
+  "continuous-integration"
+ ],
+ "ready": [
+  {
+   "name": "Lighthouse CI",
+   "by": "Google Chrome team",
+   "url": "https://github.com/GoogleChrome/lighthouse-ci",
+   "code": "https://github.com/GoogleChrome/lighthouse-ci",
+   "licence": "Apache-2.0",
+   "note": "For websites. Runs in CI."
+  }
+ ],
+ "colour": "#f5a25d"
+}

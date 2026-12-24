@@ -1,0 +1,46 @@
+{
+ "id": "timescaledb",
+ "topic": "database-choice",
+ "name": "TimescaleDB",
+ "when": "later",
+ "say": "Keep my Postgres, but for sensor readings",
+ "what": "An add-on for PostgreSQL that splits tables by time, so readings and events stay quick to query. Some features are under the Timescale License, which is source-available. Its maker is now called Tiger Data.",
+ "tell": "Add the TimescaleDB extension, make the readings table a hypertable on its time column, and set how long raw data is kept. Filter queries by time. Check which edition your host offers, since features differ. Code tools see ordinary Postgres, so create hypertables in a plain SQL migration.",
+ "words": "tiger data postgres extension hypertable sensor iot metrics time series",
+ "image": "pictures/timescaledb.svg",
+ "url": "https://www.tigerdata.com/docs/learn/hypertables/understand-hypertables",
+ "aka": [
+  "Timescale"
+ ],
+ "pick": "Pick this if you want time series and ordinary SQL together.",
+ "links": [
+  "time-series-database",
+  "postgresql",
+  "influxdb"
+ ],
+ "try": {
+  "off": "pictures/timescaledb-off.svg",
+  "on": "pictures/timescaledb-on.svg",
+  "see": "Asking for today. Off searches every day. On opens only today’s chunk."
+ },
+ "next": [
+  {
+   "ask": "Who runs it?",
+   "of": [
+    "managed-database",
+    "self-hosted-database"
+   ]
+  },
+  {
+   "ask": "Which tool will your code use?",
+   "of": [
+    "raw-sql",
+    "sqlalchemy",
+    "django-orm",
+    "prisma",
+    "drizzle"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

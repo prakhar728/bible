@@ -1,0 +1,21 @@
+{
+ "id": "jsonb",
+ "topic": "orm-tools",
+ "name": "JSON column",
+ "when": "either",
+ "say": "Store messy extra details in one column",
+ "what": "A column that holds a JSON object next to normal columns. PostgreSQL's jsonb can search and index inside it. The database won't check the shape for you, and editing one key rewrites the value.",
+ "tell": "Use normal columns for anything you filter, join or require, and a JSON column for the varying rest. PostgreSQL: use jsonb, not json, keep documents small, and add a GIN or expression index if you search inside.",
+ "words": "jsonb document field schemaless attributes blob gin",
+ "image": "pictures/jsonb.svg",
+ "url": "https://www.postgresql.org/docs/current/datatype-json.html",
+ "links": [
+  "schema",
+  "document-database",
+  "generated-column"
+ ],
+ "aka": [
+  "JSONB"
+ ],
+ "colour": "#a793f5"
+}

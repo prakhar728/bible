@@ -1,0 +1,24 @@
+{
+ "id": "modular-monolith",
+ "topic": "backend-frameworks",
+ "name": "Modular monolith",
+ "when": "later",
+ "say": "One app, but with walls inside",
+ "what": "A single app, deployed as one piece, split into parts with strict borders: each talks to the others only through a small public door. The walls only hold if tools or reviews enforce them.",
+ "tell": "Keep one deployable app divided by business area (orders, billing). Let a module use another only through its public interface, give each its own tables, and add an automatic check that fails when a border is crossed.",
+ "words": "modules boundaries domains structure one deploy not packwerk",
+ "image": "pictures/modular-monolith.svg",
+ "url": "https://shopify.engineering/deconstructing-monolith-designing-software-maximizes-developer-productivity",
+ "seen": "Shopify moved its large Rails app this way.",
+ "try": {
+  "off": "pictures/modular-monolith-off.svg",
+  "on": "pictures/modular-monolith-on.svg",
+  "see": "One change is made. Off, it spreads everywhere. On, it stops at the wall."
+ },
+ "links": [
+  "monolith",
+  "microservices",
+  "layered-architecture"
+ ],
+ "colour": "#78cc8f"
+}

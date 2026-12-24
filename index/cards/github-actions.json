@@ -1,0 +1,46 @@
+{
+ "id": "github-actions",
+ "topic": "containers-ops",
+ "name": "GitHub Actions",
+ "when": "now",
+ "say": "Run my tests every time I push",
+ "what": "GitHub’s built-in automation: a YAML file in the repository says what to run on each push, pull request or schedule, on GitHub’s machines or yours. A third-party action runs code with your job’s access.",
+ "tell": "Add a workflow in .github/workflows that runs tests on pull requests. Give the token least permissions, pin third-party actions to a full commit SHA, store secrets as repository or environment secrets, and don’t run untrusted pull request code with pull_request_target.",
+ "words": "ci cd workflow pipeline push jobs runner gha automate tests",
+ "image": "pictures/github-actions.svg",
+ "url": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+ "links": [
+  "continuous-integration",
+  "continuous-deployment",
+  "self-hosted-runner"
+ ],
+ "pick": "Pick this if your code is on GitHub.",
+ "next": [
+  {
+   "ask": "What should every change pass?",
+   "of": [
+    "static-analysis",
+    "secret-scanning",
+    "container-scanning"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you make it faster?",
+   "of": [
+    "build-cache",
+    "pipeline-matrix"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "supply-chain-attack",
+    "exposed-secrets"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

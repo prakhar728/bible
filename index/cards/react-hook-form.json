@@ -1,0 +1,45 @@
+{
+ "id": "react-hook-form",
+ "topic": "frontend-frameworks",
+ "name": "React Hook Form",
+ "when": "either",
+ "say": "Long React form that doesn’t lag",
+ "what": "A popular form library for React and React Native. It mostly reads the inputs directly instead of redrawing on each key press. Custom controls from other libraries need an extra wrapper.",
+ "tell": "Call useForm with defaultValues, register native inputs and use Controller for custom ones. Connect a schema through @hookform/resolvers, show errors next to fields with aria-invalid, disable the button while submitting and validate again on the server.",
+ "words": "rhf useform register controller resolver uncontrolled inputs",
+ "image": "pictures/react-hook-form.svg",
+ "url": "https://react-hook-form.com/get-started",
+ "ready": [
+  {
+   "name": "React Hook Form",
+   "by": "react-hook-form team",
+   "url": "https://react-hook-form.com",
+   "code": "https://github.com/react-hook-form/react-hook-form",
+   "licence": "MIT",
+   "note": "React and React Native forms."
+  }
+ ],
+ "links": [
+  "tanstack-form",
+  "form-library"
+ ],
+ "pick": "Pick this first for React forms: widely used, many examples.",
+ "next": [
+  {
+   "ask": "How will you check what people type?",
+   "of": [
+    "zod",
+    "valibot"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "testing-library",
+    "playwright"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

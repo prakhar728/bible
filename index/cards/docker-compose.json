@@ -1,0 +1,56 @@
+{
+ "id": "docker-compose",
+ "topic": "containers-ops",
+ "name": "Docker Compose",
+ "when": "now",
+ "say": "Start my app and database with one command",
+ "what": "One YAML file lists every container your app needs, such as web server and database, and one command starts them together. It runs them on one machine. A service being started is not the same as it being ready.",
+ "tell": "Describe each service in compose.yaml and start them with `docker compose up`. Keep data in named volumes and secrets out of the file. Give the database a healthcheck and use depends_on with condition: service_healthy, because Compose otherwise only waits for “running”.",
+ "words": "multi container local app and database together compose.yaml services up down volumes",
+ "image": "pictures/docker-compose.svg",
+ "url": "https://docs.docker.com/compose/",
+ "links": [
+  "dockerfile",
+  "container",
+  "dev-container"
+ ],
+ "pick": "Pick this for several containers on one machine. Start here.",
+ "ready": [
+  {
+   "name": "Docker Compose",
+   "by": "Docker",
+   "url": "https://docs.docker.com/compose/",
+   "code": "https://github.com/docker/compose",
+   "licence": "Apache-2.0",
+   "note": "The tool itself."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What goes in front of it?",
+   "of": [
+    "caddy",
+    "traefik",
+    "nginx"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "virtual-private-server",
+    "home-server"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Same tools for every developer?",
+   "of": [
+    "dev-container",
+    "nix"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

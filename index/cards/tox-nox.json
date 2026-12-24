@@ -1,0 +1,42 @@
+{
+ "id": "tox-nox",
+ "topic": "web-testing-tools",
+ "name": "Nox",
+ "when": "later",
+ "say": "Run my Python tests on several versions",
+ "what": "A Python tool that builds a fresh environment for each Python version or job, installs what’s needed and runs your tests. Those interpreters must be available on the machine.",
+ "tell": "Python: add a noxfile.py with a session that installs the project and runs pytest, listing the Python versions you support. Run nox in CI. tox does the same job with a config file instead of Python.",
+ "words": "tox noxfile python versions environments sessions library",
+ "image": "pictures/tox-nox.svg",
+ "url": "https://nox.thea.codes/en/stable/",
+ "pick": "Pick this for a Python library others install.",
+ "links": [
+  "pytest",
+  "virtual-environment",
+  "continuous-integration"
+ ],
+ "ready": [
+  {
+   "name": "Nox",
+   "by": "Nox maintainers",
+   "url": "https://nox.thea.codes",
+   "code": "https://github.com/wntrblm/nox",
+   "licence": "Apache-2.0",
+   "note": "Python. Sessions written in Python."
+  },
+  {
+   "name": "tox",
+   "by": "tox developers",
+   "url": "https://tox.wiki",
+   "code": "https://github.com/tox-dev/tox",
+   "licence": "MIT",
+   "note": "Python. Set up in a config file."
+  }
+ ],
+ "try": {
+  "off": "pictures/tox-nox-off.svg",
+  "on": "pictures/tox-nox-on.svg",
+  "see": "Your own version passes. Running the older one too shows it breaks there."
+ },
+ "colour": "#f5a25d"
+}

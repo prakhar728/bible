@@ -1,0 +1,25 @@
+{
+ "id": "mixture-of-experts",
+ "topic": "ai-models",
+ "name": "Mixture of experts",
+ "when": "later",
+ "say": "Why does a huge model run so fast?",
+ "what": "A model built from many sub-networks, where a small router wakes only a few for each token. That saves computing, but all the experts still have to sit in memory, so it needs more space than its speed suggests.",
+ "tell": "When choosing a mixture-of-experts model to run yourself, size the hardware for the total parameter count, not the active count. Check that your serving tool supports that architecture before buying or renting anything.",
+ "words": "moe sparse experts gating active parameters total parameters",
+ "image": "pictures/mixture-of-experts.svg",
+ "aka": [
+  "MoE"
+ ],
+ "try": {
+  "off": "pictures/mixture-of-experts-off.svg",
+  "on": "pictures/mixture-of-experts-on.svg",
+  "see": "One word comes in. On, only a few experts wake up to handle it."
+ },
+ "url": "https://huggingface.co/blog/moe",
+ "links": [
+  "model-size",
+  "gpu-memory-need"
+ ],
+ "colour": "#a793f5"
+}

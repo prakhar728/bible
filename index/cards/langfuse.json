@@ -1,0 +1,29 @@
+{
+ "id": "langfuse",
+ "topic": "ai-evals-ops",
+ "name": "Langfuse",
+ "when": "either",
+ "say": "One dashboard for my AI calls and prompts",
+ "what": "An open-source platform for traces, prompt versions, evals and cost, self-hosted or as a paid cloud. It has been part of ClickHouse since 2026. Running it yourself means running several services.",
+ "tell": "Add the Langfuse SDK or send OpenTelemetry data, tag traces with user, session and prompt version, and mask sensitive text before it leaves the app. Self-hosted builds report usage statistics: TELEMETRY_ENABLED=false turns that off.",
+ "words": "llm observability platform traces dashboard self host prompt management clickhouse",
+ "image": "pictures/langfuse.svg",
+ "links": [
+  "llm-tracing",
+  "prompt-registry",
+  "ai-cost-tracking"
+ ],
+ "url": "https://langfuse.com/docs",
+ "pick": "Good default: traces, prompts and evals in one, self-hostable.",
+ "ready": [
+  {
+   "name": "Langfuse",
+   "by": "Langfuse (ClickHouse)",
+   "url": "https://langfuse.com",
+   "code": "https://github.com/langfuse/langfuse",
+   "licence": "MIT",
+   "note": "Self-host. ee folders are not MIT."
+  }
+ ],
+ "colour": "#78cc8f"
+}

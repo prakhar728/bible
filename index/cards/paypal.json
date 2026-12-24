@@ -1,0 +1,36 @@
+{
+ "id": "paypal",
+ "topic": "payment-providers",
+ "name": "PayPal",
+ "when": "either",
+ "say": "Let them pay with their PayPal",
+ "what": "Buyers pay from a PayPal account, so they type less and you never see their card. It can also take cards. What is offered, and how money reaches you, differs by country.",
+ "tell": "Add PayPal beside card payment, not as the only way. Create and capture orders on the server, confirm with verified webhooks, and test in the sandbox. Features differ by country: since April 2021 Indian businesses can use it only to be paid from abroad.",
+ "words": "paypal button wallet account pay later venmo braintree email money",
+ "image": "pictures/paypal.svg",
+ "links": [
+  "wallet-button",
+  "test-mode",
+  "payment-link"
+ ],
+ "url": "https://developer.paypal.com/payments/",
+ "pick": "Pick this if your buyers already keep money or cards in PayPal.",
+ "next": [
+  {
+   "ask": "How will you charge them?",
+   "of": [
+    "payment-link",
+    "subscription"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "chargeback",
+    "settlement-delay"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

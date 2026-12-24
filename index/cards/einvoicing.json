@@ -1,0 +1,30 @@
+{
+ "id": "einvoicing",
+ "topic": "payment-providers",
+ "name": "E-invoicing",
+ "when": "later",
+ "say": "Send invoices the tax office can read",
+ "what": "Invoices as structured data that software reads, not a PDF or scan. Many countries require it for some sales, each with its own format and route, sometimes through the tax authority.",
+ "tell": "Find out whether your countries require it, and from what date. Use an accredited provider or a maintained library for the required format, validate before sending, and store what was sent. In the EU, digital reporting for cross-border B2B starts in July 2030.",
+ "words": "electronic peppol zugferd factur-x xrechnung mandate tax authority",
+ "image": "pictures/einvoicing.svg",
+ "links": [
+  "invoice",
+  "tax-id-collection"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Electronic_invoicing",
+ "aka": [
+  "Electronic invoicing"
+ ],
+ "ready": [
+  {
+   "name": "GOBL",
+   "by": "Invopop",
+   "url": "https://github.com/invopop/gobl",
+   "code": "https://github.com/invopop/gobl",
+   "licence": "Apache-2.0",
+   "note": "Go. One JSON format, converted per country."
+  }
+ ],
+ "colour": "#78cc8f"
+}

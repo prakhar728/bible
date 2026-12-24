@@ -1,0 +1,54 @@
+{
+ "id": "preact",
+ "topic": "frontend-frameworks",
+ "name": "Preact",
+ "when": "either",
+ "say": "Like React, but tiny",
+ "what": "A very small library with nearly the same way of writing as React, around 3 kB. A compatibility layer lets many React packages work. It is not identical, so a few libraries and newest React features may not.",
+ "tell": "Use Preact when download size matters, such as widgets and small sites. Start with Vite’s Preact template. For React libraries, alias react and react-dom to preact/compat, then test each one you depend on.",
+ "words": "small lightweight alternative 3kb widget embed compat",
+ "image": "pictures/preact.svg",
+ "url": "https://preactjs.com/",
+ "ready": [
+  {
+   "name": "Preact",
+   "by": "Preact team",
+   "url": "https://preactjs.com",
+   "code": "https://github.com/preactjs/preact",
+   "licence": "MIT",
+   "note": "Small, React-like. Optional compat layer."
+  }
+ ],
+ "links": [
+  "react",
+  "signals",
+  "vite"
+ ],
+ "pick": "Pick this for widgets or slow phones, keeping React habits.",
+ "next": [
+  {
+   "ask": "Where will shared data live?",
+   "of": [
+    "signals",
+    "component-state"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "vitest",
+    "testing-library",
+    "playwright"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "static-hosting",
+    "netlify",
+    "vercel"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "temporal",
+ "topic": "backend-frameworks",
+ "name": "Temporal",
+ "when": "later",
+ "say": "If it crashes halfway, carry on from there",
+ "what": "A system that records each step of a long task, so after a crash it continues where it was instead of starting over. You run its server or pay for the cloud one, and workflow code must follow strict rules.",
+ "tell": "Put the multi-step process in a Temporal workflow and each outside call in an activity. Keep workflow code deterministic (no direct clock, random or network calls), make activities safe to retry and give them timeouts.",
+ "words": "durable execution workflow resume long running orchestration retries",
+ "image": "pictures/temporal.svg",
+ "url": "https://docs.temporal.io/temporal",
+ "try": {
+  "off": "pictures/temporal-off.svg",
+  "on": "pictures/temporal-on.svg",
+  "see": "It crashes at the third step. Off, it starts again. On, it carries on from there."
+ },
+ "pick": "Pick this for long, important processes such as orders.",
+ "links": [
+  "retry-with-backoff",
+  "inngest"
+ ],
+ "ready": [
+  {
+   "name": "Temporal",
+   "by": "Temporal Technologies",
+   "url": "https://docs.temporal.io",
+   "code": "https://github.com/temporalio/temporal",
+   "licence": "MIT",
+   "note": "Server you can host. SDKs in many languages."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "typescript",
+    "python-language",
+    "go-lang",
+    "java",
+    "csharp",
+    "php",
+    "ruby"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

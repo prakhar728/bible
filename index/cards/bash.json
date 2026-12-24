@@ -1,0 +1,29 @@
+{
+ "id": "bash",
+ "topic": "language-choice",
+ "name": "Bash",
+ "when": "either",
+ "say": "Run these commands for me in one go",
+ "what": "A shell and scripting language common on Linux: it runs other programs and pipes their output together. Great for short glue jobs. Spaces and errors behave in surprising ways in longer scripts.",
+ "tell": "Start scripts with a bash shebang and set -euo pipefail, knowing its exceptions. Quote every variable, run ShellCheck, and rewrite in a general language once the logic gets complicated.",
+ "words": "shell sh command line automate linux pipes script bourne again",
+ "image": "pictures/bash.svg",
+ "url": "https://en.wikipedia.org/wiki/Bash_(Unix_shell)",
+ "links": [
+  "shell-script",
+  "terminal",
+  "command-line-tool"
+ ],
+ "pick": "Pick this for short jobs that mostly run other programs.",
+ "ready": [
+  {
+   "name": "ShellCheck",
+   "by": "Vidar Holen",
+   "url": "https://www.shellcheck.net/",
+   "code": "https://github.com/koalaman/shellcheck",
+   "licence": "GPL-3.0",
+   "note": "Finds script mistakes. GPL."
+  }
+ ],
+ "colour": "#a793f5"
+}

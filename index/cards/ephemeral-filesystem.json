@@ -1,0 +1,31 @@
+{
+ "id": "ephemeral-filesystem",
+ "topic": "cloud-hosts",
+ "name": "Ephemeral file system",
+ "aka": [
+  "Ephemeral storage"
+ ],
+ "when": "now",
+ "say": "My uploads vanish every time I deploy",
+ "what": "On many hosts the app's own disk is temporary: files it writes are wiped on restart or a new version, and each copy of the app has its own. A local SQLite file or upload folder is lost this way.",
+ "tell": "Treat local disk as scratch space. Put uploads in object storage, records in a database, or attach a persistent volume if the host supports one. Test by restarting the app and checking the files are still there.",
+ "words": "temporary storage files disappear lost uploads wiped on redeploy gone",
+ "image": "pictures/ephemeral-filesystem.svg",
+ "links": [
+  "object-storage",
+  "persistent-volume",
+  "stateless-server"
+ ],
+ "url": "https://docs.digitalocean.com/products/app-platform/how-to/store-data/",
+ "next": [
+  {
+   "ask": "Where should files go instead?",
+   "of": [
+    "object-storage",
+    "persistent-volume",
+    "relational-database"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

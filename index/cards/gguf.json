@@ -1,0 +1,27 @@
+{
+ "id": "gguf",
+ "topic": "ai-models",
+ "name": "GGUF",
+ "when": "either",
+ "say": "The model file that runs on my laptop",
+ "what": "A single-file format holding a model's weights and the details needed to load it, often already quantised. llama.cpp and tools built on it read it. A GGUF found online may be someone else's conversion.",
+ "tell": "Download GGUF files from the model's publisher or an uploader you can check. Pick a quantisation that leaves free memory for the conversation (start with a 4-bit one), and check the licence of the original model.",
+ "words": "gguf file ggml local model download q4_k_m llama.cpp format",
+ "image": "pictures/gguf.svg",
+ "url": "https://huggingface.co/docs/hub/gguf",
+ "pick": "The usual file for llama.cpp, Ollama and similar desktop tools.",
+ "links": [
+  "quantisation",
+  "local-models"
+ ],
+ "next": [
+  {
+   "ask": "What will run it?",
+   "of": [
+    "ollama",
+    "llama-cpp"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

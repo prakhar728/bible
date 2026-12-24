@@ -1,0 +1,19 @@
+{
+ "id": "push-apns",
+ "topic": "mobile-kits",
+ "name": "Apple push service",
+ "when": "either",
+ "say": "How a notification reaches an iPhone",
+ "what": "APNs, Apple’s post office for notifications: your app gets a device token, your server sends a message to Apple with it, and Apple delivers. Delivery is best effort, so it may be late, out of order or missing.",
+ "tell": "Send through APNs over HTTP/2 with a token-based key kept on the server. Send the device token to your server at each launch, drop tokens APNs rejects, keep the payload within 4 KB and set an expiry. Never rely on a push as the only copy of information.",
+ "words": "apns apple device token remote alerts server iphone deliver",
+ "image": "pictures/push-apns.svg",
+ "url": "https://developer.apple.com/documentation/usernotifications/registering-your-app-with-apns",
+ "pick": "Use it directly for Apple-only apps with your own server.",
+ "links": [
+  "push-notification",
+  "push-fcm",
+  "scheduled-notification"
+ ],
+ "colour": "#ee8db6"
+}

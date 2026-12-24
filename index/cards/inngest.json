@@ -1,0 +1,28 @@
+{
+ "id": "inngest",
+ "topic": "backend-frameworks",
+ "name": "Inngest",
+ "when": "later",
+ "say": "Retry just the step that failed",
+ "what": "A service that runs your functions as a series of steps, saving each result and retrying only the one that failed. Your code stays in your app while Inngest drives it. Its server is source-available, not open source.",
+ "tell": "Write the job as an Inngest function with each outside call in its own step. Make steps safe to repeat, keep the signing key on the server and limit how many run at once. The SDKs are Apache-2.0; the server is SSPL, so check it before self-hosting.",
+ "words": "durable workflows steps serverless background jobs events agents retries",
+ "image": "pictures/inngest.svg",
+ "url": "https://www.inngest.com/docs",
+ "pick": "Pick this for step-by-step jobs on serverless hosts.",
+ "links": [
+  "temporal",
+  "retry-with-backoff"
+ ],
+ "next": [
+  {
+   "ask": "Which language?",
+   "of": [
+    "typescript",
+    "python-language",
+    "go-lang"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

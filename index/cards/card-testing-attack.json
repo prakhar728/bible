@@ -1,0 +1,33 @@
+{
+ "id": "card-testing-attack",
+ "topic": "payment-providers",
+ "name": "Card testing attack",
+ "when": "now",
+ "say": "Bots are trying stolen cards on my site",
+ "what": "Fraudsters run many small payments through your form to learn which stolen cards work. It brings fees, disputes and a worse name with banks, often before you notice.",
+ "tell": "Watch for bursts of small or declined payments with odd names. Use the provider's hosted or embedded form with its bot checks, rate-limit payment and card-saving endpoints by user and IP, require a session, add a CAPTCHA when suspicious, and refund what slipped through.",
+ "words": "carding stolen cards bots small charges many declines fraud attack donation form",
+ "image": "pictures/card-testing-attack.svg",
+ "links": [
+  "fraud-rules",
+  "captcha",
+  "chargeback"
+ ],
+ "url": "https://docs.stripe.com/disputes/prevention/card-testing",
+ "try": {
+  "off": "pictures/card-testing-attack-off.svg",
+  "on": "pictures/card-testing-attack-on.svg",
+  "see": "A bot fires cards at your form. Off, all get tried. On, a gate stops the burst."
+ },
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "rate",
+    "captcha",
+    "fraud-rules"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

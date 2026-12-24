@@ -1,0 +1,19 @@
+{
+ "id": "core-data",
+ "topic": "mobile-kits",
+ "name": "Core Data",
+ "when": "either",
+ "say": "Apple’s long-proven way to keep app data",
+ "what": "Apple’s older, mature framework for saving objects and the links between them, with undo and iCloud sync. It takes more setup than SwiftData, and each thread must use its own context.",
+ "tell": "Use Core Data when you must support older systems or already have a Core Data store. Do heavy work on a background context, never pass managed objects between threads, and test migrations from every released version of the model.",
+ "words": "object graph persistent store managed context xcdatamodel iphone database",
+ "image": "pictures/core-data.svg",
+ "url": "https://developer.apple.com/documentation/coredata",
+ "pick": "Pick it for existing apps or older iOS versions.",
+ "links": [
+  "swiftdata",
+  "sqlite",
+  "secure-storage-mobile"
+ ],
+ "colour": "#ee8db6"
+}

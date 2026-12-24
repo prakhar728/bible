@@ -1,0 +1,21 @@
+{
+ "id": "reciprocal-rank-fusion",
+ "topic": "rag-deep",
+ "name": "Reciprocal rank fusion",
+ "when": "later",
+ "say": "Merge two result lists into one",
+ "what": "Gives each result points by its place in every list, then adds them up, so things near the top of both win. It ignores the raw scores, which makes mixing easy but drops how sure each search was.",
+ "tell": "For each document add 1 / (k + rank) over all result lists, with rank starting at 1, then sort by the total. Start with k = 60. Remove duplicates by a stable document id. Use your database's built-in RRF if it has one.",
+ "words": "rrf combine rankings scores hybrid fuse positions",
+ "image": "pictures/reciprocal-rank-fusion.svg",
+ "url": "https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reciprocal-rank-fusion",
+ "aka": [
+  "RRF"
+ ],
+ "links": [
+  "hybrid-search",
+  "reranking"
+ ],
+ "pick": "The simple default: no scores to match up and little to tune.",
+ "colour": "#56c7c0"
+}

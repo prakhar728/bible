@@ -1,0 +1,44 @@
+{
+ "id": "bullmq",
+ "topic": "backend-frameworks",
+ "name": "BullMQ",
+ "when": "either",
+ "say": "Send the emails later, in Node",
+ "what": "A job queue library, mainly used from Node: your app drops a job in, a worker does it later, with retries and delays. It needs Redis or PostgreSQL, and a job can sometimes run twice.",
+ "tell": "Add BullMQ on Redis or PostgreSQL. Run workers as their own process, set a limited number of attempts with backoff, make every job safe to run twice, and watch the failed list.",
+ "words": "node job worker redis background email later retries delayed",
+ "image": "pictures/bullmq.svg",
+ "url": "https://docs.bullmq.io/",
+ "try": {
+  "off": "pictures/bullmq-off.svg",
+  "on": "pictures/bullmq-on.svg",
+  "see": "A slow job is asked for. Off, the screen waits. On, it answers and works later."
+ },
+ "pick": "The usual job queue for a Node app.",
+ "links": [
+  "job-queue",
+  "dead-letter-queue",
+  "idem"
+ ],
+ "ready": [
+  {
+   "name": "BullMQ",
+   "by": "Taskforce.sh",
+   "url": "https://docs.bullmq.io",
+   "code": "https://github.com/taskforcesh/bullmq",
+   "licence": "MIT",
+   "note": "Redis or Postgres. Pro version is paid."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "railway",
+    "render-host",
+    "fly-io"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

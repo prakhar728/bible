@@ -1,0 +1,42 @@
+{
+ "id": "zero-downtime-migration",
+ "topic": "orm-tools",
+ "name": "Zero-downtime migration",
+ "when": "later",
+ "say": "Change tables without taking the site down",
+ "what": "Changing the database while the app keeps serving. The traps: a change that locks a busy table, and old code meeting a new shape. It takes several small releases instead of one.",
+ "tell": "Make changes backward compatible and ship them in steps. PostgreSQL: create indexes CONCURRENTLY, add constraints NOT VALID then VALIDATE, set a lock_timeout, and backfill in small batches.",
+ "words": "online no downtime live change table lock",
+ "image": "pictures/zero-downtime-migration.svg",
+ "url": "https://github.com/ankane/strong_migrations",
+ "links": [
+  "expand-contract",
+  "migration",
+  "migration-tool"
+ ],
+ "pick": "Pick this if the app must keep running through the change.",
+ "ready": [
+  {
+   "name": "pgroll",
+   "by": "Xata",
+   "url": "https://github.com/xataio/pgroll",
+   "code": "https://github.com/xataio/pgroll",
+   "licence": "Apache-2.0",
+   "note": "Postgres. Old and new schema side by side."
+  },
+  {
+   "name": "strong_migrations",
+   "by": "Andrew Kane",
+   "url": "https://github.com/ankane/strong_migrations",
+   "code": "https://github.com/ankane/strong_migrations",
+   "licence": "MIT",
+   "note": "Rails. Stops unsafe migrations."
+  }
+ ],
+ "try": {
+  "off": "pictures/zero-downtime-migration-off.svg",
+  "on": "pictures/zero-downtime-migration-on.svg",
+  "see": "Off, one big change locks the table and visitors wait. On, small steps let them through."
+ },
+ "colour": "#a793f5"
+}

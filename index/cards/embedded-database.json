@@ -1,0 +1,41 @@
+{
+ "id": "embedded-database",
+ "topic": "database-choice",
+ "name": "Embedded database",
+ "when": "now",
+ "say": "The database lives inside my app",
+ "what": "A database that runs as a library inside your program, with no server to start or reach over a network. Good for phone, desktop and small apps. Sharing one between many machines takes something extra.",
+ "tell": "Embed the database for data that belongs to one app on one device. Keep its file in the app’s data folder, never beside the program, version the schema and migrate on start-up, and offer an export or backup.",
+ "words": "in process local library no server file based on device desktop mobile",
+ "image": "pictures/embedded-database.svg",
+ "url": "https://en.wikipedia.org/wiki/Embedded_database",
+ "aka": [
+  "Embeddable database"
+ ],
+ "links": [
+  "app-data-folder",
+  "local-first"
+ ],
+ "ready": [
+  {
+   "name": "PGlite",
+   "by": "Electric and Neon",
+   "url": "https://pglite.dev/",
+   "code": "https://github.com/electric-sql/pglite",
+   "licence": "Apache-2.0",
+   "note": "Postgres inside a browser or Node app."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which one?",
+   "of": [
+    "sqlite",
+    "duckdb",
+    "libsql-turso",
+    "surrealdb"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

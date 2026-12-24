@@ -1,0 +1,63 @@
+{
+ "id": "litestar",
+ "topic": "backend-frameworks",
+ "name": "Litestar",
+ "when": "either",
+ "say": "A Python API that's fast and tidy",
+ "what": "A Python framework for APIs with data checks, dependency injection and an OpenAPI docs page built in. It accepts Pydantic, dataclasses or msgspec models. Its community is much smaller than FastAPI's.",
+ "tell": "Build with Litestar: type every handler's input and output, group routes in controllers and inject shared things as dependencies. With SQLAlchemy 2, add its SQLAlchemyPlugin. Test with TestClient under pytest.",
+ "words": "python async api openapi msgspec controllers asgi",
+ "image": "pictures/litestar.svg",
+ "url": "https://docs.litestar.dev/latest/",
+ "pick": "Pick this over FastAPI if you want more structure built in.",
+ "links": [
+  "fastapi",
+  "pydantic",
+  "openapi"
+ ],
+ "ready": [
+  {
+   "name": "Litestar",
+   "by": "Litestar team",
+   "url": "https://docs.litestar.dev",
+   "code": "https://github.com/litestar-org/litestar",
+   "licence": "MIT",
+   "note": "Python API framework with docs built in."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Talk to the database with?",
+   "of": [
+    "sqlalchemy",
+    "raw-sql"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "pytest",
+    "hypothesis"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "railway",
+    "render-host",
+    "fly-io",
+    "cloud-run"
+   ]
+  },
+  {
+   "ask": "Slow work to do later?",
+   "of": [
+    "celery",
+    "temporal",
+    "inngest"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

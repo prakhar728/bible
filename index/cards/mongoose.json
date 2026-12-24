@@ -1,0 +1,39 @@
+{
+ "id": "mongoose",
+ "topic": "orm-tools",
+ "name": "Mongoose",
+ "when": "either",
+ "say": "Give my MongoDB documents a shape",
+ "what": "JavaScript and TypeScript · MongoDB only. You declare a schema for each collection and it checks data before saving. Writes that go around Mongoose can skip those checks.",
+ "tell": "Use Mongoose for MongoDB. Define a schema with required fields and validators per collection, add indexes for frequent queries, use lean() for read-only results, and turn on validators for updates (runValidators). Never pass request input straight in as a filter, and keep Mongoose updated.",
+ "words": "mongoose mongodb odm model node mern populate document validation",
+ "image": "pictures/mongoose.svg",
+ "url": "https://mongoosejs.com/docs/guide.html",
+ "links": [
+  "document-database",
+  "mongodb",
+  "nosql-injection"
+ ],
+ "pick": "Pick this for MongoDB from Node.",
+ "ready": [
+  {
+   "name": "Mongoose",
+   "by": "Automattic",
+   "url": "https://mongoosejs.com",
+   "code": "https://github.com/Automattic/mongoose",
+   "licence": "MIT",
+   "note": "MongoDB only. JavaScript or TypeScript."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "nosql-injection",
+    "n-plus-1-query"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

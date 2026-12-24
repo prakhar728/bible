@@ -1,0 +1,54 @@
+{
+ "id": "document-parsing",
+ "topic": "rag-deep",
+ "name": "Document parsing",
+ "when": "now",
+ "say": "Read my PDFs and Word files properly",
+ "what": "Turns files into clean text that keeps headings, reading order and tables, before anything is searched. Bad reading here spoils every answer later, and no search can fix it.",
+ "tell": "Before indexing, convert each file to structured text (Markdown or JSON) that keeps headings, reading order, tables and page numbers. Read a sample of the output beside the originals. Run OCR only on pages with no text layer.",
+ "words": "parse extract read files pdf docx slides ingestion loader convert to layout",
+ "image": "pictures/document-parsing.svg",
+ "url": "https://docling-project.github.io/docling/",
+ "links": [
+  "pdf-text-extraction",
+  "chunking",
+  "rag"
+ ],
+ "next": [
+  {
+   "ask": "Which tool reads your files?",
+   "of": [
+    "docling",
+    "pdf-text-extraction",
+    "ocr"
+   ]
+  },
+  {
+   "ask": "Anything tricky on the pages?",
+   "of": [
+    "table-extraction",
+    "multimodal-rag"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you cut them up?",
+   "of": [
+    "chunking",
+    "semantic-chunking"
+   ]
+  },
+  {
+   "ask": "Where will you store them?",
+   "of": [
+    "pgvector",
+    "chroma",
+    "qdrant",
+    "lancedb",
+    "weaviate",
+    "milvus"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

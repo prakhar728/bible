@@ -1,0 +1,29 @@
+{
+ "id": "agent-trace",
+ "topic": "ai-agents-deep",
+ "name": "Agent trace",
+ "when": "now",
+ "say": "Show me everything it did, step by step",
+ "what": "A timeline of one run: every model call, tool call, input, output, timing and cost, nested like a tree. It is how you find where it went wrong. Traces can hold private data.",
+ "tell": "Record one trace per run with a span for each model call, tool call and handoff, including inputs, outputs, tokens, time and errors. Mask secrets and personal data, set how long to keep them, and check whether your kit sends traces to a vendor by default.",
+ "words": "tracing spans logs observability debug timeline what happened run history",
+ "image": "pictures/agent-trace.svg",
+ "url": "https://openai.github.io/openai-agents-python/tracing/",
+ "links": [
+  "llm-tracing",
+  "distributed-tracing",
+  "agent-eval"
+ ],
+ "next": [
+  {
+   "ask": "Where do the traces go?",
+   "of": [
+    "langfuse",
+    "phoenix-arize",
+    "mlflow",
+    "opentelemetry-genai"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

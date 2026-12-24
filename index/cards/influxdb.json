@@ -1,0 +1,27 @@
+{
+ "id": "influxdb",
+ "topic": "database-choice",
+ "name": "InfluxDB",
+ "when": "later",
+ "say": "A home just for metrics and readings",
+ "what": "A database made for measurements stamped with a time. Version 3 was rebuilt and differs a lot from 1 and 2, so old tutorials mislead. The free Core edition is aimed at recent data.",
+ "tell": "State which major version you use and follow only its docs. Keep labels (tags) to things you filter by, batch writes and decide how long to keep data. For long history, check what the Core edition handles before choosing it.",
+ "words": "influx tsdb metrics telemetry sensor monitoring iot telegraf",
+ "image": "pictures/influxdb.svg",
+ "url": "https://docs.influxdata.com/influxdb3/core/",
+ "pick": "Pick this for metrics alone, apart from your app database.",
+ "links": [
+  "time-series-database",
+  "timescaledb"
+ ],
+ "next": [
+  {
+   "ask": "Who runs it?",
+   "of": [
+    "self-hosted-database",
+    "managed-database"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

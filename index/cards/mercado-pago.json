@@ -1,0 +1,37 @@
+{
+ "id": "mercado-pago",
+ "topic": "payment-providers",
+ "name": "Mercado Pago",
+ "when": "either",
+ "say": "Take payments in Latin America",
+ "what": "Mercado Libre's payment service, used across several Latin American countries. It offers a hosted checkout, your own form, subscriptions and in-person payments, with local methods such as Pix in Brazil.",
+ "tell": "Use the developer site for your seller country, since methods differ. Start with Checkout Pro (the buyer pays on Mercado Pago's page), confirm each payment through notifications on your server, and test with test users.",
+ "words": "mercado libre latin america brazil argentina mexico chile colombia pago",
+ "image": "pictures/mercado-pago.svg",
+ "links": [
+  "pix",
+  "test-mode",
+  "payment-webhook"
+ ],
+ "url": "https://www.mercadopago.com.ar/developers/en",
+ "pick": "Pick this if you sell to buyers inside Latin America.",
+ "next": [
+  {
+   "ask": "How will you charge them?",
+   "of": [
+    "hosted-checkout",
+    "payment-element",
+    "subscription"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "chargeback",
+    "settlement-delay"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

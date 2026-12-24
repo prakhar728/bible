@@ -1,0 +1,31 @@
+{
+ "id": "cassandra",
+ "topic": "database-choice",
+ "name": "Cassandra",
+ "when": "later",
+ "say": "Keep taking writes, even if a server dies",
+ "what": "Apache Cassandra spreads data over many machines with no single boss, and suits huge streams of writes. You design each table around one query; joins are not there. It is far more than a small app needs.",
+ "tell": "Write down every query first, then make a table for each, choosing partition keys that spread data evenly. Start with about 3 copies per data centre and pick a consistency level for each read and write. Load-test with real key patterns.",
+ "words": "apache nosql wide column distributed cql write heavy cluster masterless",
+ "image": "pictures/cassandra.svg",
+ "url": "https://cassandra.apache.org/doc/latest/cassandra/developing/data-modeling/intro.html",
+ "aka": [
+  "Apache Cassandra"
+ ],
+ "pick": "Pick this for huge write loads with an open Apache licence.",
+ "links": [
+  "scylladb",
+  "dynamodb",
+  "cap-theorem"
+ ],
+ "next": [
+  {
+   "ask": "Who runs it?",
+   "of": [
+    "self-hosted-database",
+    "managed-database"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

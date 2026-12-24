@@ -1,0 +1,34 @@
+{
+ "id": "semantic-chunking",
+ "topic": "rag-deep",
+ "name": "Semantic chunking",
+ "when": "later",
+ "say": "Cut my text where the topic changes",
+ "what": "Compares neighbouring sentences by meaning and cuts where they stop being about the same thing, instead of every so many words. It costs extra model calls and is not always better.",
+ "tell": "Try splitting where the embedding similarity between neighbouring sentences drops, with a maximum size per chunk. Keep it only if your retrieval test beats simple splitting by headings and size. LlamaIndex: SemanticSplitterNodeParser.",
+ "words": "split by meaning based splitting breakpoints sentences smart chunks segmentation",
+ "image": "pictures/semantic-chunking.svg",
+ "url": "https://developers.llamaindex.ai/python/examples/node_parsers/semantic_chunking/",
+ "links": [
+  "chunking",
+  "chunk-overlap",
+  "embeddings"
+ ],
+ "pick": "Pick this for long text with no headings that drifts between topics.",
+ "ready": [
+  {
+   "name": "Chonkie",
+   "by": "Feyn",
+   "url": "https://github.com/feyninc/chonkie",
+   "code": "https://github.com/feyninc/chonkie",
+   "licence": "MIT",
+   "note": "Python. Has a ready SemanticChunker."
+  }
+ ],
+ "try": {
+  "off": "pictures/semantic-chunking-off.svg",
+  "on": "pictures/semantic-chunking-on.svg",
+  "see": "Colours are topics. Off cuts every four lines. On cuts where the colour changes."
+ },
+ "colour": "#56c7c0"
+}

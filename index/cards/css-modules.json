@@ -1,0 +1,23 @@
+{
+ "id": "css-modules",
+ "topic": "ui-kits",
+ "name": "CSS Modules",
+ "when": "either",
+ "say": "Stop my styles leaking into other parts",
+ "what": "Ordinary CSS files whose class names are made unique per file at build time, so two buttons named .title never clash. Your build tool must support it; most popular ones do.",
+ "tell": "Name component style files *.module.css, import the class names as an object and use them on elements. Keep shared values in CSS variables and only true resets in global CSS.",
+ "words": "scoped styles local names collision module.css conflicts",
+ "image": "pictures/css-modules.svg",
+ "pick": "Safe choice if you like writing plain CSS.",
+ "try": {
+  "off": "pictures/css-modules-off.svg",
+  "on": "pictures/css-modules-on.svg",
+  "see": "Both boxes name their label .title. Off, one restyles the other. On, they stay apart."
+ },
+ "links": [
+  "css-variables",
+  "cascade-layers"
+ ],
+ "url": "https://vite.dev/guide/features#css-modules",
+ "colour": "#ee8db6"
+}

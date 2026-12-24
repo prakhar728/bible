@@ -1,0 +1,18 @@
+{
+ "id": "stored-procedure",
+ "topic": "orm-tools",
+ "name": "Stored procedure",
+ "when": "later",
+ "say": "Keep a set of steps inside the database",
+ "what": "Code saved in the database and run with one call, close to the data. It saves round trips and applies to every app, but is harder to test, version and debug than app code.",
+ "tell": "Keep business rules in the app unless there is a reason: many round trips, or rules several apps must share. If you use procedures, create them through migration files, test them, and grant only the rights needed.",
+ "words": "procedure plpgsql t-sql call server side logic sproc",
+ "image": "pictures/stored-procedure.svg",
+ "url": "https://www.postgresql.org/docs/current/xproc.html",
+ "links": [
+  "database-trigger",
+  "transaction",
+  "migration"
+ ],
+ "colour": "#a793f5"
+}

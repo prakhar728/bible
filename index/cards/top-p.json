@@ -1,0 +1,21 @@
+{
+ "id": "top-p",
+ "topic": "ai-evals-ops",
+ "name": "Top-p",
+ "when": "either",
+ "say": "Cut off the really unlikely words",
+ "what": "The model picks only from the smallest set of likeliest words whose chances add up to p, such as 0.9. The set is small when it is sure and wide when it is not. Some newer models reject it.",
+ "tell": "Leave top-p at its default unless you have a reason. If you tune randomness, change either top-p or temperature, not both, and test on your examples. Remove the setting for models that do not accept it.",
+ "words": "nucleus sampling top p probability cutoff likely words setting rare words",
+ "image": "pictures/top-p.svg",
+ "links": [
+  "temperature",
+  "llm-tokens",
+  "non-determinism"
+ ],
+ "url": "https://arxiv.org/abs/1904.09751",
+ "aka": [
+  "Nucleus sampling"
+ ],
+ "colour": "#78cc8f"
+}

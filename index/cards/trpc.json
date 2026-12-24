@@ -1,0 +1,47 @@
+{
+ "id": "trpc",
+ "topic": "backend-frameworks",
+ "name": "tRPC",
+ "when": "either",
+ "say": "My screen and server should never disagree",
+ "what": "Lets TypeScript screens call server functions with the types shared, so renaming a field shows an error before you run anything. It only helps when both ends are TypeScript; other apps need an ordinary API.",
+ "tell": "Use tRPC between your own TypeScript client and server. Give every procedure an input schema, since types alone do not check data at run time, and check sign-in inside each protected procedure. Offer a REST API to outsiders.",
+ "words": "end to end types typesafe api no codegen client server rpc",
+ "image": "pictures/trpc.svg",
+ "url": "https://trpc.io/docs",
+ "pick": "Pick this when you own both ends and both are TypeScript.",
+ "links": [
+  "rest-api",
+  "graphql",
+  "server-actions"
+ ],
+ "ready": [
+  {
+   "name": "tRPC",
+   "by": "tRPC team",
+   "url": "https://trpc.io",
+   "code": "https://github.com/trpc/trpc",
+   "licence": "MIT",
+   "note": "Shared types, no code generation."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which server underneath?",
+   "of": [
+    "route-handler",
+    "express",
+    "fastify"
+   ]
+  },
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "vitest",
+    "jest",
+    "node-test-runner"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

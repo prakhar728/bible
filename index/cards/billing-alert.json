@@ -1,0 +1,23 @@
+{
+ "id": "billing-alert",
+ "topic": "cloud-hosts",
+ "name": "Billing alert",
+ "when": "now",
+ "say": "Warn me before I get a huge bill",
+ "what": "A message sent when spending passes an amount you set. It is a warning, not a brake: services usually keep running and charging, and billing figures can arrive late.",
+ "tell": "Set alerts on day one at a few thresholds, sent to an inbox someone reads. Also set a hard spending cap or maximum instance count where the host offers one, and protect keys so strangers can't run up costs.",
+ "words": "budget alert spending warning surprise bill cost cap money limit cloud costs",
+ "image": "pictures/billing-alert.svg",
+ "try": {
+  "off": "pictures/billing-alert-off.svg",
+  "on": "pictures/billing-alert-on.svg",
+  "see": "Spending climbs. Off, nobody notices. On, a bell rings part-way up."
+ },
+ "links": [
+  "ai-spend-limit",
+  "autoscaling",
+  "secret-scanning"
+ ],
+ "url": "https://docs.cloud.google.com/billing/docs/how-to/budgets",
+ "colour": "#74a9f7"
+}

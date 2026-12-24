@@ -27,7 +27,11 @@
    "note": "Easiest start. Turn its cloud off."
   }
  ],
- "links": [],
+ "links": [
+  "open-weight-model",
+  "gpu-rental",
+  "gpu-memory-need"
+ ],
  "pick": "The AI company must not see it, and you can run servers.",
  "next": [
   {
@@ -35,7 +39,15 @@
    "of": [
     "vllm",
     "ollama",
-    "llama-cpp"
+    "llama-cpp",
+    "sglang"
+   ]
+  },
+  {
+   "ask": "Which kind of model?",
+   "of": [
+    "open-weight-model",
+    "small-model"
    ]
   },
   {
@@ -51,15 +63,6 @@
     "tee-inference",
     "confidential-gpu"
    ]
-  },
-  {
-   "ask": "How do you guard the model?",
-   "of": [
-    "air-gapped-ai",
-    "model-weights-protection",
-    "safetensors"
-   ],
-   "maybe": true
   }
  ],
  "colour": "#a793f5"
