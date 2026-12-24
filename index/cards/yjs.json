@@ -1,0 +1,65 @@
+{
+ "id": "yjs",
+ "topic": "realtime-sync",
+ "name": "Yjs",
+ "when": "either",
+ "say": "Add Google Docs typing to my editor",
+ "what": "A JavaScript CRDT library: shared text, lists and maps that merge by themselves, with bindings for many editors. It does not include a server or permissions; you choose how updates travel and are saved.",
+ "tell": "Put shared data in a Y.Doc, connect your editor with its Yjs binding, and pick a provider to carry updates. Persist the updates on the server, check access before anyone joins a document, and use awareness, not the document, for cursors.",
+ "words": "shared types collaborative text prosemirror tiptap monaco codemirror library",
+ "image": "pictures/yjs.svg",
+ "url": "https://docs.yjs.dev/",
+ "pick": "Pick this first for shared text in a web editor.",
+ "links": [
+  "crdt",
+  "automerge",
+  "loro"
+ ],
+ "ready": [
+  {
+   "name": "Yjs",
+   "by": "Kevin Jahns and others",
+   "url": "https://docs.yjs.dev/",
+   "code": "https://github.com/yjs/yjs",
+   "licence": "MIT",
+   "note": "JavaScript. Bindings for popular editors."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Who passes changes between people?",
+   "of": [
+    "hocuspocus",
+    "liveblocks",
+    "durable-object",
+    "partykit"
+   ]
+  },
+  {
+   "ask": "Should it keep a copy offline?",
+   "of": [
+    "indexeddb",
+    "offline-mode"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What should people see of each other?",
+   "of": [
+    "live-cursors",
+    "presence"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What trips you up later?",
+   "of": [
+    "history-compaction",
+    "tombstone",
+    "schema-evolution-sync"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

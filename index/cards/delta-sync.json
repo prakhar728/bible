@@ -1,0 +1,23 @@
+{
+ "id": "delta-sync",
+ "topic": "realtime-sync",
+ "name": "Delta sync",
+ "when": "now",
+ "say": "Only send me what I missed",
+ "what": "After being away, a device asks for only the changes since the last one it saw, instead of downloading everything again. The server must keep enough history, or fall back to a full reload.",
+ "tell": "Give every change a server sequence number. The device stores the last one it applied and asks for later ones, including deletions, after every reconnect. If the server no longer has that far back, send a fresh full copy. Applying a change twice must be harmless.",
+ "words": "catch up incremental sync changes since cursor missed messages recovery resume",
+ "image": "pictures/delta-sync.svg",
+ "try": {
+  "off": "pictures/delta-sync-off.svg",
+  "on": "pictures/delta-sync-on.svg",
+  "see": "Off, the whole list downloads again. On, only the two new rows travel."
+ },
+ "url": "https://docs.yjs.dev/api/document-updates",
+ "links": [
+  "auto-reconnect",
+  "tombstone",
+  "event-replay"
+ ],
+ "colour": "#a793f5"
+}

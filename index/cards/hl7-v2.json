@@ -1,0 +1,18 @@
+{
+ "id": "hl7-v2",
+ "topic": "health-apps",
+ "name": "HL7 v2",
+ "when": "later",
+ "say": "Read those old hospital messages with pipes",
+ "what": "An older HL7 standard, from 1987, where hospital systems send short text messages about admissions, orders and results, split by | and ^ marks. Still in wide use, and every site fills fields its own way.",
+ "tell": "Parse messages with a tested HL7 v2 library, never by splitting text yourself. Get real sample messages and the written interface notes from each site, keep the raw message, send the acknowledgement the sender expects, and queue failures for a person to check. Never drop or guess a field silently.",
+ "words": "pipehat adt oru integration engine lab results feed legacy hospital integration segments pid",
+ "image": "pictures/hl7-v2.svg",
+ "url": "https://en.wikipedia.org/wiki/Health_Level_7",
+ "links": [
+  "fhir",
+  "dead-letter-queue"
+ ],
+ "pick": "Pick this when a hospital already sends these messages.",
+ "colour": "#78cc8f"
+}

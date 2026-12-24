@@ -1,0 +1,23 @@
+{
+ "id": "tombstone",
+ "topic": "realtime-sync",
+ "name": "Tombstone",
+ "when": "later",
+ "say": "I deleted it and it came back!",
+ "what": "Instead of erasing a synced item, you keep a small note saying it was deleted. Without it, a device that was away hands the item back as new. The notes pile up until you safely clear them.",
+ "tell": "Mark synced records as deleted, with the time, and send that mark to other devices; hide them from normal queries. Purge marks only after every device has had time to sync, and make a device that was away longer than that start fresh. Personal data may need real erasure.",
+ "words": "delete resurrect zombie data reappears marker soft deletion sync removed",
+ "image": "pictures/tombstone.svg",
+ "try": {
+  "off": "pictures/tombstone-off.svg",
+  "on": "pictures/tombstone-on.svg",
+  "see": "Off, the old phone brings the deleted item back. On, the delete mark wins."
+ },
+ "url": "https://en.wikipedia.org/wiki/Tombstone_(data_store)",
+ "links": [
+  "soft-delete",
+  "history-compaction",
+  "delta-sync"
+ ],
+ "colour": "#a793f5"
+}

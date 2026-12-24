@@ -1,0 +1,29 @@
+{
+ "id": "smart-on-fhir",
+ "topic": "health-apps",
+ "name": "SMART on FHIR",
+ "when": "later",
+ "say": "Open my app inside the clinic’s system",
+ "what": "A standard way for an app to sign in to a health record system with OAuth and get only the access it was granted. It can open inside the clinic’s own screen. Each record vendor still has its own sign-up and review.",
+ "tell": "Use SMART App Launch: discover the server’s settings at .well-known/smart-configuration, sign in with the authorisation code flow and PKCE, and ask for the narrowest scopes. Use a maintained library. Test with a SMART sandbox, then register with each record system you target.",
+ "words": "ehr launch oauth patient app login scopes epic cerner plug in clinic sign in",
+ "image": "pictures/smart-on-fhir.svg",
+ "url": "https://hl7.org/fhir/smart-app-launch/",
+ "links": [
+  "fhir",
+  "oauth-pkce",
+  "delegated-access"
+ ],
+ "pick": "Pick this to plug into record systems clinics already use.",
+ "ready": [
+  {
+   "name": "client-js",
+   "by": "SMART Health IT",
+   "url": "https://docs.smarthealthit.org/client-js/",
+   "code": "https://github.com/smart-on-fhir/client-js",
+   "licence": "Apache-2.0",
+   "note": "JavaScript. Use 3.0.2+ (security fixes)."
+  }
+ ],
+ "colour": "#78cc8f"
+}

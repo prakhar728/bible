@@ -1,0 +1,28 @@
+{
+ "id": "sanctions-screening",
+ "topic": "fintech",
+ "name": "Sanctions check",
+ "when": "later",
+ "say": "Am I allowed to deal with this person?",
+ "what": "Comparing names of customers and payees with government lists of people, firms and places you must not deal with. Names are spelled many ways and are often shared, so expect false alarms that a person must clear.",
+ "tell": "Screen at sign-up, before payments where required, and again when lists change. Which lists bind you depends on your country (the US has OFAC’s; the UK and EU keep their own). Use official or maintained lists, fuzzy name matching and extra facts such as birth date to judge hits. Hold, do not silently pay, and get a compliance professional for what to do on a match.",
+ "words": "ofac sdn pep blacklist name matching denied parties embargo",
+ "image": "pictures/sanctions-screening.svg",
+ "links": [
+  "transaction-screening",
+  "aml-monitoring",
+  "know-your-business"
+ ],
+ "ready": [
+  {
+   "name": "Watchman",
+   "by": "Moov",
+   "url": "https://moov-io.github.io/watchman/",
+   "code": "https://github.com/moov-io/watchman",
+   "licence": "Apache-2.0",
+   "note": "Self-hosted search of official lists."
+  }
+ ],
+ "url": "https://ofac.treasury.gov/faqs/topic/1591",
+ "colour": "#78cc8f"
+}

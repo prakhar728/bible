@@ -1,0 +1,23 @@
+{
+ "id": "iot-vlan",
+ "topic": "home-automation",
+ "name": "Separate device network",
+ "when": "later",
+ "say": "Keep cheap gadgets away from my laptop",
+ "what": "Gadgets go on their own network, such as a VLAN or guest Wi-Fi, so a hacked one can’t easily reach your computers. It can also break discovery and Matter, which expect devices to share a simple network.",
+ "tell": "Put gadgets that need only the internet on a separate network and allow only the hub connections you need. Test casting and pairing afterwards. Matter and local discovery often fail across VLANs, so keep those with the hub or set up forwarding knowingly.",
+ "words": "iot network guest wifi vlan isolate smart devices hacked bulb security",
+ "image": "pictures/iot-vlan.svg",
+ "url": "https://www.cisa.gov/audiences/high-risk-communities/projectupskill/module5",
+ "links": [
+  "mdns",
+  "smart-home-privacy",
+  "router"
+ ],
+ "try": {
+  "off": "pictures/iot-vlan-off.svg",
+  "on": "pictures/iot-vlan-on.svg",
+  "see": "A hacked gadget reaches out. Off, it gets to the laptop. On, a wall stops it."
+ },
+ "colour": "#56c7c0"
+}

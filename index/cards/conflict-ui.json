@@ -1,0 +1,23 @@
+{
+ "id": "conflict-ui",
+ "topic": "realtime-sync",
+ "name": "Conflict screen",
+ "when": "later",
+ "say": "Let me pick which version to keep",
+ "what": "When two edits clash and no rule is safe, the app shows both and asks. It saves work from being silently lost, but people dislike being interrupted, so keep it for clashes that matter.",
+ "tell": "When the server rejects a save as out of date, keep both versions. Show them side by side with who and when, mark what differs, and offer keep mine, keep theirs or combine. Never discard either until the person has chosen, and let them reopen it later.",
+ "words": "dialog keep mine theirs compare side by side resolve duplicate copy clash",
+ "image": "pictures/conflict-ui.svg",
+ "try": {
+  "off": "pictures/conflict-ui-off.svg",
+  "on": "pictures/conflict-ui-on.svg",
+  "see": "Off, one edit silently vanishes. On, both are shown and you choose."
+ },
+ "url": "https://pouchdb.com/guides/conflicts.html",
+ "links": [
+  "conflict-resolution",
+  "optimistic-locking",
+  "version-history"
+ ],
+ "colour": "#a793f5"
+}

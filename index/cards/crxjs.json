@@ -1,0 +1,36 @@
+{
+ "id": "crxjs",
+ "topic": "browser-extensions",
+ "name": "CRXJS",
+ "when": "either",
+ "say": "Add extension support to my Vite app",
+ "what": "A plugin for the Vite build tool that turns your manifest into a built extension and reloads parts as you edit. It does less for you than a full framework.",
+ "tell": "Use @crxjs/vite-plugin with an existing Vite setup: point it at your manifest and let it bundle the scripts it names. For Firefox set browser: \"firefox\" on the plugin, on the newest release. Load each build and test it in every browser you support.",
+ "words": "hot module reload extension build tool hmr",
+ "image": "pictures/crxjs.svg",
+ "url": "https://github.com/crxjs/chrome-extension-tools",
+ "colour": "#f5a25d",
+ "links": [
+  "vite",
+  "wxt",
+  "extension-testing"
+ ],
+ "pick": "Pick it if you know Vite and want to write the manifest.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "playwright",
+    "unit-test"
+   ]
+  },
+  {
+   "ask": "Where will you publish it?",
+   "of": [
+    "chrome-web-store",
+    "firefox-addon",
+    "edge-add-ons"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "extension-storage",
+ "topic": "browser-extensions",
+ "name": "Extension storage",
+ "when": "now",
+ "say": "Remember things in my add-on",
+ "what": "A small store shared by every part of your extension, which survives clearing the browsing history. It can sync between computers, but the synced part is tiny.",
+ "tell": "Use storage.local for data (about 10 MB by default), storage.sync for settings (about 100 KB in all, 8 KB per item) and storage.session for things to forget at restart. It is asynchronous. Do not use localStorage in the service worker, and keep secrets away from content scripts.",
+ "words": "save settings data chrome.storage sync local session remember preferences",
+ "image": "pictures/extension-storage.svg",
+ "url": "https://developer.chrome.com/docs/extensions/reference/api/storage",
+ "colour": "#f5a25d",
+ "try": {
+  "off": "pictures/extension-storage-off.svg",
+  "on": "pictures/extension-storage-on.svg",
+  "see": "Close and reopen the popup. On, the switch is still how you left it."
+ },
+ "links": [
+  "local-storage",
+  "indexeddb",
+  "extension-background"
+ ]
+}

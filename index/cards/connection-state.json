@@ -1,0 +1,23 @@
+{
+ "id": "connection-state",
+ "topic": "realtime-sync",
+ "name": "Connection badge",
+ "when": "now",
+ "say": "Tell me if my work is actually saved",
+ "what": "A small label showing whether you are connected and whether your changes have reached the server. It stops people closing the tab too early. Being online does not prove your server answers.",
+ "tell": "Show three states from real events: saved, saving or waiting to send, and offline. Say saved only after the server confirms. Use text or an icon as well as colour, announce changes to screen readers without stealing focus, and warn before closing with unsent changes.",
+ "words": "online offline indicator saving saved status reconnecting sync icon",
+ "image": "pictures/connection-state.svg",
+ "try": {
+  "off": "pictures/connection-state-off.svg",
+  "on": "pictures/connection-state-on.svg",
+  "see": "The signal drops. Off, typing looks normal. On, a badge says the work is waiting."
+ },
+ "url": "https://zero.rocicorp.dev/docs/connection",
+ "links": [
+  "auto-reconnect",
+  "offline-queue",
+  "optimistic-ui"
+ ],
+ "colour": "#a793f5"
+}

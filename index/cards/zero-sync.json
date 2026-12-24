@@ -1,0 +1,29 @@
+{
+ "id": "zero-sync",
+ "topic": "realtime-sync",
+ "name": "Zero",
+ "when": "either",
+ "say": "Instant screens from my Postgres data",
+ "what": "A sync engine from Rocicorp: screens read a local copy of the data your queries need, so they respond at once, while a cache server keeps it current from Postgres. You cannot make changes while offline.",
+ "tell": "Use it with PostgreSQL and a TypeScript web app. Run zero-cache, define which queries and changes each user may make on the server, and disable editing when the connection state is disconnected or error.",
+ "words": "rocicorp postgres solid local copy instant queries web app",
+ "image": "pictures/zero-sync.svg",
+ "url": "https://zero.rocicorp.dev/docs/when-to-use",
+ "pick": "Pick this for snappy online web apps on Postgres.",
+ "links": [
+  "sync-engine",
+  "optimistic-ui",
+  "postgresql"
+ ],
+ "ready": [
+  {
+   "name": "Zero",
+   "by": "Rocicorp",
+   "url": "https://zero.rocicorp.dev/",
+   "code": "https://github.com/rocicorp/mono",
+   "licence": "Apache-2.0",
+   "note": "Postgres sync for TypeScript web apps."
+  }
+ ],
+ "colour": "#a793f5"
+}

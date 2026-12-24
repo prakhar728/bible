@@ -1,0 +1,23 @@
+{
+ "id": "extension-shadow-dom",
+ "topic": "browser-extensions",
+ "name": "Style isolation",
+ "when": "now",
+ "say": "Stop the site's CSS wrecking my buttons",
+ "what": "Your interface goes inside a shadow root, a sealed-off corner of the page, so the two sets of styles stop fighting. Text settings such as font and colour can still leak in.",
+ "tell": "Mount injected UI in element.attachShadow({mode: \"open\"}), put your CSS inside the shadow root, and reset inherited styles with :host { all: initial !important }. Size in px, since rem still follows the page. WXT: createShadowRootUi does this.",
+ "words": "shadow css conflict leaking styles broken layout injected ui encapsulation",
+ "image": "pictures/extension-shadow-dom.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_shadow_DOM",
+ "colour": "#f5a25d",
+ "try": {
+  "off": "pictures/extension-shadow-dom-off.svg",
+  "on": "pictures/extension-shadow-dom-on.svg",
+  "see": "The site styles all buttons loudly. On, yours keeps its own look."
+ },
+ "links": [
+  "shadow-dom",
+  "page-injection",
+  "isolated-world"
+ ]
+}

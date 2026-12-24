@@ -1,0 +1,60 @@
+{
+ "id": "realtime-app",
+ "topic": "realtime-sync",
+ "name": "Real-time app",
+ "when": "now",
+ "say": "Everyone sees changes as they happen",
+ "what": "An app where news reaches open screens by itself, without anyone pressing refresh. The hard parts are what happens when the line drops, and two people changing the same thing.",
+ "tell": "Keep the true data on the server and send changes to open screens as they happen. Check who may receive each change. After any reconnect, fetch what was missed instead of trusting that every message arrived.",
+ "words": "live updates instant refresh multiplayer collaborative push sync",
+ "image": "pictures/realtime-app.svg",
+ "url": "https://en.wikipedia.org/wiki/Real-time_web",
+ "links": [
+  "realtime-database"
+ ],
+ "next": [
+  {
+   "ask": "How does news reach the screen?",
+   "of": [
+    "ws",
+    "server-sent-events",
+    "long-polling",
+    "polling"
+   ]
+  },
+  {
+   "ask": "Who runs the live connections?",
+   "of": [
+    "socket-io",
+    "supabase-realtime",
+    "durable-object",
+    "centrifugo",
+    "ably",
+    "pusher",
+    "liveblocks",
+    "signalr",
+    "laravel-reverb"
+   ]
+  },
+  {
+   "ask": "What if the signal drops?",
+   "of": [
+    "auto-reconnect",
+    "delta-sync",
+    "connection-state",
+    "offline-mode",
+    "local-first"
+   ]
+  },
+  {
+   "ask": "Will two people edit the same thing?",
+   "of": [
+    "operational-vs-crdt",
+    "edit-lock",
+    "collaborative-editor"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

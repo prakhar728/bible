@@ -1,0 +1,41 @@
+{
+ "id": "rxdb",
+ "topic": "realtime-sync",
+ "name": "RxDB",
+ "when": "either",
+ "say": "A database in the browser that syncs",
+ "what": "A JavaScript database kept on the device, where queries update the screen as data changes, and which can sync with many backends. Some faster storage options are paid.",
+ "tell": "Define a schema with a version number and write migrations when it changes. Replicate with your backend through pull and push handlers, and set a conflict handler: the default keeps the server's copy and drops the local edit.",
+ "words": "reactive offline first database observable queries local data two way",
+ "image": "pictures/rxdb.svg",
+ "url": "https://rxdb.info/replication.html",
+ "pick": "Pick this for offline data with your own backend.",
+ "links": [
+  "local-first",
+  "indexeddb",
+  "pouchdb"
+ ],
+ "ready": [
+  {
+   "name": "RxDB",
+   "by": "pubkey",
+   "url": "https://rxdb.info/",
+   "code": "https://github.com/pubkey/rxdb",
+   "licence": "Apache-2.0",
+   "note": "Offline database. Some storages are paid."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What will it sync with?",
+   "of": [
+    "supabase",
+    "mongodb",
+    "firestore",
+    "postgresql"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

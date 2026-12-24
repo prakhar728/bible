@@ -1,0 +1,33 @@
+{
+ "id": "declarative-net-request",
+ "topic": "browser-extensions",
+ "name": "Request blocking rules",
+ "when": "either",
+ "say": "Block ads and trackers",
+ "what": "You hand the browser a list of rules, and it blocks or redirects requests itself without showing your code the traffic. The number of rules is limited, and complex filtering may not fit.",
+ "tell": "Use the declarativeNetRequest API: ship static rulesets in JSON for the main list and add user choices with updateDynamicRules. Chrome guarantees at least 30,000 enabled static rules. Test what breaks on real sites and give a per-site off switch.",
+ "words": "ads tracker filter blocking redirect headers rules webrequest dnr",
+ "image": "pictures/declarative-net-request.svg",
+ "url": "https://developer.chrome.com/docs/extensions/reference/api/declarativeNetRequest",
+ "colour": "#f5a25d",
+ "try": {
+  "off": "pictures/declarative-net-request-off.svg",
+  "on": "pictures/declarative-net-request-on.svg",
+  "see": "A page fetches three things. On, the rule stops the ad before it arrives."
+ },
+ "links": [
+  "extension-permission",
+  "host-permission",
+  "extension-update"
+ ],
+ "ready": [
+  {
+   "name": "uBlock Origin Lite",
+   "by": "Raymond Hill and team",
+   "url": "https://github.com/uBlockOrigin/uBOL-home",
+   "code": "https://github.com/uBlockOrigin/uBOL-home",
+   "licence": "GPL-3.0",
+   "note": "A full blocker built on these rules. GPL."
+  }
+ ]
+}

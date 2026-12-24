@@ -1,0 +1,18 @@
+{
+ "id": "message-passing",
+ "topic": "browser-extensions",
+ "name": "Extension messaging",
+ "when": "now",
+ "say": "Let the parts of my add-on talk",
+ "what": "The script in the page, the popup and the background cannot call each other directly. They send small messages instead. A message from a page script may be forged by a hostile site.",
+ "tell": "Send with runtime.sendMessage, or tabs.sendMessage to reach a page. Send JSON-friendly data with a type field. In the listener, return true if you reply later with sendResponse. Check the sender and validate everything from content scripts; never let a message name an arbitrary URL to fetch.",
+ "words": "sendmessage communicate popup background talk between onmessage ports",
+ "image": "pictures/message-passing.svg",
+ "url": "https://developer.chrome.com/docs/extensions/develop/concepts/messaging",
+ "colour": "#f5a25d",
+ "links": [
+  "content-script",
+  "extension-background",
+  "native-messaging"
+ ]
+}

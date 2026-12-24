@@ -1,0 +1,28 @@
+{
+ "id": "ir-blaster",
+ "topic": "home-automation",
+ "name": "Infrared blaster",
+ "when": "either",
+ "say": "Let my phone work the old TV and AC",
+ "what": "A little box that imitates a remote control with infrared light. It needs a clear view or a bounce to the device, and it usually can’t tell whether the command worked.",
+ "tell": "Place it in sight of the appliance, learn codes from the original remote, prefer separate “on” and “off” codes to a single power toggle, and don’t assume the state is right. Don’t run unattended heaters this way.",
+ "words": "universal remote infrared ir emitter tv air conditioner learn codes",
+ "image": "pictures/ir-blaster.svg",
+ "url": "https://en.wikipedia.org/wiki/Infrared_blaster",
+ "links": [
+  "esphome",
+  "automation-rule",
+  "fallback-manual"
+ ],
+ "ready": [
+  {
+   "name": "IRremoteESP8266",
+   "by": "crankyoldgit",
+   "url": "https://github.com/crankyoldgit/IRremoteESP8266",
+   "code": "https://github.com/crankyoldgit/IRremoteESP8266",
+   "licence": "LGPL-2.1",
+   "note": "Send and learn codes on ESP boards."
+  }
+ ],
+ "colour": "#56c7c0"
+}

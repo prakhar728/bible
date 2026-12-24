@@ -1,0 +1,24 @@
+{
+ "id": "optional-permissions",
+ "topic": "browser-extensions",
+ "name": "Optional permissions",
+ "when": "either",
+ "say": "Ask for access only when it is needed",
+ "what": "Access you request later, at the moment a feature is switched on, instead of at install. People can say no, so the rest of the extension has to work without it.",
+ "tell": "Declare optional_permissions and optional_host_permissions, call permissions.request() from a click, and say first why you need it. Check permissions.contains() before using the feature. A few permissions cannot be optional.",
+ "words": "request later opt in ask when used grant revoke",
+ "image": "pictures/optional-permissions.svg",
+ "url": "https://developer.chrome.com/docs/extensions/reference/api/permissions",
+ "colour": "#f5a25d",
+ "try": {
+  "off": "pictures/optional-permissions-off.svg",
+  "on": "pictures/optional-permissions-on.svg",
+  "see": "Installing. On, the extra access waits until the feature is used."
+ },
+ "links": [
+  "extension-permission",
+  "host-permission",
+  "permission-prompt"
+ ],
+ "pick": "Pick it for extras that only some people switch on."
+}

@@ -1,0 +1,37 @@
+{
+ "id": "bankers-rounding",
+ "topic": "fintech",
+ "name": "Banker’s rounding",
+ "when": "later",
+ "say": "Which way should half a penny go?",
+ "what": "Rounding an exact half to the nearest even number: 2.5 becomes 2, 3.5 becomes 4. Over many amounts it does not creep upward the way always rounding halves up does. Contracts and tax rules may require another method.",
+ "tell": "Choose the rounding rule your contract or tax authority requires, write it down, and apply it at one defined step using whole numbers or a decimal type, never binary floating point. When splitting a total, hand out leftover units so the parts add up exactly.",
+ "words": "round half even rounding rule half up penny drift unbiased convergent gaussian",
+ "image": "pictures/bankers-rounding.svg",
+ "aka": [
+  "Round half to even",
+  "Convergent rounding"
+ ],
+ "links": [
+  "minor-units",
+  "decimal",
+  "interest-accrual"
+ ],
+ "ready": [
+  {
+   "name": "decimal.js",
+   "by": "Michael Mclaughlin",
+   "url": "https://mikemcl.github.io/decimal.js/",
+   "code": "https://github.com/MikeMcl/decimal.js",
+   "licence": "MIT",
+   "note": "JavaScript. Has a half-even mode."
+  }
+ ],
+ "url": "https://en.wikipedia.org/wiki/Rounding",
+ "try": {
+  "off": "pictures/bankers-rounding-off.svg",
+  "on": "pictures/bankers-rounding-on.svg",
+  "see": "Four halves add up to 8. Rounding all up gives 10; to even gives 8."
+ },
+ "colour": "#78cc8f"
+}

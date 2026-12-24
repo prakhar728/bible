@@ -1,0 +1,28 @@
+{
+ "id": "pusher",
+ "topic": "realtime-sync",
+ "name": "Pusher",
+ "when": "either",
+ "say": "Push updates without running a server",
+ "what": "A hosted service, Pusher Channels: your server sends an event and every subscribed screen receives it. Simple to start. It is a paid service, and ordinary channels keep no history for people who were away.",
+ "tell": "Publish events from your server, keep private data on private channels with your own authorisation endpoint, and reload from your database after reconnecting. Treat messages sent straight between browsers as untrusted.",
+ "words": "pusher channels hosted events pubsub broadcast service",
+ "image": "pictures/pusher.svg",
+ "url": "https://pusher.com/docs/channels/",
+ "pick": "Pick this for simple server-to-screen events, hosted.",
+ "links": [
+  "pubsub",
+  "channel-auth",
+  "laravel-reverb"
+ ],
+ "next": [
+  {
+   "ask": "Who may listen?",
+   "of": [
+    "channel-auth"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

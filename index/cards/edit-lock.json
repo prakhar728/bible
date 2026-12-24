@@ -1,0 +1,27 @@
+{
+ "id": "edit-lock",
+ "topic": "realtime-sync",
+ "name": "Pessimistic locking",
+ "when": "either",
+ "say": "Stop two people editing it at once",
+ "what": "The first person to open something for editing holds it, and others wait or only read. No clashes, but a forgotten open tab can block everyone, so the hold has to expire.",
+ "tell": "Grant the lock on the server with a holder and an expiry time, renew it while the person is active, and release it on save or close. Show who holds it. The server must refuse writes from anyone without the current lock.",
+ "words": "edit lock check out someone else is editing this reserve record hold",
+ "image": "pictures/edit-lock.svg",
+ "aka": [
+  "Pessimistic offline lock"
+ ],
+ "try": {
+  "off": "pictures/edit-lock-off.svg",
+  "on": "pictures/edit-lock-on.svg",
+  "see": "Off, two people overwrite each other. On, the second waits their turn."
+ },
+ "url": "https://martinfowler.com/eaaCatalog/pessimisticOfflineLock.html",
+ "pick": "Pick this when merging is risky and waiting a little is fine.",
+ "links": [
+  "optimistic-locking",
+  "mutex",
+  "presence"
+ ],
+ "colour": "#a793f5"
+}

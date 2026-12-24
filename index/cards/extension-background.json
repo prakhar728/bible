@@ -1,0 +1,29 @@
+{
+ "id": "extension-background",
+ "topic": "browser-extensions",
+ "name": "Extension service worker",
+ "when": "now",
+ "say": "Run something when nothing is open",
+ "what": "A script with no window that wakes for events such as a click, a message or an alarm, then sleeps again. Anything you kept only in memory is gone when it wakes.",
+ "tell": "Register event listeners at the top level of the background script, not inside callbacks or after await. Keep state in extension storage, and use the alarms API instead of long timers: Chrome stops an idle worker after about 30 seconds. Firefox: use background.scripts instead of service_worker.",
+ "words": "background script page alarm sleeping always running mv3 worker",
+ "image": "pictures/extension-background.svg",
+ "url": "https://developer.chrome.com/docs/extensions/develop/concepts/service-workers/lifecycle",
+ "colour": "#f5a25d",
+ "links": [
+  "service-worker",
+  "extension-storage",
+  "message-passing"
+ ],
+ "next": [
+  {
+   "ask": "How do the parts talk?",
+   "of": [
+    "message-passing",
+    "offscreen-document",
+    "native-messaging"
+   ],
+   "maybe": true
+  }
+ ]
+}

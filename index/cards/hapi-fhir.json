@@ -1,0 +1,38 @@
+{
+ "id": "hapi-fhir",
+ "topic": "health-apps",
+ "name": "HAPI FHIR",
+ "when": "either",
+ "say": "A FHIR server I can run, in Java",
+ "what": "A long-running open-source Java library for FHIR: read and write resources, validate them, and run your own FHIR server. Sign-in, hosting, backups and security are still yours to build.",
+ "tell": "Use HAPI FHIR for FHIR in Java. Pick the FHIR version your partners use, turn on validation, and put real authentication and access rules in front of the server before any patient data goes in. Keep it updated: it has had serious security fixes. Never load real records into the public test server.",
+ "words": "jvm library jpa server smile open source self host",
+ "image": "pictures/hapi-fhir.svg",
+ "url": "https://hapifhir.io/",
+ "links": [
+  "fhir",
+  "medplum",
+  "smart-on-fhir"
+ ],
+ "pick": "Pick this if your team writes Java and will run it itself.",
+ "ready": [
+  {
+   "name": "HAPI FHIR",
+   "by": "Smile Digital Health and community",
+   "url": "https://hapifhir.io/",
+   "code": "https://github.com/hapifhir/hapi-fhir",
+   "licence": "Apache-2.0",
+   "note": "Java library and FHIR server."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Who will handle sign-in?",
+   "of": [
+    "keycloak",
+    "idaas"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

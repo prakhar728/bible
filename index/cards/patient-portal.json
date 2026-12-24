@@ -1,0 +1,39 @@
+{
+ "id": "patient-portal",
+ "topic": "health-apps",
+ "name": "Patient portal",
+ "when": "later",
+ "say": "Patients check their results online",
+ "what": "A secure site or app where patients see results, letters and appointments from their clinic. A result can appear before anyone has explained it, which can frighten people.",
+ "tell": "Show results with date, unit, reference range and a plain note on how to ask about them; let the clinic set what is released and when, within the law. Use strong sign-in, log every view, and offer a route for people who cannot use it. Never add your own interpretation of a result.",
+ "words": "my chart online records test results appointments messages clinic login",
+ "image": "pictures/patient-portal.svg",
+ "url": "https://en.wikipedia.org/wiki/Patient_portal",
+ "links": [
+  "caregiver-access",
+  "passkey",
+  "audit-log"
+ ],
+ "pick": "Pick this if a clinic offers it to its own patients.",
+ "next": [
+  {
+   "ask": "How does it talk to hospital systems?",
+   "of": [
+    "fhir",
+    "smart-on-fhir",
+    "hl7-v2"
+   ]
+  },
+  {
+   "ask": "What can people do there?",
+   "of": [
+    "telehealth-visit",
+    "health-data-export",
+    "appointment-triage",
+    "caregiver-access"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

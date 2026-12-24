@@ -1,0 +1,30 @@
+{
+ "id": "cloud-dependent-device",
+ "topic": "home-automation",
+ "name": "Cloud-only device",
+ "when": "later",
+ "say": "Why did my gadget die when they shut down?",
+ "what": "A device that only works through its maker’s servers. If your internet drops, or the company changes terms or closes, features can stop even though the hardware is fine.",
+ "tell": "Before buying, check whether the device works without the maker’s cloud (local API, Matter, Zigbee or Z-Wave). If it cannot, assume it may stop one day, and never make heating, locks or safety depend on it alone.",
+ "words": "cloud only server shutdown bricked subscription orphaned stopped working",
+ "image": "pictures/cloud-dependent-device.svg",
+ "url": "https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/",
+ "links": [
+  "local-control",
+  "device-firmware-support",
+  "vendor-lock-in"
+ ],
+ "next": [
+  {
+   "ask": "What could you pick instead?",
+   "of": [
+    "matter",
+    "zigbee",
+    "z-wave",
+    "esphome"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

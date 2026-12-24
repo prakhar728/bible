@@ -1,0 +1,23 @@
+{
+ "id": "available-balance",
+ "topic": "fintech",
+ "name": "Available balance",
+ "when": "now",
+ "say": "It says £100 but I can only spend £60",
+ "what": "The money that can be spent right now: the balance minus holds and payments not yet settled. Showing only one total leads people to overspend, or to think money has gone missing.",
+ "tell": "Keep posted and pending amounts apart and derive available from them. Check and reserve in the same database transaction, so two payments at once cannot both spend it. Label both figures plainly and list what is holding the difference.",
+ "words": "pending balance current balance holds uncleared funds spendable overdraft",
+ "image": "pictures/available-balance.svg",
+ "links": [
+  "authorization-hold",
+  "card-authorisation",
+  "optimistic-locking"
+ ],
+ "url": "https://docs.stripe.com/payments/balances",
+ "try": {
+  "off": "pictures/available-balance-off.svg",
+  "on": "pictures/available-balance-on.svg",
+  "see": "Part of the money is on hold. On, you see what is really left to spend."
+ },
+ "colour": "#78cc8f"
+}

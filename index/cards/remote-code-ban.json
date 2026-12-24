@@ -1,0 +1,23 @@
+{
+ "id": "remote-code-ban",
+ "topic": "browser-extensions",
+ "name": "No remote code",
+ "when": "now",
+ "say": "Why was my script tag rejected?",
+ "what": "Manifest V3 extensions must ship all their code inside the package. You may fetch data, but not JavaScript to run. A library that loads a script from the web can get you rejected.",
+ "tell": "Bundle every script and WebAssembly file into the extension. No remote <script> tags, no eval of fetched text, no home-made interpreter for downloaded commands. Search the built output for http links that load code, including ones added by libraries.",
+ "words": "remotely hosted code eval blue argon rejection mv3 external script",
+ "image": "pictures/remote-code-ban.svg",
+ "url": "https://developer.chrome.com/docs/extensions/develop/migrate/remote-hosted-code",
+ "colour": "#f5a25d",
+ "try": {
+  "off": "pictures/remote-code-ban-off.svg",
+  "on": "pictures/remote-code-ban-on.svg",
+  "see": "Code from outside tries to get in. On, only what is in the package runs."
+ },
+ "links": [
+  "chrome-web-store",
+  "content-security-policy",
+  "extension-update"
+ ]
+}

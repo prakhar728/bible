@@ -1,0 +1,18 @@
+{
+ "id": "native-messaging",
+ "topic": "browser-extensions",
+ "name": "Native messaging",
+ "when": "later",
+ "say": "Let my add-on talk to a desktop app",
+ "what": "A sealed pipe between your extension and a program installed on the computer. The program must be installed separately and name your extension as allowed, so setup is extra work.",
+ "tell": "Add the nativeMessaging permission, have your installer register a host manifest listing your extension's ID in allowed_origins, and use runtime.connectNative. Messages go over standard input and output. Validate everything on both sides; never run commands passed in.",
+ "words": "local program companion helper host stdio desktop connectnative",
+ "image": "pictures/native-messaging.svg",
+ "url": "https://developer.chrome.com/docs/extensions/develop/concepts/native-messaging",
+ "colour": "#f5a25d",
+ "links": [
+  "message-passing",
+  "command-line-tool",
+  "extension-permission"
+ ]
+}

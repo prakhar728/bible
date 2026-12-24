@@ -1,0 +1,19 @@
+{
+ "id": "durable-object",
+ "topic": "realtime-sync",
+ "name": "Durable Object",
+ "when": "either",
+ "say": "One tiny server per room that remembers",
+ "what": "A Cloudflare object with its own name, memory and storage; everyone using that name reaches the same one. Good for rooms and counters. One object handles one thing at a time, and the design ties you to Cloudflare.",
+ "tell": "Create one object per room or document, never one for the whole app. Use the Hibernation WebSocket API so idle rooms can sleep, save anything important to its storage because memory is lost, and authenticate before forwarding a connection to it.",
+ "words": "cloudflare stateful serverless actor coordination edge",
+ "image": "pictures/durable-object.svg",
+ "url": "https://developers.cloudflare.com/durable-objects/concepts/what-are-durable-objects/",
+ "pick": "Pick this if you already deploy on Cloudflare Workers.",
+ "links": [
+  "cloudflare-workers",
+  "partykit",
+  "ws"
+ ],
+ "colour": "#a793f5"
+}

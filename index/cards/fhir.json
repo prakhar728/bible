@@ -1,0 +1,37 @@
+{
+ "id": "fhir",
+ "topic": "health-apps",
+ "name": "FHIR",
+ "when": "either",
+ "say": "Swap patient records with other systems",
+ "what": "A standard from HL7 for health data as small web objects, such as Patient or Observation, fetched over an ordinary web API. Each country and system adds its own rules on top, so two FHIR systems may not fit straight away.",
+ "tell": "Exchange records as FHIR resources. Ask the other side which FHIR version and which profiles (implementation guide) it uses, since many run R4 while newer versions exist. Validate everything you send and receive, and use standard codes for tests, conditions and medicines. A clinician should check how fields are mapped.",
+ "words": "fire hl7 api ehr records interoperability resources exchange hospital data standard r4",
+ "image": "pictures/fhir.svg",
+ "url": "https://hl7.org/fhir/summary.html",
+ "links": [
+  "hl7-v2",
+  "openehr"
+ ],
+ "pick": "Pick this for anything new that swaps records.",
+ "next": [
+  {
+   "ask": "Which FHIR server or toolkit?",
+   "of": [
+    "medplum",
+    "hapi-fhir"
+   ]
+  },
+  {
+   "ask": "Which codes will you use?",
+   "of": [
+    "loinc",
+    "snomed",
+    "icd-code",
+    "rxnorm"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "chrome-web-store",
+ "topic": "browser-extensions",
+ "name": "Chrome Web Store",
+ "when": "now",
+ "say": "Where do I publish my Chrome add-on?",
+ "what": "Google's shop for extensions. You pay a one-time fee to register, upload a zip, fill in privacy details and wait for review. Without it, ordinary users can't easily install it.",
+ "tell": "Turn on 2-Step Verification, register with a publishing email you watch, zip the built folder, fill the Store listing and Privacy tabs (single purpose, permissions, data use), add test instructions if login is needed, and submit. Then opt in to Verified CRX Uploads. Never commit publishing or signing keys.",
+ "words": "publish upload developer dashboard listing distribute install google store",
+ "image": "pictures/chrome-web-store.svg",
+ "url": "https://developer.chrome.com/docs/webstore/publish",
+ "colour": "#f5a25d",
+ "links": [
+  "extension-store-review",
+  "extension-update",
+  "browser-extension"
+ ],
+ "pick": "The first stop for most: it reaches Chrome users.",
+ "next": [
+  {
+   "ask": "What will reviewers look for?",
+   "of": [
+    "single-purpose",
+    "extension-permission",
+    "remote-code-ban"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong after launch?",
+   "of": [
+    "extension-hijack",
+    "supply-chain-attack",
+    "exposed-secrets"
+   ],
+   "maybe": true
+  }
+ ]
+}

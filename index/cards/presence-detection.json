@@ -1,0 +1,34 @@
+{
+ "id": "presence-detection",
+ "topic": "home-automation",
+ "name": "Presence detection",
+ "when": "now",
+ "say": "Know whether anyone is home",
+ "what": "Working out who is home, or which room is in use, from phones, sensors or both. No single clue is perfect: a phone can be left behind or lose signal, and a motion sensor misses someone sitting still.",
+ "tell": "Combine at least two clues, such as phone location and motion, and wait a few minutes before treating the home as empty. Tell the people tracked, keep location data at home where you can, and never unlock a door from presence alone without thinking it through.",
+ "words": "occupancy who is home away mode phone tracking empty house",
+ "image": "pictures/presence-detection.svg",
+ "url": "https://www.home-assistant.io/getting-started/presence-detection/",
+ "links": [
+  "automation-rule",
+  "smart-home-privacy",
+  "geofence"
+ ],
+ "try": {
+  "off": "pictures/presence-detection-off.svg",
+  "on": "pictures/presence-detection-on.svg",
+  "see": "Someone leaves. Off, the lamp burns on. On, the house notices and turns it off."
+ },
+ "next": [
+  {
+   "ask": "How should it know?",
+   "of": [
+    "geofence",
+    "motion-sensor",
+    "mmwave-sensor",
+    "bluetooth-proxy"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

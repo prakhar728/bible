@@ -1,0 +1,46 @@
+{
+ "id": "extension-ai",
+ "topic": "browser-extensions",
+ "name": "Page assistant",
+ "when": "either",
+ "say": "Ask questions about the page I am on",
+ "what": "An extension that reads the current page and hands it to a language model to summarise or answer. Whatever it reads may leave the computer, and pages can hide instructions for the model.",
+ "tell": "Read the page only when asked (activeTab), say what is sent and where, get consent, and keep API keys on your own server or let users enter their own. Treat page text as data, and require a click before the assistant sends, buys or deletes anything.",
+ "words": "ai chat with page summarise tab assistant llm copilot web",
+ "image": "pictures/extension-ai.svg",
+ "url": "https://developer.chrome.com/docs/extensions/ai",
+ "colour": "#f5a25d",
+ "links": [
+  "side-panel",
+  "active-tab",
+  "browser-agent"
+ ],
+ "ready": [
+  {
+   "name": "Page Assist",
+   "by": "n4ze3m",
+   "url": "https://github.com/n4ze3m/page-assist",
+   "code": "https://github.com/n4ze3m/page-assist",
+   "licence": "MIT",
+   "note": "Chat beside any page; local or cloud models."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where will the model run?",
+   "of": [
+    "model-provider",
+    "browser-inference",
+    "local-models"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "indirect-prompt-injection",
+    "exposed-secrets"
+   ],
+   "maybe": true
+  }
+ ]
+}

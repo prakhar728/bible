@@ -1,0 +1,47 @@
+{
+ "id": "wearable-api",
+ "topic": "health-apps",
+ "name": "Wearable data",
+ "when": "later",
+ "say": "Get data from their watch or ring",
+ "what": "Reading steps, heart rate or sleep from watches and bands, through the phone’s health store or each maker’s web service. Data arrives late, has gaps, and those services change or close.",
+ "tell": "Read from HealthKit or Health Connect where you can; use a maker’s API for the rest, with sign-in by OAuth. Store source and time, remove doubles, cope with gaps and revoked access. Start nothing new on Google Fit, and the Fitbit Web API was switched off on 2 November 2026 (use the Google Health API).",
+ "words": "fitbit garmin oura whoop watch ring sync integration google health api",
+ "image": "pictures/wearable-api.svg",
+ "url": "https://developers.google.com/health/about",
+ "links": [
+  "health-data-sync",
+  "sleep-tracking"
+ ],
+ "ready": [
+  {
+   "name": "Open Wearables",
+   "by": "Momentum",
+   "url": "https://openwearables.io/",
+   "code": "https://github.com/the-momentum/open-wearables",
+   "licence": "MIT",
+   "note": "Self-host. Sends a daily anonymous ping."
+  }
+ ],
+ "pick": "Pick this to use readings from watches and rings.",
+ "next": [
+  {
+   "ask": "Where will you read it from?",
+   "of": [
+    "healthkit",
+    "health-connect"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What will you show?",
+   "of": [
+    "step-count",
+    "sleep-tracking",
+    "heart-rate-variability"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

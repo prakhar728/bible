@@ -1,0 +1,47 @@
+{
+ "id": "wallet-balance",
+ "topic": "fintech",
+ "name": "Stored balance",
+ "when": "either",
+ "say": "Let people keep money in my app",
+ "what": "A balance your app holds for a user, to spend or withdraw later. It looks like a number on a screen, but it is money you owe them, and holding it usually needs a licence or a licensed partner. Ask about this first.",
+ "tell": "Get legal advice before building: rules differ by country, and closed store credit may be treated unlike withdrawable money. Keep a ledger of every top-up, spend and withdrawal, keep customer money apart from your own, and never let the balance go below zero by accident.",
+ "words": "wallet top up e-money store credit held funds prepaid in app money withdraw",
+ "image": "pictures/wallet-balance.svg",
+ "links": [
+  "ledger-database",
+  "safeguarding",
+  "available-balance"
+ ],
+ "url": "https://www.fca.org.uk/firms/electronic-money-payment-institutions",
+ "next": [
+  {
+   "ask": "Whose licence do you use?",
+   "of": [
+    "sponsor-bank",
+    "banking-as-a-service",
+    "regulatory-licence"
+   ]
+  },
+  {
+   "ask": "How does money get out?",
+   "of": [
+    "instant-payment-rail",
+    "ach-transfer",
+    "wire-transfer"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who holds the licence?",
+   "of": [
+    "banking-as-a-service",
+    "sponsor-bank",
+    "regulatory-licence",
+    "safeguarding"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

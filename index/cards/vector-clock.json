@@ -1,0 +1,18 @@
+{
+ "id": "vector-clock",
+ "topic": "realtime-sync",
+ "name": "Vector clock",
+ "when": "later",
+ "say": "Did they see my change before editing?",
+ "what": "Each device keeps a count of changes from every device it has heard of. Comparing counts shows whether one change came after another or both happened blind. It grows as devices are added.",
+ "tell": "Attach one counter per writer to each version. Add your own counter on every write and take the larger value of each when you merge. If neither version has all counters at least as high, treat them as a real conflict. Do not use wall-clock time for this.",
+ "words": "logical clock causality order concurrent version counters distributed lamport happened before",
+ "image": "pictures/vector-clock.svg",
+ "url": "https://en.wikipedia.org/wiki/Vector_clock",
+ "links": [
+  "last-write-wins",
+  "conflict-resolution",
+  "crdt"
+ ],
+ "colour": "#a793f5"
+}

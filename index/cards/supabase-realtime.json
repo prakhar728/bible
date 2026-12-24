@@ -1,0 +1,29 @@
+{
+ "id": "supabase-realtime",
+ "topic": "realtime-sync",
+ "name": "Supabase Realtime",
+ "when": "either",
+ "say": "My Supabase screens should update live",
+ "what": "Supabase's live layer: send messages between clients, show who is here, and hear database changes. Listening to every table change gets slow with many users, and messages are dropped after delivery unless stored.",
+ "tell": "Use private channels with row-level security policies and turn off public access. Prefer Broadcast over Postgres Changes when many people watch the same data. After reconnecting, read the current rows again.",
+ "words": "broadcast postgres changes live subscription listen rows",
+ "image": "pictures/supabase-realtime.svg",
+ "url": "https://supabase.com/docs/guides/realtime",
+ "pick": "Pick this if your data already lives in Supabase.",
+ "links": [
+  "supabase",
+  "channel-auth",
+  "presence"
+ ],
+ "ready": [
+  {
+   "name": "Supabase Realtime",
+   "by": "Supabase",
+   "url": "https://supabase.com/docs/guides/realtime",
+   "code": "https://github.com/supabase/realtime",
+   "licence": "Apache-2.0",
+   "note": "Broadcast, presence and database changes."
+  }
+ ],
+ "colour": "#a793f5"
+}

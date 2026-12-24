@@ -1,0 +1,41 @@
+{
+ "id": "money-movement-state",
+ "topic": "fintech",
+ "name": "Payment states",
+ "when": "now",
+ "say": "Is it sent, done, or did it bounce?",
+ "what": "The steps a payment goes through, such as created, pending, sent, paid, failed or returned. Money often takes days and can fail after looking successful, so a single “done” flag lies.",
+ "tell": "Give every payment an explicit status and allow only listed moves between them. Keep each change with time and source. Update from provider webhooks and also check back, expect repeats and wrong order, and handle “paid” later turning into “failed” or “returned”.",
+ "words": "payment status pending processing settled failed returned lifecycle stages",
+ "image": "pictures/money-movement-state.svg",
+ "links": [
+  "payment-webhook",
+  "idem",
+  "reconciliation"
+ ],
+ "url": "https://docs.stripe.com/api/payouts/object",
+ "try": {
+  "off": "pictures/money-movement-state-off.svg",
+  "on": "pictures/money-movement-state-on.svg",
+  "see": "The payment bounces. Off, the app still says done. On, you see where it failed."
+ },
+ "next": [
+  {
+   "ask": "How do you build the steps?",
+   "of": [
+    "finite-state-machine",
+    "xstate",
+    "temporal"
+   ]
+  },
+  {
+   "ask": "What can go wrong?",
+   "of": [
+    "return-code",
+    "payment-cutoff"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

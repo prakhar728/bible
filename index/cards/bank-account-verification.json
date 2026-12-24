@@ -1,0 +1,29 @@
+{
+ "id": "bank-account-verification",
+ "topic": "fintech",
+ "name": "Bank account check",
+ "when": "now",
+ "say": "Is this really their bank account?",
+ "what": "A check, before money moves, that an account number exists and belongs to the right person. It cuts typos and fraud, but no method proves everything: a valid number is not proof of who owns it.",
+ "tell": "Verify a new or changed bank account before paying into it or pulling from it. Store the result and date, ask again when details change, and tell the account owner about the change through a channel they already trusted.",
+ "words": "verify bank account validation owner confirm payee penny test details",
+ "image": "pictures/bank-account-verification.svg",
+ "links": [
+  "return-code",
+  "account-takeover",
+  "business-email-compromise"
+ ],
+ "url": "https://plaid.com/docs/auth/",
+ "next": [
+  {
+   "ask": "How do you check it?",
+   "of": [
+    "plaid",
+    "micro-deposits",
+    "payee-name-check",
+    "truelayer"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

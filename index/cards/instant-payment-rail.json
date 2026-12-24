@@ -1,0 +1,37 @@
+{
+ "id": "instant-payment-rail",
+ "topic": "fintech",
+ "name": "Instant payment",
+ "when": "either",
+ "say": "Money that arrives in seconds, any hour",
+ "what": "A bank-to-bank network that works day and night and lands the money within seconds, such as FedNow (US), Faster Payments (UK), SEPA Instant (EU), UPI (India) or Pix (Brazil). A sent payment is usually hard to reverse, so scams move fast too.",
+ "tell": "Check the payee and apply limits and fraud rules before sending, because you may not get it back. Use one unique ID per payment and, on a timeout, look up the status before retrying. Keep a slower route for banks that are not on the network.",
+ "words": "real time payments fednow sepa instant faster payments rtp 24/7 immediate transfer",
+ "image": "pictures/instant-payment-rail.svg",
+ "pick": "Pick this when the money must arrive now, day or night.",
+ "links": [
+  "payee-name-check",
+  "ach-transfer",
+  "bank-transfer-instant"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Instant_payment",
+ "next": [
+  {
+   "ask": "Building for India or Brazil?",
+   "of": [
+    "upi",
+    "pix"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What can go wrong?",
+   "of": [
+    "business-email-compromise",
+    "account-takeover"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

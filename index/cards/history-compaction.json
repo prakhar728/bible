@@ -1,0 +1,23 @@
+{
+ "id": "history-compaction",
+ "topic": "realtime-sync",
+ "name": "History compaction",
+ "when": "later",
+ "say": "My shared file keeps getting bigger",
+ "what": "Synced documents remember past edits so copies can merge. Compaction squeezes that history into fewer, smaller records. Throw away too much and you lose old versions, or old devices can no longer catch up.",
+ "tell": "Measure document size with real editing history. Periodically merge stored updates into a snapshot, and keep any versions people must restore before discarding detail. Test that a device that was offline for a long time still merges correctly. Yjs: keep gc on unless you need old content.",
+ "words": "document size growing bloat trim shrink old edits updates",
+ "image": "pictures/history-compaction.svg",
+ "try": {
+  "off": "pictures/history-compaction-off.svg",
+  "on": "pictures/history-compaction-on.svg",
+  "see": "Off, every keystroke stays as its own record. On, they are squeezed into one."
+ },
+ "url": "https://github.com/yjs/yjs",
+ "links": [
+  "tombstone",
+  "version-history",
+  "yjs"
+ ],
+ "colour": "#a793f5"
+}

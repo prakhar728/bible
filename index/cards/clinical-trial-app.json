@@ -1,0 +1,39 @@
+{
+ "id": "clinical-trial-app",
+ "topic": "health-apps",
+ "name": "Study app",
+ "when": "later",
+ "say": "Collect data from people in a study",
+ "what": "An app where study participants agree to join, answer questions and record readings. Results only count if the data is complete and trustworthy, and people often drop out.",
+ "tell": "Work from a protocol an ethics committee has approved. Build consent, scheduled short surveys, reminders, offline entry, time stamps and a record of changes. Keep identity apart from answers, let people leave, and ask the study sponsor which regulations for electronic records apply in each country.",
+ "words": "research study app trial diary epro survey participants decentralised",
+ "image": "pictures/clinical-trial-app.svg",
+ "url": "https://en.wikipedia.org/wiki/Electronic_patient-reported_outcome",
+ "links": [
+  "researchkit",
+  "informed-consent",
+  "health-accessibility"
+ ],
+ "pick": "Pick this if you run a research study.",
+ "next": [
+  {
+   "ask": "Where will readings come from?",
+   "of": [
+    "symptom-log",
+    "healthkit",
+    "health-connect",
+    "wearable-api"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Should hospital records come in?",
+   "of": [
+    "fhir",
+    "smart-on-fhir"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

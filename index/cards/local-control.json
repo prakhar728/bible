@@ -1,0 +1,42 @@
+{
+ "id": "local-control",
+ "topic": "home-automation",
+ "name": "Local control",
+ "when": "now",
+ "say": "Keep working when the internet is down",
+ "what": "Commands and readings travel inside your home instead of through a company’s servers, so it is quicker and survives an internet outage. Some setup is on you, and power or Wi-Fi still has to work.",
+ "tell": "Prefer devices and integrations that talk directly over your own network or radio. Test it: unplug the internet line and check that switches, sensors and rules still work. Note which features still need the cloud.",
+ "words": "offline no cloud lan private works without internet outage fast",
+ "image": "pictures/local-control.svg",
+ "url": "https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/",
+ "links": [
+  "cloud-dependent-device",
+  "home-assistant",
+  "remote-access-home"
+ ],
+ "try": {
+  "off": "pictures/local-control-off.svg",
+  "on": "pictures/local-control-on.svg",
+  "see": "The internet line is cut. Off, the command goes via the cloud. On, it goes direct."
+ },
+ "next": [
+  {
+   "ask": "Which local way for devices?",
+   "of": [
+    "matter",
+    "zigbee",
+    "z-wave",
+    "esphome"
+   ]
+  },
+  {
+   "ask": "How do you keep strangers out?",
+   "of": [
+    "iot-vlan",
+    "remote-access-home",
+    "device-firmware-support"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

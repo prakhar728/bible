@@ -1,0 +1,24 @@
+{
+ "id": "active-tab",
+ "topic": "browser-extensions",
+ "name": "activeTab",
+ "when": "either",
+ "say": "Only touch a page when I click",
+ "what": "A permission that lets your extension into the current tab only after the person uses it, and only until they leave that site. No install warning, but it cannot watch pages by itself.",
+ "tell": "Ask for \"activeTab\" plus \"scripting\" instead of host permissions, and inject your code from the click, shortcut or menu handler with scripting.executeScript. Do not expect access after the tab moves to another origin, or on browser pages such as chrome://.",
+ "words": "on click only current page temporary access no warning gesture privacy",
+ "image": "pictures/active-tab.svg",
+ "url": "https://developer.chrome.com/docs/extensions/develop/concepts/activeTab",
+ "colour": "#f5a25d",
+ "try": {
+  "off": "pictures/active-tab-off.svg",
+  "on": "pictures/active-tab-on.svg",
+  "see": "Two open sites. On, only the tab you clicked on is opened up."
+ },
+ "links": [
+  "host-permission",
+  "extension-permission",
+  "content-script"
+ ],
+ "pick": "The safe default when a click starts the work."
+}

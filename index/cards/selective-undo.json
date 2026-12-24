@@ -1,0 +1,23 @@
+{
+ "id": "selective-undo",
+ "topic": "realtime-sync",
+ "name": "Local undo",
+ "when": "later",
+ "say": "Undo my change, not my teammate's",
+ "what": "In a shared document, Undo takes back your own last change even if others have typed since. It is what people expect, and much harder than ordinary undo because later edits may depend on yours.",
+ "tell": "Keep a separate undo stack for each person and record only their own edits in it. Never restore an old copy of the whole document. Use your merge library’s undo manager if it has one (Yjs: UndoManager, tracking only the local user’s origins; Loro: UndoManager).",
+ "words": "selective undo multiplayer undo own changes collaborative ctrl z per user",
+ "image": "pictures/selective-undo.svg",
+ "try": {
+  "off": "pictures/selective-undo-off.svg",
+  "on": "pictures/selective-undo-on.svg",
+  "see": "You press Undo. Off, your teammate's block goes. On, only yours does."
+ },
+ "url": "https://en.wikipedia.org/wiki/Undo",
+ "links": [
+  "undo-redo",
+  "yjs",
+  "collaborative-editor"
+ ],
+ "colour": "#a793f5"
+}

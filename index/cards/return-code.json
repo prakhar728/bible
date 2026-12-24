@@ -1,0 +1,21 @@
+{
+ "id": "return-code",
+ "topic": "fintech",
+ "name": "Returned payment",
+ "when": "later",
+ "say": "The bank sent the money back. Why?",
+ "what": "A bank payment that bounces or is reversed comes back with a short reason code, such as not enough money, closed account or not authorised. It can arrive days after you treated the payment as successful.",
+ "tell": "Store the raw code and show a plain reason. Undo what the payment unlocked with a new ledger entry. Retry only codes that allow it, within the network’s rules; for closed or wrong accounts, ask for new details. US ACH example: R01 means insufficient funds.",
+ "words": "r01 nsf bounced reversal reason code ach return rejected bank debit failed",
+ "image": "pictures/return-code.svg",
+ "aka": [
+  "Return reason code"
+ ],
+ "links": [
+  "dunning",
+  "money-movement-state",
+  "bank-account-verification"
+ ],
+ "url": "https://moov-io.github.io/ach/returns/",
+ "colour": "#78cc8f"
+}

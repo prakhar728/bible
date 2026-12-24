@@ -1,0 +1,19 @@
+{
+ "id": "host-permission",
+ "topic": "browser-extensions",
+ "name": "Host permission",
+ "when": "now",
+ "say": "Let it work on certain websites",
+ "what": "The list of sites your extension may read or change. Asking for every site at once gives the biggest warning and usually a closer, slower store review.",
+ "tell": "Put exact match patterns in host_permissions (such as https://example.com/*), not <all_urls>. If users choose the sites, use optional_host_permissions and request each one on a click. Handle refusal: people can take site access away at any time.",
+ "words": "all urls read and change data on websites match pattern site access domains",
+ "image": "pictures/host-permission.svg",
+ "url": "https://developer.chrome.com/docs/extensions/develop/concepts/declare-permissions",
+ "colour": "#f5a25d",
+ "links": [
+  "active-tab",
+  "optional-permissions",
+  "content-script"
+ ],
+ "pick": "Pick it when it must run by itself on known sites."
+}

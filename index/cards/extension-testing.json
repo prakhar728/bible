@@ -1,0 +1,35 @@
+{
+ "id": "extension-testing",
+ "topic": "browser-extensions",
+ "name": "Extension testing",
+ "when": "later",
+ "say": "Check my add-on still works",
+ "what": "Test plain logic on its own, then load the built extension into a real browser and click through it. The background worker sleeping is a favourite hidden bug, so test after it stops.",
+ "tell": "Keep logic apart from browser APIs and unit test it with mocks. Run end-to-end tests with the built extension loaded (Playwright: its bundled Chromium with a persistent context), open the popup by its chrome-extension:// URL, and test after the service worker restarts.",
+ "words": "automated tests e2e puppeteer load unpacked popup qa",
+ "image": "pictures/extension-testing.svg",
+ "url": "https://developer.chrome.com/docs/extensions/how-to/test/end-to-end-testing",
+ "colour": "#f5a25d",
+ "links": [
+  "playwright",
+  "extension-background",
+  "web-ext"
+ ],
+ "next": [
+  {
+   "ask": "Which tests will you write?",
+   "of": [
+    "unit-test",
+    "end-to-end-test"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which tool runs it?",
+   "of": [
+    "web-ext"
+   ],
+   "maybe": true
+  }
+ ]
+}

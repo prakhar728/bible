@@ -1,0 +1,29 @@
+{
+ "id": "tinybase",
+ "topic": "realtime-sync",
+ "name": "TinyBase",
+ "when": "either",
+ "say": "A tiny store for my app's data that syncs",
+ "what": "A small in-memory data store for JavaScript that updates the screen when values change, can save to the browser, and can merge between devices. It suits app-sized data, not a large server database.",
+ "tell": "Use a MergeableStore if it will sync, add a persister for local saving and a synchronizer for the network. It merges each value by latest write, so do not use it for two people editing one sentence.",
+ "words": "reactive data store local first persistence sync small state",
+ "image": "pictures/tinybase.svg",
+ "url": "https://tinybase.org/guides/synchronization/",
+ "pick": "Pick this for light local-first apps with simple data.",
+ "links": [
+  "local-first",
+  "last-write-wins",
+  "local-storage"
+ ],
+ "ready": [
+  {
+   "name": "TinyBase",
+   "by": "tinyplex",
+   "url": "https://tinybase.org/",
+   "code": "https://github.com/tinyplex/tinybase",
+   "licence": "MIT",
+   "note": "Local store with saving and syncing."
+  }
+ ],
+ "colour": "#a793f5"
+}

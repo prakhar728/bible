@@ -1,0 +1,40 @@
+{
+ "id": "ach-transfer",
+ "topic": "fintech",
+ "name": "ACH transfer",
+ "when": "either",
+ "say": "The cheap, slow-ish US bank transfer",
+ "what": "The US network that moves bank payments in batches, both pushing money (payroll) and pulling it (bill payments). It is cheap, settles on business days, and a payment can still come back after you thought it worked.",
+ "tell": "Treat an ACH payment as pending until it settles, and handle returns afterwards too. Do not ship or release value you cannot recover on the first “submitted”. Pulling money needs the customer’s authorisation: keep proof of it. A consumer can dispute an unauthorised debit for up to 60 days. Same-day ACH exists, with its own cut-off times.",
+ "words": "us bank to bank direct debit payroll batch nacha eft bacs",
+ "image": "pictures/ach-transfer.svg",
+ "pick": "Pick this for routine US payments that can wait a few days.",
+ "links": [
+  "ach-debit",
+  "instant-payment-rail",
+  "wire-transfer"
+ ],
+ "ready": [
+  {
+   "name": "Moov ACH",
+   "by": "Moov",
+   "url": "https://moov-io.github.io/ach/",
+   "code": "https://github.com/moov-io/ach",
+   "licence": "Apache-2.0",
+   "note": "Go. Reads and writes ACH files."
+  }
+ ],
+ "url": "https://en.wikipedia.org/wiki/ACH_Network",
+ "next": [
+  {
+   "ask": "What can go wrong?",
+   "of": [
+    "return-code",
+    "payment-cutoff",
+    "account-takeover"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

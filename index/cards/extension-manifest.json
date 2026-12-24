@@ -1,0 +1,64 @@
+{
+ "id": "extension-manifest",
+ "topic": "browser-extensions",
+ "name": "Extension manifest",
+ "when": "now",
+ "say": "What file makes my add-on an add-on?",
+ "what": "A file called manifest.json that tells the browser your extension's name, files and what it wants to touch. Get one line wrong and it may not load at all.",
+ "tell": "Put manifest.json in the root with \"manifest_version\": 3, name, version, description and icons. Declare only the parts you use (action, background, content_scripts, permissions, host_permissions). Load the folder unpacked and fix every error before adding features.",
+ "words": "manifest.json mv3 file setup chrome add-on definition start",
+ "image": "pictures/extension-manifest.svg",
+ "url": "https://developer.chrome.com/docs/extensions/reference/manifest",
+ "colour": "#f5a25d",
+ "links": [
+  "browser-extension",
+  "extension-permission",
+  "extension-background"
+ ],
+ "ready": [
+  {
+   "name": "Chrome extension samples",
+   "by": "Google Chrome",
+   "url": "https://developer.chrome.com/docs/extensions/samples",
+   "code": "https://github.com/GoogleChrome/chrome-extensions-samples",
+   "licence": "Apache-2.0",
+   "note": "Small working examples to copy from."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where will people see it?",
+   "of": [
+    "extension-popup",
+    "side-panel",
+    "page-injection",
+    "context-menu-extension",
+    "omnibox"
+   ]
+  },
+  {
+   "ask": "Which sites may it touch?",
+   "of": [
+    "active-tab",
+    "host-permission",
+    "optional-permissions"
+   ]
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "wxt",
+    "crxjs"
+   ]
+  },
+  {
+   "ask": "Where will you publish it?",
+   "of": [
+    "chrome-web-store",
+    "firefox-addon",
+    "edge-add-ons",
+    "safari-extension"
+   ]
+  }
+ ]
+}

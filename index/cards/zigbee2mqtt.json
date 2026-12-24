@@ -1,0 +1,38 @@
+{
+ "id": "zigbee2mqtt",
+ "topic": "home-automation",
+ "name": "Zigbee2MQTT",
+ "when": "either",
+ "say": "Use my sensors without each maker’s box",
+ "what": "Open-source software that runs a Zigbee network through your own USB or network adapter and passes every device on as MQTT messages. You also need an MQTT broker, and you look after all of it.",
+ "tell": "Run Zigbee2MQTT with a supported adapter and an MQTT broker such as Mosquitto. Check each device on its supported-devices list first. Put a USB adapter on an extension cable away from the computer, and back up the configuration.",
+ "words": "z2m proprietary hub replacement usb dongle sensors local mix brands",
+ "image": "pictures/zigbee2mqtt.svg",
+ "url": "https://www.zigbee2mqtt.io/guide/getting-started/",
+ "links": [
+  "zigbee-coordinator",
+  "mqtt-broker",
+  "zigbee"
+ ],
+ "pick": "Pick this to mix brands and drive them over MQTT.",
+ "ready": [
+  {
+   "name": "Zigbee2MQTT",
+   "by": "Koen Kanters",
+   "url": "https://www.zigbee2mqtt.io",
+   "code": "https://github.com/Koenkk/zigbee2mqtt",
+   "licence": "GPL-3.0",
+   "note": "The bridge itself, with a web page. GPL."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What do you plug in?",
+   "of": [
+    "zigbee-coordinator"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

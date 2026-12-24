@@ -1,0 +1,38 @@
+{
+ "id": "smart-relay",
+ "topic": "home-automation",
+ "name": "Smart relay",
+ "when": "either",
+ "say": "Make my old wall light smart",
+ "what": "A small switch you can command, fitted behind an existing wall switch or in a fixture, so the old light keeps its look. It works on mains electricity, which can kill: a qualified electrician should fit it.",
+ "tell": "Have a qualified electrician choose and fit a certified relay rated for the load and country. Keep the wall switch working when the hub or Wi-Fi is down, and set what it should do after a power cut.",
+ "words": "in-wall module behind light switch retrofit shelly sonoff",
+ "image": "pictures/smart-relay.svg",
+ "links": [
+  "smart-switch",
+  "smart-bulb",
+  "relay"
+ ],
+ "pick": "Pick this to keep your switches; an electrician fits it.",
+ "url": "https://www.philips-hue.com/en-us/support/article/wall-switch-modules/000016",
+ "next": [
+  {
+   "ask": "How should it talk?",
+   "of": [
+    "zigbee",
+    "matter",
+    "z-wave",
+    "esphome"
+   ]
+  },
+  {
+   "ask": "Which software on it?",
+   "of": [
+    "tasmota",
+    "esphome"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

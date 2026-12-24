@@ -1,0 +1,33 @@
+{
+ "id": "iban",
+ "topic": "fintech",
+ "name": "IBAN",
+ "when": "now",
+ "say": "The long international account number",
+ "what": "A standard format for bank account numbers: country letters, two check digits, then the bank and account. The check digits catch most typing mistakes, but cannot tell you the account exists or whose it is. Not every country uses it.",
+ "tell": "Strip spaces, uppercase it, check the length for that country and the mod-97 check digits with a maintained library, and show it in groups of four. Accept other account formats for countries without IBAN. Treat it as personal data.",
+ "words": "international bank account number check digits mod 97 sepa europe validation",
+ "image": "pictures/iban.svg",
+ "links": [
+  "swift-bic",
+  "payee-name-check",
+  "sepa-debit"
+ ],
+ "ready": [
+  {
+   "name": "python-stdnum",
+   "by": "Arthur de Jong",
+   "url": "https://arthurdejong.org/python-stdnum/",
+   "code": "https://github.com/arthurdejong/python-stdnum",
+   "licence": "LGPL-2.1",
+   "note": "Python. Validates IBANs. LGPL."
+  }
+ ],
+ "url": "https://en.wikipedia.org/wiki/International_Bank_Account_Number",
+ "try": {
+  "off": "pictures/iban-off.svg",
+  "on": "pictures/iban-on.svg",
+  "see": "One digit is mistyped. On, the check digits catch it before anything is sent."
+ },
+ "colour": "#78cc8f"
+}

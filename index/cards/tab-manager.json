@@ -1,0 +1,28 @@
+{
+ "id": "tab-manager",
+ "topic": "browser-extensions",
+ "name": "Tab manager",
+ "when": "either",
+ "say": "I have far too many tabs open",
+ "what": "An extension that lists, searches, groups or saves open tabs. It needs to see tab titles and addresses, which shows a warning, and losing a saved session upsets people badly.",
+ "tell": "Use the tabs and tabGroups APIs; ask for \"tabs\" only if you need titles and addresses. Save sessions to storage.local as you go, ask before closing many tabs, and offer undo and export.",
+ "words": "too many organise sessions save restore group search windows",
+ "image": "pictures/tab-manager.svg",
+ "url": "https://developer.chrome.com/docs/extensions/reference/api/tabs",
+ "colour": "#f5a25d",
+ "links": [
+  "side-panel",
+  "extension-storage",
+  "extension-popup"
+ ],
+ "ready": [
+  {
+   "name": "Tab Session Manager",
+   "by": "sienori",
+   "url": "https://github.com/sienori/Tab-Session-Manager",
+   "code": "https://github.com/sienori/Tab-Session-Manager",
+   "licence": "MPL-2.0",
+   "note": "Saves and restores windows and tabs."
+  }
+ ]
+}

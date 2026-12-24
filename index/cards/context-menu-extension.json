@@ -1,0 +1,24 @@
+{
+ "id": "context-menu-extension",
+ "topic": "browser-extensions",
+ "name": "Extension right-click item",
+ "when": "either",
+ "say": "Add my action to the right-click menu",
+ "what": "Your own entry in the browser's right-click menu, shown for selected text, links, images or the page. People only find it if they right-click, and several entries get folded into a submenu.",
+ "tell": "Add the contextMenus permission, create items once in runtime.onInstalled with a contexts list (selection, link, image, page), and handle contextMenus.onClicked at the top level of the background script. Name the action plainly, such as Save “%s”.",
+ "words": "selected text search send to save image link right click",
+ "image": "pictures/context-menu-extension.svg",
+ "url": "https://developer.chrome.com/docs/extensions/reference/api/contextMenus",
+ "colour": "#f5a25d",
+ "try": {
+  "off": "pictures/context-menu-extension-off.svg",
+  "on": "pictures/context-menu-extension-on.svg",
+  "see": "The same right-click. On, your own action is in the menu."
+ },
+ "links": [
+  "context-menu",
+  "extension-background",
+  "active-tab"
+ ],
+ "pick": "Pick it to act on the text, link or image pointed at."
+}

@@ -1,0 +1,26 @@
+{
+ "id": "openehr",
+ "topic": "health-apps",
+ "name": "openEHR",
+ "when": "later",
+ "say": "Keep records that outlive the app",
+ "what": "An open standard for storing health records, where clinicians define what each entry contains in shared models, separate from any app. FHIR is mostly about passing data between systems; openEHR is about how you keep it.",
+ "tell": "Consider openEHR when the record must outlive any one app and many apps will share it. Reuse published archetypes, combine them into templates, and query with AQL through a server that supports the standard. Plan FHIR for exchange with outside systems, and involve clinicians in the models.",
+ "words": "open ehr archetypes templates clinical data store aql long term record",
+ "image": "pictures/openehr.svg",
+ "url": "https://openehr.org/what-is-openehr/",
+ "links": [
+  "fhir"
+ ],
+ "ready": [
+  {
+   "name": "EHRbase",
+   "by": "Vitasystems and community",
+   "url": "https://www.ehrbase.org/",
+   "code": "https://github.com/ehrbase/ehrbase",
+   "licence": "Apache-2.0",
+   "note": "An openEHR server you can run."
+  }
+ ],
+ "colour": "#78cc8f"
+}

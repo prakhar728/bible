@@ -1,0 +1,55 @@
+{
+ "id": "ledger-database",
+ "topic": "fintech",
+ "name": "Ledger database",
+ "when": "now",
+ "say": "Where do I keep who has how much?",
+ "what": "A database that records each money movement as a new entry from one account to another, and works balances out from them. It takes more care than one balance column, but it can show how every total came about.",
+ "tell": "Never just overwrite a balance. Write every movement as an entry that debits one account and credits another, in one database transaction, with a unique ID so a retry cannot post twice. Do not edit or delete posted entries: add a reversing one. A cached balance is fine if it can be rebuilt.",
+ "words": "balances transactions accounting database money movements debit credit postings subledger core wallet",
+ "image": "pictures/ledger-database.svg",
+ "links": [
+  "ledger",
+  "double-entry-bookkeeping",
+  "idem"
+ ],
+ "ready": [
+  {
+   "name": "Blnk",
+   "by": "Blnk",
+   "url": "https://docs.blnkfinance.com",
+   "code": "https://github.com/blnkfinance/blnk",
+   "licence": "Apache-2.0",
+   "note": "Double-entry ledger, holds. Use 0.14.3+."
+  }
+ ],
+ "url": "https://docs.tigerbeetle.com/concepts/debit-credit/",
+ "try": {
+  "off": "pictures/ledger-database-off.svg",
+  "on": "pictures/ledger-database-on.svg",
+  "see": "A payment goes through. Off, the old balance is wiped. On, every step stays."
+ },
+ "next": [
+  {
+   "ask": "Which ledger database?",
+   "of": [
+    "postgresql",
+    "tigerbeetle",
+    "formance"
+   ]
+  },
+  {
+   "ask": "What must the books show?",
+   "of": [
+    "audit-ready-money",
+    "available-balance",
+    "money-movement-state",
+    "bankers-rounding",
+    "interest-accrual",
+    "amortisation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

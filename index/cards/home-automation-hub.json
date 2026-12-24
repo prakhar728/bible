@@ -1,0 +1,53 @@
+{
+ "id": "home-automation-hub",
+ "topic": "home-automation",
+ "name": "Smart home hub",
+ "when": "now",
+ "say": "One brain that runs all my gadgets",
+ "what": "The box or app your devices report to and take orders from. It runs your rules and shows everything in one place. If it stops, rules stop too, so keep ordinary switches and keys working.",
+ "tell": "Choose one hub before buying devices and check each device against its supported list. Prefer a hub that runs rules inside the home, keep it on all the time, back up its setup, and make lights, locks and heating still usable by hand when it is off.",
+ "words": "smart home controller central box control everything gateway platform brain",
+ "image": "pictures/home-automation-hub.svg",
+ "url": "https://en.wikipedia.org/wiki/Home_automation",
+ "links": [
+  "home-backup-config",
+  "fallback-manual",
+  "local-control"
+ ],
+ "next": [
+  {
+   "ask": "Which hub or app?",
+   "of": [
+    "home-assistant",
+    "homekit",
+    "google-home-api"
+   ]
+  },
+  {
+   "ask": "Which wireless kind for devices?",
+   "of": [
+    "matter",
+    "zigbee",
+    "z-wave"
+   ]
+  },
+  {
+   "ask": "What do you add first?",
+   "of": [
+    "smart-plug",
+    "smart-bulb",
+    "motion-sensor",
+    "door-sensor",
+    "leak-sensor"
+   ]
+  },
+  {
+   "ask": "What should happen by itself?",
+   "of": [
+    "automation-rule",
+    "home-scene"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

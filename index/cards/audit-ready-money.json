@@ -1,0 +1,40 @@
+{
+ "id": "audit-ready-money",
+ "topic": "fintech",
+ "name": "Money audit trail",
+ "when": "now",
+ "say": "Prove where every penny went",
+ "what": "Records complete enough that each balance can be traced back to who did what, when and why, and matched with the bank. Nothing is quietly edited: mistakes are fixed by new entries. It must be designed in early.",
+ "tell": "For each entry keep amount, accounts, time, actor, source event and outside reference. Never edit or delete posted entries: reverse and re-post. Require a second approver for manual adjustments, reconcile with bank records regularly, and keep records as long as the law says.",
+ "words": "traceability financial audit immutable records reversal four eyes proof history",
+ "image": "pictures/audit-ready-money.svg",
+ "links": [
+  "ledger-database",
+  "audit-log",
+  "data-retention"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Audit_trail",
+ "try": {
+  "off": "pictures/audit-ready-money-off.svg",
+  "on": "pictures/audit-ready-money-on.svg",
+  "see": "An amount is corrected. Off, it just changes. On, the old line stays, plus a fix."
+ },
+ "next": [
+  {
+   "ask": "How do you stop edits?",
+   "of": [
+    "append-only-log",
+    "tamper-evident-log"
+   ]
+  },
+  {
+   "ask": "How do you prove it matches?",
+   "of": [
+    "bank-reconciliation",
+    "reconciliation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

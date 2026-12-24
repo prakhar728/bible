@@ -1,0 +1,29 @@
+{
+ "id": "automerge",
+ "topic": "realtime-sync",
+ "name": "Automerge",
+ "when": "either",
+ "say": "Merge offline copies like Git does",
+ "what": "A CRDT library for documents shaped like JSON. Each device edits its own copy and they merge later, with the full history kept. That history costs space, and you still arrange storage and syncing.",
+ "tell": "Keep each shared thing in its own Automerge document. Use automerge-repo for storage and network syncing, check access on the sync server, and measure document size with realistic editing before launch.",
+ "words": "local first documents history branches offline copies conflict free library",
+ "image": "pictures/automerge.svg",
+ "url": "https://automerge.org/docs/hello/",
+ "pick": "Pick this for offline-first documents where history matters.",
+ "links": [
+  "crdt",
+  "yjs",
+  "local-first"
+ ],
+ "ready": [
+  {
+   "name": "Automerge",
+   "by": "Automerge contributors",
+   "url": "https://automerge.org/docs/hello/",
+   "code": "https://github.com/automerge/automerge",
+   "licence": "MIT",
+   "note": "Rust core with JavaScript. Keeps history."
+  }
+ ],
+ "colour": "#a793f5"
+}

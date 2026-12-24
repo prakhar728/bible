@@ -1,0 +1,24 @@
+{
+ "id": "payee-name-check",
+ "topic": "fintech",
+ "name": "Payee name check",
+ "when": "either",
+ "say": "Warn me if the name doesn’t match",
+ "what": "Before a bank transfer, the receiving bank says whether the name you typed matches the account: match, close match or no match. The UK calls it Confirmation of Payee, the EU Verification of Payee. It is not available everywhere.",
+ "tell": "Where your payment provider offers it, run the check when a payee is added or changed. Show match, close match, no match and unable to check as different results, and make someone confirm before paying on anything but a match. Never treat “unable to check” as a pass.",
+ "words": "confirmation of payee verification of payee cop vop name match scam wrong account",
+ "image": "pictures/payee-name-check.svg",
+ "pick": "Pick this in the UK or EU to catch wrong or scam accounts.",
+ "links": [
+  "bank-account-verification",
+  "instant-payment-rail",
+  "iban"
+ ],
+ "url": "https://www.psr.org.uk/our-work/app-scams/confirmation-of-payee/",
+ "try": {
+  "off": "pictures/payee-name-check-off.svg",
+  "on": "pictures/payee-name-check-on.svg",
+  "see": "Money is about to go to a stranger. On, the name check stops it first."
+ },
+ "colour": "#78cc8f"
+}

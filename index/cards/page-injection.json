@@ -1,0 +1,29 @@
+{
+ "id": "page-injection",
+ "topic": "browser-extensions",
+ "name": "Page overlay",
+ "when": "either",
+ "say": "Put my own panel on top of a website",
+ "what": "Your content script adds a button or box into someone else's page. It looks built in, but the site can move, restyle or cover it, and breaks it when its layout changes.",
+ "tell": "From a content script, add one host element, build your interface inside a shadow root, and remove it cleanly. Never put page text into innerHTML. Expect the page to re-render and re-attach if needed. Images or fonts loaded into the page must be listed in web_accessible_resources.",
+ "words": "floating button widget inject ui overlay widget into website box",
+ "image": "pictures/page-injection.svg",
+ "url": "https://wxt.dev/guide/essentials/content-scripts.html",
+ "colour": "#f5a25d",
+ "links": [
+  "content-script",
+  "extension-shadow-dom",
+  "side-panel"
+ ],
+ "pick": "Pick it when it must sit beside the thing on the page.",
+ "next": [
+  {
+   "ask": "How do you keep out of the page's way?",
+   "of": [
+    "extension-shadow-dom",
+    "isolated-world"
+   ],
+   "maybe": true
+  }
+ ]
+}

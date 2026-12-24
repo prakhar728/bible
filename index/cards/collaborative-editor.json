@@ -1,0 +1,48 @@
+{
+ "id": "collaborative-editor",
+ "topic": "realtime-sync",
+ "name": "Collaborative editor",
+ "when": "later",
+ "say": "Like Google Docs: we all type at once",
+ "what": "Several people change one document at the same moment and each sees the others appear. Use a ready-made merging library: writing your own is where words get scrambled.",
+ "tell": "Do not sync the whole text on each keystroke. Use an existing CRDT or operational-transformation library with a binding for your editor, show each person's cursor and name, save the document on the server, and let Undo reverse only your own edits.",
+ "words": "google docs multiplayer typing together co-editing shared text pair writing",
+ "image": "pictures/collaborative-editor.svg",
+ "aka": [
+  "Real-time editor"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Collaborative_real-time_editor",
+ "links": [
+  "operational-vs-crdt",
+  "selective-undo",
+  "version-history"
+ ],
+ "next": [
+  {
+   "ask": "What will merge the typing?",
+   "of": [
+    "yjs",
+    "liveblocks",
+    "automerge",
+    "loro"
+   ]
+  },
+  {
+   "ask": "What should people see of each other?",
+   "of": [
+    "live-cursors",
+    "presence"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How can people take a change back?",
+   "of": [
+    "selective-undo",
+    "version-history"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

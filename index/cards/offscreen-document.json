@@ -1,0 +1,17 @@
+{
+ "id": "offscreen-document",
+ "topic": "browser-extensions",
+ "name": "Offscreen document",
+ "when": "later",
+ "say": "Use page features with no page open",
+ "what": "A hidden page for jobs the background worker cannot do, such as parsing HTML or playing sound. Chrome allows one at a time and it can only talk to the rest by messages.",
+ "tell": "Chrome: add the offscreen permission and call offscreen.createDocument() with a bundled HTML file, a reason and a justification; create it only if none exists and close it when done. Firefox background pages already have a DOM, so check before assuming you need this.",
+ "words": "hidden page parser audio clipboard no document background",
+ "image": "pictures/offscreen-document.svg",
+ "url": "https://developer.chrome.com/docs/extensions/reference/api/offscreen",
+ "colour": "#f5a25d",
+ "links": [
+  "extension-background",
+  "message-passing"
+ ]
+}

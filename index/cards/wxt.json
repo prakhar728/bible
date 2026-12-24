@@ -1,0 +1,47 @@
+{
+ "id": "wxt",
+ "topic": "browser-extensions",
+ "name": "WXT",
+ "when": "either",
+ "say": "One kit to build add-ons for any browser",
+ "what": "A free framework that writes the manifest for you, reloads while you work and builds for Chrome, Firefox and others. You still need to know how extensions work underneath.",
+ "tell": "Start the extension with WXT: files under entrypoints/ become popup, background and content scripts. Set permissions in wxt.config, build each target browser separately, and test every build in that browser.",
+ "words": "framework scaffold cross browser hot reload starter boilerplate",
+ "image": "pictures/wxt.svg",
+ "url": "https://wxt.dev/guide/introduction.html",
+ "colour": "#f5a25d",
+ "links": [
+  "extension-manifest",
+  "crxjs",
+  "extension-testing"
+ ],
+ "ready": [
+  {
+   "name": "WXT",
+   "by": "wxt-dev",
+   "url": "https://wxt.dev",
+   "code": "https://github.com/wxt-dev/wxt",
+   "licence": "MIT",
+   "note": "Use it with plain code, React, Vue, etc."
+  }
+ ],
+ "pick": "A good default for a new extension, especially multi-browser.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "playwright",
+    "unit-test"
+   ]
+  },
+  {
+   "ask": "Where will you publish it?",
+   "of": [
+    "chrome-web-store",
+    "firefox-addon",
+    "edge-add-ons",
+    "safari-extension"
+   ]
+  }
+ ]
+}

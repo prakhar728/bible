@@ -1,0 +1,19 @@
+{
+ "id": "ably",
+ "topic": "realtime-sync",
+ "name": "Ably",
+ "when": "either",
+ "say": "A hosted service that pushes my messages",
+ "what": "A paid hosted service that carries live messages between your server and devices. It restores a briefly dropped connection; after about two minutes away you must fetch stored history. You depend on their service and prices.",
+ "tell": "Give browsers short-lived tokens limited to the channels they may use, never the API key. Publish from your server, and when recovery fails, reload from your database, or from Ably history, which keeps only about two minutes unless you turn on persistence for that channel.",
+ "words": "hosted pubsub realtime messaging managed channels online status service",
+ "image": "pictures/ably.svg",
+ "url": "https://ably.com/docs/connect/states",
+ "pick": "Pick this for a managed service that resumes dropped links.",
+ "links": [
+  "pubsub",
+  "channel-auth",
+  "delta-sync"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "tigerbeetle",
+ "topic": "fintech",
+ "name": "TigerBeetle",
+ "when": "either",
+ "say": "A database built just for moving money",
+ "what": "An open-source database that only stores accounts and transfers, made to handle a great many of them safely. It is not a general database: names, emails and everything else still live in another one.",
+ "tell": "Keep money movements in TigerBeetle and other data in your usual database. It has no logins of its own, so only your server may reach it. Map the smallest unit of each currency to the integer 1. Generate account and transfer IDs in your app so retries are safe, and use two-phase (pending, then post or void) transfers for holds.",
+ "words": "financial transactions database fast oltp high volume debit credit transfers",
+ "image": "pictures/tigerbeetle.svg",
+ "pick": "Pick this when very many transfers hit the same few accounts.",
+ "links": [
+  "ledger-database",
+  "idem",
+  "formance"
+ ],
+ "ready": [
+  {
+   "name": "TigerBeetle",
+   "by": "TigerBeetle",
+   "url": "https://tigerbeetle.com",
+   "code": "https://github.com/tigerbeetle/tigerbeetle",
+   "licence": "Apache-2.0",
+   "note": "Runs beside your main database."
+  }
+ ],
+ "url": "https://docs.tigerbeetle.com/coding/system-architecture/",
+ "next": [
+  {
+   "ask": "Where does the other data live?",
+   "of": [
+    "postgresql",
+    "mysql"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

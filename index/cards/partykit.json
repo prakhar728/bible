@@ -1,0 +1,29 @@
+{
+ "id": "partykit",
+ "topic": "realtime-sync",
+ "name": "PartyKit",
+ "when": "either",
+ "say": "A little server for every chat or board",
+ "what": "A way to give each room its own small server on Cloudflare. Its hosted platform shut down on 23 October 2026. The work continues as the PartyServer library, which you deploy to your own Cloudflare account.",
+ "tell": "Do not start on the old partykit.dev hosting. Use the partyserver and partysocket packages with wrangler on your own Cloudflare account, one Durable Object per room (for Yjs documents add y-partyserver), and check the user before accepting the connection.",
+ "words": "partyserver partysocket rooms cloudflare websockets multiplayer edge",
+ "image": "pictures/partykit.svg",
+ "url": "https://blog.partykit.io/posts/hosted-platform-shutdown/",
+ "pick": "Pick PartyServer for tidy room code on Cloudflare.",
+ "links": [
+  "durable-object",
+  "cloudflare-workers",
+  "yjs"
+ ],
+ "ready": [
+  {
+   "name": "PartyServer",
+   "by": "Cloudflare",
+   "url": "https://github.com/cloudflare/partykit",
+   "code": "https://github.com/cloudflare/partykit",
+   "licence": "ISC",
+   "note": "Rooms on your own Cloudflare account."
+  }
+ ],
+ "colour": "#a793f5"
+}

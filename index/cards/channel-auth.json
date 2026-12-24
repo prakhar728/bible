@@ -1,0 +1,23 @@
+{
+ "id": "channel-auth",
+ "topic": "realtime-sync",
+ "name": "Channel permission",
+ "when": "now",
+ "say": "Only let my team hear this room",
+ "what": "A check, made by your server, of who may listen or speak on a live channel. A hard-to-guess channel name is not a lock. Also think about what happens when someone is removed while connected.",
+ "tell": "Make channels private by default. On every join, have the server verify the signed-in user and allow listening and sending separately for that exact channel. Use short-lived tokens, disconnect or re-check people whose access changes, and never put secret keys in the browser.",
+ "words": "private channel authorization access subscribe token security eavesdrop",
+ "image": "pictures/channel-auth.svg",
+ "try": {
+  "off": "pictures/channel-auth-off.svg",
+  "on": "pictures/channel-auth-on.svg",
+  "see": "Off, a stranger who knows the name hears everything. On, they are turned away."
+ },
+ "url": "https://pusher.com/docs/channels/server_api/authorizing-users/",
+ "links": [
+  "broken-access-control",
+  "pubsub",
+  "ws"
+ ],
+ "colour": "#a793f5"
+}

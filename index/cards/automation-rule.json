@@ -1,0 +1,40 @@
+{
+ "id": "automation-rule",
+ "topic": "home-automation",
+ "name": "Automation rule",
+ "when": "now",
+ "say": "When this happens, do that for me",
+ "what": "A rule with a trigger (what starts it), optional conditions (only if) and actions (what to do). The hub runs it for you. Rules that switch each other can loop or surprise people.",
+ "tell": "Write each rule as trigger, condition, action, with one clear job and a plain name. Decide what happens if a device is offline, add a way to pause it, and test with the real devices.",
+ "words": "condition action if then routine schedule sunset automatic",
+ "image": "pictures/automation-rule.svg",
+ "url": "https://www.home-assistant.io/docs/automation/basics/",
+ "links": [
+  "home-scene",
+  "automation-blueprint",
+  "fallback-manual"
+ ],
+ "try": {
+  "off": "pictures/automation-rule-off.svg",
+  "on": "pictures/automation-rule-on.svg",
+  "see": "The sun sets. Off, you sit in the dark. On, the rule switches the lamp on."
+ },
+ "next": [
+  {
+   "ask": "Where do you build it?",
+   "of": [
+    "home-assistant",
+    "node-red"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What if the internet or hub fails?",
+   "of": [
+    "local-control",
+    "fallback-manual"
+   ]
+  }
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "last-write-wins",
+ "topic": "realtime-sync",
+ "name": "Last write wins",
+ "when": "either",
+ "say": "Just keep whichever change came last",
+ "what": "When two changes clash, the later one replaces the other. It is simple and fine for a theme setting, but the losing change disappears without a word. Device clocks can also be wrong.",
+ "tell": "Use it only where losing a change is harmless. Let the server decide the order instead of trusting device clocks, apply it per field rather than per record, and keep an earlier version for anything people typed.",
+ "words": "lww overwrite newest timestamp clash rule simplest replace latest",
+ "image": "pictures/last-write-wins.svg",
+ "aka": [
+  "LWW"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Eventual_consistency",
+ "pick": "Pick this for simple settings where a lost edit does not matter.",
+ "links": [
+  "conflict-resolution",
+  "vector-clock",
+  "version-history"
+ ],
+ "colour": "#a793f5"
+}

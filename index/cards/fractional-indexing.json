@@ -1,0 +1,32 @@
+{
+ "id": "fractional-indexing",
+ "topic": "realtime-sync",
+ "name": "Fractional indexing",
+ "when": "later",
+ "say": "Reorder a shared list without renumbering",
+ "what": "Each item gets a sort key, and a moved item gets a new key between its neighbours, so only that item changes. Two people moving into the same spot can make equal keys, which needs a tie-break.",
+ "tell": "Store a sortable string key on each item, not its position number. To move one, generate a key between the two new neighbours and save only that item. Break equal keys by item id. In JavaScript use the fractional-indexing package.",
+ "words": "reorder drag and drop sort order position rank kanban list key between",
+ "image": "pictures/fractional-indexing.svg",
+ "try": {
+  "off": "pictures/fractional-indexing-off.svg",
+  "on": "pictures/fractional-indexing-on.svg",
+  "see": "Off, moving one item rewrites every number. On, only the moved item gets a new one."
+ },
+ "url": "https://github.com/rocicorp/fractional-indexing",
+ "links": [
+  "crdt",
+  "message-ordering"
+ ],
+ "ready": [
+  {
+   "name": "fractional-indexing",
+   "by": "Rocicorp",
+   "url": "https://github.com/rocicorp/fractional-indexing",
+   "code": "https://github.com/rocicorp/fractional-indexing",
+   "licence": "CC0-1.0",
+   "note": "JavaScript. Makes keys between two keys."
+  }
+ ],
+ "colour": "#a793f5"
+}

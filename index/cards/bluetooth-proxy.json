@@ -1,0 +1,34 @@
+{
+ "id": "bluetooth-proxy",
+ "topic": "home-automation",
+ "name": "Bluetooth proxy",
+ "when": "later",
+ "say": "My Bluetooth sensor is too far from the hub",
+ "what": "A small ESP board placed near Bluetooth devices that passes what it hears to Home Assistant over your network. It extends reach, but it can hold only a few live connections at once.",
+ "tell": "Flash a supported ESP32 with ESPHome’s bluetooth_proxy (Ethernet where possible), place it near the far devices, and add more for more rooms or more live connections. Only listening? Set active to false.",
+ "words": "ble range extender far sensor which floor tag tracking",
+ "image": "pictures/bluetooth-proxy.svg",
+ "url": "https://esphome.io/components/bluetooth_proxy/",
+ "links": [
+  "bluetooth-low-energy",
+  "esphome",
+  "presence-detection"
+ ],
+ "pick": "Pick this to track which room a tag or watch is in.",
+ "ready": [
+  {
+   "name": "Bermuda",
+   "by": "agittins",
+   "url": "https://github.com/agittins/bermuda",
+   "code": "https://github.com/agittins/bermuda",
+   "licence": "MIT",
+   "note": "Guesses the room from several proxies."
+  }
+ ],
+ "try": {
+  "off": "pictures/bluetooth-proxy-off.svg",
+  "on": "pictures/bluetooth-proxy-on.svg",
+  "see": "The sensor is far away. Off, the hub never hears it. On, the proxy passes it on."
+ },
+ "colour": "#56c7c0"
+}

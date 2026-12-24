@@ -1,0 +1,37 @@
+{
+ "id": "wire-transfer",
+ "topic": "fintech",
+ "name": "Wire transfer",
+ "when": "either",
+ "say": "Send a large sum straight to their bank",
+ "what": "A single bank-to-bank transfer, sent one by one rather than in a batch, often for large or international sums. It usually costs more than other transfers, and once received it is very hard to reverse.",
+ "tell": "Confirm new or changed payee details by a second channel before sending, because fake invoices target wires. Ask for two approvals on large sums, show fees and exchange rate first, and do not promise a delivery time for international wires.",
+ "words": "telegraphic transfer large international bank fedwire chaps tt abroad",
+ "image": "pictures/wire-transfer.svg",
+ "pick": "Pick this for large or urgent one-off sums, often abroad.",
+ "links": [
+  "business-email-compromise",
+  "payment-cutoff",
+  "ach-transfer"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Wire_transfer",
+ "next": [
+  {
+   "ask": "Which codes does it need?",
+   "of": [
+    "swift-bic",
+    "iban"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What can go wrong?",
+   "of": [
+    "business-email-compromise",
+    "payment-cutoff"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "operational-vs-crdt",
+ "topic": "realtime-sync",
+ "name": "CRDT or OT",
+ "when": "later",
+ "say": "How do we combine two people's typing?",
+ "what": "Two ways to merge edits made at once. OT shifts each edit to fit the others, usually through a central server. CRDTs give the data extra labels so copies merge in any order. Neither knows what people meant.",
+ "tell": "Choose before storing data, because changing later means converting it. Use a CRDT library for offline or peer-to-peer editing; use operational transformation when your editor already ships it with a server. For single fields, a simpler rule may be enough.",
+ "words": "algorithm concurrent edits comparison collaboration transform versus ot",
+ "image": "pictures/operational-vs-crdt.svg",
+ "url": "https://en.wikipedia.org/wiki/Operational_transformation",
+ "links": [
+  "crdt",
+  "operational-transformation",
+  "conflict-resolution"
+ ],
+ "next": [
+  {
+   "ask": "Which way will changes be merged?",
+   "of": [
+    "crdt",
+    "operational-transformation",
+    "last-write-wins",
+    "edit-lock",
+    "conflict-ui"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

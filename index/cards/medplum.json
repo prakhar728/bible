@@ -1,0 +1,40 @@
+{
+ "id": "medplum",
+ "topic": "health-apps",
+ "name": "Medplum",
+ "when": "either",
+ "say": "A ready-made backend for a health app",
+ "what": "An open-source health platform built on FHIR: a data store, API, sign-in, access rules and React parts, in TypeScript. Hosted by them or yourself. Using it does not by itself make your app follow health law.",
+ "tell": "Use Medplum as the FHIR backend: model data as FHIR resources, set access policies before adding users, and test with made-up patients. If you self-host, you own updates, backups and security. Check contracts and health-data law for your country with a professional.",
+ "words": "backend ehr platform headless healthcare baas developer kit",
+ "image": "pictures/medplum.svg",
+ "url": "https://www.medplum.com/docs",
+ "links": [
+  "fhir",
+  "hapi-fhir"
+ ],
+ "pick": "Pick this for a FHIR backend with sign-in, in TypeScript.",
+ "ready": [
+  {
+   "name": "Medplum",
+   "by": "Medplum",
+   "url": "https://www.medplum.com/docs",
+   "code": "https://github.com/medplum/medplum",
+   "licence": "Apache-2.0",
+   "note": "TypeScript. Self-hosting? Use 5.1.7+."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What will you build on it?",
+   "of": [
+    "patient-portal",
+    "care-plan",
+    "appointment-triage",
+    "telehealth-visit"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

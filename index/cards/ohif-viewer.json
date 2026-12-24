@@ -1,0 +1,35 @@
+{
+ "id": "ohif-viewer",
+ "topic": "health-apps",
+ "name": "Medical image viewer",
+ "when": "either",
+ "say": "Look at X-rays and scans in the browser",
+ "what": "A viewer for DICOM images: scroll through slices, zoom, change brightness and measure. OHIF is a well-known open-source one for the web. It says it is not FDA cleared or CE marked, so that duty is yours.",
+ "tell": "Show DICOM images with an existing viewer such as OHIF, connected to a DICOMweb archive, behind sign-in. Do not claim it is fit for diagnosis: using images to diagnose can make it a regulated medical device, with rules that differ by country. Ask a professional first.",
+ "words": "radiology web zoom slices mri ct pacs ohif cornerstone",
+ "image": "pictures/ohif-viewer.svg",
+ "url": "https://docs.ohif.org/",
+ "links": [
+  "dicom",
+  "medical-device-software"
+ ],
+ "ready": [
+  {
+   "name": "OHIF Viewer",
+   "by": "Open Health Imaging Foundation",
+   "url": "https://docs.ohif.org/",
+   "code": "https://github.com/OHIF/Viewers",
+   "licence": "MIT",
+   "note": "DICOMweb viewer. Use 3.12.18 or newer."
+  },
+  {
+   "name": "Cornerstone3D",
+   "by": "Cornerstone.js team",
+   "url": "https://www.cornerstonejs.org/",
+   "code": "https://github.com/cornerstonejs/cornerstone3D",
+   "licence": "MIT",
+   "note": "JavaScript parts to build your own."
+  }
+ ],
+ "colour": "#78cc8f"
+}

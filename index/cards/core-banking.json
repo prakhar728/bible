@@ -1,0 +1,32 @@
+{
+ "id": "core-banking",
+ "topic": "fintech",
+ "name": "Core banking system",
+ "when": "either",
+ "say": "The engine that runs a bank’s accounts",
+ "what": "The central software of a bank or lender: customers, accounts, deposits, loans, interest and the books behind them. It is big to run and migrate, and a small app holding balances rarely needs one.",
+ "tell": "Use one only if you are, or serve, an institution offering accounts and loans. Otherwise start with a ledger database. Plan data migration, daily closing, reconciliation and access control, and confirm the products you need are supported before committing.",
+ "words": "core bank platform deposits loans microfinance fineract mifos backend",
+ "image": "pictures/core-banking.svg",
+ "aka": [
+  "Core banking"
+ ],
+ "pick": "Pick this for a lender or bank, not for a simple app wallet.",
+ "links": [
+  "ledger-database",
+  "interest-accrual",
+  "amortisation"
+ ],
+ "ready": [
+  {
+   "name": "Apache Fineract",
+   "by": "Apache",
+   "url": "https://fineract.apache.org",
+   "code": "https://github.com/apache/fineract",
+   "licence": "Apache-2.0",
+   "note": "Java. Use 1.16.1+; older had SQL holes."
+  }
+ ],
+ "url": "https://fineract.apache.org/",
+ "colour": "#78cc8f"
+}

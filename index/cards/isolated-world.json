@@ -1,0 +1,23 @@
+{
+ "id": "isolated-world",
+ "topic": "browser-extensions",
+ "name": "Isolated world",
+ "when": "later",
+ "say": "Why can my script not see their variables?",
+ "what": "A content script shares the page's elements but has its own separate JavaScript. The site cannot touch your variables, and you cannot see theirs. It does not make page content trustworthy.",
+ "tell": "Keep content scripts in the default isolated world and work through the DOM. Only if you must read page variables, run a small script in the MAIN world, pass back plain data, and treat every byte as hostile: the page can tamper with anything there.",
+ "words": "cannot access page window main world sandbox",
+ "image": "pictures/isolated-world.svg",
+ "url": "https://developer.chrome.com/docs/extensions/develop/concepts/content-scripts",
+ "colour": "#f5a25d",
+ "try": {
+  "off": "pictures/isolated-world-off.svg",
+  "on": "pictures/isolated-world-on.svg",
+  "see": "Both use the name \"n\". On, the page cannot change yours."
+ },
+ "links": [
+  "content-script",
+  "message-passing",
+  "xss"
+ ]
+}

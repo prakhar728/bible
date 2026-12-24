@@ -1,0 +1,23 @@
+{
+ "id": "schema-evolution-sync",
+ "topic": "realtime-sync",
+ "name": "Old app versions",
+ "when": "later",
+ "say": "Some people still have the old app",
+ "what": "With synced data, old and new versions of your app edit the same records, sometimes weeks apart. An old version can drop or break fields it has never heard of, unless you plan for it.",
+ "tell": "Add fields rather than rename or reuse them, give every new field a default, and keep unknown fields when saving. Send a version number with each sync, refuse versions too old to be safe with a clear update message, and test old-to-new syncing.",
+ "words": "backwards compatibility outdated client update upgrade fields lost",
+ "image": "pictures/schema-evolution-sync.svg",
+ "try": {
+  "off": "pictures/schema-evolution-sync-off.svg",
+  "on": "pictures/schema-evolution-sync-on.svg",
+  "see": "Off, the old app saves and wipes the new field. On, it passes the field through."
+ },
+ "url": "https://www.inkandswitch.com/cambria/",
+ "links": [
+  "migration",
+  "api-versioning",
+  "offline-mode"
+ ],
+ "colour": "#a793f5"
+}

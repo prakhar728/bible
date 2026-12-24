@@ -1,0 +1,29 @@
+{
+ "id": "socket-io",
+ "topic": "realtime-sync",
+ "name": "Socket.IO",
+ "when": "either",
+ "say": "Send messages both ways in my Node app",
+ "what": "A library for two-way live messages with rooms and automatic reconnection. It is not plain WebSocket, so both ends need it. By default a message can be lost, and nothing is stored for someone who was away.",
+ "tell": "Authenticate in server middleware and check each room join. Ask for acknowledgements on messages that matter, and after reconnecting fetch what was missed from your database. With several servers, turn on sticky sessions and an adapter.",
+ "words": "socketio node library rooms events emit broadcast",
+ "image": "pictures/socket-io.svg",
+ "url": "https://github.com/socketio/socket.io",
+ "pick": "Pick this for your own Node server with rooms.",
+ "links": [
+  "ws",
+  "auto-reconnect",
+  "sticky-session"
+ ],
+ "ready": [
+  {
+   "name": "Socket.IO",
+   "by": "Socket.IO team",
+   "url": "https://github.com/socketio/socket.io",
+   "code": "https://github.com/socketio/socket.io",
+   "licence": "MIT",
+   "note": "Server and clients. Falls back to polling."
+  }
+ ],
+ "colour": "#a793f5"
+}

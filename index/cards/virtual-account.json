@@ -1,0 +1,23 @@
+{
+ "id": "virtual-account",
+ "topic": "fintech",
+ "name": "Virtual account",
+ "when": "later",
+ "say": "Give each customer their own account number",
+ "what": "An account number that points into one real bank account, handed out per customer or invoice, so you know who paid without guessing from the reference. It is usually not a separate account the customer owns.",
+ "tell": "Give each customer or invoice its own number from your bank or provider, and match incoming money by that number. Handle wrong amounts, several payments and unknown senders. Say plainly whose account it is and do not call it a bank account for them unless it is.",
+ "words": "viban reference matching collection account number per customer",
+ "image": "pictures/virtual-account.svg",
+ "links": [
+  "bank-reconciliation",
+  "iban",
+  "bank-transfer-instant"
+ ],
+ "url": "https://docs.stripe.com/payments/bank-transfers",
+ "try": {
+  "off": "pictures/virtual-account-off.svg",
+  "on": "pictures/virtual-account-on.svg",
+  "see": "Three people pay. Off, who sent what is a puzzle. On, each has their own slot."
+ },
+ "colour": "#78cc8f"
+}

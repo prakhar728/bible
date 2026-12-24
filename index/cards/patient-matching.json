@@ -1,0 +1,22 @@
+{
+ "id": "patient-matching",
+ "topic": "health-apps",
+ "name": "Patient matching",
+ "when": "later",
+ "say": "Is this the same Sam as that one?",
+ "what": "Deciding whether two records are one person, using name, birth date and other details. A wrong merge mixes two people’s care; a missed match hides half of someone’s history.",
+ "tell": "Never match on name alone. Score several fields, merge automatically only on very strong matches, send doubtful pairs to a person, and keep every merge reversible and logged. FHIR servers may offer Patient/$match; ask how theirs works. Test with made-up twins, typos and name changes.",
+ "words": "duplicate records mpi master patient record linkage same person dedupe",
+ "image": "pictures/patient-matching.svg",
+ "url": "https://hl7.org/fhir/patient-operation-match.html",
+ "try": {
+  "off": "pictures/patient-matching-off.svg",
+  "on": "pictures/patient-matching-on.svg",
+  "see": "Two near-identical records. On, a person checks before they are joined."
+ },
+ "links": [
+  "fhir",
+  "audit-log"
+ ],
+ "colour": "#78cc8f"
+}
