@@ -1,0 +1,26 @@
+{
+ "id": "seeded-random",
+ "topic": "puzzles",
+ "name": "Seeded random",
+ "aka": [
+  "Seeded RNG"
+ ],
+ "when": "either",
+ "say": "Everyone should get the same random level",
+ "what": "Randomness that starts from a chosen number, the seed. The same seed gives the same “random” results every time, which makes levels shareable and bugs repeatable. Not for secrets.",
+ "tell": "Use a seeded random number generator for anything that must repeat: derive the seed from the date or a shareable code and call the generator in the same order everywhere. JavaScript's Math.random can't be seeded. Never use a seeded generator for passwords or keys.",
+ "words": "random seed same map share code repeatable daily shuffle deterministic rng",
+ "image": "pictures/seeded-random.svg",
+ "try": {
+  "off": "pictures/seeded-random-off.svg",
+  "on": "pictures/seeded-random-on.svg",
+  "see": "Two players. On, the shared number gives both the same map."
+ },
+ "ready": [],
+ "links": [
+  "daily-puzzle",
+  "procedural-generation"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Random_seed",
+ "colour": "#78cc8f"
+}
