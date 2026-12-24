@@ -1,0 +1,43 @@
+{
+ "id": "reentrancy",
+ "topic": "blockchain",
+ "name": "Reentrancy",
+ "aka": [
+  "Reentrancy attack"
+ ],
+ "when": "now",
+ "say": "Stop someone withdrawing again mid-payment",
+ "what": "A contract bug where the receiver calls back in before the first call has finished, and gets paid again from an unchanged balance. It has drained real contracts.",
+ "tell": "Order every function as checks, then state changes, then external calls (Checks-Effects-Interactions): zero the balance before sending. Add a reentrancy guard, and test with a hostile receiver contract.",
+ "words": "reentrancy attack recursive call drain withdraw twice checks effects interactions solidity bug hack call back",
+ "image": "pictures/reentrancy.svg",
+ "try": {
+  "off": "pictures/reentrancy-off.svg",
+  "on": "pictures/reentrancy-on.svg",
+  "see": "Off, one debt gets paid three times. On, the second ask is refused."
+ },
+ "url": "https://ethereum.org/developers/docs/smart-contracts/security/",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/api/utils",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Has a ready ReentrancyGuard modifier."
+  },
+  {
+   "name": "Slither",
+   "by": "Trail of Bits",
+   "url": "https://github.com/crytic/slither#readme",
+   "code": "https://github.com/crytic/slither",
+   "licence": "AGPL-3.0",
+   "note": "Scans Solidity for this bug. AGPL."
+  }
+ ],
+ "links": [
+  "smart-contract",
+  "upgradeable-contract"
+ ],
+ "colour": "#a793f5"
+}

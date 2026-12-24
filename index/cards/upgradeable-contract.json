@@ -1,0 +1,36 @@
+{
+ "id": "upgradeable-contract",
+ "topic": "blockchain",
+ "name": "Upgradeable contract",
+ "aka": [
+  "Proxy pattern"
+ ],
+ "when": "later",
+ "say": "Fix a bug after the contract is already live",
+ "what": "Users call a proxy that keeps the data and forwards to logic code you can swap. It lets you patch bugs, but whoever controls upgrades can also change the rules, so users must trust them.",
+ "tell": "Decide early whether you need upgrades at all. If so, use an audited proxy library, keep storage layout compatible, run its upgrade checks, and put the upgrade right behind a multisig with a time delay. Tell users who can upgrade.",
+ "words": "upgrade patch bug uups transparent proxy delegatecall admin key timelock",
+ "image": "pictures/upgradeable-contract.svg",
+ "try": {
+  "off": "pictures/upgradeable-contract-off.svg",
+  "on": "pictures/upgradeable-contract-on.svg",
+  "see": "Off, the bug stays. On, the same address now runs fixed code."
+ },
+ "url": "https://ethereum.org/developers/docs/smart-contracts/upgrading/",
+ "ready": [
+  {
+   "name": "OpenZeppelin Contracts",
+   "by": "OpenZeppelin",
+   "url": "https://docs.openzeppelin.com/contracts/5.x/api/proxy",
+   "code": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+   "licence": "MIT",
+   "note": "Proxy and upgrade contracts."
+  }
+ ],
+ "links": [
+  "smart-contract",
+  "multisig",
+  "rug-pull"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "wallet-connection",
+ "topic": "blockchain",
+ "name": "Wallet connection",
+ "aka": [
+  "Connect wallet"
+ ],
+ "when": "now",
+ "say": "A “Connect wallet” button on my site",
+ "what": "Links a user's wallet to your app so it can see their address and ask them to sign. Connecting alone moves nothing, but a fake site can follow it with a harmful signature request.",
+ "tell": "Use a maintained library that supports several browser and phone wallets. Connect only on a click, handle account and network changes and disconnecting, and prove login with a signed message with a one-time nonce (Sign-In with Ethereum). Check exact package names and commit the lockfile: fake wallet packages exist.",
+ "words": "connect wallet button web3 login sign in with ethereum walletconnect injected provider dapp siwe",
+ "image": "pictures/wallet-connection.svg",
+ "url": "https://wagmi.sh/react/guides/connect-wallet",
+ "ready": [
+  {
+   "name": "Wagmi",
+   "by": "wevm",
+   "url": "https://wagmi.sh",
+   "code": "https://github.com/wevm/wagmi",
+   "licence": "MIT",
+   "note": "Wallet hooks for React and Vue."
+  },
+  {
+   "name": "RainbowKit",
+   "by": "Rainbow",
+   "url": "https://www.rainbowkit.com",
+   "code": "https://github.com/rainbow-me/rainbowkit",
+   "licence": "MIT",
+   "note": "React connect button. Needs Wagmi 2, not 3."
+  }
+ ],
+ "links": [
+  "crypto-wallet",
+  "token-approval"
+ ],
+ "colour": "#a793f5"
+}

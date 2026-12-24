@@ -1,0 +1,30 @@
+{
+ "id": "merkle-tree",
+ "topic": "blockchain",
+ "name": "Merkle tree",
+ "aka": [
+  "Hash tree"
+ ],
+ "when": "either",
+ "say": "Prove one item is in a huge list",
+ "what": "Hashes of items are paired and hashed again up to one root. A few hashes then prove an item belongs, without sending the list. It proves membership only, not that the list is correct.",
+ "tell": "Store just the root on-chain and give each user their proof off-chain. Use a tested library that matches your verifier, encode leaves the same way on both sides, hash leaves so they can’t pass as inner nodes, and stop a proof being used twice.",
+ "words": "merkle root merkle proof allowlist whitelist verify membership integrity",
+ "image": "pictures/merkle-tree.svg",
+ "url": "https://en.wikipedia.org/wiki/Merkle_tree",
+ "ready": [
+  {
+   "name": "merkle-tree",
+   "by": "OpenZeppelin",
+   "url": "https://github.com/OpenZeppelin/merkle-tree#readme",
+   "code": "https://github.com/OpenZeppelin/merkle-tree",
+   "licence": "MIT",
+   "note": "JavaScript trees and proofs for Solidity."
+  }
+ ],
+ "links": [
+  "hash-function",
+  "blockchain"
+ ],
+ "colour": "#a793f5"
+}

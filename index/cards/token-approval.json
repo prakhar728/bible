@@ -1,0 +1,36 @@
+{
+ "id": "token-approval",
+ "topic": "blockchain",
+ "name": "Token approval",
+ "aka": [
+  "Token allowance"
+ ],
+ "when": "now",
+ "say": "The app asks to spend my tokens: is that ok?",
+ "what": "Permission you give a contract to move your tokens later. An unlimited approval lasts until you revoke it, so a bad or hacked contract can drain that token.",
+ "tell": "Ask only for the amount this action needs, never unlimited by default, and say who gets the permission and for how much in plain words. Offer a way to revoke it, and set it to zero when done.",
+ "words": "approve allowance unlimited approval revoke permit spending cap drainer scam sign permission erc20",
+ "image": "pictures/token-approval.svg",
+ "try": {
+  "off": "pictures/token-approval-off.svg",
+  "on": "pictures/token-approval-on.svg",
+  "see": "What the app can take: everything, or only the two you allowed."
+ },
+ "url": "https://ethereum.org/guides/how-to-revoke-token-access/",
+ "ready": [
+  {
+   "name": "Revoke.cash",
+   "by": "Revoke.cash",
+   "url": "https://revoke.cash",
+   "code": "https://github.com/RevokeCash/revoke.cash",
+   "licence": "MIT",
+   "note": "See and cancel approvals you gave."
+  }
+ ],
+ "links": [
+  "crypto-token",
+  "wallet-connection",
+  "decentralised-exchange"
+ ],
+ "colour": "#a793f5"
+}
