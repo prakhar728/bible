@@ -1,0 +1,36 @@
+{
+ "id": "pointer-lock",
+ "topic": "games",
+ "name": "Pointer lock",
+ "aka": [
+  "Mouse lock"
+ ],
+ "when": "now",
+ "say": "Move the mouse to turn my head",
+ "what": "The browser hides the cursor and reads only how far the mouse moved, so you can keep turning without hitting a screen edge. It needs a click to start, Esc frees it, and iPhone browsers don’t have it.",
+ "tell": "On computers, call requestPointerLock() from a click and turn the view from movementX and movementY, clamping up and down. On pointerlockchange, show a pause screen when the lock is lost and lock again on the next click. Offer a sensitivity setting, and use touch controls on phones.",
+ "words": "mouse look lock cursor capture hide cursor turn around fps controls aim",
+ "image": "pictures/pointer-lock.svg",
+ "try": {
+  "off": "pictures/pointer-lock-off.svg",
+  "on": "pictures/pointer-lock-on.svg",
+  "see": "Same mouse swipes. Off, the arrow hits the edge. On, you keep turning."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Pointer_Lock_API",
+ "ready": [
+  {
+   "name": "three.js example",
+   "by": "three.js",
+   "url": "https://threejs.org/examples/misc_controls_pointerlock.html",
+   "code": "https://github.com/mrdoob/three.js",
+   "licence": "MIT",
+   "note": "PointerLockControls with walking. Web."
+  }
+ ],
+ "links": [
+  "first-person-view",
+  "pause-menu",
+  "virtual-joystick"
+ ],
+ "colour": "#f98b74"
+}
