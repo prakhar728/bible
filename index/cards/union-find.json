@@ -1,0 +1,22 @@
+{
+ "id": "union-find",
+ "topic": "algorithms",
+ "name": "Union-find",
+ "aka": [
+  "Disjoint-set",
+  "Merge-find set"
+ ],
+ "when": "later",
+ "say": "Are these two in the same group?",
+ "what": "Keeps track of groups that only ever merge. Each item points toward a leader, and two items with the same leader are together. It is very fast, but splitting groups apart again is not supported.",
+ "tell": "To group items as links arrive, use union-find: find follows parents to the root and shortens the path on the way, union hangs the smaller tree under the larger. If links can be removed, rebuild or use a graph search instead.",
+ "words": "disjoint set combine groups connected clusters friends of friends same network",
+ "image": "pictures/union-find.svg",
+ "url": "https://en.wikipedia.org/wiki/Disjoint-set_data_structure",
+ "links": [
+  "graph-traversal",
+  "tree",
+  "deduplication"
+ ],
+ "colour": "#a793f5"
+}

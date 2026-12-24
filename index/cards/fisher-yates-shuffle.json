@@ -1,0 +1,36 @@
+{
+ "id": "fisher-yates-shuffle",
+ "topic": "algorithms",
+ "name": "Fisher-Yates shuffle",
+ "aka": [
+  "Knuth shuffle"
+ ],
+ "when": "later",
+ "say": "Shuffle the deck fairly",
+ "what": "Walks through a list, swapping each place with a random one from those not yet settled, so every order is equally likely. Swapping with any place instead looks random but favours some orders.",
+ "tell": "Shuffle with Fisher-Yates or your library’s shuffle: for i from the last index down to 1, pick j from 0 to i inclusive and swap. Don’t sort by a random comparison. For money or prizes, use a cryptographically secure random source.",
+ "words": "shuffle randomize random order cards deck playlist fair mix unbiased",
+ "image": "pictures/fisher-yates-shuffle.svg",
+ "try": {
+  "off": "pictures/fisher-yates-shuffle-off.svg",
+  "on": "pictures/fisher-yates-shuffle-on.svg",
+  "see": "Three cards, six orders. Off, some come up more often. On, all are even."
+ },
+ "url": "https://en.wikipedia.org/wiki/Fisher%E2%80%93Yates_shuffle",
+ "ready": [
+  {
+   "name": "es-toolkit",
+   "by": "Toss",
+   "url": "https://es-toolkit.dev/reference/array/shuffle.html",
+   "code": "https://github.com/toss/es-toolkit",
+   "licence": "MIT",
+   "note": "JavaScript. shuffle returns a new array."
+  }
+ ],
+ "links": [
+  "reservoir-sampling",
+  "pitch-randomisation",
+  "sortition"
+ ],
+ "colour": "#a793f5"
+}

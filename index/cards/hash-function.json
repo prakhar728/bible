@@ -1,0 +1,37 @@
+{
+ "id": "hash-function",
+ "topic": "algorithms",
+ "name": "Hash function",
+ "when": "later",
+ "say": "Turn any file or word into a short code",
+ "what": "Squeezes data of any size into a fixed-size code. The same input always gives the same code, and a good one changes it completely after a tiny edit. Different inputs can share a code.",
+ "seen": "Git names every stored file version by a hash of its content.",
+ "tell": "Choose by job: a fast non-cryptographic hash for tables and caches, SHA-256 or BLAKE3 where someone might tamper, and a dedicated password hashing method for passwords. Hash the exact same bytes on both sides.",
+ "words": "hashing fingerprint digest sha256 md5 short id of content",
+ "image": "pictures/hash-function.svg",
+ "url": "https://en.wikipedia.org/wiki/Hash_function",
+ "ready": [
+  {
+   "name": "BLAKE3",
+   "by": "BLAKE3 team",
+   "url": "https://github.com/BLAKE3-team/BLAKE3",
+   "code": "https://github.com/BLAKE3-team/BLAKE3",
+   "licence": "Apache-2.0",
+   "note": "Fast, secure. Rust and C. CC0 also offered."
+  },
+  {
+   "name": "xxHash",
+   "by": "Yann Collet",
+   "url": "https://xxhash.com",
+   "code": "https://github.com/Cyan4973/xxHash",
+   "licence": "BSD-2-Clause",
+   "note": "Very fast, not secure. CLI tool is GPL."
+  }
+ ],
+ "links": [
+  "hash-table",
+  "checksum",
+  "password-hashing"
+ ],
+ "colour": "#a793f5"
+}

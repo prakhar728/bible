@@ -1,0 +1,36 @@
+{
+ "id": "genetic-algorithm",
+ "topic": "algorithms",
+ "name": "Genetic algorithm",
+ "when": "later",
+ "say": "Breed better answers over many rounds",
+ "what": "Keeps a crowd of candidate answers, scores them, mixes the best ones and adds small random changes, round after round. Good for odd search spaces. It is slow, and a poor score rule gives silly winners.",
+ "tell": "Define how an answer is written as a list of values and a fitness score, then repeat: select the fitter ones, cross them over, mutate a few, and keep the best unchanged. Stop after a set number of rounds, and try a simpler method first.",
+ "words": "evolution evolve mutation crossover fitness population optimisation natural selection",
+ "image": "pictures/genetic-algorithm.svg",
+ "url": "https://en.wikipedia.org/wiki/Genetic_algorithm",
+ "ready": [
+  {
+   "name": "PyGAD",
+   "by": "Ahmed Gad",
+   "url": "https://pygad.readthedocs.io/en/latest/",
+   "code": "https://github.com/ahmedfgad/GeneticAlgorithmPython",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Ready-made breeding loop."
+  },
+  {
+   "name": "DEAP",
+   "by": "DEAP team",
+   "url": "https://deap.readthedocs.io/en/master/",
+   "code": "https://github.com/DEAP/deap",
+   "licence": "LGPL-3.0",
+   "note": "Python. More building blocks. LGPL."
+  }
+ ],
+ "links": [
+  "simulated-annealing",
+  "constraint-solver",
+  "procedural-generation"
+ ],
+ "colour": "#a793f5"
+}

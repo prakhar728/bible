@@ -1,0 +1,34 @@
+{
+ "id": "bloom-filter",
+ "topic": "algorithms",
+ "name": "Bloom filter",
+ "when": "later",
+ "say": "Is this new? Ask without a slow lookup",
+ "what": "A tiny memory-saving checklist that answers “definitely not there” or “probably there”. It can give false alarms but never misses something it was given. The basic kind can’t remove items.",
+ "seen": "Git can keep Bloom filters of which paths each commit changed.",
+ "tell": "Put a Bloom filter in front of a slow lookup: a “no” skips it, a “maybe” does the real check. Size it for the expected item count and error rate (about 10 bits per item for 1% false alarms), and rebuild it if it fills far past that.",
+ "words": "maybe seen before probably set membership false positive save memory username taken",
+ "image": "pictures/bloom-filter.svg",
+ "try": {
+  "off": "pictures/bloom-filter-off.svg",
+  "on": "pictures/bloom-filter-on.svg",
+  "see": "A new name. Off, the slow disk is searched. On, the bits say “no” at once."
+ },
+ "url": "https://en.wikipedia.org/wiki/Bloom_filter",
+ "ready": [
+  {
+   "name": "bloom",
+   "by": "bits-and-blooms",
+   "url": "https://github.com/bits-and-blooms/bloom",
+   "code": "https://github.com/bits-and-blooms/bloom",
+   "licence": "BSD-2-Clause",
+   "note": "Go. You set the size and error rate."
+  }
+ ],
+ "links": [
+  "hash-function",
+  "cache",
+  "deduplication"
+ ],
+ "colour": "#a793f5"
+}

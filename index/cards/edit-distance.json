@@ -1,0 +1,40 @@
+{
+ "id": "edit-distance",
+ "topic": "algorithms",
+ "name": "Edit distance",
+ "aka": [
+  "Levenshtein distance"
+ ],
+ "when": "later",
+ "say": "How different are these two words?",
+ "what": "Counts the fewest single changes that turn one text into another: add, remove or replace a letter. “Kitten” to “sitting” takes three. It compares spelling, not meaning.",
+ "seen": "Spell checkers can use it to pick likely corrections.",
+ "tell": "To measure how close two strings are, use Levenshtein distance from a tested library. Lower-case and trim both first, judge the number against the length of the word, and count swapped neighbours as one edit (Damerau) if typos matter.",
+ "words": "levenshtein text similarity typo difference compare words spelling close match",
+ "image": "pictures/edit-distance.svg",
+ "url": "https://en.wikipedia.org/wiki/Edit_distance",
+ "ready": [
+  {
+   "name": "RapidFuzz",
+   "by": "Max Bachmann",
+   "url": "https://rapidfuzz.github.io/RapidFuzz/",
+   "code": "https://github.com/rapidfuzz/RapidFuzz",
+   "licence": "MIT",
+   "note": "Fast, for Python."
+  },
+  {
+   "name": "fastest-levenshtein",
+   "by": "ka-weihe",
+   "url": "https://github.com/ka-weihe/fastest-levenshtein",
+   "code": "https://github.com/ka-weihe/fastest-levenshtein",
+   "licence": "MIT",
+   "note": "Small, for JavaScript."
+  }
+ ],
+ "links": [
+  "fuzzy-search",
+  "dynamic-programming",
+  "deduplication"
+ ],
+ "colour": "#a793f5"
+}

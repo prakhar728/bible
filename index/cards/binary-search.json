@@ -1,0 +1,38 @@
+{
+ "id": "binary-search",
+ "topic": "algorithms",
+ "name": "Binary search",
+ "aka": [
+  "Half-interval search",
+  "Binary chop"
+ ],
+ "when": "later",
+ "say": "Keep halving the list until I find it",
+ "what": "Looks at the middle of a sorted list and throws away the half that can’t hold the answer, again and again. A million items take about 20 checks. On an unsorted list it can give wrong answers.",
+ "seen": "git bisect uses it to find the commit that added a bug.",
+ "tell": "To find a value or an insert position in a long sorted list, use binary search, preferably your language’s built-in or a tested library, not a hand-written loop. Keep the list sorted by the same rule you search by, and test empty, first, last and missing values.",
+ "words": "halve divide sorted list find fast lookup bisect guess the number half interval",
+ "image": "pictures/binary-search.svg",
+ "try": {
+  "off": "pictures/binary-search-off.svg",
+  "on": "pictures/binary-search-on.svg",
+  "see": "Both find 67. Off checks one box at a time. On halves what is left."
+ },
+ "url": "https://en.wikipedia.org/wiki/Binary_search",
+ "ready": [
+  {
+   "name": "d3-array",
+   "by": "Mike Bostock and D3 team",
+   "url": "https://d3js.org/d3-array/bisect",
+   "code": "https://github.com/d3/d3-array",
+   "licence": "ISC",
+   "note": "JavaScript. bisect finds the right spot."
+  }
+ ],
+ "links": [
+  "git-bisect",
+  "hash-table",
+  "big-o"
+ ],
+ "colour": "#a793f5"
+}

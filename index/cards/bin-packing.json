@@ -1,0 +1,33 @@
+{
+ "id": "bin-packing",
+ "topic": "algorithms",
+ "name": "Bin packing",
+ "when": "later",
+ "say": "Fit all these into the fewest boxes",
+ "what": "Places items of different sizes into as few equal containers as possible. Finding the very best packing gets impractically slow as items grow, so programs use good rules of thumb that can miss it.",
+ "tell": "Start with first-fit decreasing: sort items largest first and put each in the first container with room. If the result must be optimal or has extra rules, use a solver, give it a time limit and keep the best answer found.",
+ "words": "packing boxes containers fit items capacity trucks cutting stock arrange sizes",
+ "image": "pictures/bin-packing.svg",
+ "try": {
+  "off": "pictures/bin-packing-off.svg",
+  "on": "pictures/bin-packing-on.svg",
+  "see": "Same six items. Off, packed as they come. On, biggest first: one box fewer."
+ },
+ "url": "https://en.wikipedia.org/wiki/Bin_packing_problem",
+ "ready": [
+  {
+   "name": "OR-Tools",
+   "by": "Google",
+   "url": "https://developers.google.com/optimization/pack/bin_packing",
+   "code": "https://github.com/google/or-tools",
+   "licence": "Apache-2.0",
+   "note": "Python, C++, Java, C#. Exact solving."
+  }
+ ],
+ "links": [
+  "constraint-solver",
+  "greedy-algorithm",
+  "dynamic-programming"
+ ],
+ "colour": "#a793f5"
+}

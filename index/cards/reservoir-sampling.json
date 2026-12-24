@@ -1,0 +1,18 @@
+{
+ "id": "reservoir-sampling",
+ "topic": "algorithms",
+ "name": "Reservoir sampling",
+ "when": "later",
+ "say": "Pick fair winners from an endless stream",
+ "what": "Keeps a random handful from data arriving one item at a time, even when you don’t know how many are coming. Every item gets an equal chance. Items you didn’t keep are gone for good.",
+ "tell": "To sample k items from a stream of unknown length, keep the first k; for item number i after that, pick a random whole number from 1 to i and, if it is k or less, put the new item in that place among the kept ones. Memory stays at k items.",
+ "words": "random sample stream unknown size pick k fair lottery logs",
+ "image": "pictures/reservoir-sampling.svg",
+ "url": "https://en.wikipedia.org/wiki/Reservoir_sampling",
+ "links": [
+  "fisher-yates-shuffle",
+  "sortition",
+  "spot-check"
+ ],
+ "colour": "#a793f5"
+}

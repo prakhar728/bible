@@ -1,0 +1,33 @@
+{
+ "id": "priority-queue",
+ "topic": "algorithms",
+ "name": "Priority queue",
+ "when": "later",
+ "say": "Always give me the most urgent one next",
+ "what": "A waiting line where the most important item leaves first, whatever order it arrived in. It is usually built with a heap, which is quick to add to but not fully sorted. Low-priority items can wait forever.",
+ "tell": "When the next job should be the smallest, soonest or most urgent one, use a priority queue (a binary heap) instead of re-sorting the list after each change. State whether low or high numbers win, and decide how ties and long-waiting items are handled.",
+ "words": "heap min heap max heap urgent first scheduler triage top item next job",
+ "image": "pictures/priority-queue.svg",
+ "try": {
+  "off": "pictures/priority-queue-off.svg",
+  "on": "pictures/priority-queue-on.svg",
+  "see": "The one with “!” arrives last. Off, they wait their turn. On, they go next."
+ },
+ "url": "https://en.wikipedia.org/wiki/Priority_queue",
+ "ready": [
+  {
+   "name": "TinyQueue",
+   "by": "Volodymyr Agafonkin",
+   "url": "https://github.com/mourner/tinyqueue",
+   "code": "https://github.com/mourner/tinyqueue",
+   "licence": "ISC",
+   "note": "Very small binary heap for JavaScript."
+  }
+ ],
+ "links": [
+  "fifo-queue",
+  "dijkstra",
+  "stack"
+ ],
+ "colour": "#a793f5"
+}

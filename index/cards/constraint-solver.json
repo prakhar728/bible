@@ -1,0 +1,39 @@
+{
+ "id": "constraint-solver",
+ "topic": "algorithms",
+ "name": "Constraint solver",
+ "aka": [
+  "Constraint programming"
+ ],
+ "when": "later",
+ "say": "Make a timetable that breaks no rules",
+ "what": "You state the rules and the program searches for values that satisfy them all, for rotas, timetables or puzzles. Big problems can take very long, and rules that clash leave no answer at all.",
+ "tell": "For rotas, seating or timetables, don’t hand-write the search: list the variables, their allowed values, the must rules and the nice-to-haves, and give them to a solver with a time limit. Report clearly when no solution exists.",
+ "words": "constraint programming schedule roster shifts rules satisfy auto planner sat",
+ "image": "pictures/constraint-solver.svg",
+ "url": "https://en.wikipedia.org/wiki/Constraint_programming",
+ "ready": [
+  {
+   "name": "OR-Tools",
+   "by": "Google",
+   "url": "https://developers.google.com/optimization/cp",
+   "code": "https://github.com/google/or-tools",
+   "licence": "Apache-2.0",
+   "note": "Python, C++, Java, C#. CP-SAT solver."
+  },
+  {
+   "name": "Timefold Solver",
+   "by": "Timefold",
+   "url": "https://solver.timefold.ai",
+   "code": "https://github.com/TimefoldAI/timefold-solver",
+   "licence": "Apache-2.0",
+   "note": "Java, Kotlin. Also sells paid editions."
+  }
+ ],
+ "links": [
+  "backtracking",
+  "bin-packing",
+  "simulated-annealing"
+ ],
+ "colour": "#a793f5"
+}

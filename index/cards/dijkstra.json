@@ -1,0 +1,34 @@
+{
+ "id": "dijkstra",
+ "topic": "algorithms",
+ "name": "Dijkstra’s algorithm",
+ "when": "later",
+ "say": "Find the cheapest way from here to there",
+ "what": "Finds the lowest-total-cost path when each step has its own cost, such as distance or time. It always expands the cheapest place reached so far. It doesn’t work with negative costs.",
+ "seen": "Network routing protocols such as OSPF are built on it.",
+ "tell": "For cheapest routes where steps have different costs of zero or more, use Dijkstra’s algorithm with a priority queue, and record each node’s previous node to rebuild the route. If all steps cost the same, breadth-first search is enough.",
+ "words": "shortest path route weighted graph cheapest distance map navigation cost",
+ "image": "pictures/dijkstra.svg",
+ "try": {
+  "off": "pictures/dijkstra-off.svg",
+  "on": "pictures/dijkstra-on.svg",
+  "see": "The fewest-hops route costs 9. On, the longer-looking route costs only 6."
+ },
+ "url": "https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm",
+ "ready": [
+  {
+   "name": "graphology",
+   "by": "Guillaume Plique",
+   "url": "https://graphology.github.io/standard-library/shortest-path",
+   "code": "https://github.com/graphology/graphology",
+   "licence": "MIT",
+   "note": "JavaScript. Has Dijkstra and A*."
+  }
+ ],
+ "links": [
+  "pathfinding",
+  "graph-traversal",
+  "priority-queue"
+ ],
+ "colour": "#a793f5"
+}

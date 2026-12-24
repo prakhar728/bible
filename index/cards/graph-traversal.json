@@ -1,0 +1,31 @@
+{
+ "id": "graph-traversal",
+ "topic": "algorithms",
+ "name": "Graph traversal",
+ "aka": [
+  "Graph search"
+ ],
+ "when": "later",
+ "say": "Visit everything that’s connected",
+ "what": "Walks from one point to all the others linked to it. Breadth-first checks near neighbours first; depth-first follows one path to its end. Remember what you visited, or a loop can trap you.",
+ "tell": "To explore linked things (friends, pages, grid squares), keep a set of visited items. Use breadth-first with a queue when you need the fewest steps, and depth-first with a stack to follow whole paths. For very large data, set a depth limit.",
+ "words": "bfs dfs breadth-first depth-first connected nodes crawl flood fill neighbours network",
+ "image": "pictures/graph-traversal.svg",
+ "url": "https://en.wikipedia.org/wiki/Graph_traversal",
+ "ready": [
+  {
+   "name": "graphology",
+   "by": "Guillaume Plique",
+   "url": "https://graphology.github.io/standard-library/traversal",
+   "code": "https://github.com/graphology/graphology",
+   "licence": "MIT",
+   "note": "JavaScript graphs with BFS and DFS."
+  }
+ ],
+ "links": [
+  "dijkstra",
+  "tree",
+  "union-find"
+ ],
+ "colour": "#a793f5"
+}

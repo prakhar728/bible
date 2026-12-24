@@ -1,0 +1,37 @@
+{
+ "id": "topological-sort",
+ "topic": "algorithms",
+ "name": "Topological sort",
+ "aka": [
+  "Topological ordering"
+ ],
+ "when": "later",
+ "say": "Order tasks so nothing comes too early",
+ "what": "Lines up tasks so each one comes after everything it depends on. There can be several valid orders. If two tasks need each other, directly or through others, no order exists.",
+ "seen": "Spreadsheets need it to know which formula to work out first.",
+ "tell": "Model tasks and “needs” links as a directed graph and sort it topologically (Python: graphlib.TopologicalSorter). Detect cycles and show which items form one instead of failing silently. Items with no links between them may run in parallel.",
+ "words": "dependencies order of tasks prerequisites build order dag before after",
+ "image": "pictures/topological-sort.svg",
+ "try": {
+  "off": "pictures/topological-sort-off.svg",
+  "on": "pictures/topological-sort-on.svg",
+  "see": "Same four chores. Off, done as listed, three fail. On, each waits its turn."
+ },
+ "url": "https://en.wikipedia.org/wiki/Topological_sorting",
+ "ready": [
+  {
+   "name": "graphology",
+   "by": "Guillaume Plique",
+   "url": "https://graphology.github.io/standard-library/dag",
+   "code": "https://github.com/graphology/graphology",
+   "licence": "MIT",
+   "note": "JavaScript. Sorts and detects cycles."
+  }
+ ],
+ "links": [
+  "graph-traversal",
+  "job-queue",
+  "backtracking"
+ ],
+ "colour": "#a793f5"
+}

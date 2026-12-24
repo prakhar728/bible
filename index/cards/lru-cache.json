@@ -1,0 +1,40 @@
+{
+ "id": "lru-cache",
+ "topic": "algorithms",
+ "name": "LRU cache",
+ "aka": [
+  "Least recently used"
+ ],
+ "when": "later",
+ "say": "When it’s full, drop what’s gone unused",
+ "what": "A size-limited store that, when full, throws out the item used longest ago. It works well when recent things get asked for again. One big pass over everything can flush out the useful items.",
+ "seen": "Redis can be set to evict the least recently used keys.",
+ "tell": "Cap in-memory caches with least-recently-used eviction: set a maximum number of entries or bytes, count both reads and writes as use, and add an expiry time if data can go stale. Use a tested library.",
+ "words": "least recently used eviction full memory limit evict oldest unused keep recent",
+ "image": "pictures/lru-cache.svg",
+ "url": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
+ "ready": [
+  {
+   "name": "lru-cache",
+   "by": "Isaac Z. Schlueter",
+   "url": "https://github.com/isaacs/node-lru-cache",
+   "code": "https://github.com/isaacs/node-lru-cache",
+   "licence": "BlueOak-1.0.0",
+   "note": "JavaScript. Limits by count or size."
+  },
+  {
+   "name": "golang-lru",
+   "by": "HashiCorp",
+   "url": "https://github.com/hashicorp/golang-lru",
+   "code": "https://github.com/hashicorp/golang-lru",
+   "licence": "MPL-2.0",
+   "note": "Go. Fixed size, safe across threads."
+  }
+ ],
+ "links": [
+  "cache",
+  "memoization",
+  "cache-invalidation"
+ ],
+ "colour": "#a793f5"
+}
