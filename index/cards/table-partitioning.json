@@ -1,0 +1,26 @@
+{
+ "id": "table-partitioning",
+ "topic": "data-pipelines",
+ "name": "Table partitioning",
+ "aka": [
+  "Partitioning"
+ ],
+ "when": "later",
+ "say": "Split my giant table up by month",
+ "what": "Cuts one huge table into pieces, often by month, while you still use it as one. Asking for one month skips the other pieces; a question that names no date may get no faster.",
+ "tell": "Partition only very large tables; PostgreSQL's rule of thumb is bigger than the server's memory. Pick the column most queries filter on, often the date, create upcoming partitions ahead of time, and remove old data by dropping whole partitions. Check the query plan.",
+ "words": "partition big table by date range pruning slow queries old data split monthly",
+ "image": "pictures/table-partitioning.svg",
+ "try": {
+  "off": "pictures/table-partitioning-off.svg",
+  "on": "pictures/table-partitioning-on.svg",
+  "see": "Asking for March. Off, every row is read. On, only March’s piece is."
+ },
+ "links": [
+  "sharding",
+  "index",
+  "data-retention"
+ ],
+ "url": "https://www.postgresql.org/docs/current/ddl-partitioning.html",
+ "colour": "#56c7c0"
+}

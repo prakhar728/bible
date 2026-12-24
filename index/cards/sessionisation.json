@@ -1,0 +1,26 @@
+{
+ "id": "sessionisation",
+ "topic": "data-pipelines",
+ "name": "Sessionisation",
+ "aka": [
+  "Sessionization"
+ ],
+ "when": "later",
+ "say": "Group all these clicks into visits",
+ "what": "Cuts one person's string of clicks and taps into separate visits, usually starting a new one after a quiet spell. How long counts as quiet is a choice, so visit numbers differ between tools.",
+ "tell": "Order events by user and time and start a new session after a gap of inactivity (Google Analytics uses 30 minutes by default; start there). Handle late events and time zones, and write the rule down where the numbers are shown.",
+ "words": "sessionization visits grouping clicks inactivity timeout session length events 30 minutes",
+ "image": "pictures/sessionisation.svg",
+ "try": {
+  "off": "pictures/sessionisation-off.svg",
+  "on": "pictures/sessionisation-on.svg",
+  "see": "The same clicks. On, long quiet gaps split them into three visits."
+ },
+ "links": [
+  "product-analytics",
+  "web-analytics",
+  "tracking-plan"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Session_(web_analytics)",
+ "colour": "#56c7c0"
+}

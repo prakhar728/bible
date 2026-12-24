@@ -1,0 +1,49 @@
+{
+ "id": "workflow-orchestrator",
+ "topic": "data-pipelines",
+ "name": "Workflow orchestrator",
+ "when": "later",
+ "say": "Run the jobs in order and flag any failure",
+ "what": "A tool that runs a set of automatic tasks in the right order and on time, tries again when one fails, and tells someone. It's another system to look after; one small task only needs a timer.",
+ "tell": "Declare which job depends on which, so nothing starts before its input is ready. Give each a retry limit and a timeout, make reruns safe, pass the date being processed as an input, and alert a named person on failure.",
+ "words": "orchestration scheduler dag pipeline jobs dependencies airflow dagster prefect nightly retries",
+ "image": "pictures/workflow-orchestrator.svg",
+ "try": {
+  "off": "pictures/workflow-orchestrator-off.svg",
+  "on": "pictures/workflow-orchestrator-on.svg",
+  "see": "The report needs the load to finish. Off, the clock starts it too soon."
+ },
+ "links": [
+  "cron-job",
+  "data-pipeline",
+  "backfill"
+ ],
+ "url": "https://airflow.apache.org/docs/apache-airflow/stable/index.html",
+ "ready": [
+  {
+   "name": "Airflow",
+   "by": "Apache Software Foundation",
+   "url": "https://airflow.apache.org",
+   "code": "https://github.com/apache/airflow",
+   "licence": "Apache-2.0",
+   "note": "Python. Schedules, retries and backfills."
+  },
+  {
+   "name": "Dagster",
+   "by": "Dagster Labs",
+   "url": "https://docs.dagster.io",
+   "code": "https://github.com/dagster-io/dagster",
+   "licence": "Apache-2.0",
+   "note": "Python. Built around the tables you make."
+  },
+  {
+   "name": "Prefect",
+   "by": "Prefect",
+   "url": "https://docs.prefect.io",
+   "code": "https://github.com/PrefectHQ/prefect",
+   "licence": "Apache-2.0",
+   "note": "Python functions become tracked jobs."
+  }
+ ],
+ "colour": "#56c7c0"
+}

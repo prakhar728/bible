@@ -1,0 +1,33 @@
+{
+ "id": "data-lineage",
+ "topic": "data-pipelines",
+ "name": "Data lineage",
+ "when": "later",
+ "say": "Where did this number come from?",
+ "what": "A map of the path data takes from its sources, through each step, to a report. It helps you trace a wrong figure and see what a change will break. Steps done by hand are easy to miss.",
+ "tell": "For each report table, record which tables and jobs feed it, generated from the code or job runs where possible, not drawn by hand. Before renaming or removing a column, list everything downstream that uses it.",
+ "words": "trace source origin provenance upstream downstream chain map impact of change audit",
+ "image": "pictures/data-lineage.svg",
+ "try": {
+  "off": "pictures/data-lineage-off.svg",
+  "on": "pictures/data-lineage-on.svg",
+  "see": "Follow the total back. On, the path lights up, step by step, to where it began."
+ },
+ "links": [
+  "data-catalog",
+  "dbt",
+  "data-pipeline"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Data_lineage",
+ "ready": [
+  {
+   "name": "OpenLineage",
+   "by": "OpenLineage project",
+   "url": "https://openlineage.io/docs/",
+   "code": "https://github.com/OpenLineage/OpenLineage",
+   "licence": "Apache-2.0",
+   "note": "A standard your jobs report lineage in."
+  }
+ ],
+ "colour": "#56c7c0"
+}

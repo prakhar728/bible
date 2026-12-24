@@ -1,0 +1,33 @@
+{
+ "id": "backfill",
+ "topic": "data-pipelines",
+ "name": "Backfill",
+ "when": "later",
+ "say": "Fill in the old days we missed",
+ "what": "Going back to run an automatic task for past days, to fill a gap or redo old figures with a new rule. It can slow other work, or count things twice if the task isn't safe to repeat.",
+ "tell": "Make the job take a date range and replace that period's rows instead of appending. Dry-run first, process in small chunks with a limit on how many run at once, check totals afterwards, and don't resend emails or other side effects.",
+ "words": "rerun history past dates missing data reprocess gap recompute old records catch up",
+ "image": "pictures/backfill.svg",
+ "try": {
+  "off": "pictures/backfill-off.svg",
+  "on": "pictures/backfill-on.svg",
+  "see": "Three days are missing. On, the job goes back and fills them in."
+ },
+ "links": [
+  "workflow-orchestrator",
+  "idem",
+  "data-pipeline"
+ ],
+ "url": "https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/backfill.html",
+ "ready": [
+  {
+   "name": "Airflow",
+   "by": "Apache Software Foundation",
+   "url": "https://airflow.apache.org",
+   "code": "https://github.com/apache/airflow",
+   "licence": "Apache-2.0",
+   "note": "Python. Schedules, retries and backfills."
+  }
+ ],
+ "colour": "#56c7c0"
+}

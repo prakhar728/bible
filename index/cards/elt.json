@@ -1,0 +1,31 @@
+{
+ "id": "elt",
+ "topic": "data-pipelines",
+ "name": "ELT",
+ "aka": [
+  "Extract, load, transform"
+ ],
+ "when": "either",
+ "say": "Load it raw first, clean it up later",
+ "what": "Short for extract, load, transform: copy data into the report database (the warehouse) just as it is, then clean it there. You can redo the cleaning later, but private details get stored too.",
+ "tell": "Load source data unchanged into a raw area, then build cleaned tables from it with versioned SQL that can be rerun. Restrict access to the raw area, drop or mask personal fields you don't need before loading, and set how long raw data is kept.",
+ "words": "extract load transform raw data ingestion copy first etl order pipeline step",
+ "image": "pictures/elt.svg",
+ "links": [
+  "data-pipeline",
+  "dbt",
+  "data-warehouse"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Extract,_load,_transform",
+ "ready": [
+  {
+   "name": "dlt",
+   "by": "dltHub",
+   "url": "https://dlthub.com/docs",
+   "code": "https://github.com/dlt-hub/dlt",
+   "licence": "Apache-2.0",
+   "note": "Python library for extracting and loading."
+  }
+ ],
+ "colour": "#56c7c0"
+}

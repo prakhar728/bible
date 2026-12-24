@@ -1,0 +1,36 @@
+{
+ "id": "stream-processing",
+ "topic": "data-pipelines",
+ "name": "Stream processing",
+ "aka": [
+  "Event stream processing"
+ ],
+ "when": "later",
+ "say": "Update the totals the second things happen",
+ "what": "Updates figures as each sale or click arrives, instead of once a night. They stay fresh, but things that arrive late or twice are harder to get right.",
+ "tell": "Use it only if minutes of delay really matter; otherwise run a scheduled job. Count by the time the event happened, decide how late an event may arrive, make handling a repeat harmless, and be able to replay past events to rebuild totals.",
+ "words": "real time streaming live events continuous flink kafka instant totals realtime analytics",
+ "image": "pictures/stream-processing.svg",
+ "try": {
+  "off": "pictures/stream-processing-off.svg",
+  "on": "pictures/stream-processing-on.svg",
+  "see": "Same events arriving. Off, the total waits for the batch. On, it ticks with each one."
+ },
+ "links": [
+  "batch-processing",
+  "exactly-once-processing",
+  "event-replay"
+ ],
+ "url": "https://nightlies.apache.org/flink/flink-docs-stable/docs/learn-flink/overview/",
+ "ready": [
+  {
+   "name": "Apache Flink",
+   "by": "Apache Software Foundation",
+   "url": "https://flink.apache.org",
+   "code": "https://github.com/apache/flink",
+   "licence": "Apache-2.0",
+   "note": "Java and SQL. Built for big, nonstop flows."
+  }
+ ],
+ "colour": "#56c7c0"
+}

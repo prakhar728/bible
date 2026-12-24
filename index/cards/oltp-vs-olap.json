@@ -1,0 +1,23 @@
+{
+ "id": "oltp-vs-olap",
+ "topic": "data-pipelines",
+ "name": "OLTP vs OLAP",
+ "when": "later",
+ "say": "Should reports and orders share a database?",
+ "what": "OLTP is everyday work made of many small saves, like taking orders. OLAP is a few huge questions over years of history. Run both on one database and each can slow the other.",
+ "tell": "Keep the app on a transactional database. When reports get heavy, run them elsewhere: first a read replica or saved summaries, later a warehouse or column store. Measure which queries are slow before moving anything.",
+ "words": "transactional versus analytical database slow reports heavy queries production analytics workload",
+ "image": "pictures/oltp-vs-olap.svg",
+ "try": {
+  "off": "pictures/oltp-vs-olap-off.svg",
+  "on": "pictures/oltp-vs-olap-on.svg",
+  "see": "A big report runs. Off, orders pile up behind it. On, it reads a copy."
+ },
+ "links": [
+  "read-replica",
+  "data-warehouse",
+  "columnar-storage"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Online_transaction_processing",
+ "colour": "#56c7c0"
+}

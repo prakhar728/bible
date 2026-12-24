@@ -1,0 +1,31 @@
+{
+ "id": "dbt",
+ "topic": "data-pipelines",
+ "name": "dbt",
+ "aka": [
+  "data build tool"
+ ],
+ "when": "either",
+ "say": "Turn raw records into tidy report tables",
+ "what": "A tool where you describe each report table as a request to the database, written in SQL, and it builds them in the right order, with checks and notes. It tidies data you already have; it doesn't fetch it.",
+ "tell": "dbt: keep one SELECT per model file, refer to other models with ref() so build order is worked out, layer raw-cleanup models under report models, add tests on keys, and run it all from version control. Load the raw data with a separate tool.",
+ "words": "sql models transform analytics engineering data build tool jinja report queries dbt core",
+ "image": "pictures/dbt.svg",
+ "links": [
+  "elt",
+  "data-quality-test",
+  "data-lineage"
+ ],
+ "url": "https://docs.getdbt.com/docs/introduction",
+ "ready": [
+  {
+   "name": "dbt",
+   "by": "dbt Labs",
+   "url": "https://docs.getdbt.com/docs/introduction",
+   "code": "https://github.com/dbt-labs/dbt",
+   "licence": "Apache-2.0",
+   "note": "Code is Apache; the usual install is not."
+  }
+ ],
+ "colour": "#56c7c0"
+}

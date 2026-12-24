@@ -1,0 +1,18 @@
+{
+ "id": "star-schema",
+ "topic": "data-pipelines",
+ "name": "Star schema",
+ "when": "later",
+ "say": "How should I lay out tables for reports?",
+ "what": "A way to lay out report tables: one long list of events, such as sales, in the middle, and lists of customers, products and dates around it. Easy to filter and total, but some details repeat on purpose.",
+ "tell": "Model reporting tables as a star: one fact table per business process, joined by ID to flat dimension tables, including a date table. State the grain of each fact table. Keep the app's own database design separate from this.",
+ "words": "reporting data model dimensions facts dimensional modelling kimball snowflake layout tables",
+ "image": "pictures/star-schema.svg",
+ "links": [
+  "fact-table",
+  "normalization",
+  "data-warehouse"
+ ],
+ "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+ "colour": "#56c7c0"
+}

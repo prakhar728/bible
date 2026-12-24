@@ -1,0 +1,36 @@
+{
+ "id": "data-quality-test",
+ "topic": "data-pipelines",
+ "name": "Data quality test",
+ "aka": [
+  "Data test"
+ ],
+ "when": "now",
+ "say": "Warn me when the numbers look broken",
+ "what": "Automatic checks on the information itself, such as no missing customer numbers, no order counted twice and no impossible values. Passing only proves what you thought to check.",
+ "tell": "After each load, test that IDs are present and unique, required fields are filled, values are within allowed lists or ranges, links between tables match, and the newest row is recent. On failure, alert an owner and keep the bad data out of reports.",
+ "words": "data test validation checks expectations freshness nulls duplicates bad rows monitoring great expectations",
+ "image": "pictures/data-quality-test.svg",
+ "try": {
+  "off": "pictures/data-quality-test-off.svg",
+  "on": "pictures/data-quality-test-on.svg",
+  "see": "One row has a hole in it. On, the check stops it before it reaches the chart."
+ },
+ "links": [
+  "data-pipeline",
+  "tracking-plan",
+  "dbt"
+ ],
+ "url": "https://docs.getdbt.com/docs/build/data-tests",
+ "ready": [
+  {
+   "name": "GX Core",
+   "by": "Fivetran",
+   "url": "https://docs.greatexpectations.io/docs/core/introduction/",
+   "code": "https://github.com/fivetran/great_expectations",
+   "licence": "Apache-2.0",
+   "note": "Python. Readable checks with reports."
+  }
+ ],
+ "colour": "#56c7c0"
+}

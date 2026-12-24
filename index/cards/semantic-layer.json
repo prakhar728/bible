@@ -1,0 +1,37 @@
+{
+ "id": "semantic-layer",
+ "topic": "data-pipelines",
+ "name": "Semantic layer",
+ "aka": [
+  "Metrics layer",
+  "Headless BI"
+ ],
+ "when": "later",
+ "say": "Why do two reports show different revenue?",
+ "what": "One place that defines what words like revenue or active user mean, so every chart and tool works them out the same way. People still have to agree on the definition first.",
+ "tell": "Define each key metric once, in code: its name in plain words, the formula, the time column, the filters (refunds, test accounts) and an owner. Make dashboards and reports read that definition instead of rewriting the query.",
+ "words": "metric definitions single source revenue mismatch headless bi kpi consistent numbers business terms",
+ "image": "pictures/semantic-layer.svg",
+ "try": {
+  "off": "pictures/semantic-layer-off.svg",
+  "on": "pictures/semantic-layer-on.svg",
+  "see": "Two reports, one word. On, both use the same definition and agree."
+ },
+ "links": [
+  "business-intelligence",
+  "dbt",
+  "single-source-of-truth"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Semantic_layer",
+ "ready": [
+  {
+   "name": "MetricFlow",
+   "by": "dbt Labs",
+   "url": "https://docs.getdbt.com/docs/build/about-metricflow",
+   "code": "https://github.com/dbt-labs/metricflow",
+   "licence": "Apache-2.0",
+   "note": "Define metrics once, get the SQL."
+  }
+ ],
+ "colour": "#56c7c0"
+}

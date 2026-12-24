@@ -1,0 +1,36 @@
+{
+ "id": "columnar-storage",
+ "topic": "data-pipelines",
+ "name": "Columnar storage",
+ "aka": [
+  "Column-oriented storage"
+ ],
+ "when": "later",
+ "say": "Add up one column without reading it all",
+ "what": "Saves a table one column at a time instead of one row at a time, so adding up prices reads only the prices. Looking up or changing one whole record is usually slower.",
+ "tell": "For large tables that are mostly read and summed, use a column-oriented store or file format. Select only the columns needed, and load in batches rather than one row at a time. Keep record-by-record app data in a row-oriented database.",
+ "words": "column store oriented database fast aggregates sum analytics clickhouse compression rows versus columns",
+ "image": "pictures/columnar-storage.svg",
+ "try": {
+  "off": "pictures/columnar-storage-off.svg",
+  "on": "pictures/columnar-storage-on.svg",
+  "see": "Summing prices. Off, every cell is read. On, only the price column."
+ },
+ "links": [
+  "parquet",
+  "oltp-vs-olap",
+  "duckdb"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Data_orientation",
+ "ready": [
+  {
+   "name": "ClickHouse",
+   "by": "ClickHouse",
+   "url": "https://clickhouse.com/docs/",
+   "code": "https://github.com/ClickHouse/ClickHouse",
+   "licence": "Apache-2.0",
+   "note": "A fast column-store database server."
+  }
+ ],
+ "colour": "#56c7c0"
+}

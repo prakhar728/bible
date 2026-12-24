@@ -1,0 +1,26 @@
+{
+ "id": "slowly-changing-dimension",
+ "topic": "data-pipelines",
+ "name": "Slowly changing dimension",
+ "aka": [
+  "SCD"
+ ],
+ "when": "later",
+ "say": "Remember where a customer used to live",
+ "what": "Deciding what happens when a detail changes, like a customer's city. “Type 2” adds a new dated line, so old sales keep the old city. “Type 1” writes over it, so past reports change too.",
+ "tell": "For each descriptive field, decide whether old reports must show the old value. If so, use Type 2: add a row with valid-from and valid-to dates, mark the current one, and have each sale point to the row that was true at the time. Otherwise overwrite.",
+ "words": "scd type 2 history old values changed address keep past versions dimension table effective date",
+ "image": "pictures/slowly-changing-dimension.svg",
+ "try": {
+  "off": "pictures/slowly-changing-dimension-off.svg",
+  "on": "pictures/slowly-changing-dimension-on.svg",
+  "see": "Ana moves to Rome. Off, the old sales move too. On, they stay in Paris."
+ },
+ "links": [
+  "star-schema",
+  "fact-table",
+  "elog"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Slowly_changing_dimension",
+ "colour": "#56c7c0"
+}
