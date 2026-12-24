@@ -1,0 +1,54 @@
+{
+ "id": "scrapy",
+ "topic": "web-scraping",
+ "name": "Scrapy",
+ "when": "either",
+ "say": "A sturdy Python kit for crawling sites",
+ "what": "A Python framework for collectors: it queues links, skips repeats, retries and saves results. You write small classes called spiders. It does not run a page’s JavaScript by itself.",
+ "tell": "Use 2.20.0 or newer. scrapy startproject turns on ROBOTSTXT_OBEY, one request at a time per site and a 1 second delay; keep these. Set USER_AGENT to your name and contact. Use AutoThrottle, and the HTTP cache while developing.",
+ "words": "spider framework crawler library zyte large crawl",
+ "image": "pictures/scrapy.svg",
+ "url": "https://docs.scrapy.org/en/latest/intro/tutorial.html",
+ "ready": [
+  {
+   "name": "Scrapy",
+   "by": "Zyte and contributors",
+   "url": "https://www.scrapy.org/",
+   "code": "https://github.com/scrapy/scrapy",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Use 2.20.0 or newer."
+  }
+ ],
+ "links": [
+  "web-scraper",
+  "cheerio",
+  "crawlee"
+ ],
+ "pick": "Python, many pages. The usual first choice.",
+ "colour": "#56c7c0",
+ "next": [
+  {
+   "ask": "How will you point at the data?",
+   "of": [
+    "css-selector",
+    "css-xpath-selector",
+    "structured-data-extract"
+   ]
+  },
+  {
+   "ask": "Pages fill in with JavaScript?",
+   "of": [
+    "hidden-json-api",
+    "playwright-scraping"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will it avoid repeat work?",
+   "of": [
+    "deduplicate-crawl",
+    "incremental-crawl"
+   ]
+  }
+ ]
+}

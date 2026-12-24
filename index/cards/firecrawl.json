@@ -1,0 +1,39 @@
+{
+ "id": "firecrawl",
+ "topic": "web-scraping",
+ "name": "Firecrawl",
+ "when": "either",
+ "say": "Give me any page as clean text for my AI",
+ "what": "A service that fetches or crawls sites and returns Markdown or fields, for AI apps. Use the paid cloud or run it yourself. The two differ in features. The server code is AGPL, the SDKs MIT.",
+ "tell": "The cloud uses proxies and by default retries refused pages with stronger ones: set proxy to \"basic\" and leave them off. Self-host: v2.11.32 or newer; in Firecrawl Local set FIRECRAWL_CLOUD=off. Keep robots.txt on, only fetch what the terms allow, and stop on a refusal.",
+ "words": "llm scraping api crawl for agents hosted service",
+ "image": "pictures/firecrawl.svg",
+ "url": "https://docs.firecrawl.dev/introduction",
+ "ready": [
+  {
+   "name": "Firecrawl",
+   "by": "Firecrawl",
+   "url": "https://www.firecrawl.dev/",
+   "code": "https://github.com/firecrawl/firecrawl",
+   "licence": "AGPL-3.0",
+   "note": "AGPL. Cloud or self-host (v2.11.32+)."
+  }
+ ],
+ "links": [
+  "web-scraper",
+  "crawl4ai",
+  "llm-extraction"
+ ],
+ "pick": "You would rather call a service than run crawlers.",
+ "colour": "#56c7c0",
+ "next": [
+  {
+   "ask": "Want set fields, not just text?",
+   "of": [
+    "llm-extraction",
+    "extraction-schema"
+   ],
+   "maybe": true
+  }
+ ]
+}

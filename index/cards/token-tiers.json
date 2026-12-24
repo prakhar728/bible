@@ -1,0 +1,37 @@
+{
+ "id": "token-tiers",
+ "topic": "design-systems",
+ "name": "Token tiers",
+ "when": "later",
+ "say": "Change the button colour, not every pink",
+ "what": "Tokens in layers: raw values (pink 500), then names for a job (action colour), then sometimes names for one part (button background). You repoint a middle name without repainting everything. Too many layers get hard to follow.",
+ "tell": "Keep two layers to start: primitive tokens hold raw values, semantic tokens name a purpose and point to a primitive. Screens and components use only semantic names. Add component tokens only where one part must differ. Never let a component read a primitive directly.",
+ "words": "primitive global alias semantic layers reference levels naming",
+ "image": "pictures/token-tiers.svg",
+ "url": "https://spectrum.adobe.com/page/design-tokens/",
+ "links": [
+  "design-tokens",
+  "semantic-colours",
+  "multi-brand-theme"
+ ],
+ "aka": [
+  "Global and alias tokens"
+ ],
+ "try": {
+  "off": "pictures/token-tiers-off.svg",
+  "on": "pictures/token-tiers-on.svg",
+  "see": "The paint changes. On, all three follow, because they point at one name."
+ },
+ "next": [
+  {
+   "ask": "Where will designers edit them?",
+   "of": [
+    "figma-variables",
+    "tokens-studio",
+    "penpot"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

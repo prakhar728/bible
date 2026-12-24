@@ -1,0 +1,19 @@
+{
+ "id": "hidden-json-api",
+ "topic": "web-scraping",
+ "name": "Page data request",
+ "when": "either",
+ "say": "The page loads its data separately",
+ "what": "Some pages fetch their content as JSON after loading, and you can see that request in the browser’s network tab. It is tidy, but undocumented: it can change without notice, and seeing it is not permission.",
+ "tell": "In developer tools, watch Network, Fetch/XHR. Use only requests a public page makes without signing in, and only if the terms allow it. Don’t borrow keys or tokens. Go as slowly as with pages, and handle the shape changing.",
+ "words": "xhr fetch network tab endpoint undocumented internal api ajax",
+ "image": "pictures/hidden-json-api.svg",
+ "url": "https://docs.scrapy.org/en/latest/topics/dynamic-content.html",
+ "links": [
+  "official-api-first",
+  "playwright-scraping",
+  "json"
+ ],
+ "pick": "Lighter than a browser, if the terms allow it.",
+ "colour": "#56c7c0"
+}

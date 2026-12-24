@@ -1,0 +1,33 @@
+{
+ "id": "extraction-schema",
+ "topic": "web-scraping",
+ "name": "Extraction schema",
+ "when": "now",
+ "say": "Get the same neat fields from every page",
+ "what": "A written list of the fields you want, their types and which are required. Results that don’t fit are caught instead of saved. It checks shape, not truth: a wrong price can still look valid.",
+ "tell": "Define the record first, for example with JSON Schema, Pydantic or Zod: names, types, units, currency, source URL and fetch time. Allow null for absent values. Validate every record and set failures aside with a reason.",
+ "words": "data model fields validate shape types record format",
+ "image": "pictures/extraction-schema.svg",
+ "try": {
+  "off": "pictures/extraction-schema-off.svg",
+  "on": "pictures/extraction-schema-on.svg",
+  "see": "Off, odd pieces float loose. On, each value drops into its own slot."
+ },
+ "url": "https://json-schema.org/overview/what-is-jsonschema",
+ "links": [
+  "schema",
+  "structured-output",
+  "data-quality-test"
+ ],
+ "colour": "#56c7c0",
+ "next": [
+  {
+   "ask": "How do you keep it tidy?",
+   "of": [
+    "data-quality-test",
+    "snapshot-raw",
+    "deduplicate-crawl"
+   ]
+  }
+ ]
+}

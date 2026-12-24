@@ -1,0 +1,36 @@
+{
+ "id": "time-travel-debugging",
+ "topic": "debugging-profiling",
+ "name": "Time-travel debugging",
+ "when": "later",
+ "say": "Rewind and see how it got that way",
+ "what": "A tool records one run, then lets you step backwards as well as forwards through it. You start at the crash and walk back to the cause. Recording slows the program and only some languages and computers support it.",
+ "tell": "Record the failing run once, then replay it: stop at the bad value, watch that memory and run in reverse to the line that wrote it. Treat recordings as sensitive, since they can hold memory and file contents.",
+ "words": "reverse backwards replay record rewind step back history",
+ "image": "pictures/time-travel-debugging.svg",
+ "try": {
+  "off": "pictures/time-travel-debugging-off.svg",
+  "on": "pictures/time-travel-debugging-on.svg",
+  "see": "A value goes bad. On, you can walk back to what changed it."
+ },
+ "url": "https://rr-project.org/",
+ "links": [
+  "heisenbug",
+  "debugger-breakpoint",
+  "core-dump"
+ ],
+ "aka": [
+  "Reverse debugging",
+  "Record and replay"
+ ],
+ "next": [
+  {
+   "ask": "Which recorder?",
+   "of": [
+    "rr-debugger",
+    "gdb"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

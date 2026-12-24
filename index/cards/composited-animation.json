@@ -1,0 +1,23 @@
+{
+ "id": "composited-animation",
+ "topic": "web-performance",
+ "name": "Composited animation",
+ "when": "now",
+ "say": "My sliding menu stutters",
+ "what": "Animating only transform and opacity lets the browser move a ready-made layer without laying out the page again, often off the busy main thread. Animating width, top or margin redoes the page on every frame.",
+ "tell": "Animate transform (translate, scale, rotate) and opacity instead of top, left, width, height or margin. Prefer CSS or the Web Animations API. Use will-change sparingly and only after measuring, since each extra layer costs memory.",
+ "words": "gpu smooth transform opacity jank choppy 60fps compositor will-change",
+ "image": "pictures/composited-animation.svg",
+ "try": {
+  "off": "pictures/composited-animation-off.svg",
+  "on": "pictures/composited-animation-on.svg",
+  "see": "While scripts are busy, the box stutters off and glides on."
+ },
+ "url": "https://web.dev/articles/animations-guide",
+ "pick": "Pick this so motion stays smooth while scripts run.",
+ "links": [
+  "main-thread",
+  "web-animations"
+ ],
+ "colour": "#78cc8f"
+}

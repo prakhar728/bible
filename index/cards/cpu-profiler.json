@@ -1,0 +1,40 @@
+{
+ "id": "cpu-profiler",
+ "topic": "debugging-profiling",
+ "name": "CPU profiler",
+ "when": "now",
+ "say": "What’s hogging my processor?",
+ "what": "Measures where processor time goes, usually by looking at the running functions many times a second. It points at the hot spots. It misses time spent waiting on disk, network or locks.",
+ "tell": "Profile a realistic slow case in an optimised build with symbols. Read “self” time and the widest bars, change one thing, then measure again. If the processor is mostly idle, look at waiting time instead.",
+ "words": "hot spot sampling slow cprofile usage high processor",
+ "image": "pictures/cpu-profiler.svg",
+ "try": {
+  "off": "pictures/cpu-profiler-off.svg",
+  "on": "pictures/cpu-profiler-on.svg",
+  "see": "A slow program. On, you see which function takes the time."
+ },
+ "url": "https://en.wikipedia.org/wiki/Profiling_(computer_programming)",
+ "links": [
+  "flame-graph",
+  "off-cpu-analysis",
+  "profiler"
+ ],
+ "aka": [
+  "Sampling profiler"
+ ],
+ "pick": "Pick this when it’s slow and the processor is busy.",
+ "next": [
+  {
+   "ask": "Which one fits your language?",
+   "of": [
+    "chrome-devtools-performance",
+    "py-spy",
+    "pprof",
+    "samply",
+    "async-profiler",
+    "linux-perf"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

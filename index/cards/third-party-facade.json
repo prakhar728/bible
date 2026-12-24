@@ -1,0 +1,36 @@
+{
+ "id": "third-party-facade",
+ "topic": "web-performance",
+ "name": "Click-to-load embed",
+ "when": "later",
+ "say": "The video player slows my whole page",
+ "what": "A lightweight stand-in, such as a thumbnail with a play button, shown instead of the real video, map or chat widget, which loads only when clicked. The first click waits a little, and some phones need extra work to start playing in one tap.",
+ "tell": "Replace heavy embeds with a static preview of the same size, preconnect when the pointer comes near, and swap in the real one on click. Keep it a real button with a label, and test playback on phones.",
+ "words": "facade lite youtube embed placeholder thumbnail chat widget map on demand",
+ "image": "pictures/third-party-facade.svg",
+ "try": {
+  "off": "pictures/third-party-facade-off.svg",
+  "on": "pictures/third-party-facade-on.svg",
+  "see": "Off, the whole player loads up front. On, just a picture until you press play."
+ },
+ "url": "https://developer.chrome.com/docs/lighthouse/performance/third-party-facades",
+ "pick": "Pick this for videos, maps and chat boxes.",
+ "ready": [
+  {
+   "name": "lite-youtube-embed",
+   "by": "Paul Irish",
+   "url": "https://paulirish.github.io/lite-youtube-embed/",
+   "code": "https://github.com/paulirish/lite-youtube-embed",
+   "licence": "Apache-2.0",
+   "note": "A light stand-in for YouTube videos."
+  }
+ ],
+ "links": [
+  "lazy-loading",
+  "embedded-widget"
+ ],
+ "aka": [
+  "Facade"
+ ],
+ "colour": "#78cc8f"
+}

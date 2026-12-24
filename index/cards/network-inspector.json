@@ -1,0 +1,28 @@
+{
+ "id": "network-inspector",
+ "topic": "debugging-profiling",
+ "name": "Network inspector",
+ "when": "now",
+ "say": "See what my app is actually sending",
+ "what": "A list of every request: address, headers, body, reply, status and how long each took. It settles whether the bug is in the sender or the server. A browser’s one shows only that page’s traffic.",
+ "tell": "Open the Network panel, reload, and click the failing request: check the address, status, what was sent and what came back. Keep the log across page loads if needed. Before sharing a HAR export, remove cookies and tokens.",
+ "words": "network tab api calls headers har waterfall failed to fetch",
+ "image": "pictures/network-inspector.svg",
+ "url": "https://developer.chrome.com/docs/devtools/network",
+ "links": [
+  "cors",
+  "chrome-devtools",
+  "wireshark"
+ ],
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "chrome-devtools",
+    "burp-suite",
+    "wireshark"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

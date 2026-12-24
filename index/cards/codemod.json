@@ -1,0 +1,29 @@
+{
+ "id": "codemod",
+ "topic": "design-systems",
+ "name": "Codemod",
+ "when": "later",
+ "say": "Update the old code everywhere for me",
+ "what": "A script that reads source code and rewrites it, for example renaming a prop in hundreds of files. It handles the repetitive cases well. Unusual code gets missed or mangled, so read the diff and run the tests.",
+ "tell": "For a breaking change, ship a codemod that works on the syntax tree, not text search. Run it on a clean branch, review the diff, run tests, and list the cases it cannot handle (JavaScript: jscodeshift).",
+ "words": "automatic upgrade rewrite refactor script rename ast bulk edit",
+ "image": "pictures/codemod.svg",
+ "url": "https://react.dev/blog/2024/04/25/react-19-upgrade-guide",
+ "links": [
+  "component-deprecation",
+  "changelog-components",
+  "regression-test"
+ ],
+ "seen": "React published codemods for upgrading to version 19.",
+ "ready": [
+  {
+   "name": "jscodeshift",
+   "by": "Meta",
+   "url": "https://jscodeshift.com",
+   "code": "https://github.com/meta/jscodeshift",
+   "licence": "MIT",
+   "note": "JavaScript and TypeScript codemod runner."
+  }
+ ],
+ "colour": "#ee8db6"
+}

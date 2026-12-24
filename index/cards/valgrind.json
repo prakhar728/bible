@@ -1,0 +1,22 @@
+{
+ "id": "valgrind",
+ "topic": "debugging-profiling",
+ "name": "Valgrind",
+ "when": "later",
+ "say": "Find memory mistakes without rebuilding",
+ "what": "Runs your compiled program on a simulated processor and reports bad reads and writes, unset values and leaks. Very slow, often 20 to 30 times, and mainly for Linux, not recent Macs.",
+ "tell": "Compile with -g, then valgrind --leak-check=full ./app. Fix the first error first, since later ones often follow from it. For what fills the heap, use its Massif tool: valgrind --tool=massif. If it is too slow or you can rebuild, use AddressSanitizer.",
+ "words": "memcheck memory errors leaks c c++ uninitialised invalid read",
+ "image": "pictures/valgrind.svg",
+ "url": "https://valgrind.org/docs/manual/quick-start.html",
+ "links": [
+  "address-sanitizer",
+  "memory-leak",
+  "segmentation-fault"
+ ],
+ "aka": [
+  "Memcheck"
+ ],
+ "pick": "Pick this when you can’t rebuild, or suspect unset values.",
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "memory-profiler",
+ "topic": "debugging-profiling",
+ "name": "Memory profiler",
+ "when": "later",
+ "say": "Find what’s eating all the RAM",
+ "what": "Shows which objects or lines of code take up memory and what is keeping them alive. Comparing two moments finds what keeps growing. Recording it slows the program and the data can be large.",
+ "tell": "Repeat the suspect action, snapshot, repeat again, snapshot, and compare. Follow who still holds the growing objects. Python: memray. Measure total process memory too, since native code may not show in a language’s heap tool.",
+ "words": "ram usage heap allocation bloat out of memory who holds it",
+ "image": "pictures/memory-profiler.svg",
+ "url": "https://developer.chrome.com/docs/devtools/memory-problems",
+ "links": [
+  "memory-leak",
+  "flame-graph",
+  "cpu-profiler"
+ ],
+ "ready": [
+  {
+   "name": "Memray",
+   "by": "Bloomberg",
+   "url": "https://bloomberg.github.io/memray/",
+   "code": "https://github.com/bloomberg/memray",
+   "licence": "Apache-2.0",
+   "note": "Python, including C extensions. Linux, Mac."
+  }
+ ],
+ "pick": "Pick this when memory use is high or keeps growing.",
+ "next": [
+  {
+   "ask": "Which one fits your code?",
+   "of": [
+    "heap-snapshot",
+    "memray",
+    "pprof",
+    "async-profiler",
+    "valgrind"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

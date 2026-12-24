@@ -1,0 +1,29 @@
+{
+ "id": "heap-snapshot",
+ "topic": "debugging-profiling",
+ "name": "Heap snapshot",
+ "when": "later",
+ "say": "Freeze the memory and see what’s still there",
+ "what": "A picture of every object on the JavaScript heap at one instant, with what holds each one. Comparing two shows what piles up. Taking one pauses the app and can need a lot of spare memory.",
+ "tell": "Chrome DevTools: Memory panel, take a snapshot, do the action several times, take another and use Comparison. Look for detached page elements and growing lists. A snapshot holds real data, so treat the file as private.",
+ "words": "memory objects retainers detached elements compare node browser leak",
+ "image": "pictures/heap-snapshot.svg",
+ "url": "https://developer.chrome.com/docs/devtools/memory-problems/heap-snapshots",
+ "links": [
+  "memory-leak",
+  "chrome-devtools",
+  "memory-profiler"
+ ],
+ "pick": "Pick this for leaks in browser or Node.js apps.",
+ "ready": [
+  {
+   "name": "MemLab",
+   "by": "Meta",
+   "url": "https://meta.github.io/memlab/",
+   "code": "https://github.com/meta/memlab",
+   "licence": "MIT",
+   "note": "Automates snapshot comparison."
+  }
+ ],
+ "colour": "#ee8db6"
+}

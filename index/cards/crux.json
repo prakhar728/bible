@@ -1,0 +1,29 @@
+{
+ "id": "crux",
+ "topic": "web-performance",
+ "name": "Chrome UX Report (CrUX)",
+ "when": "later",
+ "say": "How fast is it for real visitors?",
+ "what": "Google's public data on how sites felt for real Chrome users, averaged over the last 28 days. It costs nothing and needs no code, but quiet sites aren't in it, and it won't tell you why a page is slow.",
+ "tell": "Look up your site in PageSpeed Insights or the CrUX API (free, needs a Google Cloud key) and read the 75th percentile, phones and desktops separately. Allow up to 28 days for a fix to show fully. If your site isn't listed, measure visitors yourself.",
+ "words": "crux field data real users google pagespeed insights dataset search console",
+ "image": "pictures/crux.svg",
+ "url": "https://developer.chrome.com/docs/crux",
+ "pick": "Real Chrome visitors, no code to add. Needs traffic.",
+ "links": [
+  "web-vitals-library",
+  "real-user-monitoring",
+  "core-web-vitals"
+ ],
+ "next": [
+  {
+   "ask": "Which number is bad?",
+   "of": [
+    "largest-contentful-paint",
+    "interaction-to-next-paint",
+    "layout-shift"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

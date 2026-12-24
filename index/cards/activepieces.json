@@ -1,0 +1,71 @@
+{
+ "id": "activepieces",
+ "topic": "workflow-tools",
+ "name": "Activepieces",
+ "when": "either",
+ "say": "An open-source Zapier I can host",
+ "what": "A step-by-step automation builder with ready “pieces” for apps, hosted or on your own server. The core is MIT. Some team and company features need a paid licence.",
+ "tell": "Build the flow in Activepieces from its pieces. If self-hosting, keep it updated (it has had serious security fixes), keep its queue dashboard private and check which features you need are in the paid edition.",
+ "words": "open source alternative self host pieces mit no-code builder",
+ "image": "pictures/activepieces.svg",
+ "links": [
+  "n8n",
+  "zapier",
+  "windmill"
+ ],
+ "colour": "#f5a25d",
+ "url": "https://www.activepieces.com/docs/overview/welcome",
+ "pick": "Pick this for a simple, open-source core you can host.",
+ "ready": [
+  {
+   "name": "Activepieces",
+   "by": "Activepieces team",
+   "url": "https://www.activepieces.com",
+   "code": "https://github.com/activepieces/activepieces",
+   "licence": "MIT",
+   "note": "Core is MIT; ee folders are paid."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will it know to start?",
+   "of": [
+    "webhook",
+    "polling",
+    "cron-job"
+   ]
+  },
+  {
+   "ask": "Which steps does it need?",
+   "of": [
+    "data-mapping",
+    "automation-filter",
+    "automation-branch",
+    "automation-loop",
+    "automation-delay",
+    "approval-workflow",
+    "ai-step"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong or cost extra?",
+   "of": [
+    "automation-duplicate",
+    "runaway-automation",
+    "automation-limit"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you keep it working?",
+   "of": [
+    "automation-error-path",
+    "automation-run-log",
+    "automation-test-data",
+    "automation-handover"
+   ],
+   "maybe": true
+  }
+ ]
+}

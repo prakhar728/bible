@@ -1,0 +1,38 @@
+{
+ "id": "interaction-to-next-paint",
+ "topic": "web-performance",
+ "name": "Interaction to Next Paint",
+ "when": "now",
+ "say": "I tap and nothing happens for ages",
+ "what": "INP measures how long the screen takes to change after a click, tap or key press, over the whole visit. It reports one of the slowest. It needs real clicks, so a plain page-load test can't give it to you.",
+ "tell": "Aim for INP of 200 milliseconds or less for 75% of visits. Find the slow interaction from real-visitor data, then record it in DevTools. Show a visible response first and do the rest afterwards: break up long tasks, and keep the page small enough to redraw quickly.",
+ "words": "inp unresponsive lag sluggish button slow tap first input fid",
+ "image": "pictures/interaction-to-next-paint.svg",
+ "url": "https://web.dev/articles/inp",
+ "pick": "Pick this if clicks and typing feel sluggish.",
+ "links": [
+  "core-web-vitals",
+  "main-thread",
+  "total-blocking-time"
+ ],
+ "next": [
+  {
+   "ask": "What is holding it up?",
+   "of": [
+    "long-task",
+    "layout-thrashing",
+    "dom-size"
+   ]
+  },
+  {
+   "ask": "How will you find the slow tap?",
+   "of": [
+    "web-vitals-library",
+    "chrome-devtools-performance",
+    "long-animation-frames"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

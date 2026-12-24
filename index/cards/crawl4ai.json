@@ -1,0 +1,40 @@
+{
+ "id": "crawl4ai",
+ "topic": "web-scraping",
+ "name": "Crawl4AI",
+ "when": "either",
+ "say": "Crawl sites into text my model can read",
+ "what": "A Python crawler that turns pages into Markdown for AI, or pulls fields by selectors or a model. It drives a browser. It has bot-hiding options, ignores robots.txt unless told to check, and its licence adds a credit rule.",
+ "tell": "Use 0.9.7 or newer. Set check_robots_txt=True (off by default), name your bot with user_agent, add delays, and leave stealth, undetected-browser and proxy options off. Credit it as its licence asks. Keep the Docker server off the internet. Stop on a refusal.",
+ "words": "llm crawler open source ingestion",
+ "image": "pictures/crawl4ai.svg",
+ "url": "https://docs.crawl4ai.com/",
+ "ready": [
+  {
+   "name": "Crawl4AI",
+   "by": "UncleCode",
+   "url": "https://docs.crawl4ai.com/",
+   "code": "https://github.com/unclecode/crawl4ai",
+   "licence": "Apache-2.0",
+   "note": "Licence adds a credit rule. Use 0.9.7+."
+  }
+ ],
+ "links": [
+  "web-scraper",
+  "firecrawl",
+  "llm-extraction"
+ ],
+ "pick": "Python, running it yourself, output meant for AI.",
+ "colour": "#56c7c0",
+ "next": [
+  {
+   "ask": "How will it pull out fields?",
+   "of": [
+    "css-selector",
+    "llm-extraction",
+    "extraction-schema"
+   ],
+   "maybe": true
+  }
+ ]
+}

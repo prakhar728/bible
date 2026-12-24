@@ -1,0 +1,18 @@
+{
+ "id": "layout-thrashing",
+ "topic": "web-performance",
+ "name": "Layout thrashing",
+ "when": "later",
+ "say": "My loop measures and moves, and crawls",
+ "what": "Code that changes the page, then asks for a size, over and over. Each question forces the browser to redo the layout right away, instead of once at the end.",
+ "tell": "Do all the reading first (offsetWidth, getBoundingClientRect and the like), then all the writing. Never alternate them inside a loop. Use requestAnimationFrame to batch writes. DevTools marks forced reflow in a performance recording.",
+ "words": "forced synchronous layout reflow read write offsetwidth slow measure",
+ "image": "pictures/layout-thrashing.svg",
+ "url": "https://web.dev/articles/avoid-large-complex-layouts-and-layout-thrashing",
+ "pick": "Pick this if code reads sizes between changes.",
+ "links": [
+  "dom-size",
+  "resize-observer"
+ ],
+ "colour": "#78cc8f"
+}

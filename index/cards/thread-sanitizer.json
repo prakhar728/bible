@@ -1,0 +1,27 @@
+{
+ "id": "thread-sanitizer",
+ "topic": "debugging-profiling",
+ "name": "ThreadSanitizer",
+ "when": "later",
+ "say": "Find where two threads fight over a value",
+ "what": "A compiler switch that reports data races: two threads touching the same memory with no order between them, one writing. Typically 5 to 15 times slower and heavy on memory, and only sees code that runs.",
+ "tell": "Build with -fsanitize=thread -g and run tests that really use several threads, separately from AddressSanitizer. Go: go test -race. Fix every report; a race that looks harmless still isn’t safe.",
+ "words": "tsan data race detector concurrency -race goroutines threads",
+ "image": "pictures/thread-sanitizer.svg",
+ "try": {
+  "off": "pictures/thread-sanitizer-off.svg",
+  "on": "pictures/thread-sanitizer-on.svg",
+  "see": "Two writers hit one counter. On, the clash is reported."
+ },
+ "url": "https://clang.llvm.org/docs/ThreadSanitizer.html",
+ "links": [
+  "race",
+  "heisenbug",
+  "deadlock"
+ ],
+ "aka": [
+  "TSan"
+ ],
+ "pick": "Pick this for crashes or odd numbers that depend on timing.",
+ "colour": "#ee8db6"
+}

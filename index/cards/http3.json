@@ -1,0 +1,27 @@
+{
+ "id": "http3",
+ "topic": "web-performance",
+ "name": "HTTP/3",
+ "when": "later",
+ "say": "Keep it quick on a shaky phone signal",
+ "what": "The newer version of the web's delivery protocol. It runs over QUIC instead of TCP, so it connects with less waiting and one lost packet doesn't stall every file. Where a network won't let it through, HTTP/2 must still work.",
+ "tell": "Turn on HTTP/3 at your CDN, host or web server, and keep HTTP/2 as the fallback, because some networks block UDP, which HTTP/3 needs. Allow UDP port 443 through your firewall. Check the Network panel’s protocol column. Don’t expect it to fix heavy pages.",
+ "words": "quic udp protocol faster connection mobile network lost data",
+ "image": "pictures/http3.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Glossary/HTTP_3",
+ "ready": [
+  {
+   "name": "Caddy",
+   "by": "Caddy project",
+   "url": "https://caddyserver.com",
+   "code": "https://github.com/caddyserver/caddy",
+   "licence": "Apache-2.0",
+   "note": "Web server with HTTP/3 and auto HTTPS."
+  }
+ ],
+ "links": [
+  "cdn",
+  "time-to-first-byte"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "main-thread",
+ "topic": "web-performance",
+ "name": "Main thread",
+ "when": "later",
+ "say": "Why does one busy script freeze it all?",
+ "what": "Each page has one main worker that runs your JavaScript, lays out the page, draws it and answers taps, one job at a time. While it is busy with one, the others wait.",
+ "tell": "Treat main-thread time as scarce. Ship less JavaScript, split long work into short pieces, move heavy calculation to a Web Worker, and animate with transform and opacity so movement doesn't depend on your scripts.",
+ "words": "ui single threaded busy blocked freeze one at a time",
+ "image": "pictures/main-thread.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Glossary/Main_thread",
+ "links": [
+  "long-task",
+  "interaction-to-next-paint"
+ ],
+ "next": [
+  {
+   "ask": "How do you free it up?",
+   "of": [
+    "yield-to-main",
+    "web-worker",
+    "partytown",
+    "composited-animation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "strace",
+ "topic": "debugging-profiling",
+ "name": "strace",
+ "when": "later",
+ "say": "See what my program asks Linux to do",
+ "what": "Lists every system call a Linux program makes: files opened, network connections, errors returned. Great when something fails silently. It can slow the program a lot, and the output can show private data.",
+ "tell": "Run strace -f -o trace.txt ./app, or strace -p PID for a running one, and search for ENOENT or EACCES to find missing files and denied access. Narrow with -e trace=. Be careful on busy production services.",
+ "words": "system calls syscall trace linux file not found permission denied",
+ "image": "pictures/strace.svg",
+ "url": "https://strace.io/",
+ "links": [
+  "network-inspector",
+  "linux-perf",
+  "logging"
+ ],
+ "pick": "Pick this when you have no source, or it fails without a message.",
+ "colour": "#ee8db6"
+}

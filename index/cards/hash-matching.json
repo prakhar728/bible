@@ -1,0 +1,40 @@
+{
+ "id": "hash-matching",
+ "topic": "trust-safety",
+ "name": "Hash matching",
+ "when": "later",
+ "say": "Catch a known bad file if it comes back",
+ "what": "Each upload is turned into a fingerprint and compared with a list of fingerprints of known illegal or banned files. It finds copies already judged, not new material.",
+ "seen": "StopNCII.org shares fingerprints, not the pictures.",
+ "tell": "Fingerprint uploads on the server before they are shown. Use vetted lists from official bodies through their programmes (for child abuse material: NCMEC, IWF); never collect examples yourself. Send matches to the legally required process. Meta’s open-source Hasher-Matcher-Actioner can run the matching. Terms and duties differ by country.",
+ "words": "photodna pdq known content blocklist fingerprint database re-upload copy detection",
+ "image": "pictures/hash-matching.svg",
+ "url": "https://github.com/meta/ThreatExchange/tree/main/hasher-matcher-actioner",
+ "pick": "Pick this if people can upload images or video.",
+ "links": [
+  "perceptual-hash",
+  "file-upload-scanning",
+  "osprey-roost"
+ ],
+ "ready": [
+  {
+   "name": "Hasher-Matcher-Actioner",
+   "by": "Meta",
+   "url": "https://github.com/meta/ThreatExchange/tree/main/hasher-matcher-actioner",
+   "code": "https://github.com/meta/ThreatExchange",
+   "licence": "BSD-3-Clause",
+   "note": "Self-hosted matching. You bring the lists."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What happens on a match?",
+   "of": [
+    "child-abuse-reporting",
+    "evidence-preservation",
+    "moderation-queue"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

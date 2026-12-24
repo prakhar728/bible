@@ -1,0 +1,23 @@
+{
+ "id": "linux-perf",
+ "topic": "debugging-profiling",
+ "name": "Linux perf",
+ "when": "later",
+ "say": "Profile the whole Linux machine",
+ "what": "The profiler that comes with Linux: samples any program and the kernel using hardware counters. Very capable and low cost, but terse, often needs extra rights, and missing symbols give unreadable names.",
+ "tell": "Record with perf record -F 99 -g -- ./app, or -p PID, then perf report. Keep frame pointers and debug symbols. Check your system’s perf_event_paranoid setting if access is refused.",
+ "words": "perf_events kernel sampling counters perf record report",
+ "image": "pictures/linux-perf.svg",
+ "url": "https://www.brendangregg.com/perf.html",
+ "links": [
+  "flame-graph",
+  "samply",
+  "strace"
+ ],
+ "aka": [
+  "perf_events",
+  "perf"
+ ],
+ "pick": "Pick this on Linux servers, or when the kernel may be involved.",
+ "colour": "#ee8db6"
+}

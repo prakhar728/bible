@@ -1,0 +1,28 @@
+{
+ "id": "render-blocking",
+ "topic": "web-performance",
+ "name": "Render-blocking file",
+ "when": "later",
+ "say": "Nothing shows until those files arrive",
+ "what": "A stylesheet or script the browser must fetch and run before it can draw anything. Stylesheets block by default, and so does a plain script in the head. One slow file keeps the whole page white.",
+ "tell": "Add defer or type=\"module\" to scripts that don't need to run before the first draw. Keep only first-screen styles in the way, and delete unused ones. Use a media attribute on stylesheets for print or other screen sizes. Check in DevTools which requests block.",
+ "words": "css js head stylesheet delays first draw white screen blocked",
+ "image": "pictures/render-blocking.svg",
+ "url": "https://developer.chrome.com/docs/performance/insights/render-blocking",
+ "pick": "Pick this if the screen waits on CSS or scripts.",
+ "links": [
+  "first-contentful-paint",
+  "critical-css"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "script-defer",
+    "critical-css",
+    "unused-css"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

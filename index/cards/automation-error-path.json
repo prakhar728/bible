@@ -1,0 +1,23 @@
+{
+ "id": "automation-error-path",
+ "topic": "workflow-tools",
+ "name": "Error path",
+ "when": "now",
+ "say": "Tell me when a step breaks, don’t just stop",
+ "what": "A side route that runs when a step fails: send an alert, save the item, or try another way. A handled error can look like success, so make the alert reach a real person.",
+ "tell": "Add an error route (n8n: an error workflow; Make: an error handler; Zapier Classic: an error handler). Save the failed item and its ID, alert a named person with a link to the run, and only retry steps that are safe to repeat.",
+ "words": "on error handler failure alert catch broke stopped",
+ "image": "pictures/automation-error-path.svg",
+ "links": [
+  "automation-run-log",
+  "retry-with-backoff",
+  "dead-letter-queue"
+ ],
+ "colour": "#f5a25d",
+ "url": "https://help.make.com/Overview-of-error-handling",
+ "try": {
+  "off": "pictures/automation-error-path-off.svg",
+  "on": "pictures/automation-error-path-on.svg",
+  "see": "The broken step. Off, the parcel is stuck. On, it takes a side track to a person."
+ }
+}

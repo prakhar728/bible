@@ -1,0 +1,23 @@
+{
+ "id": "incremental-crawl",
+ "topic": "web-scraping",
+ "name": "Incremental crawl",
+ "when": "later",
+ "say": "Only get what’s new since last time",
+ "what": "Instead of fetching everything again, ask for what changed. A sitemap may list update dates, and many servers can answer “not modified”. Not every site supports either, or keeps its dates honest.",
+ "tell": "Save each page’s ETag and Last-Modified, and send If-None-Match and If-Modified-Since next time; a 304 means keep your copy. Use sitemap lastmod to choose what to check, and compare content fingerprints when headers are missing.",
+ "words": "delta recrawl etag not modified 304 lastmod refresh update only new",
+ "image": "pictures/incremental-crawl.svg",
+ "try": {
+  "off": "pictures/incremental-crawl-off.svg",
+  "on": "pictures/incremental-crawl-on.svg",
+  "see": "Off, all five pages come again. On, only the changed one does."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Conditional_requests",
+ "links": [
+  "sitemap",
+  "browser-cache",
+  "change-detection"
+ ],
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "script-defer",
+ "topic": "web-performance",
+ "name": "defer and async",
+ "when": "now",
+ "say": "Don’t let my scripts stop the page",
+ "what": "Two words on a script tag. Both download it while the page keeps loading. defer runs it after the HTML is read, in order; async runs it the moment it lands, in any order, which can break scripts that rely on each other.",
+ "tell": "Use defer (or type=\"module\", which defers by itself) for your own scripts. Use async only for independent ones, such as analytics. Neither works on inline classic scripts. Don't add a plain script in the head.",
+ "words": "script tag attribute non blocking load order module",
+ "image": "pictures/script-defer.svg",
+ "try": {
+  "off": "pictures/script-defer-off.svg",
+  "on": "pictures/script-defer-on.svg",
+  "see": "Off, the page waits for the script. On, the words appear while it downloads."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/script",
+ "pick": "Pick this for scripts. One word, and the easiest win.",
+ "links": [
+  "render-blocking",
+  "third-party-scripts"
+ ],
+ "colour": "#78cc8f"
+}

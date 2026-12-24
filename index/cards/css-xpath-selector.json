@@ -1,0 +1,19 @@
+{
+ "id": "css-xpath-selector",
+ "topic": "web-scraping",
+ "name": "XPath",
+ "when": "either",
+ "say": "Find the cell next to the word “Price”",
+ "what": "A small language for walking a page’s tree: by tag, attribute, position or text, up as well as down. It can say things CSS selectors can’t, but long paths break easily.",
+ "tell": "Prefer short paths anchored on stable attributes or visible labels, such as //dt[text()=\"Price\"]/following-sibling::dd[1], not a long chain from the root. Use CSS selectors where they are enough.",
+ "words": "xpath expression query locate element text parent sibling",
+ "image": "pictures/css-xpath-selector.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/XML/XPath",
+ "links": [
+  "css-selector",
+  "dom",
+  "selector-break"
+ ],
+ "pick": "You need to match by text or go back up the tree.",
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "font-subsetting",
+ "topic": "web-performance",
+ "name": "Font subsetting",
+ "when": "later",
+ "say": "My fancy font is a huge download",
+ "what": "Cutting a font file down to only the letters your site uses. Fonts often carry many alphabets and symbols. Cut too much and a name or a new language shows in a different font.",
+ "tell": "Serve WOFF2, keeping only the alphabets you need, split by unicode-range if there are several. Check that the font's licence allows changing it. Test accented names, currency signs and anything users type. Load only the weights you use.",
+ "words": "smaller font file glyphs woff2 unicode-range characters trim latin",
+ "image": "pictures/font-subsetting.svg",
+ "url": "https://web.dev/learn/performance/optimize-web-fonts",
+ "ready": [
+  {
+   "name": "Subfont",
+   "by": "Andreas Lind",
+   "url": "https://github.com/Munter/subfont",
+   "code": "https://github.com/Munter/subfont",
+   "licence": "MIT",
+   "note": "Reads your pages and subsets to match."
+  },
+  {
+   "name": "fontTools",
+   "by": "fontTools team",
+   "url": "https://github.com/fonttools/fonttools",
+   "code": "https://github.com/fonttools/fonttools",
+   "licence": "MIT",
+   "note": "Python. pyftsubset cuts by hand."
+  }
+ ],
+ "links": [
+  "font-loading-flash",
+  "variable-font"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "snapshot-raw",
+ "topic": "web-scraping",
+ "name": "Keep the raw page",
+ "when": "now",
+ "say": "Keep a copy in case I read it wrong",
+ "what": "Save what you downloaded before picking values out of it. When your parser turns out wrong, fix it and run it again without asking the site twice. It costs storage, and copies may contain personal data.",
+ "tell": "Store the response body, URL, status, headers and fetch time, compressed, before parsing. Run parsing as a separate step over stored files and use saved pages as tests. Set how long to keep them and drop what you shouldn’t hold.",
+ "words": "html store original reparse replay debugging copy source",
+ "image": "pictures/snapshot-raw.svg",
+ "try": {
+  "off": "pictures/snapshot-raw-off.svg",
+  "on": "pictures/snapshot-raw-on.svg",
+  "see": "Off, the page is gone when reading fails. On, the saved copy runs again."
+ },
+ "url": "https://docs.scrapy.org/en/latest/topics/downloader-middleware.html",
+ "links": [
+  "data-pipeline",
+  "archive-warc",
+  "data-retention"
+ ],
+ "colour": "#56c7c0"
+}

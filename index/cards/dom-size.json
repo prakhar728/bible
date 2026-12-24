@@ -1,0 +1,27 @@
+{
+ "id": "dom-size",
+ "topic": "web-performance",
+ "name": "DOM size",
+ "when": "later",
+ "say": "My page has thousands of boxes on it",
+ "what": "The number of elements the browser is holding for the page. The more there are, the more work each redraw and style change can take, especially on cheap phones.",
+ "tell": "Check the element count. Lighthouse warns above about 800 and calls more than about 1,400 excessive. Remove wrapper elements that do nothing, render hidden panels only when opened, and draw long lists a screenful at a time.",
+ "words": "too many elements nodes huge page html bloated divs",
+ "image": "pictures/dom-size.svg",
+ "url": "https://web.dev/articles/dom-size-and-interactivity",
+ "pick": "Pick this if the page itself holds too much.",
+ "links": [
+  "layout-thrashing",
+  "interaction-to-next-paint"
+ ],
+ "next": [
+  {
+   "ask": "How do you cut the work?",
+   "of": [
+    "virtualized-list",
+    "content-visibility"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

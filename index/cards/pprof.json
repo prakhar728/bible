@@ -1,0 +1,29 @@
+{
+ "id": "pprof",
+ "topic": "debugging-profiling",
+ "name": "pprof",
+ "when": "later",
+ "say": "Profile my Go service while it runs",
+ "what": "Google’s tool for reading profiles, built into Go for CPU, memory and waiting goroutines. It draws graphs and flame graphs. An exposed profiling address on a server leaks details about your code.",
+ "tell": "Go: import net/http/pprof on a private port, or use go test -cpuprofile and -memprofile, then go tool pprof -http=:8080 the file. Collect one kind of profile at a time, and never expose the endpoint publicly.",
+ "words": "golang cpu heap profile google pprof flags",
+ "image": "pictures/pprof.svg",
+ "url": "https://github.com/google/pprof",
+ "links": [
+  "delve",
+  "flame-graph",
+  "cpu-profiler"
+ ],
+ "pick": "The standard choice for Go programs.",
+ "ready": [
+  {
+   "name": "pprof",
+   "by": "Google",
+   "url": "https://github.com/google/pprof",
+   "code": "https://github.com/google/pprof",
+   "licence": "Apache-2.0",
+   "note": "Reads profile.proto files, many sources."
+  }
+ ],
+ "colour": "#ee8db6"
+}

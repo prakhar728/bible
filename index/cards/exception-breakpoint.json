@@ -1,0 +1,28 @@
+{
+ "id": "exception-breakpoint",
+ "topic": "debugging-profiling",
+ "name": "Break on exceptions",
+ "when": "later",
+ "say": "Stop right where the error is thrown",
+ "what": "The debugger pauses at the moment an error is raised, with all values still there, instead of after it has travelled up to some distant handler. Code that uses errors on purpose can make it stop too often.",
+ "tell": "Turn on pause on uncaught exceptions in your debugger. Add caught ones only when an error is being swallowed, and mute the noisy lines. Python: run python -m pdb script.py to land in the debugger when it crashes.",
+ "words": "pause on error throw catch swallowed crash stop automatically",
+ "image": "pictures/exception-breakpoint.svg",
+ "try": {
+  "off": "pictures/exception-breakpoint-off.svg",
+  "on": "pictures/exception-breakpoint-on.svg",
+  "see": "An error flies up. On, the code freezes where it started."
+ },
+ "url": "https://developer.chrome.com/docs/devtools/javascript/breakpoints",
+ "links": [
+  "stack-trace",
+  "try-catch",
+  "conditional-breakpoint"
+ ],
+ "aka": [
+  "Pause on exceptions",
+  "Exception breakpoint"
+ ],
+ "pick": "Pick this for a crash or error that starts out of sight.",
+ "colour": "#ee8db6"
+}

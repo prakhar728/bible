@@ -1,0 +1,37 @@
+{
+ "id": "core-dump",
+ "topic": "debugging-profiling",
+ "name": "Core dump",
+ "when": "later",
+ "say": "Save what it was holding when it died",
+ "what": "A file with a copy of the program’s memory at the moment it crashed, to open in a debugger later. Often switched off or caught by the system, can be huge, and may contain passwords and personal data.",
+ "tell": "Enable it first (Linux: ulimit -c unlimited; with systemd use coredumpctl). Keep the exact binary and its debug symbols that crashed. Open both together, run backtrace, and handle the file as secret.",
+ "words": "crash file memory image post mortem coredumpctl after crash",
+ "image": "pictures/core-dump.svg",
+ "try": {
+  "off": "pictures/core-dump-off.svg",
+  "on": "pictures/core-dump-on.svg",
+  "see": "A program crashes. On, its memory is kept for later."
+ },
+ "url": "https://man7.org/linux/man-pages/man5/core.5.html",
+ "links": [
+  "segmentation-fault",
+  "stack-trace",
+  "error-tracking"
+ ],
+ "aka": [
+  "Memory dump",
+  "Crash dump"
+ ],
+ "next": [
+  {
+   "ask": "Open it with?",
+   "of": [
+    "gdb",
+    "lldb",
+    "delve"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

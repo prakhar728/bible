@@ -1,0 +1,33 @@
+{
+ "id": "trafilatura",
+ "topic": "web-scraping",
+ "name": "trafilatura",
+ "when": "either",
+ "say": "Just the article, not the menus and ads",
+ "what": "A Python tool that takes the main text and details such as title and date out of web pages, leaving the clutter. It guesses, so it can drop real content or keep junk, especially on unusual pages.",
+ "tell": "Use trafilatura extract with output_format set to markdown or json, and with_metadata=True when you need title and date. Compare results with a sample of real pages. For prices or tables of products, use selectors instead.",
+ "words": "boilerplate removal main content extraction readability text article",
+ "image": "pictures/trafilatura.svg",
+ "try": {
+  "off": "pictures/trafilatura-off.svg",
+  "on": "pictures/trafilatura-on.svg",
+  "see": "Off, menus and ads come along. On, only the article."
+ },
+ "url": "https://trafilatura.readthedocs.io/en/latest/",
+ "ready": [
+  {
+   "name": "trafilatura",
+   "by": "Adrien Barbaresi",
+   "url": "https://trafilatura.readthedocs.io/en/latest/",
+   "code": "https://github.com/adbar/trafilatura",
+   "licence": "Apache-2.0",
+   "note": "Python and command line."
+  }
+ ],
+ "links": [
+  "web-scraper",
+  "document-parsing"
+ ],
+ "pick": "You want article text, not particular fields.",
+ "colour": "#56c7c0"
+}

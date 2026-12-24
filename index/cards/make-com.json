@@ -1,0 +1,61 @@
+{
+ "id": "make-com",
+ "topic": "workflow-tools",
+ "name": "Make",
+ "when": "either",
+ "say": "Draw my automation as a map I can see",
+ "what": "A hosted builder where you place modules on a canvas and watch data move between them. Good for branches and lists. Usage is billed in credits, which busy scenarios use up fast.",
+ "tell": "Build a Make scenario: a trigger module, then one module per action, with a router for branches. Set the schedule (it defaults to every 15 minutes) or use a webhook. Turn on storing incomplete executions so failed runs can be retried.",
+ "words": "integromat scenario visual modules bubbles no-code link apps",
+ "image": "pictures/make-com.svg",
+ "links": [
+  "zapier",
+  "n8n",
+  "automation-credential"
+ ],
+ "colour": "#f5a25d",
+ "url": "https://help.make.com/scenarios",
+ "pick": "Pick this for branching, list-heavy flows, hosted for you.",
+ "next": [
+  {
+   "ask": "How will it know to start?",
+   "of": [
+    "webhook",
+    "polling",
+    "cron-job"
+   ]
+  },
+  {
+   "ask": "Which steps does it need?",
+   "of": [
+    "data-mapping",
+    "automation-filter",
+    "automation-branch",
+    "automation-loop",
+    "automation-delay",
+    "approval-workflow",
+    "ai-step"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong or cost extra?",
+   "of": [
+    "automation-duplicate",
+    "runaway-automation",
+    "automation-limit"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you keep it working?",
+   "of": [
+    "automation-error-path",
+    "automation-run-log",
+    "automation-test-data",
+    "automation-handover"
+   ],
+   "maybe": true
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "archive-warc",
+ "topic": "web-scraping",
+ "name": "WARC file",
+ "when": "later",
+ "say": "Save web pages exactly as they arrived",
+ "what": "The standard web-archive format: one file holding many records, each with the request or reply, its headers and the time. It keeps proof of what was there, but files grow big and may hold private data.",
+ "tell": "Write response and request records with a WARC library or archiving crawler, compress to .warc.gz, and index by URL and date. Don’t archive signed-in sessions or cookies, and control who can read the files.",
+ "words": "web archive format 28500 record save page replay wayback",
+ "image": "pictures/archive-warc.svg",
+ "url": "https://iipc.github.io/warc-specifications/specifications/warc-format/warc-1.1/",
+ "ready": [
+  {
+   "name": "warcio",
+   "by": "Webrecorder",
+   "url": "https://github.com/webrecorder/warcio",
+   "code": "https://github.com/webrecorder/warcio",
+   "licence": "Apache-2.0",
+   "note": "Python. Read and write WARC files."
+  },
+  {
+   "name": "ArchiveWeb.page",
+   "by": "Webrecorder",
+   "url": "https://archiveweb.page/",
+   "code": "https://github.com/webrecorder/archiveweb.page",
+   "licence": "AGPL-3.0",
+   "note": "AGPL. Saves pages as you browse."
+  }
+ ],
+ "links": [
+  "snapshot-raw",
+  "common-crawl"
+ ],
+ "colour": "#56c7c0"
+}

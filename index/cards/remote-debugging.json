@@ -1,0 +1,21 @@
+{
+ "id": "remote-debugging",
+ "topic": "debugging-profiling",
+ "name": "Remote debugging",
+ "when": "later",
+ "say": "Debug the program running on another machine",
+ "what": "Your debugger connects over the network to a program on a server, phone or container. You see its real values. Whoever can reach that port can run code in it, so never leave it open to the internet.",
+ "tell": "Listen on localhost only and reach it through an SSH tunnel or port forward. Node: --inspect, then chrome://inspect. Python: debugpy --listen 5678. Don’t pause a live service that people are using, and turn it off afterwards.",
+ "words": "attach to running process server container tunnel phone",
+ "image": "pictures/remote-debugging.svg",
+ "url": "https://nodejs.org/learn/getting-started/debugging",
+ "links": [
+  "vscode-debugger",
+  "logpoint",
+  "delve"
+ ],
+ "aka": [
+  "Attach to process"
+ ],
+ "colour": "#ee8db6"
+}

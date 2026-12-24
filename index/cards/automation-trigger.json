@@ -1,0 +1,32 @@
+{
+ "id": "automation-trigger",
+ "topic": "workflow-tools",
+ "name": "Polling vs instant trigger",
+ "when": "now",
+ "say": "Why does it take ages to notice?",
+ "what": "A polling trigger asks the app for news every so often. An instant one is told the moment it happens. You often can’t choose: it depends on what the app offers.",
+ "tell": "Use an instant (webhook) trigger where the app offers one. With polling, say how late is acceptable, check the interval your plan gives, and track item IDs so nothing is handled twice.",
+ "words": "slow lag interval check every minutes late not firing instantly",
+ "image": "pictures/automation-trigger.svg",
+ "links": [
+  "webhook",
+  "trigger-and-action",
+  "automation-duplicate"
+ ],
+ "colour": "#f5a25d",
+ "url": "https://help.zapier.com/hc/en-us/articles/8496244568589-How-Classic-Zap-triggers-work",
+ "try": {
+  "off": "pictures/automation-trigger-off.svg",
+  "on": "pictures/automation-trigger-on.svg",
+  "see": "When the letter lands. Off, it waits for the next check. On, it goes at once."
+ },
+ "next": [
+  {
+   "ask": "How will it hear about new things?",
+   "of": [
+    "webhook",
+    "polling"
+   ]
+  }
+ ]
+}

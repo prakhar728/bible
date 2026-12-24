@@ -1,0 +1,33 @@
+{
+ "id": "critical-css",
+ "topic": "web-performance",
+ "name": "Critical CSS",
+ "when": "later",
+ "say": "Style the top of the page straight away",
+ "what": "You copy the styles the first screen needs right into the HTML, and load the rest later. The page can draw without waiting for the stylesheet. It is fiddly, can go out of date, and most sites don't need it.",
+ "tell": "Only do this if stylesheets really delay the first draw. Let a build tool work out and inline the needed rules, keeping the first screen's data small (aim under 14 KB compressed), and load the full stylesheet without blocking. Check for a flash of unstyled content.",
+ "words": "inline styles first screen rules beasties critters flash unstyled",
+ "image": "pictures/critical-css.svg",
+ "try": {
+  "off": "pictures/critical-css-off.svg",
+  "on": "pictures/critical-css-on.svg",
+  "see": "Off, the page stays blank until all CSS arrives. On, the top is styled at once."
+ },
+ "url": "https://web.dev/articles/extract-critical-css",
+ "pick": "Pick this if a big stylesheet delays the first draw.",
+ "ready": [
+  {
+   "name": "Beasties",
+   "by": "Made in Common",
+   "url": "https://github.com/made-in-common/beasties",
+   "code": "https://github.com/made-in-common/beasties",
+   "licence": "Apache-2.0",
+   "note": "Fork of Critters. Inlines all used rules."
+  }
+ ],
+ "links": [
+  "render-blocking",
+  "unused-css"
+ ],
+ "colour": "#78cc8f"
+}

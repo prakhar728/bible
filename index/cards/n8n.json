@@ -1,0 +1,61 @@
+{
+ "id": "n8n",
+ "topic": "workflow-tools",
+ "name": "n8n",
+ "when": "either",
+ "say": "Join my apps, but on my own server",
+ "what": "A visual builder for automations that you can host yourself or rent. You can drop in code where the blocks fall short. It is “fair-code”, not open source, and self-hosting means you patch it.",
+ "tell": "Build the workflow in n8n. If self-hosting, keep it up to date (it has had serious security fixes), back up its encryption key and database, and limit who can edit workflows. Check the Sustainable Use License before offering it to customers.",
+ "words": "self host open alternative nodes canvas workflow builder fair code",
+ "image": "pictures/n8n.svg",
+ "links": [
+  "activepieces",
+  "windmill",
+  "automation-credential"
+ ],
+ "colour": "#f5a25d",
+ "url": "https://docs.n8n.io/choose-how-to-use-n8n",
+ "pick": "Pick this to self-host and still build mostly by dragging.",
+ "next": [
+  {
+   "ask": "How will it know to start?",
+   "of": [
+    "webhook",
+    "polling",
+    "cron-job"
+   ]
+  },
+  {
+   "ask": "Which steps does it need?",
+   "of": [
+    "data-mapping",
+    "automation-filter",
+    "automation-branch",
+    "automation-loop",
+    "automation-delay",
+    "approval-workflow",
+    "ai-step"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong or cost extra?",
+   "of": [
+    "automation-duplicate",
+    "runaway-automation",
+    "automation-limit"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you keep it working?",
+   "of": [
+    "automation-error-path",
+    "automation-run-log",
+    "automation-test-data",
+    "automation-handover"
+   ],
+   "maybe": true
+  }
+ ]
+}

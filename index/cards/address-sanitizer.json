@@ -1,0 +1,27 @@
+{
+ "id": "address-sanitizer",
+ "topic": "debugging-profiling",
+ "name": "AddressSanitizer",
+ "when": "now",
+ "say": "Catch the moment my code writes out of bounds",
+ "what": "A compiler switch for C, C++ and others that adds checks and stops at the first overflow or use of freed memory, showing where. About 2 times slower. It finds only what your run actually does.",
+ "tell": "Build tests with -fsanitize=address -g -fno-omit-frame-pointer and run them in CI, ideally with fuzzing. Clang, GCC and Microsoft’s compiler support it. Don’t ship it in production: it is not a security hardening tool.",
+ "words": "asan buffer overflow use after free memory checker compiler",
+ "image": "pictures/address-sanitizer.svg",
+ "try": {
+  "off": "pictures/address-sanitizer-off.svg",
+  "on": "pictures/address-sanitizer-on.svg",
+  "see": "A write runs past the end. On, it stops right there."
+ },
+ "url": "https://clang.llvm.org/docs/AddressSanitizer.html",
+ "links": [
+  "memory-safety",
+  "fuzz-testing",
+  "valgrind"
+ ],
+ "aka": [
+  "ASan"
+ ],
+ "pick": "The first choice for memory bugs when you can rebuild.",
+ "colour": "#ee8db6"
+}

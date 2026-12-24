@@ -1,0 +1,60 @@
+{
+ "id": "debugging-method",
+ "topic": "debugging-profiling",
+ "name": "Debugging method",
+ "when": "now",
+ "say": "It’s broken and I don’t know where to start",
+ "what": "A routine instead of guessing: make the bug happen on demand, narrow down where, form one idea, test it, then fix. Changing things at random can hide a bug without fixing it.",
+ "tell": "Before editing code: write down what you expected and what happened, reproduce it, read the whole error, then test one idea at a time. After the fix, run the same steps again and add a test that fails without it.",
+ "words": "troubleshooting stuck fix my bug root cause systematic steps how to debug",
+ "image": "pictures/debugging-method.svg",
+ "url": "https://sre.google/sre-book/effective-troubleshooting/",
+ "links": [
+  "stack-trace",
+  "regression-test",
+  "rubber-duck"
+ ],
+ "next": [
+  {
+   "ask": "How will you narrow it down?",
+   "of": [
+    "minimal-reproduction",
+    "binary-search-debug",
+    "git-bisect"
+   ]
+  },
+  {
+   "ask": "Wrong, crashing, slow or random?",
+   "of": [
+    "debugger-breakpoint",
+    "exception-breakpoint",
+    "cpu-profiler",
+    "off-cpu-analysis",
+    "memory-profiler",
+    "heisenbug"
+   ]
+  },
+  {
+   "ask": "How will you look inside?",
+   "of": [
+    "debugger-breakpoint",
+    "log-debugging",
+    "chrome-devtools",
+    "vscode-debugger",
+    "pdb",
+    "delve",
+    "lldb",
+    "gdb",
+    "network-inspector"
+   ]
+  },
+  {
+   "ask": "How will it stay fixed?",
+   "of": [
+    "regression-test",
+    "postmortem-bug"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

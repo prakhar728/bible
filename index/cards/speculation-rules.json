@@ -1,0 +1,22 @@
+{
+ "id": "speculation-rules",
+ "topic": "web-performance",
+ "name": "Speculation rules",
+ "when": "later",
+ "say": "Make the next page open instantly",
+ "what": "A small block of JSON telling the browser which links to fetch, or fully build in the background, before the click. Wrong guesses waste data, and not every browser supports it yet.",
+ "tell": "Add a <script type=\"speculationrules\"> block for same-site links, starting with \"eagerness\": \"moderate\". Prefetch first; prerender only likely pages. Exclude log out, add-to-cart and anything that changes data, and make analytics wait until the page is really shown.",
+ "words": "prerender instant navigation prefetch next page ahead of time",
+ "image": "pictures/speculation-rules.svg",
+ "try": {
+  "off": "pictures/speculation-rules-off.svg",
+  "on": "pictures/speculation-rules-on.svg",
+  "see": "Off, the click starts loading. On, the page is already built."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Speculation_Rules_API",
+ "links": [
+  "prefetch-on-hover",
+  "back-forward-cache"
+ ],
+ "colour": "#78cc8f"
+}

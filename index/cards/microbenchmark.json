@@ -1,0 +1,49 @@
+{
+ "id": "microbenchmark",
+ "topic": "debugging-profiling",
+ "name": "Microbenchmark",
+ "when": "later",
+ "say": "Which of these two bits of code is faster?",
+ "what": "Times one small piece of code, run many times. Easy to get wrong: the compiler may delete unused work, and warm-up, memory clean-up and other programs skew results. A win here may not matter in the app.",
+ "tell": "Use your language’s benchmark tool (Go testing.B, JMH, Criterion, tinybench, timeit). Use the result, warm up, repeat, compare on one quiet machine, and profile first to check this code matters.",
+ "words": "timing speed test compare nanoseconds jmh criterion",
+ "image": "pictures/microbenchmark.svg",
+ "try": {
+  "off": "pictures/microbenchmark-off.svg",
+  "on": "pictures/microbenchmark-on.svg",
+  "see": "Two bars from timing. On, many runs show the real spread."
+ },
+ "url": "https://github.com/openjdk/jmh",
+ "links": [
+  "cpu-profiler",
+  "hyperfine",
+  "performance-budget"
+ ],
+ "ready": [
+  {
+   "name": "Google Benchmark",
+   "by": "Google",
+   "url": "https://github.com/google/benchmark",
+   "code": "https://github.com/google/benchmark",
+   "licence": "Apache-2.0",
+   "note": "For C++."
+  },
+  {
+   "name": "tinybench",
+   "by": "Tinylibs",
+   "url": "https://github.com/tinylibs/tinybench",
+   "code": "https://github.com/tinylibs/tinybench",
+   "licence": "MIT",
+   "note": "For JavaScript and TypeScript."
+  },
+  {
+   "name": "Criterion.rs",
+   "by": "Criterion.rs team",
+   "url": "https://criterion-rs.github.io/book/",
+   "code": "https://github.com/criterion-rs/criterion.rs",
+   "licence": "Apache-2.0",
+   "note": "For Rust. Also MIT."
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "compound-component",
+ "topic": "design-systems",
+ "name": "Compound component",
+ "when": "later",
+ "say": "Tabs I can arrange my way that still work",
+ "what": "Several small parts made to work together, like a tab list, tabs and panels. They quietly share what is selected, so you can reorder or restyle them. A part used outside its parent does nothing or fails.",
+ "tell": "Build complex widgets as a parent plus child parts that share state through context, not one component with a long config list (React: createContext). Give a clear error when a child is used outside its parent. For menus, tabs and dialogs, start from a headless library.",
+ "words": "composition parent child parts shared state popup widgets pattern",
+ "image": "pictures/compound-component.svg",
+ "url": "https://kentcdodds.com/blog/compound-components-with-react-hooks",
+ "links": [
+  "slot-pattern",
+  "headless-components",
+  "component"
+ ],
+ "ready": [
+  {
+   "name": "Radix Primitives",
+   "by": "WorkOS",
+   "url": "https://www.radix-ui.com/primitives",
+   "code": "https://github.com/radix-ui/primitives",
+   "licence": "MIT",
+   "note": "React. Menus, tabs and dialogs as parts."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Rather not build it yourself?",
+   "of": [
+    "radix-ui",
+    "base-ui",
+    "react-aria",
+    "ark-ui"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

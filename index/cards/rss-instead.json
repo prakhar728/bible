@@ -1,0 +1,19 @@
+{
+ "id": "rss-instead",
+ "topic": "web-scraping",
+ "name": "Web feed",
+ "when": "either",
+ "say": "Send me new posts without checking the site",
+ "what": "Many sites publish an RSS or Atom feed listing what is new, made for programs to read. It is far steadier than the page layout, but may hold only recent items or just a summary.",
+ "tell": "Look for a link rel=\"alternate\" feed tag in the page head, or a feed address in the footer. Poll politely using ETag or Last-Modified, and identify items by their id or guid, not their title.",
+ "words": "rss atom feed subscribe updates syndication news reader",
+ "image": "pictures/rss-instead.svg",
+ "url": "https://en.wikipedia.org/wiki/Web_feed",
+ "links": [
+  "rss",
+  "incremental-crawl",
+  "change-detection"
+ ],
+ "pick": "You only need new items and the site has a feed.",
+ "colour": "#56c7c0"
+}

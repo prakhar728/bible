@@ -1,0 +1,37 @@
+{
+ "id": "image-cdn",
+ "topic": "web-performance",
+ "name": "Image CDN",
+ "when": "later",
+ "say": "Resize my photos on the fly",
+ "what": "A service that makes the size and format of picture each visitor needs from one original, using settings in the image address, then keeps copies close by. It usually costs money as traffic grows.",
+ "tell": "Store one good original and request widths through the URL, inside srcset. Let it pick AVIF or WebP by browser. Allow only your own sources and signed or listed sizes, so strangers can't run up your bill. Put it on your own domain if you can.",
+ "words": "image resizing service transform url automatic thumbnails cloudinary imgix imgproxy",
+ "image": "pictures/image-cdn.svg",
+ "url": "https://web.dev/articles/image-cdns",
+ "pick": "Pick this for many or user-uploaded photos.",
+ "ready": [
+  {
+   "name": "imgproxy",
+   "by": "imgproxy team",
+   "url": "https://imgproxy.net",
+   "code": "https://github.com/imgproxy/imgproxy",
+   "licence": "Apache-2.0",
+   "note": "Self-host; add a CDN. Some parts paid."
+  },
+  {
+   "name": "Thumbor",
+   "by": "Thumbor team",
+   "url": "https://www.thumbor.org",
+   "code": "https://github.com/thumbor/thumbor",
+   "licence": "MIT",
+   "note": "Self-host. Smart cropping."
+  }
+ ],
+ "links": [
+  "responsive-images",
+  "image-formats",
+  "cdn"
+ ],
+ "colour": "#78cc8f"
+}

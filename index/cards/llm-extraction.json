@@ -1,0 +1,44 @@
+{
+ "id": "llm-extraction",
+ "topic": "web-scraping",
+ "name": "AI extraction",
+ "when": "either",
+ "say": "Let AI read the page and fill in the table",
+ "what": "A language model reads page text and returns the fields you ask for, coping with messy layouts. It costs per page, can invent or misread values, and page text can carry instructions meant to mislead it.",
+ "tell": "Strip the page to the relevant text, give a schema with every field allowed to be empty, and say to use only what is on the page. Treat page text as untrusted data, give the model no tools, validate output and spot-check against the source.",
+ "words": "llm parse with ai gpt claude extract fields unstructured model",
+ "image": "pictures/llm-extraction.svg",
+ "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+ "links": [
+  "structured-output",
+  "indirect-prompt-injection",
+  "receipt-extraction"
+ ],
+ "pick": "Many different layouts, too varied for selectors.",
+ "colour": "#56c7c0",
+ "next": [
+  {
+   "ask": "How do you pin down the shape?",
+   "of": [
+    "extraction-schema",
+    "structured-output"
+   ]
+  },
+  {
+   "ask": "Which tool will run it?",
+   "of": [
+    "firecrawl",
+    "crawl4ai"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How do you know it is right?",
+   "of": [
+    "eval-dataset",
+    "data-quality-test",
+    "snapshot-raw"
+   ]
+  }
+ ]
+}

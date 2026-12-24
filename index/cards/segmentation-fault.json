@@ -1,0 +1,33 @@
+{
+ "id": "segmentation-fault",
+ "topic": "debugging-profiling",
+ "name": "Segmentation fault",
+ "when": "later",
+ "say": "It crashed saying segfault",
+ "what": "The system stopped your program for touching memory it isn’t allowed to: a null or freed pointer, going past the end of an array, or runaway recursion. The crash can happen well after the real mistake.",
+ "tell": "Get the backtrace from a debugger or core dump, then rebuild with -g -fsanitize=address and run the failing case: it points at the first bad access. In safe languages, suspect a native extension or unsafe block.",
+ "words": "segfault sigsegv access violation core dumped pointer crash",
+ "image": "pictures/segmentation-fault.svg",
+ "url": "https://en.wikipedia.org/wiki/Segmentation_fault",
+ "links": [
+  "memory-safety",
+  "stack-trace",
+  "memory-leak"
+ ],
+ "aka": [
+  "Segfault",
+  "Access violation"
+ ],
+ "next": [
+  {
+   "ask": "How will you find the cause?",
+   "of": [
+    "address-sanitizer",
+    "gdb",
+    "valgrind",
+    "core-dump"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

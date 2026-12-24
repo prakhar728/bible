@@ -1,0 +1,29 @@
+{
+ "id": "wireshark",
+ "topic": "debugging-profiling",
+ "name": "Wireshark",
+ "when": "later",
+ "say": "See the raw traffic on my network",
+ "what": "A free tool that captures packets on a network connection and decodes hundreds of protocols. For problems below the web request. Encrypted contents stay unreadable without keys, and capturing needs permission.",
+ "tell": "Capture only networks and devices you are allowed to. Capture briefly, then filter, such as tcp.port == 443 or dns. To read your own app’s TLS, have it write a key log file (SSLKEYLOGFILE). Captures can hold secrets.",
+ "words": "sniffer capture pcap tcp protocol analyzer traffic",
+ "image": "pictures/wireshark.svg",
+ "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterIntroduction.html",
+ "links": [
+  "network-inspector",
+  "tcp-and-udp",
+  "dns"
+ ],
+ "pick": "Pick this for connection, DNS or non-web protocol trouble.",
+ "ready": [
+  {
+   "name": "Wireshark",
+   "by": "Wireshark Foundation and contributors",
+   "url": "https://www.wireshark.org",
+   "code": "https://github.com/wireshark/wireshark",
+   "licence": "GPL-2.0",
+   "note": "Desktop app. GPL."
+  }
+ ],
+ "colour": "#ee8db6"
+}

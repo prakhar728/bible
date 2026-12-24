@@ -1,0 +1,23 @@
+{
+ "id": "fetch-priority",
+ "topic": "web-performance",
+ "name": "Fetch priority",
+ "when": "later",
+ "say": "Download the main picture before the rest",
+ "what": "A hint on an image, script or link saying it matters more, or less, than the browser would guess. Good for the big top picture. Mark many things “high” and the hint means nothing.",
+ "tell": "Add fetchpriority=\"high\" to the one image that is likely the Largest Contentful Paint element, and don't lazy-load it. Use \"low\" for things on the first screen that can wait. It is only a hint: check the order in the Network panel.",
+ "words": "fetchpriority high low hero image order important first resource hint",
+ "image": "pictures/fetch-priority.svg",
+ "try": {
+  "off": "pictures/fetch-priority-off.svg",
+  "on": "pictures/fetch-priority-on.svg",
+  "see": "Off, the big photo arrives last. On, it is fetched first."
+ },
+ "url": "https://web.dev/articles/fetch-priority",
+ "pick": "Pick this when the browser ranks your main image low.",
+ "links": [
+  "preloading",
+  "largest-contentful-paint"
+ ],
+ "colour": "#78cc8f"
+}

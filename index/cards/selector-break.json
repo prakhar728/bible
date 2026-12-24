@@ -1,0 +1,29 @@
+{
+ "id": "selector-break",
+ "topic": "web-scraping",
+ "name": "Broken selector",
+ "when": "later",
+ "say": "It worked yesterday and now gets nothing",
+ "what": "The site changed its layout or class names, so your selector no longer matches. Worse than a crash: the run can succeed and quietly save blanks or the wrong number.",
+ "tell": "Fail loudly when a required field is missing or odd, and alert when the record count drops sharply. Anchor on stable IDs, data attributes, labels or the page’s own JSON-LD, not long generated class chains. Keep raw pages to fix and replay.",
+ "words": "scraper stopped working layout changed empty results fragile redesign",
+ "image": "pictures/selector-break.svg",
+ "url": "https://playwright.dev/docs/locators",
+ "links": [
+  "css-selector",
+  "css-xpath-selector",
+  "structured-data-extract"
+ ],
+ "colour": "#56c7c0",
+ "next": [
+  {
+   "ask": "How will you catch it?",
+   "of": [
+    "data-quality-test",
+    "snapshot-raw",
+    "heartbeat-monitor"
+   ],
+   "maybe": true
+  }
+ ]
+}

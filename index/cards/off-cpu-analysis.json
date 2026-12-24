@@ -1,0 +1,22 @@
+{
+ "id": "off-cpu-analysis",
+ "topic": "debugging-profiling",
+ "name": "Off-CPU analysis",
+ "when": "later",
+ "say": "It’s slow but the processor is doing nothing",
+ "what": "Measures the time your program spends stopped, waiting for disk, network, locks or sleep, and what it was doing when it stopped. Ordinary CPU profiles leave this out. Idle threads waiting for work add noise.",
+ "tell": "Compare wall-clock time with CPU time first. If they differ a lot, record a wall-clock or off-CPU profile, or time each database and network call with tracing, and look only at the slow request.",
+ "words": "waiting blocked io wall clock latency idle but slow locks",
+ "image": "pictures/off-cpu-analysis.svg",
+ "url": "https://www.brendangregg.com/offcpuanalysis.html",
+ "links": [
+  "cpu-profiler",
+  "distributed-tracing",
+  "tail-latency"
+ ],
+ "aka": [
+  "Wall-clock profiling"
+ ],
+ "pick": "Pick this when it’s slow but the processor is idle.",
+ "colour": "#ee8db6"
+}

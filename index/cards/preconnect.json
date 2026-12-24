@@ -1,0 +1,24 @@
+{
+ "id": "preconnect",
+ "topic": "web-performance",
+ "name": "Preconnect",
+ "when": "later",
+ "say": "Say hello to that other server early",
+ "what": "Tells the browser to set up the connection to another site before it needs a file from there. It saves the look-up and handshake time later. Unused ones are wasted work, so keep to a few.",
+ "tell": "Add <link rel=\"preconnect\" href=\"https://…\"> only for the few other origins needed right away, with crossorigin for fonts and other CORS requests. Chrome closes a connection left unused for 10 seconds. For less certain ones use rel=\"dns-prefetch\".",
+ "words": "dns-prefetch handshake resource hint third-party origin early setup tls",
+ "image": "pictures/preconnect.svg",
+ "try": {
+  "off": "pictures/preconnect-off.svg",
+  "on": "pictures/preconnect-on.svg",
+  "see": "Off, the handshake starts when the file is needed. On, it is already done."
+ },
+ "url": "https://web.dev/articles/preconnect-and-dns-prefetch",
+ "pick": "Pick this for another site you will certainly fetch from.",
+ "links": [
+  "preloading",
+  "early-hints",
+  "dns"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "rr-debugger",
+ "topic": "debugging-profiling",
+ "name": "rr",
+ "when": "later",
+ "say": "Record the crash once, replay it forever",
+ "what": "A free Linux recorder for native programs: capture one failing run, then replay it exactly as often as you like under GDB, forwards or backwards. It needs supported processors and hardware counters, which some virtual machines hide.",
+ "tell": "On Linux, run rr record ./app, then rr replay. In the replay, set a watchpoint on the bad value and reverse-continue. For rare failures, record in a loop with rr record --chaos until one fails.",
+ "words": "deterministic replay linux native reverse execution chaos mode mozilla",
+ "image": "pictures/rr-debugger.svg",
+ "url": "https://rr-project.org/",
+ "links": [
+  "time-travel-debugging",
+  "gdb",
+  "heisenbug"
+ ],
+ "pick": "Pick this for a hard native bug on Linux that rarely happens.",
+ "ready": [
+  {
+   "name": "rr",
+   "by": "rr project",
+   "url": "https://rr-project.org/",
+   "code": "https://github.com/rr-debugger/rr",
+   "licence": "MIT",
+   "note": "Linux only. Some parts BSD-licensed."
+  }
+ ],
+ "colour": "#ee8db6"
+}

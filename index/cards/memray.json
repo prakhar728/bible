@@ -1,0 +1,29 @@
+{
+ "id": "memray",
+ "topic": "debugging-profiling",
+ "name": "Memray",
+ "when": "later",
+ "say": "Which line of my Python eats the memory?",
+ "what": "A memory profiler for Python that records each allocation, including in C extensions, and shows which calls asked for it. Linux and macOS only. Recording slows the program and the file can grow large.",
+ "tell": "Run python -m memray run -o out.bin app.py, then python -m memray flamegraph out.bin. Add --native to see inside C extensions. Look at the widest bars at peak use. memray attach PID can watch a program already running.",
+ "words": "ram usage allocations bytes per line peak bloomberg bloat",
+ "image": "pictures/memray.svg",
+ "url": "https://bloomberg.github.io/memray/",
+ "links": [
+  "memory-profiler",
+  "memory-leak",
+  "py-spy"
+ ],
+ "pick": "Pick this for memory trouble in Python.",
+ "ready": [
+  {
+   "name": "Memray",
+   "by": "Bloomberg",
+   "url": "https://bloomberg.github.io/memray/",
+   "code": "https://github.com/bloomberg/memray",
+   "licence": "Apache-2.0",
+   "note": "Python and C extensions. Linux, Mac."
+  }
+ ],
+ "colour": "#ee8db6"
+}

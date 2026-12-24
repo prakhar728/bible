@@ -1,0 +1,45 @@
+{
+ "id": "crawlee",
+ "topic": "web-scraping",
+ "name": "Crawlee",
+ "when": "either",
+ "say": "One crawler for plain pages and browsers",
+ "what": "A crawling library from Apify, for JavaScript or Python, with a saved queue and retries. It reads plain HTML or drives a browser. By default it imitates real browsers, which an honest bot should switch off.",
+ "tell": "Leave them off: disguises and proxies. JavaScript: httpClient new FetchHttpClient(), browserPoolOptions useFingerprints: false, respectRobotsTxtFile: true, a low maxRequestsPerMinute. Python: HttpxHttpClient(header_generator=None), fingerprint_generator=None, respect_robots_txt_file=True. Name your bot; stop on refusal.",
+ "words": "apify node crawler library browser",
+ "image": "pictures/crawlee.svg",
+ "url": "https://crawlee.dev/",
+ "ready": [
+  {
+   "name": "Crawlee",
+   "by": "Apify",
+   "url": "https://crawlee.dev/",
+   "code": "https://github.com/apify/crawlee",
+   "licence": "Apache-2.0",
+   "note": "Switch off its browser imitation."
+  }
+ ],
+ "links": [
+  "web-scraper",
+  "scrapy",
+  "playwright-scraping"
+ ],
+ "pick": "JavaScript or TypeScript, or a mix of page types.",
+ "colour": "#56c7c0",
+ "next": [
+  {
+   "ask": "How will it read each page?",
+   "of": [
+    "cheerio",
+    "playwright-scraping"
+   ]
+  },
+  {
+   "ask": "How will it avoid repeat work?",
+   "of": [
+    "deduplicate-crawl",
+    "incremental-crawl"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "deduplicate-crawl",
+ "topic": "web-scraping",
+ "name": "Duplicate filter",
+ "when": "now",
+ "say": "Don’t fetch the same page twice",
+ "what": "The crawler remembers which addresses it has queued and skips them next time. One page often has several addresses, so tidy them first, or copies slip through.",
+ "tell": "Normalise each URL before checking: lower-case the host, drop the #fragment and known tracking parameters, but keep parameters that change the content. Store the seen set on disk. Also dedupe saved records by a real key such as a product ID.",
+ "words": "url seen set visited skip repeats normalise canonical duplicates",
+ "image": "pictures/deduplicate-crawl.svg",
+ "try": {
+  "off": "pictures/deduplicate-crawl-off.svg",
+  "on": "pictures/deduplicate-crawl-on.svg",
+  "see": "Off, copies pile up. On, a page already seen is turned away."
+ },
+ "url": "https://docs.scrapy.org/en/latest/topics/jobs.html",
+ "links": [
+  "web-crawler",
+  "data-deduplication",
+  "crawl-trap"
+ ],
+ "colour": "#56c7c0"
+}

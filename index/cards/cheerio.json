@@ -1,0 +1,38 @@
+{
+ "id": "cheerio",
+ "topic": "web-scraping",
+ "name": "Cheerio",
+ "when": "either",
+ "say": "Pick things out of HTML in JavaScript",
+ "what": "Loads HTML in Node.js and lets you search it with jQuery-style selectors. It is quick and light. It only reads the text it is given: no JavaScript runs and nothing is drawn.",
+ "tell": "Fetch the page yourself, load it with cheerio.load, select with CSS selectors and read text or attributes. Treat a missing element as an error, not as empty data. If the content appears only after scripts run, this is the wrong tool.",
+ "words": "node jquery parse html parser extract elements",
+ "image": "pictures/cheerio.svg",
+ "url": "https://cheerio.js.org/docs/intro",
+ "ready": [
+  {
+   "name": "Cheerio",
+   "by": "cheeriojs team",
+   "url": "https://cheerio.js.org/",
+   "code": "https://github.com/cheeriojs/cheerio",
+   "licence": "MIT",
+   "note": "Node.js. Small and well known."
+  }
+ ],
+ "links": [
+  "web-scraper",
+  "crawlee",
+  "selectolax"
+ ],
+ "pick": "Node.js, and the data is already in the HTML.",
+ "colour": "#56c7c0",
+ "next": [
+  {
+   "ask": "How will you point at the data?",
+   "of": [
+    "css-selector",
+    "structured-data-extract"
+   ]
+  }
+ ]
+}

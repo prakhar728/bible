@@ -1,0 +1,41 @@
+{
+ "id": "spam-filter",
+ "topic": "trust-safety",
+ "name": "Spam filter",
+ "when": "now",
+ "say": "Stop the junk before anyone sees it",
+ "what": "Scores each message on clues like links, repeats, sender history and wording, then delivers, holds or drops it. It learns from mistakes, and it will sometimes bin something real.",
+ "tell": "Check on the server before delivery. Combine simple rules (links, repeats, speed) with a classifier trained on your own flagged posts. Hold unsure ones in a folder or queue instead of deleting, give a “not spam” button and feed it back.",
+ "words": "junk mail comment spam bayesian classifier advertising bots posts filtering akismet",
+ "image": "pictures/spam-filter.svg",
+ "try": {
+  "off": "pictures/spam-filter-off.svg",
+  "on": "pictures/spam-filter-on.svg",
+  "see": "Off, the adverts sit among real messages. On, they drop into the junk tray."
+ },
+ "url": "https://en.wikipedia.org/wiki/Anti-spam_techniques",
+ "ready": [
+  {
+   "name": "Rspamd",
+   "by": "Rspamd team",
+   "url": "https://rspamd.com/",
+   "code": "https://github.com/rspamd/rspamd",
+   "licence": "Apache-2.0",
+   "note": "For email servers. Self-hosted."
+  },
+  {
+   "name": "mosparo",
+   "by": "mosparo",
+   "url": "https://mosparo.io",
+   "code": "https://github.com/mosparo/mosparo",
+   "licence": "MIT",
+   "note": "For web forms. No puzzle, self-hosted."
+  }
+ ],
+ "pick": "Pick this when junk text is the problem, from anyone.",
+ "links": [
+  "honeypot-field",
+  "moderation-queue"
+ ],
+ "colour": "#ee8db6"
+}

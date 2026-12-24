@@ -1,0 +1,39 @@
+{
+ "id": "bot-account-detection",
+ "topic": "trust-safety",
+ "name": "Bot account detection",
+ "when": "later",
+ "say": "Are these signups even real people?",
+ "what": "Looks for accounts made or run by scripts: bursts of signups, identical behaviour, automated browsers. Good bots imitate people, so treat a hit as a clue rather than proof.",
+ "tell": "Log signup time, source and early actions. Flag bursts, shared patterns and impossible speed, then ask for more proof or limit those accounts instead of deleting them. Keep an accessible way through for wrongly flagged people, and note what you collect.",
+ "words": "fake accounts signup fraud scripted sock farm detect fakes bulk registration",
+ "image": "pictures/bot-account-detection.svg",
+ "url": "https://owasp.org/www-project-automated-threats-to-web-applications/assets/oats/EN/OAT-019_Account_Creation",
+ "ready": [
+  {
+   "name": "BotD",
+   "by": "Fingerprint",
+   "url": "https://fingerprintjs.github.io/BotD/main/",
+   "code": "https://github.com/fingerprintjs/BotD",
+   "licence": "MIT",
+   "note": "Browser library. Basic bots; fixes only now."
+  }
+ ],
+ "pick": "Pick this when fake signups get past simple limits.",
+ "links": [
+  "bot-abuse",
+  "captcha",
+  "coordinated-abuse"
+ ],
+ "next": [
+  {
+   "ask": "What do you do with suspects?",
+   "of": [
+    "rate-new-accounts",
+    "captcha",
+    "moderation-queue"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

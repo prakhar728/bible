@@ -1,0 +1,24 @@
+{
+ "id": "conditional-breakpoint",
+ "topic": "debugging-profiling",
+ "name": "Conditional breakpoint",
+ "when": "now",
+ "say": "Only pause when it’s the weird one",
+ "what": "A breakpoint with a rule: it stops only when an expression is true, or after a set number of hits. Saves clicking past hundreds of good rounds in a loop. A costly rule checked very often slows the program.",
+ "tell": "Right-click the line number, choose a conditional breakpoint and enter an expression such as order.total < 0, or a hit count. Keep the expression free of side effects, so checking it changes nothing.",
+ "words": "stop on condition hit count specific case filter pause",
+ "image": "pictures/conditional-breakpoint.svg",
+ "try": {
+  "off": "pictures/conditional-breakpoint-off.svg",
+  "on": "pictures/conditional-breakpoint-on.svg",
+  "see": "A list of orders. On, it stops only at the bad one."
+ },
+ "url": "https://developer.chrome.com/docs/devtools/javascript/breakpoints",
+ "links": [
+  "debugger-breakpoint",
+  "logpoint",
+  "exception-breakpoint"
+ ],
+ "pick": "Pick this when the line runs often but only one case is wrong.",
+ "colour": "#ee8db6"
+}

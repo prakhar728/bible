@@ -1,0 +1,57 @@
+{
+ "id": "lighthouse",
+ "topic": "web-performance",
+ "name": "Lighthouse",
+ "when": "now",
+ "say": "Just give my page a speed score",
+ "what": "A free tool that loads your page in a test run, scores it and lists what to fix. It runs on one machine under set conditions, so real visitors can get different results, and the score moves between runs.",
+ "tell": "Run Lighthouse on the production build, in Chrome DevTools or from the command line, with the mobile setting. Run it a few times and compare the individual metrics, not only the score. Fix the largest cost first, then check against data from real visitors.",
+ "words": "audit speed test report pagespeed rating grade check website slow",
+ "image": "pictures/lighthouse.svg",
+ "url": "https://developer.chrome.com/docs/lighthouse/overview",
+ "pick": "Start here: one click, a score and a list of fixes.",
+ "ready": [
+  {
+   "name": "Lighthouse",
+   "by": "Google Chrome team",
+   "url": "https://developer.chrome.com/docs/lighthouse/overview",
+   "code": "https://github.com/GoogleChrome/lighthouse",
+   "licence": "Apache-2.0",
+   "note": "Also runs from the command line and in CI."
+  }
+ ],
+ "links": [
+  "core-web-vitals",
+  "web-vitals-library"
+ ],
+ "next": [
+  {
+   "ask": "Which number is bad?",
+   "of": [
+    "largest-contentful-paint",
+    "total-blocking-time",
+    "layout-shift",
+    "first-contentful-paint"
+   ]
+  },
+  {
+   "ask": "Where else can you look?",
+   "of": [
+    "chrome-devtools-performance",
+    "webpagetest",
+    "crux"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you keep it fast?",
+   "of": [
+    "lighthouse-ci",
+    "performance-budget",
+    "real-user-monitoring"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

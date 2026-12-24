@@ -1,0 +1,28 @@
+{
+ "id": "request-waterfall",
+ "topic": "web-performance",
+ "name": "Request waterfall",
+ "when": "later",
+ "say": "Files load one after another, so slowly",
+ "what": "A chart of every file the page fetched, as bars along a time line. A staircase means each file was only discovered after the one before it arrived, so the waits add up.",
+ "tell": "Open the Network panel and look for staircases before the first screen. Make important files visible in the first HTML, start independent data requests together rather than awaiting each in turn, and preload only what is found too late.",
+ "words": "network chart staircase chain sequential loading one by one",
+ "image": "pictures/request-waterfall.svg",
+ "url": "https://developer.chrome.com/docs/devtools/network/reference",
+ "pick": "Pick this if requests queue up behind each other.",
+ "links": [
+  "render-blocking",
+  "chrome-devtools-performance"
+ ],
+ "next": [
+  {
+   "ask": "How do you shorten it?",
+   "of": [
+    "preloading",
+    "preconnect",
+    "early-hints"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

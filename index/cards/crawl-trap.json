@@ -1,0 +1,23 @@
+{
+ "id": "crawl-trap",
+ "topic": "web-scraping",
+ "name": "Spider trap",
+ "when": "later",
+ "say": "My crawler never finishes",
+ "what": "Pages that make links without end, such as a calendar with “next month” for ever, or filters that combine into millions of addresses. A crawler without limits follows them all.",
+ "tell": "Cap depth, pages per site and pages per path pattern, ignore sort and filter parameters you don’t need, respect robots.txt, and stop when new pages stop giving new records. Log the URL count so a runaway shows.",
+ "words": "crawler trap infinite endless calendar faceted links runaway",
+ "image": "pictures/crawl-trap.svg",
+ "try": {
+  "off": "pictures/crawl-trap-off.svg",
+  "on": "pictures/crawl-trap-on.svg",
+  "see": "Off, next month leads to another for ever. On, a limit stops it."
+ },
+ "url": "https://en.wikipedia.org/wiki/Spider_trap",
+ "links": [
+  "web-crawler",
+  "deduplicate-crawl",
+  "faceted-filters"
+ ],
+ "colour": "#56c7c0"
+}

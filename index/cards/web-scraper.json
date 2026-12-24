@@ -1,0 +1,62 @@
+{
+ "id": "web-scraper",
+ "topic": "web-scraping",
+ "name": "Web scraper",
+ "when": "either",
+ "say": "Build me a bot that collects it for me",
+ "what": "Your own program that visits pages, picks out the bits you want and saves them. The first version is quick; the work is keeping it running as pages change, and staying within what the site allows.",
+ "tell": "First look for an official API, feed or download. If there is none, read the terms and robots.txt, collect only the fields you need, make one slow request at a time under your own name, save the raw pages, check each record, and stop when the site says no.",
+ "words": "scraper spider bot collect data harvest extract from site build my own",
+ "image": "pictures/web-scraper.svg",
+ "url": "https://docs.scrapy.org/en/latest/intro/tutorial.html",
+ "links": [
+  "web-scraping",
+  "official-api-first",
+  "robots-txt"
+ ],
+ "colour": "#56c7c0",
+ "next": [
+  {
+   "ask": "Is there an official way?",
+   "of": [
+    "official-api-first",
+    "rss-instead",
+    "open-dataset",
+    "common-crawl"
+   ]
+  },
+  {
+   "ask": "What must you check first?",
+   "of": [
+    "terms-of-service",
+    "robots-txt",
+    "personal-data-scraping",
+    "copyright-database",
+    "login-wall"
+   ]
+  },
+  {
+   "ask": "What will you build it with?",
+   "of": [
+    "scrapy",
+    "crawlee",
+    "cheerio",
+    "selectolax",
+    "playwright-scraping",
+    "firecrawl",
+    "crawl4ai",
+    "trafilatura"
+   ]
+  },
+  {
+   "ask": "What else will you plan for?",
+   "of": [
+    "scraping-ethics",
+    "selector-break",
+    "extraction-schema",
+    "too-many-requests"
+   ],
+   "maybe": true
+  }
+ ]
+}

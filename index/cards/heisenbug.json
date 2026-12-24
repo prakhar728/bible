@@ -1,0 +1,31 @@
+{
+ "id": "heisenbug",
+ "topic": "debugging-profiling",
+ "name": "Heisenbug",
+ "when": "later",
+ "say": "The bug vanishes when I try to look at it",
+ "what": "A bug that changes or disappears when you study it: printing, pausing or a debug build shifts timing or memory. Usual causes are races, unset variables and bad pointers. “Gone” is not fixed.",
+ "tell": "Don’t accept a bug that stopped by itself. Keep the optimised build, run it many times or under load, and use tools that record or check: a sanitizer, a recorder, or light logging to memory written out afterwards.",
+ "words": "disappears when debugging only in production intermittent timing observer",
+ "image": "pictures/heisenbug.svg",
+ "url": "https://en.wikipedia.org/wiki/Heisenbug",
+ "links": [
+  "race",
+  "flaky-test",
+  "time-travel-debugging"
+ ],
+ "pick": "Pick this when it only happens sometimes.",
+ "next": [
+  {
+   "ask": "How will you catch it?",
+   "of": [
+    "thread-sanitizer",
+    "rr-debugger",
+    "address-sanitizer",
+    "logpoint"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

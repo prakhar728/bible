@@ -1,0 +1,29 @@
+{
+ "id": "lldb",
+ "topic": "debugging-profiling",
+ "name": "LLDB",
+ "when": "later",
+ "say": "Debug my Mac or iPhone app’s native code",
+ "what": "The LLVM project’s debugger, built into Xcode, for C, C++, Objective-C and Swift. Also runs on Linux and Windows. Its commands differ from GDB’s, so copied GDB advice may need translating.",
+ "tell": "Build with debug symbols. In Xcode click the gutter to set a breakpoint, then use po to print objects. In a terminal: lldb ./app, breakpoint set --name main, run, thread backtrace, frame variable.",
+ "words": "llvm apple debugger codelldb po command iphone crash",
+ "image": "pictures/lldb.svg",
+ "url": "https://lldb.llvm.org/",
+ "links": [
+  "gdb",
+  "core-dump",
+  "vscode-debugger"
+ ],
+ "pick": "The default for Apple platforms; a fine choice with Clang or Rust.",
+ "ready": [
+  {
+   "name": "CodeLLDB",
+   "by": "Vadim Chugunov",
+   "url": "https://github.com/vadimcn/codelldb",
+   "code": "https://github.com/vadimcn/codelldb",
+   "licence": "MIT",
+   "note": "LLDB inside VS Code, for C++ and Rust."
+  }
+ ],
+ "colour": "#ee8db6"
+}

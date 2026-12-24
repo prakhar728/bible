@@ -1,0 +1,29 @@
+{
+ "id": "samply",
+ "topic": "debugging-profiling",
+ "name": "samply",
+ "when": "later",
+ "say": "Profile my Rust or C++ app and click around",
+ "what": "A command-line sampling profiler for macOS, Linux and Windows that opens the result in the Firefox Profiler web page. Data stays on your computer unless you upload it. Needs debug symbols for names.",
+ "tell": "Build optimised but keep debug symbols, then run samply record ./app args. Read the call tree and flame graph in the browser. On Linux you may need to allow perf events first.",
+ "words": "native cpu firefox command line macos sampling",
+ "image": "pictures/samply.svg",
+ "url": "https://github.com/mstange/samply",
+ "links": [
+  "cpu-profiler",
+  "flame-graph",
+  "linux-perf"
+ ],
+ "pick": "An easy native profiler that works the same on Mac and Linux.",
+ "ready": [
+  {
+   "name": "samply",
+   "by": "Markus Stange",
+   "url": "https://github.com/mstange/samply",
+   "code": "https://github.com/mstange/samply",
+   "licence": "Apache-2.0",
+   "note": "macOS, Linux, Windows. Also MIT."
+  }
+ ],
+ "colour": "#ee8db6"
+}

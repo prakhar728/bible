@@ -1,0 +1,24 @@
+{
+ "id": "early-hints",
+ "topic": "web-performance",
+ "name": "Early Hints (103)",
+ "when": "later",
+ "say": "Start fetching while the server thinks",
+ "what": "Before the page is ready, the server sends a quick “you’ll need these” note, so the browser starts on styles or connections meanwhile. It only helps when the page takes a while to make, and needs server or CDN support.",
+ "tell": "Send a 103 response with Link headers for the one or two critical files or origins, over HTTP/2 or later, then the normal response. Hint only things the final page really uses. Check that your host or CDN supports it, and test what each browser does.",
+ "words": "103 status link header server push replacement preload before response",
+ "image": "pictures/early-hints.svg",
+ "try": {
+  "off": "pictures/early-hints-off.svg",
+  "on": "pictures/early-hints-on.svg",
+  "see": "Off, the browser idles while the server works. On, it downloads meanwhile."
+ },
+ "url": "https://developer.chrome.com/docs/web-platform/early-hints",
+ "pick": "Pick this if the server is slow to build the page.",
+ "links": [
+  "preconnect",
+  "preloading",
+  "time-to-first-byte"
+ ],
+ "colour": "#78cc8f"
+}

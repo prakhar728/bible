@@ -1,0 +1,29 @@
+{
+ "id": "time-to-first-byte",
+ "topic": "web-performance",
+ "name": "Time to first byte",
+ "when": "later",
+ "say": "The server takes ages to even answer",
+ "what": "TTFB is the wait from asking for a page until the first piece of the answer arrives. It includes redirects, connecting and the server's own work. Every other loading number starts after it.",
+ "tell": "As a rough guide, aim for 0.8 seconds or less; over 1.8 is poor. Use real-visitor data, since redirects and distance don't show in every test. Remove redirects, cache pages that are the same for everyone near visitors, and time database and API calls with a Server-Timing header.",
+ "words": "ttfb server response slow backend waiting latency first response",
+ "image": "pictures/time-to-first-byte.svg",
+ "url": "https://web.dev/articles/ttfb",
+ "pick": "Pick this if nothing arrives for a long moment.",
+ "links": [
+  "early-hints",
+  "http3"
+ ],
+ "next": [
+  {
+   "ask": "How do you speed it up?",
+   "of": [
+    "cdn",
+    "static-site-generation",
+    "cache"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "automation-loop",
+ "topic": "workflow-tools",
+ "name": "Loop step",
+ "when": "either",
+ "say": "Do this for every row, not just the first",
+ "what": "Repeats the same steps once for each item in a list, such as every attachment in an email. Some tools do it by themselves, others need a loop or iterator. Long lists use up your allowance.",
+ "tell": "Check how your tool treats lists (n8n runs most nodes once per item; Make uses an iterator; Zapier Classic has Looping). Test with none, one and many items, and cap the list length so a surprise can’t run thousands of times.",
+ "words": "for each iterate iterator list items repeat every line batch",
+ "image": "pictures/automation-loop.svg",
+ "links": [
+  "automation-limit",
+  "batch-processing",
+  "data-mapping"
+ ],
+ "colour": "#f5a25d",
+ "url": "https://docs.n8n.io/build/flow-logic/loop",
+ "try": {
+  "off": "pictures/automation-loop-off.svg",
+  "on": "pictures/automation-loop-on.svg",
+  "see": "Three letters. Off, only the first is stamped. On, every one gets it."
+ }
+}

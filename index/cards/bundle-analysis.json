@@ -1,0 +1,45 @@
+{
+ "id": "bundle-analysis",
+ "topic": "web-performance",
+ "name": "Bundle analysis",
+ "when": "later",
+ "say": "What on earth is making my app so big?",
+ "what": "A picture of your built JavaScript, with each package drawn as a block sized by its weight. It shows the surprise heavyweights and copies included twice. It finds the problem; you still have to fix it.",
+ "tell": "Build for production and open a bundle treemap. Compare compressed sizes. For each big block ask: needed at all, needed now, or is there a smaller one? Re-run after changes and set a size limit in CI.",
+ "words": "bundle size analyzer heavy packages bloat visualizer what is inside weight map build output",
+ "image": "pictures/bundle-analysis.svg",
+ "url": "https://github.com/webpack/webpack-bundle-analyzer",
+ "ready": [
+  {
+   "name": "rollup-plugin-visualizer",
+   "by": "btd",
+   "url": "https://github.com/btd/rollup-plugin-visualizer",
+   "code": "https://github.com/btd/rollup-plugin-visualizer",
+   "licence": "MIT",
+   "note": "For Vite, Rollup and Rolldown."
+  },
+  {
+   "name": "webpack-bundle-analyzer",
+   "by": "webpack",
+   "url": "https://github.com/webpack/webpack-bundle-analyzer",
+   "code": "https://github.com/webpack/webpack-bundle-analyzer",
+   "licence": "MIT",
+   "note": "For webpack. Zoomable treemap."
+  }
+ ],
+ "links": [
+  "performance-budget",
+  "app-size"
+ ],
+ "next": [
+  {
+   "ask": "How do you shrink it?",
+   "of": [
+    "code-splitting",
+    "tree-shaking",
+    "minification"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

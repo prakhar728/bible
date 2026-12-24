@@ -1,0 +1,23 @@
+{
+ "id": "crawl-delay",
+ "topic": "web-scraping",
+ "name": "Crawl delay",
+ "when": "now",
+ "say": "Don’t hammer their server",
+ "what": "A pause between requests to the same site. Without one, a small script can slow a site down and get refused. The Crawl-delay line some robots files use is not part of the standard, and Google ignores it.",
+ "tell": "Wait between requests to one site and run one at a time: start with about a few seconds, longer if replies slow down. If robots.txt gives Crawl-delay, wait at least that long. Scrapy: DOWNLOAD_DELAY. Crawlee (JavaScript): sameDomainDelaySecs.",
+ "words": "slow down wait politeness pause speed limit",
+ "image": "pictures/crawl-delay.svg",
+ "try": {
+  "off": "pictures/crawl-delay-off.svg",
+  "on": "pictures/crawl-delay-on.svg",
+  "see": "Off, requests pile up at the server. On, they arrive one at a time."
+ },
+ "url": "https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec",
+ "links": [
+  "robots-txt",
+  "too-many-requests",
+  "scraping-ethics"
+ ],
+ "colour": "#56c7c0"
+}

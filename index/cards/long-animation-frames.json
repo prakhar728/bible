@@ -1,0 +1,18 @@
+{
+ "id": "long-animation-frames",
+ "topic": "web-performance",
+ "name": "Long Animation Frames API",
+ "when": "later",
+ "say": "Which script made my visitors’ screen lag?",
+ "what": "The browser reports every screen update that was delayed more than 50 milliseconds, and names the scripts involved. It works on real visitors' machines. Still experimental, and not in every browser.",
+ "tell": "Watch for 'long-animation-frame' entries with a PerformanceObserver, only if the browser supports them. Keep the worst few per page with their script sources, and send those with your INP data. Don't upload every entry.",
+ "words": "loaf performanceobserver slow frames script blame jank culprit",
+ "image": "pictures/long-animation-frames.svg",
+ "url": "https://developer.chrome.com/docs/web-platform/long-animation-frames",
+ "pick": "Pick this to name the script from real visits.",
+ "links": [
+  "long-task",
+  "web-vitals-library"
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "automation-duplicate",
+ "topic": "workflow-tools",
+ "name": "Duplicate run",
+ "when": "now",
+ "say": "It added the same order twice",
+ "what": "One event handled more than once: an app sends it again, two flows watch the same thing, or someone replays a run. Customers then get two emails or two charges.",
+ "tell": "Keep the event’s unique ID and skip IDs already handled (n8n: Remove Duplicates, comparing with previous runs). Prefer “find or create” over “create”, and pass an idempotency key to any step that pays.",
+ "words": "twice double repeated sent again dedupe two emails copies",
+ "image": "pictures/automation-duplicate.svg",
+ "links": [
+  "idem",
+  "webhook",
+  "runaway-automation"
+ ],
+ "colour": "#f5a25d",
+ "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.removeduplicates",
+ "try": {
+  "off": "pictures/automation-duplicate-off.svg",
+  "on": "pictures/automation-duplicate-on.svg",
+  "see": "The same letter arrives again. Off, a second row appears. On, its number is known."
+ },
+ "next": [
+  {
+   "ask": "How will you stop it?",
+   "of": [
+    "idem",
+    "automation-filter"
+   ]
+  }
+ ]
+}

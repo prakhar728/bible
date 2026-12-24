@@ -1,0 +1,18 @@
+{
+ "id": "content-visibility",
+ "topic": "web-performance",
+ "name": "content-visibility",
+ "when": "later",
+ "say": "Don’t draw what’s far down the page yet",
+ "what": "One line of CSS that lets the browser skip laying out and painting sections that are off screen until you get near. The text is still there for find-on-page. Without a size estimate, the scrollbar jumps.",
+ "tell": "Put content-visibility: auto on large, separate sections below the first screen, with contain-intrinsic-size: auto and a likely height. Don't use it on what shows first. Measure before and after, and check older browsers still look right.",
+ "words": "css skip offscreen rendering lazy painting contain-intrinsic-size long page",
+ "image": "pictures/content-visibility.svg",
+ "url": "https://web.dev/articles/content-visibility",
+ "pick": "Pick this for long pages made of big sections.",
+ "links": [
+  "virtualized-list",
+  "dom-size"
+ ],
+ "colour": "#78cc8f"
+}

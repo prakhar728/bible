@@ -1,0 +1,71 @@
+{
+ "id": "windmill",
+ "topic": "workflow-tools",
+ "name": "Windmill",
+ "when": "either",
+ "say": "Turn my scripts into buttons and flows",
+ "what": "A code-first platform: write scripts in languages such as TypeScript or Python, then chain, schedule and share them. Made for people who code. Some uses of the free edition need a paid licence.",
+ "tell": "Write each step as a small script in Windmill and join them into a flow; keep the scripts in Git. If self-hosting, read the licence before reselling it or building it into your own product.",
+ "words": "code first scripts internal tools developer orchestrator jobs",
+ "image": "pictures/windmill.svg",
+ "links": [
+  "n8n",
+  "when-to-code",
+  "temporal"
+ ],
+ "colour": "#f5a25d",
+ "url": "https://www.windmill.dev/docs/intro",
+ "pick": "Pick this if your steps are really code.",
+ "ready": [
+  {
+   "name": "Windmill",
+   "by": "Windmill Labs",
+   "url": "https://www.windmill.dev",
+   "code": "https://github.com/windmill-labs/windmill",
+   "licence": "AGPL-3.0",
+   "note": "AGPL core; some uses need a paid licence."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will it know to start?",
+   "of": [
+    "webhook",
+    "polling",
+    "cron-job"
+   ]
+  },
+  {
+   "ask": "Which steps does it need?",
+   "of": [
+    "data-mapping",
+    "automation-filter",
+    "automation-branch",
+    "automation-loop",
+    "automation-delay",
+    "approval-workflow",
+    "ai-step"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong or cost extra?",
+   "of": [
+    "automation-duplicate",
+    "runaway-automation",
+    "automation-limit"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you keep it working?",
+   "of": [
+    "automation-error-path",
+    "automation-run-log",
+    "automation-test-data",
+    "automation-handover"
+   ],
+   "maybe": true
+  }
+ ]
+}

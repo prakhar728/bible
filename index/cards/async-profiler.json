@@ -1,0 +1,29 @@
+{
+ "id": "async-profiler",
+ "topic": "debugging-profiling",
+ "name": "async-profiler",
+ "when": "later",
+ "say": "Find what’s slow in my Java server",
+ "what": "A low-overhead sampling profiler for the Java virtual machine: CPU time, allocations and native leaks, with flame graphs. It avoids a known bias of many Java profilers. Release builds are for Linux and macOS.",
+ "tell": "Attach to the running process and record for 30 seconds or so under real load, choosing cpu, wall or alloc to match the symptom, then write an HTML flame graph.",
+ "words": "jvm asprof safepoint allocation attach native wall",
+ "image": "pictures/async-profiler.svg",
+ "url": "https://github.com/async-profiler/async-profiler",
+ "links": [
+  "flame-graph",
+  "cpu-profiler",
+  "memory-profiler"
+ ],
+ "pick": "Pick this for Java or Kotlin, even in production.",
+ "ready": [
+  {
+   "name": "async-profiler",
+   "by": "async-profiler team",
+   "url": "https://github.com/async-profiler/async-profiler",
+   "code": "https://github.com/async-profiler/async-profiler",
+   "licence": "Apache-2.0",
+   "note": "Java profiler with flame graph output."
+  }
+ ],
+ "colour": "#ee8db6"
+}

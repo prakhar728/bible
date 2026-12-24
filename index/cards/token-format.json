@@ -1,0 +1,31 @@
+{
+ "id": "token-format",
+ "topic": "design-systems",
+ "name": "Design Tokens format",
+ "when": "later",
+ "say": "One token file that every tool can read",
+ "what": "A shared JSON format for design tokens, from the W3C Design Tokens Community Group. The first stable version came out in October 2025. It is a community report, not an official W3C standard, and tools support it to different degrees.",
+ "tell": "Store tokens as JSON in the Design Tokens Community Group (DTCG) 2025.10 format: each token has a $value and a type ($type, set on it or on its group), groups nest them, and one token may reference another as {group.name}. Make the files the single source and generate platform code from them. Check what each tool can import first.",
+ "words": "dtcg w3c tokens.json interchange standard $value export import",
+ "image": "pictures/token-format.svg",
+ "url": "https://www.designtokens.org/tr/2025.10/format/",
+ "links": [
+  "design-tokens",
+  "style-dictionary",
+  "token-tiers"
+ ],
+ "aka": [
+  "DTCG format"
+ ],
+ "ready": [
+  {
+   "name": "Style Dictionary",
+   "by": "Style Dictionary team",
+   "url": "https://styledictionary.com",
+   "code": "https://github.com/style-dictionary/style-dictionary",
+   "licence": "Apache-2.0",
+   "note": "To CSS, iOS, Android. Use 5.4.4 or newer."
+  }
+ ],
+ "colour": "#ee8db6"
+}

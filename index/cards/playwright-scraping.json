@@ -1,0 +1,37 @@
+{
+ "id": "playwright-scraping",
+ "topic": "web-scraping",
+ "name": "Browser scraping",
+ "when": "either",
+ "say": "The page is empty until it loads",
+ "what": "Drives a real browser so the page’s JavaScript runs before you read it. It sees what a visitor sees, but each page costs far more time and memory than a plain request.",
+ "tell": "First check whether the data is already in the HTML or a plain data request. If not, open the page with Playwright, wait for the element or response you need (not a fixed pause), reuse one browser and close it. Use it only where the site's terms allow it; if it refuses you, ask or use the official way.",
+ "words": "headless chromium rendered dynamic site spa puppeteer",
+ "image": "pictures/playwright-scraping.svg",
+ "url": "https://playwright.dev/docs/network",
+ "ready": [
+  {
+   "name": "Playwright",
+   "by": "Microsoft",
+   "url": "https://playwright.dev/",
+   "code": "https://github.com/microsoft/playwright",
+   "licence": "Apache-2.0",
+   "note": "Chromium, Firefox and WebKit."
+  }
+ ],
+ "links": [
+  "headless-browser",
+  "hidden-json-api"
+ ],
+ "pick": "Only when the data needs a real browser to appear.",
+ "colour": "#56c7c0",
+ "next": [
+  {
+   "ask": "How will you find things on it?",
+   "of": [
+    "css-selector",
+    "css-xpath-selector"
+   ]
+  }
+ ]
+}

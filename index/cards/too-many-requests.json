@@ -1,0 +1,28 @@
+{
+ "id": "too-many-requests",
+ "topic": "web-scraping",
+ "name": "429 Too Many Requests",
+ "when": "later",
+ "say": "The site keeps telling me to slow down",
+ "what": "The reply a server sends when you have asked too often. It may include Retry-After, which says how long to wait. Some sites simply refuse or drop you without sending it.",
+ "tell": "On 429, stop asking that site and wait as long as Retry-After says; if absent, start with about a minute and double each time. Then go slower. A 403, or an owner asking you to stop, means stop. If 429 keeps coming, ask the owner; never try to get round it.",
+ "words": "rate limited http error throttled retry after slow down refused",
+ "image": "pictures/too-many-requests.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429",
+ "links": [
+  "status-codes",
+  "retry-with-backoff",
+  "crawl-delay"
+ ],
+ "colour": "#56c7c0",
+ "next": [
+  {
+   "ask": "What do you change?",
+   "of": [
+    "crawl-delay",
+    "incremental-crawl",
+    "official-api-first"
+   ]
+  }
+ ]
+}

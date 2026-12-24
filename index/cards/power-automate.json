@@ -1,0 +1,61 @@
+{
+ "id": "power-automate",
+ "topic": "workflow-tools",
+ "name": "Power Automate",
+ "when": "either",
+ "say": "Automate the boring bits of my office work",
+ "what": "Microsoft’s automation service: cloud flows join apps, and desktop flows click through programs on a Windows PC. Fits Microsoft 365 workplaces. Cloud flows need a work or school account, and licences set what you can use.",
+ "tell": "Build a cloud flow for apps with connectors; use a desktop flow only where there is no connector. Check the licence covers it, and avoid tying an important flow to one person’s account.",
+ "words": "microsoft office 365 teams sharepoint windows desktop cloud",
+ "image": "pictures/power-automate.svg",
+ "links": [
+  "zapier",
+  "rpa",
+  "desktop-automation"
+ ],
+ "colour": "#f5a25d",
+ "url": "https://learn.microsoft.com/en-us/power-automate/flow-types",
+ "pick": "Pick this if your work already lives in Microsoft 365.",
+ "next": [
+  {
+   "ask": "How will it know to start?",
+   "of": [
+    "webhook",
+    "polling",
+    "cron-job"
+   ]
+  },
+  {
+   "ask": "Which steps does it need?",
+   "of": [
+    "data-mapping",
+    "automation-filter",
+    "automation-branch",
+    "automation-loop",
+    "automation-delay",
+    "approval-workflow",
+    "ai-step"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong or cost extra?",
+   "of": [
+    "automation-duplicate",
+    "runaway-automation",
+    "automation-limit"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you keep it working?",
+   "of": [
+    "automation-error-path",
+    "automation-run-log",
+    "automation-test-data",
+    "automation-handover"
+   ],
+   "maybe": true
+  }
+ ]
+}

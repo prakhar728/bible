@@ -1,0 +1,38 @@
+{
+ "id": "total-blocking-time",
+ "topic": "web-performance",
+ "name": "Total Blocking Time",
+ "when": "later",
+ "say": "Loaded, but it ignores me for a while",
+ "what": "TBT adds up how long the page was too busy to respond while loading: in every task over 50 milliseconds, the part past 50 counts. It is a test-run number, a stand-in for how taps will feel.",
+ "tell": "Aim for TBT under 200 milliseconds when tested on average mobile hardware. Record a load, open the longest tasks and see whose code they are. Ship less JavaScript, split it, and break the remaining long jobs into short ones.",
+ "words": "tbt frozen while loading busy unresponsive lab metric score blocked",
+ "image": "pictures/total-blocking-time.svg",
+ "url": "https://web.dev/articles/tbt",
+ "pick": "Pick this if a test says scripts keep the page busy.",
+ "links": [
+  "interaction-to-next-paint",
+  "lighthouse"
+ ],
+ "next": [
+  {
+   "ask": "What is keeping it busy?",
+   "of": [
+    "long-task",
+    "third-party-scripts",
+    "dom-size",
+    "layout-thrashing"
+   ]
+  },
+  {
+   "ask": "How do you lighten the scripts?",
+   "of": [
+    "code-splitting",
+    "third-party-facade",
+    "partytown"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

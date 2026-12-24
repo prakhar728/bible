@@ -1,0 +1,43 @@
+{
+ "id": "change-detection",
+ "topic": "web-scraping",
+ "name": "Page change alert",
+ "when": "either",
+ "say": "Tell me when that page changes",
+ "what": "Checks a page on a schedule, compares it with last time and messages you on a difference. Adverts, dates and counters cause false alarms unless you watch just the part that matters.",
+ "tell": "Watch one element, such as the price, not the whole page. Check no more often than you truly need, start with about once an hour or less. Compare cleaned text, send the old and new values, and also alert when the check itself fails.",
+ "words": "watch website monitor price drop restock notify difference alert",
+ "image": "pictures/change-detection.svg",
+ "url": "https://en.wikipedia.org/wiki/Change_detection_and_notification",
+ "links": [
+  "incremental-crawl",
+  "cron-job",
+  "synthetic-monitoring"
+ ],
+ "colour": "#56c7c0",
+ "next": [
+  {
+   "ask": "How will you build it?",
+   "of": [
+    "changedetection-io",
+    "web-scraper"
+   ]
+  },
+  {
+   "ask": "Is there a simpler way?",
+   "of": [
+    "rss-instead",
+    "official-api-first"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will it tell you?",
+   "of": [
+    "chat-alert",
+    "webhook"
+   ],
+   "maybe": true
+  }
+ ]
+}

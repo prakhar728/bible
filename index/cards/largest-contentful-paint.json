@@ -1,0 +1,40 @@
+{
+ "id": "largest-contentful-paint",
+ "topic": "web-performance",
+ "name": "Largest Contentful Paint",
+ "when": "now",
+ "say": "The big picture at the top takes forever",
+ "what": "LCP is the time until the biggest picture, video frame or block of text on the first screen appears. It stands for “the page is here”. A fix to only one step of the loading often changes little.",
+ "tell": "Aim for LCP of 2.5 seconds or less for 75% of visits, on phones and desktops separately. Find the LCP element, then see where the time goes: server answer, waiting to start the download, downloading, drawing. Put the image in the HTML, never lazy-load it, and give it fetchpriority=\"high\".",
+ "words": "lcp hero image slow main content appears late loading speed metric",
+ "image": "pictures/largest-contentful-paint.svg",
+ "url": "https://web.dev/articles/lcp",
+ "pick": "Pick this if the main content shows up late.",
+ "links": [
+  "core-web-vitals",
+  "first-contentful-paint"
+ ],
+ "next": [
+  {
+   "ask": "What is holding it back?",
+   "of": [
+    "time-to-first-byte",
+    "render-blocking",
+    "request-waterfall"
+   ]
+  },
+  {
+   "ask": "How do you fix it?",
+   "of": [
+    "fetch-priority",
+    "image-formats",
+    "responsive-images",
+    "preloading",
+    "image-cdn",
+    "font-subsetting"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

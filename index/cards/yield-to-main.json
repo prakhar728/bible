@@ -1,0 +1,24 @@
+{
+ "id": "yield-to-main",
+ "topic": "web-performance",
+ "name": "Yield to the main thread",
+ "when": "later",
+ "say": "Let it breathe in the middle of a big job",
+ "what": "Your code pauses now and then, so the browser can handle a tap or redraw, then carries on. The whole job takes about as long or a bit more; the page just stays awake.",
+ "tell": "In long loops, pause every so often with await scheduler.yield(). Not every browser has it, so fall back to a setTimeout promise. After a click, update what people see first, then yield, then do the rest. Guard against the data changing while paused.",
+ "words": "scheduler.yield settimeout break up work pause cooperative scheduling",
+ "image": "pictures/yield-to-main.svg",
+ "try": {
+  "off": "pictures/yield-to-main-off.svg",
+  "on": "pictures/yield-to-main-on.svg",
+  "see": "Off, the tap waits for the whole job. On, it gets in between the pieces."
+ },
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Scheduler/yield",
+ "pick": "Pick this when the work must stay on the page.",
+ "links": [
+  "long-task",
+  "main-thread",
+  "web-worker"
+ ],
+ "colour": "#78cc8f"
+}

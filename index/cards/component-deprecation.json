@@ -1,0 +1,32 @@
+{
+ "id": "component-deprecation",
+ "topic": "design-systems",
+ "name": "Retiring a component",
+ "when": "later",
+ "say": "Get rid of the old button without chaos",
+ "what": "Marking a part as on its way out: warn people, name the replacement, give time, then remove it. Deleting it straight away breaks other teams’ screens. Skipping the last step leaves two of everything forever.",
+ "tell": "Mark the component deprecated in code and docs, say what replaces it and from which version it will go, keep it working through that period, and remove it only in a major release. Track who still uses it.",
+ "words": "deprecate sunset remove old legacy phase out warning",
+ "image": "pictures/component-deprecation.svg",
+ "url": "https://atlassian.design/release-phases",
+ "links": [
+  "changelog-components",
+  "codemod",
+  "semantic-versioning"
+ ],
+ "aka": [
+  "Deprecation"
+ ],
+ "next": [
+  {
+   "ask": "How will people switch over?",
+   "of": [
+    "codemod",
+    "design-lint",
+    "changelog-components"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

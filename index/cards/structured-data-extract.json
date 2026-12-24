@@ -1,0 +1,29 @@
+{
+ "id": "structured-data-extract",
+ "topic": "web-scraping",
+ "name": "Page structured data",
+ "when": "either",
+ "say": "The page already labels its own prices",
+ "what": "Many pages carry machine-readable details, often a JSON-LD block, with names, prices or dates in set fields. It can be steadier than the layout, but may be missing, out of date or different from the page.",
+ "tell": "Look for script type=\"application/ld+json\", microdata and Open Graph tags before writing selectors. Parse them, check the type and fields, compare a sample with what the page shows, and fall back to selectors when absent.",
+ "words": "json-ld schema.org microdata opengraph read extract hidden",
+ "image": "pictures/structured-data-extract.svg",
+ "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+ "ready": [
+  {
+   "name": "extruct",
+   "by": "Zyte (Scrapinghub)",
+   "url": "https://github.com/scrapinghub/extruct",
+   "code": "https://github.com/scrapinghub/extruct",
+   "licence": "BSD-3-Clause",
+   "note": "Python. Reads JSON-LD, microdata and more."
+  }
+ ],
+ "links": [
+  "structured-data",
+  "recipe-import",
+  "extraction-schema"
+ ],
+ "pick": "Check this before writing any selector.",
+ "colour": "#56c7c0"
+}

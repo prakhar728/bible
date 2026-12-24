@@ -1,0 +1,23 @@
+{
+ "id": "runaway-automation",
+ "topic": "workflow-tools",
+ "name": "Runaway loop",
+ "when": "now",
+ "say": "It keeps setting itself off",
+ "what": "An automation whose action fires its own trigger, or two that fire each other. It copies records or sends messages over and over until you switch it off or run out.",
+ "tell": "Make sure the action can’t match the trigger: mark items the automation has touched and filter them out first. Test with one record. If it loops, turn off every flow involved, then clean up.",
+ "words": "infinite endless triggers itself spam hundreds of copies two way sync",
+ "image": "pictures/runaway-automation.svg",
+ "links": [
+  "automation-filter",
+  "automation-duplicate",
+  "automation-limit"
+ ],
+ "colour": "#f5a25d",
+ "url": "https://help.zapier.com/hc/en-us/articles/8496232045453-Classic-Zap-is-stuck-in-a-loop",
+ "try": {
+  "off": "pictures/runaway-automation-off.svg",
+  "on": "pictures/runaway-automation-on.svg",
+  "see": "Two apps copying each other. On, a mark lets the copy stop the second time round."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "long-task",
+ "topic": "web-performance",
+ "name": "Long task",
+ "when": "later",
+ "say": "One chunk of code hogs the page",
+ "what": "Any job that keeps the main thread busy for more than 50 milliseconds. The browser can't interrupt it, so a tap made during it has to wait until it ends.",
+ "tell": "Record the page in DevTools and open the tasks marked as long. First remove or delay the work. Then split what is left so the browser gets a turn in between, or move calculations to a worker.",
+ "words": "50ms blocking jank red triangle freeze slow code",
+ "image": "pictures/long-task.svg",
+ "url": "https://web.dev/articles/optimize-long-tasks",
+ "pick": "Pick this if single jobs run past 50 milliseconds.",
+ "links": [
+  "main-thread",
+  "total-blocking-time",
+  "chrome-devtools-performance"
+ ],
+ "next": [
+  {
+   "ask": "How do you break it up?",
+   "of": [
+    "yield-to-main",
+    "web-worker",
+    "code-splitting"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

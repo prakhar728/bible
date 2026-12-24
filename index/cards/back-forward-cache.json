@@ -1,0 +1,22 @@
+{
+ "id": "back-forward-cache",
+ "topic": "web-performance",
+ "name": "Back/forward cache",
+ "when": "later",
+ "say": "Going Back shouldn’t reload everything",
+ "what": "When you leave a page, the browser can freeze it whole and bring it back instantly if you press Back or Forward. Some code stops it from doing that, and a restored page may show old information.",
+ "tell": "Never use the unload event; use pagehide. Add beforeunload only while there are unsaved changes. Refresh stale data on pageshow when event.persisted is true. Use Cache-Control: no-store only where needed, and test it in DevTools under Application.",
+ "words": "bfcache back button instant restore history unload pageshow navigation",
+ "image": "pictures/back-forward-cache.svg",
+ "try": {
+  "off": "pictures/back-forward-cache-off.svg",
+  "on": "pictures/back-forward-cache-on.svg",
+  "see": "Off, Back loads the page again. On, it returns as you left it."
+ },
+ "url": "https://web.dev/articles/bfcache",
+ "links": [
+  "history-api",
+  "browser-cache"
+ ],
+ "colour": "#78cc8f"
+}

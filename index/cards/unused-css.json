@@ -1,0 +1,29 @@
+{
+ "id": "unused-css",
+ "topic": "web-performance",
+ "name": "Unused CSS removal",
+ "when": "later",
+ "say": "My stylesheet is mostly stuff I never use",
+ "what": "A tool compares your styles with your pages and drops the rules nothing matches, common after adding a whole style library. Class names built by code can be removed by mistake.",
+ "tell": "Check the Coverage tab in DevTools first. Turn on your framework's removal or run PurgeCSS in the production build, list every folder that holds class names, safelist names added at run time, then click through the whole site.",
+ "words": "purge purgecss dead css bloated stylesheet shake styles coverage",
+ "image": "pictures/unused-css.svg",
+ "url": "https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules",
+ "pick": "Pick this if most of a big stylesheet is never used.",
+ "ready": [
+  {
+   "name": "PurgeCSS",
+   "by": "FullHuman",
+   "url": "https://purgecss.com",
+   "code": "https://github.com/FullHuman/purgecss",
+   "licence": "MIT",
+   "note": "Works with most build tools."
+  }
+ ],
+ "links": [
+  "tree-shaking",
+  "critical-css",
+  "minification"
+ ],
+ "colour": "#78cc8f"
+}

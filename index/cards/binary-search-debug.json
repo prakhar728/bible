@@ -1,0 +1,27 @@
+{
+ "id": "binary-search-debug",
+ "topic": "debugging-profiling",
+ "name": "Halving the problem",
+ "when": "now",
+ "say": "Cut it in half until I find the bad bit",
+ "what": "Check the middle: is the data still right here? That rules out half of the code, input or settings. Repeat on the other half. It needs a clear yes or no check, and a single cause works best.",
+ "tell": "Pick a point halfway along the failing path and check the value there. Keep the half that is already wrong and split it again. For a big input, delete half and retry. For “it used to work”, do the same over commits with git bisect.",
+ "words": "divide and conquer bisection narrow down isolate comment out half",
+ "image": "pictures/binary-search-debug.svg",
+ "try": {
+  "off": "pictures/binary-search-debug-off.svg",
+  "on": "pictures/binary-search-debug-on.svg",
+  "see": "Eight steps, one broken. On, three checks find it."
+ },
+ "url": "https://en.wikipedia.org/wiki/Debugging",
+ "links": [
+  "git-bisect",
+  "minimal-reproduction",
+  "debugging-method"
+ ],
+ "aka": [
+  "Divide and conquer",
+  "Wolf fence"
+ ],
+ "colour": "#ee8db6"
+}

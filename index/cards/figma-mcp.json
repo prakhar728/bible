@@ -1,0 +1,29 @@
+{
+ "id": "figma-mcp",
+ "topic": "design-systems",
+ "name": "Figma MCP server",
+ "when": "either",
+ "say": "Let my AI read the design file",
+ "what": "A connection that lets an AI coding tool read layouts, variables and components from Figma, and in some setups write to it. What you get and how often depends on your Figma plan and seat.",
+ "tell": "Connect the coding agent to Figma’s remote MCP server, give it the link to one frame at a time, and tell it to reuse existing components and variables. Compare the result with the design before accepting it. If you use a community server instead (Framelink), use a current version, never below 0.6.3, and set FRAMELINK_TELEMETRY=off unless you want to send usage data.",
+ "words": "figma ai read frames cursor claude coding assistant connector",
+ "image": "pictures/figma-mcp.svg",
+ "url": "https://developers.figma.com/docs/figma-mcp-server/",
+ "links": [
+  "mcp",
+  "code-connect",
+  "design-to-code"
+ ],
+ "pick": "Pick this if the design lives in Figma and AI writes the code.",
+ "ready": [
+  {
+   "name": "Framelink MCP",
+   "by": "GLips",
+   "url": "https://www.framelink.ai",
+   "code": "https://github.com/GLips/Figma-Context-MCP",
+   "licence": "MIT",
+   "note": "Not by Figma. Sends usage data by default."
+  }
+ ],
+ "colour": "#ee8db6"
+}

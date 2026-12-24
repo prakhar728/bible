@@ -1,0 +1,29 @@
+{
+ "id": "web-vitals-library",
+ "topic": "web-performance",
+ "name": "web-vitals library",
+ "when": "later",
+ "say": "Send me the speed each visitor really got",
+ "what": "A small script from Google's Chrome team that measures LCP, INP, CLS and more in each visitor's browser and hands you the numbers. It only measures: you must send and store them. Some numbers aren't reported in every browser.",
+ "tell": "Add the web-vitals package and call onLCP, onINP and onCLS, sending each result to your analytics with sendBeacon. Use the web-vitals/attribution build to learn which element or interaction was to blame. Report the 75th percentile, and don't send personal data.",
+ "words": "measure visitors browser package onlcp oninp collect field data",
+ "image": "pictures/web-vitals-library.svg",
+ "url": "https://github.com/GoogleChrome/web-vitals",
+ "pick": "Pick this to collect your own numbers, with the culprit.",
+ "ready": [
+  {
+   "name": "web-vitals",
+   "by": "Google Chrome team",
+   "url": "https://github.com/GoogleChrome/web-vitals",
+   "code": "https://github.com/GoogleChrome/web-vitals",
+   "licence": "Apache-2.0",
+   "note": "Tiny. Has an attribution build."
+  }
+ ],
+ "links": [
+  "real-user-monitoring",
+  "crux",
+  "beacon-api"
+ ],
+ "colour": "#78cc8f"
+}
