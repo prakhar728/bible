@@ -1,7 +1,7 @@
 #!/bin/sh
 # Reads the shared index. Needs curl and tar.
 #   get.sh find "spread out requests" "live updates"   cards that match, best first
-#   get.sh names                                       every card in the index, just ids, topic by topic
+#   get.sh names [part]                                every card in the index, just ids, topic by topic, in parts
 #   get.sh topics                                      the list of topics
 #   get.sh topic <topic-id>                            every card in one topic, one line each
 #   get.sh cards <folder> <id> <id> ...                prints those cards, saves their pictures in <folder>/pictures
@@ -28,7 +28,9 @@ case $cmd in names|topics|topic|find|cards) load || lost;; esac
 case $cmd in
 names) all=$(file find.txt) || lost
   # The name is added only where the id doesn't already say it.
-  printf '%s\n' "$all" | awk -F' [|] ' '{n=tolower($3);gsub(/[^a-z0-9]+/,"-",n);gsub(/^-|-$/,"",n);x=$1;if(n!=$1)x=x" ("$3")";if($2!=t){printf "%s%s: %s",(NR>1?"\n":""),$2,x;t=$2}else printf ", %s",x}END{print ""}';;
+  printf '%s\n' "$all" | awk -F' [|] ' '{n=tolower($3);gsub(/[^a-z0-9]+/,"-",n);gsub(/^-|-$/,"",n);x=$1;if(n!=$1)x=x" ("$3")";if($2!=t){printf "%s%s: %s",(NR>1?"\n":""),$2,x;t=$2}else printf ", %s",x}END{print ""}' |
+  # Claude sees only the first 30,000 characters of an answer, so a long list comes in parts.
+  awk -v want="${1:-1}" 'BEGIN{p=1}{if(n&&n+length($0)>24000){p++;n=0}n+=length($0)+1;if(p==want)print}END{if(want<p)print "Part " want " of " p ". Not finished: now run names " want+1;else if(p>1)print "Part " want " of " p ". That is all."}';;
 topics) file topics.json || lost;;
 topic) ok "$1" || exit 2; all=$(file find.txt) || lost; printf '%s\n' "$all" | awk -F' [|] ' -v t="$1" '$2==t';;
 find) all=$(file find.txt) || lost
