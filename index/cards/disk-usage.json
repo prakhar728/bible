@@ -1,0 +1,35 @@
+{
+ "id": "disk-usage",
+ "topic": "linux-terminal",
+ "name": "What fills the disk",
+ "when": "either",
+ "say": "Something is eating all my space",
+ "what": "Commands that add up folder sizes so you can see what is large: du for folders, df for free space. Big does not mean safe to delete, and what you delete from a terminal usually does not go to the bin.",
+ "tell": "Look first, delete nothing yet: df -h shows free space, then du -h -d 1 . | sort -h lists folder sizes, hidden folders included; go into the biggest and repeat (ls -lhS shows big files). Report sizes. Warn that deleting with rm cannot be undone, and delete only what the user confirms; use a tool’s own clean-up command for its caches. Windows: Settings > System > Storage. Mac: System Settings > General > Storage.",
+ "words": "storage full space du df large files folder size clean up",
+ "image": "pictures/disk-usage.svg",
+ "ready": [
+  {
+   "name": "dust",
+   "by": "bootandy",
+   "url": "https://github.com/bootandy/dust",
+   "code": "https://github.com/bootandy/dust",
+   "licence": "Apache-2.0",
+   "note": "A clearer du, with bars."
+  },
+  {
+   "name": "dua",
+   "by": "Sebastian Thiel",
+   "url": "https://github.com/Byron/dua-cli",
+   "code": "https://github.com/Byron/dua-cli",
+   "licence": "MIT",
+   "note": "Browse interactively. It can delete."
+  }
+ ],
+ "links": [
+  "rm-danger",
+  "hidden-file"
+ ],
+ "url": "https://man7.org/linux/man-pages/man1/du.1.html",
+ "colour": "#56c7c0"
+}

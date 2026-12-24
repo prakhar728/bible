@@ -1,0 +1,26 @@
+{
+ "id": "cubic-bezier",
+ "topic": "motion-deep",
+ "name": "Cubic Bézier easing",
+ "when": "either",
+ "say": "Let me shape the speed curve myself",
+ "what": "Four numbers that bend the line of progress over time, so you choose how something speeds up and slows down. Values above 1 or below 0 overshoot, but it can’t wobble like a spring.",
+ "tell": "Use cubic-bezier(x1, y1, x2, y2); x values must stay between 0 and 1. For entrances start with an ease-out shape and tune it by eye. Store the chosen curves as shared tokens. Use linear() or a spring if you need several bounces.",
+ "words": "bezier custom curve timing handles control points easing editor",
+ "image": "pictures/cubic-bezier.svg",
+ "links": [
+  "easeout",
+  "ease-in-out",
+  "motion-token"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/easing-function/cubic-bezier",
+ "try": {
+  "off": "pictures/cubic-bezier-off.svg",
+  "on": "pictures/cubic-bezier-on.svg",
+  "see": "The bent curve makes the dot leap off and settle gently."
+ },
+ "aka": [
+  "cubic-bezier()"
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "pledge-unveil",
+ "topic": "device-hardening",
+ "name": "pledge and unveil",
+ "when": "either",
+ "say": "Make my program give up powers it won’t use",
+ "what": "Two OpenBSD calls. pledge limits what kinds of things a running program may ask the system for, and unveil hides every file except the ones it names. They exist on OpenBSD only.",
+ "tell": "After start-up, call unveil for each path the program needs, lock it, then call pledge with the smallest set of promises that still works. A broken pledge kills the program, so test every code path.",
+ "words": "openbsd pledge unveil system call restrict self sandbox promises privilege drop",
+ "image": "pictures/pledge-unveil.svg",
+ "url": "https://man.openbsd.org/pledge.2",
+ "colour": "#56c7c0",
+ "pick": "Pick this only if your program runs on OpenBSD.",
+ "links": [
+  "landlock",
+  "seccomp"
+ ]
+}

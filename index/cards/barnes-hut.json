@@ -1,0 +1,34 @@
+{
+ "id": "barnes-hut",
+ "topic": "space-and-physics",
+ "name": "Barnes–Hut",
+ "when": "either",
+ "say": "My galaxy crawls with thousands of stars",
+ "what": "Treats a faraway crowd of bodies as one heavy point, using a tree of boxes, so far fewer pairs need computing. The answer is an estimate, and setting it loose costs accuracy.",
+ "tell": "Build a quadtree (2D) or octree (3D) each step, store each cell’s mass and centre of mass, and use the cell as one body when its size ÷ distance is below a chosen limit (start with about 0.5; d3-force defaults to 0.9, faster and rougher). Compare with the exact sum on a small case.",
+ "words": "quadtree octree fast gravity approximation theta speed up force layout",
+ "image": "pictures/barnes-hut.svg",
+ "try": {
+  "off": "pictures/barnes-hut-off.svg",
+  "on": "pictures/barnes-hut-on.svg",
+  "see": "The same pull on one star. On, a far crowd counts as one point."
+ },
+ "pick": "Pick this once the all-pairs sum is too slow.",
+ "ready": [
+  {
+   "name": "REBOUND",
+   "by": "Hanno Rein and others",
+   "url": "https://rebound.hanno-rein.de/",
+   "code": "https://github.com/hannorein/rebound",
+   "licence": "GPL-3.0",
+   "note": "Has a tree gravity solver. GPL."
+  }
+ ],
+ "url": "https://en.wikipedia.org/wiki/Barnes%E2%80%93Hut_simulation",
+ "links": [
+  "n-body",
+  "spatial-index",
+  "gpu-computing"
+ ],
+ "colour": "#a793f5"
+}

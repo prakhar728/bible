@@ -1,0 +1,27 @@
+{
+ "id": "gpu-cold-start",
+ "topic": "ai-serving",
+ "name": "GPU cold start",
+ "when": "now",
+ "say": "The first answer takes minutes",
+ "what": "When no server is running, a new one has to start and load many gigabytes of weights into the graphics card before it can answer. Turning it off saves money, and the first visitor afterwards pays with a long wait.",
+ "tell": "Time each part of the start: getting a machine, the container, downloading, loading. Keep weights near the GPU and already downloaded. If people are waiting, keep at least one worker warm and count its cost; show a clear 'starting up' message.",
+ "words": "slow first request scale from nothing model loading time serverless wake up warm worker",
+ "image": "pictures/gpu-cold-start.svg",
+ "url": "https://docs.runpod.io/serverless/overview",
+ "links": [
+  "cold-start",
+  "model-warm-up",
+  "scale-to-zero"
+ ],
+ "next": [
+  {
+   "ask": "How could you shorten the wait?",
+   "of": [
+    "model-weights-storage",
+    "always-on-process"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

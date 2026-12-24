@@ -1,0 +1,28 @@
+{
+ "id": "harmony-patching",
+ "topic": "game-mods",
+ "name": "Harmony patch",
+ "when": "later",
+ "say": "Change a game’s code without its source",
+ "what": "Using Harmony, a C# library, to add your code before or after a game’s own methods while it runs, leaving its files alone. Common in Unity mods. Updates can break it.",
+ "tell": "Prefer a postfix or prefix over a transpiler, patch one method at a time with your mod’s own Harmony id, and fail safely if the method is gone. Only patch games whose rules allow mods, never to cheat online.",
+ "words": "prefix postfix patching csharp mono dll injection modding",
+ "image": "pictures/harmony-patching.svg",
+ "url": "https://harmony.pardeike.net/v2/articles/intro.html",
+ "links": [
+  "bepinex",
+  "mixin",
+  "stardew-smapi"
+ ],
+ "ready": [
+  {
+   "name": "Harmony",
+   "by": "Andreas Pardeike",
+   "url": "https://harmony.pardeike.net",
+   "code": "https://github.com/pardeike/Harmony",
+   "licence": "MIT",
+   "note": "The patching library for .NET and Mono."
+  }
+ ],
+ "colour": "#78cc8f"
+}

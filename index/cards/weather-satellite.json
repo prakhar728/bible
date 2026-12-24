@@ -1,0 +1,39 @@
+{
+ "id": "weather-satellite",
+ "topic": "space-and-physics",
+ "name": "Weather satellite pictures",
+ "when": "either",
+ "say": "Grab cloud photos straight from orbit",
+ "what": "Some weather satellites broadcast pictures that a home receiver can catch as they pass. The old, easy American analogue signals ended in 2025, so many online guides no longer work.",
+ "tell": "Do not follow NOAA 15, 18 or 19 APT guides: those satellites are retired. Target a satellite that is transmitting today, such as Russia’s Meteor-M N2-3 or N2-4 (LRPT), with a software-defined radio, a suitable antenna and SatDump. Check its status and pass times first.",
+ "words": "noaa apt lrpt meteor hrit cloud images from space receive satdump antenna",
+ "image": "pictures/weather-satellite.svg",
+ "pick": "Pick this to make your own pictures, not download them.",
+ "ready": [
+  {
+   "name": "SatDump",
+   "by": "SatDump team",
+   "url": "https://github.com/SatDump/SatDump",
+   "code": "https://github.com/SatDump/SatDump",
+   "licence": "GPL-3.0",
+   "note": "Decodes many satellites. GPL."
+  }
+ ],
+ "url": "https://www.ospo.noaa.gov/operations/poes/index.html",
+ "links": [
+  "software-defined-radio",
+  "satellite-pass",
+  "ground-station"
+ ],
+ "next": [
+  {
+   "ask": "Rather download photos of the land?",
+   "of": [
+    "sentinel-data",
+    "google-earth-engine"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

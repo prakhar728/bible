@@ -1,0 +1,23 @@
+{
+ "id": "macos-gatekeeper",
+ "topic": "device-hardening",
+ "name": "Gatekeeper",
+ "when": "either",
+ "say": "My Mac won’t open the app I downloaded",
+ "what": "The Mac's doorman for downloaded apps: it checks who signed them and that Apple has scanned them, and asks before the first run. You can override it, which is where people get caught.",
+ "tell": "Leave Gatekeeper on. Override only for software you're sure about, through System Settings, Privacy & Security, Open Anyway. Never follow a website that asks you to paste a command to get past it. Developers: sign and notarize.",
+ "words": "open anyway unidentified developer damaged app blocked mac warning cannot be verified",
+ "image": "pictures/macos-gatekeeper.svg",
+ "url": "https://support.apple.com/en-us/102445",
+ "colour": "#56c7c0",
+ "links": [
+  "notarization",
+  "code-signing-check",
+  "app-sandbox"
+ ],
+ "try": {
+  "off": "pictures/macos-gatekeeper-off.svg",
+  "on": "pictures/macos-gatekeeper-on.svg",
+  "see": "An unsigned download arrives. On, it waits at the door."
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": "fabric-mod",
+ "topic": "game-mods",
+ "name": "Fabric mod",
+ "when": "either",
+ "say": "Add my own blocks to Minecraft Java",
+ "what": "A Java mod built on Fabric, a light mod loader that updates quickly. Players need Fabric too, mods are tied to game versions, and NeoForge mods don’t mix with it.",
+ "tell": "Start from Fabric’s template generator, with the Java version its docs name. Add Fabric API. Use events and the API first, mixins only when there is no other way. Say which Minecraft version the mod is for. Never ship game files.",
+ "words": "fabric minecraft mod custom blocks items sword modding loader mixins",
+ "image": "pictures/fabric-mod.svg",
+ "url": "https://docs.fabricmc.net/develop/",
+ "pick": "Pick this for a light setup that follows new versions fast.",
+ "links": [
+  "mod-loader",
+  "mixin",
+  "java"
+ ],
+ "ready": [
+  {
+   "name": "Fabric example mod",
+   "by": "FabricMC",
+   "url": "https://github.com/FabricMC/fabric-example-mod",
+   "code": "https://github.com/FabricMC/fabric-example-mod",
+   "licence": "CC0-1.0",
+   "note": "Empty mod to start from."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where will you share it?",
+   "of": [
+    "modrinth",
+    "curseforge"
+   ]
+  },
+  {
+   "ask": "What will you meet?",
+   "of": [
+    "mod-loader",
+    "mixin",
+    "modpack"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

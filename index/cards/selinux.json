@@ -1,0 +1,21 @@
+{
+ "id": "selinux",
+ "topic": "device-hardening",
+ "name": "SELinux",
+ "when": "either",
+ "say": "Why is Linux blocking my web server?",
+ "what": "Linux puts a label on every process and file, and a central policy says which labels may touch which. Anything not allowed is refused, even for root. The usual catch is a file with the wrong label.",
+ "tell": "Leave SELinux in enforcing mode. When something is denied, read the audit log, then fix the file's label or turn on the matching policy switch instead of disabling SELinux. Use permissive mode only for a short diagnosis.",
+ "words": "security enhanced linux enforcing permissive label fedora rhel denied policy android",
+ "image": "pictures/selinux.svg",
+ "url": "https://en.wikipedia.org/wiki/Security-Enhanced_Linux",
+ "colour": "#56c7c0",
+ "pick": "Pick this on Fedora, Red Hat and similar, where it comes set up.",
+ "links": [
+  "apparmor",
+  "mandatory-access-control"
+ ],
+ "aka": [
+  "Security-Enhanced Linux"
+ ]
+}

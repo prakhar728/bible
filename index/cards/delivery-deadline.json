@@ -1,0 +1,23 @@
+{
+ "id": "delivery-deadline",
+ "topic": "work-escrow",
+ "name": "Delivery deadline",
+ "when": "either",
+ "say": "Give my money back if they never deliver",
+ "what": "A date by which the work must be submitted. Miss it and the client can take the money back. Without one, a worker who disappears can leave the funds locked for good.",
+ "tell": "Store the due date at funding and refuse work submitted after it. Once it passes with nothing submitted, let the client take the money back. A submission in time ends this refund, so a junk one must be disputed. Let the client move the date later, and show it in local time.",
+ "words": "late no show money back cancel expiry time limit vanished freelancer",
+ "image": "pictures/delivery-deadline.svg",
+ "links": [
+  "auto-release",
+  "refund",
+  "unix-timestamp"
+ ],
+ "pick": "Pick this to protect the client from a no-show.",
+ "try": {
+  "off": "pictures/delivery-deadline-off.svg",
+  "on": "pictures/delivery-deadline-on.svg",
+  "see": "Nothing arrives. On, passing the flag sends the money back to the client."
+ },
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "mdm-small",
+ "topic": "device-hardening",
+ "name": "Managing a few laptops",
+ "when": "either",
+ "say": "Set up and wipe my team’s laptops",
+ "what": "Device management, or MDM: one console that sets the rules on work computers and phones, and can lock or erase a lost one. The people using them should be told what it can see.",
+ "tell": "Enrol work devices in a management service and enforce disk encryption with recovery keys held by the company away from the device, screen lock, updates and admin rights. Back up first: a remote wipe destroys files. Practise it on a spare and write down what is collected.",
+ "words": "mdm fleet company laptops enrol small business it",
+ "image": "pictures/mdm-small.svg",
+ "url": "https://support.apple.com/guide/deployment/intro-to-device-management-depc0aadd3fe/web",
+ "colour": "#56c7c0",
+ "links": [
+  "lost-device",
+  "endpoint-detection",
+  "santa"
+ ],
+ "ready": [
+  {
+   "name": "Fleet",
+   "by": "Fleet Device Management",
+   "url": "https://fleetdm.com/",
+   "code": "https://github.com/fleetdm/fleet",
+   "licence": "MIT",
+   "note": "ee/ folder is under its own licence."
+  }
+ ],
+ "aka": [
+  "MDM",
+  "Device management"
+ ],
+ "next": [
+  {
+   "ask": "What should every machine have?",
+   "of": [
+    "full-disk-encryption",
+    "screen-lock",
+    "security-updates",
+    "standard-user-account"
+   ]
+  }
+ ]
+}

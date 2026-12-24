@@ -1,0 +1,23 @@
+{
+ "id": "elixir-supervisor",
+ "topic": "java-dotnet-php",
+ "name": "Supervisor (Elixir)",
+ "when": "now",
+ "say": "Restart parts of my Elixir app on crash",
+ "what": "A process whose only job is to start other processes and restart them when they die, by rules you choose. Supervisors can watch supervisors. A restarted process starts afresh, so keep what matters elsewhere.",
+ "tell": "Elixir: put long-running processes under a supervision tree in your application module, pick a strategy (:one_for_one if they are independent), and save important state outside the process. Too many restarts in a short time stop the supervisor.",
+ "words": "otp crash let it crash fault tolerance restart strategy one_for_one erlang self healing",
+ "image": "pictures/elixir-supervisor.svg",
+ "try": {
+  "off": "pictures/elixir-supervisor-off.svg",
+  "on": "pictures/elixir-supervisor-on.svg",
+  "see": "The same crash. The supervisor starts a fresh worker in its place."
+ },
+ "url": "https://hexdocs.pm/elixir/Supervisor.html",
+ "links": [
+  "genserver",
+  "elixir",
+  "elixir-mix"
+ ],
+ "colour": "#a793f5"
+}

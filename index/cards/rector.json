@@ -1,0 +1,37 @@
+{
+ "id": "rector",
+ "topic": "java-dotnet-php",
+ "name": "Rector",
+ "when": "later",
+ "say": "Upgrade my old PHP code for me",
+ "what": "A tool that rewrites PHP by rules: moving to a newer PHP or framework version, or adding types. It saves hours of editing. It can change behaviour, so read the diff and run the tests.",
+ "tell": "PHP: add rector/rector as a dev dependency (it needs PHP 7.4 or newer to run, even on older code), preview with --dry-run, apply one rule set or level at a time in small commits, and run the tests after each. It does not replace reading the upgrade notes.",
+ "words": "upgrade migrate automated rewrite legacy code version",
+ "image": "pictures/rector.svg",
+ "url": "https://getrector.com/documentation",
+ "links": [
+  "php-version",
+  "phpstan",
+  "composer-php"
+ ],
+ "ready": [
+  {
+   "name": "Rector",
+   "by": "Rector team",
+   "url": "https://getrector.com",
+   "code": "https://github.com/rectorphp/rector",
+   "licence": "MIT",
+   "note": "PHP. Also reads PHP 5 code."
+  }
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "How will you check nothing broke?",
+   "of": [
+    "phpunit",
+    "pest-php"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "kserve",
+ "topic": "ai-serving",
+ "name": "KServe",
+ "when": "either",
+ "say": "Deploy a model by filling in one file",
+ "what": "A Kubernetes add-on where you describe a model in a short file and it sets up the server, address and scaling. It handles language models through vLLM or llm-d, and older kinds of model too. You still need Kubernetes.",
+ "tell": "Use it where Kubernetes is already run well. Set GPU requests and replica limits, and require login on the endpoint. Let only trusted people create model resources: a crafted storageUri can reach internal addresses (GHSA-9qqf-96g5-8234).",
+ "words": "inferenceservice k8s platform cncf kubeflow declarative deploy manifest",
+ "image": "pictures/kserve.svg",
+ "url": "https://github.com/kserve/kserve",
+ "links": [
+  "kubernetes",
+  "llm-d",
+  "model-replicas"
+ ],
+ "pick": "Pick this if Kubernetes hosts many kinds of model.",
+ "colour": "#74a9f7"
+}

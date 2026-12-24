@@ -1,0 +1,66 @@
+{
+ "id": "graphing-calculator",
+ "topic": "maths-tools",
+ "name": "Graphing calculator",
+ "when": "either",
+ "say": "Type an equation and see its curve",
+ "what": "You type a formula and it draws the line or curve at once, so you can zoom, change numbers and see where things cross. It shows a picture, not a proof, and can miss very fine detail.",
+ "tell": "Add a function grapher: the user types y = f(x) and sees it drawn, with pan, zoom and sliders for constants. Parse the formula with a maths parser, never eval, and break the line where it is undefined. For commercial use pick an open library (JSXGraph, Mafs, Plotly).",
+ "words": "plot draw formula online grapher y equals f of x curve sketcher",
+ "image": "pictures/graphing-calculator.svg",
+ "url": "https://www.mathsisfun.com/data/function-grapher.html",
+ "colour": "#74a9f7",
+ "ready": [
+  {
+   "name": "JSXGraph",
+   "by": "University of Bayreuth team",
+   "url": "https://jsxgraph.org",
+   "code": "https://github.com/jsxgraph/jsxgraph",
+   "licence": "LGPL-3.0",
+   "note": "Function plots and geometry in JS. LGPL/MIT."
+  },
+  {
+   "name": "Mafs",
+   "by": "Steven Petryk",
+   "url": "https://mafs.dev",
+   "code": "https://github.com/stevenpetryk/mafs",
+   "licence": "MIT",
+   "note": "React parts for interactive maths plots."
+  }
+ ],
+ "links": [
+  "explorable-explanation",
+  "derivative"
+ ],
+ "next": [
+  {
+   "ask": "Which graphing tool?",
+   "of": [
+    "desmos",
+    "geogebra",
+    "plotly"
+   ]
+  },
+  {
+   "ask": "What will it draw?",
+   "of": [
+    "sine-wave",
+    "curve-fitting",
+    "derivative",
+    "integral",
+    "polar-coordinates",
+    "bezier-curve"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Work it out too?",
+   "of": [
+    "computer-algebra",
+    "sympy",
+    "proof-assistant"
+   ],
+   "maybe": true
+  }
+ ]
+}

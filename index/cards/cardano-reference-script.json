@@ -1,0 +1,23 @@
+{
+ "id": "cardano-reference-script",
+ "topic": "more-chains-deep",
+ "name": "Cardano reference script",
+ "when": "later",
+ "say": "Stop paying to resend my contract code",
+ "what": "Store a compiled Cardano contract on chain once, then have later transactions point at it instead of carrying a copy. That makes them smaller and cheaper. Spend that stored output and everything pointing at it breaks.",
+ "tell": "For a script used more than a few times, publish it once in an output and build later transactions with a reference input to it. Keep that output where it cannot be spent by accident, and record its location in your app's settings.",
+ "words": "cip-33 reference input script size fee cheaper deploy once published code",
+ "image": "pictures/cardano-reference-script.svg",
+ "url": "https://developers.cardano.org/docs/developers/onboarding/lectures/intermediate/reference-inputs-and-scripts/",
+ "links": [
+  "eutxo",
+  "aiken",
+  "datum-redeemer"
+ ],
+ "try": {
+  "off": "pictures/cardano-reference-script-off.svg",
+  "on": "pictures/cardano-reference-script-on.svg",
+  "see": "Off, each transaction carries the code. On, they all point at one copy."
+ },
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "virtual-machine",
+ "topic": "device-hardening",
+ "name": "System virtual machine",
+ "when": "either",
+ "say": "Run a whole other computer inside mine",
+ "what": "A pretend computer with its own operating system, running in a window or on a server. Trouble inside usually stays inside. It uses a lot of memory and disk, and shared folders are a way out.",
+ "tell": "Use a separate VM for the risky work. Turn off shared folders and clipboard, limit or remove its network, take a snapshot before you start and roll back afterwards. Keep the VM software updated.",
+ "words": "vm virtualisation guest os hypervisor emulator second computer utm virtualbox",
+ "image": "pictures/virtual-machine.svg",
+ "url": "https://en.wikipedia.org/wiki/Virtual_machine",
+ "colour": "#56c7c0",
+ "links": [
+  "microvm",
+  "sandboxing"
+ ],
+ "ready": [
+  {
+   "name": "UTM",
+   "by": "utmapp",
+   "url": "https://mac.getutm.app/",
+   "code": "https://github.com/utmapp/UTM",
+   "licence": "Apache-2.0",
+   "note": "Mac, iPhone, iPad. Has (L)GPL parts."
+  }
+ ],
+ "aka": [
+  "VM"
+ ],
+ "pick": "Pick this first if you’re unsure: it runs on most computers.",
+ "next": [
+  {
+   "ask": "Want a special kind?",
+   "of": [
+    "windows-sandbox",
+    "firecracker",
+    "kata-containers",
+    "qubes-os"
+   ],
+   "maybe": true
+  }
+ ]
+}

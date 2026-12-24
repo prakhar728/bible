@@ -1,0 +1,33 @@
+{
+ "id": "jank",
+ "topic": "motion-deep",
+ "name": "Jank",
+ "when": "later",
+ "say": "Why does my animation stutter?",
+ "what": "Movement that hitches or freezes because a frame isn’t ready in time, often when other work hogs the page’s main thread. It may look fine on your fast computer.",
+ "tell": "Reproduce it on a slow device or with CPU throttling and record a performance profile. Break up long tasks, avoid reading layout right after changing it, and animate transform and opacity instead of size or position properties.",
+ "words": "stutter choppy laggy hitch freeze dropped frames not smooth glitchy",
+ "image": "pictures/jank.svg",
+ "links": [
+  "frame-budget",
+  "main-thread",
+  "chrome-devtools-performance"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Glossary/Jank",
+ "try": {
+  "off": "pictures/jank-off.svg",
+  "on": "pictures/jank-on.svg",
+  "see": "The ball freezes and leaps while the page is busy with something else."
+ },
+ "next": [
+  {
+   "ask": "How do you fix it?",
+   "of": [
+    "composited-animation",
+    "request-animation-frame",
+    "will-change"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

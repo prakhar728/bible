@@ -1,0 +1,18 @@
+{
+ "id": "algorand-box-storage",
+ "topic": "more-chains-deep",
+ "name": "Algorand box storage",
+ "when": "later",
+ "say": "Give my contract more room for records",
+ "what": "Named chunks of data an Algorand contract can create, resize and delete. The app's account must keep extra ALGO set aside for them, and every transaction has to list the boxes it will touch.",
+ "tell": "Use boxes for lists that grow, such as one record per user. Fund the app account for the minimum balance each box adds, pass box references with every call, and delete all boxes and withdraw funds before deleting the app, or that ALGO is stuck.",
+ "words": "boxes state map per user data minimum balance mbr global local",
+ "image": "pictures/algorand-box-storage.svg",
+ "url": "https://dev.algorand.co/concepts/smart-contracts/storage/box/",
+ "links": [
+  "algorand-app",
+  "storage-rent",
+  "algorand-python"
+ ],
+ "colour": "#74a9f7"
+}

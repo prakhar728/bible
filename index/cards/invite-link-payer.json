@@ -1,0 +1,17 @@
+{
+ "id": "invite-link-payer",
+ "topic": "work-escrow",
+ "name": "Pay by link",
+ "when": "either",
+ "say": "Send my client a link to pay into the job",
+ "what": "The worker creates the job and shares a link. The client opens it, checks the terms, connects a wallet and funds the escrow. A swapped or fake link can send money to the wrong place.",
+ "tell": "Put only a job ID in the link and read amount, token and addresses from the chain or your server, not from link text. Show them before signing. Name the client’s address when creating the job, or let the worker accept the funder, with a refund to the funder until then.",
+ "words": "share url funding page client checkout qr send",
+ "image": "pictures/invite-link-payer.svg",
+ "links": [
+  "payment-link",
+  "payment-request-uri",
+  "wallet-deep-link"
+ ],
+ "colour": "#78cc8f"
+}

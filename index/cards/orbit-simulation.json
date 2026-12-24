@@ -1,0 +1,38 @@
+{
+ "id": "orbit-simulation",
+ "topic": "space-and-physics",
+ "name": "Orbit simulation",
+ "when": "either",
+ "say": "Make a planet circle a sun by itself",
+ "what": "Each tick, gravity pulls the body toward the other one, which bends its speed, which moves it. The loop appears on its own. Careless stepping makes it spiral away.",
+ "tell": "Keep position and velocity, apply acceleration = G·M ÷ r² toward the central body, and use a fixed time step. For a circle start with speed √(G·M ÷ r) at right angles. Track total energy: if it drifts, shorten the step or change the method.",
+ "words": "gravity orbit planet moon around sun kepler two body solar system animation planets going round",
+ "image": "pictures/orbit-simulation.svg",
+ "url": "https://en.wikipedia.org/wiki/Two-body_problem",
+ "links": [
+  "n-body",
+  "time-step",
+  "poliastro-alt"
+ ],
+ "next": [
+  {
+   "ask": "How will you step time forward?",
+   "of": [
+    "verlet-integration",
+    "rk4",
+    "euler-method"
+   ]
+  },
+  {
+   "ask": "What else will you need?",
+   "of": [
+    "n-body",
+    "verlet-integration",
+    "poliastro-alt",
+    "ephemeris"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

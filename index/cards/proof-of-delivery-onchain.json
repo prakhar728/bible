@@ -1,0 +1,18 @@
+{
+ "id": "proof-of-delivery-onchain",
+ "topic": "work-escrow",
+ "name": "On-chain delivery proof",
+ "when": "later",
+ "say": "Prove I sent the work, and when",
+ "what": "The worker records a fingerprint (hash) of the finished files on the chain. It shows that exact file existed by then. It doesn’t show the work is good, or that the client opened it.",
+ "tell": "Hash the finished files and store the hash (or an IPFS content ID) with the job; keep the files off chain. A hash delivers nothing, so send the client the files too and let them check the match. Encrypt private files before public storage, and put no personal data on chain.",
+ "words": "hash fingerprint timestamp record submitted deliverable cid receipt work",
+ "image": "pictures/proof-of-delivery-onchain.svg",
+ "links": [
+  "hash-function",
+  "ipfs",
+  "dispute-evidence"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Trusted_timestamping",
+ "colour": "#78cc8f"
+}

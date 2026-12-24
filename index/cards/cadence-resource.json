@@ -1,0 +1,40 @@
+{
+ "id": "cadence-resource",
+ "topic": "more-chains-deep",
+ "name": "Cadence resource",
+ "when": "now",
+ "say": "A digital item that can’t be copied",
+ "what": "In Flow's Cadence language, a resource is a value that exists in one place at a time. Code must move it or destroy it on purpose, so it cannot be duplicated or silently dropped. Your logic can still be wrong.",
+ "tell": "Model anything of value, such as an NFT or a balance, as a resource. Create it only in tightly guarded functions, move it with the <- operator, destroy it only on purpose, and test the who-may-create rules.",
+ "words": "resource oriented destroy linear type cannot duplicate item asset",
+ "image": "pictures/cadence-resource.svg",
+ "url": "https://cadence-lang.org/docs/language/resources",
+ "links": [
+  "cadence",
+  "move-resource",
+  "flow-app"
+ ],
+ "try": {
+  "off": "pictures/cadence-resource-off.svg",
+  "on": "pictures/cadence-resource-on.svg",
+  "see": "Off, sending leaves a copy behind. On, the one item moves and the old spot is empty."
+ },
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "flow-cli-test",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

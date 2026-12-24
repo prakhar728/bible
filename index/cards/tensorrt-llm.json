@@ -1,0 +1,29 @@
+{
+ "id": "tensorrt-llm",
+ "topic": "ai-serving",
+ "name": "TensorRT-LLM",
+ "when": "either",
+ "say": "Squeeze the most speed from NVIDIA chips",
+ "what": "NVIDIA's open-source library for running language models fast on its own GPUs, with a server called trtllm-serve. It is built on PyTorch. It only runs on NVIDIA hardware and takes more tuning than a general server.",
+ "tell": "Use it on NVIDIA GPUs when you have measured that speed matters enough to tune for. Start with trtllm-serve from the official container and the deployment guide for your model, then compare it with vLLM or SGLang on your own traffic. Keep it updated and behind your own login.",
+ "words": "nvidia inference library trtllm serve tensorrt fast gpu kernels optimise",
+ "image": "pictures/tensorrt-llm.svg",
+ "url": "https://nvidia.github.io/TensorRT-LLM/quick-start-guide.html",
+ "links": [
+  "vllm",
+  "sglang",
+  "nvidia-dynamo"
+ ],
+ "pick": "Pick this for top speed on NVIDIA GPUs, if you can tune it.",
+ "ready": [
+  {
+   "name": "TensorRT-LLM",
+   "by": "NVIDIA",
+   "url": "https://nvidia.github.io/TensorRT-LLM/",
+   "code": "https://github.com/NVIDIA/TensorRT-LLM",
+   "licence": "Apache-2.0",
+   "note": "Use 1.3.0+. Some kernels have NVIDIA terms."
+  }
+ ],
+ "colour": "#74a9f7"
+}

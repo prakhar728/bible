@@ -1,0 +1,21 @@
+{
+ "id": "pre-aggregation",
+ "topic": "bi-dashboards",
+ "name": "Pre-aggregation",
+ "when": "later",
+ "say": "Make the big chart load in a second",
+ "what": "Totals are worked out ahead of time and stored small, so charts read a short summary instead of millions of rows. It only helps questions it was built for, and it can lag behind.",
+ "tell": "Find the slowest common queries, then build summary tables for their measures, dimensions and time grain. Refresh them on a schedule and check their totals against the raw data.",
+ "words": "summary table aggregate speed up precompute slow chart",
+ "image": "pictures/pre-aggregation.svg",
+ "links": [
+  "materialized-view",
+  "cube-semantic"
+ ],
+ "url": "https://docs.cube.dev/docs/pre-aggregations/getting-started-pre-aggregations",
+ "aka": [
+  "Rollup"
+ ],
+ "pick": "Pick this when the same big totals are asked for all day.",
+ "colour": "#a793f5"
+}

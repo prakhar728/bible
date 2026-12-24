@@ -1,0 +1,29 @@
+{
+ "id": "llama-server",
+ "topic": "ai-serving",
+ "name": "llama-server",
+ "when": "either",
+ "say": "Serve a model from a small computer",
+ "what": "The web server that comes with llama.cpp. It runs compressed GGUF models on ordinary processors and many graphics chips, and serves several people at once. Its security policy says not to expose it to untrusted networks.",
+ "tell": "Start llama-server with a GGUF model and set --parallel for how many people share it; check the context each one gets. It listens on 127.0.0.1 by default. Keep it behind your own app or a private network, and never put it straight on the internet.",
+ "words": "cpp http server compressed serve cpu mac mini small box openai endpoint raspberry",
+ "image": "pictures/llama-server.svg",
+ "url": "https://github.com/ggml-org/llama.cpp/tree/master/tools/server",
+ "links": [
+  "llama-cpp",
+  "gguf",
+  "openai-compatible"
+ ],
+ "pick": "Pick this for a few users on modest hardware, on a private network.",
+ "ready": [
+  {
+   "name": "llama.cpp",
+   "by": "ggml-org",
+   "url": "https://github.com/ggml-org/llama.cpp/tree/master/tools/server",
+   "code": "https://github.com/ggml-org/llama.cpp",
+   "licence": "MIT",
+   "note": "Read its security policy first."
+  }
+ ],
+ "colour": "#74a9f7"
+}

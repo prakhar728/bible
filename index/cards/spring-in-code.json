@@ -1,0 +1,34 @@
+{
+ "id": "spring-in-code",
+ "topic": "motion-deep",
+ "name": "Spring in code",
+ "when": "either",
+ "say": "Give it bounce with a few numbers",
+ "what": "Instead of a duration and a curve, you set spring numbers such as stiffness and damping, and code works out each frame. Too little damping leaves things wobbling for too long.",
+ "tell": "Use a spring from your animation library rather than writing the physics. Start from its default, lower damping (or raise bounce) for more wobble, and use no bounce for serious screens. Motion: a spring with a set duration ignores incoming velocity. Drop the bounce for reduced motion.",
+ "words": "stiffness damping mass tension friction bounce physics wobble settle",
+ "image": "pictures/spring-in-code.svg",
+ "links": [
+  "spring",
+  "velocity-handoff",
+  "overshoot"
+ ],
+ "url": "https://motion.dev/docs/react-transitions",
+ "try": {
+  "off": "pictures/spring-in-code-off.svg",
+  "on": "pictures/spring-in-code-on.svg",
+  "see": "The head shoots past, wobbles and settles instead of just stopping."
+ },
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "motion-library",
+    "react-spring",
+    "anime-js",
+    "reanimated"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

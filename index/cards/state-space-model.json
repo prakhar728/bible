@@ -1,0 +1,22 @@
+{
+ "id": "state-space-model",
+ "topic": "how-ai-works",
+ "name": "State space model",
+ "aka": [
+  "SSM"
+ ],
+ "when": "either",
+ "say": "Read very long text without looking back",
+ "what": "It reads one step at a time and keeps a running summary of fixed size, so cost grows steadily with length. That summary can’t hold everything, so exact early details can slip.",
+ "tell": "Consider it when sequences are very long, such as audio or DNA, or memory is tight. Measure against a transformer on your own task, including recall of details from the start of the input, before switching.",
+ "words": "mamba s4 ssm long sequences linear time alternative to transformers running memory",
+ "image": "pictures/state-space-model.svg",
+ "links": [
+  "transformer",
+  "recurrent-network",
+  "context-window"
+ ],
+ "url": "https://arxiv.org/abs/2312.00752",
+ "pick": "For very long sequences where cost grows too fast.",
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "firejail",
+ "topic": "device-hardening",
+ "name": "Firejail",
+ "when": "either",
+ "say": "Run this Linux app in a box, quickly",
+ "what": "Wraps a Linux program in a restricted view of your system, with ready-made profiles for common apps. It runs with root powers itself, so a bug in Firejail matters too. Keep it updated.",
+ "tell": "Start the app through firejail and check which profile it loaded. Add --net=none for anything that needs no network. Install it from a maintained source and keep it current, since it is a setuid program.",
+ "words": "linux sandbox desktop app browser profile setuid run safely suid",
+ "image": "pictures/firejail.svg",
+ "url": "https://github.com/netblue30/firejail",
+ "colour": "#56c7c0",
+ "pick": "Pick this for ready-made profiles for desktop apps.",
+ "links": [
+  "bubblewrap",
+  "flatpak-permissions"
+ ],
+ "ready": [
+  {
+   "name": "Firejail",
+   "by": "netblue30 and contributors",
+   "url": "https://firejail.wordpress.com/",
+   "code": "https://github.com/netblue30/firejail",
+   "licence": "GPL-2.0",
+   "note": "Linux. Profiles included. GPL."
+  }
+ ]
+}

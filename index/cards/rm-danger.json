@@ -1,0 +1,44 @@
+{
+ "id": "rm-danger",
+ "topic": "linux-terminal",
+ "name": "Deleting for good",
+ "aka": [
+  "rm",
+  "rm -rf"
+ ],
+ "when": "now",
+ "say": "It’s gone, and it isn’t in the bin",
+ "what": "Warning: rm erases without using the bin, and -r takes a whole folder with everything inside. There is no undo. A stray space or an empty variable can point it at the wrong place.",
+ "tell": "Warn that it cannot be undone. Before any delete, show the exact command and list what it would match with ls, then wait for a yes. Quote paths, never assume a variable is set, and avoid -f. Prefer the bin: recent Macs have a trash command. On Windows, Remove-Item also skips the Recycle Bin; preview it with -WhatIf.",
+ "words": "rm -rf remove erase undelete recover lost files dangerous no undo",
+ "image": "pictures/rm-danger.svg",
+ "ready": [
+  {
+   "name": "trash-cli",
+   "by": "Andrea Francia",
+   "url": "https://github.com/andreafrancia/trash-cli",
+   "code": "https://github.com/andreafrancia/trash-cli",
+   "licence": "GPL-2.0",
+   "note": "Uses the Linux desktop bin. GPL."
+  }
+ ],
+ "links": [
+  "trash-bin",
+  "backup",
+  "dry-run"
+ ],
+ "url": "https://man7.org/linux/man-pages/man1/rm.1.html",
+ "next": [
+  {
+   "ask": "What keeps you safe?",
+   "of": [
+    "dry-run",
+    "trash-bin",
+    "backup",
+    "confirm-destructive"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

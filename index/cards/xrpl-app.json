@@ -5,7 +5,7 @@
  "when": "either",
  "say": "Help me build my app on the XRP Ledger",
  "what": "An app on a payments ledger where sending, tokens, escrow and trading are built in, so you often write no contract at all. The catch: general smart contracts are not part of the main ledger.",
- "tell": "Build an XRP Ledger app from built-in transaction types. Check which amendments (features) are enabled on mainnet before relying on one, wait for a validated ledger before treating a payment as final, and develop on testnet with faucet XRP. Each user pays their own small fee and reserve: sponsoring them was not yet enabled on mainnet in December 2026.",
+ "tell": "Build an XRP Ledger app from built-in transaction types. Check which amendments (features) are enabled on mainnet before relying on one, wait for a validated ledger before treating a payment as final, and develop on testnet with faucet XRP. Each user pays their own small fee and reserve: sponsoring them was not yet enabled on mainnet in December 2026. Credit incoming payments by delivered_amount, never Amount.",
  "words": "xrpl ripple xrp dapp payments build project",
  "image": "pictures/xrpl-app.svg",
  "url": "https://xrpl.org/docs/tutorials",
@@ -23,6 +23,14 @@
    ]
   },
   {
+   "ask": "Issuing your own token?",
+   "of": [
+    "xrpl-trust-line",
+    "xrpl-mpt"
+   ],
+   "maybe": true
+  },
+  {
    "ask": "Which wallet will people use?",
    "of": [
     "xrpl-connect",
@@ -33,8 +41,18 @@
   {
    "ask": "What could lose money?",
    "of": [
+    "xrpl-partial-payment",
     "payment-memo",
     "xrpl-reserve"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Which parts will you need?",
+   "of": [
+    "xrpl-escrow",
+    "xrpl-amm",
+    "testnet-faucet"
    ],
    "maybe": true
   }

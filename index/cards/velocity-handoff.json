@@ -1,0 +1,32 @@
+{
+ "id": "velocity-handoff",
+ "topic": "motion-deep",
+ "name": "Velocity handoff",
+ "when": "later",
+ "say": "Keep the speed when I let go",
+ "what": "When a drag or swipe ends, the animation starts at the speed your finger had, so there is no dead stop at release. A very hard flick can overshoot wildly unless limited.",
+ "tell": "On release, pass the gesture’s velocity into the spring or decay that takes over, and use it to choose where to land. Set bounds. Motion: physics springs (stiffness, damping) use velocity; duration springs ignore it. Reanimated: withSpring has a velocity option. For reduced motion, settle without the fling.",
+ "words": "momentum flick throw release fling carry on released",
+ "image": "pictures/velocity-handoff.svg",
+ "links": [
+  "animation-interrupt",
+  "spring-in-code",
+  "swipe-gesture"
+ ],
+ "url": "https://developer.apple.com/videos/play/wwdc2023/10158/",
+ "try": {
+  "off": "pictures/velocity-handoff-off.svg",
+  "on": "pictures/velocity-handoff-on.svg",
+  "see": "After the flick the card keeps its speed instead of stopping dead first."
+ },
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "motion-library",
+    "reanimated"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

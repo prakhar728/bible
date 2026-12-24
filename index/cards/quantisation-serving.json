@@ -1,0 +1,28 @@
+{
+ "id": "quantisation-serving",
+ "topic": "ai-serving",
+ "name": "Quantised serving",
+ "when": "later",
+ "say": "Fit more users on the same graphics card",
+ "what": "Serve a copy of the model stored in smaller numbers, such as FP8, AWQ or GPTQ. It leaves more memory for requests and can run faster. Quality can drop, and each format works only on some servers and chips.",
+ "tell": "Check your server's support table for your exact GPU before choosing a format. Prefer a published checkpoint from a source you trust, then compare it with the full model on your own test questions, not only on speed.",
+ "words": "fp8 awq gptq int8 int4 low precision serving format smaller weights compressed",
+ "image": "pictures/quantisation-serving.svg",
+ "url": "https://docs.vllm.ai/en/latest/features/quantization/",
+ "links": [
+  "quantisation",
+  "gpu-memory",
+  "quantisation-choice"
+ ],
+ "ready": [
+  {
+   "name": "LLM Compressor",
+   "by": "vLLM project",
+   "url": "https://docs.vllm.ai/en/latest/features/quantization/llm_compressor/",
+   "code": "https://github.com/vllm-project/llm-compressor",
+   "licence": "Apache-2.0",
+   "note": "Makes FP8 and INT4 models for vLLM."
+  }
+ ],
+ "colour": "#74a9f7"
+}

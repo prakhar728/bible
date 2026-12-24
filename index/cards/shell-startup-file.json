@@ -1,0 +1,26 @@
+{
+ "id": "shell-startup-file",
+ "topic": "linux-terminal",
+ "name": "Shell startup file",
+ "aka": [
+  "rc file"
+ ],
+ "when": "now",
+ "say": "It forgets my setting in every new window",
+ "what": "A script your shell reads when it starts, such as ~/.zshrc. Settings typed into one window vanish with it; lines in this file come back each time. A mistake there can break every new window.",
+ "tell": "Add lasting settings to the file for the user’s shell (~/.zshrc for zsh, ~/.bashrc for Bash on Linux, ~/.bash_profile for Bash in a Mac terminal, $PROFILE in PowerShell). Show the line first, keep a copy, then open a new window or source the file.",
+ "words": ".zshrc .bashrc .bash_profile profile config export permanent source rc file",
+ "image": "pictures/shell-startup-file.svg",
+ "try": {
+  "off": "pictures/shell-startup-file-off.svg",
+  "on": "pictures/shell-startup-file-on.svg",
+  "see": "Set something once. On, every new window already has it."
+ },
+ "links": [
+  "shell-path",
+  "environment-variables",
+  "dotfiles"
+ ],
+ "url": "https://zsh.sourceforge.io/Doc/Release/Files.html",
+ "colour": "#56c7c0"
+}

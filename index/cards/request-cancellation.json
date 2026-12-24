@@ -1,0 +1,23 @@
+{
+ "id": "request-cancellation",
+ "topic": "ai-serving",
+ "name": "Stop on disconnect",
+ "when": "now",
+ "say": "Stop writing when they close the tab",
+ "what": "If someone leaves or presses stop, the server should drop their request and free the space for others. Otherwise the card keeps writing an answer nobody will read. Every step between the browser and the model has to pass the stop along.",
+ "tell": "Close the upstream request when the client disconnects, through every proxy and your own app (vLLM aborts when its caller disconnects). Add a Stop button and a server-side time limit, and check in the metrics that running requests really drop.",
+ "words": "abort generation client disconnect cancel stream wasted tokens free gpu closed tab",
+ "image": "pictures/request-cancellation.svg",
+ "url": "https://github.com/vllm-project/vllm/blob/main/vllm/entrypoints/serve/utils/api_utils.py",
+ "links": [
+  "streaming",
+  "cancel-job",
+  "request-timeout"
+ ],
+ "try": {
+  "off": "pictures/request-cancellation-off.svg",
+  "on": "pictures/request-cancellation-on.svg",
+  "see": "The reader leaves. On, the writing stops and the next person starts."
+ },
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "chunked-prefill",
+ "topic": "ai-serving",
+ "name": "Chunked prefill",
+ "when": "later",
+ "say": "One huge paste freezes everyone's reply",
+ "what": "Reading a very long prompt in one go holds up everyone else's answers. The server cuts that reading into pieces and slips other people's next words in between. Smaller pieces mean smoother typing but a later start for the long one.",
+ "tell": "Leave chunked prefill on (vLLM enables it by default where it can). If typing stutters, lower the token budget per step (max_num_batched_tokens); if first words come late, raise it. Change one setting, then measure again with long and short prompts mixed.",
+ "words": "long paste blocks others stutter num batched tokens split reading interleave scheduling",
+ "image": "pictures/chunked-prefill.svg",
+ "url": "https://docs.vllm.ai/en/latest/configuration/optimization/",
+ "links": [
+  "prefill-decode",
+  "continuous-batching",
+  "latency-first-token"
+ ],
+ "try": {
+  "off": "pictures/chunked-prefill-off.svg",
+  "on": "pictures/chunked-prefill-on.svg",
+  "see": "Watch the short replies. On, they keep moving while the long one is read."
+ },
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "landlock",
+ "topic": "device-hardening",
+ "name": "Landlock",
+ "when": "either",
+ "say": "Let my program lock itself in",
+ "what": "A Linux feature that lets an ordinary program give up access it doesn't need, to files and network ports, before it touches risky input. What it can do depends on the kernel version.",
+ "tell": "At start-up, after opening what you need, apply a Landlock ruleset that allows only the folders and ports the program uses. Check the kernel's Landlock ABI version and decide what happens when a rule isn't supported. Go: go-landlock. Rust: the landlock crate.",
+ "words": "linux self sandbox restrict own files ports unprivileged lsm kernel ruleset drop access",
+ "image": "pictures/landlock.svg",
+ "url": "https://docs.kernel.org/userspace-api/landlock.html",
+ "colour": "#56c7c0",
+ "pick": "Pick this to sandbox your own Linux program from the inside.",
+ "links": [
+  "seccomp",
+  "pledge-unveil",
+  "bubblewrap"
+ ],
+ "ready": [
+  {
+   "name": "go-landlock",
+   "by": "landlock-lsm",
+   "url": "https://landlock.io/",
+   "code": "https://github.com/landlock-lsm/go-landlock",
+   "licence": "MIT",
+   "note": "Landlock for Go programs."
+  }
+ ]
+}

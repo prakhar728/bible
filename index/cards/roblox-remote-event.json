@@ -1,0 +1,33 @@
+{
+ "id": "roblox-remote-event",
+ "topic": "game-mods",
+ "name": "Remote event",
+ "when": "now",
+ "say": "Make my button change things for everyone",
+ "what": "A message from a player’s device to the server, or back. The server can’t trust it: cheaters can send any values, so it must check each request.",
+ "tell": "Put RemoteEvents in ReplicatedStorage. Clients only ask (FireServer); the server decides. On the server check type, range, distance, ownership and how often it is sent. Never accept prices, damage or coin amounts from the client.",
+ "words": "remoteevent remotefunction fireserver client server replicatedstorage multiplayer networking exploit",
+ "image": "pictures/roblox-remote-event.svg",
+ "try": {
+  "off": "pictures/roblox-remote-event-off.svg",
+  "on": "pictures/roblox-remote-event-on.svg",
+  "see": "A player asks for a fortune. Off, the server says yes. On, it checks first."
+ },
+ "url": "https://create.roblox.com/docs/scripting/events/remote",
+ "links": [
+  "authoritative-server",
+  "anti-cheat-server",
+  "datastore-android"
+ ],
+ "ready": [
+  {
+   "name": "RbxUtil",
+   "by": "Sleitnick",
+   "url": "https://github.com/Sleitnick/RbxUtil",
+   "code": "https://github.com/Sleitnick/RbxUtil",
+   "licence": "MIT",
+   "note": "Comm module wraps remotes neatly."
+  }
+ ],
+ "colour": "#78cc8f"
+}

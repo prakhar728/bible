@@ -1,0 +1,26 @@
+{
+ "id": "positional-encoding",
+ "topic": "how-ai-works",
+ "name": "Positional encoding",
+ "aka": [
+  "Position embedding"
+ ],
+ "when": "later",
+ "say": "How does it know the order of the words?",
+ "what": "Attention by itself can’t tell “dog bites man” from “man bites dog”. So each word also carries a mark of where it sits.",
+ "tell": "When building a transformer, add position information; rotary position embeddings (RoPE) are a common choice in open language models. When using a ready model, stay within the text length it was trained and tested for.",
+ "words": "word order position rope rotary sequence sinusoidal where in sentence",
+ "image": "pictures/positional-encoding.svg",
+ "try": {
+  "off": "pictures/positional-encoding-off.svg",
+  "on": "pictures/positional-encoding-on.svg",
+  "see": "Off, both sentences look alike. On, numbered places tell them apart."
+ },
+ "links": [
+  "attention",
+  "transformer",
+  "context-window"
+ ],
+ "url": "https://d2l.ai/chapter_attention-mechanisms-and-transformers/self-attention-and-positional-encoding.html",
+ "colour": "#ee8db6"
+}

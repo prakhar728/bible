@@ -1,0 +1,56 @@
+{
+ "id": "next-token",
+ "topic": "how-ai-works",
+ "name": "Next-token prediction",
+ "when": "later",
+ "say": "Is it really just guessing the next word?",
+ "what": "It gives a chance to each possible next chunk of text, picks one, and repeats. The chances come from training on huge amounts of text. Nothing in that loop checks whether the result is true.",
+ "tell": "Don’t treat fluent text as checked fact: ground answers in sources and verify anything that matters in code. Choose how the next token is picked on purpose: steadier settings for extraction, more varied ones for brainstorming, where the model allows it.",
+ "words": "chatgpt how chatbots write what to say next word language model predicting probability",
+ "image": "pictures/next-token.svg",
+ "links": [
+  "softmax",
+  "temperature",
+  "hallucination"
+ ],
+ "url": "https://developers.google.com/machine-learning/crash-course/llm/transformers",
+ "ready": [
+  {
+   "name": "Transformer Explainer",
+   "by": "Polo Club, Georgia Tech",
+   "url": "https://poloclub.github.io/transformer-explainer/",
+   "code": "https://github.com/poloclub/transformer-explainer",
+   "licence": "MIT",
+   "note": "Watch GPT-2 pick words in your browser."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How did it learn that?",
+   "of": [
+    "pretraining",
+    "rlhf"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What reads the words so far?",
+   "of": [
+    "transformer",
+    "state-space-model",
+    "recurrent-network"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What does it read?",
+   "of": [
+    "tokenisation",
+    "attention",
+    "in-context-learning"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

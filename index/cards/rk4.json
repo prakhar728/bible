@@ -1,0 +1,22 @@
+{
+ "id": "rk4",
+ "topic": "space-and-physics",
+ "name": "Runge-Kutta",
+ "when": "either",
+ "say": "A more accurate way to step through time",
+ "what": "Samples the slope four times inside each step and blends them, so the path is far closer than with one sample. It costs four times the work and still drifts over very long orbits.",
+ "tell": "Use classic fourth-order Runge–Kutta (RK4) for smooth problems over moderate times, or better, a library solver with error control (SciPy solve_ivp, default RK45). For very long orbits prefer an energy-preserving method such as Verlet.",
+ "words": "rk4 runge kutta fourth order integrator ode slope accurate stepping",
+ "image": "pictures/rk4.svg",
+ "aka": [
+  "RK4"
+ ],
+ "pick": "Pick this when accuracy per step matters most.",
+ "url": "https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta_methods",
+ "links": [
+  "numerical-integration",
+  "scipy",
+  "verlet-integration"
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "soroban-storage",
+ "topic": "more-chains-deep",
+ "name": "Soroban storage",
+ "when": "now",
+ "say": "Why did my contract’s data disappear?",
+ "what": "Stellar contract data has a lifetime. When it runs out, temporary data is deleted for good; persistent and instance data is archived until restored, for a fee. Reading it does not extend it.",
+ "tell": "Pick a type for each piece of data: temporary only for things you can recreate or that expire anyway, persistent for balances and records, instance for a little shared settings data. Extend lifetimes on purpose (soroban-sdk: extend_ttl) budget the rent, and never use expiry as a deadline: anyone can extend it.",
+ "words": "ttl expire archived temporary persistent instance rent restore vanished",
+ "image": "pictures/soroban-storage.svg",
+ "url": "https://developers.stellar.org/docs/learn/fundamentals/contract-development/storage/state-archival",
+ "links": [
+  "soroban",
+  "storage-rent"
+ ],
+ "try": {
+  "off": "pictures/soroban-storage-off.svg",
+  "on": "pictures/soroban-storage-on.svg",
+  "see": "Bars are time left. Off, records run out. On, extending keeps the lasting ones."
+ },
+ "colour": "#74a9f7"
+}

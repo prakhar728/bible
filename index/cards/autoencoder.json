@@ -1,0 +1,18 @@
+{
+ "id": "autoencoder",
+ "topic": "how-ai-works",
+ "name": "Autoencoder",
+ "when": "later",
+ "say": "Squeeze it small, then rebuild it",
+ "what": "One half squeezes the input into a short code and the other half rebuilds it. Because the code is small it has to keep what matters, so the rebuild is close but not exact.",
+ "tell": "Train the encoder and decoder together to reproduce the input, with a narrow middle or another limit so it cannot just copy. To flag odd items, compare rebuild error against a threshold set on normal examples. Don’t use it where exact copies are needed.",
+ "words": "squeeze compress rebuild short code denoising reconstruction copy",
+ "image": "pictures/autoencoder.svg",
+ "links": [
+  "latent-space",
+  "sparse-autoencoder",
+  "anomaly-detection"
+ ],
+ "url": "https://www.deeplearningbook.org/contents/autoencoders.html",
+ "colour": "#ee8db6"
+}

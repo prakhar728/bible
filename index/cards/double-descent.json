@@ -1,0 +1,18 @@
+{
+ "id": "double-descent",
+ "topic": "how-ai-works",
+ "name": "Double descent",
+ "when": "later",
+ "say": "A bigger model got worse, then better",
+ "what": "As models grow, error on new data can fall, rise around the point where they only just fit their examples, then fall again. It doesn’t show up in every setup.",
+ "tell": "Don’t stop a model-size or training-length search at the first rise in error: try a few points well beyond it, if the budget allows. Judge only on data held back from training, and keep the simpler model when the gain is tiny.",
+ "words": "bigger model worse overparameterised error curve bias variance peak",
+ "image": "pictures/double-descent.svg",
+ "links": [
+  "overfitting",
+  "grokking",
+  "scaling-law"
+ ],
+ "url": "https://arxiv.org/abs/1912.02292",
+ "colour": "#ee8db6"
+}

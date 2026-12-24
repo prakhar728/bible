@@ -1,0 +1,33 @@
+{
+ "id": "photo-downsizing",
+ "topic": "gaps-3",
+ "name": "Image downsampling",
+ "when": "now",
+ "say": "My app crashes when it shows big photos",
+ "what": "A camera photo takes far more memory once opened than its file size suggests. Downsampling loads a copy about as big as the space on screen. The small copy looks soft if people zoom in.",
+ "tell": "Never decode a full photo for a small view: ask for it at about the size shown in screen pixels. Android: use Coil or Glide. Flutter: set cacheWidth or cacheHeight. Keep the original file for zoom and upload, and test on a cheap phone with many large photos.",
+ "words": "out of memory too large decode size oom photo gallery crash cachewidth",
+ "image": "pictures/photo-downsizing.svg",
+ "url": "https://developer.android.com/topic/performance/graphics/load-bitmap",
+ "links": [
+  "image-resizing",
+  "phone-memory-limit",
+  "thumbnail-generation"
+ ],
+ "try": {
+  "off": "pictures/photo-downsizing-off.svg",
+  "on": "pictures/photo-downsizing-on.svg",
+  "see": "Watch the memory bar. Off, one full photo fills it and the screen dies. On, it stays low."
+ },
+ "ready": [
+  {
+   "name": "Coil",
+   "by": "Coil contributors",
+   "url": "https://coil-kt.github.io/coil/",
+   "code": "https://github.com/coil-kt/coil",
+   "licence": "Apache-2.0",
+   "note": "Android and Compose. Downsamples for you."
+  }
+ ],
+ "colour": "#f5a25d"
+}

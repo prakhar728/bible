@@ -1,0 +1,26 @@
+{
+ "id": "follow-log",
+ "topic": "linux-terminal",
+ "name": "Follow a log",
+ "aka": [
+  "tail -f"
+ ],
+ "when": "either",
+ "say": "Show me the errors as they happen",
+ "what": "tail -f prints the end of a file and keeps printing new lines as they are written, until you press Ctrl+C. It shows only what gets written to that file.",
+ "tell": "Use tail -f app.log, or tail -F if the file gets replaced by log rotation. Pipe it into grep to watch for one word. Stop with Ctrl+C. In PowerShell: Get-Content app.log -Wait -Tail 10. Do not leave a script waiting on it for ever.",
+ "words": "tail -f live logs watch stream new lines real time debugging",
+ "image": "pictures/follow-log.svg",
+ "try": {
+  "off": "pictures/follow-log-off.svg",
+  "on": "pictures/follow-log-on.svg",
+  "see": "Off, a snapshot that stops. On, new lines keep arriving."
+ },
+ "links": [
+  "logging",
+  "grep",
+  "terminal-pager"
+ ],
+ "url": "https://man7.org/linux/man-pages/man1/tail.1.html",
+ "colour": "#56c7c0"
+}

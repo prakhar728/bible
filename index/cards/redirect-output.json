@@ -1,0 +1,27 @@
+{
+ "id": "redirect-output",
+ "topic": "linux-terminal",
+ "name": "Send it to a file",
+ "aka": [
+  "Redirection",
+  "Output redirection"
+ ],
+ "when": "now",
+ "say": "Save what it printed into a file",
+ "what": "A > after a command writes its output into a file instead of the screen, and >> adds to the end. A single > empties an existing file first, without asking.",
+ "tell": "Use > to make a new file and >> to append. Warn that > wipes an existing file, and check with ls first. Error messages travel separately: add 2>&1 after the file name to capture both. Never redirect into a file the same command is reading; write to a new one, then rename.",
+ "words": "redirection greater than arrows >> 2>&1 log output save overwrite append",
+ "image": "pictures/redirect-output.svg",
+ "try": {
+  "off": "pictures/redirect-output-off.svg",
+  "on": "pictures/redirect-output-on.svg",
+  "see": "Off, the words scroll past and are gone. On, > pours them into a file."
+ },
+ "links": [
+  "pipe",
+  "stdin-stdout",
+  "follow-log"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Redirection_(computing)",
+ "colour": "#56c7c0"
+}

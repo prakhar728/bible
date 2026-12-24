@@ -1,0 +1,40 @@
+{
+ "id": "llm-server-metrics",
+ "topic": "ai-serving",
+ "name": "Model server metrics",
+ "when": "now",
+ "say": "See why my model is slow right now",
+ "what": "The server publishes live numbers: requests running and waiting, memory in use, cache hits, pauses and timings. They show whether the trouble is crowding, memory or long prompts. A busy-looking GPU alone does not tell you people are happy.",
+ "tell": "Scrape the metrics endpoint into Prometheus (vLLM: /metrics; llama-server: start with --metrics). Chart waiting requests, memory use, preemptions, time to first token and errors, and alert on them. Keep the endpoint private.",
+ "words": "monitor gauges numbers running waiting gpu utilisation serving",
+ "image": "pictures/llm-server-metrics.svg",
+ "url": "https://docs.vllm.ai/en/latest/usage/metrics/",
+ "links": [
+  "prometheus",
+  "grafana",
+  "queue-for-gpu"
+ ],
+ "ready": [
+  {
+   "name": "DCGM Exporter",
+   "by": "NVIDIA",
+   "url": "https://docs.nvidia.com/datacenter/dcgm/latest/installation/install-dcgm-exporter.html",
+   "code": "https://github.com/NVIDIA/dcgm-exporter",
+   "licence": "Apache-2.0",
+   "note": "NVIDIA card readings for Prometheus."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How could you speed it up?",
+   "of": [
+    "context-length-limit",
+    "prefix-caching",
+    "model-replicas",
+    "autoscaling-gpu"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

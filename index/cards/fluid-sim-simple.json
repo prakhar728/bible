@@ -1,0 +1,28 @@
+{
+ "id": "fluid-sim-simple",
+ "topic": "space-and-physics",
+ "name": "Simple fluid simulation",
+ "when": "either",
+ "say": "Swirly smoke that follows my finger",
+ "what": "Keeps a coarse grid of speeds and dye and updates it every frame, giving smoke and ink that swirl convincingly. It is made to look right, not to predict real flow.",
+ "tell": "Use a grid-based stable fluids solver on the GPU: move velocity along itself, add the pointer’s force, make the flow divergence-free with pressure passes (start with about 20), then carry the dye. Lower the grid size on weak devices and pause when off screen.",
+ "words": "smoke swirl dye stable fluids navier stokes interactive background",
+ "image": "pictures/fluid-sim-simple.svg",
+ "ready": [
+  {
+   "name": "WebGL Fluid Simulation",
+   "by": "Pavel Dobryakov",
+   "url": "https://paveldogreat.github.io/WebGL-Fluid-Simulation/",
+   "code": "https://github.com/PavelDoGreat/WebGL-Fluid-Simulation",
+   "licence": "MIT",
+   "note": "Browser and phone. Little changed lately."
+  }
+ ],
+ "url": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-38-fast-fluid-dynamics-simulation-gpu",
+ "links": [
+  "computational-fluid-dynamics",
+  "shader",
+  "gpu-particles"
+ ],
+ "colour": "#a793f5"
+}

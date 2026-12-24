@@ -1,0 +1,22 @@
+{
+ "id": "xrpl-partial-payment",
+ "topic": "more-chains-deep",
+ "name": "XRPL partial payment",
+ "when": "now",
+ "say": "The payment said 100 but only 1 arrived",
+ "what": "An XRP Ledger payment can be flagged to deliver less than the number shown in its amount. Apps that credit that number have been cheated. The real figure is recorded as delivered_amount.",
+ "tell": "After a validated, successful payment to your address, credit only delivered_amount from the metadata, never Amount. XRP comes as drops (1,000,000 = 1 XRP); tokens carry currency and issuer, so check both. Count each transaction once, and test with a partial payment.",
+ "words": "delivered_amount exploit fake payment less than sent tfpartialpayment exchange scam",
+ "image": "pictures/xrpl-partial-payment.svg",
+ "url": "https://xrpl.org/docs/concepts/payment-types/partial-payments",
+ "links": [
+  "xrpl-app",
+  "payment-memo"
+ ],
+ "try": {
+  "off": "pictures/xrpl-partial-payment-off.svg",
+  "on": "pictures/xrpl-partial-payment-on.svg",
+  "see": "One coin arrives. Off, the shop credits 100. On, it reads what was delivered."
+ },
+ "colour": "#74a9f7"
+}

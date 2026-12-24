@@ -1,0 +1,29 @@
+{
+ "id": "powershell",
+ "topic": "linux-terminal",
+ "name": "PowerShell",
+ "when": "either",
+ "say": "What do I type commands into on Windows?",
+ "what": "Microsoft’s shell and scripting language. It passes structured objects between commands, not just text. It also runs on Mac and Linux, but Bash commands often fail in it.",
+ "tell": "When the user is on Windows, check for a PS at the start of the prompt and give PowerShell syntax, not Bash. Older Windows PowerShell rejects &&. On Windows, rm here is Remove-Item: warn that it deletes for good, not to the Recycle Bin, and preview with -WhatIf.",
+ "words": "windows ps1 cmdlet blue window pwsh cmd microsoft",
+ "image": "pictures/powershell.svg",
+ "ready": [
+  {
+   "name": "PowerShell",
+   "by": "Microsoft",
+   "url": "https://learn.microsoft.com/en-us/powershell/",
+   "code": "https://github.com/PowerShell/PowerShell",
+   "licence": "MIT",
+   "note": "The newer, cross-platform version."
+  }
+ ],
+ "links": [
+  "shell",
+  "wsl",
+  "winget"
+ ],
+ "pick": "Pick this if you work on Windows and its own tools.",
+ "url": "https://learn.microsoft.com/en-us/powershell/scripting/overview",
+ "colour": "#56c7c0"
+}

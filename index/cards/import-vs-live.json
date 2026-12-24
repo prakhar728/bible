@@ -1,0 +1,27 @@
+{
+ "id": "import-vs-live",
+ "topic": "bi-dashboards",
+ "name": "Extract or live query",
+ "when": "later",
+ "say": "Why is my dashboard slow or out of date?",
+ "what": "A dashboard either asks the database each time (live: fresh, can be slow) or reads a saved copy (extract: fast, only as new as its last refresh). Big copies have size limits.",
+ "tell": "Use a saved copy, refreshed on a schedule, when data may be a few hours old; query live only when it must be current. Show the time of the data on the page either way.",
+ "words": "import mode directquery extract live connection refresh speed stale slow",
+ "image": "pictures/import-vs-live.svg",
+ "links": [
+  "data-freshness",
+  "query-cost"
+ ],
+ "url": "https://learn.microsoft.com/en-us/power-bi/connect-data/service-dataset-modes-understand",
+ "next": [
+  {
+   "ask": "Still too slow?",
+   "of": [
+    "pre-aggregation",
+    "materialized-view"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

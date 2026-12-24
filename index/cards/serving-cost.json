@@ -1,0 +1,29 @@
+{
+ "id": "serving-cost",
+ "topic": "ai-serving",
+ "name": "Cost per million tokens",
+ "when": "now",
+ "say": "Is my own GPU cheaper than the API?",
+ "what": "The price of a GPU for an hour, divided by the tokens it actually produces in that hour. A busy card gives cheap tokens; an idle one gives very expensive ones. The sum often leaves out storage, spare capacity and the people running it.",
+ "tell": "Measure tokens per second under realistic load, not the peak on a box. Cost = hourly price × hours paid ÷ tokens served, counting input and output separately, plus storage, idle time and upkeep. Compare with an API price read today from its official page.",
+ "words": "price per token gpu hour utilisation break even self hosting cost calculator idle gpu",
+ "image": "pictures/serving-cost.svg",
+ "links": [
+  "api-or-self-host",
+  "tokens-per-second",
+  "llm-cost-estimate"
+ ],
+ "next": [
+  {
+   "ask": "How could you bring it down?",
+   "of": [
+    "continuous-batching",
+    "prefix-caching",
+    "quantisation-serving",
+    "autoscaling-gpu"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

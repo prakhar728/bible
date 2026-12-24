@@ -1,0 +1,29 @@
+{
+ "id": "quaternion",
+ "topic": "maths-tools",
+ "name": "Quaternion",
+ "when": "either",
+ "say": "Turn a 3D object without it going weird",
+ "what": "Four numbers that describe a 3D rotation. Unlike three separate angles, they blend smoothly and avoid gimbal lock, where two axes line up. The numbers are hard to read by eye.",
+ "tell": "Store 3D orientation as a quaternion and use your engine’s functions; never edit x, y, z, w by hand. Blend with slerp, renormalise after many multiplications, and show Euler angles only for people to edit.",
+ "words": "rotate 3d object rotation slerp angles orientation spin axis lock",
+ "image": "pictures/quaternion.svg",
+ "url": "https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation",
+ "colour": "#74a9f7",
+ "seen": "Unity stores every rotation as one.",
+ "links": [
+  "matrix-protocol",
+  "orbit-controls"
+ ],
+ "next": [
+  {
+   "ask": "What draws your 3D?",
+   "of": [
+    "threejs",
+    "babylonjs",
+    "react-three-fiber"
+   ],
+   "maybe": true
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "gpu-memory",
+ "topic": "ai-serving",
+ "name": "GPU memory",
+ "when": "now",
+ "say": "It crashes when lots of people use it",
+ "what": "The graphics card's memory holds the model's weights plus working notes for every request in progress. The weights are a fixed cost; the rest grows with users and length. When it runs out, the server fails to start, stalls or pauses requests.",
+ "tell": "Budget it before buying: weights, plus working space for your longest text times the number of people at once. Read the capacity the server logs at start (vLLM: GPU KV cache size), and leave headroom for anything else using the same card.",
+ "words": "vram oom out of memory graphics kv capacity utilization crash under load",
+ "image": "pictures/gpu-memory.svg",
+ "url": "https://docs.vllm.ai/en/latest/configuration/optimization/",
+ "links": [
+  "gpu-memory-need",
+  "kv-cache",
+  "request-preemption"
+ ],
+ "next": [
+  {
+   "ask": "How could you make more room?",
+   "of": [
+    "context-length-limit",
+    "quantisation-serving",
+    "multi-gpu"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

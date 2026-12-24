@@ -1,0 +1,43 @@
+{
+ "id": "autoscaling-gpu",
+ "topic": "ai-serving",
+ "name": "GPU autoscaling",
+ "when": "later",
+ "say": "Add more graphics cards when it gets busy",
+ "what": "Start more copies of the model when requests pile up and stop them when it is quiet. Processor load is a poor signal here; the number waiting is better. New copies take a while to start, and a flood of traffic can run up a large bill.",
+ "tell": "Scale on waiting requests or queued work (vLLM: vllm:num_requests_waiting), not CPU use. Set a minimum, a hard maximum and a spending alert. Scale down slowly so copies don't flap, and test how long a new one takes to become ready.",
+ "words": "scale gpu workers waiting depth replicas up and down keda serverless traffic spike",
+ "image": "pictures/autoscaling-gpu.svg",
+ "url": "https://llm-d.ai/docs/architecture",
+ "links": [
+  "autoscaling",
+  "llm-server-metrics",
+  "model-replicas"
+ ],
+ "ready": [
+  {
+   "name": "KEDA",
+   "by": "KEDA project",
+   "url": "https://keda.sh/docs/2.21/scalers/prometheus/",
+   "code": "https://github.com/kedacore/keda",
+   "licence": "Apache-2.0",
+   "note": "Scales on Prometheus. Use 2.21 or newer."
+  }
+ ],
+ "try": {
+  "off": "pictures/autoscaling-gpu-off.svg",
+  "on": "pictures/autoscaling-gpu-on.svg",
+  "see": "The line grows. On, a second and third GPU start and take people from it."
+ },
+ "next": [
+  {
+   "ask": "What could catch you out?",
+   "of": [
+    "gpu-cold-start",
+    "denial-of-wallet"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

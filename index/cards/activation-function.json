@@ -1,0 +1,37 @@
+{
+ "id": "activation-function",
+ "topic": "how-ai-works",
+ "name": "Activation function",
+ "aka": [
+  "Nonlinearity"
+ ],
+ "when": "later",
+ "say": "Why not just add everything up?",
+ "what": "A small bend applied to each neuron’s total, such as turning negative numbers into zero (ReLU). Without it, a stack of layers could do no more than one layer.",
+ "tell": "Start with ReLU or the choice the model design you follow uses. Avoid sigmoid between hidden layers of deep networks, because it fades the correction signal. At the output, match the task: softmax for one of many classes, none for a plain number.",
+ "words": "relu sigmoid tanh gelu nonlinear bend curve switch neuron fires",
+ "image": "pictures/activation-function.svg",
+ "try": {
+  "off": "pictures/activation-function-off.svg",
+  "on": "pictures/activation-function-on.svg",
+  "see": "Off, only a straight cut is possible. On, the line can bend round the dots."
+ },
+ "links": [
+  "neuron-ai",
+  "vanishing-gradient",
+  "softmax"
+ ],
+ "url": "https://developers.google.com/machine-learning/crash-course/neural-networks/activation-functions",
+ "pick": "Use a ReLU-style one if sigmoid is fading the training signal.",
+ "ready": [
+  {
+   "name": "TensorFlow Playground",
+   "by": "TensorFlow team",
+   "url": "https://playground.tensorflow.org",
+   "code": "https://github.com/tensorflow/playground",
+   "licence": "Apache-2.0",
+   "note": "In the browser. Watch a tiny network learn."
+  }
+ ],
+ "colour": "#ee8db6"
+}

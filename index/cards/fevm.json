@@ -1,0 +1,45 @@
+{
+ "id": "fevm",
+ "topic": "more-chains-deep",
+ "name": "Filecoin EVM",
+ "when": "either",
+ "say": "Run my Solidity contract on Filecoin",
+ "what": "Filecoin runs Ethereum-style contracts, so Solidity and familiar tools work. It is still not Ethereum: receipts can take 30 to 90 seconds, and some features differ.",
+ "tell": "Deploy Solidity to the Calibration test network with your usual tools, raise receipt timeouts to 90 seconds or more, check the documented differences from Ethereum, and only then deploy to mainnet.",
+ "words": "fvm compatible deploy on storage chain code",
+ "image": "pictures/fevm.svg",
+ "url": "https://docs.filecoin.io/protocol/fvm/filecoin-evm-runtime",
+ "links": [
+  "build-on-filecoin",
+  "solidity",
+  "evm-compatible"
+ ],
+ "pick": "Pick this when storage deals need your own on-chain rules.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "reentrancy",
+    "access-control-bug"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

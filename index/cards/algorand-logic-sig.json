@@ -1,0 +1,18 @@
+{
+ "id": "algorand-logic-sig",
+ "topic": "more-chains-deep",
+ "name": "Algorand logic signature",
+ "when": "later",
+ "say": "Let a small rule sign instead of me",
+ "what": "A tiny program that can approve a transaction in place of a key. It keeps no data, and one forgotten check can let someone drain the account. The docs say to use a normal app contract unless you must.",
+ "tell": "Prefer an application contract. If a logic signature is truly needed, check every field: receiver, amount, fee limit, close-remainder-to, rekey-to, network and expiry, and get it reviewed. Never hand out a delegated one with no end date.",
+ "words": "lsig smart signature delegated stateless teal approve program signs",
+ "image": "pictures/algorand-logic-sig.svg",
+ "url": "https://dev.algorand.co/concepts/smart-contracts/logic-sigs/",
+ "links": [
+  "algorand-app",
+  "algorand-python",
+  "smart-contract-audit"
+ ],
+ "colour": "#74a9f7"
+}

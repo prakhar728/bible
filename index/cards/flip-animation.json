@@ -1,0 +1,36 @@
+{
+ "id": "flip-animation",
+ "topic": "motion-deep",
+ "name": "FLIP animation",
+ "when": "later",
+ "say": "Glide it to its new place after it moves",
+ "what": "First, Last, Invert, Play: note where it was, move it for real, push it back with a transform, then let it go. It stays smooth, though resizing this way can squash what’s inside.",
+ "tell": "Read the element’s box, make the layout change, read it again, apply a transform equal to the difference, then animate that transform to zero with the Web Animations API or a transition. Read all boxes before writing styles. Or use a library that does this. Skip it for reduced motion.",
+ "words": "first last invert play getboundingclientrect reorder smoothly technique",
+ "image": "pictures/flip-animation.svg",
+ "links": [
+  "layout-animation",
+  "composited-animation",
+  "shared-element-transition"
+ ],
+ "url": "https://aerotwist.com/blog/flip-your-animations/",
+ "try": {
+  "off": "pictures/flip-animation-off.svg",
+  "on": "pictures/flip-animation-on.svg",
+  "see": "The photo glides from its old spot to the new one instead of jumping."
+ },
+ "pick": "Pick this to do it by hand with no library.",
+ "next": [
+  {
+   "ask": "Which tool can do it for you?",
+   "of": [
+    "motion-library",
+    "gsap",
+    "auto-animate",
+    "view-transitions"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

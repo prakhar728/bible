@@ -1,0 +1,29 @@
+{
+ "id": "guidellm",
+ "topic": "ai-serving",
+ "name": "GuideLLM",
+ "when": "either",
+ "say": "Find the point where my model slows down",
+ "what": "An open-source tool from the vLLM project that sends a model server realistic traffic at different rates and reports first-token and between-token times. It works with OpenAI-style servers. A test run uses real GPU time.",
+ "tell": "Point GuideLLM at a test server and run a sweep with prompt and output lengths close to your own. Save the report, change one server setting, and run again. Do not aim it at a server with real users.",
+ "words": "guide llm sweep sizing tool report realistic traffic",
+ "image": "pictures/guidellm.svg",
+ "url": "https://github.com/vllm-project/guidellm",
+ "links": [
+  "load-test-llm",
+  "aiperf",
+  "tokens-per-second"
+ ],
+ "pick": "Pick this to sweep rates and find your server's limit.",
+ "ready": [
+  {
+   "name": "GuideLLM",
+   "by": "vLLM project",
+   "url": "https://github.com/vllm-project/guidellm",
+   "code": "https://github.com/vllm-project/guidellm",
+   "licence": "Apache-2.0",
+   "note": "Linux or macOS. Any OpenAI-style server."
+  }
+ ],
+ "colour": "#74a9f7"
+}

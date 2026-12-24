@@ -1,0 +1,22 @@
+{
+ "id": "recurrent-network",
+ "topic": "how-ai-works",
+ "name": "Recurrent neural network",
+ "aka": [
+  "RNN"
+ ],
+ "when": "either",
+ "say": "Read a sentence one word at a time",
+ "what": "It passes a memory from each step to the next. It takes any length, but early items fade and the steps can’t easily run side by side, which is why transformers took over most language work.",
+ "tell": "Use an LSTM or GRU layer rather than the plainest kind, clip gradients to stop them blowing up, and carry the hidden state between chunks of one stream but reset it between unrelated ones.",
+ "words": "rnn lstm gru sequence memory time series one step at a time",
+ "image": "pictures/recurrent-network.svg",
+ "links": [
+  "transformer",
+  "vanishing-gradient",
+  "state-space-model"
+ ],
+ "url": "https://d2l.ai/chapter_recurrent-neural-networks/index.html",
+ "pick": "For live signals arriving step by step on small hardware.",
+ "colour": "#ee8db6"
+}

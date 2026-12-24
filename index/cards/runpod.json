@@ -1,0 +1,28 @@
+{
+ "id": "runpod",
+ "topic": "ai-serving",
+ "name": "Runpod",
+ "when": "either",
+ "say": "Rent a graphics card just for my model",
+ "what": "A cloud that rents GPUs as machines you keep running (Pods) or as workers that start when requests arrive (Serverless). Workers are billed while starting and while waiting before they stop. Stored files are charged separately.",
+ "tell": "Use a Pod for steady work, Serverless for stop-and-start traffic. An exposed Pod port is open to the internet, so require a login. Set maximum workers, idle timeout and a low-balance alert. Prices: runpod.io/pricing (dated 15 December 2026).",
+ "words": "run gpu cloud rent gpu serverless endpoint workers gpu hosting hire",
+ "image": "pictures/runpod.svg",
+ "url": "https://docs.runpod.io/serverless/overview",
+ "links": [
+  "gpu-rental",
+  "modal-gpu",
+  "gpu-cold-start"
+ ],
+ "pick": "Pick this to rent a GPU as a machine or as on-demand workers.",
+ "next": [
+  {
+   "ask": "Which server will run on it?",
+   "of": [
+    "vllm",
+    "sglang"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

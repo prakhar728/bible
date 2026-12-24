@@ -1,0 +1,23 @@
+{
+ "id": "xargs",
+ "topic": "linux-terminal",
+ "name": "xargs",
+ "when": "either",
+ "say": "Do this to every file on that list",
+ "what": "Takes a list coming through a pipe and hands the items to a command as its arguments. By default it splits on spaces and quotes, so unusual file names break it.",
+ "tell": "Pair find -print0 with xargs -0 so names with spaces stay whole. With GNU xargs add -r so nothing runs on an empty list. Preview with xargs echo before anything that deletes or overwrites.",
+ "words": "arguments from list batch every item apply command to many",
+ "image": "pictures/xargs.svg",
+ "try": {
+  "off": "pictures/xargs-off.svg",
+  "on": "pictures/xargs-on.svg",
+  "see": "Off, the program never gets the names. On, xargs hands them over."
+ },
+ "links": [
+  "pipe",
+  "find-files",
+  "cli-argument"
+ ],
+ "url": "https://man7.org/linux/man-pages/man1/xargs.1.html",
+ "colour": "#56c7c0"
+}

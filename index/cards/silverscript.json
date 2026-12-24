@@ -1,0 +1,37 @@
+{
+ "id": "silverscript",
+ "topic": "more-chains-deep",
+ "name": "Silverscript",
+ "when": "either",
+ "say": "Put spending rules on Kaspa coins",
+ "what": "A language for Kaspa covenants: rules a coin carries about how it may be spent next, with state passed from coin to coin. It is new, with a small body of examples.",
+ "tell": "Write the covenant in Silverscript using the latest release, where the rules must carry on, require a valid next coin, try paths in its debugger, test on a test network and get it reviewed. Its Groth16 proof check uses BN254: avoid relying on it and read the project’s notices.",
+ "words": "kaspa contract language toccata silverc script spending rules kas",
+ "image": "pictures/silverscript.svg",
+ "url": "https://docs.kaspa.org/programmability/silverscript",
+ "links": [
+  "covenant",
+  "build-on-kaspa",
+  "bn254"
+ ],
+ "pick": "Pick this when a coin itself must enforce your rules.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "vanishing-gradient",
+ "topic": "how-ai-works",
+ "name": "Vanishing gradient",
+ "when": "later",
+ "say": "The first layers stopped learning",
+ "what": "In a deep stack the correction signal can shrink at every step back, until the early layers barely change. The reverse, where it grows out of control, is called exploding gradients.",
+ "tell": "Log the size of gradients per layer. If early layers are near zero, use residual connections, a ReLU-style activation, sensible weight initialisation and normalisation layers. If they blow up, clip them and lower the learning rate.",
+ "words": "gradients shrink fade deep network not learning exploding early layers stuck",
+ "image": "pictures/vanishing-gradient.svg",
+ "links": [
+  "backpropagation",
+  "gradient-descent",
+  "recurrent-network"
+ ],
+ "url": "https://d2l.ai/chapter_multilayer-perceptrons/numerical-stability-and-init.html",
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "residual-connection",
+    "activation-function",
+    "layer-norm"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "interpolation",
+ "topic": "maths-tools",
+ "name": "Interpolation",
+ "when": "now",
+ "say": "Fill in the steps between two values",
+ "what": "Works out values between known ones. The simplest, lerp, goes a fraction t of the way from a to b. It only guesses what happened in between, and straight segments make sharp corners.",
+ "tell": "Use lerp(a, b, t) = a + (b - a) × t with t clamped to 0..1, driven by elapsed time. Interpolate angles the short way round, and pick a smoother curve when corners or sudden starts show.",
+ "words": "lerp in between blend halfway gradual values smooth",
+ "image": "pictures/interpolation.svg",
+ "url": "https://en.wikipedia.org/wiki/Linear_interpolation",
+ "colour": "#74a9f7",
+ "try": {
+  "off": "pictures/interpolation-off.svg",
+  "on": "pictures/interpolation-on.svg",
+  "see": "Same two ends. Off, it jumps. On, it passes every step between."
+ },
+ "ready": [
+  {
+   "name": "d3-interpolate",
+   "by": "D3 (Mike Bostock)",
+   "url": "https://d3js.org/d3-interpolate",
+   "code": "https://github.com/d3/d3-interpolate",
+   "licence": "ISC",
+   "note": "Blends numbers, colours, strings in JS."
+  }
+ ],
+ "links": [
+  "bezier-curve",
+  "tween-engine"
+ ]
+}

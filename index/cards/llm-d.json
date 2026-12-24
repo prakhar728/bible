@@ -1,0 +1,29 @@
+{
+ "id": "llm-d",
+ "topic": "ai-serving",
+ "name": "llm-d",
+ "when": "either",
+ "say": "Run a fleet of model servers on Kubernetes",
+ "what": "An open-source stack that sits above engines such as vLLM and SGLang on Kubernetes. It routes by what each copy already holds, can split reading from writing, and scales the fleet. It is a lot to run for one model on one card.",
+ "tell": "Use it when you already run Kubernetes and several GPU copies. Follow its quickstart, start with the Optimized Baseline guide, and add prefill and decode splitting only when measurements call for it.",
+ "words": "llmd distributed inference k8s gateway endpoint picker cncf red hat",
+ "image": "pictures/llm-d.svg",
+ "url": "https://llm-d.ai/docs/architecture",
+ "links": [
+  "kubernetes",
+  "kv-aware-routing",
+  "kserve"
+ ],
+ "pick": "Pick this for a large fleet on Kubernetes that needs smart routing.",
+ "ready": [
+  {
+   "name": "llm-d",
+   "by": "llm-d project",
+   "url": "https://llm-d.ai/docs/getting-started/quickstart",
+   "code": "https://github.com/llm-d/llm-d",
+   "licence": "Apache-2.0",
+   "note": "Kubernetes. Use 1.1.0 or newer."
+  }
+ ],
+ "colour": "#74a9f7"
+}

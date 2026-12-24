@@ -1,0 +1,44 @@
+{
+ "id": "fish-shell",
+ "topic": "linux-terminal",
+ "name": "Fish",
+ "when": "either",
+ "say": "Finish my commands before I type them",
+ "what": "A friendly shell that suggests the rest of a line in grey and colours what you type, with no setup. It is deliberately not compatible with Bash, so pasted commands may need changing.",
+ "tell": "For daily typing only: keep project scripts in Bash with a shebang line, and check that pasted snippets work in fish (set a variable with set name value, not name=value). Think twice before making it the login shell; some systems expect a Bourne-style one.",
+ "words": "friendly interactive autosuggestion grey suggestions beginner fish",
+ "image": "pictures/fish-shell.svg",
+ "try": {
+  "off": "pictures/fish-shell-off.svg",
+  "on": "pictures/fish-shell-on.svg",
+  "see": "Start typing a command. On, the rest appears in grey, ready to accept."
+ },
+ "ready": [
+  {
+   "name": "fish",
+   "by": "fish-shell team",
+   "url": "https://fishshell.com/",
+   "code": "https://github.com/fish-shell/fish-shell",
+   "licence": "GPL-2.0",
+   "note": "Mac and Linux. GPL, some parts differ."
+  }
+ ],
+ "links": [
+  "shell",
+  "zsh"
+ ],
+ "pick": "Pick this if you want comfort with no setup.",
+ "url": "https://fishshell.com/docs/current/index.html",
+ "next": [
+  {
+   "ask": "What makes it comfier?",
+   "of": [
+    "starship-prompt",
+    "zoxide",
+    "fzf"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

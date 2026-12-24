@@ -1,0 +1,19 @@
+{
+ "id": "tensor-parallelism",
+ "topic": "ai-serving",
+ "name": "Tensor parallelism",
+ "when": "later",
+ "say": "Split one model across several cards",
+ "what": "Each layer of the model is sliced up, so every card holds a part and they work on the same step together. It frees memory on each card. The cards need a fast link, and the number of cards must suit the model's shape.",
+ "tell": "On one machine, set the tensor parallel size to the GPUs you use (vLLM: --tensor-parallel-size 4). The model's attention heads must divide by it. On slow links between cards, compare with pipeline parallelism on your own traffic.",
+ "words": "tp shard model weights over gpus tensor parallel size split layers pipeline parallel",
+ "image": "pictures/tensor-parallelism.svg",
+ "url": "https://docs.vllm.ai/en/latest/serving/parallelism_scaling/",
+ "links": [
+  "multi-gpu",
+  "gpu-memory",
+  "model-replicas"
+ ],
+ "pick": "Pick this when the model doesn't fit on one card.",
+ "colour": "#74a9f7"
+}

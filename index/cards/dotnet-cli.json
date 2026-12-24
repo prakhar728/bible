@@ -1,0 +1,44 @@
+{
+ "id": "dotnet-cli",
+ "topic": "java-dotnet-php",
+ "name": "dotnet command",
+ "when": "now",
+ "say": "Start a C# project from the terminal",
+ "what": "The command that comes with the .NET SDK: dotnet new makes a project from a template, then dotnet run, test, build and publish. Editors use it underneath. Templates differ between SDK versions.",
+ "tell": "C#: install the current .NET SDK, create the project with dotnet new and a template, add dotnet build and dotnet test to CI, and commit a global.json if everyone must use the same SDK version.",
+ "words": "csharp dotnet new run build publish console cli command line project",
+ "image": "pictures/dotnet-cli.svg",
+ "aka": [
+  ".NET CLI"
+ ],
+ "url": "https://learn.microsoft.com/en-us/dotnet/core/tools/",
+ "links": [
+  "csharp",
+  "nuget",
+  "dotnet-version"
+ ],
+ "ready": [
+  {
+   "name": ".NET SDK",
+   "by": "Microsoft and the .NET Foundation",
+   "url": "https://dotnet.microsoft.com/en-us/download",
+   "code": "https://github.com/dotnet/sdk",
+   "licence": "MIT",
+   "note": "Windows, macOS and Linux."
+  }
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "Which C# framework for it?",
+   "of": [
+    "aspnet-core",
+    "winui",
+    "dotnet-wpf",
+    "winforms",
+    "blazor",
+    "dotnet-maui"
+   ]
+  }
+ ]
+}

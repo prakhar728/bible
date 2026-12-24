@@ -1,0 +1,36 @@
+{
+ "id": "target-line",
+ "topic": "bi-dashboards",
+ "name": "Target line",
+ "when": "now",
+ "say": "Show if we're hitting the goal",
+ "what": "A line drawn across a chart at the number you are aiming for, so anyone sees who is above and below. A target nobody agreed on, or one quietly moved, misleads.",
+ "tell": "Draw the target as a clearly labelled dashed line in a different colour from the data. Say who set it and for which period, and keep the old line visible when it changes.",
+ "words": "goal line reference line threshold aim quota budget on track",
+ "image": "pictures/target-line.svg",
+ "links": [
+  "alert-rule",
+  "rag-status"
+ ],
+ "url": "https://www.metabase.com/docs/latest/questions/visualizations/line-bar-and-area-charts",
+ "aka": [
+  "Goal line"
+ ],
+ "pick": "Pick this when there is an agreed number to reach.",
+ "ready": [
+  {
+   "name": "Metabase",
+   "by": "Metabase",
+   "url": "https://www.metabase.com/docs/latest/questions/visualizations/line-bar-and-area-charts",
+   "code": "https://github.com/metabase/metabase",
+   "licence": "AGPL-3.0",
+   "note": "AGPL, some paid parts. Goal lines, alerts."
+  }
+ ],
+ "try": {
+  "off": "pictures/target-line-off.svg",
+  "on": "pictures/target-line-on.svg",
+  "see": "The same bars. On, you can see which weeks made it."
+ },
+ "colour": "#a793f5"
+}

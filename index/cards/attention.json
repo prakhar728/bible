@@ -1,0 +1,46 @@
+{
+ "id": "attention",
+ "topic": "how-ai-works",
+ "name": "Attention",
+ "aka": [
+  "Self-attention"
+ ],
+ "when": "later",
+ "say": "How does it know what “it” means?",
+ "what": "Each word looks at other words (in chatbots, the ones before it) and takes in more from those that matter to it. Comparing so many pairs gets costly as the text grows.",
+ "tell": "Use a tested model or library layer rather than writing attention yourself. For long inputs, expect time and memory to climb steeply: send only the text that is needed, or use a model and runtime with a memory-saving attention option.",
+ "words": "self attention focus which word refers to what heads inside chatbots",
+ "image": "pictures/attention.svg",
+ "try": {
+  "off": "pictures/attention-off.svg",
+  "on": "pictures/attention-on.svg",
+  "see": "Look at “it”. On, a thick line shows it mostly reading “cat”."
+ },
+ "links": [
+  "transformer",
+  "positional-encoding",
+  "kv-cache"
+ ],
+ "url": "https://arxiv.org/abs/1706.03762",
+ "ready": [
+  {
+   "name": "BertViz",
+   "by": "Jesse Vig",
+   "url": "https://github.com/jessevig/bertviz",
+   "code": "https://github.com/jessevig/bertviz",
+   "licence": "Apache-2.0",
+   "note": "Python notebooks. See what attends to what."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Then what?",
+   "of": [
+    "positional-encoding",
+    "tokenisation"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

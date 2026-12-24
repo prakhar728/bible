@@ -1,0 +1,34 @@
+{
+ "id": "queue-for-gpu",
+ "topic": "ai-serving",
+ "name": "Request queue",
+ "when": "now",
+ "say": "What happens when too many ask at once?",
+ "what": "A server can work on only so many requests together; the rest wait in line. With no limit, the line grows and everyone waits far too long. A limit turns extra requests away quickly, and your app has to handle that.",
+ "tell": "Set a cap on waiting requests (vLLM: --max-num-queued-reqs returns 503 when full). In the app, retry with growing delays, give up after a deadline and tell the person. Limit each user so one cannot fill the line. Watch time spent queued.",
+ "words": "waiting line overload 503 server busy too many users overflow at once",
+ "image": "pictures/queue-for-gpu.svg",
+ "url": "https://docs.vllm.ai/en/latest/configuration/engine_args/",
+ "links": [
+  "queue",
+  "press",
+  "rate"
+ ],
+ "try": {
+  "off": "pictures/queue-for-gpu-off.svg",
+  "on": "pictures/queue-for-gpu-on.svg",
+  "see": "On, the line stops at its limit and extra requests are sent back at once."
+ },
+ "next": [
+  {
+   "ask": "What if the line stays long?",
+   "of": [
+    "autoscaling-gpu",
+    "model-replicas",
+    "model-fallback"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

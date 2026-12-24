@@ -1,0 +1,18 @@
+{
+ "id": "openai-compatible",
+ "topic": "ai-serving",
+ "name": "OpenAI-compatible API",
+ "when": "now",
+ "say": "Swap my AI without rewriting my app",
+ "what": "Many servers and providers copy the shape of OpenAI's API, so the same client code works if you change the address, key and model name. The copy is partial: some settings are ignored or behave differently.",
+ "tell": "Talk to the model through an OpenAI-style client with the base URL, key and model name in settings. Use only features the target server documents, and test tools, JSON output and streaming again after every swap (vLLM ignores the user field).",
+ "words": "openai api format drop in replacement chat completions v1 endpoint switch provider",
+ "image": "pictures/openai-compatible.svg",
+ "url": "https://docs.vllm.ai/en/latest/serving/online_serving/",
+ "links": [
+  "llm-server",
+  "model-gateway",
+  "model-fallback"
+ ],
+ "colour": "#74a9f7"
+}

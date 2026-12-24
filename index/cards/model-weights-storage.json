@@ -1,0 +1,28 @@
+{
+ "id": "model-weights-storage",
+ "topic": "ai-serving",
+ "name": "Weight storage",
+ "when": "later",
+ "say": "Where do I keep this giant model file?",
+ "what": "Model files run to many gigabytes. Downloading them at every start is slow and can fail, so teams keep a copy on a disk or bucket close to the GPUs. Gated models also need an access token, and unknown files can be unsafe.",
+ "tell": "Download once, pin the exact revision, and keep it on a volume or bucket in the same region as the GPUs (Hugging Face: set HF_HOME or HF_HUB_CACHE). Prefer safetensors files. Keep access tokens in secrets, not in the image.",
+ "words": "model files download network volume bucket disk location hf_home huggingface safetensor giant",
+ "image": "pictures/model-weights-storage.svg",
+ "url": "https://huggingface.co/docs/huggingface_hub/guides/manage-cache",
+ "links": [
+  "safetensors",
+  "hugging-face",
+  "persistent-volume"
+ ],
+ "ready": [
+  {
+   "name": "Model Streamer",
+   "by": "NVIDIA (Run:ai)",
+   "url": "https://docs.vllm.ai/en/latest/models/extensions/runai_model_streamer/",
+   "code": "https://github.com/dsx-ai-factory/model-streamer",
+   "licence": "Apache-2.0",
+   "note": "Streams weights to the GPU. Works in vLLM."
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "looker-studio",
+ "topic": "bi-dashboards",
+ "name": "Data Studio",
+ "when": "either",
+ "say": "Free charts from my Google data",
+ "what": "Google’s drag-and-drop report builder, called Looker Studio from 2022 to April 2026. The basic edition costs nothing. It is separate from Looker, and a link-shared report can be open to anyone.",
+ "tell": "Build the report in Data Studio from Sheets, BigQuery or Google Analytics. Share with named people, not “anyone with the link”, unless the data is public: link viewers can also reach embedded data sources. If it is slow, use an extracted data source and say how old the copy is.",
+ "words": "studio google data studio free report builder sheets dashboard",
+ "image": "pictures/looker-studio.svg",
+ "url": "https://docs.cloud.google.com/data-studio/welcome",
+ "pick": "Pick this for a free report on Sheets, Ads or Analytics data.",
+ "aka": [
+  "Looker Studio"
+ ],
+ "next": [
+  {
+   "ask": "How does it get the data?",
+   "of": [
+    "import-vs-live",
+    "connected-spreadsheet"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "data-freshness",
+    "public-dashboard-link",
+    "dashboard-sprawl"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "kata-containers",
+ "topic": "device-hardening",
+ "name": "Kata Containers",
+ "when": "either",
+ "say": "Containers, but each in its own machine",
+ "what": "Runs containers inside lightweight virtual machines, so they look like containers to your tools but don't share one kernel. It costs more memory and needs hardware virtualisation.",
+ "tell": "Install Kata as an extra runtime and choose it only for untrusted workloads (Kubernetes: a RuntimeClass). Check that your hosts allow virtualisation, including nested virtualisation on cloud machines, and measure memory use first.",
+ "words": "vm isolated containers runtimeclass stronger container isolation hypervisor sandbox",
+ "image": "pictures/kata-containers.svg",
+ "url": "https://github.com/kata-containers/kata-containers",
+ "colour": "#56c7c0",
+ "pick": "Pick this for stronger walls around pods in Kubernetes.",
+ "links": [
+  "gvisor",
+  "microvm",
+  "firecracker"
+ ],
+ "ready": [
+  {
+   "name": "Kata Containers",
+   "by": "Kata Containers project",
+   "url": "https://katacontainers.io/",
+   "code": "https://github.com/kata-containers/kata-containers",
+   "licence": "Apache-2.0",
+   "note": "Plugs into Kubernetes."
+  }
+ ]
+}

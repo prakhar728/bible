@@ -1,0 +1,18 @@
+{
+ "id": "cardano-collateral",
+ "topic": "more-chains-deep",
+ "name": "Cardano collateral",
+ "when": "now",
+ "say": "Why did my wallet ask for a safety deposit?",
+ "what": "A Cardano transaction that runs a contract must name some spare ADA as collateral. It is taken only if the script fails after submission; good tools check the script first, so this is rare.",
+ "tell": "For any transaction that runs a script, set aside a collateral input holding only ADA, return the excess with a collateral return output so a failure cannot take all of it, evaluate the script before asking for a signature, and explain the request to the user in plain words. Never submit a transaction whose local evaluation failed.",
+ "words": "input phase 2 failure script fail lose ada dapp wallet setting",
+ "image": "pictures/cardano-collateral.svg",
+ "url": "https://developers.cardano.org/docs/developers/curriculum/start-building/transaction-failures/",
+ "links": [
+  "cardano-app",
+  "cardano-wallet-connect",
+  "datum-redeemer"
+ ],
+ "colour": "#74a9f7"
+}

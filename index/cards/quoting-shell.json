@@ -1,0 +1,26 @@
+{
+ "id": "quoting-shell",
+ "topic": "linux-terminal",
+ "name": "Quotes and spaces",
+ "aka": [
+  "Quoting"
+ ],
+ "when": "now",
+ "say": "It breaks when the name has a space",
+ "what": "The shell splits a line at spaces and treats characters like * and $ as instructions. Quotes keep text together. Double quotes still fill in $variables; single quotes change nothing.",
+ "tell": "Put double quotes around every variable and path: \"$file\". Use single quotes for text that must stay exactly as written. When handling many files, do not split the output of ls; use a glob or find -print0.",
+ "words": "quotation marks escaping backslash word splitting single double file names",
+ "image": "pictures/quoting-shell.svg",
+ "try": {
+  "off": "pictures/quoting-shell-off.svg",
+  "on": "pictures/quoting-shell-on.svg",
+  "see": "Delete “my photo.jpg”. Off, it is read as two names. On, as one file."
+ },
+ "links": [
+  "glob-pattern",
+  "shellcheck",
+  "xargs"
+ ],
+ "url": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html",
+ "colour": "#56c7c0"
+}

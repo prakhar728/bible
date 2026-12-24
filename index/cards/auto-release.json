@@ -1,0 +1,33 @@
+{
+ "id": "auto-release",
+ "topic": "work-escrow",
+ "name": "Auto-release after a wait",
+ "when": "either",
+ "say": "Pay me if the client never answers",
+ "what": "Once work is submitted, a countdown starts. If the client neither approves nor disputes in time, the money can be sent to the worker. A contract can’t wake itself: someone has to send that transaction.",
+ "tell": "Start the clock when work is submitted, and show both sides when it ends. The client may dispute only before that moment; after it, the worker or anyone may trigger payment. A dispute stops the clock and must lead to a ruling with its own time limit. Start with about 7 to 14 days.",
+ "words": "timeout silent ghosting client review period timer automatic claim",
+ "image": "pictures/auto-release.svg",
+ "links": [
+  "client-release",
+  "timestamp-dependence",
+  "cron-job"
+ ],
+ "url": "https://docs.kleros.io/products/escrow",
+ "pick": "Pick this so a silent client can’t freeze the pay.",
+ "try": {
+  "off": "pictures/auto-release-off.svg",
+  "on": "pictures/auto-release-on.svg",
+  "see": "The client sleeps. On, the money reaches the worker when time runs out."
+ },
+ "next": [
+  {
+   "ask": "What if the client disputes it?",
+   "of": [
+    "arbiter-role",
+    "split-refund"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

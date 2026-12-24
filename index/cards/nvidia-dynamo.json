@@ -1,0 +1,29 @@
+{
+ "id": "nvidia-dynamo",
+ "topic": "ai-serving",
+ "name": "NVIDIA Dynamo",
+ "when": "either",
+ "say": "Make many GPU servers act as one",
+ "what": "NVIDIA's open-source layer above vLLM, SGLang and TensorRT-LLM. It coordinates several GPUs or machines: routing, splitting reading from writing, and scaling. Its own docs say one model on one GPU usually needs only the engine.",
+ "tell": "Reach for Dynamo only when one server is not enough. Pick a supported engine, start from a published recipe for your model and hardware, and compare latency and cost with plain replicas before keeping it. Keep its parts on a private network.",
+ "words": "ai dynamo datacenter inference kv planner nvidia cluster multi node",
+ "image": "pictures/nvidia-dynamo.svg",
+ "url": "https://docs.nvidia.com/dynamo/",
+ "links": [
+  "llm-d",
+  "tensorrt-llm",
+  "prefill-decode"
+ ],
+ "pick": "Pick this for big multi-node GPU setups, especially NVIDIA's.",
+ "ready": [
+  {
+   "name": "Dynamo",
+   "by": "NVIDIA",
+   "url": "https://docs.nvidia.com/dynamo/",
+   "code": "https://github.com/ai-dynamo/dynamo",
+   "licence": "Apache-2.0",
+   "note": "Use 1.6.2 or newer: many holes were fixed."
+  }
+ ],
+ "colour": "#74a9f7"
+}

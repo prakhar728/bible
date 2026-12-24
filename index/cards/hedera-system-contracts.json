@@ -1,0 +1,18 @@
+{
+ "id": "hedera-system-contracts",
+ "topic": "more-chains-deep",
+ "name": "Hedera system contracts",
+ "when": "later",
+ "say": "Use Hedera’s own tokens from Solidity",
+ "what": "Built-in contracts at fixed addresses that let Solidity code use Hedera features, such as the Token Service at 0x167. The catch: code using them behaves differently in ordinary Ethereum test tools.",
+ "tell": "Call the system contract only for what plain Solidity cannot do, check the response code it returns, and remember token association and keys. For local tests use Hedera's forking helper or a local network, since a plain EVM does not have these addresses.",
+ "words": "hts 0x167 built-in precompiled address native services from code",
+ "image": "pictures/hedera-system-contracts.svg",
+ "url": "https://docs.hedera.com/evm/hedera-services/system-contracts",
+ "links": [
+  "hedera-token-service",
+  "solidity",
+  "hedera-solo"
+ ],
+ "colour": "#74a9f7"
+}

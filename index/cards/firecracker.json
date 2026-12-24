@@ -1,0 +1,29 @@
+{
+ "id": "firecracker",
+ "topic": "device-hardening",
+ "name": "Firecracker",
+ "when": "either",
+ "say": "A tiny computer for each customer’s code",
+ "what": "Starts very small virtual machines, so each job gets its own kernel behind a hardware wall. It is a part to build a service from, not a desktop app, and it normally needs Linux with KVM.",
+ "tell": "Run each untrusted job in its own Firecracker microVM, started through the jailer, with a minimal root disk, CPU and memory limits and only the network it needs. Destroy the VM after the job. Keep secrets outside it.",
+ "words": "serverless lambda kvm untrusted code isolation lightweight vm multi tenant",
+ "image": "pictures/firecracker.svg",
+ "url": "https://github.com/firecracker-microvm/firecracker",
+ "colour": "#56c7c0",
+ "pick": "Pick this to run strangers’ code on your own Linux servers.",
+ "links": [
+  "microvm",
+  "kata-containers",
+  "code-execution-sandbox"
+ ],
+ "ready": [
+  {
+   "name": "Firecracker",
+   "by": "Firecracker project (AWS)",
+   "url": "https://firecracker-microvm.github.io/",
+   "code": "https://github.com/firecracker-microvm/firecracker",
+   "licence": "Apache-2.0",
+   "note": "For Linux hosts with KVM."
+  }
+ ]
+}

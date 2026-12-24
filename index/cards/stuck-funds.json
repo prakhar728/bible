@@ -1,0 +1,28 @@
+{
+ "id": "stuck-funds",
+ "topic": "work-escrow",
+ "name": "Money stuck forever",
+ "when": "now",
+ "say": "Could the money get locked in for good?",
+ "what": "A contract only moves money the ways its code allows. A lost key, a vanished person, a blocked address or a missed case can leave it there with no way out, and often no fix after launch.",
+ "tell": "For every state, name who can move the money next and what happens if they never do. Give each a timeout. Let each side withdraw their own share, so one failed transfer can’t block the other. Test with a recipient that rejects payment.",
+ "words": "locked funds frozen trapped forever limbo lost cannot withdraw bug",
+ "image": "pictures/stuck-funds.svg",
+ "links": [
+  "escrow-contract",
+  "state-machine-contract",
+  "blacklist-function"
+ ],
+ "next": [
+  {
+   "ask": "How do you stop it?",
+   "of": [
+    "auto-release",
+    "delivery-deadline",
+    "pull-payment",
+    "arbiter-role"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

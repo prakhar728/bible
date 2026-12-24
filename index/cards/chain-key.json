@@ -1,0 +1,18 @@
+{
+ "id": "chain-key",
+ "topic": "more-chains-deep",
+ "name": "Chain-key signing",
+ "when": "later",
+ "say": "Let my app hold and sign for Bitcoin",
+ "what": "On the Internet Computer, a signing key is split across many machines that sign together without ever rebuilding it. So a canister can control addresses on Bitcoin, Ethereum and other chains. You trust that group of machines.",
+ "tell": "Have the canister request signatures through the network's threshold signing interface, derive a separate key per user, and check who is calling before every signature. Keep the signature scheme easy to swap and follow current guidance on the curves used.",
+ "words": "threshold schnorr icp signs btc eth no bridges needed",
+ "image": "pictures/chain-key.svg",
+ "url": "https://docs.internetcomputer.org/concepts/chain-key-cryptography/",
+ "links": [
+  "threshold-signature",
+  "icp-canister",
+  "post-quantum"
+ ],
+ "colour": "#74a9f7"
+}

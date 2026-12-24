@@ -1,0 +1,27 @@
+{
+ "id": "floating-point",
+ "topic": "maths-tools",
+ "name": "Floating point",
+ "when": "now",
+ "say": "Why is 0.1 + 0.2 not exactly 0.3?",
+ "what": "The usual way computers store decimals: in binary, with limited digits. Many simple fractions, such as 0.1, can only be approximated, so tiny errors appear and can add up.",
+ "tell": "Never compare computed floats with ==; allow a small tolerance suited to their size. Keep money in whole minor units or a decimal type, and round only for display.",
+ "words": "float double precision ieee 754 0.30000000000000004 wrong sum",
+ "image": "pictures/floating-point.svg",
+ "url": "https://docs.python.org/3/tutorial/floatingpoint.html",
+ "colour": "#74a9f7",
+ "links": [
+  "fixed-point-math"
+ ],
+ "next": [
+  {
+   "ask": "Need exact results?",
+   "of": [
+    "decimal",
+    "minor-units",
+    "big-numbers"
+   ],
+   "maybe": true
+  }
+ ]
+}

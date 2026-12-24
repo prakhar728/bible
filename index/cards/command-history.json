@@ -1,0 +1,28 @@
+{
+ "id": "command-history",
+ "topic": "linux-terminal",
+ "name": "Command history",
+ "when": "later",
+ "say": "What was that command I ran last week?",
+ "what": "The shell keeps the lines you typed. Press the up arrow to step back, or Ctrl+R and type part of one. Passwords and tokens typed into a command are kept too.",
+ "tell": "Use Ctrl+R or history | grep word (zsh: history 1 | grep word, or you only see the last few) to find an earlier command, and read it before running it again. Never put secrets on the command line; if one got there, change it.",
+ "words": "previous typed up arrow ctrl-r reverse search recall past",
+ "image": "pictures/command-history.svg",
+ "ready": [
+  {
+   "name": "Atuin",
+   "by": "Atuin team",
+   "url": "https://atuin.sh",
+   "code": "https://github.com/atuinsh/atuin",
+   "licence": "MIT",
+   "note": "Searchable history. Cloud sync is optional."
+  }
+ ],
+ "links": [
+  "fzf",
+  "alias-shell",
+  "environment-variables"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Command_history",
+ "colour": "#56c7c0"
+}

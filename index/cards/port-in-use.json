@@ -1,0 +1,21 @@
+{
+ "id": "port-in-use",
+ "topic": "linux-terminal",
+ "name": "Port already in use",
+ "aka": [
+  "EADDRINUSE"
+ ],
+ "when": "now",
+ "say": "It says the address is already in use",
+ "what": "Something is already listening on the port your app wants, often an earlier copy of the same server still running. Only one program can usually take it.",
+ "tell": "Find the owner: lsof -i :3000 on Mac or Linux, netstat -ano on Windows. Check what it is before stopping it. If it is not yours to stop, start the app on another port.",
+ "words": "eaddrinuse 3000 busy listening server won’t start lsof",
+ "image": "pictures/port-in-use.svg",
+ "links": [
+  "port",
+  "kill-process",
+  "localhost"
+ ],
+ "url": "https://man7.org/linux/man-pages/man8/lsof.8.html",
+ "colour": "#56c7c0"
+}

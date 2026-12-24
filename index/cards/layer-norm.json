@@ -1,0 +1,27 @@
+{
+ "id": "layer-norm",
+ "topic": "how-ai-works",
+ "name": "Layer normalisation",
+ "aka": [
+  "LayerNorm"
+ ],
+ "when": "later",
+ "say": "Stop the numbers blowing up on the way",
+ "what": "It rescales the numbers inside a layer to a steady size, one example at a time. Training gets more stable, for a little extra work at every layer.",
+ "tell": "Use the library’s layer (PyTorch: nn.LayerNorm, or RMSNorm where the model uses it). Put it where the design you copy puts it, before or after each block, and don’t mix the two. It does not replace scaling your input data.",
+ "words": "normalise rescale stable training rmsnorm batch norm numbers size layernorm",
+ "image": "pictures/layer-norm.svg",
+ "try": {
+  "off": "pictures/layer-norm-off.svg",
+  "on": "pictures/layer-norm-on.svg",
+  "see": "Off, the numbers swell at each step. On, each layer is brought back to size."
+ },
+ "links": [
+  "residual-connection",
+  "transformer",
+  "vanishing-gradient"
+ ],
+ "url": "https://arxiv.org/abs/1607.06450",
+ "pick": "When number sizes drift. Standard inside transformers.",
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "app-allowlisting",
+ "topic": "device-hardening",
+ "name": "App allow list",
+ "when": "either",
+ "say": "Only let approved programs run",
+ "what": "Instead of chasing bad programs, the computer refuses every program that isn't on an approved list. It is strong, and someone has to keep the list up to date or people can't work.",
+ "tell": "Start in a log-only mode to learn what really runs, and approve by publisher signature where possible, file hash otherwise. Before blocking, back up, keep an admin way back in (recovery keys stored elsewhere), test on a few machines and give people a way to request an app.",
+ "words": "application whitelisting unknown software approved apps lockdown applocker permitted",
+ "image": "pictures/app-allowlisting.svg",
+ "url": "https://csrc.nist.gov/pubs/sp/800/167/final",
+ "colour": "#56c7c0",
+ "links": [
+  "code-signing-check",
+  "mdm-small"
+ ],
+ "try": {
+  "off": "pictures/app-allowlisting-off.svg",
+  "on": "pictures/app-allowlisting-on.svg",
+  "see": "Three programs try to start. On, the unknown one is stopped."
+ },
+ "aka": [
+  "Application allowlisting",
+  "Application whitelisting"
+ ],
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "smart-app-control",
+    "santa"
+   ]
+  }
+ ]
+}

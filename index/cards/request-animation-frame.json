@@ -1,0 +1,26 @@
+{
+ "id": "request-animation-frame",
+ "topic": "motion-deep",
+ "name": "requestAnimationFrame",
+ "when": "now",
+ "say": "Redraw in step with the screen",
+ "what": "Asks the browser to run your drawing code just before the next repaint. It usually pauses in hidden tabs. Fast screens call it more often, so move by time passed, not per call.",
+ "tell": "Drive script animation with requestAnimationFrame, not setInterval. Call it again from inside the callback, use the timestamp to work out how far to move, and cancel it with cancelAnimationFrame when the animation or component ends. Honour reduced motion here too: CSS rules don’t stop script loops.",
+ "words": "raf repaint frame smooth canvas setinterval",
+ "image": "pictures/request-animation-frame.svg",
+ "links": [
+  "delta-time",
+  "frame-budget",
+  "game-loop"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame",
+ "try": {
+  "off": "pictures/request-animation-frame-off.svg",
+  "on": "pictures/request-animation-frame-on.svg",
+  "see": "Steps land evenly with each screen refresh instead of at odd moments."
+ },
+ "aka": [
+  "rAF"
+ ],
+ "colour": "#ee8db6"
+}

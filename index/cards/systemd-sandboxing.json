@@ -1,0 +1,19 @@
+{
+ "id": "systemd-sandboxing",
+ "topic": "device-hardening",
+ "name": "Systemd sandboxing",
+ "when": "either",
+ "say": "Tighten up a background service on my server",
+ "what": "Lines in a service file that hide folders, make the system read-only and block gaining new rights. No code changes needed. Too strict and the service fails to start or work.",
+ "tell": "In the unit file set NoNewPrivileges=true, ProtectSystem=strict, ProtectHome=true and PrivateTmp=true, then allow only the paths it writes to. Run systemd-analyze security on the unit and test after each change.",
+ "words": "service unit file harden protectsystem nonewprivileges daemon linux privatetmp analyze",
+ "image": "pictures/systemd-sandboxing.svg",
+ "url": "https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html",
+ "colour": "#56c7c0",
+ "pick": "Pick this if your program already runs as a systemd service.",
+ "links": [
+  "apparmor",
+  "seccomp",
+  "least-privilege"
+ ]
+}

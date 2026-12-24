@@ -1,0 +1,19 @@
+{
+ "id": "find-files",
+ "topic": "linux-terminal",
+ "name": "find",
+ "when": "now",
+ "say": "Where on earth did that file go?",
+ "what": "Walks a folder and everything under it, listing files by name, age or size. It can also act on them or delete them. The syntax is odd, and the order of its parts matters.",
+ "tell": "Use find . -name \"*.log\" with the pattern in quotes. Before adding -delete or -exec, run it without them and read the list. Put -delete last: placed first it removes everything under the folder. Deleted files do not go to a bin. On Windows, find is a different tool (it searches text): use Get-ChildItem -Recurse -Filter.",
+ "words": "locate file by name lost missing where is look for search files",
+ "image": "pictures/find-files.svg",
+ "links": [
+  "glob-pattern",
+  "xargs",
+  "fd-find"
+ ],
+ "pick": "Pick this when it must work anywhere with nothing added.",
+ "url": "https://man7.org/linux/man-pages/man1/find.1.html",
+ "colour": "#56c7c0"
+}

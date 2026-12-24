@@ -1,0 +1,29 @@
+{
+ "id": "ripgrep",
+ "topic": "linux-terminal",
+ "name": "ripgrep",
+ "when": "either",
+ "say": "Search my whole project, really fast",
+ "what": "A faster search tool, typed as rg. It searches folders by itself and skips hidden files, binary files and whatever .gitignore lists, so a file can seem to be missing.",
+ "tell": "Use rg \"text\" from the project folder. If an expected match is missing, it was probably ignored or hidden: rg -uuu searches everything. Check it is installed (command -v rg) before a script relies on it.",
+ "words": "rg fast gitignore recursive whole repo project wide",
+ "image": "pictures/ripgrep.svg",
+ "ready": [
+  {
+   "name": "ripgrep",
+   "by": "Andrew Gallant",
+   "url": "https://github.com/BurntSushi/ripgrep",
+   "code": "https://github.com/BurntSushi/ripgrep",
+   "licence": "Unlicense",
+   "note": "Mac, Linux, Windows. Also MIT."
+  }
+ ],
+ "links": [
+  "grep",
+  "glob-pattern",
+  "fd-find"
+ ],
+ "pick": "Pick this for searching code, if you can install it.",
+ "url": "https://github.com/BurntSushi/ripgrep",
+ "colour": "#56c7c0"
+}

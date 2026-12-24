@@ -1,0 +1,48 @@
+{
+ "id": "n-body",
+ "topic": "space-and-physics",
+ "name": "N-body simulation",
+ "when": "either",
+ "say": "Lots of stars all pulling on each other",
+ "what": "Every body attracts every other one, giving swirls, clumps and slingshots. There is no neat formula for three or more, and the work grows with the square of the number.",
+ "tell": "Sum the pull from every other body, then step all of them together. Soften the force at tiny distances so close passes don’t explode. Start with a few hundred bodies and watch total energy and momentum. For serious astronomy use REBOUND.",
+ "words": "gravity many bodies three body problem colliding star cluster particles attract",
+ "image": "pictures/n-body.svg",
+ "aka": [
+  "N-body problem"
+ ],
+ "ready": [
+  {
+   "name": "REBOUND",
+   "by": "Hanno Rein and others",
+   "url": "https://rebound.hanno-rein.de/",
+   "code": "https://github.com/hannorein/rebound",
+   "licence": "GPL-3.0",
+   "note": "C and Python. Research grade. GPL."
+  }
+ ],
+ "url": "https://en.wikipedia.org/wiki/N-body_simulation",
+ "links": [
+  "orbit-simulation",
+  "particle-system",
+  "chaos"
+ ],
+ "next": [
+  {
+   "ask": "How will you step time forward?",
+   "of": [
+    "verlet-integration",
+    "rk4"
+   ]
+  },
+  {
+   "ask": "Too slow with many bodies?",
+   "of": [
+    "barnes-hut",
+    "gpu-computing"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

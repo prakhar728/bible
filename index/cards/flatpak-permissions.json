@@ -1,0 +1,33 @@
+{
+ "id": "flatpak-permissions",
+ "topic": "device-hardening",
+ "name": "Flatpak permissions",
+ "when": "either",
+ "say": "Why can that Linux app see all my files?",
+ "what": "Linux apps installed as Flatpaks run in a box, then ask for holes in it: folders, network, devices. An app granted your whole home folder is barely boxed at all.",
+ "tell": "Check what each Flatpak may reach and remove what it doesn't need. When packaging, use portals for picking files instead of --filesystem=home or host, and request the narrowest folders, sockets and devices.",
+ "words": "flathub linux app filesystem home access flatseal override",
+ "image": "pictures/flatpak-permissions.svg",
+ "url": "https://docs.flatpak.org/en/latest/sandbox-permissions.html",
+ "colour": "#56c7c0",
+ "links": [
+  "bubblewrap",
+  "app-permission-review",
+  "firejail"
+ ],
+ "ready": [
+  {
+   "name": "Flatseal",
+   "by": "tchx84",
+   "url": "https://github.com/tchx84/Flatseal",
+   "code": "https://github.com/tchx84/Flatseal",
+   "licence": "GPL-3.0",
+   "note": "See and change permissions. GPL."
+  }
+ ],
+ "try": {
+  "off": "pictures/flatpak-permissions-off.svg",
+  "on": "pictures/flatpak-permissions-on.svg",
+  "see": "What one app can reach. On, only the folder you chose."
+ }
+}

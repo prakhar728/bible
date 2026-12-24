@@ -1,0 +1,38 @@
+{
+ "id": "dev-container-safety",
+ "topic": "device-hardening",
+ "name": "Safe place to run code",
+ "when": "either",
+ "say": "Run a program I don’t trust",
+ "what": "Running unknown code somewhere cut off from your files, keys and accounts. A plain dev container or script folder is not a strong wall: pick how much isolation the risk deserves.",
+ "tell": "Never run an unknown project on your main account. Use a throwaway VM or sandbox with no home folder, SSH keys, cloud credentials or browser profile mounted, block the network unless needed, and delete it afterwards. Read install scripts first.",
+ "words": "untrusted code repo safely sketchy download malware job interview project throwaway",
+ "image": "pictures/dev-container-safety.svg",
+ "colour": "#56c7c0",
+ "links": [
+  "sandboxing",
+  "agent-sandbox",
+  "dev-container"
+ ],
+ "next": [
+  {
+   "ask": "How strong a wall?",
+   "of": [
+    "virtual-machine",
+    "windows-sandbox",
+    "gvisor",
+    "bubblewrap",
+    "firecracker"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "install-script-risk",
+    "supply-chain-attack",
+    "leaked-cloud-key"
+   ],
+   "maybe": true
+  }
+ ]
+}

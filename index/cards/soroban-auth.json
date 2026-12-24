@@ -1,0 +1,32 @@
+{
+ "id": "soroban-auth",
+ "topic": "more-chains-deep",
+ "name": "Soroban auth",
+ "when": "now",
+ "say": "Only the owner may move their money",
+ "what": "A Stellar contract must ask for an address's approval itself, with require_auth. The network then checks the signature and blocks replays. Forget the call, and anyone can run that function on someone else's behalf.",
+ "tell": "In every function that moves value or changes settings, call require_auth on the address that must agree (soroban-sdk: require_auth or require_auth_for_args). Test that a call without that approval fails. Accounts can be contracts with their own rules, so keep signer types easy to swap.",
+ "words": "authorization permission require_auth signature owner check anyone can call missing access",
+ "image": "pictures/soroban-auth.svg",
+ "url": "https://developers.stellar.org/docs/learn/fundamentals/contract-development/authorization",
+ "links": [
+  "soroban",
+  "soroban-tests",
+  "access-control-bug"
+ ],
+ "try": {
+  "off": "pictures/soroban-auth-off.svg",
+  "on": "pictures/soroban-auth-on.svg",
+  "see": "Someone else reaches in. Off, the coin leaves. On, the owner’s check stops it."
+ },
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "soroban-tests",
+    "testnet-faucet"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

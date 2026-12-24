@@ -1,0 +1,34 @@
+{
+ "id": "algorand-asa",
+ "topic": "more-chains-deep",
+ "name": "Algorand asset",
+ "when": "either",
+ "say": "Make my own coin on Algorand without code",
+ "what": "Algorand's built-in token type, called an ASA, for coins and NFTs. Optional admin addresses can freeze holdings or take them back. Receivers must opt in first.",
+ "tell": "Create a standard asset instead of writing a token contract. Total supply and decimals can never change. Decide on manager, reserve, freeze and clawback addresses at creation: leave out the ones you don't need, because an empty one can never be restored. Tell holders which powers you kept.",
+ "words": "asa standard asset freeze clawback manager create coin without contract",
+ "image": "pictures/algorand-asa.svg",
+ "url": "https://dev.algorand.co/concepts/assets/overview/",
+ "links": [
+  "asset-opt-in",
+  "algorand-app"
+ ],
+ "next": [
+  {
+   "ask": "Which parts will you need?",
+   "of": [
+    "asset-opt-in",
+    "use-wallet"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you ship it?",
+   "of": [
+    "testnet-faucet",
+    "mainnet-launch-checklist"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

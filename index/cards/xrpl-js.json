@@ -5,7 +5,7 @@
  "when": "now",
  "say": "Talk to the XRP Ledger from JavaScript",
  "what": "The JavaScript and TypeScript library for the XRP Ledger: make wallets, connect to a server, send transactions and listen for results. A public server is shared and limited, so plan your own or a provider.",
- "tell": "Use the xrpl package. Let it autofill fee and sequence, submit and wait for the validated result, and check that result code, not just that sending worked. Never install versions 4.2.1 to 4.2.4 or 2.14.2, which stole keys. Keep secrets on the server or in the user’s wallet, and start on testnet.",
+ "tell": "Use the xrpl package. Let it autofill fee and sequence, submit and wait for the validated result, and check that result code, not just that sending worked. Never install versions 4.2.1 to 4.2.4 or 2.14.2, which stole keys. Keep secrets on the server or in the user’s wallet, and start on testnet. Credit incoming payments by delivered_amount, never Amount.",
  "words": "xrpl ripple library client node wss",
  "image": "pictures/xrpl-js.svg",
  "url": "https://xrpl.org/docs/tutorials/get-started/get-started-javascript",
@@ -25,5 +25,15 @@
   }
  ],
  "pick": "Pick this for websites and Node.js servers.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "xrpl-partial-payment",
+    "xrpl-reserve"
+   ],
+   "maybe": true
+  }
+ ],
  "colour": "#a793f5"
 }

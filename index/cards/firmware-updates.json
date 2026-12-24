@@ -1,0 +1,27 @@
+{
+ "id": "firmware-updates",
+ "topic": "device-hardening",
+ "name": "Firmware updates",
+ "when": "either",
+ "say": "Update the hidden software in the hardware",
+ "what": "Chips in your laptop, dock and drives run their own software, which also has holes. System updates don't always cover it. Cutting the power mid-update can break the device.",
+ "tell": "Back up first, and have your disk recovery key to hand: an encrypted disk may ask for it afterwards. Use the maker's update tool or the system updater, plug in power and don't interrupt. Linux: fwupdmgr refresh, then fwupdmgr update.",
+ "words": "bios uefi update fwupd lvfs device firmware drive motherboard flash",
+ "image": "pictures/firmware-updates.svg",
+ "url": "https://fwupd.org/",
+ "colour": "#56c7c0",
+ "links": [
+  "security-updates",
+  "secure-boot"
+ ],
+ "ready": [
+  {
+   "name": "fwupd",
+   "by": "fwupd project",
+   "url": "https://fwupd.org/",
+   "code": "https://github.com/fwupd/fwupd",
+   "licence": "LGPL-2.1",
+   "note": "Linux. Gets vendors’ updates from LVFS."
+  }
+ ]
+}

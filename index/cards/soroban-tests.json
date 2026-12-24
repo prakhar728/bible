@@ -1,0 +1,34 @@
+{
+ "id": "soroban-tests",
+ "topic": "more-chains-deep",
+ "name": "Soroban tests",
+ "when": "now",
+ "say": "Test my Stellar contract on my laptop",
+ "what": "Contract tests are ordinary Rust tests that run a local copy of the Stellar environment. A helper can fake every approval, which is handy and also hides a missing permission check.",
+ "tell": "Write tests with soroban-sdk's test utilities and run cargo test. Where permissions matter, mock only the exact approval expected (mock_auths) rather than all of them (mock_all_auths), and add a test where the wrong person calls and must be refused. Then try testnet.",
+ "words": "testutils mock_all_auths testing local check before deploy fake approvals",
+ "image": "pictures/soroban-tests.svg",
+ "url": "https://developers.stellar.org/docs/learn/fundamentals/contract-development/contract-interactions/tests",
+ "links": [
+  "soroban-auth",
+  "stellar-cli"
+ ],
+ "next": [
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "fuzz-testing-contracts",
+    "smart-contract-audit"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you ship it?",
+   "of": [
+    "testnet-faucet",
+    "mainnet-launch-checklist"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "reduced-motion-code",
+ "topic": "motion-deep",
+ "name": "Reduced motion in code",
+ "when": "now",
+ "say": "Make my scripts respect “less motion”",
+ "what": "A CSS media query calms CSS, but animations run by JavaScript carry on unless the code checks the setting too. Swap big movement for a fade, and keep feedback people need.",
+ "tell": "Check window.matchMedia(\"(prefers-reduced-motion: reduce)\") and listen for changes, or use your library’s helper (GSAP: gsap.matchMedia(); Motion: useReducedMotion or MotionConfig reducedMotion=\"user\"). Replace slides, zooms and parallax with fades or nothing.",
+ "words": "matchmedia usereducedmotion accessibility vestibular dizzy setting",
+ "image": "pictures/reduced-motion-code.svg",
+ "links": [
+  "reduced-motion",
+  "pause-stop-hide",
+  "motion-token"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion",
+ "try": {
+  "off": "pictures/reduced-motion-code-off.svg",
+  "on": "pictures/reduced-motion-code-on.svg",
+  "see": "With the setting on, the card fades in place instead of flying and spinning."
+ },
+ "next": [
+  {
+   "ask": "Which tool are you using?",
+   "of": [
+    "gsap",
+    "motion-library",
+    "lenis",
+    "auto-animate"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

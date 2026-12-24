@@ -1,0 +1,34 @@
+{
+ "id": "screen-lock",
+ "topic": "device-hardening",
+ "name": "Screen lock",
+ "when": "now",
+ "say": "Lock it when I walk away",
+ "what": "The computer or phone asks for your password, code or fingerprint again after a short break. It guards against whoever is nearby or picks it up. It does nothing against software already running.",
+ "tell": "Require a password immediately or very soon after sleep, set a short idle timeout and learn the lock shortcut (Windows: Windows key + L; Mac: Control + Command + Q). On phones use a long code, not a simple pattern, and keep a backup: forgetting it can mean erasing the phone.",
+ "words": "auto lock idle timeout sleep screensaver unattended phone pin passcode shoulder",
+ "image": "pictures/screen-lock.svg",
+ "url": "https://support.apple.com/guide/mac-help/require-a-password-after-waking-your-mac-mchlp2270/mac",
+ "colour": "#56c7c0",
+ "links": [
+  "biometric-unlock",
+  "full-disk-encryption",
+  "lost-device"
+ ],
+ "try": {
+  "off": "pictures/screen-lock-off.svg",
+  "on": "pictures/screen-lock-on.svg",
+  "see": "You step away. On, the screen locks before anyone can look."
+ },
+ "next": [
+  {
+   "ask": "What if someone takes it?",
+   "of": [
+    "phone-theft-protection",
+    "lost-device",
+    "backup"
+   ],
+   "maybe": true
+  }
+ ]
+}

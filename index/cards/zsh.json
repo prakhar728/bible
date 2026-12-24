@@ -1,0 +1,43 @@
+{
+ "id": "zsh",
+ "topic": "linux-terminal",
+ "name": "Zsh",
+ "when": "either",
+ "say": "The % prompt my Mac gives me",
+ "what": "The shell new Mac accounts start with. It is close to Bash, with rich tab completion, but not identical: by default an unquoted variable is not split into words.",
+ "seen": "The default for new Mac accounts since macOS 10.15.",
+ "tell": "Put interactive settings in ~/.zshrc. Do not assume Bash behaviour: an unmatched * stops with an error, and unquoted variables stay as one word. For scripts that must run elsewhere, start with #!/usr/bin/env bash or sh.",
+ "words": "z mac default percent sign zshrc oh my zsh apple",
+ "image": "pictures/zsh.svg",
+ "ready": [
+  {
+   "name": "Oh My Zsh",
+   "by": "Oh My Zsh community",
+   "url": "https://ohmyz.sh/",
+   "code": "https://github.com/ohmyzsh/ohmyzsh",
+   "licence": "MIT",
+   "note": "Themes, plugins. Replaces .zshrc, keeps copy."
+  }
+ ],
+ "links": [
+  "shell",
+  "shell-startup-file",
+  "bash"
+ ],
+ "pick": "Pick this if you are on a Mac: it is already there.",
+ "url": "https://support.apple.com/en-us/102360",
+ "next": [
+  {
+   "ask": "What makes it comfier?",
+   "of": [
+    "alias-shell",
+    "starship-prompt",
+    "zoxide",
+    "command-history",
+    "fzf"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

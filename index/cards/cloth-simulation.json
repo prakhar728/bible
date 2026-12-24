@@ -1,0 +1,27 @@
+{
+ "id": "cloth-simulation",
+ "topic": "space-and-physics",
+ "name": "Cloth simulation",
+ "when": "either",
+ "say": "Make a flag ripple and drape",
+ "what": "A grid of points joined by stretchy links, pulled by gravity and wind. It folds and hangs like fabric, but can pass through itself or turn rubbery without extra work.",
+ "tell": "Make a grid of points linked to neighbours and diagonals, pin some, apply gravity and wind, then correct link lengths each fixed step (start with 1 to 4 passes; more makes it stiffer). Add collisions only where needed; self-collision is the costly part.",
+ "words": "cape curtain fabric soft body mass points links drape wind waving cloth that moves",
+ "image": "pictures/cloth-simulation.svg",
+ "url": "https://www.cs.cmu.edu/afs/cs/academic/class/15462-s13/www/lec_slides/Jakobsen.pdf",
+ "links": [
+  "physics-engine",
+  "spring",
+  "particle-system"
+ ],
+ "next": [
+  {
+   "ask": "How will the points move?",
+   "of": [
+    "verlet-integration",
+    "euler-method"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

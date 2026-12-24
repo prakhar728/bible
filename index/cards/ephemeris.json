@@ -1,0 +1,27 @@
+{
+ "id": "ephemeris",
+ "topic": "space-and-physics",
+ "name": "Ephemeris",
+ "when": "either",
+ "say": "Where will Mars be next Friday?",
+ "what": "A table, or a file a program reads, giving where the Sun, Moon, planets and other bodies are at any time. Each one covers only a certain span of years.",
+ "tell": "Do not compute planet positions from simple circles. Load a published JPL ephemeris through a library, or ask JPL Horizons for a table (send one request at a time and cache the answer). Always state the time scale, place and reference frame.",
+ "words": "planet positions table jpl horizons de421 where is saturn tonight almanac",
+ "image": "pictures/ephemeris.svg",
+ "url": "https://en.wikipedia.org/wiki/Ephemeris",
+ "links": [
+  "celestial-coordinates",
+  "eclipse-prediction",
+  "orbit-simulation"
+ ],
+ "next": [
+  {
+   "ask": "How will your code get it?",
+   "of": [
+    "skyfield",
+    "astropy"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

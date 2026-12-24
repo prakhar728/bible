@@ -1,0 +1,23 @@
+{
+ "id": "icp-stable-memory",
+ "topic": "more-chains-deep",
+ "name": "Stable memory",
+ "when": "now",
+ "say": "Don’t wipe my data when I update the app",
+ "what": "A canister's working memory is cleared when you upgrade its code in Rust and most languages. Stable memory survives. Motoko's persistent actors keep state for you.",
+ "tell": "Keep every piece of data that matters in stable memory (Rust: ic-stable-structures) or in a Motoko persistent actor. Before each release, upgrade a local canister that holds sample data and check it is all still there.",
+ "words": "upgrade lost data persistence heap orthogonal persistent actor wiped",
+ "image": "pictures/icp-stable-memory.svg",
+ "url": "https://docs.internetcomputer.org/guides/backends/data-persistence/",
+ "links": [
+  "icp-canister",
+  "pocket-ic",
+  "upgradeable-contract"
+ ],
+ "try": {
+  "off": "pictures/icp-stable-memory-off.svg",
+  "on": "pictures/icp-stable-memory-on.svg",
+  "see": "An update happens. Off, the records are gone. On, stable memory keeps them."
+ },
+ "colour": "#74a9f7"
+}

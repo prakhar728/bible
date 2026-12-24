@@ -1,0 +1,77 @@
+{
+ "id": "llm-server",
+ "topic": "ai-serving",
+ "name": "LLM server",
+ "when": "now",
+ "say": "Let lots of people use my own model",
+ "what": "A program that loads a model once onto your hardware and answers many requests over the network. You now run it: updates, security, queues and the bill, busy or not. For low or unsure traffic, renting an API is often simpler.",
+ "tell": "Run the model with a serving engine, not a script that loads it per request. Keep it on a private network behind your own app, which checks who is asking and limits their use. Do not rely on the server's API key alone (vLLM: it covers only some paths). Update often, and load test before real users arrive.",
+ "words": "inference server serving engine host my own model self host api deploy llm backend tgi",
+ "image": "pictures/llm-server.svg",
+ "url": "https://docs.vllm.ai/en/latest/serving/online_serving/",
+ "links": [
+  "openai-compatible",
+  "api-or-self-host",
+  "self-hosted-model"
+ ],
+ "pick": "Pick this when you have steady traffic or data must stay with you.",
+ "ready": [
+  {
+   "name": "vLLM",
+   "by": "vLLM project",
+   "url": "https://docs.vllm.ai/",
+   "code": "https://github.com/vllm-project/vllm",
+   "licence": "Apache-2.0",
+   "note": "Use 0.35.0 or newer. Keep it private."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which server?",
+   "of": [
+    "vllm",
+    "sglang",
+    "llama-server",
+    "tensorrt-llm"
+   ]
+  },
+  {
+   "ask": "Where will it run?",
+   "of": [
+    "gpu-rental",
+    "runpod",
+    "modal-gpu"
+   ]
+  },
+  {
+   "ask": "How will it cope with a crowd?",
+   "of": [
+    "queue-for-gpu",
+    "model-replicas",
+    "autoscaling-gpu"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "local-server-exposure",
+    "request-preemption",
+    "gpu-cold-start"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Slow when busy?",
+   "of": [
+    "prefill-decode",
+    "chunked-prefill",
+    "kv-aware-routing",
+    "kv-cache-offloading",
+    "request-cancellation",
+    "load-test-llm"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

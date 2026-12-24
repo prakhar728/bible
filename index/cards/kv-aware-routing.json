@@ -1,0 +1,34 @@
+{
+ "id": "kv-aware-routing",
+ "topic": "ai-serving",
+ "name": "KV-aware routing",
+ "when": "later",
+ "say": "Send my follow-up to the same machine",
+ "what": "With several copies of a model, only some have already read your conversation. A smart router sends each request to a copy that has, while avoiding busy ones. Plain round-robin throws that saved work away. It is one more part to run.",
+ "tell": "Route on shared prompt beginnings and current load, not turn by turn. Try your router's prefix-aware mode first, then measure cache hit rate and time to first token against round-robin. Fall back to another copy when the chosen one is full.",
+ "words": "prefix aware affinity inference balancer llm same copy",
+ "image": "pictures/kv-aware-routing.svg",
+ "url": "https://llm-d.ai/docs/architecture",
+ "links": [
+  "prefix-caching",
+  "model-replicas",
+  "lb"
+ ],
+ "try": {
+  "off": "pictures/kv-aware-routing-off.svg",
+  "on": "pictures/kv-aware-routing-on.svg",
+  "see": "Follow one person's messages. On, they return to the copy that remembers them."
+ },
+ "next": [
+  {
+   "ask": "What could do the routing?",
+   "of": [
+    "llm-d",
+    "nvidia-dynamo",
+    "ray-serve-llm"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

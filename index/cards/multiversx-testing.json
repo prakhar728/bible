@@ -1,0 +1,34 @@
+{
+ "id": "multiversx-testing",
+ "topic": "more-chains-deep",
+ "name": "MultiversX tests",
+ "when": "either",
+ "say": "Test my MultiversX contract locally",
+ "what": "The Rust framework includes a local test engine and debugger, so you can call your contract in ordinary Rust tests without a network. A local engine is not the real chain.",
+ "tell": "Write black-box Rust tests that deploy and call the contract in the framework's local engine, cover wrong-caller and edge cases, then run the main flows on a local chain simulator or devnet.",
+ "words": "blackbox mandos scenario debugger elrond local check contract",
+ "image": "pictures/multiversx-testing.svg",
+ "url": "https://docs.multiversx.com/developers/testing/testing-overview/",
+ "links": [
+  "multiversx-rust",
+  "build-on-multiversx"
+ ],
+ "next": [
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "smart-contract-audit",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you ship it?",
+   "of": [
+    "testnet-faucet",
+    "mainnet-launch-checklist"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

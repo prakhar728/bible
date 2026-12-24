@@ -1,0 +1,45 @@
+{
+ "id": "bi-as-code",
+ "topic": "bi-dashboards",
+ "name": "BI as code",
+ "when": "either",
+ "say": "Keep our dashboards in git, like code",
+ "what": "Charts and metrics are written as text files instead of clicked together, so changes can be reviewed, undone and written by a coding agent. People who don’t write code can’t easily edit them.",
+ "tell": "Keep dashboards, queries and metric definitions as text files in git. Review changes in pull requests, preview before publishing, and never put database passwords in the files.",
+ "words": "dashboards as code version control reports review",
+ "image": "pictures/bi-as-code.svg",
+ "links": [
+  "lightdash",
+  "semantic-layer"
+ ],
+ "url": "https://github.com/evidence-dev/evidence",
+ "ready": [
+  {
+   "name": "Evidence",
+   "by": "Evidence",
+   "url": "https://docs.evidence.studio",
+   "code": "https://github.com/evidence-dev/evidence",
+   "licence": "MIT",
+   "note": "SQL and Markdown reports."
+  },
+  {
+   "name": "Rill",
+   "by": "Rill Data",
+   "url": "https://docs.rilldata.com",
+   "code": "https://github.com/rilldata/rill",
+   "licence": "Apache-2.0",
+   "note": "DuckDB or ClickHouse. Cloud hosting extra."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Which tool reads the files?",
+   "of": [
+    "evidence-dev",
+    "rill",
+    "lightdash"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

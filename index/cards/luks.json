@@ -1,0 +1,19 @@
+{
+ "id": "luks",
+ "topic": "device-hardening",
+ "name": "LUKS",
+ "when": "either",
+ "say": "Encrypt the disk on my Linux machine",
+ "what": "The standard way to encrypt a disk on Linux. Several passwords or keys can open the same disk. Encrypting an existing disk the wrong way destroys what is on it.",
+ "tell": "Back up your files first. Choose full-disk encryption in the installer when you can; by hand, use cryptsetup. Add a second passphrase as a spare and keep it, and a copy of the LUKS header, somewhere other than this disk. A damaged header can lock you out for good.",
+ "words": "linux disk encryption cryptsetup dm-crypt at boot header encrypt partition",
+ "image": "pictures/luks.svg",
+ "url": "https://gitlab.com/cryptsetup/cryptsetup",
+ "colour": "#56c7c0",
+ "pick": "Pick this on Linux: installers offer it.",
+ "links": [
+  "full-disk-encryption",
+  "passphrase",
+  "backup"
+ ]
+}

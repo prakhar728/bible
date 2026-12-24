@@ -1,0 +1,67 @@
+{
+ "id": "job-escrow",
+ "topic": "work-escrow",
+ "name": "Job escrow",
+ "when": "either",
+ "say": "Pay a freelancer only when it’s done",
+ "what": "The client locks the pay in a contract before work starts. It goes to the worker if the job is accepted, or back to the client if nothing arrives. The contract can’t judge the work, so people and time limits must decide.",
+ "tell": "Write the rules before code: who funds, who approves, what happens if either goes quiet, and who settles a dispute. Give every state a way out with a time limit. Holding or moving other people’s money may need a licence, and rules differ by country: ask a professional before launch.",
+ "words": "freelance freelancer gig client worker contractor hold pay upfront trustless hire",
+ "image": "pictures/job-escrow.svg",
+ "links": [
+  "escrow-contract",
+  "escrow",
+  "contract-freelance"
+ ],
+ "url": "https://docs.kleros.io/products/escrow",
+ "next": [
+  {
+   "ask": "Which chain?",
+   "of": [
+    "base",
+    "ethereum",
+    "solana",
+    "arbitrum"
+   ]
+  },
+  {
+   "ask": "What if the client goes quiet?",
+   "of": [
+    "auto-release",
+    "arbiter-role"
+   ]
+  },
+  {
+   "ask": "What if you disagree about the work?",
+   "of": [
+    "arbiter-role",
+    "split-refund"
+   ]
+  },
+  {
+   "ask": "What else does it need?",
+   "of": [
+    "client-release",
+    "delivery-deadline",
+    "escrow-token-choice",
+    "milestone-payment",
+    "invite-link-payer",
+    "proof-of-delivery-onchain",
+    "commission-fee",
+    "escrow-test-list"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "stuck-funds",
+    "reentrancy",
+    "access-control-bug",
+    "missing-signer-check"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

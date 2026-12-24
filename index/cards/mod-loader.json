@@ -1,0 +1,50 @@
+{
+ "id": "mod-loader",
+ "topic": "game-mods",
+ "name": "Mod loader",
+ "when": "either",
+ "say": "How do I make the game use my mods?",
+ "what": "A small program that starts with the game and plugs your mods into it. Each game has its own loaders, and a mod made for one often won’t run on another.",
+ "tell": "Pick the loader the mod asks for, matching the game version exactly. Get it only from its official site, and never give a mod your password. Back up saves first, add mods a few at a time, and remove the newest one if the game stops starting.",
+ "words": "modloader loader install mods launcher script extender add mods",
+ "image": "pictures/mod-loader.svg",
+ "try": {
+  "off": "pictures/mod-loader-off.svg",
+  "on": "pictures/mod-loader-on.svg",
+  "see": "The same mods wait by the game. On, the loader feeds them in."
+ },
+ "links": [
+  "load-order",
+  "modpack",
+  "steam-workshop"
+ ],
+ "next": [
+  {
+   "ask": "Which game?",
+   "of": [
+    "fabric-mod",
+    "neoforge",
+    "stardew-smapi",
+    "bepinex"
+   ]
+  },
+  {
+   "ask": "How do mods change things?",
+   "of": [
+    "mixin",
+    "harmony-patching",
+    "load-order"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Where do mods live?",
+   "of": [
+    "modpack",
+    "thunderstore"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

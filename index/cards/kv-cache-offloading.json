@@ -1,0 +1,33 @@
+{
+ "id": "kv-cache-offloading",
+ "topic": "ai-serving",
+ "name": "KV cache offloading",
+ "when": "later",
+ "say": "Keep old chats handy without filling the GPU",
+ "what": "The server moves its working notes from the graphics card to ordinary memory or disk, and brings them back when that conversation returns. It saves rereading. Moving data takes time, so measure whether rereading would be quicker.",
+ "tell": "Turn it on for long documents or chats that people come back to. Start with spare ordinary memory, then disk. Treat the stored notes like the prompts themselves: restrict access, set a size limit, never open its ports to others, and keep it updated.",
+ "words": "offload to cpu ram disk tiered lmcache long chat reuse spill",
+ "image": "pictures/kv-cache-offloading.svg",
+ "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage/",
+ "links": [
+  "kv-cache",
+  "prefix-caching",
+  "gpu-memory"
+ ],
+ "ready": [
+  {
+   "name": "LMCache",
+   "by": "LMCache project",
+   "url": "https://docs.lmcache.ai/",
+   "code": "https://github.com/LMCache/LMCache",
+   "licence": "Apache-2.0",
+   "note": "Use 0.5.8 or newer: many critical fixes."
+  }
+ ],
+ "try": {
+  "off": "pictures/kv-cache-offloading-off.svg",
+  "on": "pictures/kv-cache-offloading-on.svg",
+  "see": "The user returns. Off, the pages are read again. On, they come back from a drawer."
+ },
+ "colour": "#74a9f7"
+}

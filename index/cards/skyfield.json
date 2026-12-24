@@ -1,0 +1,29 @@
+{
+ "id": "skyfield",
+ "topic": "space-and-physics",
+ "name": "Skyfield",
+ "when": "either",
+ "say": "Work out sky positions in Python",
+ "what": "A Python library that says where stars, planets and satellites are from any spot on Earth, plus risings, settings and Moon phases. It computes positions but draws nothing.",
+ "tell": "Use Skyfield with a JPL ephemeris file for planets, and its EarthSatellite class for satellites (load OMM data with from_omm). Keep downloaded files cached, and make every time with its timescale. Altitude and azimuth: apparent() then altaz() for planets; (satellite - place).at(t).altaz() for satellites.",
+ "words": "astronomy library planet position sunrise moon satellite calculation brandon rhodes",
+ "image": "pictures/skyfield.svg",
+ "pick": "Simple, accurate positions without a heavy astronomy toolkit.",
+ "ready": [
+  {
+   "name": "Skyfield",
+   "by": "Brandon Rhodes",
+   "url": "https://rhodesmill.org/skyfield/",
+   "code": "https://github.com/skyfielders/python-skyfield",
+   "licence": "MIT",
+   "note": "Pure Python."
+  }
+ ],
+ "url": "https://rhodesmill.org/skyfield/",
+ "links": [
+  "ephemeris",
+  "satellite-tracking",
+  "astropy"
+ ],
+ "colour": "#a793f5"
+}

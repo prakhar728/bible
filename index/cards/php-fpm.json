@@ -1,0 +1,31 @@
+{
+ "id": "php-fpm",
+ "topic": "java-dotnet-php",
+ "name": "PHP-FPM",
+ "when": "either",
+ "say": "The usual way a web server runs PHP",
+ "what": "A pool of PHP processes that a web server such as Nginx passes requests to. Each request starts clean, which is simple and safe. When all the processes are busy, new requests wait.",
+ "tell": "PHP: run PHP-FPM behind Nginx, Apache or Caddy, keep it off untrusted networks, set pm.max_children to what the memory can hold, turn on OPcache, and watch for the pool running out.",
+ "words": "fastcgi pool workers hosting server pm.max_children fpm",
+ "image": "pictures/php-fpm.svg",
+ "aka": [
+  "FastCGI Process Manager"
+ ],
+ "url": "https://www.php.net/manual/en/install.fpm.php",
+ "pick": "The long-standing default for PHP. Most hosts support it.",
+ "links": [
+  "frankenphp",
+  "nginx",
+  "php"
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "Which PHP framework?",
+   "of": [
+    "laravel",
+    "symfony"
+   ]
+  }
+ ]
+}

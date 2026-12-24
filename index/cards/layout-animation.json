@@ -1,0 +1,35 @@
+{
+ "id": "layout-animation",
+ "topic": "motion-deep",
+ "name": "Layout animation",
+ "when": "later",
+ "say": "Slide the others over when one changes",
+ "what": "When things change size or order, they glide to their new places instead of snapping. Libraries fake it with transforms, which can briefly stretch corners, shadows or text.",
+ "tell": "Animate the change of layout, not width and height frame by frame. Motion: add the layout prop, and layoutId to link two elements; set border radius and shadow in style so they are corrected, and use layout=\"position\" for text or images that change shape. Skip the glide for reduced motion.",
+ "words": "reorder resize grid reflow smooth siblings layout prop shuffle expand",
+ "image": "pictures/layout-animation.svg",
+ "links": [
+  "flip-animation",
+  "shared-element-transition",
+  "interpolate-size"
+ ],
+ "url": "https://motion.dev/docs/react-layout-animations",
+ "try": {
+  "off": "pictures/layout-animation-off.svg",
+  "on": "pictures/layout-animation-on.svg",
+  "see": "One tile grows and the rest glide aside rather than jumping."
+ },
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "motion-library",
+    "auto-animate",
+    "view-transitions",
+    "gsap",
+    "flip-animation"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

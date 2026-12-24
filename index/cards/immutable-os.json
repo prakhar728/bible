@@ -1,0 +1,35 @@
+{
+ "id": "immutable-os",
+ "topic": "device-hardening",
+ "name": "Unchangeable system",
+ "when": "either",
+ "say": "A system that I can’t accidentally break",
+ "what": "The core of the operating system is read-only and updates swap it as one piece, so a bad update can be undone. Your own files and some settings stay changeable, and they can still be attacked.",
+ "tell": "Back up before switching: installing can erase the disk. Choose a system with a read-only root and atomic updates. Install apps as containers or sandboxed packages instead of changing the base, and test that you can boot the previous version.",
+ "words": "atomic distro read only root transactional updates image based linux unbreakable",
+ "image": "pictures/immutable-os.svg",
+ "url": "https://get.opensuse.org/microos/",
+ "colour": "#56c7c0",
+ "links": [
+  "secure-boot",
+  "measured-boot"
+ ],
+ "aka": [
+  "Immutable system",
+  "Atomic system"
+ ],
+ "try": {
+  "off": "pictures/immutable-os-off.svg",
+  "on": "pictures/immutable-os-on.svg",
+  "see": "A stray change to a system part. On, the system refuses it."
+ },
+ "next": [
+  {
+   "ask": "Which one?",
+   "of": [
+    "chromeos",
+    "fedora-silverblue"
+   ]
+  }
+ ]
+}

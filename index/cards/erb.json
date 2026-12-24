@@ -1,0 +1,19 @@
+{
+ "id": "erb",
+ "topic": "gaps-3",
+ "name": "ERB",
+ "when": "either",
+ "say": "Mix Ruby into my web page",
+ "what": "Embedded Ruby: a text file, often HTML, with Ruby between <% %> marks. Rails uses it for pages by default and escapes what <%= %> prints. Plain ERB outside Rails does not escape for you.",
+ "tell": "Write views in ERB, keep logic in helpers or models, and reuse pieces as partials. In Rails leave escaping on and avoid raw or html_safe on anything a user typed; with plain ERB escape values yourself (ERB::Util.html_escape). Never run a template a user wrote.",
+ "words": "embedded html.erb eruby rails views angle percent tags partials",
+ "image": "pictures/erb.svg",
+ "url": "https://docs.ruby-lang.org/en/master/ERB.html",
+ "links": [
+  "rails",
+  "template-engine",
+  "template-injection"
+ ],
+ "pick": "Pick this for Rails pages: it's the default and it's plain Ruby.",
+ "colour": "#f5a25d"
+}

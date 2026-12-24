@@ -1,0 +1,23 @@
+{
+ "id": "slow-list-flutter",
+ "topic": "gaps-3",
+ "name": "ListView.builder",
+ "when": "now",
+ "say": "My Flutter list stutters when it’s long",
+ "what": "Flutter's way to build list rows only as they are needed, instead of all at once. It fixes slow opening and wasted work, but a row that is heavy to draw will still stutter.",
+ "tell": "Build long lists with ListView.builder and pass itemCount. If rows share a height, set itemExtent or prototypeItem. Keep each row cheap, load small images (cacheWidth; ignored on the web), and measure on a real phone in profile mode, not debug.",
+ "words": "lazy list stutter scrolling lag sliver long list performance laggy rows",
+ "image": "pictures/slow-list-flutter.svg",
+ "url": "https://docs.flutter.dev/cookbook/lists/long-lists",
+ "links": [
+  "flatlist",
+  "flash-list",
+  "flutter-impeller"
+ ],
+ "try": {
+  "off": "pictures/slow-list-flutter-off.svg",
+  "on": "pictures/slow-list-flutter-on.svg",
+  "see": "Off, every row is built at once and scrolling jerks. On, only a screenful is built."
+ },
+ "colour": "#f5a25d"
+}

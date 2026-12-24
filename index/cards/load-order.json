@@ -1,0 +1,41 @@
+{
+ "id": "load-order",
+ "topic": "game-mods",
+ "name": "Load order",
+ "when": "either",
+ "say": "Two mods fight, which one wins?",
+ "what": "The order mods are loaded in. When two change the same thing, the later one usually wins, so patches go after what they fix. A wrong order can crash the game.",
+ "tell": "Read each mod’s page for what it must load after. Sort with a tool where one exists (LOOT for Skyrim and Fallout), then change one thing at a time. Keep a note of the working order. Packs in Minecraft stack: higher in the list wins.",
+ "words": "mod order conflict priority patch loot plugins overwrite crash",
+ "image": "pictures/load-order.svg",
+ "try": {
+  "off": "pictures/load-order-off.svg",
+  "on": "pictures/load-order-on.svg",
+  "see": "The fix only shows when it is loaded after the thing it fixes."
+ },
+ "url": "https://loot.github.io/",
+ "links": [
+  "mod-loader",
+  "skyrim-mod",
+  "modpack"
+ ],
+ "ready": [
+  {
+   "name": "LOOT",
+   "by": "LOOT team",
+   "url": "https://loot.github.io",
+   "code": "https://github.com/loot/loot",
+   "licence": "GPL-3.0",
+   "note": "Sorts Bethesda game plugins. GPL."
+  },
+  {
+   "name": "Mod Organizer 2",
+   "by": "Mod Organizer team",
+   "url": "https://github.com/ModOrganizer2/modorganizer",
+   "code": "https://github.com/ModOrganizer2/modorganizer",
+   "licence": "GPL-3.0",
+   "note": "Keeps mods apart and ordered. GPL."
+  }
+ ],
+ "colour": "#78cc8f"
+}

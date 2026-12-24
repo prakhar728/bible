@@ -1,0 +1,28 @@
+{
+ "id": "client-release",
+ "topic": "work-escrow",
+ "name": "Client approves",
+ "when": "either",
+ "say": "I press OK and they get paid",
+ "what": "The client checks the work and presses one button, which pays the worker. It is simple, but if this is the only way out, a client who vanishes or refuses leaves the money locked.",
+ "tell": "Add a release function that only the client may call, only while the money is still held, and that pays each amount once. Show the amount, any fee and the receiving address before signing. Say plainly that release can’t be undone, and pair it with a way out if the client never answers.",
+ "words": "approve release confirm received accept work button sign off handover",
+ "image": "pictures/client-release.svg",
+ "links": [
+  "auto-release",
+  "commission-fee",
+  "clear-signing"
+ ],
+ "url": "https://docs.soliditylang.org/en/latest/solidity-by-example.html#safe-remote-purchase",
+ "pick": "Pick this as the normal happy path.",
+ "next": [
+  {
+   "ask": "What if they never press it?",
+   "of": [
+    "auto-release",
+    "arbiter-role"
+   ]
+  }
+ ],
+ "colour": "#78cc8f"
+}

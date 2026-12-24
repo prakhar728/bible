@@ -1,0 +1,23 @@
+{
+ "id": "nullable-reference-types",
+ "topic": "java-dotnet-php",
+ "name": "Nullable reference types",
+ "when": "now",
+ "say": "Warn me before C# hits an empty value",
+ "what": "C# treats a reference as never empty unless you add ?, and warns when the code might use an empty one. It catches crashes while you type. They are only warnings: nothing is checked when the app runs.",
+ "tell": "C#: keep <Nullable>enable</Nullable> in the project, mark values that may be null with ?, check them before use, and fix warnings instead of silencing them with !. Still validate data that comes from outside.",
+ "words": "reference exception optional question mark safety warnings nrt nullable",
+ "image": "pictures/nullable-reference-types.svg",
+ "try": {
+  "off": "pictures/nullable-reference-types-off.svg",
+  "on": "pictures/nullable-reference-types-on.svg",
+  "see": "The same line of C#. On, the editor underlines it before the app ever crashes."
+ },
+ "url": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/null-safety/nullable-reference-types",
+ "links": [
+  "type-checking",
+  "csharp",
+  "linter"
+ ],
+ "colour": "#a793f5"
+}

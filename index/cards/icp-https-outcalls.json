@@ -1,0 +1,18 @@
+{
+ "id": "icp-https-outcalls",
+ "topic": "more-chains-deep",
+ "name": "HTTPS outcalls",
+ "when": "later",
+ "say": "Let my on-chain app call a web API",
+ "what": "An Internet Computer canister can request a web address itself. By default many machines send the same request and must agree on the answer, so changing details like timestamps make it fail.",
+ "tell": "Call the API from the canister with cycles attached, add a transform function that strips anything that differs between replies, make writes safe to repeat with an idempotency key (or send them in non-replicated mode), and remember that secrets placed in a canister are not private from node operators.",
+ "words": "external api outcall web2 data call from contract",
+ "image": "pictures/icp-https-outcalls.svg",
+ "url": "https://docs.internetcomputer.org/guides/backends/https-outcalls/",
+ "links": [
+  "icp-canister",
+  "icp-cycles",
+  "ai-oracle"
+ ],
+ "colour": "#74a9f7"
+}

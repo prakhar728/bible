@@ -1,0 +1,28 @@
+{
+ "id": "lynis",
+ "topic": "device-hardening",
+ "name": "Lynis",
+ "when": "either",
+ "say": "Tell me what’s weak on my server",
+ "what": "A scanner you run on a Linux, Mac or BSD machine that checks its settings and lists hardening suggestions. It doesn't fix anything, and its score is a guide, not proof of safety.",
+ "tell": "Run lynis audit system with admin rights, read the warnings first, fix what fits the machine's job and run it again. Don't apply every suggestion blindly.",
+ "words": "security audit scan linux score check server suggestions compliance",
+ "image": "pictures/lynis.svg",
+ "url": "https://github.com/CISOfy/lynis",
+ "colour": "#56c7c0",
+ "pick": "Pick this to audit one Unix machine for weak settings.",
+ "links": [
+  "cis-benchmark",
+  "computer-hardening"
+ ],
+ "ready": [
+  {
+   "name": "Lynis",
+   "by": "CISOfy",
+   "url": "https://cisofy.com/lynis/",
+   "code": "https://github.com/CISOfy/lynis",
+   "licence": "GPL-3.0",
+   "note": "Shell script. Linux, macOS, BSD. GPL."
+  }
+ ]
+}

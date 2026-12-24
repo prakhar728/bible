@@ -1,0 +1,27 @@
+{
+ "id": "api-or-self-host",
+ "topic": "ai-serving",
+ "name": "Rent an API or self-host",
+ "when": "now",
+ "say": "Should I even run the model myself?",
+ "what": "Calling someone else's API, you pay per use and they handle the hardware. Running your own gives more control, but you pay for idle time and do the upkeep. Start with an API unless data rules, a custom model or heavy steady use say otherwise.",
+ "tell": "Start with a hosted API and keep the model name and base URL in settings. Before self-hosting, write down the reason: data must not leave, you need your own model, or measured volume is cheaper on your own GPUs. Include staff time in that sum.",
+ "words": "build or buy hosted vs self hosted should i get a gpu openai bill too high managed inference",
+ "image": "pictures/api-or-self-host.svg",
+ "links": [
+  "serving-cost",
+  "llm-cost-estimate",
+  "local-vs-cloud"
+ ],
+ "next": [
+  {
+   "ask": "Who will run the model?",
+   "of": [
+    "inference-provider",
+    "model-as-a-service",
+    "llm-server"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

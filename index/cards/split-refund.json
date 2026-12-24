@@ -1,0 +1,24 @@
+{
+ "id": "split-refund",
+ "topic": "work-escrow",
+ "name": "Part refund",
+ "when": "either",
+ "say": "Give back some, pay them the rest",
+ "what": "Instead of all or nothing, the locked money is divided: part returns to the client, part goes to the worker. Both can agree on it, or an arbiter can decide it.",
+ "tell": "Let the client release any part to the worker, and the worker refund any part, since each only gives up their own claim. Any other split needs the other side to accept those exact amounts, or an arbiter’s ruling. An unanswered offer stops no timer. Give one side the remainder.",
+ "words": "partial money back split the difference compromise percentage divide cancel half",
+ "image": "pictures/split-refund.svg",
+ "links": [
+  "arbiter-role",
+  "refund-crypto",
+  "rounding-error-contract"
+ ],
+ "url": "https://docs.kleros.io/products/escrow",
+ "pick": "Pick this when half-done work deserves part pay.",
+ "try": {
+  "off": "pictures/split-refund-off.svg",
+  "on": "pictures/split-refund-on.svg",
+  "see": "Off, one side takes it all. On, the coin is cut and shared."
+ },
+ "colour": "#78cc8f"
+}

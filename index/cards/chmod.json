@@ -1,0 +1,23 @@
+{
+ "id": "chmod",
+ "topic": "linux-terminal",
+ "name": "chmod",
+ "when": "now",
+ "say": "It says permission denied",
+ "what": "Changes who may read, write or run a file. A new script often isn’t allowed to run until you add that permission. Giving everyone every right (777) is a common, risky shortcut.",
+ "tell": "Look first with ls -l, and warn that it changes permissions (with -R, on everything inside a folder). To run your own script: chmod +x script.sh, then ./script.sh. For private files such as keys use chmod 600. Do not use 777. If the file belongs to someone else, fix the ownership rather than opening it to all. PowerShell on Windows has no chmod.",
+ "words": "executable permissions rights +x 755 600 777 read write run script",
+ "image": "pictures/chmod.svg",
+ "try": {
+  "off": "pictures/chmod-off.svg",
+  "on": "pictures/chmod-on.svg",
+  "see": "Run your script. Off, it is refused. Add +x and it runs."
+ },
+ "links": [
+  "shebang-line",
+  "shell-script",
+  "sudo"
+ ],
+ "url": "https://man7.org/linux/man-pages/man1/chmod.1.html",
+ "colour": "#56c7c0"
+}

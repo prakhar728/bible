@@ -1,0 +1,28 @@
+{
+ "id": "santa",
+ "topic": "device-hardening",
+ "name": "Santa",
+ "when": "either",
+ "say": "Decide what may run on our Macs",
+ "what": "A Mac tool that checks every program before it starts against your rules. It can just record at first, then block anything unlisted. Someone needs to manage the rules.",
+ "tell": "Deploy Santa through device management and run it in Monitor mode. Build rules from what you see (signing team or app first, file hash as a fallback). Back up, test a way to undo a bad rule, then move to Lockdown mode in small groups.",
+ "words": "mac binary north pole google santa fleet monitor apps company",
+ "image": "pictures/santa.svg",
+ "url": "https://github.com/northpolesec/santa",
+ "colour": "#56c7c0",
+ "pick": "Pick this to control what runs across a team’s Macs.",
+ "links": [
+  "mdm-small",
+  "macos-gatekeeper"
+ ],
+ "ready": [
+  {
+   "name": "Santa",
+   "by": "North Pole Security",
+   "url": "https://northpole.dev/",
+   "code": "https://github.com/northpolesec/santa",
+   "licence": "Apache-2.0",
+   "note": "macOS. Needs device management to deploy."
+  }
+ ]
+}

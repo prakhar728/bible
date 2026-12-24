@@ -1,0 +1,31 @@
+{
+ "id": "exoplanet-transit",
+ "topic": "space-and-physics",
+ "name": "Exoplanet transit",
+ "when": "either",
+ "say": "Find a planet around another star",
+ "what": "A planet crossing in front of its star blocks a little light, again and again. An Earth passing a Sun dims it by only about 0.008%, and other things, such as a second star, can fake the dip.",
+ "tell": "Download a light curve from the TESS or Kepler archive, flatten slow drift without flattening the dips, then search for periods (box least squares) and fold the data on the best one. Call it a candidate, not a planet, until false positives are ruled out. Python: Lightkurve.",
+ "words": "planet hunting dip in brightness tess kepler other worlds box least squares",
+ "image": "pictures/exoplanet-transit.svg",
+ "aka": [
+  "Transit method"
+ ],
+ "ready": [
+  {
+   "name": "Lightkurve",
+   "by": "Lightkurve developers",
+   "url": "https://lightkurve.github.io/lightkurve/",
+   "code": "https://github.com/lightkurve/lightkurve",
+   "licence": "MIT",
+   "note": "Python. Downloads and folds light curves."
+  }
+ ],
+ "url": "https://en.wikipedia.org/wiki/Methods_of_detecting_exoplanets",
+ "links": [
+  "light-curve",
+  "nasa-open-apis",
+  "citizen-science"
+ ],
+ "colour": "#a793f5"
+}

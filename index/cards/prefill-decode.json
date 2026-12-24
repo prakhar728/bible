@@ -1,0 +1,30 @@
+{
+ "id": "prefill-decode",
+ "topic": "ai-serving",
+ "name": "Prefill and decode",
+ "when": "later",
+ "say": "Why does it pause, then type?",
+ "what": "A model answers in two stages. First it reads your whole prompt at once (prefill), then it writes one token at a time (decode). Large setups can give each stage its own machines, which steadies the pace but moves data between them.",
+ "tell": "Measure the two stages separately: time to the first token for reading, time between tokens for writing. Split them onto separate workers only after chunked prefill and tuning are not enough; vLLM says splitting does not raise throughput there.",
+ "words": "disaggregated serving reading then writing phase processing generation pd split ttft itl",
+ "image": "pictures/prefill-decode.svg",
+ "url": "https://docs.vllm.ai/en/latest/features/disagg_prefill/",
+ "links": [
+  "latency-first-token",
+  "tokens-per-second",
+  "chunked-prefill"
+ ],
+ "next": [
+  {
+   "ask": "What could run the split setup?",
+   "of": [
+    "llm-d",
+    "nvidia-dynamo",
+    "ray-serve-llm",
+    "vllm"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

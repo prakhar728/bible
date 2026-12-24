@@ -1,0 +1,29 @@
+{
+ "id": "nsjail",
+ "topic": "device-hardening",
+ "name": "nsjail",
+ "when": "either",
+ "say": "Run that code, but cap its time and memory",
+ "what": "A Linux tool from Google engineers that jails one process, with limits on time, memory and processes and a filter on system calls. You write the rules, and it still shares the host kernel.",
+ "tell": "Run each job under nsjail with its own namespaces, no network unless required, a read-only filesystem, limits on CPU time, memory and process count, and a seccomp policy. For hostile code add a VM layer around it.",
+ "words": "linux jail isolation judge ctf run untrusted code cgroups",
+ "image": "pictures/nsjail.svg",
+ "url": "https://github.com/google/nsjail",
+ "colour": "#56c7c0",
+ "pick": "Pick this to jail server jobs with hard time and memory limits.",
+ "links": [
+  "bubblewrap",
+  "seccomp",
+  "firecracker"
+ ],
+ "ready": [
+  {
+   "name": "nsjail",
+   "by": "Google engineers",
+   "url": "https://nsjail.dev/",
+   "code": "https://github.com/google/nsjail",
+   "licence": "Apache-2.0",
+   "note": "Linux. Not an official Google product."
+  }
+ ]
+}

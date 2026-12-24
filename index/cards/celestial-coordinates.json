@@ -1,0 +1,31 @@
+{
+ "id": "celestial-coordinates",
+ "topic": "space-and-physics",
+ "name": "Sky coordinates",
+ "when": "either",
+ "say": "Where exactly is that star, in numbers?",
+ "what": "Two angles that pin a point on the sky. Right ascension and declination stay with the stars; altitude and azimuth say where to look from your spot right now, and keep changing.",
+ "tell": "Store targets as right ascension and declination with their reference frame (ICRS, close to the older J2000). Turn them into altitude and azimuth only for a stated place and UTC time, using a library, not your own trigonometry. Check one result against Stellarium. Never aim a telescope or camera near the Sun without a proper solar filter.",
+ "words": "right ascension declination ra dec altitude azimuth alt az telescope pointing celestial sphere",
+ "image": "pictures/celestial-coordinates.svg",
+ "aka": [
+  "Celestial coordinates",
+  "Astronomical coordinates"
+ ],
+ "url": "https://en.wikipedia.org/wiki/Astronomical_coordinate_systems",
+ "links": [
+  "star-map",
+  "compass-heading",
+  "ephemeris"
+ ],
+ "next": [
+  {
+   "ask": "Which tool does the sums?",
+   "of": [
+    "skyfield",
+    "astropy"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

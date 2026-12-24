@@ -1,0 +1,64 @@
+{
+ "id": "computer-hardening",
+ "topic": "device-hardening",
+ "name": "Hardening",
+ "when": "now",
+ "say": "Make my new laptop hard to break into",
+ "what": "Switching on the protections a computer already has and switching off what you don't use. It shrinks the ways in, but no setting stops a person who is tricked into approving something.",
+ "tell": "Start with a backup, automatic updates, disk encryption with the recovery key stored elsewhere, a screen lock, the built-in firewall and antivirus, and an everyday account without admin rights. Remove software nobody uses. For work machines follow your organisation's baseline.",
+ "words": "secure my computer lock down laptop harden protect pc safer setup",
+ "image": "pictures/computer-hardening.svg",
+ "url": "https://www.ncsc.gov.uk/collection/device-security-guidance",
+ "colour": "#56c7c0",
+ "links": [
+  "full-disk-encryption",
+  "security-updates",
+  "lockdown-mode"
+ ],
+ "next": [
+  {
+   "ask": "How will you lock the disk?",
+   "of": [
+    "filevault",
+    "bitlocker",
+    "luks"
+   ]
+  },
+  {
+   "ask": "What else will you switch on?",
+   "of": [
+    "backup",
+    "security-updates",
+    "screen-lock",
+    "standard-user-account",
+    "antivirus"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Need to run code you don’t trust?",
+   "of": [
+    "dev-container-safety"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "On Windows?",
+   "of": [
+    "controlled-folder-access",
+    "app-allowlisting",
+    "macro-blocking",
+    "code-signing-check"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "On a Mac?",
+   "of": [
+    "system-integrity-protection",
+    "code-signing-check"
+   ],
+   "maybe": true
+  }
+ ]
+}

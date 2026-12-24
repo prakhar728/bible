@@ -1,0 +1,43 @@
+{
+ "id": "home-lab",
+ "topic": "security-learning",
+ "name": "Home lab",
+ "when": "later",
+ "say": "Somewhere at home where I can’t hurt anyone",
+ "what": "A few computers, real or virtual, set up only to practise on. You can break and rebuild them freely. A weak machine on your normal network can put everything else at risk.",
+ "tell": "Start with virtual machines on one computer. Put weak targets on an internal or host-only network with no way in from the internet, forward no ports to them, and keep no real data there. Snapshot before experiments. Only test what you own or have written permission for.",
+ "words": "homelab practice network lab setup isolated sandbox at home",
+ "image": "pictures/home-lab.svg",
+ "url": "https://www.virtualbox.org/manual/ch06.html",
+ "links": [
+  "virtual-machine",
+  "home-server",
+  "kali-linux"
+ ],
+ "try": {
+  "off": "pictures/home-lab-off.svg",
+  "on": "pictures/home-lab-on.svg",
+  "see": "The same weak machine. Off, strangers reach it. On, the lab is walled off."
+ },
+ "next": [
+  {
+   "ask": "What will you practise on?",
+   "of": [
+    "juice-shop",
+    "vulnerable-vm",
+    "dvwa",
+    "webgoat"
+   ]
+  },
+  {
+   "ask": "What goes in it?",
+   "of": [
+    "kali-linux",
+    "vulnerable-vm",
+    "virtual-machine"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

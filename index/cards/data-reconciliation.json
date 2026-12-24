@@ -1,0 +1,48 @@
+{
+ "id": "data-reconciliation",
+ "topic": "bi-dashboards",
+ "name": "Data reconciliation",
+ "when": "later",
+ "say": "The two reports show different numbers",
+ "what": "Comparing a reported figure with a trusted record, then tracing the gap row by row: missing loads, duplicates, refunds, time zones or different definitions. Some gaps are expected and need writing down.",
+ "tell": "Compare totals for one closed period against the trusted record, then match row by row to find what is missing, extra or different. Explain each gap, fix the cause and turn the comparison into an automatic check.",
+ "words": "dont match mismatch dashboard books check totals audit source compare discrepancy",
+ "image": "pictures/data-reconciliation.svg",
+ "links": [
+  "metric-definition",
+  "data-quality-test",
+  "bank-reconciliation"
+ ],
+ "url": "https://github.com/dbt-labs/dbt-audit-helper",
+ "ready": [
+  {
+   "name": "audit_helper",
+   "by": "dbt Labs",
+   "url": "https://github.com/dbt-labs/dbt-audit-helper",
+   "code": "https://github.com/dbt-labs/dbt-audit-helper",
+   "licence": "Apache-2.0",
+   "note": "For dbt. Compares two query results."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Why might they differ?",
+   "of": [
+    "metric-definition",
+    "time-zone",
+    "incomplete-period",
+    "data-freshness"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "What keeps watch on it?",
+   "of": [
+    "data-quality-test",
+    "dbt"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

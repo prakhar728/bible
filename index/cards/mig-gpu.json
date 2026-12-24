@@ -1,0 +1,18 @@
+{
+ "id": "mig-gpu",
+ "topic": "ai-serving",
+ "name": "Multi-Instance GPU",
+ "when": "later",
+ "say": "Share one big card between small jobs",
+ "what": "Some NVIDIA data-centre cards can be cut into as many as seven walled-off pieces, each with its own memory and compute. Small models stop disturbing each other. Only certain cards support it, and a piece cannot borrow from its neighbours.",
+ "tell": "Use it when several small workloads leave one large GPU mostly idle. Check your card is on NVIDIA's supported list, choose slice sizes from the memory each model needs with headroom, and ask your scheduler for slices rather than whole cards.",
+ "words": "mig gpu slicing partition share graphics isolation fractional gpu nvidia",
+ "image": "pictures/mig-gpu.svg",
+ "url": "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/latest/introduction.html",
+ "links": [
+  "multi-gpu",
+  "gpu-memory",
+  "gpu-rental"
+ ],
+ "colour": "#74a9f7"
+}

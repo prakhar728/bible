@@ -1,0 +1,39 @@
+{
+ "id": "cube-semantic",
+ "topic": "bi-dashboards",
+ "name": "Cube",
+ "when": "either",
+ "say": "Same numbers in my app and in our charts",
+ "what": "An open-source layer that holds metric definitions once and serves them to apps, BI tools and AI through SQL and web APIs. It draws no charts itself, so you still need something on top.",
+ "tell": "Define measures, dimensions, joins and access rules in Cube’s data model and have every app and chart ask Cube, not the database. Never expose development mode to the internet: it switches off sign-in checks. Keep it updated: serious holes were fixed in December 2026.",
+ "words": "cube dev cube js headless bi api",
+ "image": "pictures/cube-semantic.svg",
+ "links": [
+  "semantic-layer",
+  "embedded-analytics",
+  "metric-definition"
+ ],
+ "url": "https://github.com/cube-js/cube",
+ "pick": "Pick this when your own app must show the same figures as BI.",
+ "ready": [
+  {
+   "name": "Cube Core",
+   "by": "Cube",
+   "url": "https://docs.cube.dev",
+   "code": "https://github.com/cube-js/cube",
+   "licence": "Apache-2.0",
+   "note": "Server is Apache-2.0; client parts MIT."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How do you keep it fast?",
+   "of": [
+    "pre-aggregation",
+    "materialized-view"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

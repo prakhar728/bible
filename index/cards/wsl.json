@@ -1,0 +1,28 @@
+{
+ "id": "wsl",
+ "topic": "linux-terminal",
+ "name": "WSL",
+ "when": "either",
+ "say": "Run Linux inside my Windows PC",
+ "what": "Windows Subsystem for Linux: a real Linux, Ubuntu by default, running alongside Windows with its own terminal. Files are much slower when a project sits on the other side.",
+ "tell": "Install with wsl --install in an administrator PowerShell, then restart. Keep projects you work on with Linux tools inside the Linux file system (such as ~/code), not under /mnt/c. Commands there are Linux ones.",
+ "words": "windows subsystem for linux ubuntu on windows virtual wsl2 dual boot",
+ "image": "pictures/wsl.svg",
+ "links": [
+  "powershell",
+  "container"
+ ],
+ "pick": "Pick this on Windows when your tools expect Linux.",
+ "url": "https://learn.microsoft.com/en-us/windows/wsl/about",
+ "next": [
+  {
+   "ask": "What installs tools inside it?",
+   "of": [
+    "apt",
+    "homebrew"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

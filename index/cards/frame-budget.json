@@ -1,0 +1,28 @@
+{
+ "id": "frame-budget",
+ "topic": "motion-deep",
+ "name": "Frame budget",
+ "when": "later",
+ "say": "How long can each frame take to draw?",
+ "what": "The time between two screen refreshes: about 16.7 milliseconds at 60 per second, and less on faster screens. The browser needs part of it, so your work gets even less.",
+ "tell": "At 60 frames per second aim to keep your work for each frame under about 10 ms, and halve that for 120. Measure on a slow device with a performance profiler before optimising. Split long work into pieces or move it off the main thread.",
+ "words": "sixteen milliseconds 60fps 120hz time per frame performance limit",
+ "image": "pictures/frame-budget.svg",
+ "links": [
+  "frame-rate",
+  "jank",
+  "request-animation-frame"
+ ],
+ "url": "https://web.dev/articles/rendering-performance",
+ "next": [
+  {
+   "ask": "What eats the time?",
+   "of": [
+    "layout-thrashing",
+    "long-task"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#ee8db6"
+}

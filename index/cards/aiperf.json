@@ -1,0 +1,29 @@
+{
+ "id": "aiperf",
+ "topic": "ai-serving",
+ "name": "AIPerf",
+ "when": "either",
+ "say": "Measure how fast my model server answers",
+ "what": "NVIDIA's open-source benchmarking tool for generative AI servers. It runs chosen numbers of users or request rates against any supported server and reports latency and tokens per second. Its numbers mean little unless the test looks like your traffic.",
+ "tell": "Run AIPerf against a test copy with your own request mix and concurrency. Note the model, hardware and server settings with each result, repeat runs, and compare like with like.",
+ "words": "ai perf genai-perf successor latency throughput report nvidia tool",
+ "image": "pictures/aiperf.svg",
+ "url": "https://github.com/ai-dynamo/aiperf",
+ "links": [
+  "load-test-llm",
+  "guidellm",
+  "tokens-per-second"
+ ],
+ "pick": "Pick this for detailed latency reports at set concurrency.",
+ "ready": [
+  {
+   "name": "AIPerf",
+   "by": "NVIDIA (ai-dynamo)",
+   "url": "https://github.com/ai-dynamo/aiperf",
+   "code": "https://github.com/ai-dynamo/aiperf",
+   "licence": "Apache-2.0",
+   "note": "Command line, with live display."
+  }
+ ],
+ "colour": "#74a9f7"
+}

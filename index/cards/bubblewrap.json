@@ -1,0 +1,24 @@
+{
+ "id": "bubblewrap",
+ "topic": "device-hardening",
+ "name": "Bubblewrap",
+ "when": "either",
+ "say": "Build a little cell for one Linux command",
+ "what": "A small Linux tool that starts a program seeing only the folders you hand it. It is a building block: how safe the box is depends entirely on the options you pass.",
+ "tell": "Run the command with bwrap, binding only the folders it needs, read-only where possible. Add --unshare-net if it needs no network and --new-session to stop it typing into your terminal. Never bind the whole home folder.",
+ "words": "bwrap linux sandbox command namespaces unprivileged box run safely",
+ "image": "pictures/bubblewrap.svg",
+ "url": "https://github.com/containers/bubblewrap",
+ "colour": "#56c7c0",
+ "pick": "Pick this on Linux to build your own tight box by hand.",
+ "links": [
+  "firejail",
+  "nsjail",
+  "landlock"
+ ],
+ "try": {
+  "off": "pictures/bubblewrap-off.svg",
+  "on": "pictures/bubblewrap-on.svg",
+  "see": "The same program reaching for your files. On, the box stops it."
+ }
+}

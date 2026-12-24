@@ -1,0 +1,40 @@
+{
+ "id": "rill",
+ "topic": "bi-dashboards",
+ "name": "Rill",
+ "when": "either",
+ "say": "Slice millions of rows without waiting",
+ "what": "A BI tool where dashboards are code files over a fast analytics database, DuckDB or ClickHouse. Built for flicking through figures over time. The local tool is open source; sharing goes through its hosted cloud.",
+ "tell": "Describe the data model, measures and dimensions in Rill’s YAML and SQL files, keep them in git, and check the dashboard locally before deploying. Set access policies before sharing, and check current cloud pricing.",
+ "words": "fast dashboard time series explore code",
+ "image": "pictures/rill.svg",
+ "links": [
+  "duckdb",
+  "clickhouse",
+  "bi-as-code"
+ ],
+ "url": "https://github.com/rilldata/rill",
+ "pick": "Pick this for quick slicing of big event data, defined in code.",
+ "ready": [
+  {
+   "name": "Rill",
+   "by": "Rill Data",
+   "url": "https://docs.rilldata.com",
+   "code": "https://github.com/rilldata/rill",
+   "licence": "Apache-2.0",
+   "note": "DuckDB or ClickHouse. Cloud hosting extra."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "data-freshness",
+    "public-dashboard-link",
+    "dashboard-sprawl"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

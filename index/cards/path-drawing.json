@@ -1,0 +1,34 @@
+{
+ "id": "path-drawing",
+ "topic": "motion-deep",
+ "name": "Line drawing animation",
+ "when": "either",
+ "say": "Make the line draw itself",
+ "what": "An SVG outline appears as if a pen were tracing it, by sliding a dash as long as the line. It suits signatures, ticks and diagrams. Filled shapes have no line to trace.",
+ "tell": "Give the SVG path pathLength=\"1\", set stroke-dasharray to 1 and animate stroke-dashoffset from 1 to 0. Use a stroke, not a fill. Show the finished drawing at once for reduced motion. Libraries: GSAP DrawSVG, Motion pathLength, Anime.js createDrawable.",
+ "words": "stroke dasharray dashoffset signature handwriting outline trace pen draw on",
+ "image": "pictures/path-drawing.svg",
+ "links": [
+  "svg",
+  "morphing",
+  "motion-path"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/pathLength",
+ "try": {
+  "off": "pictures/path-drawing-off.svg",
+  "on": "pictures/path-drawing-on.svg",
+  "see": "The house is traced stroke by stroke instead of just sitting there."
+ },
+ "next": [
+  {
+   "ask": "Which tool?",
+   "of": [
+    "css-keyframes",
+    "gsap",
+    "motion-library",
+    "anime-js"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

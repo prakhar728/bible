@@ -1,0 +1,23 @@
+{
+ "id": "curve-fitting",
+ "topic": "maths-tools",
+ "name": "Curve fitting (maths)",
+ "when": "either",
+ "say": "Find the curve that follows my dots",
+ "what": "Picks a formula and adjusts its numbers until the curve runs close to your data. A very bendy curve can hit every dot and still predict badly, especially beyond the data.",
+ "tell": "Pick a curve shape from what you know about the data, fit by least squares (SciPy: curve_fit, with a starting guess p0), plot the leftovers, and do not trust values outside the range you measured.",
+ "words": "least squares best fit model data points regression smooth line",
+ "image": "pictures/curve-fitting.svg",
+ "url": "https://en.wikipedia.org/wiki/Curve_fitting",
+ "colour": "#74a9f7",
+ "try": {
+  "off": "pictures/curve-fitting-off.svg",
+  "on": "pictures/curve-fitting-on.svg",
+  "see": "Same dots. On, one curve runs through the middle of them."
+ },
+ "links": [
+  "regression-line",
+  "overfitting-strategy",
+  "scipy"
+ ]
+}

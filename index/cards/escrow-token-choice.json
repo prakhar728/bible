@@ -1,0 +1,37 @@
+{
+ "id": "escrow-token-choice",
+ "topic": "work-escrow",
+ "name": "Which money it holds",
+ "when": "now",
+ "say": "Should it hold dollars or crypto?",
+ "what": "The contract can hold the chain’s own coin or a token such as a dollar stablecoin. Coin prices swing while work goes on. Some stablecoins can freeze an address, including the contract’s.",
+ "tell": "For priced jobs, start with a well-known stablecoin and accept only listed token addresses, never any token the user pastes. Record what actually arrived, since some tokens take a fee on transfer. Tell users the issuer may pause or block transfers.",
+ "words": "currency coin choice tether eth sol price volatility pay in dollars",
+ "image": "pictures/escrow-token-choice.svg",
+ "links": [
+  "stablecoin",
+  "weird-erc20",
+  "stablecoin-payment"
+ ],
+ "url": "https://github.com/d-xo/weird-erc20",
+ "next": [
+  {
+   "ask": "Which dollar coin?",
+   "of": [
+    "usdc",
+    "crypto-backed-stablecoin"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "weird-erc20",
+    "blacklist-function",
+    "freeze-authority",
+    "depeg"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "activation-steering",
+ "topic": "how-ai-works",
+ "name": "Activation steering",
+ "aka": [
+  "Activation engineering"
+ ],
+ "when": "later",
+ "say": "Turn one idea up inside the model",
+ "what": "While the model runs, a chosen direction is added to its internal numbers, pushing it towards a topic or tone without retraining. It can change other things you didn’t ask for.",
+ "tell": "This needs a model whose internals you can reach, so an open-weight one run yourself. Build the direction from contrasting examples, try several strengths and layers, and measure both the wanted change and the damage to ordinary answers.",
+ "words": "steering vector control dial features golden gate representation engineering",
+ "image": "pictures/activation-steering.svg",
+ "try": {
+  "off": "pictures/activation-steering-off.svg",
+  "on": "pictures/activation-steering-on.svg",
+  "see": "Same question. On, the bridge dial is up and the answer drifts to bridges."
+ },
+ "links": [
+  "interpretability",
+  "sparse-autoencoder",
+  "system-prompt"
+ ],
+ "url": "https://arxiv.org/abs/2308.10248",
+ "seen": "Golden Gate Claude kept bringing up the bridge.",
+ "ready": [
+  {
+   "name": "repeng",
+   "by": "vgel",
+   "url": "https://vgel.me/posts/representation-engineering/",
+   "code": "https://github.com/vgel/repeng",
+   "licence": "MIT",
+   "note": "Python. Make steering vectors."
+  }
+ ],
+ "colour": "#ee8db6"
+}

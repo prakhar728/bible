@@ -1,0 +1,22 @@
+{
+ "id": "gan",
+ "topic": "how-ai-works",
+ "name": "GAN",
+ "aka": [
+  "Generative adversarial network"
+ ],
+ "when": "either",
+ "say": "A forger and a detective train each other",
+ "what": "One network makes fakes and another tries to spot them, and each improves by trying to beat the other. Training can be unstable, or end up making the same few things.",
+ "tell": "Train a generator and a discriminator in turns. Look at many random samples during training to catch repeats, and keep checkpoints. For new image features, compare with a pretrained diffusion model before training a GAN from nothing.",
+ "words": "generative adversarial fake faces deepfake forger critic discriminator",
+ "image": "pictures/gan.svg",
+ "links": [
+  "diffusion-model",
+  "autoencoder",
+  "image-generation"
+ ],
+ "url": "https://developers.google.com/machine-learning/gan/gan_structure",
+ "pick": "Makes a picture in one pass, but training can be touchy.",
+ "colour": "#ee8db6"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "maven",
+ "topic": "java-dotnet-php",
+ "name": "Maven",
+ "when": "either",
+ "say": "Build my Java app and fetch its libraries",
+ "what": "A Java build tool: you list your libraries and plugins in an XML file called pom.xml, and one command downloads, compiles, tests and packages. Predictable and widely known. The XML gets long.",
+ "tell": "Java: add a pom.xml, commit the Maven Wrapper (mvnw) so everyone builds with the same Maven, run ./mvnw verify in CI, and pin library and plugin versions. Maven 4 was still a preview in December 2026.",
+ "words": "build tool pom dependencies package libraries mvn central mvnw",
+ "image": "pictures/maven.svg",
+ "aka": [
+  "Apache Maven"
+ ],
+ "url": "https://maven.apache.org/what-is-maven.html",
+ "pick": "Pick this for plain, predictable Java builds that others know.",
+ "links": [
+  "maven-gradle",
+  "jar-file",
+  "junit"
+ ],
+ "ready": [
+  {
+   "name": "Apache Maven",
+   "by": "Apache Software Foundation",
+   "url": "https://maven.apache.org",
+   "code": "https://github.com/apache/maven",
+   "licence": "Apache-2.0",
+   "note": "Java builds. Comes with a wrapper script."
+  }
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "Tired of repetitive Java code?",
+   "of": [
+    "lombok",
+    "java-record"
+   ],
+   "maybe": true
+  }
+ ]
+}

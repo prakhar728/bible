@@ -1,0 +1,24 @@
+{
+ "id": "xrpl-trust-line",
+ "topic": "more-chains-deep",
+ "name": "XRPL trust line",
+ "when": "either",
+ "say": "Say yes before anyone can send me a token",
+ "what": "On the XRP Ledger an account agrees to hold an issued token by opening a line to its issuer, with a limit. Nobody can push tokens at you. Lines can raise the XRP you must keep set aside.",
+ "tell": "Before sending an issued token, check the receiver has a trust line for that currency and issuer, with enough limit; if not, ask them to sign a TrustSet. Always show the issuer, since anyone can reuse a currency code, and allow for the extra reserve.",
+ "words": "trustline trustset issued currency opt in issuer limit ripplestate iou",
+ "image": "pictures/xrpl-trust-line.svg",
+ "url": "https://xrpl.org/docs/concepts/tokens/fungible-tokens/trust-line-tokens",
+ "links": [
+  "xrpl-mpt",
+  "xrpl-reserve",
+  "trustline-stellar"
+ ],
+ "pick": "Pick this for tokens that must trade on the built-in exchange.",
+ "try": {
+  "off": "pictures/xrpl-trust-line-off.svg",
+  "on": "pictures/xrpl-trust-line-on.svg",
+  "see": "Off, there is no line and the coin bounces. On, you agreed first, so it arrives."
+ },
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "hbar-decimals",
+ "topic": "more-chains-deep",
+ "name": "HBAR decimals",
+ "when": "now",
+ "say": "Why is my HBAR amount wildly wrong?",
+ "what": "Inside Hedera, including inside contracts, HBAR has 8 decimal places. Ethereum-style wallets and libraries see 18. Mix them up and values are off by ten billion.",
+ "tell": "Treat msg.value and balances inside Solidity as tinybars (8 decimals), and amounts sent through the JSON-RPC relay with ethers or viem as 18 decimals. SDKs use tinybars, and function arguments are not converted for you. Never write 1 ether in a contract to mean 1 HBAR. Test conversions.",
+ "words": "tinybar weibar wrong amount msg.value 8 18 places parseether units",
+ "image": "pictures/hbar-decimals.svg",
+ "url": "https://docs.hedera.com/evm/differences/hbar-decimals",
+ "links": [
+  "hedera-app",
+  "bigint-units",
+  "solidity"
+ ],
+ "try": {
+  "off": "pictures/hbar-decimals-off.svg",
+  "on": "pictures/hbar-decimals-on.svg",
+  "see": "Off, 8 places are read as 18 and the value shrinks. On, it is converted."
+ },
+ "colour": "#74a9f7"
+}

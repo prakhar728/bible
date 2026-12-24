@@ -1,0 +1,22 @@
+{
+ "id": "system-integrity-protection",
+ "topic": "device-hardening",
+ "name": "Mac system protection",
+ "when": "either",
+ "say": "Even admin can’t change Mac system files",
+ "what": "Apple calls it System Integrity Protection, or SIP. It keeps protected system files read-only, even to the all-powerful root account, so bad software with your password still can't rewrite them.",
+ "tell": "Leave SIP on (check with csrutil status). If an installer or tutorial asks you to disable it, treat that as a warning sign. Developers who must turn it off should use a test machine and turn it back on.",
+ "words": "sip rootless csrutil macos protected folders disable recovery root cannot modify",
+ "image": "pictures/system-integrity-protection.svg",
+ "url": "https://support.apple.com/en-us/102149",
+ "colour": "#56c7c0",
+ "links": [
+  "immutable-os",
+  "secure-boot"
+ ],
+ "try": {
+  "off": "pictures/system-integrity-protection-off.svg",
+  "on": "pictures/system-integrity-protection-on.svg",
+  "see": "A program with admin rights edits a system file. On, it can’t."
+ }
+}

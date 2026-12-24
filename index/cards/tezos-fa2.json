@@ -1,0 +1,35 @@
+{
+ "id": "tezos-fa2",
+ "topic": "more-chains-deep",
+ "name": "Tezos FA2 token",
+ "when": "either",
+ "say": "The token standard wallets on Tezos expect",
+ "what": "One contract interface for coins, NFTs or many token types together, each with an ID. An owner can name an operator, such as a marketplace, who may then move any amount of that token.",
+ "tell": "Follow FA2 (TZIP-12) with a reviewed library or template so wallets recognise the token, use ID 0 if there is only one, and add metadata. Show users when they are adding an operator, and let them remove it afterwards.",
+ "words": "fa2 tzip-12 multi  marketplace standard fa1.2 xtz",
+ "image": "pictures/tezos-fa2.svg",
+ "url": "https://docs.tezos.com/architecture/tokens/FA2",
+ "links": [
+  "tezos-app",
+  "ligo",
+  "erc-1155"
+ ],
+ "next": [
+  {
+   "ask": "Which contract language?",
+   "of": [
+    "ligo",
+    "smartpy"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "tronbox",
+ "topic": "more-chains-deep",
+ "name": "TronBox",
+ "when": "either",
+ "say": "Compile, test and ship my TRON contract",
+ "what": "The command line toolkit for Solidity contracts on TRON: compile, run JavaScript tests against a local node, and deploy with scripts. TRON behaves a little differently from Ethereum, so test with its tools.",
+ "tell": "Set up a TronBox project, write JavaScript tests for every public function and failure, run them on its local node, then deploy with a migration script to a TRON test network. Keep private keys in environment variables, never in the repository.",
+ "words": "trx deploy truffle like tvm tooling compile migrate",
+ "image": "pictures/tronbox.svg",
+ "url": "https://tronbox.io/docs/",
+ "links": [
+  "tron-app",
+  "tronweb",
+  "testnet-faucet"
+ ],
+ "next": [
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "smart-contract-audit",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "How will you ship it?",
+   "of": [
+    "testnet-faucet",
+    "mainnet-launch-checklist"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

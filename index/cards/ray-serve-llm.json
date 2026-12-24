@@ -1,0 +1,29 @@
+{
+ "id": "ray-serve-llm",
+ "topic": "ai-serving",
+ "name": "Ray Serve LLM",
+ "when": "either",
+ "say": "Scale my model server with Python",
+ "what": "A part of the Ray framework that deploys language models with an OpenAI-style API, using engines such as vLLM or SGLang across several machines. It adds autoscaling and routing, and also a cluster you have to operate.",
+ "tell": "Install ray[llm] and describe each model in an LLMConfig with minimum and maximum replicas. Try it on one GPU first. Use Ray 2.61 or newer, where login tokens are on by default, and still keep the cluster and dashboard private: whoever gets in can run code.",
+ "words": "anyscale ray llm serving deployment multi node autoscale framework",
+ "image": "pictures/ray-serve-llm.svg",
+ "url": "https://docs.ray.io/en/latest/serve/llm/index.html",
+ "links": [
+  "model-replicas",
+  "vllm",
+  "llm-d"
+ ],
+ "pick": "Pick this if your team writes Python or already uses Ray.",
+ "ready": [
+  {
+   "name": "Ray",
+   "by": "Ray project",
+   "url": "https://docs.ray.io/en/latest/serve/llm/index.html",
+   "code": "https://github.com/ray-project/ray",
+   "licence": "Apache-2.0",
+   "note": "Python. Use 2.61+ and keep it private."
+  }
+ ],
+ "colour": "#74a9f7"
+}

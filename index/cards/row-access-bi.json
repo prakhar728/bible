@@ -1,0 +1,38 @@
+{
+ "id": "row-access-bi",
+ "topic": "bi-dashboards",
+ "name": "Row access in dashboards",
+ "when": "later",
+ "say": "Each manager should see only their region",
+ "what": "One dashboard shows each viewer only their own rows. The rule must live where the data is served, because a filter the viewer can change or remove protects nothing. Exports need it too.",
+ "tell": "Set a rule per user or group in the BI tool or database, never just a dashboard filter. Deny by default, sign in as two different viewers to test, and check totals, drill-downs, exports and public links. Admins and editors may bypass the rule (Power BI applies it only to Viewers). Metabase: row security needs a paid Pro or Enterprise plan.",
+ "words": "row level security rls bi filter by viewer email data territory permissions",
+ "image": "pictures/row-access-bi.svg",
+ "links": [
+  "row-level-security",
+  "roles-and-permissions",
+  "embedded-analytics"
+ ],
+ "url": "https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security",
+ "try": {
+  "off": "pictures/row-access-bi-off.svg",
+  "on": "pictures/row-access-bi-on.svg",
+  "see": "One table, one viewer. On, only the viewer's own rows come through."
+ },
+ "next": [
+  {
+   "ask": "Which tool will enforce it?",
+   "of": [
+    "power-bi",
+    "superset",
+    "looker-studio",
+    "looker",
+    "tableau",
+    "cube-semantic",
+    "rill",
+    "metabase"
+   ]
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "metric-definition",
+ "topic": "bi-dashboards",
+ "name": "Metric definition",
+ "when": "now",
+ "say": "What exactly counts as an active user?",
+ "what": "One written answer for each number: what is counted, what is left out, over what time, and who decides. Without it two teams get two honest but different figures. Agreeing is the hard part.",
+ "tell": "For each key number write its plain name, formula, date column, time zone, what is excluded (tests, refunds) and one owner. Keep it next to the code that computes it and show it beside the number on the dashboard.",
+ "words": "kpi definition numbers dont match what counts meaning formula owner",
+ "image": "pictures/metric-definition.svg",
+ "links": [
+  "semantic-layer",
+  "data-dictionary"
+ ],
+ "url": "https://docs.cloud.google.com/looker/docs/what-is-lookml",
+ "try": {
+  "off": "pictures/metric-definition-off.svg",
+  "on": "pictures/metric-definition-on.svg",
+  "see": "Two people count the same users. On, one written rule makes them agree."
+ },
+ "next": [
+  {
+   "ask": "Where will the formula live?",
+   "of": [
+    "lightdash",
+    "cube-semantic",
+    "looker",
+    "rill"
+   ]
+  },
+  {
+   "ask": "What still makes numbers differ?",
+   "of": [
+    "time-zone",
+    "incomplete-period",
+    "data-freshness"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

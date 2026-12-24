@@ -1,0 +1,23 @@
+{
+ "id": "softmax",
+ "topic": "how-ai-works",
+ "name": "Softmax",
+ "when": "later",
+ "say": "Turn raw scores into percentages",
+ "what": "It turns any list of scores into shares that add up to 100%, with the biggest score getting the biggest share. A high share means the model favours it, not that it is right.",
+ "tell": "Use the library’s softmax, and for training use a loss that takes the raw scores (logits), which avoids overflow. Don’t show these shares to users as confidence unless you have checked them against how often the model is right.",
+ "words": "probabilities logits scores add up to one confidence normalise last layer",
+ "image": "pictures/softmax.svg",
+ "try": {
+  "off": "pictures/softmax-off.svg",
+  "on": "pictures/softmax-on.svg",
+  "see": "Same three scores: 3, 2 and 1. On, they become shares of one whole."
+ },
+ "links": [
+  "next-token",
+  "temperature",
+  "classification"
+ ],
+ "url": "https://developers.google.com/machine-learning/crash-course/neural-networks/multi-class",
+ "colour": "#ee8db6"
+}

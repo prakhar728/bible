@@ -1,0 +1,29 @@
+{
+ "id": "looker",
+ "topic": "bi-dashboards",
+ "name": "Looker",
+ "when": "either",
+ "say": "Company-wide charts with the maths in code",
+ "what": "Google Cloud’s paid BI platform. Analysts describe tables and measures in its own language, LookML, and everyone builds charts from that model. It takes someone to write and look after it.",
+ "tell": "Model the tables in LookML: dimensions, measures and joins, one definition each, kept in git and reviewed. Let business users explore only those models. Check the current price with Google before choosing it.",
+ "words": "bi lookml governed enterprise platform modelling",
+ "image": "pictures/looker.svg",
+ "links": [
+  "semantic-layer",
+  "looker-studio"
+ ],
+ "url": "https://docs.cloud.google.com/looker/docs/what-is-lookml",
+ "pick": "Pick this for one governed model across a big company, with budget.",
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "data-freshness",
+    "public-dashboard-link",
+    "dashboard-sprawl"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "apparmor",
+ "topic": "device-hardening",
+ "name": "AppArmor",
+ "when": "either",
+ "say": "Fence in that one program on Linux",
+ "what": "A Linux guard that gives a program its own list of files and powers, enforced by the kernel. If the program is hijacked it stays inside the list. Programs with no profile aren't held back.",
+ "tell": "Keep AppArmor on. Write or enable a profile for each service that faces the network, run it in complain mode first, read the denial log, then switch to enforce. Don't switch AppArmor off to fix one error.",
+ "words": "linux security module profile confine program mac ubuntu denied permission complain mode",
+ "image": "pictures/apparmor.svg",
+ "url": "https://apparmor.net/",
+ "colour": "#56c7c0",
+ "pick": "Pick this on Ubuntu, where it is already part of the system.",
+ "links": [
+  "selinux",
+  "mandatory-access-control",
+  "landlock"
+ ]
+}

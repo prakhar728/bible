@@ -1,0 +1,23 @@
+{
+ "id": "tron-permission",
+ "topic": "more-chains-deep",
+ "name": "TRON account permissions",
+ "when": "now",
+ "say": "I can see my TRX but I can’t send it",
+ "what": "A TRON account lists which keys may sign, split into owner and active permissions. It enables shared control, but scammers trick people into an update that hands control to someone else.",
+ "tell": "Treat AccountPermissionUpdate as dangerous: never request it quietly, show in plain words who will control the account afterwards, and require a second confirmation. For teams, use a threshold that survives one lost key, and test it on a test network first.",
+ "words": "trx scam owner permission active permission hijack stuck funds tronlink",
+ "image": "pictures/tron-permission.svg",
+ "url": "https://developers.tron.network/docs/multi-signature",
+ "links": [
+  "multisig",
+  "wallet-drainer",
+  "tron-app"
+ ],
+ "try": {
+  "off": "pictures/tron-permission-off.svg",
+  "on": "pictures/tron-permission-on.svg",
+  "see": "Same coins on screen. On, after a sneaky update the key is theirs: you can’t send."
+ },
+ "colour": "#74a9f7"
+}

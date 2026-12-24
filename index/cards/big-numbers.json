@@ -1,0 +1,30 @@
+{
+ "id": "big-numbers",
+ "topic": "maths-tools",
+ "name": "Very big numbers",
+ "when": "either",
+ "say": "My huge number comes out slightly wrong",
+ "what": "Ordinary JavaScript numbers are exact for whole numbers only up to 9,007,199,254,740,991. Beyond that use big integers, which keep every digit but are slower and need care.",
+ "tell": "Keep large IDs as strings. For exact whole-number maths use BigInt in JavaScript (do not mix it with Number, and convert to text for JSON); Python int is already unlimited.",
+ "words": "bigint arbitrary precision overflow integer limit large ids digits lost",
+ "image": "pictures/big-numbers.svg",
+ "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt",
+ "colour": "#74a9f7",
+ "aka": [
+  "Arbitrary precision"
+ ],
+ "ready": [
+  {
+   "name": "decimal.js",
+   "by": "Michael Mclaughlin",
+   "url": "https://mikemcl.github.io/decimal.js/",
+   "code": "https://github.com/MikeMcl/decimal.js",
+   "licence": "MIT",
+   "note": "Exact big decimals in JavaScript."
+  }
+ ],
+ "links": [
+  "floating-point",
+  "bigint-units"
+ ]
+}

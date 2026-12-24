@@ -1,0 +1,28 @@
+{
+ "id": "scala-sbt",
+ "topic": "java-dotnet-php",
+ "name": "sbt",
+ "when": "either",
+ "say": "Build and test my Scala project",
+ "what": "The long-standing build tool for Scala, which also builds Java. You write the build in Scala, and a ~ before a command reruns it on every save. It takes some learning, and sbt 2 differs from 1.",
+ "tell": "Scala: keep build.sbt small, set the version in project/build.properties, use the sbt shell with ~testQuick while working, and check plugins support your sbt major version. In sbt 2, test skips what hasn’t changed, so run testFull in CI.",
+ "words": "simple build tool compile test plugins build.sbt watch",
+ "image": "pictures/scala-sbt.svg",
+ "url": "https://www.scala-sbt.org/2.x/docs/en/",
+ "links": [
+  "scala",
+  "maven",
+  "maven-gradle"
+ ],
+ "ready": [
+  {
+   "name": "sbt",
+   "by": "sbt contributors",
+   "url": "https://www.scala-sbt.org",
+   "code": "https://github.com/sbt/sbt",
+   "licence": "Apache-2.0",
+   "note": "Scala and Java. 2.x is the latest line."
+  }
+ ],
+ "colour": "#a793f5"
+}

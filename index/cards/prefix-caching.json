@@ -1,0 +1,23 @@
+{
+ "id": "prefix-caching",
+ "topic": "ai-serving",
+ "name": "Prefix caching",
+ "when": "now",
+ "say": "Don't reread the same instructions each time",
+ "what": "When requests start with the same text, such as a long set of instructions, the server keeps the work done on that start and reuses it. Answers begin sooner. It does nothing for text that differs from the first word.",
+ "tell": "Put fixed text first (instructions, examples, shared documents) and changing text, such as the date and the question, last. Turn on prefix caching and watch the hit rate. With several customers on one server, give each a secret cache salt (vLLM: cache_salt).",
+ "words": "automatic prefix reuse shared beginning radix attention kv reuse hit rate fixed instructions",
+ "image": "pictures/prefix-caching.svg",
+ "url": "https://docs.vllm.ai/en/latest/design/prefix_caching/",
+ "links": [
+  "prompt-caching",
+  "kv-aware-routing",
+  "cache-salting"
+ ],
+ "try": {
+  "off": "pictures/prefix-caching-off.svg",
+  "on": "pictures/prefix-caching-on.svg",
+  "see": "Three questions, same long start. On, that start is read only once."
+ },
+ "colour": "#74a9f7"
+}

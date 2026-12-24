@@ -1,0 +1,27 @@
+{
+ "id": "residual-connection",
+ "topic": "how-ai-works",
+ "name": "Residual connection",
+ "aka": [
+  "Skip connection"
+ ],
+ "when": "later",
+ "say": "Let very deep networks still learn",
+ "what": "A shortcut adds a layer’s input back onto its output, so each layer only has to learn what to change. It helped make networks over a hundred layers deep trainable.",
+ "tell": "In a deep network, wrap each block as output = input + block(input). Make both sides the same shape, using a small projection if sizes differ. Keep the normalisation layer where the model design you follow puts it.",
+ "words": "skip connection shortcut resnet deep layers bypass highway add input back",
+ "image": "pictures/residual-connection.svg",
+ "try": {
+  "off": "pictures/residual-connection-off.svg",
+  "on": "pictures/residual-connection-on.svg",
+  "see": "Off, the signal fades layer by layer. On, a shortcut carries it past."
+ },
+ "links": [
+  "vanishing-gradient",
+  "layer-norm",
+  "transformer"
+ ],
+ "url": "https://arxiv.org/abs/1512.03385",
+ "pick": "The usual fix when a very deep stack won’t train.",
+ "colour": "#ee8db6"
+}

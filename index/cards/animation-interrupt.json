@@ -1,0 +1,33 @@
+{
+ "id": "animation-interrupt",
+ "topic": "motion-deep",
+ "name": "Interruptible animation",
+ "when": "now",
+ "say": "Let me change my mind halfway",
+ "what": "A new tap or drag takes over at once, and movement carries on from where the thing is now. Without it people wait for the animation to finish, or see it jump.",
+ "tell": "Never ignore input while something moves. Animate from the current on-screen value to the new target, not from the start. Use CSS transitions or springs for things people can reverse, such as drawers and toggles, rather than fixed keyframes.",
+ "words": "reverse cancel redirect midway responsive gesture toggle retarget",
+ "image": "pictures/animation-interrupt.svg",
+ "links": [
+  "velocity-handoff",
+  "drawer",
+  "duration"
+ ],
+ "url": "https://developer.apple.com/videos/play/wwdc2018/803/",
+ "try": {
+  "off": "pictures/animation-interrupt-off.svg",
+  "on": "pictures/animation-interrupt-on.svg",
+  "see": "Tapped halfway, the drawer turns back at once instead of finishing first."
+ },
+ "next": [
+  {
+   "ask": "How do you build it?",
+   "of": [
+    "css-transition",
+    "spring-in-code",
+    "motion-library"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

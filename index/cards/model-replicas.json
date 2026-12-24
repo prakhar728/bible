@@ -1,0 +1,31 @@
+{
+ "id": "model-replicas",
+ "topic": "ai-serving",
+ "name": "Model replicas",
+ "when": "later",
+ "say": "Run several copies so more people get in",
+ "what": "Run the same model several times, each copy on its own cards, and share requests between them. If one fails, the others carry on. Each copy needs its own full set of weights, so memory and cost grow with every one.",
+ "tell": "Give each replica its own GPUs, put a load balancer in front with a readiness check (vLLM: /health_generate), and roll updates one copy at a time. Plan for one copy to be missing and the rest still coping.",
+ "words": "data parallel copies of the model load balance several instances throughput high availability",
+ "image": "pictures/model-replicas.svg",
+ "url": "https://docs.vllm.ai/en/latest/serving/parallelism_scaling/",
+ "links": [
+  "lb",
+  "multi-gpu",
+  "kv-aware-routing"
+ ],
+ "pick": "Pick this when it fits, and you need more people served.",
+ "next": [
+  {
+   "ask": "What could manage the copies?",
+   "of": [
+    "ray-serve-llm",
+    "kserve",
+    "llm-d",
+    "nvidia-dynamo"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

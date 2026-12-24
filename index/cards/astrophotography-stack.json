@@ -1,0 +1,47 @@
+{
+ "id": "astrophotography-stack",
+ "topic": "space-and-physics",
+ "name": "Stacking star photos",
+ "when": "either",
+ "say": "Make my faint, grainy sky photos clear",
+ "what": "Lines up many photos of the same patch of sky and averages them, so random grain fades and faint things appear. It cannot rescue blurred or clouded frames.",
+ "tell": "Shoot many identical exposures, plus dark, flat and bias frames for calibration. Calibrate, align on the stars, then average with outlier rejection (such as sigma clipping) to remove satellite trails. Work on raw or FITS files and stretch brightness only afterwards. Tools: Siril, DeepSkyStacker. Never point a telescope or camera at the Sun without a proper solar filter over the front.",
+ "words": "astrophotography image noise reduction milky way deep sky exposures darks siril dss",
+ "image": "pictures/astrophotography-stack.svg",
+ "try": {
+  "off": "pictures/astrophotography-stack-off.svg",
+  "on": "pictures/astrophotography-stack-on.svg",
+  "see": "The same nebula. On, many frames are averaged and the grain melts away."
+ },
+ "aka": [
+  "Image stacking"
+ ],
+ "ready": [
+  {
+   "name": "DeepSkyStacker",
+   "by": "David C. Partridge and team",
+   "url": "https://github.com/deepskystacker/DSS",
+   "code": "https://github.com/deepskystacker/DSS",
+   "licence": "BSD-3-Clause",
+   "note": "Free stacker for star photos."
+  }
+ ],
+ "url": "https://siril.readthedocs.io/en/stable/preprocessing/stacking.html",
+ "links": [
+  "plate-solving",
+  "fits-image",
+  "spectroscopy"
+ ],
+ "next": [
+  {
+   "ask": "What do you want to find out?",
+   "of": [
+    "plate-solving",
+    "light-curve",
+    "spectroscopy"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

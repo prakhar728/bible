@@ -1,0 +1,24 @@
+{
+ "id": "dropout",
+ "topic": "how-ai-works",
+ "name": "Dropout",
+ "when": "later",
+ "say": "Stop it leaning on a few favourite neurons",
+ "what": "During training, random neurons are switched off at each step, so none can be relied on too much. It cuts down memorising. When the model is used, all of them are back.",
+ "tell": "Add it between layers with a modest rate, starting with about 0.1 to 0.5, and tune on held-back data. Make sure it is off when predicting (PyTorch: model.eval()). Don’t add it if the model is already underfitting.",
+ "words": "randomly switch off neurons regularisation memorising robust drop out",
+ "image": "pictures/dropout.svg",
+ "try": {
+  "off": "pictures/dropout-off.svg",
+  "on": "pictures/dropout-on.svg",
+  "see": "On, different neurons sit out each moment, so the others must pull weight."
+ },
+ "links": [
+  "overfitting",
+  "early-stopping",
+  "data-augmentation"
+ ],
+ "url": "https://jmlr.org/papers/v15/srivastava14a.html",
+ "pick": "A cheap guard when the network learns its examples by heart.",
+ "colour": "#ee8db6"
+}

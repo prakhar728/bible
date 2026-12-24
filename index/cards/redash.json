@@ -1,0 +1,39 @@
+{
+ "id": "redash",
+ "topic": "bi-dashboards",
+ "name": "Redash",
+ "when": "either",
+ "say": "Write a query, chart it, share the link",
+ "what": "An open-source web app where SQL writers save queries, turn them into charts and collect them on dashboards. You host it. It suits people who write SQL more than people who drag and drop.",
+ "tell": "Host Redash version 26.9.0 or newer (it fixes serious holes) and connect it with a read-only database account. Name each query clearly, schedule refreshes and set alerts. Turn public links off unless needed (REDASH_DISABLE_PUBLIC_URLS=true).",
+ "words": "dashboard open source query editor share results self hosted alerts",
+ "image": "pictures/redash.svg",
+ "links": [
+  "metabase",
+  "superset"
+ ],
+ "url": "https://redash.io/help/",
+ "pick": "Pick this if your team writes SQL and wants something simple.",
+ "ready": [
+  {
+   "name": "Redash",
+   "by": "Redash community",
+   "url": "https://redash.io/help/",
+   "code": "https://github.com/getredash/redash",
+   "licence": "BSD-2-Clause",
+   "note": "Self-hosted web app. Many databases."
+  }
+ ],
+ "next": [
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "data-freshness",
+    "public-dashboard-link",
+    "dashboard-sprawl"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

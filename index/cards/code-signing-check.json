@@ -1,0 +1,26 @@
+{
+ "id": "code-signing-check",
+ "topic": "device-hardening",
+ "name": "Signed programs",
+ "when": "either",
+ "say": "Did this program really come from them?",
+ "what": "Looking at a program's digital signature before trusting it: who signed it, and whether it changed since. A valid signature names a publisher. It doesn't prove the program is kind.",
+ "tell": "Before running a download, check the signature and that the publisher is the one you expect (Windows: file Properties, Digital Signatures or Get-AuthenticodeSignature; macOS: codesign --verify and spctl). Get software from the maker's own site.",
+ "words": "verify signature publisher unsigned download authentic tampered check exe",
+ "image": "pictures/code-signing-check.svg",
+ "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/get-authenticodesignature",
+ "colour": "#56c7c0",
+ "links": [
+  "code-signing",
+  "checksum"
+ ],
+ "next": [
+  {
+   "ask": "What checks it for you?",
+   "of": [
+    "macos-gatekeeper",
+    "smart-app-control"
+   ]
+  }
+ ]
+}

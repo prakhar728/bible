@@ -1,0 +1,28 @@
+{
+ "id": "kill-process",
+ "topic": "linux-terminal",
+ "name": "Stop a program",
+ "when": "now",
+ "say": "It’s stuck and won’t close",
+ "what": "First press Ctrl+C. If that fails, kill asks the program with that process number to quit. Adding -9 forces it, with no chance to save or tidy up.",
+ "tell": "Try Ctrl+C, then find the process number (ps, or lsof for a port) and run kill PID. Wait a moment, and use kill -9 PID only if it will not stop. Look first: ps -p PID shows the name; unsaved work is lost. On Windows use Task Manager, or taskkill /PID with /F to force.",
+ "words": "kill frozen hung force quit end task ctrl c pid sigterm stop server",
+ "image": "pictures/kill-process.svg",
+ "ready": [
+  {
+   "name": "htop",
+   "by": "htop team",
+   "url": "https://htop.dev/",
+   "code": "https://github.com/htop-dev/htop",
+   "licence": "GPL-2.0",
+   "note": "Live list you can stop from. GPL."
+  }
+ ],
+ "links": [
+  "process",
+  "interrupt-signal",
+  "port-in-use"
+ ],
+ "url": "https://man7.org/linux/man-pages/man1/kill.1.html",
+ "colour": "#56c7c0"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "frankenphp",
+ "topic": "java-dotnet-php",
+ "name": "FrankenPHP",
+ "when": "either",
+ "say": "Run my PHP app without reloading it",
+ "what": "A PHP app server built on the Caddy web server. In worker mode your app starts once and stays in memory to answer requests, which is much faster. Anything left in static or global variables carries over to the next request.",
+ "tell": "PHP: serve the app with FrankenPHP (official Docker image or binary). Turn on worker mode only after checking for state kept between requests and memory leaks, restart workers after a set number of requests, and measure. Laravel: use Octane.",
+ "words": "worker mode app server fast octane long running keep in memory",
+ "image": "pictures/frankenphp.svg",
+ "try": {
+  "off": "pictures/frankenphp-off.svg",
+  "on": "pictures/frankenphp-on.svg",
+  "see": "The same requests. In worker mode the app is built once and stays standing."
+ },
+ "url": "https://frankenphp.dev/",
+ "pick": "Pick this for one modern PHP server with worker mode and HTTPS.",
+ "links": [
+  "php-fpm",
+  "laravel",
+  "reverse-proxy"
+ ],
+ "ready": [
+  {
+   "name": "FrankenPHP",
+   "by": "Kévin Dunglas and the PHP organisation",
+   "url": "https://frankenphp.dev",
+   "code": "https://github.com/php/frankenphp",
+   "licence": "MIT",
+   "note": "Built on Caddy. Docker image or binary."
+  }
+ ],
+ "colour": "#a793f5",
+ "next": [
+  {
+   "ask": "Which PHP framework?",
+   "of": [
+    "laravel",
+    "symfony"
+   ]
+  }
+ ]
+}

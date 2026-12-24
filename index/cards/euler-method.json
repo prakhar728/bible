@@ -1,0 +1,22 @@
+{
+ "id": "euler-method",
+ "topic": "space-and-physics",
+ "name": "Euler method",
+ "when": "either",
+ "say": "Just add speed to position every frame",
+ "what": "The simplest way to move things: work out the change now, take one step, repeat. It is easy and often good enough, but errors pile up and orbits or springs can gain energy.",
+ "tell": "For anything that bounces or orbits, update velocity first and then position with the new velocity (semi-implicit Euler), which keeps energy far steadier than the plain form. Use a fixed time step and halve it to check the answer.",
+ "words": "simplest integrator speed plus acceleration times dt update semi-implicit symplectic",
+ "image": "pictures/euler-method.svg",
+ "aka": [
+  "Forward Euler"
+ ],
+ "pick": "Easiest to write. Fine for games and first tries.",
+ "url": "https://en.wikipedia.org/wiki/Euler_method",
+ "links": [
+  "time-step",
+  "verlet-integration",
+  "rk4"
+ ],
+ "colour": "#a793f5"
+}

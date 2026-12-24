@@ -1,0 +1,23 @@
+{
+ "id": "freeze-animations",
+ "topic": "motion-deep",
+ "name": "Disabling animations",
+ "when": "later",
+ "say": "My screenshot tests fail on moving things",
+ "what": "Screenshot tests can catch a moving thing at a different moment each run. Test tools can freeze CSS and Web Animations first, but movement drawn by your own script may go on.",
+ "tell": "Stop motion before comparing pictures (Playwright: toHaveScreenshot disables CSS animations, transitions and Web Animations by default; Chromatic pauses CSS animations on the last frame). For script or canvas animation, add a test switch that shows the final state, or mask that area.",
+ "words": "freeze frozen screenshot visual testing flaky stable pixel compare",
+ "image": "pictures/freeze-animations.svg",
+ "links": [
+  "visual-regression-test",
+  "flaky-test",
+  "web-animations"
+ ],
+ "url": "https://playwright.dev/docs/api/class-pageassertions",
+ "try": {
+  "off": "pictures/freeze-animations-off.svg",
+  "on": "pictures/freeze-animations-on.svg",
+  "see": "Stopped, the two photos match; moving, they differ and the test fails."
+ },
+ "colour": "#ee8db6"
+}

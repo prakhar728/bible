@@ -1,0 +1,37 @@
+{
+ "id": "escrow-test-list",
+ "topic": "work-escrow",
+ "name": "Tests for an escrow",
+ "when": "now",
+ "say": "What should I check before real money?",
+ "what": "A list of cases to prove the contract pays the right person once, and only then. Happy-path tests miss the trouble: wrong caller, double release, late action, odd tokens. Tests don’t replace an audit.",
+ "tell": "Test every move from every state, as client, worker, arbiter and stranger. Test just before, at and after each deadline, double calls, a silent arbiter, part refunds and a failing transfer. Check that money held covers money still owed (unasked deposits can add more). Then get a review.",
+ "words": "testing scenarios edge cases audit before launch bugs",
+ "image": "pictures/escrow-test-list.svg",
+ "links": [
+  "invariant-testing",
+  "contract-invariant",
+  "smart-contract-audit"
+ ],
+ "next": [
+  {
+   "ask": "Which test tool?",
+   "of": [
+    "foundry",
+    "hardhat",
+    "litesvm",
+    "mollusk"
+   ]
+  },
+  {
+   "ask": "What else should you check?",
+   "of": [
+    "invariant-testing",
+    "fuzz-testing-contracts",
+    "smart-contract-audit"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

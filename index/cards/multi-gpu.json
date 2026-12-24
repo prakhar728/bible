@@ -1,0 +1,27 @@
+{
+ "id": "multi-gpu",
+ "topic": "ai-serving",
+ "name": "Multi-GPU serving",
+ "when": "later",
+ "say": "The model is too big for one card",
+ "what": "Use several graphics cards together: split one model across them so it fits, or give each card its own copy so more people are served. Splitting makes cards talk constantly, so two cards are rarely twice as fast.",
+ "tell": "If the model fits on one card, keep it on one. If not, split it across the cards in one machine first, and go to several machines only when that is not enough. Keep the traffic between machines on a private network: vLLM does not encrypt it.",
+ "words": "several graphics cards multiple gpus split model multi node distributed inference",
+ "image": "pictures/multi-gpu.svg",
+ "url": "https://docs.vllm.ai/en/latest/serving/parallelism_scaling/",
+ "links": [
+  "gpu-memory",
+  "llm-server",
+  "distributed-training"
+ ],
+ "next": [
+  {
+   "ask": "How will you use the cards?",
+   "of": [
+    "tensor-parallelism",
+    "model-replicas"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

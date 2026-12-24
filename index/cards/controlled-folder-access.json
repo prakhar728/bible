@@ -1,0 +1,23 @@
+{
+ "id": "controlled-folder-access",
+ "topic": "device-hardening",
+ "name": "Controlled folder access",
+ "when": "either",
+ "say": "Stop ransomware touching my documents",
+ "what": "A Windows Defender feature that lets only trusted apps change files in protected folders. It is off by default, needs Defender as the main antivirus, and can block honest programs too.",
+ "tell": "Turn on Controlled folder access, first in audit mode to see what it would block, then allow your real apps and switch to block. Keep separate backups anyway.",
+ "words": "protection windows defender protected folders unauthorised changes cfa",
+ "image": "pictures/controlled-folder-access.svg",
+ "url": "https://learn.microsoft.com/en-us/defender-endpoint/controlled-folder-access-overview",
+ "colour": "#56c7c0",
+ "links": [
+  "ransomware",
+  "backup",
+  "antivirus"
+ ],
+ "try": {
+  "off": "pictures/controlled-folder-access-off.svg",
+  "on": "pictures/controlled-folder-access-on.svg",
+  "see": "Ransomware reaches for your documents. On, it bounces off."
+ }
+}

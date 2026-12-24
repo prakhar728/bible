@@ -1,0 +1,23 @@
+{
+ "id": "context-length-limit",
+ "topic": "ai-serving",
+ "name": "Context length limit",
+ "when": "later",
+ "say": "Stop one giant request hogging the server",
+ "what": "A server setting for the longest text one request may use, prompt and answer together. Lowering it leaves room for more people and fewer stalls. Requests over the limit are refused, so your app must shorten or split them.",
+ "tell": "Set the limit to what your app really needs, not the model's maximum (vLLM: --max-model-len; llama-server: --ctx-size, shared between slots). Cap answer length too, check size before sending, and show a clear message when text is too long.",
+ "words": "model len ctx size maximum length server setting too long error cap input",
+ "image": "pictures/context-length-limit.svg",
+ "url": "https://docs.vllm.ai/en/latest/configuration/engine_args/",
+ "links": [
+  "context-window",
+  "max-output-tokens",
+  "gpu-memory"
+ ],
+ "try": {
+  "off": "pictures/context-length-limit-off.svg",
+  "on": "pictures/context-length-limit-on.svg",
+  "see": "One huge request arrives. On, it is turned back and the others keep their seats."
+ },
+ "colour": "#74a9f7"
+}

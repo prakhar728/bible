@@ -1,0 +1,27 @@
+{
+ "id": "verlet-integration",
+ "topic": "space-and-physics",
+ "name": "Verlet integration",
+ "when": "either",
+ "say": "Keep my orbit from drifting away",
+ "what": "Moves points using where they are and where they just were, or a matching velocity form. Over long runs orbits and springs keep their energy far better than with plain Euler.",
+ "tell": "Use velocity Verlet for orbits and particles: move position, compute the new acceleration, then update velocity with the average of old and new. Keep the step fixed. For ropes and cloth use position Verlet and then enforce link lengths a few times each step.",
+ "words": "stormer verlet integrator energy conserving symplectic rope physics position previous",
+ "image": "pictures/verlet-integration.svg",
+ "try": {
+  "off": "pictures/verlet-integration-off.svg",
+  "on": "pictures/verlet-integration-on.svg",
+  "see": "Same orbit, same step. On, the loop closes; off, it spirals out."
+ },
+ "aka": [
+  "Størmer–Verlet"
+ ],
+ "pick": "Pick this for long-running orbits, ropes and cloth.",
+ "url": "https://en.wikipedia.org/wiki/Verlet_integration",
+ "links": [
+  "euler-method",
+  "rk4",
+  "time-step"
+ ],
+ "colour": "#a793f5"
+}

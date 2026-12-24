@@ -1,0 +1,33 @@
+{
+ "id": "usbguard",
+ "topic": "device-hardening",
+ "name": "USBGuard",
+ "when": "either",
+ "say": "Only my own USB gadgets may connect",
+ "what": "A Linux program that allows or blocks USB devices by rules. A new gadget gets nothing until it is allowed. Set it up carelessly and you can block your own keyboard.",
+ "tell": "Back up first. With your keyboard and other needed devices plugged in, run usbguard generate-policy, review the rules, then enable the service. Keep another way in, such as SSH, while testing, and any disk recovery key somewhere else.",
+ "words": "linux usb whitelist unknown device policy control badusb defence stick",
+ "image": "pictures/usbguard.svg",
+ "url": "https://github.com/USBGuard/usbguard",
+ "colour": "#56c7c0",
+ "pick": "Pick this on Linux machines with exposed USB ports.",
+ "links": [
+  "usb-attack",
+  "usb-attack-defence"
+ ],
+ "ready": [
+  {
+   "name": "USBGuard",
+   "by": "USBGuard project",
+   "url": "https://usbguard.github.io/",
+   "code": "https://github.com/USBGuard/usbguard",
+   "licence": "GPL-2.0",
+   "note": "Linux. Rule-based. GPL."
+  }
+ ],
+ "try": {
+  "off": "pictures/usbguard-off.svg",
+  "on": "pictures/usbguard-on.svg",
+  "see": "A strange gadget is plugged in. On, the computer ignores it."
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "graalvm",
+ "topic": "java-dotnet-php",
+ "name": "GraalVM Native Image",
+ "when": "later",
+ "say": "Make my Java app start instantly",
+ "what": "Compiles Java ahead of time into a single program that starts in milliseconds and needs less memory, with no JVM. Builds are slow, and libraries that look up classes at runtime may need extra configuration.",
+ "tell": "Java: add the GraalVM Native Build Tools plugin for Maven or Gradle, or your framework’s native mode, and test the native program too. Supply reachability metadata for reflection. GraalVM releases on its own schedule, so check which Java it builds. Compare with the normal JVM build.",
+ "words": "aot ahead of time native compile fast startup binary serverless",
+ "image": "pictures/graalvm.svg",
+ "aka": [
+  "Native Image"
+ ],
+ "try": {
+  "off": "pictures/graalvm-off.svg",
+  "on": "pictures/graalvm-on.svg",
+  "see": "The same Java app starting. Native is ready at once; the JVM is still warming up."
+ },
+ "url": "https://www.graalvm.org/latest/introduction/",
+ "pick": "Pick this when Java start-up time and memory matter.",
+ "links": [
+  "jvm",
+  "cold-start",
+  "quarkus"
+ ],
+ "ready": [
+  {
+   "name": "GraalVM",
+   "by": "Oracle and contributors",
+   "url": "https://www.graalvm.org",
+   "code": "https://github.com/oracle/graal",
+   "licence": "GPL-2.0",
+   "note": "Community is GPL; Oracle’s has its own terms"
+  }
+ ],
+ "colour": "#a793f5"
+}

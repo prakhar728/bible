@@ -1,0 +1,33 @@
+{
+ "id": "roblox-datastore",
+ "topic": "game-mods",
+ "name": "Roblox data store",
+ "when": "now",
+ "say": "Keep my coins when I leave",
+ "what": "Roblox’s built-in saving. Server scripts write each player’s progress and read it back next visit. A save can fail, so catch errors and retry.",
+ "tell": "Save from server scripts only, with DataStoreService. Keep one key per player (built from UserId), use UpdateAsync, wrap calls in pcall, and save on leave and on shutdown. Test on a copy of the game, never the live data.",
+ "words": "roblox save progress datastoreservice persistence leaderstats rejoin",
+ "image": "pictures/roblox-datastore.svg",
+ "try": {
+  "off": "pictures/roblox-datastore-off.svg",
+  "on": "pictures/roblox-datastore-on.svg",
+  "see": "The player leaves and comes back. On, their gems are still there."
+ },
+ "url": "https://create.roblox.com/docs/cloud-services/data-stores",
+ "links": [
+  "save-game",
+  "roblox-remote-event",
+  "right-to-be-forgotten"
+ ],
+ "ready": [
+  {
+   "name": "ProfileStore",
+   "by": "loleris",
+   "url": "https://github.com/MadStudioRoblox/ProfileStore",
+   "code": "https://github.com/MadStudioRoblox/ProfileStore",
+   "licence": "Apache-2.0",
+   "note": "Session locking, so saves don’t clash."
+  }
+ ],
+ "colour": "#78cc8f"
+}

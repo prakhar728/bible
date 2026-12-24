@@ -1,0 +1,35 @@
+{
+ "id": "exit-animation",
+ "topic": "motion-deep",
+ "name": "Exit animation",
+ "when": "now",
+ "say": "Let it fade away, not just vanish",
+ "what": "Movement as something leaves the screen. It is harder than an entrance, because removing an element deletes it at once, so the removal has to wait until the movement ends.",
+ "tell": "Keep the element until its exit finishes: use your library’s presence feature (Motion: AnimatePresence with a unique key and an exit prop) or CSS transition-behavior: allow-discrete for display. Make exits quicker than entrances, and block clicks on the leaving item. For reduced motion, only fade.",
+ "words": "leave remove disappear unmount close fade out dismiss animatepresence",
+ "image": "pictures/exit-animation.svg",
+ "links": [
+  "starting-style",
+  "toast",
+  "modal"
+ ],
+ "url": "https://motion.dev/docs/react-animate-presence",
+ "try": {
+  "off": "pictures/exit-animation-off.svg",
+  "on": "pictures/exit-animation-on.svg",
+  "see": "The deleted letter slides away and the gap closes, instead of blinking out."
+ },
+ "next": [
+  {
+   "ask": "How do you build it?",
+   "of": [
+    "motion-library",
+    "css-transition",
+    "auto-animate",
+    "react-view-transition",
+    "starting-style"
+   ]
+  }
+ ],
+ "colour": "#ee8db6"
+}

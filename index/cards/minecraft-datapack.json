@@ -1,0 +1,58 @@
+{
+ "id": "minecraft-datapack",
+ "topic": "game-mods",
+ "name": "Data pack",
+ "when": "either",
+ "say": "Add new crafting recipes without a mod",
+ "what": "A folder of text files that changes Minecraft Java rules: recipes, loot, advancements and command scripts. It works without mod software, but a data pack can’t do everything.",
+ "tell": "Make a data pack in the world’s datapacks folder, with pack.mcmeta set to the pack format of the game version. Put everything under your own namespace, run /reload after edits, and keep a copy of the world before testing.",
+ "words": "datapack recipe advancement mcfunction vanilla custom",
+ "image": "pictures/minecraft-datapack.svg",
+ "try": {
+  "off": "pictures/minecraft-datapack-off.svg",
+  "on": "pictures/minecraft-datapack-on.svg",
+  "see": "Same ingredients. On, the pack’s new recipe makes something."
+ },
+ "url": "https://minecraft.wiki/w/Data_pack",
+ "pick": "Pick this first: no Java, and it runs on an unmodded game.",
+ "links": [
+  "minecraft-commands",
+  "minecraft-resource-pack",
+  "json"
+ ],
+ "ready": [
+  {
+   "name": "misode generators",
+   "by": "misode",
+   "url": "https://misode.github.io",
+   "code": "https://github.com/misode/misode.github.io",
+   "licence": "MIT",
+   "note": "Fill in forms, get pack files."
+  },
+  {
+   "name": "Spyglass",
+   "by": "SpyglassMC",
+   "url": "https://github.com/SpyglassMC/Spyglass",
+   "code": "https://github.com/SpyglassMC/Spyglass",
+   "licence": "MIT",
+   "note": "Checks pack files in VS Code."
+  }
+ ],
+ "next": [
+  {
+   "ask": "Where will you share it?",
+   "of": [
+    "modrinth",
+    "curseforge"
+   ]
+  },
+  {
+   "ask": "What is it made of?",
+   "of": [
+    "minecraft-commands"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}

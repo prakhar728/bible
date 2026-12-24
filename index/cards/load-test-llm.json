@@ -1,0 +1,27 @@
+{
+ "id": "load-test-llm",
+ "topic": "ai-serving",
+ "name": "LLM load test",
+ "when": "now",
+ "say": "How many people can my model handle?",
+ "what": "Send your server many requests at rising rates and see where waiting times shoot up. For models, short test prompts mislead: prompt length, answer length and shared beginnings change the result a lot. Only test systems you may load.",
+ "tell": "Replay prompts and answer lengths like your real ones. Raise the rate in steps and record time to first token, time between tokens and errors at the slow end (95th or 99th percentile). Set your limit below the point where they climb.",
+ "words": "stress test llm speed crowd users capacity ttft p95 pretend visitors",
+ "image": "pictures/load-test-llm.svg",
+ "url": "https://github.com/vllm-project/guidellm",
+ "links": [
+  "load-testing",
+  "tail-latency",
+  "queue-for-gpu"
+ ],
+ "next": [
+  {
+   "ask": "Which tool could you use?",
+   "of": [
+    "guidellm",
+    "aiperf"
+   ]
+  }
+ ],
+ "colour": "#74a9f7"
+}

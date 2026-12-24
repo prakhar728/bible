@@ -1,0 +1,29 @@
+{
+ "id": "request-preemption",
+ "topic": "ai-serving",
+ "name": "Request preemption",
+ "when": "later",
+ "say": "Why did one answer suddenly stall?",
+ "what": "When working memory fills up, the server can pause some requests to let others finish, then redo their work later. Nothing is lost, but those people wait much longer. Seeing it often means you are accepting more than the card can hold.",
+ "tell": "Watch the preemption count and alert when it keeps rising. To reduce it, cap the longest request, lower how many run at once (vLLM: max_num_seqs), free more memory or add GPUs. Then load test with long conversations.",
+ "words": "preempted recompute not enough space paused request stuck slow reply under load",
+ "image": "pictures/request-preemption.svg",
+ "url": "https://docs.vllm.ai/en/latest/configuration/optimization/",
+ "links": [
+  "gpu-memory",
+  "queue-for-gpu",
+  "kv-cache"
+ ],
+ "next": [
+  {
+   "ask": "How could you stop it?",
+   "of": [
+    "context-length-limit",
+    "tensor-parallelism",
+    "model-replicas"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

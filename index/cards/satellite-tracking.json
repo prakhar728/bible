@@ -1,0 +1,47 @@
+{
+ "id": "satellite-tracking",
+ "topic": "space-and-physics",
+ "name": "Satellite tracking",
+ "when": "either",
+ "say": "Show satellites moving on a live map",
+ "what": "Works out where a satellite is at this moment from its published orbit, and draws it over the globe with its path. It is a calculation, not a live signal, and gets worse as the orbit data ages.",
+ "tell": "Fetch orbit data from CelesTrak in OMM form (CSV or JSON), at most once per 2-hour update, and stop on any error reply. Propagate with an SGP4 library, never your own orbit maths. Show the age of the data. JavaScript: satellite.js. Python: Skyfield.",
+ "words": "iss tracker live map ground track starlink where is it now sgp4 celestrak",
+ "image": "pictures/satellite-tracking.svg",
+ "ready": [
+  {
+   "name": "satellite.js",
+   "by": "shashwatak and others",
+   "url": "https://github.com/shashwatak/satellite-js",
+   "code": "https://github.com/shashwatak/satellite-js",
+   "licence": "MIT",
+   "note": "JavaScript. Takes OMM and TLE."
+  },
+  {
+   "name": "Skyfield",
+   "by": "Brandon Rhodes",
+   "url": "https://rhodesmill.org/skyfield/earth-satellites.html",
+   "code": "https://github.com/skyfielders/python-skyfield",
+   "licence": "MIT",
+   "note": "Python. Positions and passes."
+  }
+ ],
+ "url": "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+ "links": [
+  "satellite-pass",
+  "tle",
+  "3d-globe"
+ ],
+ "next": [
+  {
+   "ask": "Want to hear one too?",
+   "of": [
+    "ground-station",
+    "satnogs",
+    "weather-satellite"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#a793f5"
+}

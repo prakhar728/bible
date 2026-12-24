@@ -1,0 +1,38 @@
+{
+ "id": "dotfiles",
+ "topic": "linux-terminal",
+ "name": "Dotfiles",
+ "when": "later",
+ "say": "Keep my setup when I get a new laptop",
+ "what": "The settings files whose names start with a dot, such as .zshrc or .gitconfig. Keeping them in Git moves your setup to any machine. Some hold passwords or tokens, which must not be published.",
+ "tell": "Put chosen config files in a private Git repository, adding them one by one, never the whole home folder. Check each for tokens and keys first. Use a tool such as chezmoi or symlinks to place them on a new machine. Placing them can overwrite files already there: look first (chezmoi diff).",
+ "words": "config files home folder settings sync new computer .gitconfig rc",
+ "image": "pictures/dotfiles.svg",
+ "ready": [
+  {
+   "name": "chezmoi",
+   "by": "Tom Payne",
+   "url": "https://www.chezmoi.io/",
+   "code": "https://github.com/twpayne/chezmoi",
+   "licence": "MIT",
+   "note": "Mac, Linux, Windows. Handles differences."
+  }
+ ],
+ "links": [
+  "hidden-file",
+  "symlink"
+ ],
+ "url": "https://wiki.archlinux.org/title/Dotfiles",
+ "next": [
+  {
+   "ask": "What goes in them?",
+   "of": [
+    "shell-startup-file",
+    "alias-shell",
+    "starship-prompt"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#56c7c0"
+}

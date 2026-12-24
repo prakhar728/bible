@@ -1,0 +1,26 @@
+{
+ "id": "java-virtual-threads",
+ "topic": "java-dotnet-php",
+ "name": "Virtual threads",
+ "when": "later",
+ "say": "Let my Java server wait on many calls",
+ "what": "Very light threads run by Java itself, so a server can give every request its own thread and write plain blocking code. They help when the work is mostly waiting. They don’t make calculations faster.",
+ "tell": "Java 21 or newer (24 or newer avoids most pinning on synchronized): use one virtual thread per task, never pool them, and limit access to scarce things such as database connections with a semaphore. Many frameworks have a setting to turn them on.",
+ "words": "loom lightweight threads blocking io throughput waiting jdk21",
+ "image": "pictures/java-virtual-threads.svg",
+ "aka": [
+  "Project Loom"
+ ],
+ "try": {
+  "off": "pictures/java-virtual-threads-off.svg",
+  "on": "pictures/java-virtual-threads-on.svg",
+  "see": "The same waiting requests. A few threads leave a queue; many light ones take them all."
+ },
+ "url": "https://openjdk.org/jeps/444",
+ "links": [
+  "concurrency-model",
+  "connection-pool",
+  "java"
+ ],
+ "colour": "#a793f5"
+}

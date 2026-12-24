@@ -1,0 +1,43 @@
+{
+ "id": "multiversx-rust",
+ "topic": "more-chains-deep",
+ "name": "MultiversX Rust contracts",
+ "when": "either",
+ "say": "Write a contract for MultiversX",
+ "what": "Contracts run as WebAssembly, and the supported way to write them is MultiversX's Rust framework, with its sc-meta tool to build and manage them. The framework is under the GPL licence.",
+ "tell": "Write the contract with the multiversx-sc Rust framework and build it with sc-meta. Check the caller on every privileged endpoint, keep loops bounded, and check the framework's GPL-3.0 licence suits your project.",
+ "words": "multiversx-sc spacecraft sc-meta mx-sdk-rs wasm elrond code",
+ "image": "pictures/multiversx-rust.svg",
+ "url": "https://docs.multiversx.com/developers/smart-contracts/",
+ "links": [
+  "build-on-multiversx",
+  "multiversx-testing"
+ ],
+ "pick": "Pick this when built-in tokens cannot express your rules.",
+ "next": [
+  {
+   "ask": "How will you test it?",
+   "of": [
+    "multiversx-testing",
+    "testnet-faucet"
+   ]
+  },
+  {
+   "ask": "What could go wrong?",
+   "of": [
+    "access-control-bug",
+    "rounding-error-contract"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Who else should check it?",
+   "of": [
+    "smart-contract-audit",
+    "bug-bounty-contract"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#74a9f7"
+}

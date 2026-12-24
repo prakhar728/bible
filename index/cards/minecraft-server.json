@@ -1,0 +1,63 @@
+{
+ "id": "minecraft-server",
+ "topic": "game-mods",
+ "name": "Minecraft server",
+ "when": "either",
+ "say": "Play together on our own world",
+ "what": "A program that hosts one world that friends join. The official server software is free, but someone must run and update it. Ask a parent before opening it to the internet.",
+ "tell": "Accept the EULA, keep online-mode on and the whitelist on, and give operator rights to almost nobody. Back up the world on a schedule. Prefer a trusted host or private network to opening router ports. Read the usage rules before charging.",
+ "words": "host multiplayer smp realm friends world whitelist",
+ "image": "pictures/minecraft-server.svg",
+ "url": "https://www.minecraft.net/en-us/download/server",
+ "links": [
+  "port-forwarding",
+  "home-server",
+  "backup"
+ ],
+ "ready": [
+  {
+   "name": "docker-minecraft-server",
+   "by": "itzg",
+   "url": "https://github.com/itzg/docker-minecraft-server",
+   "code": "https://github.com/itzg/docker-minecraft-server",
+   "licence": "Apache-2.0",
+   "note": "Runs a Java server in Docker."
+  },
+  {
+   "name": "Paper",
+   "by": "PaperMC",
+   "url": "https://papermc.io",
+   "code": "https://github.com/PaperMC/Paper",
+   "licence": "GPL-3.0",
+   "note": "Faster server with plugins. Parts MIT."
+  },
+  {
+   "name": "Geyser",
+   "by": "GeyserMC",
+   "url": "https://geysermc.org",
+   "code": "https://github.com/GeyserMC/Geyser",
+   "licence": "MIT",
+   "note": "Lets Bedrock players join a Java server."
+  }
+ ],
+ "next": [
+  {
+   "ask": "How will you change it?",
+   "of": [
+    "paper-plugin",
+    "minecraft-datapack",
+    "fabric-mod",
+    "neoforge"
+   ],
+   "maybe": true
+  },
+  {
+   "ask": "Friends on phones?",
+   "of": [
+    "geyser"
+   ],
+   "maybe": true
+  }
+ ],
+ "colour": "#78cc8f"
+}
