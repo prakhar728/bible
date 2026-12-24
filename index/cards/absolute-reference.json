@@ -1,0 +1,22 @@
+{
+ "id": "absolute-reference",
+ "topic": "spreadsheets",
+ "name": "Absolute reference",
+ "when": "now",
+ "say": "Stop the cell moving when I drag it down",
+ "what": "Dollar signs, as in $E$1, keep a formula pointing at the same cell when you copy it. Without them the reference shifts along with the copy. $E1 locks only the column, E$1 only the row.",
+ "tell": "Where a formula uses one shared cell (a tax rate, an exchange rate), write it as $E$1 before copying it down or across. With the reference selected in the formula, F4 cycles through the forms (Excel on Mac: F4 or Cmd+T; Google Sheets on Mac: Fn+F4). After filling, check the last row points where you expect.",
+ "words": "dollar sign lock cell fixed reference relative mixed f4 formula shifts",
+ "image": "pictures/absolute-reference.svg",
+ "try": {
+  "off": "pictures/absolute-reference-off.svg",
+  "on": "pictures/absolute-reference-on.svg",
+  "see": "One rate, three prices. Off, the copied formulas look at empty cells."
+ },
+ "links": [
+  "named-range",
+  "fill-handle"
+ ],
+ "url": "https://support.microsoft.com/en-us/excel/switch-between-relative-absolute-and-mixed-references",
+ "colour": "#78cc8f"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "error-handling",
+ "topic": "spreadsheets",
+ "name": "IFERROR",
+ "when": "now",
+ "say": "Hide the ugly #DIV/0! in my sheet",
+ "what": "Shows something else when a formula fails, such as a dash or “Not found”. It hides every kind of error, including real mistakes.",
+ "tell": "Wrap only formulas with an expected failure: =IFERROR(A2/B2, \"–\"). Show a meaningful message rather than 0, which looks like real data. For lookups prefer XLOOKUP’s “not found” argument.",
+ "words": "#div/0 #n/a broken formula fails blank iserror ifna catch",
+ "image": "pictures/error-handling.svg",
+ "try": {
+  "off": "pictures/error-handling-off.svg",
+  "on": "pictures/error-handling-on.svg",
+  "see": "One row divides by zero. Off, the total breaks too."
+ },
+ "links": [
+  "try-catch",
+  "lookup-formula"
+ ],
+ "url": "https://support.google.com/docs/answer/3093304",
+ "colour": "#78cc8f"
+}
