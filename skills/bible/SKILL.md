@@ -68,7 +68,7 @@ Some decisions are a path, not a card: which chain, then which language, then wh
 - Set `"pool": true` in `world.json`, then run `GET pool <canvas folder> <option-id>:2 <option-id>:2 ...` for the options you kept. It copies each option, and everything two questions below it, into `pool.json` with the pictures. You don't write or rewrite those cards. Use `:1` for shorter paths and `:0` for the card alone. Run it after `world.json` is written, so nothing appears twice.
 - Pool cards don't count towards the 30. Stay under about 80, so the page opens fast.
 - If you edit `pool.json`, only fix what's wrong for this person, such as a `pick` that points the wrong way.
-- When the idea needs a choice the index has no path for, write one: `"next": [{"ask": "Who holds the key?", "of": ["ids", "here"]}]`, with the options as entries in `pool.json`.
+- When the idea needs a choice the index has no path for, write one: `"next": [{"ask": "Who holds the key?", "of": ["ids", "here"]}]`, with the options as entries in `pool.json`. Add `"maybe": true` to a question they don't have to answer, such as "What could go wrong?".
 
 ## 4. Write `world.json`
 
