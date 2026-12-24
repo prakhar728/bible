@@ -1,0 +1,36 @@
+{
+ "id": "cjk-line-breaking",
+ "topic": "languages",
+ "name": "CJK line breaking",
+ "aka": [
+  "Kinsoku shori",
+  "Line breaking rules"
+ ],
+ "when": "later",
+ "say": "Japanese lines wrap in the wrong places",
+ "what": "Chinese and Japanese are written without spaces, so lines can wrap between most characters, but not all: a full stop or closing bracket mustn't start a line. In Japanese this is kinsoku.",
+ "tell": "Set the lang attribute so the browser applies the right rules, don't break text yourself by character count, and tune with CSS line-break. For headings, break at phrase boundaries (BudouX).",
+ "words": "kinsoku shori word wrap japanese chinese punctuation start of line orphan break",
+ "image": "pictures/cjk-line-breaking.svg",
+ "try": {
+  "off": "pictures/cjk-line-breaking-off.svg",
+  "on": "pictures/cjk-line-breaking-on.svg",
+  "see": "A sentence too long for one line. On, the full stop takes a character along."
+ },
+ "ready": [
+  {
+   "name": "BudouX",
+   "by": "Google",
+   "url": "https://google.github.io/budoux/",
+   "code": "https://github.com/google/budoux",
+   "licence": "Apache-2.0",
+   "note": "Wraps Japanese and Chinese by phrase."
+  }
+ ],
+ "links": [
+  "text-expansion",
+  "furigana"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/line-break",
+ "colour": "#ee8db6"
+}

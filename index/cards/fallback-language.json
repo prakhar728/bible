@@ -1,0 +1,32 @@
+{
+ "id": "fallback-language",
+ "topic": "languages",
+ "name": "Fallback language",
+ "when": "now",
+ "say": "Show English if a translation is missing",
+ "what": "The language used when a text hasn't been translated yet, so people don't see a blank or a code like save_btn. A half-translated screen looks odd but still works.",
+ "tell": "Set a fallback chain (for example de-CH, then de, then your source language) so missing strings never show raw keys, treat empty strings as missing, and log gaps so they get translated.",
+ "words": "missing translation default language raw key english untranslated chain",
+ "image": "pictures/fallback-language.svg",
+ "try": {
+  "off": "pictures/fallback-language-off.svg",
+  "on": "pictures/fallback-language-on.svg",
+  "see": "A French menu with one gap. Off, the code shows. On, English fills in."
+ },
+ "ready": [
+  {
+   "name": "i18next",
+   "by": "i18next team",
+   "url": "https://www.i18next.com/principles/fallback",
+   "code": "https://github.com/i18next/i18next",
+   "licence": "MIT",
+   "note": "fallbackLng sets the chain."
+  }
+ ],
+ "links": [
+  "translation-file",
+  "locale"
+ ],
+ "url": "https://www.i18next.com/principles/fallback",
+ "colour": "#ee8db6"
+}

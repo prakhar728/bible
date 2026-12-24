@@ -1,0 +1,23 @@
+{
+ "id": "date-format",
+ "topic": "languages",
+ "name": "Date format",
+ "when": "now",
+ "say": "Show dates the way each country writes them",
+ "what": "The same day is written 3/4/2026 in the US, 04/03/2026 in Britain and 2026/3/4 in Japan. Formatting by locale gets it right. Writing the month as a word avoids mix-ups.",
+ "tell": "Store dates in ISO 8601 and format only for display with the user's locale (JavaScript: Intl.DateTimeFormat). Never hand-build day/month strings, and use a month name where a date could be misread.",
+ "words": "dd/mm mm/dd day month order regional dates american british calendar display",
+ "image": "pictures/date-format.svg",
+ "try": {
+  "off": "pictures/date-format-off.svg",
+  "on": "pictures/date-format-on.svg",
+  "see": "4 March. Off, everyone gets the US order. On, each reads their own."
+ },
+ "links": [
+  "iso-8601",
+  "locale",
+  "time-zone"
+ ],
+ "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat",
+ "colour": "#ee8db6"
+}
