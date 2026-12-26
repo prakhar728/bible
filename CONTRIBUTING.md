@@ -100,6 +100,8 @@ Open a pull request with **one topic only**, and say:
 
 **What happens next:** a person reads every card before it's merged, because coding agents follow the `tell` line. They may ask for changes, or say no to a card that's too close to another.
 
+**Licence:** by sending something, you agree to share it under the [MIT licence](LICENSE), and you confirm it's yours to share.
+
 **A new topic?** Ask in an issue first. It needs one new line in `index/topics.json`, so in that case do include that file.
 
 ---

@@ -31,3 +31,7 @@ Want to add one? See [CONTRIBUTING.md](CONTRIBUTING.md). Coding agents follow th
 ### Who wrote these cards?
 
 Claude did. For each topic one agent wrote and drew the cards, and a second one tried to prove them wrong, opened the links and read the sources. Every picture was looked at. No person has read every card yet, so check anything important, and open an issue if you find a mistake.
+
+## Licence
+
+[MIT](LICENSE): the tool, the cards and the pictures. Use, change and share them, even in something you sell, and keep the licence note. The projects that cards link to have their own licences, shown on each card. The fonts used in the pictures are credited in [index/CREDITS.md](index/CREDITS.md).
