@@ -1,4 +1,4 @@
-# Bible
+# <img src="media/logo.svg" width="40" alt=""> Bible
 
 ![A wall of small pictures from the index](wall.png)
 
