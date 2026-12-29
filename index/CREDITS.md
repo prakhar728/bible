@@ -20,3 +20,7 @@ The pictures use letter outlines from these fonts. All are under the SIL Open Fo
 | Zilla Slab | Typotheque | OFL-1.1 |
 
 The letters on the Pixel font card are squares drawn for this project, not taken from a font.
+
+# Names and samples
+
+102 cards were added on 29 December 2026 after comparing the index with [Motion Prompt](https://github.com/showheyohtaki/motion-prompt) by Shohei Ohtaki (MIT, copyright (c) 2026 Shohei Ohtaki). The words and pictures on those cards were made for this project. The cards link to Motion Prompt's moving samples; its code is not included here.

@@ -1,0 +1,27 @@
+{
+ "id": "loading-button",
+ "topic": "ui-parts",
+ "name": "Loading button",
+ "when": "now",
+ "say": "The button shows it is working on it",
+ "what": "After a click the button itself shows a spinner, then a tick when it is done. It answers “did that work?” right where people are looking. It must also cope with failure.",
+ "tell": "On click, block a second click, swap the label for a spinner while keeping the button the same width, then show success or bring back the button with a clear error. Announce the change to screen readers. Skip the spinner if it takes under about 0.3 seconds.",
+ "words": "submit spinner sending button busy save wait checkmark double click done",
+ "image": "pictures/loading-button.svg",
+ "ready": [
+  {
+   "name": "Motion Prompt",
+   "by": "Shohei Ohtaki",
+   "url": "https://showheyohtaki.github.io/motion-prompt/#160",
+   "code": "https://github.com/showheyohtaki/motion-prompt",
+   "licence": "MIT",
+   "note": "A moving sample. Plain canvas code to copy."
+  }
+ ],
+ "links": [
+  "button-states",
+  "spinner",
+  "toast"
+ ],
+ "colour": "#74a9f7"
+}
