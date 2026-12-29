@@ -6,7 +6,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#0f1115;--card:#181b21;--up:#20242c;--line:#2b303a;--ink:#e3e5ea;--dim:#969ca9;--acc:#dde0e8}
+:root{color-scheme:dark;--bg:#0f1115;--card:#181b21;--up:#20242c;--line:#2b303a;--ink:#e3e5ea;--dim:#969ca9;--acc:#a793f5}
 *{box-sizing:border-box;min-width:0}html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Geist,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;overflow:hidden;-webkit-font-smoothing:antialiased;user-select:none;-webkit-user-select:none}
 button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0;text-align:left}:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
@@ -126,7 +126,7 @@ let tallOf={};const tall=o=>{const s=html.topic(o);if(!tallOf[s]){$('#probe').in
 const stack=(hs,gap)=>{let y=-(hs.reduce((a,h)=>a+h,0)+gap*(hs.length-1))/2;return hs.map(h=>{const c=y+h/2;y+=h+gap;return c})};
 let nodes=new Map(),focusKeys=[];
 const html={
- idea:()=>W.idea.split(' ').map((w,i)=>w[0]=='*'?`<i class="k" style="--acc:${HUES[i*3%7]}">${E(w.replace(/\*/g,''))}</i>`:`<i>${E(w)}</i>`).join(' '),
+ idea:()=>W.idea.split(' ').map((w,i)=>w[0]=='*'?`<i class="k">${E(w.replace(/\*/g,''))}</i>`:`<i>${E(w)}</i>`).join(' '),
  topic:o=>{const a=o.ask?answers(o):[],k=o.ask?0:picksIn(o);return`<em>${E(o.name)}</em>`+(a.length?`<span class="ans">${E(a[0].name)+(a.length>1?' +'+(a.length-1):'')}</span>`:k?`<span class="got" aria-label="${k} picked">✓ ${k}</span>`:`<span>${o.kinds.length}</span>`)},term:o=>`${picture(o)}<b>${E(o.name)}</b><small>${E(o.say)}</small>`,more:o=>`${o.left} more`,
  detail:o=>{const inn=mine().includes(o.id),g=W.guide?.[gi]==o.id;return`${picture(o,1)}<h2>${E(o.name)}</h2><p class="say">“${E(o.say)}”</p><p>${E(o.what)}</p>${o.seen?`<p class="seen"><b>Seen in</b> ${E(o.seen)}</p>`:''}<p class="tag ${E(o.when)}">${o.when=='either'&&o.pick?E(o.pick):{now:'Start with this',later:'Can wait',either:'Pick one of these'}[o.when]||''}</p>${o.pick&&o.when!='either'?`<p class="tag">${E(o.pick)}</p>`:''}<div class="act"><button class="add ${inn?'in':''}" data-add>${inn?'In your cart':o.icons?'Add whole set':'Add to cart'}</button>${g?`<button data-next>${gi+1<W.guide.length?'Next':'Finish'}</button>`:''}</div>${wide()||!o.steps?.length?'':`<div class="asks">${o.steps.map(a=>`<button data-go="${E(a.id)}" data-ask>${html.topic(a)}</button>`).join('')}</div>`}${ready(o)}${chips(o).length?`<div class="chips">${chips(o).map(i=>`<button data-go="${E(i)}">${E(ID[i].name)}</button>`).join('')}</div>`:''}<details><summary>What Claude will hear</summary><p>${E(o.tell)}</p>${o.aka?.length?`<p>Also called ${E(o.aka.join(', '))}.</p>`:''}${/^https:\/\//.test(o.url||'')?`<p><a href="${E(o.url)}" target="_blank" rel="noopener">Read more</a></p>`:''}</details>`}};
 const built=o=>(o.ready||[]).filter(r=>/^https:\/\//.test(r.url||'')).slice(0,3);
@@ -149,11 +149,11 @@ const layout=()=>{const L=[];let side=0;const put=(key,type,o,x,y,par,ex={})=>{L
  if(path[0]&&!intro){const t=L.find(l=>l.key==path[0]);side=t.dir;column(ID[path[0]],path[0],780,t.y*.5,[path[0]])}
  for(const l of L)if(l.side){l.dir=l.side;if(l.side<0){l.x=-l.x;if(l.bend!=null)l.bend=-l.bend}}
  return L};
-const sync=keep=>{document.documentElement.style.setProperty('--acc',ID[path.at(-1)]?._c||'#dde0e8');const L=layout(),seen=new Set();let made=0;
+const sync=keep=>{const L=layout(),seen=new Set();let made=0;
  for(const l of L){seen.add(l.key);let n=nodes.get(l.key);if(n&&n.dead){n.el.remove();nodes.delete(l.key);n=null}
-  if(!n){const el=document.createElement(l.type=='detail'||l.type=='idea'?'div':'button');el.className='n '+l.type+(l.type=='detail'&&built(l.o).length?' has':'');world.append(el);const p=nodes.get(l.par);n={el,key:l.key,type:l.type,ox:0,oy:0,x:p?p.x:l.x,y:p?p.y:l.y,s:p?.3:.9,a:0,r:0,vx:0,vy:0,vs:0,at:now()+(l.par?(l.i||0)*.055+.03:0),hov:0};n.o=l.o;if(l.o?._c)n.el.style.setProperty('--acc',l.o._c);nodes.set(l.key,n);el._n=n;paint(n);n.w=SZ[l.type]?.[0]||el.offsetWidth;n.h=SZ[l.type]?.[1]||el.offsetHeight;made++}
+  if(!n){const el=document.createElement(l.type=='detail'||l.type=='idea'?'div':'button');el.className='n '+l.type+(l.type=='detail'&&built(l.o).length?' has':'');world.append(el);const p=nodes.get(l.par);n={el,key:l.key,type:l.type,ox:0,oy:0,x:p?p.x:l.x,y:p?p.y:l.y,s:p?.3:.9,a:0,r:0,vx:0,vy:0,vs:0,at:now()+(l.par?(l.i||0)*.055+.03:0),hov:0};n.o=l.o;nodes.set(l.key,n);el._n=n;paint(n);n.w=SZ[l.type]?.[0]||el.offsetWidth;n.h=SZ[l.type]?.[1]||el.offsetHeight;made++}
   if(l.type=='topic'){n.o=l.o;n.h=tall(l.o);const s=html.topic(l.o);if(n.txt!=s){n.txt=s;n.el.innerHTML=s}}
-  n.o=l.o;n.trail=l.trail;if(l.o?._c)n.el.style.setProperty('--acc',l.o._c);n.bx=l.x;n.by=l.y;n.par=l.par;n.dir=l.dir||1;n.bend=l.bend;n.dim=l.dim;n.el.classList.toggle('on',!!l.on);n.el.classList.toggle('got',l.type=='term'&&has(l.o))}
+  n.o=l.o;n.trail=l.trail;n.bx=l.x;n.by=l.y;n.par=l.par;n.dir=l.dir||1;n.bend=l.bend;n.dim=l.dim;n.el.classList.toggle('on',!!l.on);n.el.classList.toggle('got',l.type=='term'&&has(l.o))}
  for(const n of nodes.values())if(!seen.has(n.key))n.dead=1;
  const last=ID[path.at(-1)];
  focusKeys=!path.length?(intro?['idea']:wide()?['idea',...W.topics.map(t=>t.id)]:W.topics.map(t=>t.id)):path.length==1?[...(wide()?[path[0]]:[]),...L.filter(l=>l.par==path[0]).map(l=>l.key)]:last.ask?[...(wide()?[last.id]:[]),...L.filter(l=>l.par==last.id).map(l=>l.key)]:['d:'+last.id,...(wide()?(kids(last).length?L.filter(l=>l.par=='d:'+last.id||(ID[l.par]?.ask&&ID[l.par].p==last)).map(l=>l.key):[last.id]):[])];
@@ -240,7 +240,7 @@ const frame=()=>{const c=now();let dt=Math.min(.04,c-last);last=c;
   if(c<n.at)continue;const X=n.bx+n.ox+ax,Y=n.by+n.oy+ay;if(still){n.x=X;n.y=Y;n.s=n.a=1;continue}
   if(n.held){n.x+=(X-n.x)*Math.min(1,d*40);n.y+=(Y-n.y)*Math.min(1,d*40)}else{spring(n,'x','vx',X,d);spring(n,'y','vy',Y,d)}
   spring(n,'s','vs',n.held?1.05:1,d,230,19);n.a=Math.min(1,n.a+d*6)}
- g.lineWidth=1.5*Math.max(.7,cam.z);for(const n of nodes.values()){const p=nodes.get(n.par);if(!p||n.a<=0||c<n.at)continue;const S=(x,y)=>[(x-x0)*cam.z,(y-y0)*cam.z],v=n.dir||1,A=S(p.x+v*p.w/2*p.s,p.y),B=S(n.x-v*n.w/2*n.s,n.y),far=n.bend!=null&&v*(n.bx-n.bend)-n.w/2>30,m=far?S(n.bend-v*14+n.x-n.bx,n.y):B,k=(m[0]-A[0])*.5;g.globalAlpha=n.a*(n.dim?.35:1);g.strokeStyle=n.el.classList.contains('on')||n.type=='detail'?n.o?._c||'#8b93a5':'#39404d';g.beginPath();g.moveTo(...A);g.bezierCurveTo(A[0]+k,A[1],m[0]-k,m[1],...m);if(far)g.lineTo(...B);g.stroke()}g.globalAlpha=1;
+ g.lineWidth=1.5*Math.max(.7,cam.z);for(const n of nodes.values()){const p=nodes.get(n.par);if(!p||n.a<=0||c<n.at)continue;const S=(x,y)=>[(x-x0)*cam.z,(y-y0)*cam.z],v=n.dir||1,A=S(p.x+v*p.w/2*p.s,p.y),B=S(n.x-v*n.w/2*n.s,n.y),far=n.bend!=null&&v*(n.bx-n.bend)-n.w/2>30,m=far?S(n.bend-v*14+n.x-n.bx,n.y):B,k=(m[0]-A[0])*.5;g.globalAlpha=n.a*(n.dim?.35:1);g.strokeStyle=n.el.classList.contains('on')||n.type=='detail'?'#a793f5':'#39404d';g.beginPath();g.moveTo(...A);g.bezierCurveTo(A[0]+k,A[1],m[0]-k,m[1],...m);if(far)g.lineTo(...B);g.stroke()}g.globalAlpha=1;
  for(const[k,n]of nodes){if(n.dead&&n.a<=0){n.el.remove();nodes.delete(k);continue}const tilt=still?0:cl((n.held?(n.x-(n.px??n.x))*.5:n.vx*.0035),-7,7);n.r+=(tilt-n.r)*.2;n.px=n.x;n.da=(n.da??1)+((n.dim?.38:1)-(n.da??1))*.14;n.el.style.opacity=(cl(n.a)*n.da).toFixed(3);n.el.style.zIndex=n.held?5:n.type=='detail'?3:1;n.el.style.transform=`translate(${(n.x-n.w/2).toFixed(2)}px,${(n.y-n.h/2).toFixed(2)}px) rotate(${n.r.toFixed(2)}deg) scale(${Math.max(.01,n.s).toFixed(4)})`;n.el.style.pointerEvents=n.dead?'none':'';
   if(n.c&&n.o.pic&&!src(n.o)){const live=!still&&(n.type=='detail'||n.el.matches(':hover'));if(live||!n.drawn){n.t0=live?(n.t0??c-1.7):null;PIC.run(n.c,n.o.pic,live?c-n.t0:1.7,n.o._c);n.drawn=!live}}}
  world.style.transform=`translate(${(w/2-cam.x*cam.z).toFixed(2)}px,${(h/2-cam.y*cam.z).toFixed(2)}px) scale(${cam.z.toFixed(4)})`;requestAnimationFrame(frame)};
