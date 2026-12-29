@@ -1,0 +1,14 @@
+name: A card is wrong
+description: A wrong fact, a broken link or a confusing picture
+body:
+  - type: input
+    id: card
+    attributes: {label: Which card?}
+    validations: {required: true}
+  - type: textarea
+    id: wrong
+    attributes: {label: What is wrong?}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: Where can we check it?, description: A link, if you have one}
