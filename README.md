@@ -31,12 +31,20 @@ Type `/bible` and your idea in Claude Code. You get a canvas of the real terms, 
 
 ## Install
 
+Paste this into Claude Code:
+
+```text
+Install the Bible skill for me from https://github.com/prakhar728/bible. Copy its skills/bible folder to ~/.claude/skills/bible, and check that SKILL.md is there. Then tell me how to start.
+```
+
+Or do it yourself in Terminal:
+
 ```sh
 git clone https://github.com/prakhar728/bible
 mkdir -p ~/.claude/skills && cp -R bible/skills/bible ~/.claude/skills/
 ```
 
-Then open Claude Code in your project and type `/bible` with your idea.
+Then start a new Claude Code session in your project and type `/bible` with your idea.
 
 It needs Claude Code and a Claude account. Your canvas is a private Claude page, so your picks are stored there. Your final plan is saved in your project as `BIBLE.md`.
 
@@ -48,6 +56,8 @@ It needs Claude Code and a Claude account. Your canvas is a private Claude page,
 - `pictures/`: the drawings.
 - `find.txt`: made by `build.py`, so the skill can search quickly. `topics.json` lists the topics.
 - Many cards list polished, open-source versions under `ready`, with the author, code link and licence.
+
+**Not checked by experts yet.** No specialist has read the cards about law, money, health or electrical work. Use them to learn the words, then ask a professional. If you are one, [help us check them](https://github.com/prakhar728/bible/issues/4).
 
 Want to add one? See [CONTRIBUTING.md](CONTRIBUTING.md). Coding agents follow the `tell` line on each card, so every new card is read by a person before it's merged.
 
