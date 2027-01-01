@@ -1,8 +1,18 @@
-# <img src="media/logo.svg" width="40" alt=""> Bible
+<p align="center"><img src="media/banner.svg" width="100%" alt="Bible, in violet pixel letters beside a pixel tree"></p>
+
+<h1 align="center">Bible <img src="media/logo.svg" width="30" alt=""></h1>
+
+<p align="center"><b>Know what you want to build, but not what the parts are called?</b></p>
+
+<p align="center">
+<a href="https://trybible.vercel.app">trybible.vercel.app</a> ·
+<a href="#how-it-works">How it works</a> ·
+<a href="#tested-by-building-things">Tested by building things</a> ·
+<a href="CONTRIBUTING.md">Help out</a> ·
+<a href="LICENSE">MIT</a>
+</p>
 
 ![A wall of small pictures from the index](wall.png)
-
-**Know what you want to build, but not what the parts are called?**
 
 Type `/bible` and your idea in Claude Code. You get a canvas of the real terms, tools and references your idea needs, each with a picture and a plain explanation. Pick what you like, and Claude builds from it.
 
@@ -13,7 +23,36 @@ Type `/bible` and your idea in Claude Code. You get a canvas of the real terms, 
 | "cards pile on top of each other as I scroll" | **Stacking cards** |
 | "flipping letters like an old airport board" | **Split-flap display** |
 
-[Install](#install) · [How it works](#how-it-works) · [Tested by building things](#tested-by-building-things) · [Help out](CONTRIBUTING.md)
+## Install
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="media/chat.svg" width="44" alt=""><br><b><a href="#let-claude-do-it">Let Claude do it</a></b><br>Paste one message.</td>
+<td align="center" width="33%"><img src="media/terminal.svg" width="44" alt=""><br><b><a href="#do-it-yourself">Do it yourself</a></b><br>Run two lines in Terminal.</td>
+<td align="center" width="33%"><img src="media/browser.svg" width="44" alt=""><br><b><a href="https://trybible.vercel.app">Try it first</a></b><br>Click around in your browser.</td>
+</tr>
+</table>
+
+### Let Claude do it
+
+Paste this into Claude Code:
+
+```text
+Install the Bible skill for me from https://github.com/prakhar728/bible.
+Copy its skills/bible folder to ~/.claude/skills/bible, and check that SKILL.md is there.
+Then tell me how to start.
+```
+
+### Do it yourself
+
+```sh
+git clone https://github.com/prakhar728/bible
+mkdir -p ~/.claude/skills && cp -R bible/skills/bible ~/.claude/skills/
+```
+
+Then start a new Claude Code session in your project and type `/bible` with your idea.
+
+It needs Claude Code and a Claude account. Your canvas is a private Claude page, so your picks are stored there. Your final plan is saved in your project as `BIBLE.md`.
 
 ## How it works
 
@@ -28,25 +67,6 @@ Type `/bible` and your idea in Claude Code. You get a canvas of the real terms, 
 ![The cart, holding three picks and a Check out button](media/cart.png)
 
 **4. Claude builds it.** Your picks are saved in your project as `BIBLE.md`, and Claude works from that.
-
-## Install
-
-Paste this into Claude Code:
-
-```text
-Install the Bible skill for me from https://github.com/prakhar728/bible. Copy its skills/bible folder to ~/.claude/skills/bible, and check that SKILL.md is there. Then tell me how to start.
-```
-
-Or do it yourself in Terminal:
-
-```sh
-git clone https://github.com/prakhar728/bible
-mkdir -p ~/.claude/skills && cp -R bible/skills/bible ~/.claude/skills/
-```
-
-Then start a new Claude Code session in your project and type `/bible` with your idea.
-
-It needs Claude Code and a Claude account. Your canvas is a private Claude page, so your picks are stored there. Your final plan is saved in your project as `BIBLE.md`.
 
 ## The index
 
