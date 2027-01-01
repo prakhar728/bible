@@ -1,0 +1,61 @@
+# Checks every pull request. It can only read this repository, and it uses no secrets.
+name: Check cards
+on: pull_request
+permissions:
+  contents: read
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  index:
+    name: Whole index
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {fetch-depth: 2, persist-credentials: false}
+      - name: find.txt is left out
+        run: |
+          if ! git diff --quiet HEAD^1 HEAD -- index/find.txt; then
+            echo "::error::Please leave index/find.txt out. It is rebuilt after merging. See step 5 in CONTRIBUTING.md."
+            exit 1
+          fi
+      - name: Check every card
+        run: python3 index/build.py
+  cards:
+    name: Changed cards, links and licences
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {fetch-depth: 2, persist-credentials: false}
+      - name: Collect the changed cards
+        id: collect
+        run: |
+          # The checking scripts come from main, so a pull request can't change its own test.
+          git worktree add -q ../main HEAD^1
+          python3 - <<'PY'
+          import glob, json, os, shutil, subprocess
+          diff = subprocess.run(['git', 'diff', '--name-only', '-z', 'HEAD^1', 'HEAD', '--', 'index'], capture_output=True, text=True, check=True).stdout
+          changed = {p for p in diff.split('\0') if p and os.path.isfile(p) and not os.path.islink(p)}
+          for d in ('cards', 'pictures'): os.makedirs(f'../changed/{d}')
+          count = 0
+          for p in sorted(glob.glob('index/cards/*.json')):
+              if os.path.islink(p): continue
+              try: o = json.load(open(p))
+              except ValueError: o = {}
+              t = o.get('try') or {}
+              pics = {'index/' + str(x) for x in (o.get('image'), t.get('off'), t.get('on')) if x and not str(x).startswith('<svg')}
+              if p not in changed and not pics & changed: continue
+              shutil.copy(p, '../changed/cards/'); count += 1
+              for x in pics:
+                  if os.path.dirname(x) == 'index/pictures' and os.path.isfile(x) and not os.path.islink(x): shutil.copy(x, '../changed/pictures/')
+          if 'index/topics.json' in changed: shutil.copy('index/topics.json', '../main/index/topics.json')
+          print(f'{count} changed cards')
+          open(os.environ['GITHUB_OUTPUT'], 'a').write(f'count={count}\n')
+          PY
+      - name: Check them, and open every link and licence
+        if: steps.collect.outputs.count != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 ../main/index/build.py --folder ../changed --online
