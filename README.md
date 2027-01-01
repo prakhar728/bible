@@ -8,7 +8,7 @@
 <a href="https://trybible.vercel.app">trybible.vercel.app</a> ·
 <a href="#how-it-works">How it works</a> ·
 <a href="#tested-by-building-things">Tested by building things</a> ·
-<a href="CONTRIBUTING.md">Help out</a> ·
+<a href="#got-spare-tokens">Got spare tokens?</a> ·
 <a href="LICENSE">MIT</a>
 </p>
 
@@ -53,6 +53,16 @@ mkdir -p ~/.claude/skills && cp -R bible/skills/bible ~/.claude/skills/
 Then start a new Claude Code session in your project and type `/bible` with your idea.
 
 It needs Claude Code and a Claude account. Your canvas is a private Claude page, so your picks are stored there. Your final plan is saved in your project as `BIBLE.md`.
+
+## Got spare tokens?
+
+Spend them on new cards, and everyone who uses Bible gets them. You don't need to code.
+
+1. **Pick a topic** from [the list that needs work](https://github.com/prakhar728/bible/issues/5), and comment that you're taking it.
+2. **Paste one message into Claude Code.** It's in [the guide](CONTRIBUTING.md#3-make-it). Claude finds what's missing, and makes the cards once you say yes.
+3. **Send it.** GitHub checks it, and a person reads every card before it goes in.
+
+No tokens? [Tell us what was missing](https://github.com/prakhar728/bible/issues/new/choose), or [report a mistake](https://github.com/prakhar728/bible/issues/new/choose).
 
 ## How it works
 
